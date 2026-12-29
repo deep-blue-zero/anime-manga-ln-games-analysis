@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28L
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -984,6 +984,12 @@ Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidenc
 - The trainer named A-Hu. The child is Xinya. A-Hu places her father in Commission service before his death. The pink tie supplies no date. At the clinic a Year 41 inscription (U2–7, U31). The fighter already protects the girl before he can see to the bottom of his commitment. A question about authorship, a reply, waking in hospital and an appeal for help from Nice. Elapsed time even from the podium to the visit remains open. Then shared space and sound with the rooftop of E01 (U29–39).
 - The meeting shares its first image with the dog's denial. It runs over the blast. No exact order between a demand for action tonight and the start of the breach. The later dispatches have three distinct company marks (Z17–21, Z37). The advertisement promises a broadcast tonight. Office talk, X on the road, a post and the meeting all place the competition the next day. A watch moves from the end of a countdown to another display (Z4, Z19, Z36–38, Z46, Z109–114). No safe clock conversion for the history lesson.
 - The last dated heading before Yan takes the place of the child is Year 19. That won't date a file about Yang's university career. The greatest risk of misdating in the subsequent sequence is to follow the progress of a single hand through shots separated by years. Look again at the child and the boy in the robe, then the older girl at the guitar (Z70–76, Z87–91).
+
+### News before history and news after it
+
+**NAMES-2026-12-29Q · REVISE the order used for comparison** (CH-E02-C, CH-E11-06/07, P2-CH-03). Cross-check [LL13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) with [QR4](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#qr4--who-offers-luck-e11). The viewer knows about the substitution before the E02 claim of recovery, but hears of the Smile incident (W55.500–61.500) before seeing the crisis. In E11 the MG item naming new hero Liang Long comes between the news of Yan’s departure from FOMO and the report on the fire (W1028.875–1075). Keep its place in the Year 34 montage. The sequence of reports does not supply exact dates for the acts described. In particular the adjacency of these two hero stories cannot date Liang’s recruitment to the day of the rescue or decide which district burned.
+
+E20 W1479.125 already supplies a view of the visitor. E21 W47–94 supplies the view through the phone in the earlier recruitment story, W277.250 the name and W378–399 the return to the doorway ([R29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#r29--an-announcement-and-a-reply), [S2](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s2--who-gets-to-name-the-swimmer)–5). The Smile affair will have consequences for Original Nice before the E01 fall. During the telling, the E22 assignment of roles at the rail precedes the death, the E24 clearance in third follows it, and much of the causal history is available to the viewer before either judgment ([S32](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s32--who-is-fighting-whom)–39, [§6.3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#63-who-is-being-cleaned-up), [Z3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers)). Retain [C07 C11](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) with [01 §§18–19](../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md#18-when-is-the-viewer-in-a-position-to-judge) and [13 §3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first).
 
 Phase 2 therefore preserves two distinct maps:
 

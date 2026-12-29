@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 1
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125. Early bulletins reviewed in LL13.
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-C01
@@ -84,6 +84,7 @@ governing_artifacts:
 - TRUST_FEAR_AND_POWER_MECHANICS_LEDGER.md
 - CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
+- TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
@@ -111,13 +112,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-28
-revision: AV-2026-12-28I
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
 
-> **Current reading · AV-2026-12-28I.** Compare [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Amend §§6, 13–14, 25–26 and 34–35 for Year 36, the overlapping rooftops, the date on the Commission feed and the position of the credits.
+> **Current reading · NAMES-2026-12-29Q.** Read §§18–19 and 45 with [the two news items](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) and [13 §3](../01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first). The viewer can know more than the next audience to pass judgment.
+
+> **Earlier reading · AV-2026-12-28I.** Compare [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Amend §§6, 13–14, 25–26 and 34–35 for Year 36, the overlapping rooftops, the date on the Commission feed and the position of the credits.
 
 ## 0. Authority, scope, and reading rule
 
@@ -518,25 +521,29 @@ Consider a genuine difficulty. The résumé at E03 W292.5 locates the rescue in 
 
 ---
 
-## 18. Public classification before provenance
+<a id="18-public-classification-before-provenance"></a>
 
-`P2-CR-C11` names the most recurrent broadcast pattern: the viewer encounters public classification before provenance.
+## 18. When is the viewer in a position to judge?
 
-Representative cases include:
+[C11](../../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) describes a recurrent experience of being given a classification and having to wait for its grounds. Consider the FOCUS report in E02. The name Smile should mean something to anyone who cares about Nice. The viewer can miss it. E11 likewise assumes an interest in a new hero from MG whose name will mean far more in E21. This is one way of making a public world feel inhabited. It has its own news even when the viewer has no way of knowing why it matters ([E02 W55.500–61.500 and E11 W1058.500–1065.875](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items)).
 
-| First classification | Later provenance | Result of revision |
+The same newscast can reverse the advantage. Anyone who saw Lin take the part in E01 has excellent grounds for doubting the recovery the public is invited to celebrate in E02. The question shifts from what the news has left out to how so many people can go on acting on it. In E22 and E23 the series gives that advantage to the viewer again.
+
+Read each pair across. The order in the episode varies.
+
+| Public account or image | Evidence bearing on it | What the order changes |
 |---|---|---|
-| Nice continues | Original Nice died; Lin was coerced into substitution | office continuity becomes identity violence and later contested succession |
+| Nice has recovered | Lin has already taken the role. The part played by Smile in the dead man’s distress is largely still to come. | Ahead of the report on identity, behind on the history of the loss. |
 | Firm Man never falls | one situational rescue, a girl's contribution, and a man who wants rest | heroic fact remains; total ontology fails |
 | E-Soul is a brand contested by two bearers | acting, equipment, testimony, death, institutional pressure, and historical role | inheritance becomes covenant rather than essence |
 | Lucky Cyan is sacred luck or dangerous jinx | childhood play, exploitation, Luo, crash testimony, and public rumor | utility and personhood are separated |
 | Ghostblade is silent lethal mastery | sensory refuge, market capture, non-knowledge, failed family communication | professional image becomes morally and relationally ambivalent |
 | hero duo, father and son | household, reciprocal protection, public speculation about summoning and research interest | danger persists alongside an obligation to recognize kinship |
-| Dragon Boy defeated a Fear monster | provocation, Fear injection, damage return, family wound, public crop | protection remains real; heroic legitimacy becomes contested |
-| A-Hu defeated an entire organization alone | collective protection, dog acting, X intervening, shifting claims of credit | a protective defence of the lie, a real rank and an unmeasured relation between them |
-| Demon King Zero was external evil | first hero made god through Trust | institutional origin myth becomes selective causal falsification |
+| Liang stops a monster | E02 and E11 supply separate names. E21–22 supply the provocation and the return of harm before the verdict at the rail or clearance in E24. | The viewer knows enough to question the reward even while recognizing the danger. |
+| A-Hu gets sole credit | Xinya, the neighbours and X have already helped by the time the reporter asks. A-Hu’s knowledge of X gains further definition in E24. | The hard question is why a witness with better information might defend this version ([U34](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u34--who-saved-the-neighborhood)–36). |
+| Demon King Zero as founding enemy | E24 sets the first hero and the making of a god beside the defeat ([Z59](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z59--the-first-hero)–67). | Earlier invocations of the victory can be tested against what the founding account itself discloses. |
 
-The architecture trains the viewer to ask not only "Is the label true?" but "What history had to disappear for the label to become sufficient?"
+What could a given listener correct at the time? Even a viewer who knows whose face Lin is wearing can spend much of the season taking the job of Nice for a chance someone else was lucky to have.
 
 ---
 
@@ -544,7 +551,7 @@ The architecture trains the viewer to ask not only "Is the label true?" but "Wha
 
 The season frequently presents irreversible consequence before disclosing the antecedent chain.
 
-Original Nice is dead before the viewer knows Smile's relation to him. A-Sheng is already dead before the household history appears. Qīng’s public identity is already powerful before the crash recorder restores the passengers' agency. Liang is already positioned as a top hero before the full moral architecture of Smile's death is administratively resolved. The Commission already exists before the source reveals the catastrophe it was built to contain.
+Original Nice is dead before the viewer knows Smile's relation to him. A-Sheng is already dead before the household history appears. Qīng’s public identity is already powerful before the crash recorder restores the passengers' agency. Liang is already in the news before his recruitment is shown. His clearance for third place comes later still. The Commission already exists before the source reveals the catastrophe it was built to contain.
 
 This sequence does more than create mystery. It blocks the fantasy that better knowledge always arrives in time to prevent harm.
 
@@ -1094,7 +1101,7 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 
 ## 45. Major recontextualization matrix
 
-| Initial broadcast understanding | Later evidence | Mature formulation |
+| Provisional reading or account | Complicating evidence, in some cases given first | Mature formulation |
 |---|---|---|
 | Original Nice collapses under perfection pressure | Smile, Shang De's claim about Fear, Liang, A-Hu, E23 exposure and suspected infection | several causes before E01, relative weight open |
 | Lin is merely fake Nice | coercion, enjoyment, confession, action, public reattribution, E24 forked continuity | Lin becomes answerable without inheriting all of Original Nice |
@@ -1103,9 +1110,9 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 | Queen's defeat disproves her politics | X's incomprehensibility and later bounded rule | diagnosis survives; sovereign mastery is destabilized |
 | Ghostblade's target has a name, a number and an accusation | A-Sheng family history | professional abstraction is exposed as excluded biography |
 | hero duo, advertised control and a father's claim (E11–16) | family history, reciprocal protection and the summoner hypothesis (E17–18) | danger and personhood coexist |
-| Liang heroically stops Smile | full causal chain | real protection plus substantial authorship of the crisis |
-| A-Hu saves neighborhood alone | Xinya, community, X, FOCUS, Trust knowledge | disputed authorship, a lie defended in Xinya's name and a real rise to eighth |
-| Zero was external Demon King | first hero made god through Trust | founding myth preserves catastrophe and falsifies causal origin |
+| Liang’s victory warrants a place in the tournament | his provocation and intervention, both seen before clearance | real protection plus substantial authorship of the crisis |
+| A-Hu saves the neighborhood alone | earlier help, disputed credit at FOCUS, later evidence of what A-Hu knows | a lie defended in Xinya's name and a real rise to eighth |
+| Zero as an enemy external to hero society | the first hero made god through Trust | the victory can be celebrated without facing who helped make the enemy |
 | E24 montage is later epilogue | motion/form audit | prospective opening-form coda, not chronology |
 
 ---
@@ -1116,7 +1123,7 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 
 **Disposition:** REJECT.
 
-Chronological order clarifies causation but erases the viewer's experience of classification before provenance. Both orders are necessary.
+Chronological order clarifies causation. Broadcast order shows how often the viewer has too little information and how uncomfortable it can be to have more than the people who must decide.
 
 ### "Later context proves the early public account was fake"
 
