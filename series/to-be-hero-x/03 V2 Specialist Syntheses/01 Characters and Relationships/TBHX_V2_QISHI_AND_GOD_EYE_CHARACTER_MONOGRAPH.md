@@ -45,7 +45,7 @@ supporting_specialists:
 - 19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28K
+revision: READBACK-2026-12-28N4
 ---
 
 # Qishi, the man who wants an answer back
@@ -74,7 +74,7 @@ How many ads has the woman made, and how long do they run? The supposed lover ha
 
 In the second test, with a lie detector in play, the man says Xiao is no girlfriend of his. Qishi laughs, points and tries to finish his discovery aloud. Lin gets in first. He has revered her, been encouraged by her and come to want to protect her. The host sounds winded by the time he sums up. He concedes the truth of what he has heard. The audience gets a romance (E01 LL4 W781–854, E02 W612–676). He has to live with the answer. He does have another test.
 
-This one brings out Lin's former employer. The Boss accuses Nice's side of costing him a business with endless revisions to his work. The manager disputes the balance after termination. Exposure to an aggrieved supplier is part of the test. How much the host could have foreseen of the ensuing attack, or coordinated with the man in armor, remains open. There is a good reason for him to concede a point without any unusual generosity. He can keep going (E01 §4.7 W895–934, E20 R26).
+This one brings out Lin's former employer. Qishi knows exactly where to put the credit for a magnificent public image. The Boss’s team has dressed it up for Nice one commercial at a time. Qishi can even name one of the employees. He blames Nice for the employer's ruin and the death of Lin Ling, to Lin Ling’s face. The Boss wants payment. When Qishi resumes his charge, the man he has just made a public case for knocks him out of the way. How much of an attack the host foresaw or helped arrange remains open. There is a good reason for him to concede a point without any unusual generosity. He can keep going (E01 [LL12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) W895–940, correcting §4.7).
 
 He keeps working off the air. With material he can stop and inspect he does much better. Why the fluctuation in Nice's heartbeat at the appearance of that advertising boss? The host has helped to produce his best lead. Was there a prior connection? The interface puts Nice and the employee in the death report in a relation Qishi can recognize. A sharp intake and a discovery addressed to Lin, `原来是你` (“so it was you”). That conclusion is excellent. It requires the old material, a question about social history and an inference. It gives little support to an ability to perceive all falsehoods on sight (E02 §4.27, LL3 W1287–1312).
 

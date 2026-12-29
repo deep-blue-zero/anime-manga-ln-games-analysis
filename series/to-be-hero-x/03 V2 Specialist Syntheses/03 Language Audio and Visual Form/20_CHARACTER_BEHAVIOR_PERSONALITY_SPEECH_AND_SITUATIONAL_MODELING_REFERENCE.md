@@ -211,7 +211,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: MODEL-2026-12-28N
+revision: CLOSE-2026-12-28O
 ---
 
 # 20 · Character behavior, personality, speech and situational modeling
@@ -233,6 +233,32 @@ There is a second danger. Once it is known how much Yan Mo can arrange, it is ea
 5. Consult **Address** in the direction indicated. Only then choose the act, form of address, register and degree of explanation. An offer can sound like a joke to a friend and a commercial opportunity to a client. A question need never get through. Mandarin fragments in code type have their senses beside them. Apply the stated speaker and wording limits. English descriptions and trial alternatives are analysis. They supply no dialogue for an unshown scene.
 6. Follow **Evidence** to the corresponding subject in the [observation ledger](../../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md). Local A1 in P04 means `P04-A1`. A row can serve as an objection, comparison or limit. Each suffix such as CH03 expands to `P2-CR-CH03` in the [current claim register](../../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md). The keys following a rule collect the issues behind its evidence, including contrary evidence. For exactly which proposition each bears on, read the rows. The V link goes to the matching [retrospective test](../../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). The evidence letter V in the ledger marks picture evidence.
 7. Apply the two **Limits** separately. An opportunity can supply positive evidence of a limit only for someone in a position to act. Lack of opportunity, uncertain identity and unavailable channels call for abstention. An absence from a story someone tells may be evidence of how the story was told.
+
+### When a state first appears
+
+`first_shown` gives the earliest broadcast episode that shows the subject in the specified situation, including a credible disclosed account where that is the only access. Keep the limits on attribution. `valid_from` locates the beginning within the story. A viewer may meet someone halfway through a decision and learn its terms later. A new disclosure cannot give the subject earlier knowledge. The evidence can include the effect of the decision, a comparison or another speaker’s account of a different time. Taking the minimum episode number in that column would date several people by what someone else did.
+
+Consider Original Nice. At the end of E21 Liang knows who is watching. The viewer also gets the tube. E22 gives the order, the demonstration and the two appeals. Code the watch at E21 (P02-C8). Keep the actual intervention at E22 (P02-C2 and P12-D). The title *Winner* identifies the terms of the assignment. It declares no result. Similarly, the evidence for making Yang the successor begins at the window in E07. An unresolved armored figure in E04 and a much stronger comparison in E24 give no earlier view of Yang’s face on the island (LL9, P04-D1 and D7).
+
+| State and first episode | Why another row has a different date or address |
+| --- | --- |
+| P06-D · E10 | D9, E07, tests a claim of help across the distance between a concert and a fight. D1–2 give the earlier tune on its return and the hand Luo offers. |
+| P07-E · E12 | D7 serves two states. Queen’s drive with Qīng is already visible. E16, E18 and E19 fill in possible arrangements for the same journey. |
+| P15-F · E24 | F7 is the earlier E09 view of a gift. The giver’s invitation to look belongs to E24. |
+| P29-A · E21 | A3 has a doubtful supervisor at a desk in E20. A1 puts the Boss on the shoot. |
+| P30-D · E18 | D2 in E10 supports an identification at a warehouse. The first clear observation at the chamber is D1. |
+| P31-C · E07 | C2 is the E06 outcome. C1 returns to the coercion. C6 belongs to the Proprietor table, which deals with the earlier dismissal. |
+| P31-D · E14 | D1 in E11 reports Year 34 and the management of MG. *Employer* here means the dealings with Zac and the call over the laboratory attack (D3–4). |
+| P31-F · E22 | F6 compares a library view in E04. F1 is the claim to have found someone after the contest at the ice. |
+| P34-A · E04 | A1–2 in E02 give the plan and the wedding. Neither establishes the presence of the spectator who protests in A3. |
+| P38-B · E10 | B4 goes back to E08 for a check on the story of Qīng’s work. B2 puts Micky in the dispute over her proposed response. |
+| P38-C · E14 | C6 is a summons relayed in E12. C1 puts him at the alarm. Only later can a viewer hear the discussion of the survey. |
+| P39-B · E09 | B1 gives a reply in E04 without a secure personal attribution. B3 shows the street approach and the card. |
+| P40-C · E24 | C1 gives Shang De’s use of the dog’s rank in E23. C3 gives Zac’s briefing. |
+| P46-C · E18 | C5 tests the patient’s possible responsibility against Wang Yi’s account in E15. C1 puts the patient in the hospital room after the news. |
+| P48-B · E22 | B6 in E21 gives the son’s own judgment. B1 gives the mother’s encouragement. |
+
+See [the review of these boundaries](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md) and [the rules for placing an observation](../../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#returns-control-cases-and-limits-of-address).
 
 ### How far to take a decision
 
@@ -551,7 +577,7 @@ states:
   - RESOURCE
 - state: Original Nice@Winner
   diegetic_anchor: order and demonstration recalled during the contest
-  first_shown: E22
+  first_shown: E21
   disclosed_through: E24
   valid_from: order and demonstration recalled during the contest
   valid_until: grief at the body after X intervenes
@@ -585,7 +611,7 @@ states:
 | --- | --- | --- | --- | --- | --- |
 | A · Practice | Can tell Wreck where he learned to smile. Wants to have an effect on others. No evidence he already knows the price of the job. | Wreck knows what the attempt looks like. Smile may have no idea who kept the image. | Print has given the boy a model. The public has no corresponding view of practice. | E02 gives the friendship through the survivor, E21 a wish in Nice’s own voice and E22 a lesson. The last may condense a history. | A1 A2 A3 |
 | B · Perfect | Knows what he has promised. Hears a claim about the origin of his perfection. Knows different superiors want incompatible things. His information on suppression is limited. | Shang De invokes a project and a threat. Luo Tong is unsure of Nice’s authority. The photographer can insist on a pose but can be sent out. | A rank forecast is public. A serviceable image of victory can circulate separately from the conditions of the fight. | E19 gives the threat. E20 supplies pressure, E21 the cost of returning to publicity. The earlier memories change the value of the smile. | B1 B2 B3 B4 B5 B6 |
-| C · Winner | Has seen a warning of danger. Knows the proposed sequence, hears two appeals. Knowledge of the full return power, route of exposure and probability of survival is unestablished. | Smile has reason to trust him. Liang can give a name and a value to what comes back. Neither question proves understanding of the order. | Spectators discover him late. A livestream can provoke disagreement over his next blow. Their questions need not reach him. | E22 cuts away between hits. E24 adds a mark near the eye at Smile’s destruction. It cannot date infection. | C1 C2 C3 C4 C5 C6 C7 |
+| C · Winner | Has seen a warning of danger. Knows the proposed sequence. Add the appeals only as each is made. Knowledge of the full return power, route of exposure and probability of survival is unestablished. | Smile has reason to trust him. Liang spots Nice. His access to the tube and instructions is unknown. Later he can give a name and a value to what comes back. | Spectators discover him late. A livestream can provoke disagreement over his next blow. Their questions need not reach him. | E21 shows the watcher with the tube. E22 discloses the order and warning, then cuts away between hits. E24 adds a mark near the eye at Smile’s destruction. It cannot date infection. | C1 C2 C3 C4 C5 C6 C7 C8 |
 | D · Chance | Knows enough of the operation to set a limit. Sees reason to fear the outcome he witnessed. Suspects contamination. Treats rank as a remaining offer until his employer denies him that resource. | Xinya and A-Hu see a public rescuer. Shang De can cite the dog’s success against Nice. Lin encounters a stranger whose pitch is already familiar. | Drones make exposure a risk. The report can transfer credit. The public image survives the person going over the edge. | E01 shows the last action first. E23 supplies a context, with no certain duration or exclusive cause. The shared advertisement locates the return. | D1 D2 D3 D4 D5 D6 |
 | E · Return | No access to the bearer’s knowledge, survival, memory or wishes. | Lin also enters. Recognition by either man is unproved. | A name can be cheered. A possible connection with Fear becomes firmer in the replies. | E24 supplies evidence about display and reception only for this purpose. | E1 E2 |
 
@@ -1134,7 +1160,7 @@ Rescue, anniversary speech, a commercial routine with the man in pink, public ch
 
 ```yaml
 subject: Veteran E-Soul
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:veteran-e-soul@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P05 rows only · E24 coda excluded
@@ -3428,7 +3454,7 @@ Very good evidence of an argument about the value of an act before and during a 
 
 ```yaml
 subject: Yòuzi
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:pomelo@animated-series
 model_version: '1.0'
 coverage_tier: BOUNDED_PROFILE
 source_boundary: Season 1 WEB · P17 rows only · E24 coda excluded
@@ -3525,7 +3551,7 @@ Repeated choices as a sister, friend, witness, potential partner and participant
 
 ```yaml
 subject: Xia Qing
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:xia-qing@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P18 rows only · E24 coda excluded
@@ -3681,7 +3707,7 @@ Student ambition, place on a judging panel, cooperative invention, promotion, pr
 
 ```yaml
 subject: Shang Chao
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:shang-chao@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P19 rows only · E24 coda excluded
@@ -3804,7 +3830,7 @@ Substantial evidence in ordinary play, music, flight and an extremely dangerous 
 
 ```yaml
 subject: Luo
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:luo@animated-series
 model_version: '1.0'
 coverage_tier: BOUNDED_PROFILE
 source_boundary: Season 1 WEB · P20 rows only · E24 coda excluded
@@ -3934,7 +3960,7 @@ Contender, titleholder discussing succession, investigator of a grievance and as
 
 ```yaml
 subject: Bowa
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:bowa@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P21 rows only · E24 coda excluded
@@ -4068,7 +4094,7 @@ Father, scientist, petitioner, expedition leader and putative interpreter of ano
 
 ```yaml
 subject: Luo Tong
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:luo-tong@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P22 rows only · E24 coda excluded
@@ -4256,7 +4282,7 @@ Several occasions in a single family. Strong evidence for a change in the terms 
 
 ```yaml
 subject: Zhang Lan
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:zhang-lan@animated-series
 model_version: '1.0'
 coverage_tier: BOUNDED_PROFILE
 source_boundary: Season 1 WEB · P23 rows only · E24 coda excluded
@@ -4563,7 +4589,7 @@ states:
 | State | Available to the subject | Others | Public or institutional record | Viewer then and at return | Evidence |
 | --- | --- | --- | --- | --- | --- |
 | A · Investigator | Can challenge a proposed account of a call. No proof that he has identified its source or knows who commissioned the abduction. | Yang can benefit from the challenge and still need a culprit. The representative who recognizes the investigator is the man in pink and has a serious argument of his own. | The hearing can weigh a file, testimony and a technical account. No public demand for a verdict on Qishi here. | A later stretch of episodes shows a use for his methods before his change. E07 gives grounds to identify the client that need never reach him. | A1 A2 |
-| B · Host | Suspects fakery. Learns how little his tests have cost the pair. Can put the employee and the public figure together afterwards. Low Trust by his own account. | Lin knows the source of his information about Xiao. His manager has reason to fear a change of host. The boss can complain of a history with the client. | A public test can count a partial truth as success for the couple. An offer of power will appeal to a different audience. | The viewer knows the substitution from the start. The history of the employee's work explains a good answer later. | B1 B2 B3 B4 B5 |
+| B · Host | Suspects fakery. Learns how little his tests have cost the pair. Accuses Nice of causing an employee’s death. Connects the employee with the public figure only afterwards. Low Trust by his own account. | Lin knows the source of his information about Xiao. His manager has reason to fear a change of host. The boss can complain of a history with the client. | A public test can count a partial truth as success for the couple. An offer of power will appeal to a different audience. | The viewer knows the substitution from the start. The history of the employee's work explains a good answer later. | B1 B2 B3 B4 B5 |
 | C · Judge | Knows what he made for the screen. Says he lacks Xiao's whereabouts. Can use a second deception to force the first into view. | Lin can know he is exposed without knowing what could have happened to Xiao. Juān jiě can propose removing his memory. Her plan need never have reached him. | Knowledge of a live woman and the impression of a captive reach the same audience. An account of the connection to Spotlight becomes news. | An offer and a changed appearance precede the broadcast. The last close look at the captive changes how much danger the audience can infer earlier. | C1 C2 C8 C3 C4 C5 C6 C7 |
 
 **Ordinary control** (B1 B2 B3 B5). Use the professional life of the host, including a chance to enjoy a joke. Private investigation gives little purchase on companionship outside the job.
@@ -4581,7 +4607,7 @@ His way of recovering ground after a defeat is far less secure as evidence of te
 | Investigator | Representative and hearing | Can make an opponent supply his introduction. Has a better technical objection than a search for inconsistencies in Yang's sincerity would produce. | Recognition buys him a pointed *Bingo*. The screen reads `答对了` (you got it right). Preserve that switch. Allow a pause before `天方夜谭` (a preposterous tale) and a lower explanation afterwards. | A1 |
 | Investigator | Yang | Can defend the plausibility of the account and probably pass on a lead which helps the beneficiary very little. | In the hearing test a hypothesis. In a report allow for incomplete knowledge and less display. Keep that second register conditional on attribution. | A1 A2 |
 | Host, Judge | Lin | Can count him right, suspect him still, then use what he has learned of him to try to force a concession. Having to answer for his own falsehood gives him a new use for the resemblance. | An opening to expose what is really going on can be lost when the other man takes `其实` (actually) for himself. After the trap, `彼此彼此` (right back at you) puts the other party back on trial before the appeal to a shared hatred. | B2 B3 B5 C4 C7 |
-| Host, Judge | Viewers | They can vindicate a test or applaud its failure. He can make them defendants, too. | Set questions with answers the room can check. Widen an accusation by direct address through the screen. Do not assign all the comments on a changing fighter’s power to him. | B1 B2 B3 C3 C4 C5 |
+| Host, Judge | Viewers | They can vindicate a test or applaud its failure. He can make them defendants, too. | Set questions with answers the room can check. Hold a man responsible to his face for another’s ruin. Widen an accusation by direct address through the screen. Do not assign all the comments on a changing fighter’s power to him. | B1 B2 B3 B4 C3 C4 C5 |
 | Judge | Xiao | Can use her image as leverage while denying knowledge of her location. A judgment about guilt reaches Lin. | Report a survival, present a supposed captive. No basis for a private exchange with her about the terms of a release. | C2 C4 C7 |
 
 | Performance · P25 | Rows admitting local constraints, including the other side |
@@ -4918,7 +4944,7 @@ Evidence [A1 B1 B5 C1 C2 C3 C4](../../04%20V2%20Evidence%20and%20Revision/TBHX_V
 
 **Afterward.** The younger man can carry the words away without giving his own name.
 
-**Rival and exception.** He has other plans by his account (CN264). Being on the way out could itself favor brevity. His own earlier acceptance of discomfort and respect for a decision to move in count against an ethic of walking away at the first sign of difficulty.
+**Rival and exception.** He says he has arranged to meet someone for a meal (E03 CN264, W1304.542, [LL12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment)). Being on the way out could itself favor brevity. His own earlier acceptance of discomfort and respect for a decision to move in count against an ethic of walking away at the first sign of difficulty.
 
 **Would count against it.** Evidence that he made the advice conditional on obtaining a legal name or a promise to give up the office before he left.
 
@@ -5108,15 +5134,15 @@ states:
 
 | State | Available to the subject | Others | Public or institutional record | Viewer then and at return | Evidence |
 | --- | --- | --- | --- | --- | --- |
-| A · Supplier | Recognizes people who can get a result or require immediate attention. Knows a title that will carry weight with a manager. No established knowledge of the private terms of Nice’s employment. | Wang has standing on the set. Juān jiě knows the instruction is a problem. Smile can help. Shang De is a superior with business of his own. | Campaign work. Several people can expect credit for the same image. | Late example of him doing a job he claims in E01. Do not place the doubtful appearance at a desk within this shoot. | A1 A2 A3 |
+| A · Supplier | Recognizes people who can get a result or require immediate attention. Knows a title that will carry weight with a manager. No established knowledge of the private terms of Nice’s employment. | Wang has standing on the set. Juān jiě knows the instruction is a problem. Smile can help. Shang De is a superior with business of his own. | Campaign work. Several people can expect credit for the same image. | Late example of him doing a job Qishi credits to the firm in E01. Do not place the doubtful appearance at a desk within this shoot. | A1 A2 A3 |
 | B · Employer | Knows what the client wants. Learns there is already a submission. What he remembers of his instruction is less certain. | Lin thinks he can tell him who requested it. Someone on the phone has already got his attention. | Ordinary anonymous labor is welcome. A film selling that anonymity to a client with a star is less so. Public authority over a story of a worker’s death belongs elsewhere. | The opening pitch can briefly sound like a proposition affirmed by the series. The call and box put the proposition at risk. A later accusation attaches to an event that never occurred. | B1 B2 B3 |
-| C · Accuser | Claims to know the cost of work and breach of an agreement. Knows whom he can frighten. No proof he recognizes his employee in Nice. | Juān jiě disputes the obligation. Lin recognizes the man in armor. Xiao has an account of the letters. None gives a full independent account of instructions for the attack. | A hearing of sorts on a public program. A news report distinguishes a device from a suspected connection. | The grievance returns to Lin in the fight. The offending work gets a hearing later still, possibly out of its first critic’s sight. | C1 C2 C3 C4 C5 |
+| C · Accuser | Claims to know the cost of work and breach of an agreement. Knows whom he can frighten. No proof he recognizes his employee in Nice. | Qishi supplies the exploitation charge. Juān jiě disputes a balance. Lin recognizes the man in armor. Xiao has an account of the letters. None gives a full independent account of instructions for the attack. | A hearing of sorts on a public program. A news report distinguishes a device from a suspected connection. | The grievance returns to Lin in the fight. The offending work gets a hearing later still, possibly out of its first critic’s sight. | C1 C2 C3 C4 C5 |
 
 **Ordinary control** (A1 A2 B1 B2). Managing one more take and making a pitch. The first tells much more about dealing with a service provider than the glimpse of somebody at a screen. Neither provides a private baseline.
 
 Keep a good ear for what a customer wants. The customer really does hate the film he has to explain away. In ordinary work his best chance of recovering from an error may lie in his ability to decide which conversation stops and which one goes on. An instruction to cut the music clears space for somebody he has to hear. Lin has a better account of who ordered the work. Boss can dismiss him. Fear of losing the account and embarrassment would fit. No need for him to confess either. `A1` `A2` `B1` `B2` `C5`
 
-There is real skill and labor behind the image he claims for his firm. Loss of the account gives him an especially strong reason to say how much it cost to make. The weaponry changes the reach of the command he can give an employee. The underlying grievance can survive a challenge to his version of the bill. The grievance gives little reason to trust him with a worker’s welfare. There is no ordinary sample after this defeat. `B2` `C1` `C2` `C3` `C4`
+There is real skill and labor behind the image Qishi credits to the firm. Loss of the account gives him an especially strong reason to say how much it cost to make. The weaponry changes the reach of the command he can give an employee. The underlying grievance can survive a challenge to his version of the bill. The grievance gives little reason to trust him with a worker’s welfare. There is no ordinary sample after this defeat. `B2` `C1` `C2` `C3` `C4`
 
 ### Address 29
 
@@ -5125,7 +5151,7 @@ There is real skill and labor behind the image he claims for his firm. Loss of t
 | Supplier | Photographer Wang, Smile and Juān jiě | An objection from the manager is a problem for production. The useful intervention of an outsider and a more powerful arrival can quickly redistribute his loyalties. | `王老师` (Teacher Wang, professional courtesy) for the standing behind a direction. Give credit where a result is visible. No comparable basis for an address to Smile in private. | A1 A2 |
 | Employer | Lin | Can understand the invitation in his pitch and use it against him. An attempt to correct the account is riskier for the employee than a failed attempt to sell the client something new. | Repeat the order to stop, turn possibility against him, then `打包滚蛋` (pack up and get out). The call buys a change of manner. Keep `认清现实` (face reality) in the fight within the rebuke as it comes back to Lin. | B1 B2 C3 |
 | Employer, Accuser | Caller and former client | An interest in retaining work can justify immediate concessions. Once the business is lost, the party that used to be able to order changes may have to hear his calculation of the cost. The other side can dispute his premises. | Quick agreement while the caller can cost him the account. A chronology of work, repetition and losses in accusation. No basis for naming the caller from the shift of voice. | B1 B2 C1 |
-| Accuser | Apparent Nice and the audience | Can use a very public platform to accuse a beneficiary and reach people who have reason to fear dismissal. | Move from a description of labor to the vocabulary of threats on that labor. The office countercheck supports a common choice of words. The amplified threat supplies no ordinary vocal standard. | B2 C1 C2 C3 |
+| Accuser | Apparent Nice and the audience | Can use a very public platform to accuse a beneficiary and reach people who have reason to fear dismissal. | Press for payment and describe the cost of changes. Turn to threats about wages and jobs. Leave the accusation of exploiting cheap labor with the host. The office countercheck supports a common choice of words. The amplified threat supplies no ordinary vocal standard. | B2 C1 C2 C3 |
 
 | Performance · P29 | Rows admitting local constraints, including the other side |
 | --- | --- |
@@ -5168,7 +5194,7 @@ Evidence [B1 B2 B3 C1 C2 C3 C4](../../04%20V2%20Evidence%20and%20Revision/TBHX_V
 
 **Choice.** Press the cost of work on the buyer while turning the authority of an employer into a weapon.
 
-**Expression.** An itemized grievance and successive threats to the people who do the work.
+**Expression.** Ask twice about payment. Answer an objection about the balance with the cost of changes. Threaten workers in the terms of their employment.
 
 **Afterward.** The employee has an encounter with the public version of his private humiliation.
 
@@ -6610,7 +6636,7 @@ states:
 | --- | --- | --- | --- | --- | --- |
 | A · Recruiter | Can recognize commercial interest even in hostility and see further than his assistant about his own plans. Knows Qīng’s origins when he asks for confirmation. Has reason to know something of Bowa's costs. | Liu can report an arrangement and still be taken aback by a proposal about the other girl. Ken can put an objection in terms of data. Bowa thinks she can tell what Micky wants. Queen disclaims it for herself. | Two women in the same firm can become the answer to a question about demand. Their victories are their work. A possible entry at eighteen and success by eighteen are different claims. | The likely speaker in E04 is a comparison, no date for the other careers from his interest in Lin. Golf and two public triumphs need no common clock. Bowa’s later accusation is retrospective. | A1 A2 A3 A4 A5 A6 A7 A8 A9 A10 |
 | B · Responder | Can check records and a tower, put an obstacle to a press conference, entertain the value of audio and distinguish the occasion from what was there already. No showing he knows what Qīng will find. | Ken has a financial objection to proceeding as planned and a personal objection to risking Qīng. Liu is surprised by the outbreak. Queen can suggest a means of checking the story. | Coverage can do harm with a fact. A release and a change in the story can reverse the balance. A public name for Fear changes the prospects for the prepared. | The conflict in DOS appears in E10. E11–12 supply antecedents of the office visit, including the loss to X. The man who verifies one history can be missing another. | B1 B2 B3 B4 B5 B6 B7 B8 B9 |
-| C · Partner | Hears of a gap in reporting. Knows enough to credit Liu with a research result. Can identify a threat in suppression, the escort, a rival's vulnerabilities and a use for the media. Gives his own account of Zero's history. | Liu can question the timing, admire a result and resist a presumption of agreement. Shang De knows what anger could cost a rival. The Commission has independent reasons to pursue the inquiry. | A survey has several interests riding on it. An invitation to a competitor to take lives can be accompanied by an offer to manage attribution. | The history has a listener whose interest in believing it could be considerable. Neither man is shown hearing the promise to Zero. A girl's arrival at work establishes a summons. Her itinerary is a further question. | C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 |
+| C · Partner | At the alarm has a phone in hand. Only later discloses a gap in reporting. Knows enough to credit Liu with a research result. Can identify a threat in suppression, the escort, a rival's vulnerabilities and a use for the media. Gives his own account of Zero's history. | Liu can question the timing, admire a result and resist a presumption of agreement. Shang De knows what anger could cost a rival. The Commission has independent reasons to pursue the inquiry. | A survey has several interests riding on it. An invitation to a competitor to take lives can be accompanied by an offer to manage attribution. | The phones establish no bargain. The history has a listener whose interest in believing it could be considerable. Neither man is shown hearing the promise to Zero. A girl's arrival at work establishes a summons. Her itinerary is a further question. | C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 |
 | D · Summoned | Can judge the urgency of the summons. Very likely has a counter to X in mind. Reach of his voice and operational control over each instruction uncertain. | Rivals have a common object of intense interest. An apparent recipient looks at a device. Queen has her own reason to make an entrance. | An injunction to secrecy. A directive appears in each of three firms' designs. Public contest continues. | Montage strongly supports executive responsibility. No shot of transmission by him or reliable view from his seat at the entrance. | D1 D2 D3 D4 |
 
 **Ordinary control** (A3 A8 C4 C7). Golf, a question to a reporter, coffee and an invitation to take a car. A colleague may make a joke even when the conversation starts to concern somebody’s life. No control on him as a guest without business to discuss.

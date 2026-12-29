@@ -11,8 +11,8 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-revision: PORTRAITS-2026-12-28M
-targeted_revision: PORTRAITS-2026-12-28M adds J21, S54 and U41. PORTRAITS-2026-12-28L adds CY10 and J20. FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
+revision: READBACK-2026-12-28N4
+targeted_revision: READBACK-2026-12-28N4 adds LL12 for E01 and E03. PORTRAITS-2026-12-28M adds J21, S54 and U41. PORTRAITS-2026-12-28L adds CY10 and J20. FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -396,6 +396,8 @@ Apply these corrections to the preserved entries below and to the October limits
 ### E01–04 · AV-2026-12-21C
 
 Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with Document 17 §§4–5, 19–20, 23–25 and 38–40. W counts seconds from WEB start. This extends the October erratum where indicated.
+
+**Speaker correction · [LL12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment).** E01 CN256–259, 266–268 belong to Qishi’s accusation. Restore the second half of CN256 and Juān jiě’s challenge after the demand in CN263. Keep the Boss’s claim for additional payment in CN264–265 apart from the host's words about cheap labor. E03 CN264 is a different cue. Firm Man has arranged to meet someone for a meal. The two starts by Lin on either side of the leave-taking matter to the reading of the answer. For the pronoun on the return see LL8.
 
 - **CL-002, 004–005, 010 and ALE-001.** Restore the passive `我怎么就被自杀了` (E01 W424.792–426.500). Japanese 119 loses the passive. LL2 gives ten native displays in the cue 117 region and six around 134, including the turn back to Lin. Separate men commenting on the voice from the manager warning about Trust. Exact male speakers uncertain. The car equation is at W1271.167.
 - **ALE-002/003.** `潇月卿成了我生活中不可缺少的一部分` belongs to Lin before the laptop encouragement (W812–823). Repair cue 319 to `你看看你有什么可以被大家瞩目的地方` (W1150.500). Also recover `我真的能行吗` and `没有可能` before it, `认清现实` after the repeated `普通人` (LL4). Keep public address distinct from the name at W1172.708.

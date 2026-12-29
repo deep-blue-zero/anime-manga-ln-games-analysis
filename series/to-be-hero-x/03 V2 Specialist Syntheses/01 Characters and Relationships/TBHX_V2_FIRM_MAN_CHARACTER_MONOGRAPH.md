@@ -42,7 +42,7 @@ supporting_specialists:
 - 19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28K
+revision: READBACK-2026-12-28N4
 ---
 
 # Firm Man would like to lie down
@@ -81,7 +81,7 @@ The picture of a man trying to sit, the bed standing on end, the straps, the nig
 
 To tell a man on the way up how foolish you were on the same floor is an unusual welcome. Lin begins to speak about his own tendency to find fault and the anxiety of having to get things right. Firm Man speaks of different identities at different times. Surely getting as far as this floor means a man has made a choice with some resolve. It is a surprisingly demanding assumption from someone in the middle of a delighted retreat. Giving up the price he has paid for his vocation leaves some respect for the commitment itself (E03 §4.16, CN258–270).
 
-Lin makes a start, hesitates and tells the departing hero he isn't Nice. The reply allows even that premise to change. `不管是谁` (“whoever you are”). At the lift the advice comes low. `做自己就好` (“just be yourself”, W1316.125). There is no request for identification. No personal name passes between them. Lin needs room to admit a difference much more urgently than he needs a second investigation. Whether Firm Man has understood the literal substitution or taken him to be struggling with the part remains open. The thought comes back in Lin's story with one more syllable in E04, `你` (“you”) in `做你自己就好` (“just be yourself”). The extra address belongs to the return. It tells little about how much the outgoing tenant understood at the lift (LL7 W1272–1328, LL8 W700.667, Specialist 17 §23 and the corrections on E01–04).
+Lin makes a start. Firm Man has arranged to meet someone for a meal. He suggests a look round the new place. Lin has to begin a second time to tell the departing hero he isn't Nice. The reply allows even that premise to change. `不管是谁` (“whoever you are”). At the lift the advice comes low. `做自己就好` (“just be yourself”, W1316.125). There is no request for identification. No personal name passes between them. Lin needs room to admit a difference much more urgently than he needs a second investigation. Whether Firm Man has understood the literal substitution or taken him to be struggling with the part remains open. The thought comes back in Lin's story with one more syllable in E04, `你` (“you”) in `做你自己就好` (“just be yourself”). The extra address belongs to the return. It tells little about how much the outgoing tenant understood at the lift (LL7 W1272–1328, [LL12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) W1301.875–1316.125, LL8 W700.667, Specialist 17 §23 and the corrections on E01–04).
 
 ## An exception he can live with
 

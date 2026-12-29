@@ -24,6 +24,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `a-hu-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `a-hu-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `a-hu-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `a-hu-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
@@ -35,8 +36,10 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U3–U4, U29–U36](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
   - [`tbhx-e24-deep-reading-s5` — E24 deep reading section 5: A-Hu and the anti-X imagination (with sections 10, 11 and 25)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E24_DEEP_READING.md#5-a-hu-and-the-anti-x-imagination)
   - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z7–Z8, Z17, Z32, Z63](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
+  - [`tbhx-recon-ledger-p14` — Character reconstruction evidence ledger, P14 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p14-a-hu)
   - [`tbhx-spec16-s28` — Specialist 16 section 28: X and A-Hu (with sections 11, 15 and 17)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#28-x-and-a-hu-adversarial-trust-as-interpersonal-constitutional-prototype)
   - [`tbhx-spec19-s14-a-hu` — 19 sound study §14: A-Hu identifies the snap, is made to speak and answers the reporter](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#a-dog-identifies-the-sound)
+  - [`tbhx-spec20-p14` — 20 behaviour, personality and speech modelling reference, profile P14](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p14-a-hu)
 
 <a id="a-sheng"></a>
 
@@ -58,9 +61,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `a-sheng-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `a-sheng-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-a-sheng` — Literary portrait at the end of Season 1: healing, household, recruitment refused and the dying words](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_A_SHENG_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p45` — Character reconstruction evidence ledger, P45 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p45-a-sheng)
+  - [`tbhx-spec20-p45` — 20 behaviour, personality and speech modelling reference, profile P45](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p45-a-sheng)
 
 <a id="big-johnny"></a>
 
@@ -80,6 +86,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `big-johnny-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `big-johnny-e17-e18-reviews`: ANIME EPISODE TBHX-S01E17, TBHX-S01E18; continuity `to-be-hero-x-animated-series`
   - `big-johnny-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `big-johnny-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
@@ -88,6 +95,8 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e17-e18-direct-av-review-j` — E17-E18 direct Mandarin WEB review, J1-J19](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#the-shape-of-a-smile--mandarin-web-review-2026-12-21)
   - [`tbhx-e18-monster-and-son` — E18 deep reading: monster to the crowd and son to Little Johnny](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#4-big-johnny-is-a-monster-to-the-crowd-and-a-son-to-little-johnny)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R9, R21, R22, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-recon-ledger-p11` — Character reconstruction evidence ledger, P11 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p11-da-qiang--big-johnny)
+  - [`tbhx-spec20-p11` — 20 behaviour, personality and speech modelling reference, profile P11](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p11-da-qiang--big-johnny)
 
 <a id="boss"></a>
 
@@ -108,9 +117,37 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `boss-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `boss-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
-  - [`tbhx-portrait-boss` — Literary portrait at the end of Season 1: His firm's account, the firing of Lin Ling, the broadcast accusation and attack](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_BOSS_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-portrait-boss` — Literary portrait at the end of Season 1: His firm's account, the firing of Lin Ling, the payment claim on air and the attack](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_BOSS_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p29` — Character reconstruction evidence ledger, P29 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p29-boss)
+  - [`tbhx-spec20-p29` — 20 behaviour, personality and speech modelling reference, profile P29](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p29-boss)
+
+<a id="bowa"></a>
+
+### Bowa
+
+- Entity ID: `to-be-hero-x:bowa`
+- Entity aliases:
+  - ボワール (ja, TRANSLITERATION) — NM-033.
+  - 波娃 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-033.
+  - Bōwá (zh-latn, TRANSLITERATION) — Source phonetic form, NM-033.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:bowa@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bowa-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p21` — Character reconstruction evidence ledger, P21 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p21-bowa)
+  - [`tbhx-spec20-p21` — 20 behaviour, personality and speech modelling reference, profile P21](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p21-bowa)
 
 <a id="da-hu"></a>
 
@@ -130,9 +167,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `da-hu-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `da-hu-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-da-hu` — Literary portrait at the end of Season 1: The abduction, the false account and the armed assignment under threat](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DA_HU_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p32` — Character reconstruction evidence ledger, P32 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p32-da-hu)
+  - [`tbhx-spec20-p32` — 20 behaviour, personality and speech modelling reference, profile P32](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p32-da-hu)
 
 <a id="da-xiong"></a>
 
@@ -153,9 +193,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `da-xiong-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `da-xiong-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-da-xiong` — Literary portrait at the end of Season 1: what he makes and offers Luo Li, the rejection and the last warning](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DA_XIONG_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p42` — Character reconstruction evidence ledger, P42 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p42-da-xiong)
+  - [`tbhx-spec20-p42` — 20 behaviour, personality and speech modelling reference, profile P42](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p42-da-xiong)
 
 <a id="dj-shindig"></a>
 
@@ -176,6 +219,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `dj-shindig-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `dj-shindig-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
   - `tbhx-e14-shindig-public-image`: ANIME EPISODE TBHX-S01E14; continuity `to-be-hero-x-animated-series`
   - `tbhx-e16-shindig-sorrow`: ANIME EPISODE TBHX-S01E16; continuity `to-be-hero-x-animated-series`
@@ -183,6 +227,8 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e14-shindig-public-image` — E14 deep reading §6: public image as the last proof of self](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E14_DEEP_READING.md#6-dj-shindig-when-public-image-becomes-the-last-remaining-proof-of-self)
   - [`tbhx-e16-shindig-sorrow` — E16 deep reading §8: from attention to sorrow dependence](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#8-dj-shindig-from-attention-dependence-to-sorrow-dependence)
   - [`tbhx-portrait-dj-shindig` — Literary portrait at the end of Season 1: rank, performance, coercion and pleading](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DJ_SHINDIG_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p43` — Character reconstruction evidence ledger, P43 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p43-dj-shindig)
+  - [`tbhx-spec20-p43` — 20 behaviour, personality and speech modelling reference, profile P43](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p43-dj-shindig)
 
 <a id="dragon-boy"></a>
 
@@ -202,11 +248,14 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `dragon-boy-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `dragon-boy-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `dragon-boy-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`13-dragon-boy-smile-pain-fear-and-punitive-heroism` — 13 DRAGON BOY SMILE PAIN FEAR AND PUNITIVE HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
   - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S2–S6, S17–S19, S28–S41](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
+  - [`tbhx-recon-ledger-p12` — Character reconstruction evidence ledger, P12 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p12-liang-long--dragon-boy)
+  - [`tbhx-spec20-p12` — 20 behaviour, personality and speech modelling reference, profile P12](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p12-liang-long--dragon-boy)
 
 <a id="firm-man"></a>
 
@@ -227,9 +276,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `firm-man-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `firm-man-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-firm-man` — Literary portrait at the end of Season 1: The rescue, the burden of public Trust, the collapse and retirement](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_FIRM_MAN_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p27` — Character reconstruction evidence ledger, P27 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p27-firm-man)
+  - [`tbhx-spec20-p27` — 20 behaviour, personality and speech modelling reference, profile P27](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p27-firm-man)
 
 <a id="ghostblade"></a>
 
@@ -249,6 +301,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `ghostblade-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `ghostblade-e15-e16-direct-av-review`: ANIME EPISODE TBHX-S01E15, TBHX-S01E16; continuity `to-be-hero-x-animated-series`
   - `ghostblade-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `ghostblade-episode-readings`: ANIME EPISODE TBHX-S01E15, TBHX-S01E16, TBHX-S01E18, TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
@@ -271,7 +324,9 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e19-video-declined-opportunity` — TBHX V2 E19 video audit §15.5: declined assassination opportunity](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md#155-ghostblade-receives-an-ideal-assassination-opportunity-and-does-nothing) — **active provisional authority**
   - [`tbhx-e19-video-governing-finding` — TBHX V2 E19 video audit §2: governing finding](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md#2-governing-finding) — **active provisional authority**
   - [`tbhx-e20-withdraws-from-mg` — TBHX V2 E20 §25: Ghostblade withdraws from MG](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E20_DEEP_READING.md#25-ghostblade-withdraws-from-mg--and-learns-a-less-possessive-form-of-paternal-presence)
+  - [`tbhx-recon-ledger-p09` — Character reconstruction evidence ledger, P09 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p09-wang-yi--ghostblade)
   - [`tbhx-spec19-s11-wang-yi` — 19 sound study §11: Wang Yi's speech, silence and passenger conversations](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#11-a-man-who-has-a-great-deal-to-say)
+  - [`tbhx-spec20-p09` — 20 behaviour, personality and speech modelling reference, profile P09](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p09-wang-yi--ghostblade)
 
 <a id="glimmer-lab-supervisor"></a>
 
@@ -291,9 +346,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `glimmer-lab-supervisor-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `glimmer-lab-supervisor-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-glimmer-lab-supervisor` — Literary portrait at the end of Season 1: containment, evacuation and refusal under influence during the attack on the lab](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GLIMMER_LAB_SUPERVISOR_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p44` — Character reconstruction evidence ledger, P44 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p44-glimmer-lab-supervisor)
+  - [`tbhx-spec20-p44` — 20 behaviour, personality and speech modelling reference, profile P44](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p44-glimmer-lab-supervisor)
 
 <a id="granny-wang"></a>
 
@@ -313,9 +371,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `granny-wang-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `granny-wang-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-granny-wang` — Literary portrait at the end of Season 1: the vending machine, the dog, the contract and the street campaign](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GRANNY_WANG_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p50` — Character reconstruction evidence ledger, P50 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p50-granny-wang)
+  - [`tbhx-spec20-p50` — 20 behaviour, personality and speech modelling reference, profile P50](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p50-granny-wang)
 
 <a id="juan-jie"></a>
 
@@ -336,9 +397,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `juan-jie-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `juan-jie-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-juan-jie` — Literary portrait at the end of Season 1: Her management of Nice, Xiao and Lin and her dealings with Shang De](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_JUAN_JIE_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p24` — Character reconstruction evidence ledger, P24 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p24-ju%C4%81n-ji%C4%9B)
+  - [`tbhx-spec20-p24` — 20 behaviour, personality and speech modelling reference, profile P24](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p24-ju%C4%81n-ji%C4%9B)
 
 <a id="ken"></a>
 
@@ -359,9 +423,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `ken-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `ken-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-ken` — Literary portrait at the end of Season 1: the DOS agent's advocacy, recruitment of Qing and dealings with Micky and Queen](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_KEN_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p39` — Character reconstruction evidence ledger, P39 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p39-ken)
+  - [`tbhx-spec20-p39` — 20 behaviour, personality and speech modelling reference, profile P39](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p39-ken)
 
 <a id="liang-long-mother"></a>
 
@@ -381,9 +448,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `liang-long-mother-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `liang-long-mother-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-liang-long-mother` — Literary portrait at the end of Season 1: the voice above the ice, from encouragement to contempt](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p48` — Character reconstruction evidence ledger, P48 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p48-liang-longs-mother)
+  - [`tbhx-spec20-p48` — 20 behaviour, personality and speech modelling reference, profile P48](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p48-liang-longs-mother)
 
 <a id="lin-ling"></a>
 
@@ -403,6 +473,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `lin-ling-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `lin-ling-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `lin-ling-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `lin-ling-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
@@ -410,6 +481,8 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U39](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
   - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z80](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
+  - [`tbhx-recon-ledger-p01` — Character reconstruction evidence ledger, P01 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p01-lin-ling)
+  - [`tbhx-spec20-p01` — 20 behaviour, personality and speech modelling reference, profile P01](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p01-lin-ling)
 
 <a id="little-johnny"></a>
 
@@ -429,6 +502,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `little-johnny-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `little-johnny-e17-e18-reviews`: ANIME EPISODE TBHX-S01E17, TBHX-S01E18; continuity `to-be-hero-x-animated-series`
   - `little-johnny-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `little-johnny-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
@@ -438,6 +512,8 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e18-inherited-grief-doctrine` — E18 deep reading: the inherited grief doctrine at de-escalation](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#5-the-inherited-grief-doctrine-returns-at-the-exact-moment-of-de-escalation)
   - [`tbhx-e18-original-heroic-telos` — E18 deep reading: Vortex's death and the original heroic purpose](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#14-vortexs-death-destroys-little-johnnys-original-heroic-telos)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R6, R7, R9, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-recon-ledger-p10` — Character reconstruction evidence ledger, P10 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p10-xiao-qiang--little-johnny)
+  - [`tbhx-spec20-p10` — 20 behaviour, personality and speech modelling reference, profile P10](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p10-xiao-qiang--little-johnny)
 
 <a id="liu-zhen"></a>
 
@@ -458,9 +534,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `liu-zhen-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `liu-zhen-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-liu-zhen` — Literary portrait at the end of Season 1: reporting, managed access, his daughter and what he withholds](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_LIU_ZHEN_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p35` — Character reconstruction evidence ledger, P35 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p35-liu-zhen)
+  - [`tbhx-spec20-p35` — 20 behaviour, personality and speech modelling reference, profile P35](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p35-liu-zhen)
 
 <a id="lucky-cyan"></a>
 
@@ -480,6 +559,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `lucky-cyan-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `lucky-cyan-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `lucky-cyan-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `lucky-cyan-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
@@ -487,6 +567,33 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`08-lucky-cyan-hope-survivorhood-and-public-need` — 08 LUCKY CYAN HOPE SURVIVORHOOD AND PUBLIC NEED](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z86–Z87](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
+  - [`tbhx-recon-ledger-p06` — Character reconstruction evidence ledger, P06 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p06-q%C4%ABng--lucky-cyan)
+  - [`tbhx-spec20-p06` — 20 behaviour, personality and speech modelling reference, profile P06](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p06-q%C4%ABng--lucky-cyan)
+
+<a id="luo"></a>
+
+### Luo
+
+- Entity ID: `to-be-hero-x:luo`
+- Entity aliases:
+  - ルオ (ja, TRANSLITERATION) — NM-024.
+  - 洛 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-024, verified.
+  - Luò (zh-latn, TRANSLITERATION) — NM-024.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:luo@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `luo-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p20` — Character reconstruction evidence ledger, P20 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p20-luo)
+  - [`tbhx-spec20-p20` — 20 behaviour, personality and speech modelling reference, profile P20](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p20-luo)
 
 <a id="luo-li"></a>
 
@@ -506,6 +613,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `luo-li-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `luo-li-e13-e14-direct-av-review`: ANIME EPISODE TBHX-S01E13, TBHX-S01E14; continuity `to-be-hero-x-animated-series`
   - `luo-li-e16-direct-av-review`: ANIME EPISODE TBHX-S01E16; continuity `to-be-hero-x-animated-series`
   - `luo-li-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
@@ -517,7 +625,34 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e16-envy-of-little-johnny-g17` — E15-E16 direct review G17: how late the lamp changes](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md#g17--how-late-the-lamp-changes)
   - [`tbhx-e16-family-dispute-g16` — E15-E16 direct review G16: the two daughters](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md#g16--the-two-daughters)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R5, R11, R13, R21](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-recon-ledger-p08` — Character reconstruction evidence ledger, P08 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p08-luo-li--loli)
   - [`tbhx-spec19-s10-luo-li` — 19 sound study §10: her childhood take, Shindig's invitation and the exchange with Nuonuo](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#10-two-ways-to-get-luo-li-to-raise-a-hand)
+  - [`tbhx-spec20-p08` — 20 behaviour, personality and speech modelling reference, profile P08](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p08-luo-li--loli)
+
+<a id="luo-tong"></a>
+
+### Luo Tong
+
+- Entity ID: `to-be-hero-x:luo-tong`
+- Entity aliases:
+  - ルォ・トン (ja, TRANSLITERATION) — NM-046.
+  - 罗同 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-046.
+  - Luó Tóng (zh-latn, TRANSLITERATION) — NM-046.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:luo-tong@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `luo-tong-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p22` — Character reconstruction evidence ledger, P22 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p22-luo-tong)
+  - [`tbhx-spec20-p22` — 20 behaviour, personality and speech modelling reference, profile P22](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p22-luo-tong)
 
 <a id="micky"></a>
 
@@ -538,9 +673,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `micky-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `micky-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-micky` — Literary portrait at the end of Season 1: DOS business, patronage, bargaining and responsibility](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_MICKY_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p38` — Character reconstruction evidence ledger, P38 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p38-micky)
+  - [`tbhx-spec20-p38` — 20 behaviour, personality and speech modelling reference, profile P38](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p38-micky)
 
 <a id="original-nice"></a>
 
@@ -560,6 +698,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `original-nice-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `original-nice-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `original-nice-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `original-nice-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
@@ -577,10 +716,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e22-deep-reading-s7` — E22 deep reading section 7, hero, weapon and perfect image](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E22_DEEP_READING.md#7-the-battle-inside-nice-hero-weapon-perfect-image)
   - [`tbhx-e23-deep-reading-s9` — E23 deep reading section 9, corporate enforcement and the no-fatalities limit](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md#9-original-nice--from-hero-image-to-corporate-enforcement-instrument)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U33b, U36b–U39](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-recon-ledger-p02` — Character reconstruction evidence ledger, P02 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p02-original-nice)
   - [`tbhx-spec02-s36` — Synthesis 02 section 36, the claim to have manufactured perfection](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md#36-original-nice-and-the-claim-to-have-manufactured-perfection)
   - [`tbhx-spec03-s28` — Synthesis 03 section 28, protection sincere and causally harmful](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md#28-nice-and-smile-protection-can-be-sincere-and-causally-harmful)
   - [`tbhx-spec13-s31` — 13 section 31, Smile's death as Original Nice's later Fear template](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#31-smiles-death-as-original-nices-later-fear-template)
   - [`tbhx-spec17-s23` — Synthesis 17 section 23, Original Nice's register](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#23-lin-ling-and-original-nice-two-opposite-failures-of-the-equation)
+  - [`tbhx-spec20-p02` — 20 behaviour, personality and speech modelling reference, profile P02](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p02-original-nice)
 
 <a id="orphanage-director"></a>
 
@@ -601,9 +742,38 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `orphanage-director-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `orphanage-director-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-orphanage-director` — Literary portrait at the end of Season 1: the home, dependence, control of the children's accounts and the final assault](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_ORPHANAGE_DIRECTOR_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p36` — Character reconstruction evidence ledger, P36 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p36-orphanage-director)
+  - [`tbhx-spec20-p36` — 20 behaviour, personality and speech modelling reference, profile P36](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p36-orphanage-director)
+
+<a id="pomelo"></a>
+
+### Pomelo
+
+- Entity ID: `to-be-hero-x:pomelo`
+- Entity aliases:
+  - ユズ (ja, TRANSLITERATION) — NM-016.
+  - 小柚子 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-016.
+  - Yòuzi (zh-latn, ALTERNATIVE) — Project canonical analytical form, crosswalk NM-016; keep 小柚子 in address-sensitive analysis.
+  - Xiǎo Yòuzi (zh-latn, TRANSLITERATION) — NM-016.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:pomelo@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `youzi-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p17` — Character reconstruction evidence ledger, P17 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p17-y%C3%B2uzi)
+  - [`tbhx-spec20-p17` — 20 behaviour, personality and speech modelling reference, profile P17](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p17-y%C3%B2uzi)
 
 <a id="qishi-god-eye"></a>
 
@@ -626,9 +796,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `qishi-god-eye-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `qishi-god-eye-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-qishi-god-eye` — Literary portrait at the end of Season 1: The hearing, the tests on air, the accusation and the approach to Lin](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_QISHI_AND_GOD_EYE_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p25` — Character reconstruction evidence ledger, P25 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p25-qishi--god-eye)
+  - [`tbhx-spec20-p25` — 20 behaviour, personality and speech modelling reference, profile P25](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p25-qishi--god-eye)
 
 <a id="queen"></a>
 
@@ -648,6 +821,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `queen-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `queen-e11-e12-direct-av-review`: ANIME EPISODE TBHX-S01E11, TBHX-S01E12; continuity `to-be-hero-x-animated-series`
   - `queen-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `queen-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
@@ -664,6 +838,33 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e11-e12-direct-av-review-qr` — TBHX V2 E11–E12 AV audit QR1–13: What Queen can stop (Mandarin WEB review)](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#what-queen-can-stop--mandarin-web-review-2026-12-21)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R22, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z87](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
+  - [`tbhx-recon-ledger-p07` — Character reconstruction evidence ledger, P07 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p07-liu-yuwei--queen)
+  - [`tbhx-spec20-p07` — 20 behaviour, personality and speech modelling reference, profile P07](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p07-liu-yuwei--queen)
+
+<a id="shang-chao"></a>
+
+### Shang Chao
+
+- Entity ID: `to-be-hero-x:shang-chao`
+- Entity aliases:
+  - シャン・チャオ (ja, TRANSLITERATION) — NM-015.
+  - 尚超 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-015, verified.
+  - Shàng Chāo (zh-latn, TRANSLITERATION) — NM-015.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:shang-chao@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `shang-chao-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p19` — Character reconstruction evidence ledger, P19 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p19-shang-chao)
+  - [`tbhx-spec20-p19` — 20 behaviour, personality and speech modelling reference, profile P19](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p19-shang-chao)
 
 <a id="shang-de"></a>
 
@@ -684,9 +885,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `shang-de-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `shang-de-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-shang-de` — Literary portrait at the end of Season 1: Recruitment, founding Treeman, his son's death and what he asks of Nice and others](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_SHANG_DE_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p30` — Character reconstruction evidence ledger, P30 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p30-shang-de)
+  - [`tbhx-spec20-p30` — 20 behaviour, personality and speech modelling reference, profile P30](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p30-shang-de)
 
 <a id="smile"></a>
 
@@ -706,11 +910,14 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `smile-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `smile-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `smile-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`13-dragon-boy-smile-pain-fear-and-punitive-heroism` — 13 DRAGON BOY SMILE PAIN FEAR AND PUNITIVE HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
   - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S7–S9, S13–S19, S30](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
+  - [`tbhx-recon-ledger-p13` — Character reconstruction evidence ledger, P13 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p13-smile)
+  - [`tbhx-spec20-p13` — 20 behaviour, personality and speech modelling reference, profile P13](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p13-smile)
 
 <a id="supervisor-zhao"></a>
 
@@ -732,9 +939,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `supervisor-zhao-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `supervisor-zhao-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-supervisor-zhao` — Literary portrait at the end of Season 1: protection, luck attribution, secrecy and her dealings with the director](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_SUPERVISOR_ZHAO_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p37` — Character reconstruction evidence ledger, P37 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p37-supervisor-zhao)
+  - [`tbhx-spec20-p37` — 20 behaviour, personality and speech modelling reference, profile P37](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p37-supervisor-zhao)
 
 <a id="tablet-spectator-in-purple"></a>
 
@@ -754,9 +964,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `tablet-spectator-in-purple-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `tablet-spectator-in-purple-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-tablet-spectator-in-purple` — Literary portrait at the end of Season 1: Her defence of Nice at the gathering, her question about Lin's name and her change of cheer](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOMAN_WITH_THE_TABLET_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p34` — Character reconstruction evidence ledger, P34 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p34-the-spectator-in-purple-with-the-tablet)
+  - [`tbhx-spec20-p34` — 20 behaviour, personality and speech modelling reference, profile P34](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p34-the-spectator-in-purple-with-the-tablet)
 
 <a id="veteran-e-soul-representative-in-pink"></a>
 
@@ -776,9 +989,38 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `veteran-e-soul-representative-in-pink-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `veteran-e-soul-representative-in-pink-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-veteran-e-soul-representative-in-pink` — Literary portrait at the end of Season 1: His care for and pressure on the veteran E-Soul and his warning about public belief](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_VETERAN_E_SOULS_REPRESENTATIVE_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p33` — Character reconstruction evidence ledger, P33 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p33-the-veteran-e-souls-representative-in-pink)
+  - [`tbhx-spec20-p33` — 20 behaviour, personality and speech modelling reference, profile P33](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p33-the-veteran-e-souls-representative-in-pink)
+
+<a id="veteran-e-soul"></a>
+
+### Veteran E-Soul
+
+- Entity ID: `to-be-hero-x:veteran-e-soul`
+- Entity aliases:
+  - E-Soul (en, ALTERNATIVE, ambiguous) — Official English title per NM-013; shared with Yang Cheng.
+  - 老魂电 (zh, ORIGINAL_SCRIPT) — Card form for the incumbent bearer, noted in crosswalk NM-013.
+  - 魂电 (zh, ORIGINAL_SCRIPT, ambiguous) — Hero title, also addresses Yang Cheng (NM-013).
+  - Húndiàn (zh-latn, TRANSLITERATION) — Title, NM-013.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:veteran-e-soul@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `veteran-e-soul-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p05` — Character reconstruction evidence ledger, P05 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p05-veteran-e-soul)
+  - [`tbhx-spec20-p05` — 20 behaviour, personality and speech modelling reference, profile P05](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p05-veteran-e-soul)
 
 <a id="vortex"></a>
 
@@ -800,9 +1042,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `vortex-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `vortex-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-vortex` — Literary portrait at the end of Season 1: the rescue, the negotiation with A-Sheng and the defeat](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_VORTEX_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p46` — Character reconstruction evidence ledger, P46 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p46-vortex)
+  - [`tbhx-spec20-p46` — 20 behaviour, personality and speech modelling reference, profile P46](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p46-vortex)
 
 <a id="wang-nuonuo"></a>
 
@@ -825,6 +1070,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `tbhx-e15-fatherhood-as-surveillance`: ANIME EPISODE TBHX-S01E15; continuity `to-be-hero-x-animated-series`
+  - `wang-nuonuo-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-e13-review-and-specialist-11`: ANIME EPISODE TBHX-S01E13, TBHX-S01E16; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-episode-sections`: ANIME EPISODE TBHX-S01E13, TBHX-S01E14, TBHX-S01E16, TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
@@ -840,8 +1086,10 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R3, R5, R15](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-e19-exclusion-into-recognition` — E19 deep reading §10: exclusion into recognition](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#10-nuonuo-converts-exclusion-into-recognition)
   - [`tbhx-portrait-wang-nuonuo` — Literary portrait at the end of Season 1: work, friendship, mistaken judgment and teaching](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WANG_NUONUO_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p41` — Character reconstruction evidence ledger, P41 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p41-wang-nuonuo)
   - [`tbhx-spec10-father-and-friend` — Specialist 10 §9: what Nuonuo tells a father and a friend](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md#9-what-nuonuo-tells-a-father-and-what-she-tells-a-friend)
   - [`tbhx-spec11-absent-father` — Specialist 11 §13: the absent and living father](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md#13-nuonuo-the-truth-of-an-absent-father-can-coexist-with-the-fact-of-a-living-one)
+  - [`tbhx-spec20-p41` — 20 behaviour, personality and speech modelling reference, profile P41](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p41-wang-nuonuo)
 
 <a id="wolf-girl"></a>
 
@@ -863,9 +1111,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `wolf-girl-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `wolf-girl-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-wolf-girl` — Literary portrait at the end of Season 1: The rescued child's appeal, her books and the hostage challenge](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOLF_GIRL_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p28` — Character reconstruction evidence ledger, P28 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p28-wolf-girl)
+  - [`tbhx-spec20-p28` — 20 behaviour, personality and speech modelling reference, profile P28](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p28-wolf-girl)
 
 <a id="wreck"></a>
 
@@ -886,9 +1137,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `wreck-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `wreck-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-wreck` — Literary portrait at the end of Season 1: His partnership with Nice, the wedding attack and the recognition of a replacement](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WRECK_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p26` — Character reconstruction evidence ledger, P26 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p26-wreck)
+  - [`tbhx-spec20-p26` — 20 behaviour, personality and speech modelling reference, profile P26](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p26-wreck)
 
 <a id="x"></a>
 
@@ -909,6 +1163,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `tbhx-spec19-s14-x`: ANIME EPISODE TBHX-S01E20, TBHX-S01E21, TBHX-S01E22, TBHX-S01E23, TBHX-S01E24; continuity `to-be-hero-x-animated-series`
+  - `x-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `x-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `x-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `x-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
@@ -927,13 +1182,40 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e24-deep-reading-s23` — E24 reading: Zero risk, X autonomy and the founding lie (sections 23-25)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E24_DEEP_READING.md#23-x-does-not-deny-the-zero-risk)
   - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z6, Z17, Z56, Z63–Z64](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
   - [`tbhx-e24-video-evidence-audit-s3` — E24 motion audit: the shared history-space and X ethics result](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md#3-clip-03--zero-history-shared-world-state)
+  - [`tbhx-recon-ledger-p15` — Character reconstruction evidence ledger, P15 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p15-x--present-bearer)
   - [`tbhx-spec09-s32` — Queen and X: two responses to concentrated power](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md#32-queen-and-x-two-responses-to-socially-concentrated-power)
   - [`tbhx-spec13-s25` — X against reciprocal harm and as witness after Smile (sections 25-26)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#25-x-interrupts-the-account-rather-than-balancing-it)
   - [`tbhx-spec14-s38` — X and A-Hu: adversarial trust](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#38-x-and-a-hu-adversarial-trust-not-friendship)
   - [`tbhx-spec16-s28` — Cross-arc relationship: X and A-Hu](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#28-x-and-a-hu-adversarial-trust-as-interpersonal-constitutional-prototype)
   - [`tbhx-spec17-s34` — Mandarin register: X and Zero, bounded work and total role](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#34-x-and-zero-bounded-work-versus-total-role)
   - [`tbhx-spec19-s14-x` — 19 sound study §§14–15: the snap, his delivery to A-Hu and Smile, and the long answer](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#14-what-x-sounds-like)
+  - [`tbhx-spec20-p15` — 20 behaviour, personality and speech modelling reference, profile P15](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p15-x--present-bearer)
   - [`tbhx-x-representational-sovereignty-ledger-s4` — X representational and role sovereignty ledger (E20-E24)](../../series/to-be-hero-x/02%20V2%20Longitudinal%20Ledgers/TBHX_X_REPRESENTATIONAL_SOVEREIGNTY_LEDGER.md#4-role-sovereignty-and-power-sovereignty) — **active provisional authority**
+
+<a id="xia-qing"></a>
+
+### Xia Qing
+
+- Entity ID: `to-be-hero-x:xia-qing`
+- Entity aliases:
+  - シア・チン (ja, TRANSLITERATION) — NM-014.
+  - 夏晴 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-014, verified.
+  - Xià Qíng (zh-latn, TRANSLITERATION) — NM-014.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:xia-qing@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `xia-qing-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p18` — Character reconstruction evidence ledger, P18 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p18-xia-qing)
+  - [`tbhx-spec20-p18` — 20 behaviour, personality and speech modelling reference, profile P18](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p18-xia-qing)
 
 <a id="xiao-qiang-mother"></a>
 
@@ -953,9 +1235,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `xiao-qiang-mother-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `xiao-qiang-mother-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-xiao-qiang-mother` — Literary portrait at the end of Season 1: the story of choosing parents, gratitude and the last requests](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XIAO_QIANGS_MOTHER_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p47` — Character reconstruction evidence ledger, P47 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p47-xiao-qiangs-mother)
+  - [`tbhx-spec20-p47` — 20 behaviour, personality and speech modelling reference, profile P47](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p47-xiao-qiangs-mother)
 
 <a id="xiao-yueqing-moon"></a>
 
@@ -975,9 +1260,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `xiao-yueqing-moon-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `xiao-yueqing-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
+  - [`tbhx-recon-ledger-p03` — Character reconstruction evidence ledger, P03 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p03-xiao-yueqing--moon)
+  - [`tbhx-spec20-p03` — 20 behaviour, personality and speech modelling reference, profile P03](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p03-xiao-yueqing--moon)
 
 <a id="xinya"></a>
 
@@ -999,6 +1287,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `xinya-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `xinya-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `xinya-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
   - `xinya-reviewed-corpus`: ANIME EPISODE: Subject-specific sections of the A-Hu and Xinya monograph over S01E23-E24. Not a dedicated monograph of her alone.; continuity `to-be-hero-x-animated-series`
@@ -1010,8 +1299,10 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e23-deep-reading-s4` — E23 deep reading section 4: Xinya (with sections 5 and 26)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md#4-xinya--family-before-usefulness)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U4–U7, U31, U36](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
   - [`tbhx-portrait-xinya` — Literary portrait at the end of Season 1: the street campaign, A-Hu, the decoy and the reunion](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XINYA_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p49` — Character reconstruction evidence ledger, P49 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p49-xinya)
   - [`tbhx-spec16-s17` — Specialist 16 section 17: mentors who open a future (with sections 11 and 15)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#17-smile-shang-chao-and-xinya-mentors-who-open-a-future)
   - [`tbhx-spec17-s33` — Specialist 17 section 33: A-Hu and Xinya address and speech](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#33-a-hu-and-xinya-from-clown-role-to-relational-telos)
+  - [`tbhx-spec20-p49` — 20 behaviour, personality and speech modelling reference, profile P49](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p49-xinya)
 
 <a id="yan-mo"></a>
 
@@ -1032,9 +1323,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `yan-mo-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `yan-mo-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-yan-mo` — Literary portrait at the end of Season 1: The milk tea shop, the E-Soul campaign, MG, Liang Long and the pledge to Zero](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_YAN_MO_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p31` — Character reconstruction evidence ledger, P31 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p31-yan-mo)
+  - [`tbhx-spec20-p31` — 20 behaviour, personality and speech modelling reference, profile P31](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p31-yan-mo)
 
 <a id="yang-cheng-e-soul"></a>
 
@@ -1042,7 +1336,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 
 - Entity ID: `to-be-hero-x:yang-cheng-e-soul`
 - Entity aliases:
-  - E-Soul (en, ALTERNATIVE)
+  - E-Soul (en, ALTERNATIVE, ambiguous) — Hero title, also borne by the veteran E-Soul (crosswalk NM-013).
 
 #### Subject: To Be Hero X animated series
 
@@ -1054,11 +1348,14 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `yang-cheng-e-soul-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `yang-cheng-e-soul-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `yang-cheng-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`07-yang-cheng-esoul-pomelo-and-inherited-heroism` — 07 YANG CHENG ESOUL POMELO AND INHERITED HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R7, R8, R9, R22, R25](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-recon-ledger-p04` — Character reconstruction evidence ledger, P04 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p04-yang-cheng--e-soul)
+  - [`tbhx-spec20-p04` — 20 behaviour, personality and speech modelling reference, profile P04](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p04-yang-cheng--e-soul)
 
 <a id="zac"></a>
 
@@ -1080,6 +1377,34 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `zac-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `zac-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-zac` — Literary portrait at the end of Season 1: FOMO recruitment, open entry, supervision and the pursuit of X](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_ZAC_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-recon-ledger-p40` — Character reconstruction evidence ledger, P40 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p40-zac)
+  - [`tbhx-spec20-p40` — 20 behaviour, personality and speech modelling reference, profile P40](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p40-zac)
+
+<a id="zhang-lan"></a>
+
+### Zhang Lan
+
+- Entity ID: `to-be-hero-x:zhang-lan`
+- Entity aliases:
+  - ジャン・ラン (ja, TRANSLITERATION) — Contextual Japanese witness, NM-059.
+  - 张兰 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-059.
+  - Zhāng Lán (zh-latn, TRANSLITERATION) — NM-059.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:zhang-lan@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `zhang-lan-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p23` — Character reconstruction evidence ledger, P23 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p23-zhang-lan)
+  - [`tbhx-spec20-p23` — 20 behaviour, personality and speech modelling reference, profile P23](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p23-zhang-lan)
