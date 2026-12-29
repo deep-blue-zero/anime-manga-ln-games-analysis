@@ -10,7 +10,7 @@ The corpus combines sequential primary-source analysis with durable longitudinal
 - [Series](series/) and the [series registry](series/registry.json) — title-specific analytical roots and their canonical entrypoints.
 - [Studies](studies/) and the [study registry](studies/registry.json) — comparative, taxonomic, and other non-series analytical work.
 - [Character analysis index](CHARACTER_ANALYSIS_INDEX.md) — reviewed routes to character-focused work across the corpus.
-- [PACTRIH Interactive Ethical Atlas](studies/pactrih-ethical-topology/README.md#current-release-and-retained-baseline) — a standalone page comparing provisional ethical profiles. Its hosted copy is intended for `https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/`, pending the first verified deployment.
+- [PACTRIH Interactive Ethical Atlas](studies/pactrih-ethical-topology/README.md#current-release-and-retained-baseline) — a standalone page comparing provisional ethical profiles. [Open the hosted copy](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/).
 
 To enter a project, find it in the corpus index or registry, open its registered root, and read the named canonical entrypoint—often `CURRENT_STATE_AND_CORPUS_MAP.md`, `00_README_AND_CORPUS_MAP.md`, or an established project-specific equivalent.
 
