@@ -125,6 +125,28 @@ class ProjectionTests(unittest.TestCase):
             for members in partitions[k]:
                 self.assertEqual(len({records[i][offset] for i in members}), 1)
 
+    def test_every_subject_except_historical_agents_has_one_titled_series(self):
+        index = json.loads((ROOT / builder.SERIES_FILE).read_text(encoding="utf-8"))
+        rows = validator.load_csv((ROOT / "data/pactrih_scores.csv").read_bytes())
+        groups = builder.series_groups(rows, validator.publication_records(ROOT), index)
+        members = [position for _, positions in groups for position in positions]
+        self.assertEqual(sorted(members), [i for i, row in enumerate(rows) if row["Unit"] != "Historical Agent"])
+        self.assertNotIn("Other", dict(groups))
+        names = {row["Character"] for row in rows[:validator.BASELINE_ROWS]}
+        self.assertLessEqual(set(index["imported"]), names)
+        self.assertLessEqual(set(index["imported"].values()), set(index["titles"]))
+        script = validator.load_atlas((ROOT / "interactive/atlas.html").read_bytes())[1]
+        self.assertEqual(json.JSONDecoder().raw_decode(script.split("const seriesList=", 1)[1])[0], groups)
+
+    def test_ledger_series_wins_and_an_unknown_series_never_blocks_a_release(self):
+        rows = [{"Character": name, "Unit": unit} for name, unit in
+                (("A", "Character"), ("B", "Character"), ("C", "Faction"), ("D", "Historical Agent"), ("E", "Character"))]
+        records = [{"record_type": "BASELINE", "csv_character": "A", "profile_id": "first-series:a@tv~x"},
+                   {"record_type": "ASSESSMENT", "csv_character": "B", "profile_id": "new-series:b@tv~x"},
+                   {"record_type": "BASELINE", "csv_character": "C", "profile_id": None}]
+        index = {"titles": {"first-series": "First!"}, "imported": {"A": "other-series", "C": "first-series"}}
+        self.assertEqual(builder.series_groups(rows, records, index), [["First!", [0, 2]], ["New Series", [1]], ["Other", [4]]])
+
     def test_embedded_text_round_trips_script_tags_and_template_tokens(self):
         template = (ROOT / "scripts/atlas_template.html").read_text(encoding="utf-8")
         for text in ("literal </script> marker", "literal @@COUNT@@ placeholder", "literal @@OTHER@@ placeholder"):
