@@ -20,12 +20,12 @@ Rows for V01 to V05 and for V06 to V10 are in [the first ledger](HNL_MEAL_VENUE_
 
 | Control | Current state | Limit |
 |---|---|---|
-| Meal and comparison records | 90 | One per chapter; 1 to 45 in the first ledger, 46 to 90 in the second |
-| Stated-principle records | 62 | 33 GENERAL, 22 KIND, 7 for one meal only |
-| Venue records | 26 | As named or shown; no real-world verification by rule |
-| Form records | 39 | This digital edition only |
+| Meal and comparison records | 99 | One per chapter; 1 to 45 in the first ledger, 46 to 90 in the second, 91 to 99 here |
+| Stated-principle records | 65 | 36 GENERAL, 22 KIND, 7 for one meal only |
+| Venue records | 28 | As named or shown; no real-world verification by rule |
+| Form records | 40 | This digital edition only |
 | Patterns | 10 with a number | Five patterns are continued in the table below |
-| Volumes entered | 0 of 5 | V11 to V15 |
+| Volumes entered | 1 of 5 | V11 to V15 |
 | Parent-work, adaptation or outside restaurant comparison | OUT_OF_SCOPE | No external fact, taste or venue claim |
 
 ## Record schemas
@@ -117,6 +117,25 @@ The volume adds its chapter numbers here, one line for each principle or pattern
 
 | Volume | Principle or pattern | Chapters added, with the value of each | Status or count after the volume |
 |---|---|---|---|
+| V11 | HNL-SP-0001 | Wallet weighed: 91, where one coin leaves no choice; 99; 93, weak. Condition weighed: 92 | CONTESTED, unchanged |
+| V11 | HNL-SP-0003 | 97, finished against heat and spice. No difficulty: 91, 94, 99. 96: ramen soup is last seen in the bowl, and whether he goes on is not shown | SUPPORTED where finishing is hard; no decision to leave food is shown in ninety-nine chapters |
+| V11 | HNL-SP-0022, with HNL-SP-0039 and HNL-SP-0053 | For: 97. Against: 93 | SUPPORTED as a taste |
+| V11 | HNL-SP-0025 | For: 94; 95, weak | CONTESTED, unchanged |
+| V11 | HNL-SP-0035 | Against: 92, weak | SUPPORTED, MODERATE |
+| V11 | HNL-SP-0041 | For: 92; 95, in vain | CONTESTED, unchanged |
+| V11 | HNL-SP-0046 | 94, met with words that he writes for somebody else, missed in his own answer | SUPPORTED where another person speaks (45, 94), missed in his own mouth (37, 94) |
+| V11 | HNL-SP-0056, with HNL-SP-0030, HNL-SP-0038 and HNL-SP-0043 | Against: 95, weak, since he teaches a technique | CONTESTED, unchanged |
+| V11 | HNL-SP-0060 | For: 99, said; 91, weak | SUPPORTED for his own dishes (80, 86, 91, 99), LOW |
+| V11 | HNL-SP-0061 | For: 92, weak | OPEN |
+| V11 | HNL-SP-0063, HNL-SP-0064, HNL-SP-0065 | new; first occasions 91, 91 and 98 | OPEN |
+| V11 | HNL-FP-0003, last page spoils for him | 91, 98 and 99, plain; 92, 93, 94, 95 and 96, weak | 52 |
+| V11 | The same, for another person or for the reader only | none | 8 |
+| V11 | Last page restores | none | 14 |
+| V11 | Last page intact | 97, doubtful: he is embarrassed by an errand, and the lunch is untouched | 25 |
+| V11 | Eats alone | 91, 92, 93, 94, 96, 97, 98, 99. In 92 the evening is shared and the lunch not; in 99 the treat of the next day is not shown; in 93 the master talks with him and does not eat | 75; 95 is shared |
+| V11 | Family | 96, 97, 98, 99. In 98 he only thinks of them, in 99 Misae is present through the box | 30 |
+| V11 | HNL-FP-0005, overheard talk | 97, an order at the next table; 98, a gift noticed by strangers; 91, weak, a whisper that ends the pleasure of being admired. 92 is left out: the talk concerns no meal of his | 14 |
+| V11 | Lunch of an earlier chapter recalled | 93, with a printed note to 43 and 65 (i0039) | 7 |
 
 ## Channel and update rules
 
@@ -128,10 +147,10 @@ The rows HNL-MA-001 to HNL-MA-006 are carried forward in the wording of the ledg
 
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
-| HNL-MA-001 | No pages, panels, lettering or menu text inspected | V01–V10 INSPECTED; V11–V15 NOT_INSPECTED | Actual mapped STILL_IMAGE inspection |
-| HNL-MA-002 | Episodic format, lunch premise and stated code unverified | CONFIRMED FOR V01 TO V10 as to format and premise; in ch. 54 the lunch told is not Hiroshi's. Whether the stated rules guide him is watched under HNL-C0001 and answered by the code-of-conduct study after V15 | First-volume review confirms, narrows or retires the meal, venue, principle and price/time schemas |
-| HNL-MA-003 | Image-count change at volume 07 unexplained | CLASSIFIED FOR V07 TO V10: six colour pages of a cover gallery in each, no story; larger page raster in the same proportions (HNL-SRC-04) | Classify before any volume 07 form record rests on it |
-| HNL-MA-004 | Layout, facing pages and colour of the digital edition unverified | VERIFIED FOR V01 TO V10 | Verify before any spread, page-turn or colour claim |
+| HNL-MA-001 | No pages, panels, lettering or menu text inspected | V01–V11 INSPECTED; V12–V15 NOT_INSPECTED | Actual mapped STILL_IMAGE inspection |
+| HNL-MA-002 | Episodic format, lunch premise and stated code unverified | CONFIRMED FOR V01 TO V11 as to format and premise; in ch. 54 the lunch told is not Hiroshi's. Whether the stated rules guide him is watched under HNL-C0001 and answered by the code-of-conduct study after V15 | First-volume review confirms, narrows or retires the meal, venue, principle and price/time schemas |
+| HNL-MA-003 | Image-count change at volume 07 unexplained | CLASSIFIED FOR V07 TO V11: six colour pages of a cover gallery in each, no story; larger page raster in the same proportions (HNL-SRC-04) | Classify before any volume 07 form record rests on it |
+| HNL-MA-004 | Layout, facing pages and colour of the digital edition unverified | VERIFIED FOR V01 TO V11 | Verify before any spread, page-turn or colour claim |
 | HNL-MA-005 | Real-world venues, products and dishes not verified externally | SOURCE_SCOPE_LIMIT | Page evidence only; no outside lookup, review or recommendation |
 | HNL-MA-006 | Parent work and adaptations not admitted | SOURCE_SCOPE_LIMIT | No external fact or event claim; any expansion separately governed |
 
@@ -140,7 +159,85 @@ The rows HNL-MA-001 to HNL-MA-006 are carried forward in the wording of the ledg
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | HNL-MH-023 | 2026-12-29 | Opened at the semantic checkpoint after V10 | Schemas and state in force entered from the checkpoint; no record of V11 |
+| HNL-MH-024 | 2026-12-29 | V11 entered | Nine meals, nine comparison rows, three principles, two venues, one form and nineteen lines in the continuation table, in the [V11 checkpoint](checkpoints/HNL_V11_CHECKPOINT.md) |
 
 ## Volume blocks
 
 The block of each volume, headed `## VNN records`, is inserted below when the volume is entered, in the order of the volumes and with its witness stated once.
+
+## V11 records
+
+Witness for every bare locator: HNL-JP-V11-W01. Japanese forms are EXACT_VERIFIED unless a row says otherwise; principles and assertions in English are PARAPHRASE. Venues are recorded as drawn. The arguments are in the [V11 deep reading](readings/HNL_V11_DEEP_READING.md), the dispositions in the [V11 checkpoint](checkpoints/HNL_V11_CHECKPOINT.md).
+
+### V11 meals
+
+| Meal | Chapter; images | Venue, dishes and prices as printed | Shops and dishes rejected | Eating sequence | Open after the chapter | Links; reading |
+|---|---|---|---|---|---|---|
+| HNL-M-0091 | 91; i0005–i0020 | curtain 御食事処 ("Eating house"), no name; ハムカツ定食 (ham-cutlet set), 500 yen with tax, free refills of rice | fried chicken, croquette and ginger-pork sets, all 500 yen (i0006 P1). Pork-cutlet set, today 500 instead of 700 yen, seen too late (i0020 P4) | Four cutlets: plain; with cabbage and Worcester sauce; on rice; cut up with pickle under hot tea (i0011 P6–i0018). Dishes empty (i0019 P5) | why there is only one coin | HNL-SP-0063, HNL-SP-0064; [ch. 91](readings/HNL_V11_DEEP_READING.md#ch91-第91話-ハムカツ定食の流儀-i0005i0020) |
+| HNL-M-0092 | 92; i0021–i0036 | convenience store; 和風きのこスパゲティ (Japanese-style mushroom spaghetti) in a tray, 258 yen, 278.64 with tax; フランクフルト (frankfurter), 158 yen, 170.64 with tax; eaten in the break room | the boxed kind, 426 yen, taken by a woman; fried chicken, pork-bone ramen, cutlet curry (i0023 P3–i0024 P5) | Spaghetti, mushrooms and bacon one by one, sausage plain, then ketchup and mustard on the spaghetti and chilli on the sausage (i0032 P2–i0034 P5). The end is not drawn | whether Kawaguchi hears the truth in time | HNL-K-0070, HNL-K-0071; [ch. 92](readings/HNL_V11_DEEP_READING.md#ch92-第92話-和風きのこスパゲティの流儀-i0021i0036) |
+| HNL-M-0093 | 93; i0039–i0054 | 沖縄ハイサイ食堂 ("Okinawa Haisai Eating House"), on this day with ハイサイ 沖なわ DINING on its board; タコライス (taco rice) with tortilla chips and red sauce, no price | two lunches of the new menu, 1,800 and 2,000 yen (i0040 P4–i0041 P3); Okinawa soba, sold out (i0045 P2) | Rice with meat, with vegetables and cheese, with the red sauce; the chips with sauce, then broken over the rice (i0046 P2–i0049 P2). End stated (i0050 P1) | whether he gets his soba; what the second quarrel is about | HNL-E-0112, HNL-E-0113, HNL-V-0027; [ch. 93](readings/HNL_V11_DEEP_READING.md#ch93-第93話-タコライスの流儀-i0039i0054) |
+| HNL-M-0094 | 94; i0055–i0070 | 中華料理 舐舐 (Chinese restaurant Shīshī); レバニラ炒め定食 (stir-fried liver and garlic chives set), 670 yen | none | Liver, vegetables, rice, pickle, soup (i0061 P3–i0062 P9). Plate empty (i0063 P2) | what became of Kitakaze's report | HNL-SP-0025, HNL-SP-0046; [ch. 94](readings/HNL_V11_DEEP_READING.md#ch94-第94話-レバニラ炒め定食の流儀-i0055i0070) |
+| HNL-M-0095 | 95; i0073–i0088 | monjayaki shop on もんじゃストリート ("Monja Street"), Tsukishima; 明太子もちチーズ (cod roe, rice cake and cheese), two portions in one; no price | none; seafood and cream is recommended beside it (i0076 P3) | Hiroshi grills both portions, teaches how to press and pull; stock, roe, rice cake, scorched cheese (i0078 P5–i0085 P1). The rest becomes a map and is last seen so (i0087 P4) | the site; what follows from the rebuke | HNL-E-0110, HNL-K-0073, HNL-SP-0041; [ch. 95](readings/HNL_V11_DEEP_READING.md#ch95-第95話-もんじゃ焼きの流儀-i0073i0088) |
+| HNL-M-0096 | 96; i0089–i0104 | three stalls of 全国ご当地B級グルメ・フェス ("Nationwide Local B-class Gourmet Fest"), Odaiba; 熊本ラーメン (Kumamoto ramen), いぶりがっこ (smoked pickles), 深谷ねぎのいかだ焼き (grilled leeks); no price | the stalls of places without a tie (i0090–i0091 P4) | Soup, noodles, toppings; then pickles and leeks alone, then both in the ramen as 野原家三都市ラーメン ("Nohara Family Three-City Ramen", i0096 P3–i0101 P4). Soup left at the last view | how he finds the two fathers | HNL-E-0107, HNL-E-0109; [ch. 96](readings/HNL_V11_DEEP_READING.md#ch96-第96話-熊本ラーメンの流儀-i0089i0104) |
+| HNL-M-0097 | 97; i0107–i0122 | 韓国料理 アンヨハ ジョーズ (Korean restaurant), Shin-Ōkubo; ラッポッキ (rabokki, rice cakes with ramen in hot sauce), price not shown | bibimbap, 800 yen, and sundubu, as known (i0109 P3) | Noodles, rice cake, carrot, leek, egg, fish cake, on with sweat (i0117 P2–i0120 P1). Bowl empty (i0120 P2) | whether he buys the spoon; what Haruka will think next | HNL-C0017, HNL-E-0111, HNL-K-0074; [ch. 97](readings/HNL_V11_DEEP_READING.md#ch97-第97話-ラッポッキの流儀-i0107i0122) |
+| HNL-M-0098 | 98; i0123–i0138 | bento counter in Tokyo Station; 昭和弁当 ("Shōwa bento") with a toy, price not shown; eaten on a bench in the station square | nori bento, 1,100 yen; chicken rice, steak, persimmon-leaf sushi (i0124 P2–i0125 P3) | Omelette rice, hamburger, fried prawn, spaghetti, wieners, then the toy (i0131–i0134). The end is not drawn | none of the lunch; the client's firm leaves | HNL-E-0108, HNL-SP-0065; [ch. 98](readings/HNL_V11_DEEP_READING.md#ch98-第98話-昭和弁当の流儀-i0123i0138) |
+| HNL-M-0099 | 99; i0139–i0154 | Misae's lunch in a container, rice below and dishes above; then a bowl of his own from a convenience store: 牛肉コロッケ (beef croquette), 唐揚げ棒 (fried chicken), アメリカンドッグ (corn dog), 411 yen in all | Japanese-style hamburger steak and chicken stew, 707 yen with tax (i0144 P3–i0145 P2) | First lunch: meat, rice (i0140 P3–i0141 P3). Bowl: croquette, chicken, corn dog, sauce on rice, the batter on the stick (i0149 P5–i0152 P6). Container empty (i0152 P2) | why the lunches shrink and end | HNL-K-0075, HNL-K-0076, HNL-V-0028; [ch. 99](readings/HNL_V11_DEEP_READING.md#ch99-第99話-ホットスナック丼の流儀-i0139i0154) |
+
+### V11 chapter comparison
+
+Coded by the [fields above](#record-schemas).
+
+| Meal; ch. | First cause | Shop; dish | Price and time | Aim | Company; family | People in his thoughts | What he says to another | Finish | Credit | Close |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-M-0091; 91 | OWN_STATE: one coin and the wish to eat his fill (i0005 P2–P3) | STATED_GROUND: price and free rice (i0006 P1–P2); STATED_GROUND: the look of the shop (i0006 P6) | 500 yen: LIMIT and GROUND. Time NOT_SHOWN | To eat his fill with pleasure (i0005 P3): MET (i0020 P1), MEAL. A B-grade taste (i0006 P6): MET, MEAL | Alone, opposite two strangers. ABSENT | BELIEF: the two admire him (i0019 P2), learned at once (P3–P4). DUTY: none | TOLD: no, two strangers never addressed. NORM: none | EMPTY_DRAWN, STATED (i0019 P5) | NONE | SPOILED_FOR_HIM, plain: a dearer dish for the same coin (i0020 P4–P5) |
+| HNL-M-0092; 92 | OWN_STATE: tired of light lunches (i0022 P4–P6) | CIRCUMSTANCE: haste (i0021 P2–P3); DISPLAY (i0023 P3), kept against the hearty dishes (i0024 P5) | 278.64 and 170.64 yen: NO_EFFECT on the choice, part of his satisfaction (i0034 P6). Deadline: LIMIT | A hearty meal to drive himself on (i0022 P5): MET (i0034 P6), MEAL and BUSINESS | Alone; drinks in the evening with Kawaguchi, whom he invites (i0035 P1). ABSENT | BELIEF: the pair have an affair (i0030 P3), learned at i0036 P3–P5. DUTY: none | TOLD: no, to the pair; to Kawaguchi intended (i0036 P6). NORM: none | NOT_SHOWN | NONE | SPOILED_FOR_HIM, weak: his false story spreads (i0036 P5–P6) |
+| HNL-M-0093; 93 | OWN_STATE: a wish for Okinawa soba (i0039 P2) | OTHER_PERSON: the master offers to cook (i0042 P5–P6); OTHER_PERSON: left to him (i0043 P3–P4), the soba being sold out | 1,800 and 2,000 yen: GROUND against the shop, beside its change, which is the reason that he words (i0041 P3). Price of the meal NOT_SHOWN. Late lunch: NO_EFFECT | Okinawa soba (i0039 P2): MISSED, MEAL; the substitute pleases him | Alone at the counter. ABSENT | BELIEF: the master is against the new dishes (i0052 P6), learned at once. DUTY: none | TOLD: spoken to him, not owned as a mistake (P7). NORM: none; a proposal for this shop (i0053 P6) | STATED (i0050 P1) | RECEIVED, unasked (i0050 P1) | SPOILED_FOR_HIM, weak: whether he gets the soba is open; father and son quarrel again (i0054 P5) |
+| HNL-M-0094; 94 | OWN_STATE: a shop remembered after business (i0056 P3–P4) | STATED_GROUND: remembered, near, old-fashioned (i0056 P4–P6); STATED_GROUND: the most popular dish (i0059 P1) | 670 yen: NO_EFFECT, approved later (i0063 P5). 1 p.m.: NO_EFFECT | NONE_NAMED | Alone. ABSENT | NONE | NO_CASE. NORM: none | EMPTY_DRAWN, STATED (i0063 P2) | RECEIVED, after a question and before a camera, not by the shop (i0070 P1) | SPOILED_FOR_HIM, weak: his words fail and are not broadcast (i0070 P1–P3) |
+| HNL-M-0095; 95 | OTHER: the place and what it is known for (i0074 P3–P4) | UNSTATED (i0075 P5); OTHER_PERSON: Kawaguchi, from television (i0076 P1), with a label on the menu | NOT_SHOWN | NONE_NAMED | With Kawaguchi, whom Hiroshi invites. ABSENT | BELIEF: the new words are a challenge (i0086 P6), partly wrong, NEVER_LEARNED. DUTY: none | TOLD: NO_CASE. NORM: i0082 P5, to Kawaguchi | NOT_SHOWN | He is the cook and is praised (i0083 P9); to the waitress thanks for advice (i0078 P2) | SPOILED_FOR_HIM, weak: the document of the lunch is empty (i0088 P4) |
+| HNL-M-0096; 96 | DISPLAY: the banner of the fest (i0089 P3–i0090 P2) | DISPLAY; STATED_GROUND: a tie through Misae and a bowl once not savoured (i0091 P5–i0092 P2) | NOT_SHOWN | To savour it properly (i0092 P2): MET, MEAL. To enjoy the fest to the full (i0092 P4): MET, MEAL | Alone; three stallkeepers come to his table. FAMILY, by telephone and in thought | NONE | NO_CASE. NORM: none | NOT_SHOWN; soup left at the last view | NONE after eating; the products praised beforehand (i0094 P2, P6) | SPOILED_FOR_HIM, weak: his praise of family (i0104 P5–P6) |
+| HNL-M-0097; 97 | OTHER: the quarter and its food (i0107 P2–P3) | UNSTATED; OTHER_PERSON: an order overheard at the next table (i0110 P3–i0111 P1), with novelty as his ground (i0110 P5) | Price NOT_SHOWN. Noon: NO_EFFECT | A new dish (i0109 P3): MET (i0119 P8), MEAL | Alone. FAMILY, in talk and by message | BELIEF: weak, the neighbour left some (i0120 P3), learned at once. DUTY: a report, noted before the first bite (i0116 P1–P3) | TOLD: NO_CASE, a stranger. NORM: none | EMPTY_DRAWN, STATED (i0120 P2), PRESSED by heat and spice | NONE | INTACT, doubtful: an embarrassing errand follows (i0122 P5) |
+| HNL-M-0098; 98 | OCCASION: noon in the station (i0123 P2–P3) | DISPLAY and fine weather (i0124 P2–P4); DISPLAY (i0125 P5–i0126 P5), hastened by the talk of three women (i0127) | Price NOT_SHOWN. Noon: NO_EFFECT | A station lunch under the blue sky (i0124 P3–P4): MET, MEAL | Alone. FAMILY, in thought and memory (i0131 P4, i0133 P6, i0137 P1) | NONE; a surprise about two women in costume is a question (i0135 P4–P5) | NO_CASE. NORM: none aloud | NOT_SHOWN | THOUGHT_ONLY, for the idea of the box (i0126 P5) | SPOILED_FOR_HIM, plain: the project and his resolve (i0138 P3–P6) |
+| HNL-M-0099; 99 | OTHER: a box with nothing but rice (i0143 P1–P3) | UNSTATED; STATED_GROUND: cheap, filling and tasty (i0145 P3) | 707 yen: DECLINED. 411 yen: GROUND. Time NO_EFFECT | Something with calories (i0143 P3), cheap, filling, tasty (i0145 P3): MET, MEAL | Alone at his desk; the next day he takes Kawaguchi out. FAMILY, through the box | NONE shown wrong. DUTY: none | NO_CASE; the purpose of the treat is not printed. NORM: none volunteered (i0153 P6) | EMPTY_DRAWN, STATED (i0152 P2) | THOUGHT_ONLY, to Misae (i0141 P5) | SPOILED_FOR_HIM, plain: a banana, and the end of the lunches (i0154 P4–P6) |
+
+### V11 stated principles
+
+Left to the meal rows and the reading are the conclusions from a place to its food (i0074 P4, i0107 P3), which concern one visit; the remark that the eye goes to what one has a tie with (i0091 P4), which describes and does not bind; the praise of packed lunches (i0141 P4); the need of a working man for calories (i0143 P3), said while he is already on his way; and the director's demand that a report say how food tastes (i0065 P2), which is not Hiroshi's and is met under HNL-SP-0046.
+
+| Principle | As stated; layer | Reach | Commits him to | Conduct on its own occasion | Later occasions | Stance; status | Claims |
+|---|---|---|---|---|---|---|---|
+| HNL-SP-0063 | Checking the menu thoroughly is an absolute condition of the way of lunch (i0020 P5); a box, voice unresolved | GENERAL: any lunch | reading what is on offer before he orders | none; it follows the oversight | none | SINCERE, in mock solemnity; OPEN | HNL-Q0011 |
+| HNL-SP-0064 | Even with rice and one cutlet left, to enjoy it from there on is the Nohara style (i0016 P1); thought or speech alone | GENERAL: the last part of any meal | making something of what is left | FOLLOWED (i0016 P6–i0018), by a plan older than the sentence | none in V11 | SINCERE; OPEN | HNL-C0001 |
+| HNL-SP-0065 | His generation must hold out so that the next can live without worry, and look forward, not back (i0136 P4, i0137 P1–P2); thought | GENERAL: conduct at work and before the young | acting so in his own work | FOLLOWED in the aim he gives a client (i0138 P1–P2) | none | SINCERE; OPEN | HNL-Q0004 |
+
+#### Occasions of principles in V11
+
+| Principle | Chapter and locator | What the situation asked | What he did | What the opposite would have been | Said or not |
+|---|---|---|---|---|---|
+| HNL-SP-0001 | 91, i0005 P2–i0006 P2; 93, i0040 P6–i0043 P4; 99, i0145 P1–i0147 P1 | one coin; dear dishes; a sum of 707 yen | takes the shop that the coin allows; gives the shop up, for its look as well; puts both back and pays 411 | borrowing or going without; ordering; buying | the sums are said, the rule is not; APPLIED_UNSTATED, in 93 weak |
+| HNL-SP-0001 | 92, i0022 P4–P6 | days of light lunches and a hard afternoon | wants something hearty | another light lunch | the condition is said; APPLIED_UNSTATED |
+| HNL-SP-0003 | 97, i0118 P4–i0120 P2 | a dish that makes him pant and sweat | eats it up and is proud of it | leaving some, as he supposes that his neighbour did | the result is said; APPLIED_UNSTATED |
+| HNL-SP-0022 | 93, i0040 P5–i0041 P3; 97, i0109 P3–i0110 P5 | a menu of new dishes; known dishes beside an unknown one | gives the shop up; orders the unknown one | trying one; taking bibimbap | not said in 93, CONTRADICTED; the ground is thought in 97, APPLIED_UNSTATED |
+| HNL-SP-0025 | 94, i0059 P1; 95, i0076 P3 | a dish that he takes for the most popular; a label that says so | orders it both times | another dish | in 94 the ground is thought; APPLIED_UNSTATED, in 95 weak, since Kawaguchi has chosen |
+| HNL-SP-0035 | 92, i0027 P4–i0028 | two colleagues in a quarrel | goes down a floor and heats his meal there | asking, or waiting | not said; IGNORED, weak, since the quarrel looks private |
+| HNL-SP-0041 | 92, i0022 P5; 95, i0085 P2–i0088 P3 | a deadline; a junior and a project | eats to drive himself on; draws the project on the plate | eating for pleasure only; leaving work aside | the purpose is said in 92; APPLIED_UNSTATED, in 95 in vain |
+| HNL-SP-0046 | 94, i0066–i0068, i0070 P1 | an announcer without words; a microphone before his own mouth | writes down texture, sauce and rice for her; says that it was delicious and had a nice taste | leaving her alone; his own exact words | not said; APPLIED_UNSTATED for her, CONTRADICTED by his own answer |
+| HNL-SP-0056 | 95, i0082 P5–i0083 P3 | a junior who scoops where he would press | corrects him | letting him scoop | not said; CONTRADICTED, weak: a technique, and Kawaguchi enjoys it |
+| HNL-SP-0060 | 91, i0016–i0017; 99, i0148–i0149 P2 | a last cutlet; fried food in paper | makes a new dish of it; slices and arranges, 「ちょっとひと手間かけたから」 ("as I took a little extra trouble") | eating it as it is | not said in 91, weak; RESTATED in 99, in the word of 67, without reference to it |
+| HNL-SP-0061 | 92, i0036 P6 | a false story told the evening before | runs to correct it at once | waiting | not said; APPLIED_UNSTATED, weak: whether he comes in time is not shown |
+
+HNL-SP-0062 has no occasion that can be judged in 98: whether he had asked about the client beforehand is not said, and the withdrawal was decided a week earlier.
+
+### V11 page and sequence form
+
+| Form | Images | Literal description and feature | Proposed effect; label and confidence | Rival account | Related IDs; reading |
+|---|---|---|---|---|---|
+| HNL-F-0040 | 91: i0008 P2, i0020 P4. 98: i0126 P1, i0127 P3. 93, narrower: i0051 P5, i0053 P3 | What a later page will turn on is drawn beforehand in the same picture as Hiroshi and passes without remark: a sheet beside his face, a label on the box in his hands, a listener behind the door. OBSERVATION HIGH | The attentive reader is ahead of him, and what he could have noticed is kept apart from what he could not. INFERENCE MODERATE | ordinary set-up and pay-off, which any joke with a delayed point needs; it does not explain why the sheet is legible only in part | HNL-F-0038, HNL-M-0091, HNL-M-0098; [section 13](readings/HNL_V11_DEEP_READING.md#13-shown-before-he-notices) |
+
+HNL-F-0036, a last page that repeats an earlier picture in changed company, is not met; in 99 the box returns in the same view with other contents (i0142, i0143 P2, i0154 P4), which is near and not the form. HNL-F-0037, the served dish over about half a page without an eater, is kept in all nine chapters (i0010 P1, i0031 P4, i0044 P2, i0060 P4, i0077 P2, i0096 P1, i0117 P1, i0130 P1, i0140 P1). HNL-F-0038, a panel without people that hides a listener, is not met: in 93 the reader has seen the son at the door before the empty room is shown (i0051 P5, i0053 P2). HNL-F-0039, different events drawn alike, recurs in 92 (lightning behind his shock at the quarrel and at his own mistake, i0027 P6, i0036 P5), 93 (the opening door, i0041 P4, i0053 P3) and 97 (the same ground behind Haruka's alarm and his at the plate, i0111 P4, i0113 P1).
+
+### V11 venues
+
+| Venue | Name as shown | Type as page-presented | Reference status | Location markers | Recurrence | Meals |
+|---|---|---|---|---|---|---|
+| HNL-V-0027 | 沖縄ハイサイ食堂 ("Okinawa Haisai Eating House"); in the first part of ch. 93 ハイサイ 沖なわ DINING | Okinawan eating house kept by Yoshio, with his father, once the owner of HNL-V-0025, in the kitchen | PAGE_NAMED (V08 i0022 P2; i0040 P2, i0054 P5) | none recorded | 65, 93 twice; HNL-Q0016 | HNL-M-0065, HNL-M-0093 |
+| HNL-V-0028 | コンビニエンス・ストア ("Convenience Store"), a sign without a company's name | convenience store near the office, with self-service snacks and a self-checkout | PAGE_DEPICTED_MARK (i0023 P1, i0144 P1) | within a short walk of Futaba Trading (i0026 P5–i0027 P1, i0147 P2–P3) | 92 and 99, the same front; he has bought at the case before (i0146 P1). One drawing HIGH, one shop MODERATE | HNL-M-0092, HNL-M-0099 |
