@@ -1390,7 +1390,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 
 - Entity ID: `to-be-hero-x:zhang-lan`
 - Entity aliases:
-  - ジャン・ラン (ja, TRANSLITERATION) — Contextual Japanese witness, NM-059.
+  - チャン・ラン (ja, TRANSLITERATION) — Japanese site card and E15 captions per crosswalk NM-059 (2026-12-29), which retires the earlier transcription ジャン・ラン.
   - 张兰 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-059.
   - Zhāng Lán (zh-latn, TRANSLITERATION) — NM-059.
 
@@ -1405,6 +1405,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `zhang-lan-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+  - `zhang-lan-e15-and-study`: ANIME EPISODE: Her marriage, request and departure as shown in E15, mostly through Wang Yi's account, with study 11's retrospective reading of her position after Season 1.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
+  - [`tbhx-e15-av-g8` — E15 audiovisual review G8: her conditional proposal, the request for a nod and her departure](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md#g8--a-smaller-request)
+  - [`tbhx-e15-reading-zhang-lan` — E15 deep reading section 7: the change she states, the request for speech or a nod, and her leaving](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E15_DEEP_READING.md#7-zhang-lan-silence-works-until-it-has-to-carry-disagreement)
   - [`tbhx-recon-ledger-p23` — Character reconstruction evidence ledger, P23 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p23-zhang-lan)
   - [`tbhx-spec20-p23` — 20 behaviour, personality and speech modelling reference, profile P23](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p23-zhang-lan)
+  - [`tbhx-study11-zhang-lan` — Study 11 section 10: a compatible relationship whose terms change](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md#10-zhang-lan-real-compatibility-that-becomes-insufficient)
+  - [`tbhx-study11-zhang-lan-after` — Study 11 section 36: her own decision and life are not a reward for his improvement](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md#36-zhang-lan-remains-a-subject-not-a-reward-for-improvement)
