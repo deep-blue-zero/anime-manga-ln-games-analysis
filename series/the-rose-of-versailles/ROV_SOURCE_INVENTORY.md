@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ROV-G1
-version: "1.9"
+version: "1.10"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "Japanese volumes 01-09 bound; volumes 01-06 admitted and inspected in full"
+source_boundary: "Japanese volumes 01-09 bound; volumes 01-07 admitted and inspected in full"
 canonical_home: series/the-rose-of-versailles/ROV_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -46,7 +46,7 @@ The image counts suggest fixed-layout comic volumes, but page completeness, appa
 | ROV-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | BOUND | ADMITTED / FULL |
 | ROV-JP-V05-W01 | Main | V05 | Japanese collected-volume EPUB | BOUND | ADMITTED / FULL |
 | ROV-JP-V06-W01 | Main | V06 | Japanese collected-volume EPUB | BOUND | ADMITTED / FULL |
-| ROV-JP-V07-W01 | Main | V07 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V07-W01 | Main | V07 | Japanese collected-volume EPUB | BOUND | ADMITTED / FULL |
 | ROV-JP-V08-W01 | Main | V08 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
 | ROV-JP-V09-W01 | Main | V09 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
 
@@ -66,14 +66,14 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
-| ROV-SRC-01 | Nine packages bound; volumes 01–06 read in full, volumes 07–09 unread | No narrative or completeness claim beyond the accepted volumes |
-| ROV-SRC-02 | Binding and image order done for all nine; volumes 01–06 print no chapter division; later volumes pending | Bind each alias, actual spine order and chapter crosswalk |
+| ROV-SRC-01 | Nine packages bound; volumes 01–07 read in full, volumes 08–09 unread | No narrative or completeness claim beyond the accepted volumes |
+| ROV-SRC-02 | Binding and image order done for all nine; volumes 01–07 print no chapter division; later volumes pending | Bind each alias, actual spine order and chapter crosswalk |
 | ROV-SRC-03 | Two packaging groups (V01, V02, V09 against V03–V08) by title form, byte size and page size; compared at file level before V03 (`ROV-ED-03`) and on the pages of V03 after its entering freeze (`ROV-ED-04`); V09 pending | Before V03 and V09 are admitted, compare container, page size, colophon and resolution across the groups. After that volume's entering freeze, check the volume break, apparatus, overlap and gaps on its own pages. Record a discontinuity as a witness finding, not a narrative one |
-| ROV-SRC-04 | The publisher lists the main work as nine volumes and the side stories apart (`ROV-ED-02`); no side story stands in volumes 01–06; relation to print editions and any side story inside volumes 07–09 unverified | Record the supplied edition's relation to print editions and classify any side story or later episode chapter only from inspected apparatus or a separately admitted bibliographic source |
-| ROV-SRC-05 | Volumes 01–06 confirm the court setting, people the pages name from history, narration captions and an assigned gender role; narration names the French Revolution ahead of its time (V02/i0059, V03/i0167, V06/i0146), and no revolution is shown | First-volume architecture review confirmed, revised or limited the position, presentation, chronology, historical-narration, account and action homes on 2026-12-28 |
-| ROV-SRC-06 | What ばら names is open after volume 06 (ROV-Q-0001) | Establish its referent, if any, from inspected pages; never from the adaptations or outside association |
-| ROV-SRC-07 | Apparatus of volumes 01–06 classified in the volume maps; later volumes pending. Volume 06's smaller image count was examined on 2026-12-29: no sign of a missing page on its pages, and no gap in the stored scan numbers from the end of volume 05 to its last story page; the break to volume 07 is tested in volume 07, and completeness is not claimed | Separate covers, colour inserts, tables of contents, maps, genealogies, character introductions, author's notes, afterwords, publisher material and previews, with spoiler horizons |
-| ROV-SRC-08 | Volumes 01–06: right to left, facing pages as declared; colour in V01 on i0001–i0004 and i0195 only, in V02 on i0001–i0005 and i0192 only, in V03 on i0001–i0003 only, in V04 on i0001–i0004 only, in V05 on i0001 and i0003 only, in V06 on i0001 only; later volumes pending | Verify layout, facing pages and colour before any spread, page-turn or colour claim |
+| ROV-SRC-04 | The publisher lists the main work as nine volumes and the side stories apart (`ROV-ED-02`); no side story stands in volumes 01–07; relation to print editions and any side story inside volumes 08–09 unverified | Record the supplied edition's relation to print editions and classify any side story or later episode chapter only from inspected apparatus or a separately admitted bibliographic source |
+| ROV-SRC-05 | Volumes 01–07 confirm the court setting, people the pages name from history, narration captions and an assigned gender role; narration names the French Revolution ahead of its time (V02/i0059, V03/i0167, V06/i0146). To V07/i0190 the narration calls no event of the story a revolution; volume 07 shows deputies, soldiers and a crowd who refuse the King's orders or demand a release (V07/i0119, i0121–i0125, i0188–i0190) | First-volume architecture review confirmed, revised or limited the position, presentation, chronology, historical-narration, account and action homes on 2026-12-28 |
+| ROV-SRC-06 | What ばら names is open after volume 07 (ROV-Q-0001) | Establish its referent, if any, from inspected pages; never from the adaptations or outside association |
+| ROV-SRC-07 | Apparatus of volumes 01–07 classified in the volume maps; later volumes pending. Volume 06's smaller image count was examined on 2026-12-29: no sign of a missing page on its pages or at the break to volume 07, and no gap in the stored scan numbers up to its last story page; completeness is not claimed | Separate covers, colour inserts, tables of contents, maps, genealogies, character introductions, author's notes, afterwords, publisher material and previews, with spoiler horizons |
+| ROV-SRC-08 | Volumes 01–07: right to left, facing pages as declared; colour in V01 on i0001–i0004 and i0195 only, in V02 on i0001–i0005 and i0192 only, in V03 on i0001–i0003 only, in V04 on i0001–i0004 only, in V05 on i0001 and i0003 only, in V06 on i0001 only, in V07 on i0001–i0002 only; later volumes pending | Verify layout, facing pages and colour before any spread, page-turn or colour claim |
 | ROV-SRC-09 | Anime, films, stage, translations, serialization, other editions, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
 | ROV-SRC-10 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |
 | ROV-SRC-11 | 710×1024 group adequate for dialogue, captions and ruby, with some small sound lettering uncertain; the 1065×1536 group has half as many pixels again in each direction and its colophons are legible; its story lettering is confirmed on the first pages of volume 03, after the freeze | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and katakana inspection for each packaging group |
@@ -95,7 +95,7 @@ Each alias is bound in the private evidence plane to one immutable package diges
 | ROV-JP-V04-W01 | 199 | 1065×1536 | ADMITTED 2026-12-28 | Every image, i0001–i0199 |
 | ROV-JP-V05-W01 | 205 | 1065×1536 | ADMITTED 2026-12-29 | Every image, i0001–i0205 |
 | ROV-JP-V06-W01 | 165 | 1065×1536 | ADMITTED 2026-12-29 | Every image, i0001–i0165 |
-| ROV-JP-V07-W01 | 193 | 1065×1536 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V07-W01 | 193 | 1065×1536 | ADMITTED 2026-12-29 | Every image, i0001–i0193 |
 | ROV-JP-V08-W01 | 199 | 1065×1536 | NOT_ADMITTED | Colophon only |
 | ROV-JP-V09-W01 | 210 | 710×1024 | NOT_ADMITTED | Colophon only |
 
@@ -191,6 +191,19 @@ The story does not run straight on from V04/i0195: V05/i0004 opens after an unst
 
 The story does not run straight on from V05/i0201: V06/i0002 opens on a new subject, without overlap. Even images are right-hand pages (HIGH), because one drawing runs across the fold from i0022 to i0023. The volume has 165 images against 194 to 211 in volumes 01–05. No sign of a missing page was found on its pages, and the scan numbers stored in the image files run on without a gap from V05/i0201 (117) and V06/i0002 (118) to V06/i0162 (278). Volume 07 begins a new count, so that volume 06 may end where an older book ended (INFERENCE from file names, MODERATE). This shows no gap; it does not show that the edition is complete. The [transaction record](checkpoints/ROV_V06_TRANSACTION.md#length-of-the-volume) has the evidence. The break to volume 07 is tested on that volume's own pages.
 
+## Volume map: V07
+
+| Images | Class | Content and horizon |
+|---|---|---|
+| i0001 | COVER | Colour |
+| i0002 | CHARACTER_INTRODUCTIONS | Colour; opened by the principal after the last story page |
+| i0003–i0190 | Main story | 188 page images. No contents list, chapter number, chapter title or instalment title page is printed; two page numbers are legible, 70 at i0068 and 109 at i0107. The volume opens among shouting men at a place that is neither named nor drawn |
+| i0191 | PREVIEW | Volume 08; excluded from volume 07 claims, content held in the volume 08 entering freeze |
+| i0192 | BACKLIST | A list of titles with sales copy |
+| i0193 | COLOPHON | As in `ROV-ED-01` |
+
+The story does not run straight on from V06/i0162: V07/i0003 opens at another place, without overlap, and no sign of a missing page was found. Even images are right-hand pages (HIGH), because the printed 70 stands in the lower right corner of i0068. The stored scan numbers begin a new count, 005 at i0003, and run to 192 at i0190; the six story images without a number fill exactly the free places. This is evidence of the files, not of print, and does not show that the edition is complete. The [transaction record](checkpoints/ROV_V07_TRANSACTION.md) has the details. The break to volume 08 is tested on that volume's own pages.
+
 ## Update and history
 
 Required witness fields: alias, lane, unit, language/edition/publisher, packaging group, immutable private binding, integrity/transport, ordered image map with chapter labels, layout/colour verification, apparatus classification, side-story or episode classification, authorization and actual inspection. Progress LISTED → IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE requires separate evidence and authorization. PENDING/BLOCKED records the exact unresolved cause.
@@ -209,5 +222,6 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | ROV-SRC-E08 | 2026-12-28 | V04 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V04_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V04_TRANSACTION.md) |
 | ROV-SRC-E09 | 2026-12-29 | V05 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V05_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V05_TRANSACTION.md) |
 | ROV-SRC-E10 | 2026-12-29 | V06 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V06_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V06_TRANSACTION.md) |
+| ROV-SRC-E11 | 2026-12-29 | V07 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V07_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V07_TRANSACTION.md) |
 
 Private receipts hold the digests, access paths and full image maps.

@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ROV-G1
-version: "1.11"
+version: "1.12"
 status: canonical
 authority_scope: "Single one-lane manga route and state of the authorized V01-V09 run"
-source_boundary: "Japanese volumes 01-09 bound; volumes 01-06 accepted; nothing later admitted"
+source_boundary: "Japanese volumes 01-09 bound; volumes 01-07 accepted; nothing later admitted"
 canonical_home: series/the-rose-of-versailles/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -27,26 +27,26 @@ project_initialization:
     - ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER.md
     - ROV_CLAIM_REVISION_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V07
+  next_permitted_operation: V08
 sequential_execution:
   run_id: ROV-RUN-20261228-V01-V09
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V09
-  committed_high_water_mark: V06
-  next_candidate_operation: V07
+  committed_high_water_mark: V07
+  next_candidate_operation: V08
   confirmation_between_units: false
   run_state: active
 ---
 
 # The Rose of Versailles — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `ROV-RUN-20261228-V01-V09` is active in `continuous_sequential` mode from V01 to V09, with no confirmation between ordinary units. The table of accepted volumes below shows what is closed. The [semantic checkpoint after volume 03](checkpoints/ROV_V03_SEMANTIC_CHECKPOINT.md) is held. The [semantic checkpoint after volume 06](checkpoints/ROV_V06_SEMANTIC_CHECKPOINT.md) is held too. Unit V07 comes next, and its entering freeze is committed before its story pages are opened. The [first-volume architecture review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) accepted the architecture with repairs, which are made. The [run authorization](ROV_SOURCE_INVENTORY.md#run-authorization) records the owner's scope.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `ROV-RUN-20261228-V01-V09` is active in `continuous_sequential` mode from V01 to V09, with no confirmation between ordinary units. The table of accepted volumes below shows what is closed. The [semantic checkpoint after volume 03](checkpoints/ROV_V03_SEMANTIC_CHECKPOINT.md) is held. The [semantic checkpoint after volume 06](checkpoints/ROV_V06_SEMANTIC_CHECKPOINT.md) is held too. Unit V08 comes next, and its entering freeze is committed before its story pages are opened. The [first-volume architecture review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) accepted the architecture with repairs, which are made. The [run authorization](ROV_SOURCE_INVENTORY.md#run-authorization) records the owner's scope.
 
 Canonical root `series/the-rose-of-versailles/`; identity The Rose of Versailles / ベルサイユのばら, creator metadata 池田理代子, publisher metadata フェアベル, import medium `manga`. One source lane exists. ROV-G1 began as an INITIAL foundation and is EVOLVING since the semantic checkpoint after volume 03. An [independent foundation review](audits/ROV_FOUNDATION_REVIEW_20261228.md) accepted it with repairs before the lock opened. Canonical metadata is not owner approval or literary analysis.
 
-Nine Japanese EPUBs (volumes 01–09) are bound to immutable packages. Volumes 01–06 are admitted and inspected in full; volumes 07–09 are not admitted. They fall into two packaging groups (volumes 01, 02 and 09 against 03–08) by embedded-title form and byte size, but their colophons number them as one publisher edition (`ROV-ED-01`). Continuity across the volume breaks is checked on the pages after each volume's entering freeze. The accepted volumes tell a story set at the French royal court from 1770 to the end of 1788, with Vienna, Paris and Arras, dated by a historical narrator. Volume 01 is concerned with how people are given or gain a position, Oscar's assigned role as a soldier among them; volume 02 with who answers for harm; volume 03 with people who try to step out from behind name and rank while others use the names; volume 04 with what it takes for people to take in what they are told; volume 05 with what people at last say to the person concerned, and what they keep back; volume 06 with who settles what another person's life is to be. None prints a chapter division. The narration names the French Revolution in advance (V02/i0059, V03/i0167, V06/i0146), and a student as a later revolutionary (V04/i0057); no revolution has been shown. What ばら names is an open question. Any side stories inside the volumes still to be read are unverified. Volume 06 holds fewer images than the others; its pages and the stored scan numbers show no gap up to its last story page, and the reason is not proved. Apparatus classification follows each volume's entering freeze. Nine supplied volumes are not by themselves a claim that the work is complete.
+Nine Japanese EPUBs (volumes 01–09) are bound to immutable packages. Volumes 01–07 are admitted and inspected in full; volumes 08–09 are not admitted. They fall into two packaging groups (volumes 01, 02 and 09 against 03–08) by embedded-title form and byte size, but their colophons number them as one publisher edition (`ROV-ED-01`). Continuity across the volume breaks is checked on the pages after each volume's entering freeze. The accepted volumes tell a story set at the French royal court from 1770 to the summer of 1789, with Vienna, Paris and Arras, dated by a historical narrator. Volume 01 is concerned with how people are given or gain a position, Oscar's assigned role as a soldier among them; volume 02 with who answers for harm; volume 03 with people who try to step out from behind name and rank while others use the names; volume 04 with what it takes for people to take in what they are told; volume 05 with what people at last say to the person concerned, and what they keep back; volume 06 with who settles what another person's life is to be; volume 07 with whom an office, an order or an army is there for. None prints a chapter division. The narration names the French Revolution in advance (V02/i0059, V03/i0167, V06/i0146), and a student as a later revolutionary (V04/i0057, V07/i0185). To V07/i0190 it calls no event of the story a revolution; volume 07 shows deputies who stay against the King's order, soldiers who refuse to use force on them, and a crowd that demands the release of prisoners. What ばら names is an open question. Any side stories inside the volumes still to be read are unverified. Volume 06 holds fewer images than the others; its pages and the stored scan numbers show no gap up to its last story page, and the reason is not proved. Apparatus classification follows each volume's entering freeze. Nine supplied volumes are not by themselves a claim that the work is complete.
 
 | Home | Responsibility |
 |---|---|
@@ -69,6 +69,7 @@ Nine Japanese EPUBs (volumes 01–09) are bound to immutable packages. Volumes 0
 | V04 | [Deep reading](readings/ROV_V04_DEEP_READING.md) | [ROV-TX-0004](checkpoints/ROV_V04_TRANSACTION.md) | Accepted with repairs, 2026-12-28 |
 | V05 | [Deep reading](readings/ROV_V05_DEEP_READING.md) | [ROV-TX-0005](checkpoints/ROV_V05_TRANSACTION.md) | Accepted with repairs, 2026-12-29 |
 | V06 | [Deep reading](readings/ROV_V06_DEEP_READING.md) | [ROV-TX-0006](checkpoints/ROV_V06_TRANSACTION.md) | Accepted with repairs, 2026-12-29 |
+| V07 | [Deep reading](readings/ROV_V07_DEEP_READING.md) | [ROV-TX-0007](checkpoints/ROV_V07_TRANSACTION.md) | Accepted with repairs, 2026-12-29 |
 
 Real history, institutions, places, events and people named on the page are page evidence of what the work depicts. They are never checked or corrected against the historical record inside the analysis, and historical accuracy is out of scope. A real person is analyzed only as the work's portrayal. General historical knowledge is labelled OUTSIDE_CONTEXT and may frame a question only. The method takes no side on the monarchy, the aristocracy, the revolution, any real person's moral standing or the work's politics and reception; it records how the work frames them, by which channel, with rival readings. Gender role and presentation are described in the pages' own terms, without imposed identity categories.
 
