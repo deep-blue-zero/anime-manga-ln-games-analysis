@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Group, Relationship and Routine Ledger"
 artifact_id: GMR_GROUP_LEDGER
 artifact_type: group_relationship_routine_ledger
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 06 (GMR-JP-V01..V06 / GMR-TX-0001..0006) and GMR_CP01; next operation GMR_CP02; no audio witness supplied"
+authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 06 (GMR-JP-V01..V06 / GMR-TX-0001..0006) and longitudinal checkpoints GMR_CP01 and GMR_CP02; next operation V07; no audio witness supplied"
 source_boundary: "Japanese collected manga V01–V06 admitted and closed (GMR-WV-0001..0006; 1,228/1,228 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03–V06 0 preview pages); V07–V12 unadmitted; no audio witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-29
@@ -466,9 +466,9 @@ Every ID binds strictly one-to-one to a single directed edge (matching [GMR_JP_V
 
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01`–`V06` closed)** | `96` active distinct 1-to-1 subjects (`98` allocated IDs `0001`–`0016`, `0026`–`0038`, `0040`–`0108` minus `2` merged aliases `0034`→`0026` & `0048`→`0006`; `0017`–`0025` & `0039` reserved unassigned; in-place V06 resolutions on `0014`/`0035`/`0040`/`0052`/`0053`/`0064`/`0077`/`0079`/`0081`), `GMR-G-0001`–`0028`, and `188` recorded 1-to-1 directed-tie IDs (`186` active distinct edges after V04 `0075`–`0076` supersede V03 `0063`–`0064`; `0065`–`0070`, `0101`–`0103`, `0138`–`0145`, `0184`–`0188` `POST_FREEZE_BONUS`) closed at `GMR-TX-0001`–`0006`; next: `GMR_CP02` (`V01`–`V06`) |
-| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01`–`V06` closed)** | `GMR-O-0001`–`0044` and `GMR-K-0001`–`0070` established through V06; longitudinal audit due now at `GMR_CP02` (`V01`–`V06`) |
-| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01`–`V06` closed)** | `GMR-CG-0001`–`0049` recorded with rivals and zero imagined performance; continues through `GMR_CP02` and `V07`–`V12` |
+| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01`–`V06` & `GMR_CP02` closed)** | `96` active distinct 1-to-1 subjects (`98` allocated IDs `0001`–`0016`, `0026`–`0038`, `0040`–`0108` minus `2` merged aliases `0034`→`0026` & `0048`→`0006`; `0017`–`0025` & `0039` reserved unassigned; in-place V05/V06 resolutions reconciled at `GMR_CP02`), `GMR-G-0001`–`0028`, and `188` recorded 1-to-1 directed-tie IDs (`186` active distinct edges after V04 `0075`–`0076` supersede V03 `0063`–`0064`; `0065`–`0070`, `0101`–`0103`, `0138`–`0145`, `0184`–`0188` `POST_FREEZE_BONUS`) closed at `GMR-TX-0001`–`0006`; next: `V07` |
+| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01`–`V06` & `GMR_CP02` closed)** | `GMR-O-0001`–`0044` and `GMR-K-0001`–`0070` audited and reconciled at `GMR_CP02` (`V01`–`V06`); next longitudinal audit at `GMR_CP03` (`V09`) |
+| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01`–`V06` & `GMR_CP02` closed)** | `GMR-CG-0001`–`0049` audited at `GMR_CP02` with rivals and zero imagined performance; continues through `V07`–`V12` |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -481,3 +481,4 @@ Every ID binds strictly one-to-one to a single directed edge (matching [GMR_JP_V
 | GMR-GH-007 | 2026-12-29 | Atomic V04 closeout (`GMR-TX-0004`) | Merged `0048`→`0006` (Kakki) & `0034`→`0026` (Mizuo), resolved `0015`→`真島るり`, upgraded `0027`→`巽 玲羽`; added `18` 1-to-1 subjects `GMR-S-0049`–`0066` (`GMR-DEP-0005` bound `0061`–`0062`), `GMR-G-0015`–`0019`, `33` 1-to-1 directed ties `GMR-REL-0071`–`0103` (`0075`–`0076` absorbing V03 `0063`–`0064`; `0101`–`0103` `POST_FREEZE_BONUS`), `GMR-K-0029`–`0041`, `GMR-O-0019`–`0024`, `GMR-CG-0021`–`0029`; `0` Vol. 5 preview exclusions |
 | GMR-GH-008 | 2026-12-29 | Atomic V05 closeout (`GMR-TX-0005`) | Resolved `0043`→`坂口夏帆` (`さかぐち かほ`), `0058`→`亀屋数志`, `0059`→`亀屋算`, `0064`→Takami's older brother (`兄ちゃん` (“big bro”), styling caveat `GMR-SD-0018`); added `16` 1-to-1 subjects `GMR-S-0067`–`0082` (explicit `PARATEXT_ROSTER` `i0092` provenance on `0068`–`0074`), `GMR-G-0020`–`0024`, `42` 1-to-1 directed ties `GMR-REL-0104`–`0145` (`0138`–`0145` `POST_FREEZE_BONUS`), `GMR-K-0042`–`0053`, `GMR-O-0025`–`0030`, `GMR-CG-0030`–`0037`; `0` Vol. 6 preview exclusions |
 | GMR-GH-009 | 2026-12-29 | Atomic V06 closeout (`GMR-TX-0006`) | Resolved/updated in place `0014` (`丸太周平` vs. `丸太修平` `GMR-SD-0019`), `0035`→`小殿旺四郎` (`こどの おうしろう`), `0040` (onstage `フライデーナイツ` Ba `2x` `i0182`), `0052` (`八車` `やぐるま`), `0053`→`古旗柚葉` (`POST_FREEZE_BONUS` #2), `0064` (`GMR-SD-0023`), `0077`/`0079`, `0081`→`草村繭` (`くさむら まゆ`, `i0177` P4); added `26` 1-to-1 subjects `GMR-S-0083`–`0108` (`0102`–`0108` `POST_FREEZE_BONUS`), `GMR-G-0025`–`0028`, `43` 1-to-1 directed ties `GMR-REL-0146`–`0188` (`0184`–`0188` `POST_FREEZE_BONUS`), `GMR-K-0054`–`0070`, `GMR-O-0031`–`0044`, `GMR-CG-0038`–`0049`; `0` Vol. 7 preview exclusions; next `GMR_CP02` |
+| GMR-GH-010 | 2026-12-29 | Longitudinal checkpoint `GMR_CP02` (`V01`–`V06`) cast, group, tie, chronology & anti-compression audit | Audited `96` active distinct 1-to-1 subjects (`98` allocated minus `2` merges `0034`→`0026` & `0048`→`0006`; `0017`–`0025` & `0039` reserved), `GMR-G-0001`–`0028`, `188` directed-tie IDs (`186` active distinct edges), `GMR-K-0001`–`0070`, `GMR-O-0001`–`0044`, and `GMR-CG-0001`–`0049`; synchronized `GMR-R-0054` Item B printed-ruby graduations (`牧田宗平` `0050`, `坂口夏帆` `0043`); authorized next `V07` |

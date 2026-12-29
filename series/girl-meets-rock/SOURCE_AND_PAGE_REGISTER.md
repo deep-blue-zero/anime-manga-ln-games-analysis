@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Source and Page Register"
 artifact_id: GMR_SOURCE_REGISTER
 artifact_type: source_page_register
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Byte-verified Japanese manga V01–V12 witness inventory with V01–V06 admitted and canonically closed (1,228/1,228 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03–V06 0 preview pages) and GMR_CP01 closed; GMR_CP02 due next before V07; V07–V12 verified and authorized pending sequential admission; permanent absent-audio boundary"
+authority_scope: "Byte-verified Japanese manga V01–V12 witness inventory with V01–V06 admitted and canonically closed (1,228/1,228 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03–V06 0 preview pages) and longitudinal checkpoints GMR_CP01 and GMR_CP02 closed; next operation V07; V07–V12 verified and authorized pending sequential admission; permanent absent-audio boundary"
 source_boundary: "Japanese collected manga V01–V06 admitted and closed (GMR-WV-0001..0006; 483,285,235 B; 1,228/1,228 admitted occurrences inspected across 1,232 spine occurrences; V01 i0206–i0207 & V02 i0198–i0199 sealed previews excluded; V03–V06 0 preview pages); V07–V12 byte-verified and authorized unadmitted; no audio or audiovisual witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-29
@@ -137,3 +137,4 @@ One integrator updates from custodian evidence. Append versions, retain earlier 
 | GMR-SH-007 | 2026-12-29 | Atomic closeout of `GMR-JP-V04` / `GMR-WV-0004` (`GMR-TX-0004`) | `205/205` admitted occurrences inspected (`200` `REVIEWED_MATERIAL`, `5` `NO_MATERIAL_ADDITION` [`i0046`, `i0110`, `i0130`, `i0192`, `i0202`], `0` `EXCLUDED` preview/ad pages; `34` printed folios `offset = 0`; `2` continuous cross-gutter narrative spreads, `1` paratextual spread, `2` standalone splashes, `4` gradient gutters, `5` stratified wordless pages; `GMR-COMP-0061`–`0089`; `GMR-CH-0034`–`0039`; `GMR-SD-0011`–`0014`; `GMR-RD-0014`–`0018`); `V04` `ACCEPTED_AT_BOUNDARY`; next `V05` |
 | GMR-SH-008 | 2026-12-29 | Atomic closeout of `GMR-JP-V05` / `GMR-WV-0005` (`GMR-TX-0005`) | `205/205` admitted occurrences inspected (`202` `REVIEWED_MATERIAL`, `3` `NO_MATERIAL_ADDITION` [`i0028`, `i0114`, `i0202`], `0` `EXCLUDED` preview/ad pages; `17` printed folios `offset = 0`; `0` narrative cross-gutter spreads, `1` paratextual spread, `3` standalone splashes, `71` solid black-gutter pages, `6` vertical gradient gutters, `8` stratified wordless pages; `GMR-COMP-0090`–`0117`; `GMR-CH-0040`–`0050`; `GMR-SD-0015`–`0018`; `GMR-RD-0019`–`0026`); `V05` `ACCEPTED_AT_BOUNDARY`; next `V06` |
 | GMR-SH-009 | 2026-12-29 | Atomic closeout of `GMR-JP-V06` / `GMR-WV-0006` (`GMR-TX-0006`) | `207/207` admitted occurrences inspected (`203` `REVIEWED_MATERIAL`, `4` `NO_MATERIAL_ADDITION` [`i0007`, `i0188`, `i0199`, `i0204`], `0` `EXCLUDED` preview/ad pages; `34` visible printed folios at uniform `offset = -2`; `0` narrative cross-gutter spreads, `1` paratextual spread, `5` narrative standalone splashes, `6` solid black-gutter pages, `6` vertical gradient gutters, `5` stratified dialogue-free pages; `GMR-COMP-0118`–`0146`; `GMR-CH-0051`–`0061`; `GMR-SD-0019`–`0023` + `0016` update; `GMR-RD-0027`–`0034`); `V06` `ACCEPTED_AT_BOUNDARY`; next `GMR_CP02` (`V01`–`V06`) |
+| GMR-SH-010 | 2026-12-29 | Longitudinal checkpoint `GMR_CP02` (`V01`–`V06`) denominator, pagination & bibliographic reconciliation (`GMR-R-0054` Item C) | Reconciled `1,232` spine occurrences (`1,228/1,228` admitted [`1,204` `REVIEWED_MATERIAL`, `24` `NO_MATERIAL_ADDITION`], `4` `EXCLUDED` previews), `483,285,235` B (`47.27%`), `298` visible printed folios (`264` at `offset = 0`, `34` in `V06` at uniform `offset = -2` clarified jointly via print foliation starting `i0003 = 1` plus spacer `i0007`), `GMR-COMP-0001`–`0146`, and `V01 i0199` P1 `「カラオケ♪カンカン♪」` (“Karaoke♪ Kan-Kan♪”) cross-link onto `GMR-SD-0015` (zero page-state alteration); authorized next `V07` |

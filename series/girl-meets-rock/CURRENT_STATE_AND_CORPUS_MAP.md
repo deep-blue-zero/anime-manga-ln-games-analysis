@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Current State and Corpus Map"
 artifact_id: GMR_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.9"
+version: "2.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Accepted INITIAL foundation (G0/G1 passed), byte-verified V01–V12 inventory, and active continuous_sequential run GMR-RUN-20261226-V01-V12 through closed V06 (GMR-TX-0006) and longitudinal checkpoint GMR_CP01 (GMR-CP-01); next operation GMR_CP02"
+authority_scope: "Accepted INITIAL foundation (G0/G1 passed), byte-verified V01–V12 inventory, and active continuous_sequential run GMR-RUN-20261226-V01-V12 through closed V06 (GMR-TX-0006) and longitudinal checkpoints GMR_CP01 (GMR-CP-01) and GMR_CP02 (GMR-CP-02); next operation V07"
 source_boundary: "Japanese collected manga V01–V06 admitted and closed (GMR-WV-0001..0006; 1,228/1,228 admitted occurrences inspected across 1,232 spine occurrences; V01 i0206–i0207 & V02 i0198–i0199 sealed previews excluded; V03–V06 0 preview pages); V07–V12 byte-verified and authorized unadmitted; no audio or audiovisual witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-29
@@ -29,7 +29,7 @@ project_initialization:
     - EVIDENCE_CLAIM_AND_REVISION_LEDGER.md
     - CHECKPOINT_AND_RECONSTRUCTION_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: GMR_CP02
+  next_permitted_operation: V07
 sequential_execution:
   run_id: GMR-RUN-20261226-V01-V12
   mode: continuous_sequential
@@ -37,7 +37,7 @@ sequential_execution:
   authorized_start: V01
   terminal_boundary: V12
   committed_high_water_mark: V06
-  next_candidate_operation: GMR_CP02
+  next_candidate_operation: V07
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -47,7 +47,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 **Girl meets Rock! / ふつうの軽音部**, also known by the evidence-library aliases **Futsuu no Keionbu / Futsu no Keionbu** (with `Futsu no Keionbu` verified directly on the V01 cover and spine), has the canonical root `series/girl-meets-rock/`. Verified publisher credits on `GMR-WV-0001` (`i0001`, `i0211`, `i0212`) and OPF metadata (`OPS/standard.opf`) establish **原作 クワハリ** (`Kuwahali`, original story) and **漫画 出内テツオ** (`Tetsuo Ideuchi`, OPF `file-as` `イデウチテツオ`, manga/art), publisher **集英社** (`JUMP COMICS+` / `JC DIGITAL`).
 
-This is the single current authority route. The INITIAL foundation passed independent G0 review (`GMR-GR-0001`, with targeted live-governance riders v1.3) and G1 witness, `STILL_IMAGE` capability, and run-authorization verification (`GMR-GR-0002`). **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run **`GMR-RUN-20261226-V01-V12`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V12`, `confirmation_between_units: false`, `run_state: active`) has accepted high-water mark **`V06`** (`6/12` volumes closed: `V01` Ch. 1–12 + Extra [`GMR-TX-0001`], `V02` Ch. 13–21 + Extra [`GMR-TX-0002`], `V03` Ch. 22–30 + Extra [`GMR-TX-0003`], longitudinal checkpoint `GMR_CP01` [`GMR-CP-01`, `V01`–`V03`], `V04` Ch. 31–39 + segregated Bonus/4-koma/Extras [`GMR-TX-0004`], `V05` Ch. 40–48 + segregated Profile/Roster/Q&A/Bonus/4-koma/Extras [`GMR-TX-0005`], and `V06` Ch. 49–57 + segregated Q&A #8–#12/2 Bonus Chapters/1st Character Popularity Poll/Digital Extras [`GMR-TX-0006`, `207/207` admitted occurrences inspected, `0` preview/ad exclusions, `34/34` visible printed folios at `offset = -2`]). The next permitted operation is scheduled longitudinal checkpoint **`GMR_CP02`** (`V01`–`V06`) strictly prior to admitting `V07`. Planned full longitudinal reconciliation checkpoints run at most every 3 accepted volumes—**`V03` (`GMR_CP01`, closed)**, **`V06` (`GMR_CP02`, due now)**, **`V09` (`GMR_CP03`)**, and **`V12` (`GMR_CP04`)**—shortened immediately for material group/state, formal, attribution, or claim revisions. No future-volume admission beyond `V12`, and no separate monograph, continuous synthesis, capability-grade, or PACTRIH run is authorized here.
+This is the single current authority route. The INITIAL foundation passed independent G0 review (`GMR-GR-0001`, with targeted live-governance riders v1.3) and G1 witness, `STILL_IMAGE` capability, and run-authorization verification (`GMR-GR-0002`). **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run **`GMR-RUN-20261226-V01-V12`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V12`, `confirmation_between_units: false`, `run_state: active`) has accepted high-water mark **`V06`** (`6/12` volumes closed: `V01`–`V03` reconciled through `GMR_CP01` [`GMR-CP-01`], `V04`–`V06` [`GMR-TX-0004`–`0006`], and full half-series longitudinal checkpoint **`GMR_CP02`** [`GMR-CP-02`, `V01`–`V06`, `1,228/1,228` admitted occurrences inspected, `298` printed folios (`264` at `offset = 0`, `34` in `V06` at `offset = -2`), `21` directly re-inspected primary pages, erratum `GMR-R-0054`]). The next permitted operation is **`V07`** (`GMR-JP-V07` / `GMR-WV-0007`). Planned full longitudinal reconciliation checkpoints run at most every 3 accepted volumes—**`V03` (`GMR_CP01`, closed)**, **`V06` (`GMR_CP02`, closed)**, **`V09` (`GMR_CP03`, next scheduled)**, and **`V12` (`GMR_CP04` + Synthesis-Stage Handoff `GMR-HO-0001`)**—shortened immediately for material group/state, formal, attribution, or claim revisions. No future-volume admission beyond `V12`, and no separate monograph, continuous synthesis, capability-grade, or PACTRIH run is authorized here.
 
 ## Evidence actually available
 
@@ -80,6 +80,7 @@ Read the [method](GMR_ANALYTICAL_METHOD.md) and [architecture](GMR_SYNTHESIS_ARC
 | `V04` | `GMR-WV-0004` | Ch. 31–39 (`「ヨンスが帰ってくる」` (“Yonsu Returns”) – `「レイハ荒ぶる」` (“Reiha Runs Wild”)) + segregated post-freeze Bonus `4巻おまけ漫画「文化祭を楽しむ」` (“Vol. 4 Bonus Manga: ‘Enjoying the Cultural Festival’”), Jump+ 4-koma `内田 桃の文化祭①` (“Momo Uchida's Cultural Festival 1”), Q&A #1–#4 & digital extras `i0203`–`i0205` (`205/205` admitted occurrences inspected across `205` spine occ.; `34` printed folios `offset = 0`; `2` continuous cross-gutter narrative spreads, `1` paratextual spread, `2` standalone splashes, `4` vertical gradient gutters, `5` stratified wordless pages) | [V04 deep reading](readings/GMR_JP_V04_READING.md) | `GMR-TX-0004` (`13/13` Critical Review fixes adopted at `205/205` coverage; next: `V05`, `GMR_CP02 <= V06`) | None (`0` Vol. 5 preview/ad occurrences) |
 | `V05` | `GMR-WV-0005` | Ch. 40–48 (`「片鱗を示す」` (“Showing a Glimpse”) – `「問いを抱える」` (“Carrying a Question”)) + segregated inter-chapter profile/roster/Q&A #5–#7, post-freeze Bonus `5巻おまけ漫画「後輩と接する」` (“Vol. 5 Bonus Manga: ‘Interacting with Juniors’”), Jump+ 4-koma `内田 桃の文化祭②` (“Momo Uchida's Cultural Festival ②”), & digital extras `i0203`–`i0205` (`205/205` admitted occurrences inspected across `205` spine occ.; `17` printed folios `offset = 0`; `0` narrative cross-gutter spreads, `1` paratextual spread, `3` standalone splashes, `6` vertical gradient gutters, `8` stratified wordless pages) | [V05 deep reading](readings/GMR_JP_V05_READING.md) | `GMR-TX-0005` (`8/8` Critical Review fixes adopted at `205/205` coverage; next: `V06`, `GMR_CP02` at `V06`) | None (`0` Vol. 6 preview/ad occurrences) |
 | `V06` | `GMR-WV-0006` | Ch. 49–57 (`「自分のことを知る」` (“Knowing Oneself”) – `「ハロウィンライブが始まる」` (“The Halloween Live Begins”)) + segregated inter-chapter Q&A #8–#12, post-freeze Bonus #1 `6巻おまけ漫画「女子にモテる」` (“Vol. 6 Bonus Manga: ‘Being Popular with Girls’”), Bonus #2 `番外編「賭けを楽しむ」` (“Extra Chapter: ‘Enjoying a Bet’”), 1st Character Popularity Poll `i0200`–`i0201`, & digital extras `i0205`–`i0207` (`207/207` admitted occurrences inspected across `207` spine occ.; `34` printed folios at uniform `offset = -2`; `0` narrative cross-gutter spreads, `1` paratextual spread, `5` narrative standalone splashes, `6` solid black-gutter pages, `6` vertical gradient gutters, `5` stratified dialogue-free pages) | [V06 deep reading](readings/GMR_JP_V06_READING.md) | `GMR-TX-0006` (`9/9` Critical Review fixes adopted at `207/207` coverage; next: `GMR_CP02` [`V01`–`V06`]) | None (`0` Vol. 7 preview/ad occurrences) |
+| `GMR_CP02` | `GMR-WV-0001`–`0006` | Full 6-volume half-series longitudinal reconciliation across `V01`–`V06` (`1,228/1,228` admitted occ. across `1,232` spine occ., `298` visible printed folios [`264` at `offset = 0`, `34` in `V06` at `offset = -2`], `21` direct `STILL_IMAGE` diagnostic re-inspections across `V01`–`V06`, `GMR-RG-0001`–`0011`, `GMR-MC-0001`–`0006`, `GMR-DEP-0001`–`0007`, attributable erratum `GMR-R-0054`, `G3`/`G4`/`G5` `IN_PROGRESS`, `G10 = NOT_ASSESSED`) | [Checkpoint 02 (V01–V06)](checkpoints/GMR_CP02.md) | `GMR-CP-02` (closed; authorizes `V07`, next checkpoint `GMR_CP03 <= V09`) | `4` cumulative sealed previews (`V01 i0206`–`i0207`, `V02 i0198`–`i0199`; `0` in `V03`–`V06`) |
 
 The [standing source-reading configuration](GMR_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at every authorized unit. The `GMR-TX` transaction retains the contribution evidence and its disposition.
 

@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Depicted Music and Page Form Register"
 artifact_id: GMR_FORM_REGISTER
 artifact_type: depicted_music_page_form_register
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative depicted-music, page-form, expressive-economy, and Japanese graphic-voice records through closed Volume 06 (GMR-JP-V01..V06 / GMR-TX-0001..0006) and GMR_CP01; next operation GMR_CP02; permanent absent-audio boundary enforced"
+authority_scope: "Cumulative depicted-music, page-form, expressive-economy, and Japanese graphic-voice records through closed Volume 06 (GMR-JP-V01..V06 / GMR-TX-0001..0006) and longitudinal checkpoints GMR_CP01 and GMR_CP02; next operation V07; permanent absent-audio boundary enforced"
 source_boundary: "Japanese collected manga V01–V06 admitted and closed (GMR-WV-0001..0006; 1,228/1,228 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03–V06 0 preview pages); V07–V12 unadmitted; no audio or audiovisual witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-29
@@ -234,8 +234,8 @@ Every row binds strictly one-to-one; passages without an external listening audi
 
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
-| GMR-FA-001 | No pages/lettering/depicted instruments inspected | **IN_PROGRESS (`V01`–`V06` closed)** | `GMR-DA`/`L`/`PA`/`AR`/`V`/`J` populated 1-to-1 for `V01`–`V06` (`GMR-TX-0001`–`0006`); next: `GMR_CP02` (`V01`–`V06`) |
-| GMR-FA-002 | No on-page song/reference or audience argument established | **IN_PROGRESS (`V01`–`V06` closed)** | `68` V01–V06 musical environments & `GMR-RD-0001`–`0034` bounded; longitudinal audit due now at `GMR_CP02` (`V01`–`V06`) |
+| GMR-FA-001 | No pages/lettering/depicted instruments inspected | **IN_PROGRESS (`V01`–`V06` & `GMR_CP02` closed)** | `GMR-DA`/`L`/`PA`/`AR`/`V`/`J` populated 1-to-1 and reconciled at `GMR_CP02` for `V01`–`V06` (`GMR-TX-0001`–`0006`); next: `V07` |
+| GMR-FA-002 | No on-page song/reference or audience argument established | **IN_PROGRESS (`V01`–`V06` & `GMR_CP02` closed)** | `68` V01–V06 musical environments & `GMR-RD-0001`–`0034` audited at `GMR_CP02` (`0` audio violations); next longitudinal audit at `GMR_CP03` (`V09`) |
 | GMR-FA-003 | Audio/AV not supplied | **SOURCE_SCOPE_LIMIT** | Permanently enforced in V01–V06; zero heard-performance claims |
 
 | History ID | Date | Operation | Result |
@@ -248,3 +248,4 @@ Every row binds strictly one-to-one; passages without an external listening audi
 | GMR-FH-006 | 2026-12-29 | Atomic V04 closeout (`GMR-TX-0004`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0027`–`0034`, `GMR-AR-0019`–`0025` (with Passage ID map), `GMR-V-0017`–`0021` (`2` continuous cross-gutter narrative spreads, `1` paratextual spread, `2` standalone splashes, `4` vertical gradient gutters, `5` stratified wordless pages, selective `i0135` blanking), re-tested `GMR-V-0006` (`GMR-R-0024`: fever-vs.-romance confound + 2 baseline testimonies), `GMR-J-0016`–`0021`, `GMR-RD-0014`–`0018`; zero audio inference |
 | GMR-FH-007 | 2026-12-29 | Atomic V05 closeout (`GMR-TX-0005`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0035`–`0046` (synchronizing `i0024` P1 `「リーッ…」` (“Ri—… [cut-off chorus onset]”) & `i0053` P4 `「カラオケ♪カンカン♪」` (“Karaoke♪ Kan-Kan♪”)), `GMR-AR-0026`–`0036` (with Passage ID map), `GMR-V-0022`–`0026` (`0` narrative cross-gutter spreads, `1` paratextual spread, `3` standalone splashes, `71` solid black-gutter pages, `6` vertical gradient gutters, `8` stratified wordless pages, `14`-panel silent run, white-gutter `i0193` P2–P3), re-tested `GMR-V-0006` (`GMR-R-0036`: 4-character mask deception + 3 opacity testimonies + Noro reversal), `GMR-J-0022`–`0027`, `GMR-RD-0019`–`0026`; zero audio inference |
 | GMR-FH-008 | 2026-12-29 | Atomic V06 closeout (`GMR-TX-0006`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0047`–`0068`, `GMR-AR-0037`–`0049` (with 22-row Passage ID map), `GMR-V-0027`–`0031` (`0` narrative spreads, `1` paratextual spread, `5` standalone narrative splashes incl. rival split-color triptych & solid-black `i0177`, `6` solid black-gutter pages, `6` vertical gradient gutters [`4/4` gradient exits], `4`-page white-gutter flashback `i0184`–`i0187`, `5` dialogue-free pages, `4` exact `2x` clocks, `34/34` folios `offset = -2`), re-tested `GMR-V-0006` (`GMR-R-0046`: 5 V06 falsifier classes), `GMR-J-0028`–`0032` (corrected `i0025`/`i0016` Kansai→Standard introspection split), `GMR-RD-0027`–`0034`; zero audio inference; next `GMR_CP02` |
+| GMR-FH-009 | 2026-12-29 | Longitudinal checkpoint `GMR_CP02` (`V01`–`V06`) absent-audio, visual-form & Japanese graphic-voice audit | Verified `0` `GMR-SG-003` audio violations across all `68` environments (`GMR-DA`/`L`/`PA`-`0001`–`0068`), `49` `GMR-AR`, `61` `GMR-CH`, and `34` `GMR-RD`; reconciled `GMR-V-0001`–`0031`, `GMR-V-0006` six-volume verdict (`15` opacity testimonies + fever confound), `GMR-J-0001`–`0032`, and `V01 i0199` P1 `「カラオケ♪カンカン♪」` (“Karaoke♪ Kan-Kan♪”) cross-link onto `GMR-SD-0015` (`GMR-R-0054` Item C); authorized next `V07` |
