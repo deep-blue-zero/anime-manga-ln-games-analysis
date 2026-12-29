@@ -2,14 +2,14 @@
 title: "Chainsaw Man — State, Knowledge and Relationship Ledger"
 artifact_id: CM_STATE_LEDGER
 artifact_type: state_knowledge_relationship_ledger
-version: "2.31"
+version: "2.32"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V23 (CM-TX-0023; CM_CP01–CM_CP15 reconciled; next permitted operation CM_CP16)"
-source_boundary: "Japanese main manga V01–V23 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V23 / CM-WV-0023); CM_CP01–CM_CP15 closed; next permitted operation CM_CP16; V24 unadmitted"
+authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V23 (CM-TX-0023; CM_CP01–CM_CP16 reconciled; next permitted operation V24)"
+source_boundary: "Japanese main manga V01–V23 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V23 / CM-WV-0023); CM_CP01–CM_CP16 closed; next permitted operation V24; V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-29
 ---
@@ -43,9 +43,9 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 
 | Administrative gap | Current state | Required evidence |
 |---|---|---|
-| CM-SA-001 No identities/events/ties admitted | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`257` subjects `CM-S-0001`–`0257`; **`890` active directed ledger rows in `445` reciprocal row pairs** [not a count of individually evidenced directions or distinct dyads; `26` returning pairs + `CM-REL-0831`–`0892`, `15` `V23` placeholders `0836, 0837, 0846, 0848, 0850, 0852, 0862, 0866, 0868, 0871, 0874, 0884, 0886, 0888, 0891`; `0671` upgraded; `0253`/`0254` retracted]) | `CM_CP16`, `V24` |
-| CM-SA-002 Time/knowledge/state continuity unknown | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`336` knowledge `CM-K-0001`–`0336`, `296` active causal `CM-A-0001`–`0297` [`0103` retracted]; Death consumed/erased `i0137`–`i0139`, Yoshida `PRESUMED_DECEASED` `i0056`–`i0058`, Barem swallowed `i0062`–`i0064`, Fumiko STD `SELF_REPORT` `i0031`, `CM-D-0053` closed, `CM-D-0090` corroborated, RPS `CM-D-0050` block & `デンジーマン` (“Denjiman”) `i0180`–`i0184`; `0/177` scars; `V12/i0031` `1/4,052`) | `CM_CP16`, `V24` |
-| CM-SA-003 Ordinary/relationship/opportunity coverage unknown | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`223` ordinary `CM-O-0001`–`0223` [`0` bonus; Part 2 `公(こう)安(あん)` (“Public Safety”) `34/2,121` explicit / `41/2,121` (`42/2,121` w/ `V19/i0101`) incl. div.; years `1/4,052`; Reze `0/2,182` pure story live post-`V11/i0127` P1], `226` institutional `CM-I-0001`–`0226`) | `CM_CP16`, `V24` |
+| CM-SA-001 No identities/events/ties admitted | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`257` subjects `CM-S-0001`–`0257`; **`890` active directed ledger rows in `445` reciprocal row pairs** [not a count of individually evidenced directions or distinct dyads; `26` returning pairs + `CM-REL-0831`–`0892`, `15` `V23` placeholders `0836, 0837, 0846, 0848, 0850, 0852, 0862, 0866, 0868, 0871, 0874, 0884, 0886, 0888, 0891`; `0671` upgraded; `0253`/`0254` retracted]) | Reconciled `CM_CP16`; advance `V24` |
+| CM-SA-002 Time/knowledge/state continuity unknown | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`336` knowledge `CM-K-0001`–`0336`, `296` active causal `CM-A-0001`–`0297` [`0103` retracted]; Death consumed/erased `i0137`–`i0139`, Yoshida `PRESUMED_DECEASED` `i0056`–`i0058`, Barem swallowed `i0062`–`i0064`, Fumiko STD `SELF_REPORT` `i0031`, `CM-D-0053` closed, `CM-D-0090` corroborated, RPS `CM-D-0050` block & `デンジーマン` (“Denjiman”) `i0180`–`i0184`; `0/177` scars; `V12/i0031` `1/4,052`) | Reconciled `CM_CP16`; advance `V24` |
+| CM-SA-003 Ordinary/relationship/opportunity coverage unknown | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`223` ordinary `CM-O-0001`–`0223` [`0` bonus; Part 2 `公(こう)安(あん)` (“Public Safety”) `34/2,121` explicit / `41/2,121` (`42/2,121` w/ `V19/i0101`) incl. div.; years `1/4,052`; Reze `0/2,182` pure story live post-`V11/i0127` P1], `226` institutional `CM-I-0001`–`0226`) | Reconciled `CM_CP16`; advance `V24` |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -92,6 +92,7 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 | CM-ST-H039 | 2026-12-27 | Integrated `CM-JP-V22` (`CM-WV-0022`, Ch. 199–210; [V22 reading](readings/CM_JP_V22_READING.md)) under `CM-TX-0022` (`CLEARED_AFTER_REMEDIATION`, `F01`–`F08`) | Preserved `CM-S-0001`–`0240` & `CM-REL-0001`–`0786`; updated returning states (`0150` `42/179` → `104/1,944` Part 2 embodied, `0181` physical debut `12/179`, `0233` `CONFIRMED DECEASED`); added `CM-S-0241`–`0245` (`0243` `MORTALLY_IMPALED / DEATH_UNCONFIRMED_ON_PANEL`), `CM-K-0311`–`0320`, `CM-A-0276`–`0283`, `15` returning dyads + `CM-REL-0787`–`0826` (`8` placeholders `0806, 0808, 0809, 0811, 0813, 0816, 0822, 0826` → `824` active directed ledger rows in `412` reciprocal row pairs [not a count of individually evidenced directions or distinct dyads]), `CM-O-0206`–`0213`, & `CM-I-0204`–`0213` |
 | CM-ST-H040 | 2026-12-29 | Applied `CM_CP15` (`V22` / `V01`–`V22`; [CM_CP15.md](checkpoints/CM_CP15.md); `0` new `CM-S` IDs) | Fixed stale YAML `source_boundary`; qualified live `V22` nuclear cells (`CM-SA-002`, `CM-K-0318`, `CM-A-0282`, `CM-I-0210`, `0211`) to `930940904` `INFERENCE` + `V18/i0076` weakened-summon rival; backfilled `CM-REL-0827`–`0830` (`0136↔0241`, `0150↔0242` [`0830` placeholder]) + returning `0126↔0022` (`15→16`) → `828` active directed ledger rows in `414` reciprocal row pairs (not a count of individually evidenced directions or distinct dyads; `9` placeholders; `V23` starts `CM-REL-0831`); clarified Reze `0/2,005` spine convention (`CM-O-0213`); `V01`–`V21` untouched |
 | CM-ST-H041 | 2026-12-29 | Appended `CM-JP-V23` (`CM-TX-0023`; [CM_JP_V23_READING.md](readings/CM_JP_V23_READING.md)) | Added `CM-S-0246`–`0257`, `CM-K-0321`–`0336`, `CM-A-0284`–`0297` (`296` active), `26` returning `CM-REL` pairs (upgrading `0671`) + `CM-REL-0831`–`0892` (`890` active directed ledger rows in `445` reciprocal row pairs [not a count of individually evidenced directions or distinct dyads]; `15` placeholders), `CM-O-0214`–`0223`, `CM-I-0214`–`0226`; `V01`–`V22` byte-identical |
+| CM-ST-H042 | 2026-12-29 | Applied `CM_CP16` (`V23` / `V01`–`V23`; [CM_CP16.md](checkpoints/CM_CP16.md); `0` new `CM-S`/`CM-REL` IDs) | Verified `257` subjects (`0001`–`0257`), `336` knowledge (`0001`–`0336`), `296` active causal (`0001`–`0297`), `890` active directed ledger rows in `445` reciprocal row pairs (`0` backfills needed; `V24` starts `CM-S-0258`, `CM-REL-0893`), `223` ordinary (`0` bonus; Part 2 `公(こう)安(あん)` (“Public Safety”) `34/2,121` explicit; Reze `0/2,182`), & `226` institutional via `161` `STILL_IMAGE` checks (`0` failed); `V01`–`V23` bodies byte-identical; cleared `V24` |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Accumulated State Records
 
