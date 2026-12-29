@@ -4,7 +4,7 @@ The binding forms of these controls are `tools/validate_repository.py` and `../r
 
 ## Ownership and automation
 
-`deep-blue-zero` is the sole upstream writer; see `PUBLICATION_AND_CONTRIBUTION_POLICY.md` for upstream authority, provider controls and the three approved workflows. Agents act through owner identities, merge only through the gate in `NIGHTLY_ANALYTICAL_INTEGRATION.md`, and leave guardrail paths to the owner.
+`deep-blue-zero` is the sole upstream writer; see `PUBLICATION_AND_CONTRIBUTION_POLICY.md` for upstream authority, provider controls and the approved workflows. Agents act through owner identities, merge only through the gate in `NIGHTLY_ANALYTICAL_INTEGRATION.md`, and leave guardrail paths to the owner.
 
 ## What every audit checks
 
