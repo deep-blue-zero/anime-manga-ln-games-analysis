@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Yanagisako Aomi through V07"
 artifact_id: ITEM_YANAGISAKO_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN V01 through V07 only. See ITEM_SOURC
 basis_commit: "68d57894b5e927343a6d857333d4106c53174cd4"
 canonical_home: series/a-certain-dark-side-item/characters/ITEM_YANAGISAKO_MONOGRAPH.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -56,9 +56,9 @@ One might suppose the duty to punish would stop with the killer. The files linke
 
 Fox’s promise to give someone their due has a bitter answer in Aomi’s 「報われない」 (going unrewarded). The reader can put the two together. Aomi has no such privilege. 「でもだからこそ」 (but precisely for that reason) is emphatic. Precisely because the unit is concealed the four appear on paper as model officers. Their excellence comes back under emphasis among the fragments in Aomi’s mind. A friend is dead. Students doing what seems to be her own job are falling too. Even without a crisis of faith, there would be good reason to be afraid (V03/08.17–20, V03/09.6–22).
 
-The price of knowing so little emerges in the light of a second sort of return. Fox insists that anyone present and in a position to choose should have acted in time. She says the four would have staked their lives and their justice to repay anyone who did. A difficult gift to earn. According to the file Sarusa was dead by the time ITEM and Sadistic Dolls arrived. Their failure to save her counts as involvement. Fox’s words return to the page as the light fades from Mugino’s palm. The decision to spare the four is hers. The recollection probably is too. The sentence gives no name, and Mugino seemed to be unconscious when Fox spoke. Even how much she heard is in doubt. The questions which follow give some weight to the hand of her teammate 絹旗最愛 (きぬはたさいあい, Kinuhata Saiai) on Mugino’s wrist and to the memory of Shiratori, the class representative now gone (V03/06.1273–1289, V03/08.592–606, V03/08.683–699, V03/08.732–736, V03/08.789–802, V03/12.127–130).
+The price of knowing so little emerges in the light of a second sort of return. Fox tells ITEM that if they were there and could choose, they should have acted in time at any cost. The subject is unstated. The reproach could apply to anyone in that position. Had ITEM saved Sarusa, to whom would Fox have owed a debt? 「あなた達に」 (to you, plural). She means the people she is trying to kill. She speaks of staking 「この命と正義」 (this life and justice) on repaying them. Her 「私達」 (we) can take in the whole squad. How many lives Fox has in mind is harder to say. A difficult gift to earn. According to the file Sarusa was dead by the time ITEM and Sadistic Dolls arrived. Their failure to save her counts as involvement. Fox’s words return to the page as the light fades from Mugino’s palm. The decision to spare the four is hers. The recollection probably is too. The sentence gives no name, and Mugino seemed to be unconscious when Fox spoke. Even how much she heard is in doubt. The questions which follow give some weight to the hand of her teammate 絹旗最愛 (きぬはたさいあい, Kinuhata Saiai) on Mugino’s wrist and to the memory of Shiratori, the class representative now gone (V03/06.1273–1289, V03/08.592–606, V03/08.683–699, V03/08.732–736, V03/08.789–802, V03/12.127–130).
 
-No one dies in the warehouse where the two teams fight. Nothing shows that Aomi learns of either the offer or the reprieve. What reaches her of that encounter is quite enough to stop her answering the emergency in the old way (V03/08.600–606, V03/08.793–802, V03/09.6–22, V03/12.42).
+No one dies in the warehouse where the two teams fight. Nothing shows that Aomi learns what Fox would have done or that Mugino spared the four. What reaches her of that encounter is quite enough to stop her answering the emergency in the old way (V03/08.600–606, V03/08.793–802, V03/09.6–22, V03/12.42).
 
 Aomi addresses Mii by name. What follows is personal, 「私はもう無理だわ」 (I just can’t any more), then 「この仕事手を引く」 (I’m pulling out of this work). The prefix has gone. Even the particle one might expect after *work* drops away. The same scene that gave her a quiet interruption gives her the last word. She asks no one to follow her. Whether she means the immediate assignment or Judgment altogether, what Mii says in reply and whether any resignation takes effect remain open. The shock and the challenge to the value of the job give the broader reading real force (V03/09.11–24).
 
@@ -67,6 +67,18 @@ There is solid reason to expect initiative of Aomi in ordinary service and some 
 See also the [V03 reading](../readings/ITEM_V03.md), [the difficulty with hearing Fox](../ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot), [study of assignments](../synthesis/ITEM_TASKING.md) and [return to Aomi’s case](../ITEM_MISSION_AND_PAGE_LEDGER.md#q07a--three-earlier-deferrals).
 
 ## Evidence and review
+
+**2026-12-29 · 1.1.** Fox states a duty and addresses a particular enemy at V03/08.600–603. Her words return in recollection at V03/08.794–797. The [earlier account](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/df0475ba364eb3feae99e3b3e78569eaf8170cd2/series/a-certain-dark-side-item/characters/ITEM_YANAGISAKO_MONOGRAPH.md#getting-ones-due) extended the debt to anyone who might have saved Sarusa. Keep the narrower address to ITEM and the uncertainty over the number of lives at stake. Nothing in the reported alert tells Aomi what Fox would have done (V03/09.6–24). See [the further examination](../ITEM_MISSION_AND_PAGE_LEDGER.md#whom-fox-would-repay).
+
+**Another reader at the station · 2026-12-29.** A fresh reader saw only the first revision, without the review, and answered all nine questions. For the eighth, Erina relayed a frightened pupil’s report of a possible shooting just after the bang. Mii was in earshot. The reader could give Mii a task with some confidence. A request that Erina establish what the pupil actually saw was the reader’s own suggestion. Even a promise to check immediately would give the pupil little assurance about anyone coming to help (V03/04.222–234). The invention adds no incident to Aomi’s record. The reader kept her ignorance of the officers’ orders distinct from her doubts about her work (V03/06.1205–1222, V03/09.6–24).
+
+**Source check.** Retain the second reading with [two qualifications](../ITEM_MISSION_AND_PAGE_LEDGER.md#another-call-to-mii). The test concerns Aomi’s own experience. It leaves open whether the reader could recover the precise terms of Fox’s debt.
+
+**A report for Mii · 2026-12-29.** The last change makes the subject of the reproach a question of interpretation and removes a suggestion of an offer still open. A third reader answered the nine questions with only this portrait, excluding its review. In the new problem Erina takes a rumor to Aomi in private just as the summons reaches her, before Aomi answers. Erina wonders whether to tell Mii as fact that one of the four officers promised to thank those who tried to help. What could Aomi tell Erina or do? The reader understood that Fox would have repaid ITEM had they saved Sarusa. Nothing in Erina’s report would enable Aomi to confirm or deny the rumor. Asking Erina to check would be possible. Even the station incident gives little reason to count on it under the pressure of the summons (V03/04.222–234, V03/06.1281–1285, V03/08.600–606, V03/09.6–24).
+
+**Source check.** Read the [answer about the rumor](../ITEM_MISSION_AND_PAGE_LEDGER.md#what-erina-could-pass-on) as a limit on what Aomi could confirm. The suggestion of a check is the reader’s. Retain the overstatement in answer six with this correction. The reader thought skill in assigning checks probable. A likely instruction to Mii with no reported answer gives little evidence of skill. Read “leadership” below as going first (V03/04.219–234, V03/09.14). Neither this invention nor the earlier one at the station establishes a decision in the novel.
+
+The checks below record the first reading. “Quiet” has stronger support for the interruption and the question about work than for the last words to Mii (V03/09.11–24).
 
 **Standalone · 2026-12-28 · V07.** Pass. The strongest inference about leadership survives the loss of every unassigned remark at the station. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
