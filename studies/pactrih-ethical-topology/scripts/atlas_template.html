@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PACTRIH Interactive Ethical Atlas v4</title>
+<title>PACTRIH Interactive Ethical Atlas v5</title>
 <style>
 :root {
   --bg:#f7f7f8; --panel:#ffffff; --text:#171717; --muted:#6b7280; --border:#d6d8dc;
@@ -27,22 +27,25 @@ h1 { margin:0 0 4px; font-size:24px; font-weight:650; }
 .metric .value { font-size:21px; font-weight:650; margin-top:2px; }
 .card { padding:14px; }
 .controls { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
-.controls2 { display:grid; grid-template-columns:minmax(220px,1fr) minmax(180px,.45fr) auto; gap:12px; align-items:end; margin-top:12px; }
+.controls2 { display:grid; grid-template-columns:minmax(200px,1fr) minmax(200px,1fr) auto; gap:12px; align-items:end; margin-bottom:12px; }
 label { display:block; font-size:12px; color:var(--muted); }
 select,input,button {
   width:100%; border:1px solid var(--border); background:var(--panel); color:var(--text);
   border-radius:10px; padding:9px 10px; font:inherit;
 }
 button { cursor:pointer; width:auto; }
-.buttonrow { display:flex; gap:8px; }
-.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.buttonrow { display:flex; flex-wrap:wrap; gap:8px; }
+.groups { margin-bottom:12px; }
+.groups button[aria-pressed="true"] { border-color:var(--accent); background:color-mix(in srgb,var(--accent) 14%,var(--panel)); }
+.chips { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:12px; font-size:12px; color:var(--muted); }
+.chips:empty { display:none; }
 .chip { padding:6px 9px; font-size:12px; }
 .layout { display:grid; grid-template-columns:minmax(0,2.2fr) minmax(280px,.8fr); gap:14px; margin-top:14px; }
 .lower { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(280px,1fr); gap:14px; margin-top:14px; }
 .plotbox { position:relative; }
 svg { width:100%; height:auto; display:block; }
 .tooltip {
-  position:absolute; display:none; pointer-events:none; max-width:330px; padding:9px 10px;
+  position:absolute; display:none; pointer-events:none; max-width:min(330px,100%); padding:9px 10px;
   border:1px solid var(--border); background:var(--panel); border-radius:10px; font-size:12px;
   box-shadow:0 4px 16px rgba(0,0,0,.12); z-index:5;
 }
@@ -52,39 +55,62 @@ svg { width:100%; height:auto; display:block; }
 .score span { display:block; font-size:11px; color:var(--muted); }
 .neighbor { width:100%; text-align:left; margin-top:6px; }
 .legend { font-size:12px; color:var(--muted); margin-top:7px; }
+.swatch { display:inline-block; margin-right:12px; white-space:nowrap; }
+.swatch i { display:inline-block; width:10px; height:10px; margin-right:4px; border-radius:3px; }
 .key { display:grid; grid-template-columns:26px 1fr; gap:8px 10px; font-size:13px; }
 .callout { margin-top:12px; padding:10px; border-left:3px solid var(--accent); background:color-mix(in srgb,var(--accent) 8%,var(--panel)); border-radius:8px; font-size:12px; }
 .gridline { stroke:var(--border); stroke-width:1; opacity:.75; }
 .midline { stroke:var(--accent); stroke-width:1.5; opacity:.8; }
 .axis { fill:var(--muted); font-size:12px; }
-.plabel { fill:var(--text); font-size:10px; paint-order:stroke; stroke:var(--panel); stroke-width:3px; stroke-linejoin:round; }
+.plabel { fill:var(--text); pointer-events:none; paint-order:stroke; stroke:var(--panel); stroke-width:3px; stroke-linejoin:round; }
 .quad { fill:var(--muted); opacity:.48; font-size:14px; font-weight:600; }
 .radar-title { font-size:12px; fill:var(--text); }
 .section-title { font-size:15px; font-weight:650; margin:0 0 8px; }
 @media (max-width:900px) {
   .metrics { grid-template-columns:repeat(2,1fr); }
-  .controls { grid-template-columns:repeat(2,1fr); }
-  .controls2,.layout,.lower { grid-template-columns:1fr; }
+  .controls { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .controls2,.layout,.lower { grid-template-columns:minmax(0,1fr); }
 }
 @media (max-width:520px) {
   main { padding:10px; }
-  .metrics,.controls { grid-template-columns:1fr; }
+  .axis { font-size:15px; }
+  .quad { font-size:12px; }
+  .controls { grid-template-columns:minmax(0,1fr); }
 }
 </style>
 </head>
 <body>
 <main>
-  <h1>PACTRIH Interactive Ethical Atlas v4</h1>
-  <div class="sub">@@COUNT@@-entry ethics matrix · fictional characters/entities, factions, and historical agents · interactive 2D ethics map, PCA view, Ward clusters, selection radar, and seven-dimensional nearest neighbors.</div>
+  <h1>PACTRIH Interactive Ethical Atlas v5</h1>
+  <div class="sub">@@COUNT@@ provisional ethical profiles of historical figures, factions and fictional characters. The map opens with the historical figures as reference points. Add a series or a character to compare them.</div>
 
   <div class="metrics">
-    <div class="metric"><div class="label">Dataset</div><div class="value" id="mCount">@@COUNT@@</div></div>
-    <div class="metric"><div class="label">Selected</div><div class="value" id="mSelected">0 / 4</div></div>
+    <div class="metric"><div class="label">On the map</div><div class="value" id="mCount">0 / @@COUNT@@</div></div>
+    <div class="metric"><div class="label">Comparing</div><div class="value" id="mSelected">0 / 4</div></div>
     <div class="metric"><div class="label">Projection</div><div class="value" id="mProjection">Ethics map</div></div>
     <div class="metric"><div class="label">Cluster model</div><div class="value" id="mCluster">k = 10</div></div>
   </div>
 
   <div class="card">
+    <div class="groups buttonrow" role="group" aria-label="Groups on the map">
+      <button type="button" data-unit="Historical Agent">Historical figures</button>
+      <button type="button" data-unit="Faction">Factions</button>
+      <button type="button" data-unit="Character">All characters</button>
+    </div>
+    <div class="controls2">
+      <label>Add a series
+        <select id="seriesAdd"><option value="">Choose a series…</option></select>
+      </label>
+      <label>Add a character, faction or figure
+        <input id="searchInput" list="subjectList" placeholder="Lincoln, Yang, Stain…">
+        <datalist id="subjectList"></datalist>
+      </label>
+      <div class="buttonrow">
+        <button id="selectSearch" type="button">Add</button>
+        <button id="clearSelection" type="button">Clear comparison</button>
+        <button id="resetMap" type="button">Reset map</button>
+      </div>
+    </div>
     <div class="controls">
       <label>Projection
         <select id="projection">
@@ -107,31 +133,15 @@ svg { width:100%; height:auto; display:block; }
       </label>
       <label>Labels
         <select id="labelsMode">
-          <option value="selected" selected>Selected only</option>
+          <option value="auto" selected>Automatic</option>
+          <option value="selected">Selected only</option>
           <option value="priority">Priority labels</option>
           <option value="all">All labels</option>
           <option value="none">No labels</option>
         </select>
       </label>
     </div>
-    <div class="controls2">
-      <label>Find a subject
-        <input id="searchInput" list="subjectList" placeholder="Lincoln, Yang, NANA, Stain…">
-        <datalist id="subjectList"></datalist>
-      </label>
-      <label>Analysis unit
-        <select id="unitFilter">
-          <option value="All">All units</option>
-          <option value="Character">Characters / entities</option>
-          <option value="Faction">Factions</option>
-          <option value="Historical Agent">Historical agents</option>
-        </select>
-      </label>
-      <div class="buttonrow">
-        <button id="selectSearch" type="button">Select</button>
-        <button id="clearSelection" type="button">Clear</button>
-      </div>
-    </div>
+    <div id="mapChips" class="chips"></div>
     <div id="chips" class="chips"></div>
   </div>
 
@@ -142,6 +152,9 @@ svg { width:100%; height:auto; display:block; }
         <div id="tooltip" class="tooltip"></div>
       </div>
       <div id="plotLegend" class="legend"></div>
+      <div id="colorKey" class="legend"></div>
+      <div id="spreadNote" class="legend" hidden>Subjects with equal coordinates are drawn side by side.</div>
+      <div class="legend">The historical profiles are provisional and have not yet had an evidence audit.</div>
     </div>
 
     <div>
@@ -199,13 +212,22 @@ const data=raw.map(r=>({
   Character:r[0],P:r[1],A:r[2],C:r[3],T:r[4],R:r[5],I:r[6],H:r[7],Type:r[8],
   pc1:r[9],pc2:r[10],cluster8:"C"+r[11],cluster10:"C"+r[12],cluster12:"C"+r[13],
   unit:r[14]===2?"Historical Agent":(r[14]===1?"Faction":"Character"),priority:!!r[15],
-  humane:(r[1]+r[2])/2,structure:(r[3]+r[4])/2
+  humane:(r[1]+r[2])/2,structure:(r[3]+r[4])/2,series:null
 }));
+// Display grouping only. Historical agents belong to no series.
+const seriesList=@@SERIES@@;
+seriesList.forEach(([title,members])=>members.forEach(i=>{data[i].series=title}));
+// Plot labels drop a trailing scope such as "(manga, V01–V09)" unless two subjects would then share a name.
+data.forEach(d=>{d.short=d.Character.replace(/ \([^()]*\)$/,"")});
+const shared=new Set(data.map(d=>d.short).filter((name,i,names)=>names.indexOf(name)!==i));
+data.forEach(d=>{if(shared.has(d.short))d.short=d.Character});
 const AX=["P","A","C","T","R","I","H"];
-const state={projection:"ethics",colorBy:"R",clusterK:"10",labels:"selected",unit:"All",selected:[],primary:null};
+const AUTO_LABELS=25; // Automatic labels name every subject up to this many.
+const state={projection:"ethics",colorBy:"R",clusterK:"10",labels:"auto",units:new Set(["Historical Agent"]),series:new Set(),people:new Set(),selected:[],primary:null};
 const $=id=>document.getElementById(id);
 const svg=$("scatter"),radar=$("radar"),tip=$("tooltip"),wrap=$("plotWrap");
-const NS="http://www.w3.org/2000/svg",W=820,H=590,M={l:70,r:24,t:28,b:66};
+const NS="http://www.w3.org/2000/svg",H=590,M={l:70,r:24,t:40,b:66};
+let W=820; // Narrow screens get a taller, larger-printed plot.
 const selColors=["var(--s1)","var(--s2)","var(--s3)","var(--s5)"];
 const clusterColors=["var(--s1)","var(--s2)","var(--s3)","var(--s4)","var(--s5)","var(--s6)",
 "color-mix(in srgb,var(--s1) 55%,var(--s2))","color-mix(in srgb,var(--s2) 55%,var(--s3))",
@@ -216,7 +238,7 @@ function E(tag,a={}){const e=document.createElementNS(NS,tag);Object.entries(a).
 function clear(e){while(e.firstChild)e.removeChild(e.firstChild)}
 function ext(a){return [Math.min(...a),Math.max(...a)]}
 function lin(v,a,b,c,d){return c+(v-a)/(b-a)*(d-c)}
-function vis(d){return state.unit==="All"||d.unit===state.unit}
+function vis(d){return state.units.has(d.unit)||state.series.has(d.series)||state.people.has(d.Character)}
 function cl(d){return d["cluster"+state.clusterK]}
 function rColor(r){return r<=2?"var(--s4)":r<=4?"var(--s5)":r<=6?"var(--s3)":r<=8?"var(--s2)":"var(--s1)"}
 function cColor(c){return clusterColors[(parseInt(c.slice(1))-1)%clusterColors.length]}
@@ -228,10 +250,12 @@ function mean(v){return v.toFixed(Number.isInteger(v*2)?1:2)}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
 
 function drawScatter(){
-  clear(svg); const shown=data.filter(vis);
+  const narrow=svg.clientWidth>0&&svg.clientWidth<560;W=narrow?480:820;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  clear(svg);tip.style.display="none"; const shown=data.filter(vis); // A redrawn mark never reports that the pointer left.
   let xd,yd;
   if(state.projection==="ethics"){xd=[0,10];yd=[0,10]}
-  else{xd=ext(shown.map(d=>d.pc1));yd=ext(shown.map(d=>d.pc2));const xp=(xd[1]-xd[0])*.08,yp=(yd[1]-yd[0])*.08;xd=[xd[0]-xp,xd[1]+xp];yd=[yd[0]-yp,yd[1]+yp]}
+  else{xd=ext(data.map(d=>d.pc1));yd=ext(data.map(d=>d.pc2)); // The whole dataset, so points hold still when the map changes.
+    const xp=(xd[1]-xd[0])*.08,yp=(yd[1]-yd[0])*.08;xd=[xd[0]-xp,xd[1]+xp];yd=[yd[0]-yp,yd[1]+yp]}
   const sx=v=>lin(v,xd[0],xd[1],M.l,W-M.r),sy=v=>lin(v,yd[0],yd[1],H-M.b,M.t);
   const xt=state.projection==="ethics"?[0,2,4,6,8,10]:Array.from({length:6},(_,i)=>xd[0]+i*(xd[1]-xd[0])/5);
   const yt=state.projection==="ethics"?[0,2,4,6,8,10]:Array.from({length:6},(_,i)=>yd[0]+i*(yd[1]-yd[0])/5);
@@ -240,32 +264,66 @@ function drawScatter(){
   if(state.projection==="ethics"){
     svg.appendChild(E("line",{x1:sx(5),y1:M.t,x2:sx(5),y2:H-M.b,class:"midline"}));
     svg.appendChild(E("line",{x1:M.l,y1:sy(5),x2:W-M.r,y2:sy(5),class:"midline"}));
-    [[2.5,9.35,"Ideological / totalitarian moralism"],[7.5,9.35,"Person-centered principle"],[2.5,.5,"Amoral predation / domination"],[7.5,.5,"Relational / everyday humanism"]].forEach(([x,y,t])=>{let z=E("text",{x:sx(x),y:sy(y),"text-anchor":"middle",class:"quad"});z.textContent=t;svg.appendChild(z)})
+    // The upper titles sit above the frame, clear of the many points near the top edge.
+    [[2.5,24,"Ideological / totalitarian","moralism"],[7.5,24,"Person-centered","principle"],[2.5,sy(.5),"Amoral predation /","domination"],[7.5,sy(.5),"Relational / everyday","humanism"]].forEach(([x,y,...words])=>{
+      (narrow?words:[words.join(" ")]).forEach((line,i)=>{const z=E("text",{x:sx(x),y:y+(narrow?i*13-12:0),"text-anchor":"middle",class:"quad"});z.textContent=line;svg.appendChild(z)})});
   }
   let xl=E("text",{x:(M.l+W-M.r)/2,y:H-15,"text-anchor":"middle",class:"axis"});xl.textContent=state.projection==="ethics"?"Humane regard = (P + A) / 2":"PC1 (@@PC1_VARIANCE@@% variance)";svg.appendChild(xl);
   let yl=E("text",{x:17,y:(M.t+H-M.b)/2,transform:`rotate(-90 17 ${(M.t+H-M.b)/2})`,"text-anchor":"middle",class:"axis"});yl.textContent=state.projection==="ethics"?"Moral structure = (C + T) / 2":"PC2 (@@PC2_VARIANCE@@% variance)";svg.appendChild(yl);
 
+  const few=shown.length<=AUTO_LABELS,labelled=[],marks=[],places=new Map();
+  shown.forEach(d=>{const key=vals(d).join();places.set(key,[...(places.get(key)||[]),d])});
+  const spread=few&&[...places.values()].some(group=>group.length>1);
   shown.forEach(d=>{
-    const [vx,vy]=vals(d),x=sx(vx),y=sy(vy),r=radius(d),si=state.selected.indexOf(d.Character);
+    // On an uncrowded map, subjects with equal coordinates stand side by side instead of hiding each other.
+    const [vx,vy]=vals(d),group=places.get(vals(d).join()),step=few?(group.indexOf(d)-(group.length-1)/2)*18:0;
+    const x=sx(vx)+step,y=sy(vy),r=radius(d),si=state.selected.indexOf(d.Character);
     let m;
     if(d.unit==="Faction"){const p=[[x,y-r],[x+r,y],[x,y+r],[x-r,y]].map(q=>q.join(",")).join(" ");m=E("polygon",{points:p,fill:color(d),opacity:si>=0?1:.82,stroke:si>=0?selColors[si]:"var(--text)","stroke-width":si>=0?3:1})}
     else if(d.unit==="Historical Agent"){const p=[[x,y-r*1.18],[x+r*1.04,y+r*.84],[x-r*1.04,y+r*.84]].map(q=>q.join(",")).join(" ");m=E("polygon",{points:p,fill:color(d),opacity:si>=0?1:.88,stroke:si>=0?selColors[si]:"var(--text)","stroke-width":si>=0?3:1})}
     else m=E("circle",{cx:x,cy:y,r,fill:color(d),opacity:si>=0?1:.82,stroke:si>=0?selColors[si]:"var(--text)","stroke-width":si>=0?3:1});
     m.style.cursor="pointer";m.addEventListener("mouseenter",e=>showTip(e,d));m.addEventListener("mousemove",moveTip);m.addEventListener("mouseleave",()=>tip.style.display="none");m.addEventListener("click",()=>toggle(d.Character));svg.appendChild(m);
-    const label=state.labels==="all"||(state.labels==="priority"&&d.priority)||(state.labels==="selected"&&si>=0);
-    if(label){let z=E("text",{x:x+r+4,y:y-4,class:"plabel"});z.textContent=d.Character;svg.appendChild(z)}
+    marks.push([x-r,y-r,x+r,y+r]);
+    if(state.labels==="all"||(state.labels==="priority"&&d.priority)||(state.labels==="selected"&&si>=0)||(state.labels==="auto"&&(few||si>=0)))labelled.push([d,x,y,r]);
   });
+  drawLabels(labelled,marks);
   $("mProjection").textContent=state.projection==="ethics"?"Ethics map":"PCA";$("mCluster").textContent="k = "+state.clusterK;
-  $("plotLegend").textContent=state.colorBy==="R"?"Color = moral reflexivity (R) · bubble size = H · circles = fictional characters/entities · diamonds = factions · triangles = historical agents.":`Color = Ward cluster (${state.clusterK}-cluster solution) · bubble size = H · circles = fictional characters/entities · diamonds = factions · triangles = historical agents.`;
+  $("plotLegend").textContent=state.colorBy==="R"?"Color = moral reflexivity (R) · bubble size = H · circles = characters · diamonds = factions · triangles = historical figures.":`Color = Ward cluster (${state.clusterK}-cluster solution) · bubble size = H · circles = characters · diamonds = factions · triangles = historical figures.`;
+  $("spreadNote").hidden=!spread;$("colorKey").hidden=state.colorBy!=="R";
+}
+// Put each label where it covers the least, inside the plot. Later passes react to the other labels.
+function drawLabels(labelled,marks){
+  const size=labelled.length<=AUTO_LABELS?12:10,h=size;
+  const items=labelled.map(([d,x,y,r])=>{const w=d.short.length*size*.58,right=x+r+4,left=x-r-4-w,mid=y+size*.35;
+    return {d,w,spots:[[right,mid],[left,mid],[x-w/2,y-r-5],[x-w/2,y+r+h],[right,mid-h],[right,mid+h],[left,mid-h],[left,mid+h]]}});
+  const box=(item,[left,base])=>[left,base-h*.8,left+item.w,base+h*.2];
+  const cover=(a,b)=>Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1]));
+  for(let pass=0;pass<3;pass++)items.forEach(item=>{
+    const cost=spot=>{const a=box(item,spot);
+      return marks.reduce((sum,b)=>sum+cover(a,b),0)+items.reduce((sum,other)=>sum+(other===item||!other.at?0:2*cover(a,box(other,other.at))),0)
+        +1e4*(Math.max(0,M.l-a[0])+Math.max(0,a[2]-W+4)+Math.max(0,4-a[1])+Math.max(0,a[3]-H+M.b))};
+    item.at=item.spots.map((spot,i)=>[cost(spot)+i,spot]).sort((a,b)=>a[0]-b[0])[0][1];
+  });
+  items.forEach(({d,at})=>{const z=E("text",{x:at[0],y:at[1],class:"plabel","font-size":size});z.textContent=d.short;svg.appendChild(z)});
 }
 function showTip(e,d){tip.innerHTML=`<b>${escapeHtml(d.Character)}</b><div class="muted">${escapeHtml(d.Type)}</div><div style="margin-top:4px">P${d.P} A${d.A} C${d.C} T${d.T} R${d.R} I${d.I} H${d.H}</div><div class="muted">Humane ${mean(d.humane)} · Structure ${mean(d.structure)} · ${cl(d)}</div>`;tip.style.display="block";moveTip(e)}
-function moveTip(e){const r=wrap.getBoundingClientRect();tip.style.left=Math.min(e.clientX-r.left+12,r.width-330)+"px";tip.style.top=Math.max(6,e.clientY-r.top+12)+"px"}
+function moveTip(e){const r=wrap.getBoundingClientRect();tip.style.left=Math.max(0,Math.min(e.clientX-r.left+12,r.width-330))+"px";tip.style.top=Math.max(6,e.clientY-r.top+12)+"px"}
 function toggle(n){let i=state.selected.indexOf(n);if(i>=0){state.selected.splice(i,1);if(state.primary===n)state.primary=state.selected.at(-1)||null}else{if(state.selected.length>=4)state.selected.shift();state.selected.push(n);state.primary=n}update()}
-function select(n){if(!state.selected.includes(n)){if(state.selected.length>=4)state.selected.shift();state.selected.push(n)}state.primary=n;update()}
+function select(n){if(!vis(data.find(d=>d.Character===n)))state.people.add(n);if(!state.selected.includes(n)){if(state.selected.length>=4)state.selected.shift();state.selected.push(n)}state.primary=n;update()}
 function update(){
-  $("mCount").textContent=data.length;
-  $("mSelected").textContent=state.selected.length+" / 4";$("chips").innerHTML="";
-  state.selected.forEach((n,i)=>{let b=document.createElement("button");b.className="chip";b.textContent=(state.primary===n?"● ":"")+n;b.style.borderColor=selColors[i];b.addEventListener("click",()=>{state.primary=n;update()});$("chips").appendChild(b)});
+  // Only subjects on the map can be compared.
+  state.selected=state.selected.filter(n=>vis(data.find(d=>d.Character===n)));
+  if(!state.selected.includes(state.primary))state.primary=state.selected.at(-1)||null;
+  $("mCount").textContent=data.filter(vis).length+" / "+data.length;
+  document.querySelectorAll("[data-unit]").forEach(b=>b.setAttribute("aria-pressed",state.units.has(b.dataset.unit)));
+  clear($("mapChips"));
+  [[state.series,t=>`${t} · ${seriesList.find(s=>s[0]===t)[1].length}`],[state.people,n=>n]].forEach(([set,text])=>set.forEach(key=>{
+    const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=text(key)+" ×";b.setAttribute("aria-label","Remove "+key+" from the map");
+    b.addEventListener("click",()=>{set.delete(key);update()});$("mapChips").appendChild(b)}));
+  if($("mapChips").firstChild)$("mapChips").prepend("Added:");
+  $("mSelected").textContent=state.selected.length+" / 4";clear($("chips"));
+  if(state.selected.length)$("chips").append("Comparing:");
+  state.selected.forEach((n,i)=>{let b=document.createElement("button");b.type="button";b.className="chip";b.textContent=(state.primary===n?"● ":"")+n;b.style.borderColor=selColors[i];b.addEventListener("click",()=>{state.primary=n;update()});$("chips").appendChild(b)});
   drawScatter();drawRadar();drawPrimary();
 }
 @@IF_HISTORY@@
@@ -311,12 +369,21 @@ function drawRadar(){
   state.selected.forEach((n,i)=>{let y=48+i*95;radar.appendChild(E("line",{x1:500,y1:y-4,x2:520,y2:y-4,stroke:selColors[i],"stroke-width":4}));let t=E("text",{x:528,y,class:"radar-title"});let lines=[""];n.split(" ").forEach(word=>{let last=lines.length-1;if(lines[last]&&(lines[last]+" "+word).length>26)lines.push(word);else lines[last]+=(lines[last]?" ":"")+word});lines.forEach((line,j)=>{let span=E("tspan",{x:528,dy:j?15:0});span.textContent=line;t.appendChild(span)});radar.appendChild(t)})
 }
 data.forEach(d=>{let o=document.createElement("option");o.value=d.Character;$("subjectList").appendChild(o)});
+seriesList.forEach(([title,members])=>{const o=document.createElement("option");o.value=title;o.textContent=`${title} (${members.length})`;$("seriesAdd").appendChild(o)});
+[[2,"R 0–2"],[4,"2.5–4"],[6,"4.5–6"],[8,"6.5–8"],[10,"8.5–10"]].forEach(([r,range])=>{
+  const s=document.createElement("span"),dot=document.createElement("i");s.className="swatch";dot.style.background=rColor(r);s.append(dot,range);$("colorKey").appendChild(s)});
+document.querySelectorAll("[data-unit]").forEach(b=>{
+  const unit=b.dataset.unit;b.textContent+=" · "+data.filter(d=>d.unit===unit).length;
+  b.addEventListener("click",()=>{if(!state.units.delete(unit))state.units.add(unit);update()});
+});
 function pickSearch(){let q=$("searchInput").value.trim().toLowerCase();if(!q)return;let d=data.find(x=>x.Character.toLowerCase()===q)||data.find(x=>x.Character.toLowerCase().includes(q));if(d){$("searchInput").value=d.Character;select(d.Character)}}
 $("projection").addEventListener("change",e=>{state.projection=e.target.value;drawScatter()});
 $("colorBy").addEventListener("change",e=>{state.colorBy=e.target.value;drawScatter()});
 $("clusterK").addEventListener("change",e=>{state.clusterK=e.target.value;drawScatter();drawPrimary()});
 $("labelsMode").addEventListener("change",e=>{state.labels=e.target.value;drawScatter()});
-$("unitFilter").addEventListener("change",e=>{state.unit=e.target.value;drawScatter()});
+$("seriesAdd").addEventListener("change",e=>{if(e.target.value)state.series.add(e.target.value);e.target.value="";update()});
+$("resetMap").addEventListener("click",()=>{state.units=new Set(["Historical Agent"]);state.series.clear();state.people.clear();state.selected=[];$("searchInput").value="";update()});
+window.addEventListener("resize",drawScatter);
 $("selectSearch").addEventListener("click",pickSearch);
 $("searchInput").addEventListener("keydown",e=>{if(e.key==="Enter")pickSearch()});
 $("clearSelection").addEventListener("click",()=>{state.selected=[];state.primary=null;update()});

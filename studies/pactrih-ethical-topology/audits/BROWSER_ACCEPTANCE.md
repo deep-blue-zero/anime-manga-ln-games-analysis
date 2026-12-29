@@ -1,7 +1,7 @@
 ---
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: validation_report
-scope: ATLAS_V4_REAL_BROWSER_SMOKE_CHECK
+scope: ATLAS_V5_REAL_BROWSER_SMOKE_CHECK
 generation: V1.0
 status: active_provisional
 supersedes: []
@@ -11,9 +11,9 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 29 December 2026** for dataset v38 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `7202545174fabc80668494fbc3a00e503c095cd2282372569a607b97ee1f6985`. This build adds eight characters to the published v37 dataset: Kyoichi Otomo, Fujinami Kaho, Yomiuri Shiori, Hinami Aoi, Totsuki Sheena, Cartethyia, Kusunoki and Miyagi. It refits the projection over 167 profiles. It replaces an unpublished v38 draft with the first four, in which Fujinami Kaho's H was 1. A changed atlas needs a new check.
+**Passed on 29 December 2026** for dataset v38 and Atlas v5. The SHA-256 of [the tested file](../interactive/atlas.html) is `23444c7b03a95982bdf6da286c85f60d95bb90f33eecade57f04cba77282e297`. Atlas v5 changes the display only. The embedded scores, descriptions, PCA coordinates and clusters are identical to those of the v4 build of dataset v38, which was checked the same day. A changed atlas needs a new check.
 
-[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. The script was the unmodified version on `main`. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run. The page made none. After the test, an agent opened the same file offline in the same browser build through Playwright. It selected the eight new characters, the two published profiles with a half point and the eleven with an inherited history in turn, and read each primary panel and neighbor list. That pass also saw no page error and no outside request.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0. It was extended for v5. It reported no page or console errors and no requests beyond the file itself. An agent then looked at screenshots of the opening view, one added series, two added series, the PCA cluster view, Queen's history panel, the phone layout and the dark color scheme.
 
 ## Inherited histories
 
@@ -33,7 +33,9 @@ The test checked all eleven inherited reviews: each panel's review ID, descripti
 | Kanon Shibuya | 8 6 7 5 6 2 1 | 10 9 9 8 9 1 1 | 7.0 / 6.0 | 7, 8, 4 |
 | Queen (To Be Hero X) | 7 6 6 8 5 2 3 | 7 5 9 10 8 5 6 | 6.5 / 7.0 | 7, 8, 4 |
 
-An agent looked at a full-page screenshot of Queen's history panel in this build. It shows the current review ID and scores above the original v12 scores and their original description. The other ten panels were not looked at by hand in this release, though the test rechecked them.
+An agent looked at a full-page screenshot of Queen's history panel in this v5 build. It shows the current review ID and scores above the original v12 scores and their original description. The other ten panels were not looked at by hand in this release, though the test rechecked them.
+
+The neighbors below were read in the v4 build of the same dataset. Their inputs have not changed.
 
 | Character | Nearest neighbors |
 | --- | --- |
@@ -52,13 +54,16 @@ The release appends eight rows to v37. Among its 159 profiles, the cluster label
 
 ## Views and controls
 
-- All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 152 characters, 7 factions and 8 historical agents, and the marker shapes distinguished the three units.
-- Search found all 67 scoped names. In the Playwright pass an agent looked at a four-way selection of Totsuki Sheena, Cartethyia, Kusunoki and Miyagi, with Miyagi in the primary panel showing P8 A5.5 C6 T2 R7 I3 H2, Humane 6.75 and Structure 4.0. The agent also looked at single selections of Totsuki Sheena, showing P9 A8 C7 T5.5 R8 I1 H1, Humane 8.5 and Structure 6.25, and of Fujinami Kaho, showing P8 A6 C6 T5 R7 I2 H2, Humane 7.0 and Structure 5.5, and at the PCA cluster view.
+- The map opens with the eight historical figures and nothing else. Each is labeled, every label is inside the plot, and no figure hides another. Lyndon B. Johnson and Margaret Thatcher have equal coordinates and stand side by side.
+- Each of the 64 series was added and removed in both projections. The number of marks and labels was right each time, and all were inside the plot. In the PCA view, adding a series moved no existing point.
+- All 48 combinations of projection, color mode, cluster count and group passed. The atlas displayed 152 characters, 7 factions and 8 historical agents, and the marker shapes distinguished the three units.
+- Search found all 67 scoped names, and each search added one subject to the map. The four-subject comparison, its radar, neighbor selection, tooltip and clearing worked.
 - The label counts were 0 for none, 4 for selected, 39 for priority and 167 for all.
+- At a phone width of 390 pixels, with one series added, the page did not scroll sideways and every mark and label was inside the plot.
 
 ## Half points
 
-Two characters added in this build have a half point: Totsuki Sheena's T 5.5 and Miyagi's A 5.5. Both axes are ethics-map coordinates. The panels show the half points beside whole scores and the exact means, 6.25 and 6.75. On the map each point sits between the neighboring whole and half positions. On the radar each vertex falls between two values, and no grid line is added. The two published half points, Aragaki Ayase's R 6.5 and Heanna Sumire's H 2.5, still read as "6.5" and "2.5". The tooltip and the synthetic-correction cases were not retested on the real atlas. The record below is from an earlier check, on a [disposable copy](../scripts/tests/half_point_fixture.py) with 133 subjects holding two synthetic profiles of whole and half scores, published through the real release script. An agent looked at its screenshots then.
+Two characters added in dataset v38 have a half point: Totsuki Sheena's T 5.5 and Miyagi's A 5.5. Both axes are ethics-map coordinates. The panels show the half points beside whole scores and the exact means, 6.25 and 6.75. On the map each point sits between the neighboring whole and half positions. On the radar each vertex falls between two values, and no grid line is added. The two published half points, Aragaki Ayase's R 6.5 and Heanna Sumire's H 2.5, still read as "6.5" and "2.5". The tooltip and the synthetic-correction cases were not retested on the real atlas. The record below is from an earlier check, on a [disposable copy](../scripts/tests/half_point_fixture.py) with 133 subjects holding two synthetic profiles of whole and half scores, published through the real release script. An agent looked at its screenshots then.
 
 | Place | Seen |
 | --- | --- |
@@ -69,10 +74,12 @@ Two characters added in this build have a half point: Totsuki Sheena's T 5.5 and
 | Radar | Vertices between the grid lines, and no added grid lines |
 | Neighbors, clusters, unit filter, search, comparison | Both profiles took part like any other |
 
+These readings come from the v4 build of the same dataset. The code that prints scores and means is unchanged, and the optional DOM test compared every one of them with the data in this build.
+
 The atlas has no filter, sort, histogram or export by score, so none was tested.
 
 ## Limits
 
-As in the prior release, labels overlap in dense areas of the ethics map. Long names can be clipped at the right edge of the plot. Search, the selection list and the primary panel still exposed the full names. The test found no clipping in the eleven reviewed history panels.
+Labels still overlap when many subjects are shown with all labels on, and a few overlap on a phone with a series added. With more than 25 subjects on the map, those with equal coordinates cover each other. Search, the selection list and the primary panel still expose every full name.
 
-This check covered headless Chrome in the light color scheme. It did not test other browsers, mobile devices, the dark color scheme, keyboard-only use, screen readers or the hosted copy. Screenshots stayed outside the repository.
+This check covered headless Chrome. It did not test other browsers, physical phones, keyboard-only use, screen readers or the hosted copy. Screenshots stayed outside the repository.

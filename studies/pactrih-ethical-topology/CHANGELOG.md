@@ -1,5 +1,15 @@
 # PACTRIH Study Changelog
 
+## 2026-12-29 — Interactive Atlas v5 (dataset v38 unchanged)
+
+- Open the map with the eight historical figures only, each labeled. Add factions, all characters, a series or one subject at a time.
+- Group every other subject by series, from the maintenance ledgers and `data/series_index.json`. The grouping is display only.
+- Draw subjects with equal coordinates side by side on an uncrowded map. Lyndon B. Johnson was hidden behind Margaret Thatcher.
+- Keep the PCA axes fixed to the whole dataset, so points do not move when the map changes.
+- Add a color key, place labels around marks and each other, keep the quadrant titles clear of the points, and give phones a taller plot.
+- Hide the tooltip when a click redraws the point under it.
+- No score, description, PCA coordinate, cluster or dataset version changed.
+
 ## 2026-12-29 — CSV v38 / Interactive Atlas v4
 
 - Publish Kyoichi Otomo (The Cornered Mouse Dreams of Cheese manga, U01–S01) with P6 A4 C4 T1 R6 I5 H4.
