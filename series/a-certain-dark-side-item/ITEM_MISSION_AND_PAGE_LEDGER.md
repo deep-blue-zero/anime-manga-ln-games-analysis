@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.34"
+version: "2.35"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-29
-basis_commit: "fd8a867bdd57e0e5bacc287764a9b0c90f1a7d3a"
+basis_commit: "a332bfdd2f086ca4c53eb5a01a77798cc58f9f1b"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -1648,3 +1648,41 @@ Keep the fifteen accounts with the stated limits at model version 1.0. The [comm
 Across the four groups there are **45 accounts, 135 candidate rules and 108 observations** counted once by numbered rule. All four rules for B and all three for Harusawa remain observations. They allow a comparison of what two readers can do with the same limited evidence. Neither case supplies a tested expectation about conduct on a new occasion. Forty-four accounts permit some inquiry about speech. The account of Rōzeki covers visible responses only. The [eighteen deferrals](models/ITEM_V07_ELIGIBILITY.md) stand. The earlier four accounts through V03 keep their own dates, questions and spent tests.
 
 This is the point at which to fix the two sets of accounts for comparison. The editor has kept the new questions and their supporting records unopened through these decisions. Known scenes, illustrations, later disclosures, critical objections and returns to the Japanese have informed construction. None counts as a successful prediction.
+
+## Before anyone answers
+
+Suppose two people tell the same story about a driver. If one heard it from the other, how much is there to check? In [Takitsubo’s problem](models/ITEM_V07_QUESTIONS.md#a2--takitsubo) she already knows whether the second account is independent. She might still put the question back to Kinuhata. Twice when they face Norushitoro she asks Kinuhata to finish a thought. At first the warning concerns what the opponent volunteers in words. Kinuhata groans. The second time it concerns information the opponent has chosen to show. Kinuhata supplies the caution herself and goes on protesting (V06/08.353–360, V06/08.472–475).
+
+That is a reason to test a model against a shorter account of the same person. It is also a reason for caution about what such a test can show. The portrait already asks how a contractor’s story could be tested. Drawing the distinction between repetition and confirmation costs a reader very little. What Takitsubo might want Kinuhata to do about the report is harder. So is the question of what would make her suspicious of the driver.
+
+### A change in what the speaker knows
+
+A reader of [Yamagami’s problem](models/ITEM_V07_QUESTIONS.md#e3--yamagami) can know something that would change the question altogether. The approach to the complex begins early on August 29. Consider when the vendor or the customer could have seen the girl. The appeal is on August 30. The report read much later in the volume puts Sarusa’s death before either group could get to her. One has to keep that information out of Yamagami’s answer to a senior on the street (V03/02.37–52, V03/02.118, V03/06.273, V03/06.542–544, V03/06.586, V03/06.1281–1285).
+
+For [Aomi](models/ITEM_V07_QUESTIONS.md#e4--yanagisako) the problem is the opposite one. The report on the four is the reason for the call. Take the report away and an equally urgent summons could have the same effect. Allow the request at the desk on its own terms. An earlier exercise has already given Aomi a chance to help at a safe post after the news. The interesting difference is what she might do in her grief before that news comes. Even this comparison depends on how the request itself sounds to her (V03/09.6–24).
+
+### A change in what the reader hears
+
+A call of warning can identify a danger or tell another person what to do. Rikaon uses Fox’s name and gives a direction. It is too late to prevent the interruption. Later she reaches for Fox with both hands. No words are recorded then. In [the garage question](models/ITEM_V07_QUESTIONS.md#f3--rikaon) the reader knows that Rikaon could reach out and speak at once. It would be hard to prove that the two moves are alternatives, still harder to prove that she would always wait for an order (V03/08.557–563, V03/08.756–763).
+
+A question about [Jackal](models/ITEM_V07_QUESTIONS.md#f4--jackal) lets her make a bid for individual recognition in the hearing of two audiences. The boast to Frenda helps specify one of them. On another page the printed account puts Jackal opposite Takitsubo, then names Coyote. The name at the head of that passage gives too little reason to use the exchange as an example of Jackal’s choice of words. A rehearsal of the grievance about credit would add very little either (V03/08.355, V03/08.401–408, V03/08.445–455).
+
+### The terms of the decision
+
+The [nine original sets](models/ITEM_V07_QUESTIONS.md#what-was-fixed-before-the-answers) contain 45 individual questions and one common question. That makes 49 applications to each of two kinds of account. The [terms of judgment](models/ITEM_V07_QUESTIONS.md#what-would-distinguish-two-answers) are fixed here, before either reader receives the problem. The clerk’s clarification is visible in advance. No reading can claim credit for anticipating it.
+
+The order of the two accounts can change from pair to pair. In the common question first judge each pair on its own. Then compare the four members together under each kind of account, using the same eight answers. One group contains the first answer for Mugino and the three other answers under the same condition. The other contains the remaining four. A second judge sees the groups under neutral labels with no access to the first judgments. This additional reading tests the differences among the four. It adds no cases. The identities of the accounts and the readers’ private notes stay with the editor through both judgments.
+
+At [the comparison revision](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/a332bfdd2f086ca4c53eb5a01a77798cc58f9f1b) the individual models are at 1.0 and the file of sketches at 1.3. All 243 numbered rules, including the 108 observations, retain their earlier reviews. No later case or qualification enters either account. The designers kept the questions apart from the revisers. The editor checked each of the nine digests and the corresponding record of access before preparing the comparison. Each set was received unchanged. The supporting record for A lacks a separate declaration of latent knowledge. For A keep CANNOT_BE_EXCLUDED. The other designers record RECOGNIZED. The question sets are SEALED_FROM_REVISERS for the fixed accounts. Earlier examples remain spent. These encounters have NO_GROUND_TRUTH.
+
+Twelve independent source examinations informed the qualifications. The principal checked the disputed Japanese and the limits on each application. The §15.6 checks include the first and last cases, the ordering of reports, the listeners available, the proposed Japanese and its gloss, and passages in which a change of speaker is uncertain. KNOWLEDGE_BOUNDARY_REQUIRED applies to Yamagami. AMBIGUOUS_REFERENT applies to the warehouse passage. SOURCE_REQUIRED_ANONYMITY covers the letters used for the three from the laboratory. JUSTIFIED_ROLE_REFERENCE keeps distinct Harusawa at the counter and the senior clerk who intervenes (V02/07.24–37).
+
+The twelve examiners saw the Japanese, both texts in their part of the comparison and earlier attempts to put the same people to a test. Eleven record CANNOT_BE_EXCLUDED and the examiner of J records RECOGNIZED on direct inspection. These labels describe their own exposure. They give no information about later readers. Some took the reference to fixed accounts in their commission to describe the order of composition. It describes the state at the time of review. The questions were designed earlier and stayed closed until both sets of accounts were fixed.
+
+The readers and judges work in separate Codex contexts. The available settings for the source checks include local PowerShell and Python with UTF-8 text. The exact deployments and sampling settings across these assignments were unavailable to the editor. In group G the examiner also inspected the café illustration at V03/04.392 in place. The decision about Megu rests on the interruption, the invitation, the exchange about a large agency and the limits on who can hear (V03/04.379, V03/04.401–410).
+
+Three further readers examined the opening, method, closing claims and decision record alongside three sets apiece. They returned to the Japanese before the arguments, checked the sizes and digests of their assigned question blocks and saw no answers or earlier comparison texts. They challenged a claim about Frenda’s interest in a payment, which witness could have seen the girl, the opportunity still available to the two reporters and the scene in which C refuses to explain herself. Those points are qualified in the instrument. They also asked for equal treatment of two reasonable ways of reading a question. None of the qualifications goes to the respondents. All three readers checked the revisions again and retained every question with the stated limits. The final wording adopts their further advice on the second judgment and on the reading of the reference to payment at V07/10.79.
+
+### Decision before use
+
+Keep all 46 questions with the printed limits. Two of them, [Hanagai’s](models/ITEM_V07_QUESTIONS.md#c4--hanagai) and [Kagyū’s](models/ITEM_V07_QUESTIONS.md#c5--kagyu), concern intervals between the scenes specified in those models. Exclude any claim that these two test a choice inside one of those windows. The limit is part of the comparison. The original wording remains available where the objections bear on it. These are provisional instruments within the closed Japanese V01–V07. No source event, unit status, rule or literary judgment changes on the strength of a synthetic answer.

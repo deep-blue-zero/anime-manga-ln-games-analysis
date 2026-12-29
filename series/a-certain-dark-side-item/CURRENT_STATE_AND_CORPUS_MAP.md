@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.32"
+version: "2.33"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-29
-basis_commit: "fd8a867bdd57e0e5bacc287764a9b0c90f1a7d3a"
+basis_commit: "a332bfdd2f086ca4c53eb5a01a77798cc58f9f1b"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -136,7 +136,7 @@ See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) f
 
 ### Reconstruction through V07
 
-Why does a reason to listen fail as a reason to stop shooting? Start with [One more shot](models/ITEM_V07_MODELS.md#one-more-shot) and the [four dated models](models/ITEM_V07_MODELS.md#the-four-members). Read the proposed rules alongside their source evidence and the **Review of the rules** in each file. The [eligibility decisions](models/ITEM_V07_ELIGIBILITY.md) cover all 63 portraits, including 18 deferrals. The [short comparison accounts](models/ITEM_V07_SKETCHES.md) are for a separate test. None of this material supplies literary evidence.
+Why does a reason to listen fail as a reason to stop shooting? Start with [One more shot](models/ITEM_V07_MODELS.md#one-more-shot) and the [four dated models](models/ITEM_V07_MODELS.md#the-four-members). Read the proposed rules alongside their source evidence and the **Review of the rules** in each file. The [eligibility decisions](models/ITEM_V07_ELIGIBILITY.md) cover all 63 portraits, including 18 deferrals. The [short accounts](models/ITEM_V07_SKETCHES.md) give another reader a basis for comparison. None of this material supplies literary evidence.
 
 The filename gives the end of the analyst's evidence. For what a character can know and do, use the dates **inside** the model. The [record of the first group](ITEM_MISSION_AND_PAGE_LEDGER.md#the-four-members-at-v07) distinguishes the older, spent comparisons from the new work. These are provisional research versions.
 
@@ -144,7 +144,9 @@ In [Rivals and the house](models/ITEM_V07_MODELS_HOUSE.md) the four who compete 
 
 In [Who can expect protection?](models/ITEM_V07_MODELS_CITY.md) the question changes hands. Start with the last word [Mary](models/ITEM_V07_MODELS_CITY.md#mary) gets to say or [the two passengers](models/ITEM_V07_MODELS_CITY.md#the-responsibilities-of-a-passenger) and the reasons they are given for stopping or going. The [sixteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-expect-protection) include a nonverbal account of [Rōzeki](models/ITEM_V07_MODELS_CITY.md#rozeki).
 
-In [Work and its price](models/ITEM_V07_MODELS_WORK.md), B starts the division of work and gets the last choice. Follow [what a threat is worth](models/ITEM_V07_MODELS_WORK.md#the-value-of-letting-someone-finish) or [the offer of a longer stay](models/ITEM_V07_MODELS_WORK.md#the-price-of-another-day). The [fifteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#work-and-its-price) bring the total to 45 individual accounts. Each has a review against known sources. The independent comparison with shorter descriptions remains open.
+In [Work and its price](models/ITEM_V07_MODELS_WORK.md), B starts the division of work and gets the last choice. Follow [what a threat is worth](models/ITEM_V07_MODELS_WORK.md#the-value-of-letting-someone-finish) or [the offer of a longer stay](models/ITEM_V07_MODELS_WORK.md#the-price-of-another-day). The [fifteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#work-and-its-price) bring the total to 45 individual accounts. Each has a review against known sources. The questions for the comparison now have a separate record.
+
+Start with [the offer at the pastry counter](models/ITEM_V07_QUESTIONS.md#a5--all). Would the same choice count against an account of what distinguishes the four? The [forty-six questions](models/ITEM_V07_QUESTIONS.md#where-to-begin) and the [decision on their use](ITEM_MISSION_AND_PAGE_LEDGER.md#before-anyone-answers) precede the responses and judgments.
 
 ### The V03 checkpoint
 
