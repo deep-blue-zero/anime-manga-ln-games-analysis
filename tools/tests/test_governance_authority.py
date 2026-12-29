@@ -948,8 +948,13 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                 "authority_status": "GIT_PRIMARY",
             },
         )
+        # Housekeeping adds exactly this field for the material restart.
+        # Preserve the complete historical row check in either routing state.
+        youjo = series_by_id["youjo-senki"].copy()
+        if "project_initiation_gate" in youjo:
+            self.assertEqual(youjo.pop("project_initiation_gate"), "REQUIRED")
         self.assertEqual(
-            series_by_id["youjo-senki"],
+            youjo,
             {
                 "series_id": "youjo-senki",
                 "stable_slug": "youjo-senki",
@@ -963,8 +968,12 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                 "authority_status": "GIT_PRIMARY",
             },
         )
+        logh = series_by_id["legend-of-the-galactic-heroes"].copy()
+        # Only the exact prospective marker may accompany the original LOGH row.
+        if "project_initiation_gate" in logh:
+            self.assertEqual(logh.pop("project_initiation_gate"), "REQUIRED")
         self.assertEqual(
-            series_by_id["legend-of-the-galactic-heroes"],
+            logh,
             {
                 "series_id": "legend-of-the-galactic-heroes",
                 "stable_slug": "legend-of-the-galactic-heroes",
@@ -991,6 +1000,31 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                     )
                 else:
                     self.assertIsNone(row["canonical_entrypoint"])
+
+    def test_youjo_registry_allows_only_the_required_restart_marker(self) -> None:
+        registry = load_json(REPOSITORY_ROOT / "series/registry.json")
+        rows = list(registry["series"])
+        index = next(i for i, row in enumerate(rows) if row["series_id"] == "youjo-senki")
+        original = rows[index].copy()
+        original.pop("project_initiation_gate", None)
+        restarted = {**original, "project_initiation_gate": "REQUIRED"}
+        for row, expected in (
+            (original, True),
+            (restarted, True),
+            ({**original, "project_initiation_gate": None}, False),
+            ({**original, "project_initiation_gate": "OPTIONAL"}, False),
+            ({**restarted, "stable_slug": "other"}, False),
+            ({**restarted, "migration_scope": "other"}, False),
+            ({**restarted, "canonical_entrypoint": "series/README.md"}, False),
+            ({**restarted, "unexpected": True}, False),
+        ):
+            with self.subTest(row=row):
+                rows[index] = row
+                result = unittest.TestResult()
+                with mock.patch(__name__ + ".load_json", return_value={**registry, "series": rows}):
+                    type(self)("test_series_registry_is_unique_and_routes_fail_closed").run(result)
+                self.assertEqual(result.errors, [])
+                self.assertEqual(result.wasSuccessful(), expected, result.failures)
 
     def test_series_registry_reroute_keeps_fail_closed_checks(self) -> None:
         registry = load_json(REPOSITORY_ROOT / "series/registry.json")
@@ -1050,6 +1084,34 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                 registry["series"].append(dict(maebashi))
                 registry_path.write_text(json.dumps(registry), encoding="utf-8")
                 self.assertFalse(routing_check_passes())
+
+    def test_logh_registry_preserves_migration_fields_across_restart(self) -> None:
+        registry = load_json(REPOSITORY_ROOT / "series/registry.json")
+        rows = registry["series"]
+        index = next(
+            i for i, row in enumerate(rows)
+            if row["series_id"] == "legend-of-the-galactic-heroes"
+        )
+        legacy = rows[index].copy()
+        legacy.pop("project_initiation_gate", None)
+        restarted = {**legacy, "project_initiation_gate": "REQUIRED"}
+        for candidate, expected in (
+            (legacy, True),
+            (restarted, True),
+            ({**legacy, "project_initiation_gate": None}, False),
+            ({**legacy, "project_initiation_gate": "OPTIONAL"}, False),
+            ({**legacy, "project_initiation_gate": True}, False),
+            ({**restarted, "migration_scope": "OTHER"}, False),
+            ({**restarted, "canonical_entrypoint": "README.md"}, False),
+            ({**restarted, "unknown_key": "extra"}, False),
+        ):
+            with self.subTest(candidate=candidate):
+                rows[index] = candidate
+                result = unittest.TestResult()
+                with mock.patch(__name__ + ".load_json", return_value=registry):
+                    type(self)("test_series_registry_is_unique_and_routes_fail_closed").run(result)
+                self.assertEqual(result.errors, [])
+                self.assertEqual(result.wasSuccessful(), expected, result.failures)
 
     def test_historical_character_fixture_rejects_changed_or_missing_git_blob(self) -> None:
         with mock.patch.object(subprocess, "check_output", return_value=b"{}\n"):

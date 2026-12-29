@@ -758,6 +758,48 @@ class MethodChangeTests(PactrihCase):
         blocked = self.queue(deferred(self.screening(), "BLOCKED_AUTHORITY"))
         self.assertEqual((blocked["items"], blocked["suppressed"]), ([], {"DEFERRED_UNCHANGED": 1}))
 
+    def test_a_project_hold_stops_new_judgments_but_not_the_review_of_changed_evidence(self):
+        entrypoint = "series/series-a/STATE.md"
+        run = "```yaml\nsequential_execution:\n  run_state: {}\n```\n"
+        row = {"analysis_subject_id": SUBJECT, "curation_status": "INCLUDED", "preferred_name": "Person",
+               "entity_aliases": [], "subject_aliases": [], "analytical_dimensions": [],
+               "evidence": [{"repository_path": READING, "review_state": "REVIEWED", "dimensions": []}]}
+
+        class Enrolled(pm.State):
+            def discovery_at(self, commit):
+                return {SUBJECT: row}
+
+        def queue(state, *records, reading=TEXT):
+            self.put("series/registry.json", json.dumps({"series": [
+                {"repository_path": "series/series-a/", "canonical_entrypoint": entrypoint}]}))
+            self.put(entrypoint, run.format(state))
+            self.put(READING, reading)
+            ledgers = {}
+            for record in records:
+                path = pm.partition_path(record)
+                ledgers[path] = ledgers.get(path, b"") + json.dumps(record).encode() + b"\n"
+            return pm.work_queue(Enrolled(self.root, self.commit("state"), ledgers), None,
+                                 dt.date(2026, 12, 14), POLICY)
+
+        self.assertEqual(self.reasons(queue("completed")), [(5, "BACKFILL_NEVER_SCREENED")])
+        held = queue("active")
+        self.assertEqual((held["items"], held["suppressed"]), ([], {"EVALUATION_HOLD": 1}))
+        self.assertEqual([hold["project"] for hold in held["evaluation_holds"]], ["series/series-a"])
+        waiting = queue("active", self.screening())
+        self.assertEqual((waiting["items"], waiting["suppressed"]["EVALUATION_HOLD"]), ([], 1))
+        changed = queue("active", self.screening(), self.assessment(), reading=TEXT.replace("She keeps", "She breaks"))
+        self.assertEqual(self.reasons(changed), [(1, "EXISTING_ASSESSMENT_EVIDENCE_CHANGED")])
+        self.assertEqual(changed["items"][0]["evaluation_hold"][0]["source"], "RUN_STATE")
+        # ITEM-like case: reading complete, but downstream synthesis and audit are pending.
+        # The only change across these states is the canonical entrypoint, not evidence or discovery.
+        for pending in ("PENDING_ANALYSIS", "PENDING_AUDIT", "PENDING_CORRECTIONS"):
+            state = f"completed\n  evaluation_readiness: {pending}"
+            pending_queue = queue(state)
+            self.assertEqual((pending_queue["items"], pending_queue["suppressed"]), ([], {"EVALUATION_HOLD": 1}))
+            self.assertEqual(pending_queue["evaluation_holds"][0]["source"], "EVIDENCE_READINESS")
+        self.assertEqual(self.reasons(queue("completed\n  evaluation_readiness: ACCEPTED")),
+                         [(5, "BACKFILL_NEVER_SCREENED")])
+
     def test_outcomes_are_counted_by_method_and_axis(self):
         records = [("a", 1, deferred(self.screening()))]
         self.assertEqual(pm.screening_outcomes(pm.Ledgers(records)), {"PACTRIH-ASSESSMENT-1.0": {

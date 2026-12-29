@@ -1,10 +1,10 @@
 {
   "schema": "pactrih/reviewed-successor/v1",
-  "dataset_version": "v34",
+  "dataset_version": "v37",
   "atlas_version": "v4",
-  "subject_count": 149,
+  "subject_count": 159,
   "unit_counts": {
-    "Character": 134,
+    "Character": 144,
     "Faction": 7,
     "Historical Agent": 8
   },
@@ -22,7 +22,7 @@
     "Moral Structure",
     "Unit"
   ],
-  "added_characters": 49,
+  "added_characters": 59,
   "preserved_prefix": {
     "rows": 100,
     "bytes": 12554,
@@ -31,8 +31,8 @@
   "historical_import_manifest": "audits/source_manifest.json",
   "generator": "scripts/build_atlas.py",
   "browser_acceptance": "audits/BROWSER_ACCEPTANCE.md",
-  "embedding_sha256": "4f23b67804878a71e29085cb8d3452d56d6ab19e08b76ba08807f156d0b16709",
-  "release_date": "2026-12-26",
+  "embedding_sha256": "5543c405beef9246bb0d7a45628b64d6ef8d9bd938a4f8dd9da64cab107653d8",
+  "release_date": "2026-12-28",
   "v13_additions": {
     "rows": 17,
     "assessment_date": "2026-12-10",
@@ -47,8 +47,8 @@
       "sha256": "eae67519f4acce5a2ea02180fafb5399b7f60a4ff3abcb86a7c46dc946e1c88b"
     },
     "CHANGELOG.md": {
-      "bytes": 13732,
-      "sha256": "3c1df04ae86c683a58ba6811810e41fa32d044173cb2451513eab72b80bf7286"
+      "bytes": 15983,
+      "sha256": "5fa8a9becbfb7be6623b7d186a9def7fe82d0d2e37474533c586dfaa0b6eb7ad"
     },
     "README.md": {
       "bytes": 9214,
@@ -71,8 +71,8 @@
       "sha256": "f43a497435fe64ed9ba138f6fd53e1224f7d872c349547cd74f2dda3d143d4dd"
     },
     "audits/BROWSER_ACCEPTANCE.md": {
-      "bytes": 6437,
-      "sha256": "8af80f4d0f4f63c176081502a9ccec4a59893ee62873dff01380597eac7edd40"
+      "bytes": 7336,
+      "sha256": "5b68dc906606d6b4e57681551170f12a8ed42f1a3b7ed094f64846bc63cff2b9"
     },
     "audits/CROSS_REVIEW.md": {
       "bytes": 52572,
@@ -99,8 +99,8 @@
       "sha256": "e86c555036830982b3701a2de7e90bdcb09d48d285de9735b6ccd1902eb8c205"
     },
     "audits/projection_metadata.json": {
-      "bytes": 28900,
-      "sha256": "4cb2a4a039a518176893536d7144156195812428d9954682f56675a81e8f221a"
+      "bytes": 30885,
+      "sha256": "165cced945e75232c3aa0c5c3a0e9242e3290c00dba08953182e5b1b9beed97e"
     },
     "audits/source_manifest.json": {
       "bytes": 3349,
@@ -115,16 +115,16 @@
       "sha256": "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"
     },
     "data/pactrih_scores.csv": {
-      "bytes": 22106,
-      "sha256": "e1413bf54b7f4a98af53228a747054eb7402dce57ad7bc627b95a0731a17a2ae"
+      "bytes": 25251,
+      "sha256": "e049b662e155c9032ffc1e1ae7a89e578c8a39f5dab8e012edfa7b7da3e25200"
     },
     "interactive/README.md": {
       "bytes": 1514,
       "sha256": "64ba01c7f672a79c6758d3fb7ba05d17300d566bb941fe39ac506832d4530782"
     },
     "interactive/atlas.html": {
-      "bytes": 52026,
-      "sha256": "bfce9ab0fbc819136a624166019762335e19ef8e2d86db0697db751c98e51e9c"
+      "bytes": 56579,
+      "sha256": "e30dd00afaab500138c92d32d8c28569860abaf5828c824c18b3b21fa6306295"
     },
     "methodology/README.md": {
       "bytes": 1154,
@@ -147,8 +147,8 @@
       "sha256": "256fb6f5515636d642f17513a1776d6b03fa95537fa346c015878cc27a6ea509"
     },
     "scripts/check_atlas_browser.js": {
-      "bytes": 12996,
-      "sha256": "2b2a1a44d099ff1068239da939af980570bc9e44a8997b76d6dfefcae4fcb182"
+      "bytes": 13179,
+      "sha256": "5de8704f4a42fc1c0c3c1d2b61eea43bce700722de34cd42d59d7c4465a804ee"
     },
     "scripts/publish_release.py": {
       "bytes": 14462,
@@ -172,11 +172,11 @@
     },
     "scripts/validate_scores.py": {
       "bytes": 15068,
-      "sha256": "5c9b019390b7664a8ce56283093212e832581098771bd6f79420f597e3c57bf6"
+      "sha256": "140d2aab90fa13af6c6481ac7840bbc39920f7f474e253bc212c91ea6e34c617"
     },
     "data/inherited_successors.json": {
-      "bytes": 6004,
-      "sha256": "7fa11ea0245b00db7abab7ba4f4532ef59f97f019ada3bc7eb26d08d46dcf8ff"
+      "bytes": 7279,
+      "sha256": "ba6b75181fc8b82e8b7ea6378805876496f92b255a734bb67523d1ac5b155fb3"
     },
     "scripts/tests/half_point_fixture.py": {
       "bytes": 3234,

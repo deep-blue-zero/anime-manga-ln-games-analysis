@@ -4,6 +4,8 @@ artifact_type: evidence_audit
 scope: E23
 generation: V2
 status: canonical
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 source_boundary: Episode 23 supplemental motion evidence; E24 excluded
 supersedes: []
 superseded_by: []
@@ -12,6 +14,8 @@ title: To Be Hero X V2 — Episode 23 Video Evidence Audit
 ---
 
 # To Be Hero X V2 — Episode 23 Video Evidence Audit
+
+> **Current reading · AV-2026-12-28I.** See [E23 U1–40](Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md). Amend §§1.2–1.4 and 2.2–2.8. The man at the machine wears dark clothes. X on paving and shutter already wears **white**, with light hair (U21–23). The change is elided. A-Hu protects before 01 lights up. The dark digits can be read even before they align. The shaft goes between his teeth. Defeat is clear, destruction less so. The drops land on both of Nice’s arms. Withdraw §2.4's priority for this route of infection. Compare the later view of Smile's death in E24 Z79. Compare his words to Shang De with the qualification in U36b. At the microphones the public design returns. Preserve a question about secrecy. In a later comparison outside this audit, A-Hu says he wanted to protect Xinya (E24 Z48). At the bedside she calls his voice magnetic in Mandarin. The object is a short roll (U32–36). Use U39 for the rooftop overlap.
 
 # 1. Clip 01 — civilian X / selective planarization
 

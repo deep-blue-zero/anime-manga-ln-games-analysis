@@ -4,10 +4,10 @@ series: idol-x-idol-story
 artifact_id: IXIS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL one-lane idol-manga longitudinal architecture and derived-use contract"
-source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
+source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
 canonical_home: series/idol-x-idol-story/IXIS_SYNTHESIS_ARCHITECTURE.md
 supersedes: []
 superseded_by: []
@@ -23,13 +23,13 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 IXIS-G1 is the single project at `series/idol-x-idol-story/`, routed by [the current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). It pairs [the analytical method](IXIS_ANALYTICAL_METHOD.md) with this architecture; no earlier architecture exists or is superseded. The corpus's other idol projects keep their own roots and architectures; this project neither inherits from them nor feeds them, and comparison belongs in a separate study.
 
-The source is the Japanese collected edition of ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ volumes 1–12, creator metadata 得能正太郎. None has been inspected. The intended corpus explains character development, directed relationships within and around idol work, stage persona and offstage conduct, ordinary, school and working life, Japanese expression, page composition and narrative pacing, and depicted performance and idol work, without importing any adaptation, recording or other idol franchise.
+The source is the Japanese collected edition of ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ volumes 1–12, creator metadata 得能正太郎; the [entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records what has been admitted. The intended corpus explains character development, directed relationships within and around idol work, stage persona and offstage conduct, ordinary, school and working life, Japanese expression, page composition and narrative pacing, and depicted performance and idol work, without importing any adaptation, recording or other idol franchise.
 
-Canonical authority is INITIAL procedure only. No literary finding, character model, owner run or independent review approval is claimed.
+This document is procedural authority; literary findings live in the readings, ledgers and studies it routes.
 
 ## 2. Evidence topology and artifact homes
 
-The [source inventory](IXIS_SOURCE_INVENTORY.md) owns twelve witness aliases in one lane, witness verification and source gaps. The twelve volumes are prospective primary witnesses after authorized admission. Apparatus (covers, colour inserts, character or unit profiles, afterwords, bonus strips, guest pages, previews) stays component-specific. Adaptations, recordings, voice dramas, translations, serialization and the creator's other works are excluded; a second edition or lane would need new witness rows and a comparison gate before any merged claim.
+The [source inventory](IXIS_SOURCE_INVENTORY.md) owns twelve witness aliases in one lane, witness verification and source gaps. The twelve volumes are primary witnesses, each from its own admission. Apparatus (covers, colour inserts, character or unit profiles, afterwords, bonus strips, guest pages, previews) stays component-specific. Adaptations, recordings, voice dramas, translations, serialization and the creator's other works are excluded; a second edition or lane would need new witness rows and a comparison gate before any merged claim.
 
 Day-one homes: method, architecture, source inventory, [person/relationship ledger](IXIS_PERSON_RELATIONSHIP_LEDGER.md), [strip-form and performance ledger](IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md), [claim ledger](IXIS_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](IXIS_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, persona, expression and qualification schemas; persona records exist because the title makes idol work the declared subject and a public role distinct from private conduct is expected to recur. The form/performance ledger tracks page composition, depicted performance and idol-work events where present. If inspection shows no strip format, the ledger continues as a page-form ledger. Neither ledger replaces full prose.
 
@@ -84,7 +84,9 @@ The independent specialist receives the same witness and full page context and w
 
 A separate critical reviewer reopens the marked sequence and a diagnostic comparison. The reviewer tests whether comic exaggeration is being read as literal state, whether a depicted performance claim exceeds what the page shows, whether a persona is being read as private disposition or the reverse, whether another idol franchise, real-world industry knowledge or any adaptation has entered the reading, and whether Japanese wording or another character's conduct limits the inference. Beyond that sequence, the reviewer challenges representative material claims across the reading: attribution, locators, horizons, knowledge states, character states, missing counterexamples and substance lost during integration. Where practicable the reviewer inspects the evidence before seeing either account. Record prior exposure, freeze predictions before revealing outcomes and identify findings that lose independent or prospective credit after exposure.
 
-The volume's ledger-update manifest is the transaction record. It lists participants, assignments, the actual separation of their contexts, access and horizon, pages each participant inspected, located observations, alternatives, review challenges and each participant's open obligations. The principal records whether each material finding is adopted, qualified, rejected or left open and reconciles the shared records once.
+Every participant's assignment carries the handoff contract's §15.2 name-evidence and §15.7–15.9 language, quotation and register requirements, without disclosing another participant's conclusions.
+
+The volume's ledger-update manifest is the transaction record. Where it would overload the reading, it is a separate `checkpoints/IXIS_VNN_CHECKPOINT.md`. It lists participants, assignments, the actual separation of their contexts, access and horizon, pages each participant inspected, located observations, alternatives, review challenges and each participant's open obligations. The principal records whether each material finding is adopted, qualified, rejected or left open and reconciles the shared records once.
 
 A reduced configuration is not pre-approved for any unit type. Interpretive roles start at `SUBSTANTIVE_ANALYSIS` and escalate individually for difficult or propagation-sensitive judgments. If the required access or independence is unavailable, record a capability blocker at the entrypoint and hold acceptance and frontier advance. [Source-reading policy](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)
 
@@ -148,6 +150,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 |---|---|---|
 | 1.0 | 2026-12-11 | INITIAL one-lane short-form idol-manga architecture; adaptations, recordings and other idol works excluded; no narrative claims |
 | 1.1 | 2026-12-12 | Made strip and comedy analysis conditional on page evidence; clarified the first-volume format review. No source admission. |
+| 1.2 | 2026-12-28 | Opening transaction after an independent foundation review (READY_WITH_LISTED_CHANGES): run state moved to the entrypoint; name-evidence fields, mandatory quotation translation, a spread locator and contributor writing requirements added; checkpoint home named. No duty changed. |
 
 ## 9. Execution and retrieval
 
