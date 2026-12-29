@@ -2,16 +2,16 @@
 title: "Girl meets Rock! — Group, Relationship and Routine Ledger"
 artifact_id: GMR_GROUP_LEDGER
 artifact_type: group_relationship_routine_ledger
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 01 (GMR-JP-V01 / GMR-TX-0001); no audio witness supplied"
-source_boundary: "Japanese collected manga V01 admitted and closed (GMR-WV-0001; 211/211 admitted occurrences inspected; i0206–i0207 V02 preview excluded); V02–V12 unadmitted; no audio witness supplied"
+authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 02 (GMR-JP-V01..V02 / GMR-TX-0001..0002); no audio witness supplied"
+source_boundary: "Japanese collected manga V01–V02 admitted and closed (GMR-WV-0001..0002; 414/414 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded); V03–V12 unadmitted; no audio witness supplied"
 created: 2026-11-07
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 ---
 
 # Group, relationship and routine ledger
@@ -107,7 +107,8 @@ Basis `S`: the reading states this direction for this ID (§5.4). Basis `O`: the
 | `GMR-REL-0022` | Ayame → Takami | O | Stage admiration and blunt accountability (`i0114`, `i0155`, `i0157`) |
 | `GMR-REL-0023` | Ayame → Momo | O | Guarded inquiry through Hatono (`i0173`) |
 | `GMR-REL-0024` | Momo → Ayame | O | No content recorded; `UNRESOLVED` |
-| `GMR-REL-0025`, `GMR-REL-0026` | Hatono ↔ Takami/Ayame | HOLD | Only Hatono → Takami (dread, `i0050`, `i0129`) and Hatono → Ayame (goodwill, `i0169`, `i0173`) are argued. The `A↔B` order would instead make the second ID a reverse tie. `RESERVED` pending the author |
+| `GMR-REL-0025` | Hatono → Takami | S | Bound at V02 closeout: dread & zero 3-year romance (`V01 i0050`, `i0129`), sharpened annoyance (`V02 i0057`, `i0065`, `i0091`, `2x`-verified `i0168` P1 twin Hatono thought bubbles) |
+| `GMR-REL-0026` | Hatono → Ayame | S | Bound at V02 closeout: revised sports-festival goodwill (`V01 i0169`, `i0173`), awkward post-live friction & accidental gossip leak (`V02 i0114`, `i0117` P1) |
 | `GMR-REL-0027` | Hatono → her mother | O | Guitar debt and domestic reciprocity (`i0009`, `i0079`) |
 | `GMR-REL-0028` | Hatono's mother → Hatono | O | Loan, noise limits, job pressure, daily care (`i0009`, `i0042`, `i0079`, `i0158`) |
 | `GMR-REL-0029` | Hatono → her father | O | Fond childhood and musical inheritance (`i0062`, `i0073`, `i0102`) |
@@ -115,11 +116,58 @@ Basis `S`: the reading states this direction for this ID (§5.4). Basis `O`: the
 
 Hatono's parents have no bound `GMR-S` ID yet (see `GMR-S-0017`–`0025`).
 
+## Volume 02 Additions & Updates (`GMR-JP-V02` / `GMR-TX-0002`)
+
+Full developed prose arguments for all Volume 02 entries reside in [GMR_JP_V02_READING.md](readings/GMR_JP_V02_READING.md) (§§4–6).
+
+### New Subjects & §15.2 Name Evidence (`GMR-S-0026`–`0038` Bound 1-to-1; `GMR-S-0039` Reserved Unassigned) + Key V01 Cast Updates
+- **`GMR-S-0026` (`水尾春一`, ruby `みずお はるいち` `i0081`/`i0095`, project transliteration `Haruichi Mizuo`):** 1st-year classmate of Takami (`i0177` P1), Hatono's middle-school peer & neighborhood Chinese-restaurant coworker (`i0094`–`i0101`); experienced guitarist leaving Volleyball Club for Light Music; deadpan/blunt (`i0167` P1); grandson of Nagai Park Regular #3 (`i0166` P2); tapped by Takami to replace Ayame in `protocol.` (`i0177` P1–P2; zero attested Mizuo→Takami irritation after `2x` ink verification of `i0168` P1).
+- **`GMR-S-0027` (`巽 玲羽` / `レイハさん`, ruby `たつみ れいは` `i0131` P2, project transliteration `Reiha Tatsumi`):** Hatono's middle-school classmate & former Student Council President; Light Music Club member at an elite Osaka prep school (`i0133` P3); pulls park pedestrians with Vaundy's `「怪獣の花唄」` (“Monster's Humming Song”, `i0142`–`i0144`), floats inter-school `合同ライブ` (“joint live”, `i0147` P3), yet harbors nocturnal patronizing disdain (`i0148` P4).
+- **`GMR-S-0028` (`ひかり先生`, hiragana `ひかり` `i0159` P3, surname `unknown`, project transliteration `Hikari-sensei`):** Tamaki Nitta's middle-school English home tutor, acoustic livehouse performer, and unconfessed first love (`i0158`–`i0162`) — resolves V01 `i0074` unnamed woman.
+- **`GMR-S-0029` (`草壁`, ruby `くさかべ` `i0182` P2, given name `unknown`, project transliteration `Kusakabe`):** Ayame's 2nd-year middle-school male classmate who bonded over starting guitar after Ayame was already practicing a relative's gifted guitar (`i0181` P1–P2), before dating `GMR-S-0030`.
+- **`GMR-S-0030` (`ハルカ`, katakana `はるか` `i0183` P2, surname `unknown`, project transliteration `Haruka`):** Middle-school girl holding hands with Kusakabe (`i0182`–`i0183`).
+- **`GMR-S-0031` (`ユウジ`, katakana `ゆうじ` `i0108` P1, surname `unknown`, project transliteration `Yūji`):** Mentioned elementary-school boy cited by bullies mocking young Ayame Morita.
+- **`GMR-S-0032` (`吉野`, unglossed kanji `reading unknown` `i0133` P1, project transliteration `Yoshino` [unverified]):** Middle-school peer Reiha suspected of bullying Hatono.
+- **`GMR-S-0033` (`村松`, unglossed kanji `reading unknown` `i0138` P2, project transliteration `Muramatsu` [unverified]):** Tanikyu High English teacher mocked by Ayame.
+- **`GMR-S-0034` (`ハルくん`, katakana `はる` `i0147` P4, project transliteration `Haru-kun`):** Boy at Hatono's school greeted via Reiha — **strictly uncollapsed from `GMR-S-0026` at Hatono's knowledge horizon**.
+- **`GMR-S-0035` (`こどおじさん`, kana `こどおじさん` `i0123` P1, project transliteration `Kodo-oji-san`):** Nagai Park Regular #1, unemployed dog-walker encouraged by Hatono's singing (`i0122`–`i0124`, `i0157`, `i0186`–`i0187`).
+- **`GMR-S-0036` (`サフラン`, katakana `さふらん` `i0123` P2, project transliteration `Saffron`):** Nagai Park Regular #2, friendly large white dog walked by `GMR-S-0035`.
+- **`GMR-S-0037` (`おばあちゃん` / `水尾くんの祖母`, kana `おばあちゃん` `i0123` P3, `みずお` `i0166` P2):** Nagai Park Regular #3 carrying seven flavors of candy; Haruichi Mizuo's grandmother.
+- **`GMR-S-0038` (`店長`, unglossed role title `reading unknown` `i0167` P2, `Manager`):** Short-staffed neighborhood Chinese restaurant owner hiring Hatono and Mizuo (`i0094`, `i0167`).
+- **`GMR-S-0039` (**RESERVED, UNASSIGNED**):** No figure bound to `GMR-S-0039`; unnumbered minor/institutional/credit figures include club advisor `先生` (“Sensei / teacher”, `i0029` P2, distinct facial design from V01 Maruta—kept uncollapsed), middle-school teacher (`i0020`), stagehand (`i0051`), Tamaki's 3rd-yr bandmates (`i0162`), Hikari's bandmate (`i0159`–`i0160`), bullies/gossips (`i0108`, `i0111`, `i0182`–`i0183`), and unglossed on-screen/credit names (`林 萌々子` `i0010` P3, `尚企画` & `中野絵美` `i0200`).
+- **V01 Cast State Updates:** **Ayame Fujii (`GMR-S-0008`)** prior elementary-school name attested as **`森田彩目`** (ruby `もりた あやめ`, project transliteration `Ayame Morita`, `i0109` P1–P2); exits `protocol.` and privately resolves to quit Light Music (`i0176`–`i0185`). **Hatono's father** visualized and speaking in nightmare memory (`i0071` P1–P2), visiting Osaka in August (withheld from Hatono by mother `i0066` P4). Newly attested homerooms/profiles: Momo `1-4 #4` b. `3/3` (`i0028`), Yūki `1-3 #5` b. `8/10` (`i0088`), Maika `1-1 #18` b. `1/3` (`i0110`), Midori `1-4 #33` b. `5/4` (`i0150`). **Kōki Takami (`GMR-S-0007`)** ranked 2nd in grade on finals (`i0079` P4). **Tamaki Nitta (`GMR-S-0009`)** `評定平均 4.8` (“GPA 4.8”, `i0032` P4), moved to Osaka for high school (`i0161` P3). Official creator Latin spellings re-verified on `i0203`: `Kuwahali` / `Tetsuo Ideuchi`.
+
+### V02 Groups (`GMR-G-0005`–`0010`), Directed Ties (`GMR-REL-0031`–`0046`), Knowledge (`GMR-K-0009`–`0017`), Ordinary Controls (`GMR-O-0007`–`0012`) & State Changes (`GMR-CG-0007`–`0013`)
+- **Groups:** `GMR-G-0005` (`はぐれ1年女子 with 新田たまき` (“Stray 1st-Year Girls with Tamaki Nitta”), `i0034`–`i0058`, one-off July 24 debut quartet — **DISSOLVED POST-LIVE**); `GMR-G-0006` (unnamed core trio `Hatono–Rin–Momo`, **ACTIVE / INCOMPLETE**, rejected three-piece `i0040` P2, Rin unilaterally targeting Ayame at `i0189` P2); `GMR-G-0003` (`sound sleep` amicably closed between Momo & Yūki `i0023`–`i0027`); `GMR-G-0004` (`protocol.` **RESTRUCTURING**: Ayame out, Takami tapping Mizuo `i0176`–`i0177`); `GMR-G-0001` (broken AV-room AC causing Kakita's heat collapse `i0029`/`i0041`, 5-band 1st-year breakup rush `i0041` P1 adding `GMR-G-0007` `モーモータイフーン`/`よーくしゃてりあ`/`Imaginary Boyfriend`, slot-limited September cultural festival ahead); non-band spaces `GMR-G-0008` (neighborhood Chinese restaurant), `GMR-G-0009` (Nagai Park regulars), `GMR-G-0010` (Reiha's elite Osaka prep Light Music Club, Volleyball Club, solo remedial Room `1-7`).
+- **Updated V01 Dyads & Knowledge/Chronology:** Bidirectional updates on V01 dyads (`Hatono↔Momo` exclusive loyalty, `Momo↔Rin` sustained distrust & bare `「厘」` (“Rin”) address `i0039`/`i0121`, `Momo↔Yūki` friendly rivalry `i0024`–`i0026`, `Momo↔Ayame` five-year `森田彩目` knot & Maika boundary `i0107`–`i0121`, `Takami↔Ayame` collapse `i0136`–`i0178`, `Hatono→Takami` [`GMR-REL-0025`] sharpened annoyance including `2x`-verified `i0168` P1 twin Hatono thought bubbles). Verified calendar `GMR-K-0009` spans late June → Wednesday July 24 live → August 21 (Day 26, eve of August 22 2nd term); `GMR-K-0010`–`0017` segregate mother-only father-visit news (`i0066` P4), reader-only two-cicada origin (`i0064`), Momo/Ayame-only `森田彩目` history (`i0108`–`i0109`, concealed from Rin/Takami), Tamaki-only Hikari-sensei past (`i0158`–`i0164`), Takami-only breakup contempt (`i0173`–`i0175`), Reiha's hidden disdain (`i0148` P4), uncollapsed `ハルくん` (`i0147` P4), and Rin's unresolved summer intelligence channels (`i0188`–`i0189`).
+- **Ordinary Controls (`GMR-O-0007`–`0012`) & State Changes (`GMR-CG-0007`–`0013`):** Domestic notes/chores, slogan tees (`i0128` P2 `びせいぶつ` (“microorganism”)), bandaged picking finger (`i0149` P3), maternal debt enforcement into 3-hour restaurant shifts (`i0092`–`i0101`, `i0125`), Midori's white Monster Energy visit (`i0126`–`i0127`), park regulars, explicit `REAL_OPPORTUNITY` withholdings (`i0066` P4, `i0074` P3, `i0121` P4, `i0138` P4) vs. `NO_OPPORTUNITY` off-stage figures (`GMR-O-0012`); causal drivers `GMR-CG-0007`–`0013` grounded in `REVEALED_NOT_NEW`, `CONTEXT`, `RESOURCE`, `KNOWLEDGE`, and `RELATIONSHIP` without assuming sudden personality flips.
+
+#### Volume 02 Directed-tie ID map (`GMR-REL-0031`–`0046`)
+
+| ID | Direction | Basis | V02 Recorded Conduct & Boundaries (reading §5.4) |
+|---|---|---|---|
+| `GMR-REL-0031` | Hatono → Mizuo | S | Awkward coworker & feared provocation → candid acceptance of deadpan decency (`i0095`–`i0101`, `i0166`–`i0167`) |
+| `GMR-REL-0032` | Mizuo → Hatono | S | Notes middle-school contrast, daily guitar hauling, and grandmother's park report (`i0101` P1, `i0125` P3, `i0166` P2) |
+| `GMR-REL-0033` | Takami → Mizuo | S | Warmly recruits classmate into Light Music and `protocol.` replacement (`i0081`, `i0177` P1–P2) |
+| `GMR-REL-0034` | Mizuo → Takami | S | Views Takami as sole club member taking music seriously (`i0099` P4; zero attested irritation per `2x` `i0168` P1) |
+| `GMR-REL-0035` | Hatono → Reiha | S | Dislikes pushiness, learns shameless presence, intuits disdain & vows payback (`i0133` P2, `i0145`–`i0146`, `i0149` P4–P5) |
+| `GMR-REL-0036` | Reiha → Hatono | S | Effusive public friendliness masking nocturnal patronizing condescension (`i0129`, `i0134`, `i0147`, `i0148` P4) |
+| `GMR-REL-0037` | Tamaki → Hikari-sensei | S | Unconfessed middle-school first love and enduring musical catalyst (`i0158`–`i0165`) |
+| `GMR-REL-0038` | Hikari-sensei → Tamaki | S | Warm, oblivious tutor affection and livehouse invitation (`i0159`–`i0160`) |
+| `GMR-REL-0039` | Rin → Ayame | S | Tactical scouting, weaponized flattery, and pro-bassist `地雷` (“landmine”) (`i0040` P4, `i0078` P2, `i0117`–`i0119`, `i0189` P2) |
+| `GMR-REL-0040` | Ayame → Rin | S | Judges Rin bizarre and naive without suspecting sabotage (`i0119` P2, `i0139` P2) |
+| `GMR-REL-0041` | Ayame → Kusakabe | S | Middle-school guitar camaraderie shattered by his dating Haruka & false peer slander (`i0181`–`i0183`) |
+| `GMR-REL-0042` | Kusakabe → Ayame | S | Enthusiastic beginner-guitar chat before drifting to date Haruka (`i0181`–`i0182`) |
+| `GMR-REL-0043` | Hatono → Park Regulars (`0035`–`0037`) | S | Accepts informal neighborhood cheer as grounding daily audience (`i0122`–`i0124`, `i0157`, `i0186`) |
+| `GMR-REL-0044` | Park Regulars (`0035`–`0037`) → Hatono | S | Warm low-stakes encouragement from `こどおじさん`, `サフラン`, and Mizuo's grandmother (`i0122`–`i0124`, `i0157`, `i0186`) |
+| `GMR-REL-0045` | Hatono → Restaurant Manager (`0038`) | S | Clumsy initial shifts turned into reliable debt-paying routine (`i0094`–`i0097`, `i0165`) |
+| `GMR-REL-0046` | Restaurant Manager (`0038`) → Hatono | S | Same-day hire and generous `まかない` (“staff meals”) (`i0094`, `i0097`, `i0165`) |
+
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01` closed)** | 16 subjects (`GMR-S-0001`–`0016`), `GMR-G-0001`–`0004` and 28 directed ties (`GMR-REL-0001`–`0024`, `0027`–`0030`) bound for `V01`; `GMR-S-0017`–`0025` and `GMR-REL-0025`/`0026` reserved pending the author; continues `V02`–`V12` |
-| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01` closed)** | `GMR-O-0001`–`0006` and `GMR-K-0001`–`0008` established in V01; longitudinal audit at `GMR_CP01 <= V03` |
-| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01` closed)** | `GMR-CG-0001`–`0006` recorded with rivals and zero imagined performance; continues `V02`–`V12` |
+| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01`–`V02` closed)** | 29 bound 1-to-1 subjects (`GMR-S-0001`–`0016`, `0026`–`0038`; `0017`–`0025` & `0039` reserved unassigned), `GMR-G-0001`–`0010`, and 46 bound 1-to-1 directed ties (`GMR-REL-0001`–`0046`) closed at `GMR-TX-0001`–`0002`; continues `V03`–`V12` |
+| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01`–`V02` closed)** | `GMR-O-0001`–`0012` and `GMR-K-0001`–`0017` established through V02; first longitudinal audit at `GMR_CP01` (`V03`) |
+| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01`–`V02` closed)** | `GMR-CG-0001`–`0013` recorded with rivals and zero imagined performance; continues `V03`–`V12` |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -127,3 +175,4 @@ Hatono's parents have no bound `GMR-S` ID yet (see `GMR-S-0017`–`0025`).
 | GMR-GH-002 | 2026-12-26 | Added handoff contract §15.2 Japanese name-evidence fields to `GMR-S-nnnn` schema at G0/G1 gate review | Ready for V01 admission; zero fictional cast or narrative findings admitted yet |
 | GMR-GH-003 | 2026-12-26 | Atomic V01 closeout (`GMR-TX-0001`) | Added `GMR-S-0001`–`0025` (full §15.2 name verification), `GMR-G-0001`–`0004`, `GMR-REL-0001`–`0030`, `GMR-K-0001`–`0008`, `GMR-O-0001`–`0006`, `GMR-CG-0001`–`0006`; `i0206`–`i0207` V02 preview strictly excluded |
 | GMR-GH-004 | 2026-12-26 | ID binding and context correction (`GMR-R-0001`, `GMR-R-0002`) | Corrects the `GMR-GH-003` totals to 16 bound subjects and 28 bound directed ties; reserves `GMR-S-0017`–`0025` and `GMR-REL-0025`/`0026`; `GMR-CG-0002` read “zero-audience release” |
+| GMR-GH-005 | 2026-12-28 | Atomic V02 closeout (`GMR-TX-0002`) | Bound `GMR-REL-0025` (`Hatono → Takami`) & `GMR-REL-0026` (`Hatono → Ayame`); added 13 1-to-1 subjects `GMR-S-0026`–`0038` (`0039` reserved unassigned) + V01 updates (`森田彩目`, father, homerooms), `GMR-G-0005`–`0010`, 16 1-to-1 directed ties `GMR-REL-0031`–`0046`, `GMR-K-0009`–`0017`, `GMR-O-0007`–`0012`, `GMR-CG-0007`–`0013`; `i0198`–`i0199` V03 preview strictly excluded |
