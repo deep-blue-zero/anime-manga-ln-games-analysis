@@ -1,0 +1,15 @@
+{
+  "series_id": "youjo-senki",
+  "stable_slug": "youjo-senki",
+  "canonical_title": "YOUJO SENKI",
+  "media": [
+    "LIGHT_NOVEL"
+  ],
+  "repository_path": "series/youjo-senki/",
+  "canonical_entrypoint": "series/youjo-senki/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "G5_T06_V2_ANALYTICAL_CORPUS",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED"
+}
