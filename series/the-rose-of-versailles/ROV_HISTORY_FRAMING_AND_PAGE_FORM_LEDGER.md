@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER
 artifact_type: historical_context_and_visual_form_ledger
 generation: ROV-G1
-version: "1.7"
+version: "1.8"
 status: canonical
-authority_scope: "Depicted-history, outside-context, chronology, narration, account, action, framing, disclosure, page-form, monologue, rendering, lettering and pattern schemas, controls, corrections, history and rose tables through volumes 01-04; the records are in ledgers/"
-source_boundary: "Japanese volumes 01-04 accepted; nothing later admitted"
+authority_scope: "Depicted-history, outside-context, chronology, narration, account, action, framing, disclosure, page-form, monologue, rendering, lettering and pattern schemas, controls, corrections, history and rose tables through volumes 01-05; the records are in ledgers/"
+source_boundary: "Japanese volumes 01-05 accepted; nothing later admitted"
 canonical_home: series/the-rose-of-versailles/ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -20,18 +20,18 @@ do_not_use_as_current_authority: false
 
 | Control | Current state | Limit |
 |---|---|---|
-| Setting named by the pages | French royal court from 1770, with Vienna and Paris | No revolution is shown to V04/i0195; the narration names the French Revolution ahead of the story (V02/i0059, V03/i0167); dates and names stand as the work presents them |
-| Referent of ばら established | OPEN after volume 04; no ばら is written of anybody in this volume, where バラ色 (“rose-coloured”) is only the colour of Rosalie’s cheeks (V04/i0084), and V02/i0097, quoted flattery, remains the one place that says ばら of a person, Antoinette | Open question ROV-Q-0001; the title and adaptations are not evidence |
-| Depicted-history records | 36 | What the pages name or show, by channel |
-| Outside-context notes | 5 | No outside historical knowledge supports a claim |
-| Chronology and historical-narration records | 45 / 43 | Dates and ages as printed; narration kept apart from character knowledge |
-| Account records | 81 | Each account stays with its source |
-| Action records | 29 | What the page shows, and what it reports |
-| Framing records | 31 | No single work-level stance is claimed |
-| Disclosure and prolepsis records | 28 | Narrated anticipation earns the analyst no credit |
-| Page layout, reading order and colour verified | Volumes 01–04: right to left, facing pages, even images on the right; colour on V01/i0001–i0004 and i0195, V02/i0001–i0005 and i0192, V03/i0001–i0003, V04/i0001–i0004 | Edition-specific; volumes 05–09 are checked at admission |
-| Inspected form, monologue and rendering instances | 57 | Selected instances, not a census |
-| Motif or imagery patterns, including roses | 20 | Counter-instances recorded with each |
+| Setting named by the pages | French royal court from 1770, with Vienna and Paris | No revolution is shown to V05/i0201; the narration names the French Revolution ahead of the story (V02/i0059, V03/i0167); dates and names stand as the work presents them |
+| Referent of ばら established | OPEN after volume 05; in this volume ばら is written only in title matter, and V02/i0097, quoted flattery, remains the one place that says ばら of a person, Antoinette | Open question ROV-Q-0001; the title and adaptations are not evidence |
+| Depicted-history records | 39 | What the pages name or show, by channel |
+| Outside-context notes | 6 | No outside historical knowledge supports a claim |
+| Chronology and historical-narration records | 56 / 46 | Dates and ages as printed; narration kept apart from character knowledge |
+| Account records | 93 | Each account stays with its source |
+| Action records | 50 | What the page shows, and what it reports |
+| Framing records | 35 | No single work-level stance is claimed |
+| Disclosure and prolepsis records | 31 | Narrated anticipation earns the analyst no credit |
+| Page layout, reading order and colour verified | Volumes 01–05: right to left, facing pages, even images on the right; colour on V01/i0001–i0004 and i0195, V02/i0001–i0005 and i0192, V03/i0001–i0003, V04/i0001–i0004, V05/i0001 and i0003 | Edition-specific; volumes 06–09 are checked at admission |
+| Inspected form, monologue and rendering instances | 69 | Selected instances, not a census |
+| Motif or imagery patterns, including roses | 23 | Counter-instances recorded with each |
 | Historical accuracy | OUT_OF_SCOPE | No accuracy finding is ever made |
 | Anime, film, stage, reception or summary comparison | OUT_OF_SCOPE | No external event, line, costume, motive, outcome or stance claim |
 
@@ -72,6 +72,7 @@ The records stand in one file per volume. A row stays in the file of the volume 
 | [V02](ledgers/ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER_V02.md) | 145 | depicted history 17 (ROV-H-0010 to ROV-H-0026); outside context 2 (ROV-OC-0002 to ROV-OC-0003); chronology 14 (ROV-T-0011 to ROV-T-0024); historical narration 13 (ROV-HN-0011 to ROV-HN-0023); account 29 (ROV-A-0016 to ROV-A-0044); action 7 (ROV-X-0005 to ROV-X-0011); framing 13 (ROV-FR-0008 to ROV-FR-0020); disclosure 11 (ROV-D-0008 to ROV-D-0018); page and sequence form 11 (ROV-F-0009 to ROV-F-0019); monologue and caption 7 (ROV-M-0003 to ROV-M-0009); rendering register 4 (ROV-R-0005 to ROV-R-0008); lettering 8 (ROV-L-0004 to ROV-L-0011); pattern 9 (ROV-FP-0005 to ROV-FP-0013) |
 | [V03](ledgers/ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER_V03.md) | 90 | depicted history 9 (ROV-H-0027 to ROV-H-0035); outside context 1 (ROV-OC-0004); chronology 10 (ROV-T-0025 to ROV-T-0034); historical narration 12 (ROV-HN-0024 to ROV-HN-0035); account 19 (ROV-A-0045 to ROV-A-0063); action 9 (ROV-X-0012 to ROV-X-0020); framing 7 (ROV-FR-0021 to ROV-FR-0027); disclosure 7 (ROV-D-0019 to ROV-D-0025); page and sequence form 6 (ROV-F-0020 to ROV-F-0025); monologue and caption 3 (ROV-M-0010 to ROV-M-0012); rendering register 1 (ROV-R-0009); lettering 2 (ROV-L-0012 to ROV-L-0013); pattern 4 (ROV-FP-0014 to ROV-FP-0017) |
 | [V04](ledgers/ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER_V04.md) | 71 | depicted history 1 (ROV-H-0036); outside context 1 (ROV-OC-0005); chronology 11 (ROV-T-0035 to ROV-T-0045); historical narration 8 (ROV-HN-0036 to ROV-HN-0043); account 18 (ROV-A-0064 to ROV-A-0081); action 9 (ROV-X-0021 to ROV-X-0029); framing 4 (ROV-FR-0028 to ROV-FR-0031); disclosure 3 (ROV-D-0026 to ROV-D-0028); page and sequence form 7 (ROV-F-0026 to ROV-F-0032); monologue and caption 3 (ROV-M-0013 to ROV-M-0015); rendering register 1 (ROV-R-0010); lettering 2 (ROV-L-0014 to ROV-L-0015); pattern 3 (ROV-FP-0018 to ROV-FP-0020) |
+| [V05](ledgers/ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER_V05.md) | 74 | depicted history 3 (ROV-H-0037 to ROV-H-0039); outside context 1 (ROV-OC-0006); chronology 11 (ROV-T-0046 to ROV-T-0056); historical narration 3 (ROV-HN-0044 to ROV-HN-0046); account 12 (ROV-A-0082 to ROV-A-0093); action 21 (ROV-X-0030 to ROV-X-0050); framing 4 (ROV-FR-0032 to ROV-FR-0035); disclosure 3 (ROV-D-0029 to ROV-D-0031); page and sequence form 5 (ROV-F-0033 to ROV-F-0037); monologue and caption 6 (ROV-M-0016 to ROV-M-0021); rendering register 1 (ROV-R-0011); lettering 1 (ROV-L-0016); pattern 3 (ROV-FP-0021 to ROV-FP-0023) |
 
 ## Rose tables
 
@@ -85,6 +86,7 @@ From page notes, not a recount of every page. Story pages only; each page is cou
 | V02 | 15: i0007, i0072, i0073, i0092, i0093, i0094, i0095, i0097, i0098, i0110, i0155, i0156, i0157, i0158, i0159 | 6: i0039, i0043 (du Barry); i0111, i0178, i0179 (the Countess de Polignac); i0132 (Jeanne) | 4: i0100, i0104 (a bunch before two guests), i0120, i0134 | 7: i0010 (a bowing man’s coat), i0033, i0059, i0070 (between Oscar and Antoinette, as on V01/i0023), i0102, i0112, i0140 | 32 |
 | V03 | 6: i0039, i0040, i0044, i0046, i0105, i0116 | 11: i0014 (Rosalie); i0028, i0029, i0030, i0031, i0032 (the Countess de Polignac, her gown); i0057, i0158 (Jeanne); i0159 (Oliva, handing a rose to Rohan); i0160, i0161 (Rohan) | 2: i0138 (wall and cut roses under a caption); i0149 (beside two voices) | 10: i0019 (a bank of roses between Oscar and Rosalie); i0068, i0072, i0107, i0140, i0165, i0171, i0180, i0182, i0189 (unnamed ladies, dress or hair) | 29 |
 | V04 | 4: i0018 and i0022 (both shared with Fersen), i0146, i0192 | 7: i0042 (Oliva); i0072, i0080, i0083 (Rosalie); i0118 (the Countess de Polignac); i0168 (André in the thief’s costume); i0194 (Louis Joseph) | 1: i0161 (the dinner table of the Jarjayes, in Oscar’s thought) | not counted, since the flower is not certain: i0011, i0035, i0123, i0136, i0148 | 12 |
+| V05 | 4: i0159 (shared with Fersen), i0165 (as Oscar imagines her), i0180, i0185 (as Louis remembers her) | 6: i0004, i0041, i0045, i0143 and i0162 (Oscar; the last with Fersen’s face); i0053 (Sophia’s panel) | 0 | not counted, since the flower or its bearer is not certain: i0093, i0110 (furniture), i0130 (a court lady’s gown), i0198 (carving); other open flowers that are no roses, as at i0110 p1 and i0111 p5, are named in reading 05, section 42 | 10 |
 
 On i0008 the roses at Antoinette's profile also touch an unnamed uniformed figure; on i0055 they frame Antoinette and Louis together. The Antoinette column joins roses worn by her with roses drawn round her. The supplementary review also saw a rose on her bodice on i0014; the page notes do not record it, so it is not counted.
 
@@ -113,6 +115,7 @@ On i0008 the roses at Antoinette's profile also touch an unnamed uniformed figur
 | V04 | i0114 p1 | ローズ (Rose) in ローズ・ベルタン (Rose Bertin, PROJECT_FORM), katakana | court ladies | the dressmaker | story; a given name on whose meaning nobody remarks |
 | V04 | i0001 | ばら (“rose” or “roses”) in ベルサイユのばら (“The Rose of Versailles”), hiragana | title of the edition | not stated | apparatus; the title returns on i0199 |
 | V04 | i0003 | “Roses” in “Les Roses de Versailles IV”, PRINTED in Latin letters, plural | French title of the edition | not stated | apparatus; settles nothing |
+| V05 | i0001 | ばら (“rose” or “roses”) in ベルサイユのばら (“The Rose of Versailles”), hiragana | title of the edition | not stated | apparatus; the title returns on i0203 and i0205; no word for a rose in the story |
 
 ## Channel and update rules
 
@@ -122,10 +125,10 @@ Append consequential records within the accepted volume transaction. Correct or 
 
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
-| ROV-HA-001 | No pages, panels, lettering, script or ruby inspected | NOT_INSPECTED at the start; 2026-12-28: V01 INSPECTED, all 198 images; V02 INSPECTED, all 194 images; V03 INSPECTED, all 211 images, i0209 last, after the exit freeze; V04 INSPECTED, all 199 images, i0196 last, after the exit freeze; V05–V09 NOT_INSPECTED | Actual mapped STILL_IMAGE inspection |
+| ROV-HA-001 | No pages, panels, lettering, script or ruby inspected | NOT_INSPECTED at the start; 2026-12-28: V01 INSPECTED, all 198 images; V02 INSPECTED, all 194 images; V03 INSPECTED, all 211 images, i0209 last, after the exit freeze; V04 INSPECTED, all 199 images, i0196 last, after the exit freeze; V05 INSPECTED, all 205 images, i0202 last, after the exit freeze; V06–V09 NOT_INSPECTED | Actual mapped STILL_IMAGE inspection |
 | ROV-HA-002 | Setting, historical narration, account structure and depicted action unverified | NOT_ASSESSED at the start; 2026-12-28: ASSESSED for V01. Chronology confirmed with an order basis; historical narration and account revised; action limited to armed force, crowds under control, beatings, arrests and deaths | First-volume review confirms, revises or simplifies the chronology, historical-narration, account and action schemas |
-| ROV-HA-003 | Referent of ばら unknown | OPEN_QUESTION; 2026-12-28: still open after V04 (ROV-Q-0001) | Established from inspected pages only, or recorded UNRESOLVED_AT_BOUNDARY |
-| ROV-HA-004 | Layout, facing pages and colour of both packaging groups unverified | NOT_ASSESSED at the start; 2026-12-28: V01 VERIFIED, right to left, facing pages, colour on i0001–i0004 and i0195; V02 VERIFIED, right to left, facing pages, colour on i0001–i0005 and i0192; V03, first volume of the second group, VERIFIED, right to left, even images on the right (i0042–i0043, i0142–i0143; title spread), colour on i0001–i0003; V04 VERIFIED, right to left, even images on the right (title spread; 58 printed page numbers), colour on i0001–i0004; V05–V09 NOT_ASSESSED | Verify before any spread, page-turn or colour claim, separately for each group |
+| ROV-HA-003 | Referent of ばら unknown | OPEN_QUESTION; 2026-12-28: still open after V05 (ROV-Q-0001) | Established from inspected pages only, or recorded UNRESOLVED_AT_BOUNDARY |
+| ROV-HA-004 | Layout, facing pages and colour of both packaging groups unverified | NOT_ASSESSED at the start; 2026-12-28: V01 VERIFIED, right to left, facing pages, colour on i0001–i0004 and i0195; V02 VERIFIED, right to left, facing pages, colour on i0001–i0005 and i0192; V03, first volume of the second group, VERIFIED, right to left, even images on the right (i0042–i0043, i0142–i0143; title spread), colour on i0001–i0003; V04 VERIFIED, right to left, even images on the right (title spread; 58 printed page numbers), colour on i0001–i0004; V05 VERIFIED, right to left, even images on the right (one face runs across the fold from i0162 to i0163; no printed page number), colour on i0001 and i0003; V06–V09 NOT_ASSESSED | Verify before any spread, page-turn or colour claim, separately for each group |
 | ROV-HA-005 | Historical accuracy | OUT_OF_SCOPE | Never assessed inside the project |
 | ROV-HA-006 | Anime, films, stage productions, general history, reception and summaries not admitted | SOURCE_SCOPE_LIMIT | No external event, line, costume, motive, outcome, stance or correction; a side-story lane would be separately governed |
 
@@ -152,6 +155,8 @@ Append consequential records within the accepted volume transaction. Correct or 
 | ROV-HC-019 | ROV-FP-0003, ROV-FP-0004 | 2026-12-28 | Continued with V03-checkpoint: ROV-FP-0003 Occurrences, Scope, Counter-instances; ROV-FP-0004 Occurrences, Scope | ROV-FP-0003: V03/i0079, i0094, i0111–i0112 and i0145–i0146: the pattern had been continued only where Antoinette is concerned; for V02 the knowledge and disclosure rows were searched and no further case was found; as in Occurrences; V02/i0061–i0063, i0145–i0146; V03/i0076, i0103–i0104 and i0130: the column stopped at volume 01; ROV-FP-0004: V02/i0088–i0089 and V03/i0057–i0060, i0096–i0097, i0158–i0161 and i0191–i0193: the same device stood in action, account and framing rows and not in this pattern row; as in Occurrences | ROV-C0060 |
 | ROV-HC-020 | ROV-F-0024, ROV-FP-0001, ROV-FP-0002, ROV-FP-0003, ROV-FP-0004, ROV-FP-0005, ROV-FP-0006, ROV-FP-0007, ROV-FP-0008, ROV-FP-0009, ROV-FP-0010, ROV-FP-0011, ROV-FP-0012, ROV-FP-0013, ROV-FP-0014, ROV-FP-0015, ROV-FP-0016, ROV-FP-0017 | 2026-12-28 | Continued with V04: ROV-F-0024 Confidence “MODERATE to HIGH”, now “MODERATE as design; the drawing of the necklace before both …”; ROV-FP-0001 Scope; ROV-FP-0002 Scope; ROV-FP-0003 Scope, Occurrences, Counter-instances; ROV-FP-0004 Scope, Occurrences, Counter-instances; ROV-FP-0005 Supported effect or OPEN; ROV-FP-0006 Scope; ROV-FP-0007 Scope; ROV-FP-0008 Scope, Occurrences, Counter-instances; ROV-FP-0009 Scope, Occurrences; ROV-FP-0010 Scope, Occurrences, Counter-instances; ROV-FP-0011 Supported effect or OPEN; ROV-FP-0012 Scope; ROV-FP-0013 Scope, Occurrences, Counter-instances; ROV-FP-0014 Supported effect or OPEN; ROV-FP-0015 Scope, Occurrences; ROV-FP-0016 Scope, Occurrences; ROV-FP-0017 Scope, Occurrences, Counter-instances | ROV-F-0024: grade brought into line with ROV-RV-0042 (V03/i0208); ROV-FP-0001, ROV-FP-0002, ROV-FP-0005, ROV-FP-0006, ROV-FP-0007, ROV-FP-0011, ROV-FP-0012: pattern row checked against V04; ROV-FP-0003: i0021–i0103; i0081; i0084; i0092–i0093; i0022–i0023; i0078; i0113–i0194; ROV-FP-0004: i0012–i0050; i0012; i0047–i0050; i0036–i0037; i0132–i0187; ROV-FP-0008: i0043–i0093; i0092–i0093; i0009; i0043; i0161–i0190; ROV-FP-0009: i0164–i0165; ROV-FP-0010: i0025–i0079; i0032; i0079; i0079; ROV-FP-0013: i0018–i0194; ROV-FP-0014: i0010–i0074; ROV-FP-0015: i0125; ROV-FP-0016: i0130; ROV-FP-0017: i0106; i0126; i0173 | ROV-C0060 |
 | ROV-HC-021 | ROV-HA-001, ROV-HA-003, ROV-HA-004 | 2026-12-28 | States stood at V03; now dated through V04 | Transaction and volume map of V04 | None |
+| ROV-HC-022 | ROV-FP-0001, ROV-FP-0002, ROV-FP-0003, ROV-FP-0004, ROV-FP-0005, ROV-FP-0006, ROV-FP-0007, ROV-FP-0008, ROV-FP-0009, ROV-FP-0010, ROV-FP-0011, ROV-FP-0012, ROV-FP-0013, ROV-FP-0014, ROV-FP-0015, ROV-FP-0016, ROV-FP-0017, ROV-FP-0018, ROV-FP-0019, ROV-FP-0020 | 2026-12-29 | Continued with V05: ROV-FP-0001 Scope; ROV-FP-0002 Scope; ROV-FP-0003 Scope, Occurrences, Counter-instances; ROV-FP-0004 Scope, Occurrences, Counter-instances; ROV-FP-0005 Supported effect or OPEN; ROV-FP-0006 Scope; ROV-FP-0007 Scope; ROV-FP-0008 Scope, Occurrences, Counter-instances; ROV-FP-0009 Scope, Counter-instances; ROV-FP-0010 Scope, Occurrences, Counter-instances; ROV-FP-0011 Supported effect or OPEN; ROV-FP-0012 Scope, Occurrences; ROV-FP-0013 Scope, Occurrences, Counter-instances; ROV-FP-0014 Supported effect or OPEN; ROV-FP-0015 Scope, Occurrences, Counter-instances; ROV-FP-0016 Scope, Occurrences, Counter-instances; ROV-FP-0017 Scope, Occurrences, Counter-instances; ROV-FP-0018 Scope, Occurrences, Counter-instances; ROV-FP-0019 Counter-instances; ROV-FP-0020 Scope, Occurrences, Counter-instances | ROV-FP-0001, ROV-FP-0002, ROV-FP-0005, ROV-FP-0006, ROV-FP-0007, ROV-FP-0011, ROV-FP-0014: i0004–i0201; ROV-FP-0003: i0014–i0098; i0104; i0109; i0113; i0153; i0158; i0165; i0167; i0183–i0186; i0192; i0201; ROV-FP-0004: i0006–i0091; i0113; i0161; i0178–i0180; ROV-FP-0008: i0011–i0041; i0110–i0113; i0126–i0129; i0139; i0152–i0155; i0170–i0174; i0188–i0190; i0195–i0196; ROV-FP-0009: i0026–i0051; ROV-FP-0010: i0067; i0079; i0088; i0173–i0174; i0180; ROV-FP-0012: i0165; ROV-FP-0013: i0004; i0041; i0045; i0053; i0143; i0159; i0162; i0165; i0180; i0185; ROV-FP-0015: i0063; i0132; i0158; i0063; i0132; ROV-FP-0016: i0061; i0113; i0132; i0159; i0193; i0113; i0132; i0159; i0193; ROV-FP-0017: i0037; i0056; i0074; i0090; i0097; i0117; i0128; i0136; i0139; i0196; i0037; i0056; i0074; i0090; i0097; i0117; i0128; i0136; i0139; i0170; i0196; i0197; ROV-FP-0018: i0049–i0065; i0130–i0133; i0137; i0165; i0179–i0183; ROV-FP-0019: i0060–i0096; i0131–i0133; i0150; i0152; i0175; i0182; ROV-FP-0020: i0006–i0088; i0109; i0118; i0144; i0156 | ROV-C0060 |
+| ROV-HC-023 | ROV-HA-001, ROV-HA-003, ROV-HA-004 | 2026-12-29 | States stood at V04; now dated through V05 | Transaction and volume map of V05 | None |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -163,3 +168,4 @@ Append consequential records within the accepted volume transaction. Correct or 
 | ROV-HH-006 | 2026-12-28 | V03 records | Records appended through volumes 01–03; totals in the control table |
 | ROV-HH-007 | 2026-12-28 | Semantic checkpoint after V03 | Cells corrected as the checkpoint lists |
 | ROV-HH-008 | 2026-12-28 | V04 records | Records appended through volumes 01–04; totals in the control table |
+| ROV-HH-009 | 2026-12-29 | V05 records | Records appended through volumes 01–05; totals in the control table |
