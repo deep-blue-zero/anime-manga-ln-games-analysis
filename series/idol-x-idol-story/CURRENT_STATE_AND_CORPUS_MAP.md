@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: IXIS-G1
-version: "2.4"
+version: "2.5"
 status: canonical
 authority_scope: "Single one-lane manga route, source admission and execution state"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -27,7 +27,7 @@ project_initialization:
     - IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md
     - IXIS_CLAIM_REVISION_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: FIRST_PASS_CLOSEOUT_SOURCE_COMPLETION_AUDIT
+  next_permitted_operation: FIRST_PASS_CLOSEOUT_LONGITUDINAL_RECONCILIATION
 sequential_execution:
   run_id: IXIS-RUN-20261228-V01-V12
   mode: continuous_sequential
@@ -35,14 +35,14 @@ sequential_execution:
   authorized_start: V01
   terminal_boundary: V12
   committed_high_water_mark: V12
-  next_candidate_operation: FIRST_PASS_CLOSEOUT_SOURCE_COMPLETION_AUDIT
+  next_candidate_operation: FIRST_PASS_CLOSEOUT_LONGITUDINAL_RECONCILIATION
   confirmation_between_units: false
   run_state: active
 ---
 
 # IDOL x IDOL STORY! — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner's 2026-12-28 instruction authorizes run **IXIS-RUN-20261228-V01-V12**: one `continuous_sequential` run over the Japanese collected volumes, authorized start V01, terminal boundary V12, one collected volume per atomic unit, no confirmation between ordinary units, followed by first-pass closeout (specialist studies, monographs, synthesis and evidence-bounded models). Committed high-water mark: **V12**, the last volume of the run. Next candidate operation: **FIRST_PASS_CLOSEOUT_SOURCE_COMPLETION_AUDIT**, the source-completion audit with which the first-pass closeout begins. The sequential reading is finished and the first pass is not: the run stays active until the closeout is done, and what it has to verify first is listed in the [V12 checkpoint](checkpoints/IXIS_V12_CHECKPOINT.md#closeout-list). The first-volume gate of architecture §8 is passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). The first test of the camp ends in V04, and the state at that boundary is summed up in a [semantic checkpoint](checkpoints/IXIS_V04_CHECKPOINT.md#semantic-checkpoint). The second assessment is prepared in V05, begins in V06 and ends in V07, and the state at that boundary is summed up in a second [semantic checkpoint](checkpoints/IXIS_V07_CHECKPOINT.md#semantic-checkpoint). The third assessment, in mixed teams, is announced and begun in V07; V08 holds its interim and the first broadcast. V09 opens its final, and V10 closes it with the order of the five teams. The state at that boundary is summed up in a third [semantic checkpoint](checkpoints/IXIS_V10_CHECKPOINT.md#semantic-checkpoint). V11 gives the leaver, the new individual list and the count of the vote, by which the stage is complete ([supplement](checkpoints/IXIS_V11_CHECKPOINT.md#semantic-checkpoint)), and announces the fourth assessment, a festival at which the two groups sing against each other. V12 gives the month of preparation and the opening of the festival, and no result; the state in which the assigned corpus breaks off is summed up in a last [semantic checkpoint](checkpoints/IXIS_V12_CHECKPOINT.md#semantic-checkpoint).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner's 2026-12-28 instruction authorizes run **IXIS-RUN-20261228-V01-V12**: one `continuous_sequential` run over the Japanese collected volumes, authorized start V01, terminal boundary V12, one collected volume per atomic unit, no confirmation between ordinary units, followed by first-pass closeout (specialist studies, monographs, synthesis and evidence-bounded models). Committed high-water mark: **V12**, the last volume of the run. Next candidate operation: **FIRST_PASS_CLOSEOUT_LONGITUDINAL_RECONCILIATION**, the reconciliation of people, relationships, knowledge, form and claims across V01 to V12. The sequential reading is finished and the first pass is not: the run stays active until the closeout is done, in the order listed in the [V12 checkpoint](checkpoints/IXIS_V12_CHECKPOINT.md#closeout-list). Its first two steps are done and stand in the [source-completion audit](audits/IXIS_SOURCE_COMPLETION_AUDIT.md): the audit itself, and a check of 252 pages by independent readers ([§10](audits/IXIS_SOURCE_COMPLETION_AUDIT.md#s10)), after which 927 of the 2,270 story pages have been seen at native size by a second reader, thirty only at half size, and 1,313 rest on one. The corrections are in the ledgers from IXIS-CR-0340 on; where a checkpoint and a later revision row differ, the row holds. The first-volume gate of architecture §8 is passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). The first test of the camp ends in V04, and the state at that boundary is summed up in a [semantic checkpoint](checkpoints/IXIS_V04_CHECKPOINT.md#semantic-checkpoint). The second assessment is prepared in V05, begins in V06 and ends in V07, and the state at that boundary is summed up in a second [semantic checkpoint](checkpoints/IXIS_V07_CHECKPOINT.md#semantic-checkpoint). The third assessment, in mixed teams, is announced and begun in V07; V08 holds its interim and the first broadcast. V09 opens its final, and V10 closes it with the order of the five teams. The state at that boundary is summed up in a third [semantic checkpoint](checkpoints/IXIS_V10_CHECKPOINT.md#semantic-checkpoint). V11 gives the leaver, the new individual list and the count of the vote, by which the stage is complete ([supplement](checkpoints/IXIS_V11_CHECKPOINT.md#semantic-checkpoint)), and announces the fourth assessment, a festival at which the two groups sing against each other. V12 gives the month of preparation and the opening of the festival, and no result; the state in which the assigned corpus breaks off is summed up in a last [semantic checkpoint](checkpoints/IXIS_V12_CHECKPOINT.md#semantic-checkpoint).
 
 Canonical root `series/idol-x-idol-story/`; identity IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！, creator metadata 得能正太郎, publisher metadata 芳文社. One source lane exists. The foundation passed an independent review on 2026-12-28 (READY_WITH_LISTED_CHANGES); its required changes are applied in the transaction that opened the lock and are listed in architecture §8. Canonical metadata is not literary analysis.
 
@@ -82,6 +82,7 @@ Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verifi
 | [V11 checkpoint](checkpoints/IXIS_V11_CHECKPOINT.md) | Participation, context history, review dispositions, recheck of the repairs, supplement to the semantic checkpoint for the third assessment, acceptance and exit freeze |
 | [V12 deep reading](readings/IXIS_V12_DEEP_READING.md) | Full argument for volume 12, with synopsis, rivals and exit state |
 | [V12 checkpoint](checkpoints/IXIS_V12_CHECKPOINT.md) | Participation, context history, review dispositions, recheck of the repairs, semantic checkpoint for the end of the assigned corpus, acceptance, exit freeze and closeout list |
+| [Source-completion audit](audits/IXIS_SOURCE_COMPLETION_AUDIT.md) | Whether the supplied corpus was read completely and in order; apparatus; defects of record and their repair; the page verification by independent readers |
 | [Producer review](IXIS_BOOTSTRAP_REVIEW.md) | Bootstrap transfer record (historical) |
 | [Entering freezes](checkpoints/IXIS_ENTERING_FREEZES.md) | What the principal knew and expected before each volume |
 
