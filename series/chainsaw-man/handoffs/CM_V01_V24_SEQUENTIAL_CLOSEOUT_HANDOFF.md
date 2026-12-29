@@ -138,7 +138,7 @@ All **`50` canonical corpus files under `series/chainsaw-man/`** exist in the re
 | Artifact ID | Analytical role and scope | Canonical target path | Delivered bytes | Verified SHA-256 |
 |---|---|---|---:|---|
 | `CM_SERIES_REGISTRY` | Local series registry descriptor | `series/chainsaw-man/.repository/series-registry.json` | `692` B | `f3cd36457ba11f66ececfa4477455ecf9256f41eace4112e2b658e07e424f2a5` |
-| `CM_CHECKPOINT_REGISTER` | Gates, transactions, checkpoints, `23` errata, `CM-RG` & `CM-MC` (`v2.37`) | `series/chainsaw-man/CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md` | `664,141` B | `6ab37a9d0f0bb56c171acc6246f6920b93183b273552440b0686dc8790de8bab` |
+| `CM_CHECKPOINT_REGISTER` | Gates, transactions, checkpoints, `23` errata, `CM-RG` & `CM-MC` (`v2.37`) | `series/chainsaw-man/CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md` | `664,355` B | `aa899e496da9489ad795a1875b075c63f7179adecea896287b3da701a43009c3` |
 | `CM_ANALYTICAL_METHOD` | Governing analytical method (`v1.2`) | `series/chainsaw-man/CM_ANALYTICAL_METHOD.md` | `15,328` B | `65d5bad8ceee95ce6d4a117ec50813b3742c21b22352a5b73e4f2e1150061c68` |
 | `CM_SYNTHESIS_ARCHITECTURE` | Governing synthesis architecture (`v1.2`) | `series/chainsaw-man/CM_SYNTHESIS_ARCHITECTURE.md` | `24,375` B | `2da30614f0733b1a61803cac4f352370e7530ce35dfb7ef3463ca0b07ceb7fca` |
 | `CM_CURRENT_STATE` | Canonical current entrypoint (`v2.36`, `run_state: completed`) | `series/chainsaw-man/CURRENT_STATE_AND_CORPUS_MAP.md` | `76,472` B | `c0b4ce809d4d613d98ff8e122c20ac4555e604eb844ce918dee7297699129954` |
@@ -162,7 +162,7 @@ All **`50` canonical corpus files under `series/chainsaw-man/`** exist in the re
 | `CM_CP14` | Canonical longitudinal checkpoint `CM_CP14` (`do_not_use_as_literary_evidence: true`) | `series/chainsaw-man/checkpoints/CM_CP14.md` | `36,536` B | `b3245198cbaff180705465e202d94474baeb6b092c43fffbb1b10e3ce64745b1` |
 | `CM_CP15` | Canonical longitudinal checkpoint `CM_CP15` (`do_not_use_as_literary_evidence: true`) | `series/chainsaw-man/checkpoints/CM_CP15.md` | `38,592` B | `ef4b9830ba5c512aa511d8b0f28f1ad1b5a15b573a855fc411093bfe3b35fed9` |
 | `CM_CP16` | Canonical longitudinal checkpoint `CM_CP16` (`do_not_use_as_literary_evidence: true`) | `series/chainsaw-man/checkpoints/CM_CP16.md` | `43,133` B | `7cec639606e0ed9c33f58e362ad212a2d1abf359df0e43d3bde7e8071b0611ce` |
-| `CM_CP17` | Canonical longitudinal checkpoint `CM_CP17` (`do_not_use_as_literary_evidence: true`) | `series/chainsaw-man/checkpoints/CM_CP17.md` | `38,154` B | `624b21cadc346c30f1f089f5ff2e45b4ec6329f94fe41c6b69fffbc49f45c469` |
+| `CM_CP17` | Canonical longitudinal checkpoint `CM_CP17` (`do_not_use_as_literary_evidence: true`) | `series/chainsaw-man/checkpoints/CM_CP17.md` | `38,302` B | `8c4dfd82e0a92eb7073e4ea70696ed972033c0649b7186e816832f5b51ef987b` |
 | `CM_JP_V01_READING` | Frozen sequential deep reading for `V01` | `series/chainsaw-man/readings/CM_JP_V01_READING.md` | `121,504` B | `76a9e8666f2afe77b46412809e08d4b6197e6b437ddbbbfabc0fde673be1f41e` |
 | `CM_JP_V02_READING` | Frozen sequential deep reading for `V02` | `series/chainsaw-man/readings/CM_JP_V02_READING.md` | `143,508` B | `39596a9e8a405ac6e6132e64767e0189ef19fd32b5945baef718b1338fa07548` |
 | `CM_JP_V03_READING` | Frozen sequential deep reading for `V03` | `series/chainsaw-man/readings/CM_JP_V03_READING.md` | `140,587` B | `32d268a73a9a3b04c2da9d925cc5ce5314f69f2d8c4e6f8292f55119127405e9` |
