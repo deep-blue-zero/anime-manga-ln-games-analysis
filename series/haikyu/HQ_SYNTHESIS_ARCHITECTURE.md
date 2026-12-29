@@ -2,16 +2,16 @@
 title: "Haikyu!! — Synthesis Architecture"
 artifact_id: HQ_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: HQ-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no narrative findings"
-source_boundary: "Metadata only: Japanese colour-edition main V01–45 plus separate 10th Chronicle and Final Guidebook; no narrative admitted"
+authority_scope: "INITIAL-generation rules for reading and synthesis; contains no narrative findings"
+source_boundary: "Japanese colour-edition main V01–V45 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. 10th Chronicle and Final Guidebook are a separately admitted lane"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 architecture_lifecycle: INITIAL
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
@@ -22,7 +22,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 This foundation is designed for a long colour-edition manga corpus in which future readings must retain individual and collective causality, relationship development, ordinary contexts, Japanese expression and graphic construction. These are analytical responsibilities anticipated from the source form and inventory, not findings about unread events.
 
-The boundary is supplied main V01–45 plus separately cataloged Chronicle and Final Guidebook. No narrative, paratext content, cast or continuity has been admitted. The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) alone routes present authority, and the [method](HQ_ANALYTICAL_METHOD.md) governs reading. Canonical status covers INITIAL rules and attributed metadata; architecture owner approval and narrative readiness are unclaimed.
+The boundary is supplied main V01–45 plus separately cataloged Chronicle and Final Guidebook. The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) alone routes present authority, and the [method](HQ_ANALYTICAL_METHOD.md) governs reading. Canonical status covers INITIAL rules and attributed metadata; gate results are recorded in the [checkpoint register](CHECKPOINT_AND_HANDOFF_REGISTER.md).
 
 Apply the [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [generic architecture](../../governance/analytical-methods/GENERIC_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_TEMPLATE.md), [reconstruction reference](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md), and the current archive/execution/handoff controls. This architecture cannot authorize a run.
 
@@ -49,9 +49,13 @@ The six initialized registers are mandatory because they have different recurrin
 | [Claim/evidence/revision ledger](CLAIM_EVIDENCE_AND_REVISION_LEDGER.md) | Retrieval, theses, rivals, changes and forecasts | Substantive argumentative prose |
 | [Checkpoint/handoff register](CHECKPOINT_AND_HANDOFF_REGISTER.md) | Transactions, freezes, roles, dependencies and acceptance | Source or synthesis completion itself |
 
-The current map, method and architecture complete the existing Markdown set. No future directory is created merely for symmetry.
+The current map, method and architecture complete the existing Markdown set.
 
-Future `readings/HQ_COL_Vnn_READING.md` holds each authorized full volume reading. Future `checkpoints/HQ_CPnn.md` holds a developed tranche reconciliation. Evidence-earned character, relationship and collective-action/form specialists use distinct homes under `studies/`; a dedicated companion comparison uses `studies/paratext/`. Future `synthesis/HQ_CONTINUOUS_SYNTHESIS.md` integrates the work, and `reconstruction/<subject-id>/` separates evidence, operational model and independent tests. These are planned homes, not existing artifacts or authorized tasks.
+**Register partitions.** Each register is one logical ledger in several files. The root file keeps the schemas, the rules and a compact current view: the rows a reader of the next volume needs. Accepted rows go to one partition per checkpoint block, `ledgers/<REGISTER>_Vaa_Vbb.md`, where they are append-only: a later change is a new row that names the old one. ID sequences run through all partitions without restarting. Rows route to the full argument in the reading and do not restate it. A volume's working set is the root files, the current partitions and the latest checkpoint.
+
+No future directory is created merely for symmetry.
+
+Future `readings/HQ_COL_Vnn_READING.md` (`artifact_type: deep_reading`) holds each authorized full volume reading. Future `checkpoints/HQ_CPnn.md` holds a developed tranche reconciliation. Evidence-earned character, relationship and collective-action/form specialists use distinct homes under `studies/`; a dedicated companion comparison uses `studies/paratext/`. Future `synthesis/HQ_CONTINUOUS_SYNTHESIS.md` integrates the work, and `reconstruction/<subject-id>/` separates evidence, operational model and independent tests. These are planned homes, not existing artifacts or authorized tasks.
 
 A specialist needs an independent question and responsibility. A new file must not duplicate an existing topical home; revision belongs in that home with history. Do not create a dossier for every name or an institution ledger for an institution not established by evidence.
 
@@ -141,7 +145,7 @@ Synthetic outputs remain labeled derived tests and never become canonical quotes
 | Gate | Acceptance evidence |
 |---|---|
 | H0 Foundation | Source/colour/paratext boundaries, all sixteen duties and operational infrastructure reviewed |
-| H1 Run/admission | Bounded owner scope, verified source/capability and OPEN precondition; absent now |
+| H1 Run/admission | Bounded owner scope, verified source/capability and OPEN precondition |
 | H2 Sequential completion | Full readings, actual page coverage and accepted atomic transactions |
 | H3 Longitudinal reconciliation | Individual/collective/relationship, timing/knowledge and form histories reconciled |
 | H4 Claim stabilization | Central retrieval tested, alternatives retained and consequential revisions propagated |
@@ -160,7 +164,7 @@ Each gate is independent. Source-complete is not synthesis-ready; a partial-boun
 
 Use SUBSTANTIVE_ANALYSIS for future readings/interpretive ledger updates, DEEP_SYNTHESIS for checkpoints, retrospective specialist studies, monographs and models/evaluation, and PREMIUM_QUALITY_FIRST for propagation-sensitive architecture and continuous synthesis. Stable mechanical mapping is BOUNDED_STANDARD, hashes ROUTINE_FAST. The [reasoning policy](../../governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md) resolves actual model settings; do not invent them.
 
-The [long-series protocol](../../governance/source-policies/MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) favors source-capable local readings/ledgers, fresh adequately supplied synthesis stages, independent review and a designated integration owner. This bootstrap has metadata/local document capability only. Verify transport, processing, STILL_IMAGE/TEXT inspection, interpretation and persistence separately under [capability routing](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md).
+The [long-series protocol](../../governance/source-policies/MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) favors source-capable local readings/ledgers, fresh adequately supplied synthesis stages, independent review and a designated integration owner. Verified capability is recorded at H1 in the checkpoint register. Verify transport, processing, STILL_IMAGE/TEXT inspection, interpretation and persistence separately under [capability routing](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md).
 
 [Handoffs](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) include base snapshot, exact complete input/output paths and digests, witness/admission/knowledge boundary, authority, owners and unresolved obligations. Return full outputs and change/evidence manifests. The integrator compares base/candidate/current, retrieves central evidence and checks that no incoming argument or counterexample was compressed away. One mutable owner per register applies even with parallel specialists.
 
@@ -195,3 +199,4 @@ Audit with methodological edge cases: uncertain simultaneity, a collective outco
 
 - **2026-11-17 — v1.2.** Assigned independent source-reading responsibilities and evidence reconciliation, and routed source-bounded character qualification to the existing role-gap record.
 - **2026-11-17 — v1.3.** Specified the permanent individual portrait path from the local subject identity key.
+- **2026-12-26 — v1.4.** Added register partitions and the reading's artifact type, and routed status statements to the entrypoint and gate records (`HQ-GR-0001`). Responsibilities, gates and lifecycle are unchanged.
