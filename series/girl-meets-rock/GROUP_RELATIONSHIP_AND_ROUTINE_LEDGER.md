@@ -2,16 +2,16 @@
 title: "Girl meets Rock! — Group, Relationship and Routine Ledger"
 artifact_id: GMR_GROUP_LEDGER
 artifact_type: group_relationship_routine_ledger
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 03 (GMR-JP-V01..V03 / GMR-TX-0001..0003); next operation GMR_CP01; no audio witness supplied"
-source_boundary: "Japanese collected manga V01–V03 admitted and closed (GMR-WV-0001..0003; 611/611 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03 0 preview pages); V04–V12 unadmitted; no audio witness supplied"
+authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 04 (GMR-JP-V01..V04 / GMR-TX-0001..0004) and GMR_CP01; next operation V05; no audio witness supplied"
+source_boundary: "Japanese collected manga V01–V04 admitted and closed (GMR-WV-0001..0004; 816/816 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03 & V04 0 preview pages); V05–V12 unadmitted; no audio witness supplied"
 created: 2026-11-07
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 ---
 
 # Group, relationship and routine ledger
@@ -215,11 +215,85 @@ Every ID binds strictly one-to-one to a single directed edge (matching [GMR_JP_V
 | `GMR-REL-0069` | Gen Tōno → Haruichi Mizuo (`POST_FREEZE_BONUS`) | S | Quiet mutual awkwardness left alone together (`i0190` P3) |
 | `GMR-REL-0070` | Haruichi Mizuo → Gen Tōno (`POST_FREEZE_BONUS`) | S | Equally silent, wordless coexistence alone in clubroom (`i0190` P3) |
 
+## Volume 04 Additions & Updates (`GMR-JP-V04` / `GMR-TX-0004`)
+
+Full developed character, group, institutional, and ordinary-life prose resides in [GMR_JP_V04_READING.md](readings/GMR_JP_V04_READING.md) (§§3, 5).
+
+### Entering Identity Resolutions & Strict 1-to-1 New Subjects (`GMR-S-0049`–`0066`; §15.2 Printed-Ruby-Only)
+- **Prior-ID Merges & Script Upgrades:** `GMR-S-0048` (V03 unnamed pleading clubmate) **merges into `GMR-S-0006` (`柿田駿` / `かっきー`, Shun Kakita)** (`i0004`, `i0011` P2–P4; `0010` remains Maika Nogi). `GMR-S-0034` (`ハルくん` (“Haru-kun”)) **merges into `GMR-S-0026` (`水尾春一`, Haruichi Mizuo)** (`i0183` P1–P3, resolving `GMR-D-0008`). `GMR-S-0015` (`るり`/`るりちゃん`) resolves as **`真島るり`** (`まじま るり`, Ruri Majima, `i0015` P1 `2x`, `i0146` P2 `2x`). `GMR-S-0027` (`巽 レイハ`) upgrades to verified full kanji **`巽 玲羽`** (`たつみ れいは`, Reiha Tatsumi, `i0173` P2 `2x`).
+- **New Strict 1-to-1 Subjects (`GMR-S-0049`–`0066`; `0017`–`0025` & `0039` remain reserved unassigned; `GMR-DEP-0005` executed for Hatono's mother/father):**
+
+| ID | Attested Script | Verified Ruby / Kana | Latin / Transliteration | V04 Role & Frontier |
+|---|---|---|---|---|
+| `GMR-S-0049` | `吉田佳織` (`佳織`/`吉田さん`) | `よしだ かおり` (`i0019` P1) | `Kaori Yoshida` (proj.) | Class `1-2`, `吉田商店` (“Yoshida Shōten”) Gt; confesses & dates Kakki (`i0051`–`i0060`); unaware of Rin's scheme |
+| `GMR-S-0050` | `牧田宗平` (`牧田`/`牧田くん`) | `まきた そうへい` (`i0045` P2, `i0048` P3 `2x`) | `Sōhei Makita` (proj.) | Resolves V03 unglossed `牧田`; `るりるり帝国` Dr, Rin's unexplained operative (`i0048` P3, `i0116` P2); V01 `1531 牧田` link `UNRESOLVED` |
+| `GMR-S-0051` | `矢部` | `やべ` (`i0011` P4, `i0015` P2); given `unknown` | `Yabe` (proj.) | Former `吉田商店` peer-praised acoustic Gt/Vo who quit for girlfriend (`i0011` P4) |
+| `GMR-S-0052` | `八車` | `やぐるま` (`i0014` P2 `2x`); given `unknown` | `Yaguruma` (proj.) | `Color Circuit` Gt (`i0014` P2, `i0093` P2) |
+| `GMR-S-0053` | `古旗` | `ふるはた` (`i0014` P2 `2x`); given `unknown` | `Furuhata` (proj.) | `Color Circuit` Ba (`i0014` P2, `i0093` P2) |
+| `GMR-S-0054` | `色川` | `いろかわ` (`i0014` P2 `2x`); given `unknown` | `Irokawa` (proj.) | `Color Circuit` Dr (`i0014` P2, `i0093` P2) |
+| `GMR-S-0055` | `進藤` | `しんどう` (`i0015` P1 `2x`); given `unknown` | `Shindō` (proj.) | `るりるり帝国` Gt/Key (`i0094` P3); holdover `i0118` P1 `2x`; crepe queue `i0195` (`POST_FREEZE_BONUS`) |
+| `GMR-S-0056` | `西山` | `にしやま` (`i0015` P1 `2x`); given `unknown` | `Nishiyama` (proj.) | `るりるり帝国` Ba (`i0015` P1); `protocol.` crowd `i0113`; crepe queue `i0195` (`POST_FREEZE_BONUS`) |
+| `GMR-S-0057` | `鶴 亜沙加` (`鶴先輩`) | `つる あさか` (`i0096` P1, `i0115` P1) | `Asaka Tsuru` (proj.) | 2nd-yr Light Music President contender (`i0096`–`i0098`); critiques `protocol.` double standards, stays for Heartbreak (`i0115`, `i0122` P3) |
+| `GMR-S-0058` | `亀屋` (elder brother) | `かめや` (`i0098` P2); given `unknown` | `Kameya (elder brother)` (proj.) | Off-panel 2nd-yr President contender half of `亀屋兄妹` (“Kameya siblings”, `i0098` P2) |
+| `GMR-S-0059` | `亀屋` (younger sister) | `かめや` (`i0098` P2); given `unknown` | `Kameya (younger sister)` (proj.) | Off-panel sister half of `亀屋兄妹` (“Kameya siblings”, `i0098` P2) |
+| `GMR-S-0060` | Unnamed suited adult man | Name `unknown` (`i0113` P3 `2x`) | `unknown` | Takami mid-song memory warning `「あいつみたいになるなよ」` (“don't become like him”); identity `UNRESOLVED` |
+| `GMR-S-0061` | Hatono's mother (`お母さん`/`母`) | Personal name `unknown` (`i0168` P1, `i0126` P7) | `unknown` | Bound 1-to-1 per `GMR-DEP-0005`; montage `i0126` P7; actively enforces Saturday bed rest in Osaka Kansai-ben (`i0168` P1) |
+| `GMR-S-0062` | Hatono's father (`お父さん`/`父`) | Personal name `unknown` (`i0126` P7; active V03) | `unknown` | Bound 1-to-1 per `GMR-DEP-0005`; V04 static montage `i0126` P7 & gifted `OverDrive OD-3` (`NO_OPPORTUNITY` for personal name) |
+| `GMR-S-0063` | `二階堂まわり` (`まわりちゃん`) | `にかいどう まわり` (`i0173` P1 `2x`) | `Mawari Nikaidō` (proj.) | Shichidō High junior (`ゑ` (“we”) shirt `i0171`/`i0174`), dragged by Reiha, tours Animal Kingdom rapturously (`i0191` P3) |
+| `GMR-S-0064` | Unnamed blond TV rock vocalist | Name `unknown` (`i0167` P1 `2x`) | `unknown` | Morning TV Budōkan rock frontman visually resembling Takami (`i0167` P1); tie to `0060` strictly `UNRESOLVED` |
+| `GMR-S-0065` | `れな` / `RENA` | `れな` (`V01 i0162`); fan `RENA` (`i0089` P1) | `RENA` (fan Latin) | Promoted 1-to-1 from V01 mention; greets Takami before `protocol.` (`i0095` P3) |
+| `GMR-S-0066` | `れいか` / `REIKA` | `れいか` (`V01 i0162`); fan `REIKA` (`i0089` P1) | `REIKA` (fan Latin) | Promoted 1-to-1 from V01 mention; paired with `RENA` (`i0089` P1, `i0095` P3) |
+
+### V04 Groups (`GMR-G-0015`–`0019`), Knowledge (`GMR-K-0029`–`0041`), Ordinary Controls (`GMR-O-0019`–`0024`) & State Changes (`GMR-CG-0021`–`0029`)
+- **Updated & New Groups:** `GMR-G-0011` (`はーとぶれいく` (“Heartbreak”): Ayame studio/tech, Momo scheduling/MC, Rin unauthorized scheming, Hatono rhythm guitar / vocal fronting; four divided debut motives `i0140`–`i0147`); `GMR-G-0004` (`protocol.` all-male idol reframing `i0115`, Takami wound `i0113` P3); `GMR-G-0003` (`sound sleep` post-festival reunion offer `i0179`); `GMR-G-0010` (`七道高校 軽音部` (“Shichidō High School Light Music Club”), `i0183` P2); `GMR-G-0013` (full `Color Circuit` & `るりるり帝国` rosters + `山添悟弾き語り` (“Satoru Yamazoe Acoustic Solo”), `ハッセーズ`, `富豪のフジイ` [`富豪` reading `unknown`], `F.Y.B.`); `GMR-G-0014` (Class 1-7 morning play clean, zero Heartbreak conflict). **NEW:** `GMR-G-0015` (`吉田商店` (“Yoshida Shōten”) → proleptic `フライデーナイツ` (“Friday Nights”, `ヨンス発案` (“proposed by Yonsu”), `i0064` P1; wryly counterpointing `i0063` P2 `「好きな音楽演奏ドラゴン」` (“Favorite Music Playing Dragon”))); `GMR-G-0016` (Class `1-4` & `どうぶつKINGDOM` (“Animal Kingdom”), `i0035`–`i0042`, `i0090`, `i0191` P3); `GMR-G-0017` (Class `1-2` Whac-A-Mole, `1-3` Waffle booth, `1-5` Haunted House); `GMR-G-0018` (Cultural Festival Committee, Illustration Club, Tamaki 3rd-yr play, Computer Club `POST_FREEZE_BONUS`); `GMR-G-0019` (`studio BEM` / `BEMなんば` commercial rehearsal facility, `i0066`–`i0086`).
+- **Chronology & Epistemic Bounds (`GMR-K-0029`–`0041`):** Retroactive 8th-grade broom guitar (`i0131`), 9th-grade May–Aug Mizuo–Reiha dating (`i0186`), April–July Yonsu–Rin LINE arc (`i0007`–`i0011`); forward Wed Sept 4 (`i0027`) → Thu Sept 5 (`i0033`) → Sept 7–8 build → Mon Sept 9 (`i0039`) → Thu Sept 12 (storage room, slot transfer, `19:00`–`21:00` `studio BEM` [`~18:55` `i0069` P2 / cropped `i0070` P2 → `19:58` → `20:10` → `20:15`]) → Fri Sept 13 (Day 1: `10:00` Ruri, `12:00` Class 1-7 play, `13:30` `protocol.`, `14:00`–`14:15` Heartbreak debut, Mizuo praise, fever) → Sat Sept 14 (Day 2: `37.3℃`, `14:00` Reiha & Mawari, Tamaki play & Maika offer, `9月14日 土曜日 15:02` (“Saturday, September 14, 15:02”) & `36.0℃`, Reiha–Mizuo–Takami confrontation, `16:30`/`17:00` PA call, four-way corridor collision — `GMR-FREEZE-V04-MAIN-EXIT` `i0191`). Locks `0030`–`0041` segregate `フライデーナイツ` (“Friday Nights”) prolepsis, `POST_FREEZE_BONUS`, `プランY` (“Plan Y”), Rin–Taguchi cousin tie, Makita motive & `あの「計画」` (“that ‘Plan’”), Takami's suited man, live reception splits, Momo's fever-vs.-romance panic, Mizuo–Reiha history, Midori's drawing, `夏帆`/After-Festival `NO_OPPORTUNITY`, and `PARATEXT_QA`.
+- **Ordinary Controls (`GMR-O-0019`–`0024`) & State Changes (`GMR-CG-0021`–`0029`):** Studio rules (`5分前から片付け` (“clean up 5 minutes before end”)) & `2x` `i0077` P3 drinks (Rin `はと麦茶` (“Job's tears tea”), Momo `スーパー Big コーラ` (“Super Big Cola”), Hatono cocoa can, Ayame `うまい水` (“Tasty Water”)); bodily limits (`快眠` (“Good Sleep”) insomnia, `37.3℃`→`36.0℃` fever, maternal Osaka-ben work-morning authority `i0168` P1, Momo's grief over broken `バビルサ` (“babirusa”) tusk `i0158` P1); quieter controls (Midori `帰宅部` (“go-home club”) autonomy `i0092`, Yonsu wingman warmth, `i0081` P4 Momo–Mizuo–Tōno lounge chat, Mizuo haunted-house fun, Mawari Animal Kingdom joy); 8th-grade perceived-solitude control (`i0131`); `REAL_OPPORTUNITY` (`0023`: Ayame zero move on Rin, Hatono gossip refusal, Midori club refusal, Mizuo calm, live guitar/drum/viewer flaws) vs. `NO_OPPORTUNITY` (`0024`: `夏帆`/`性的カスタマーズ` post-`i0191`, Maika/Suda/Maruta/father active dialogue). Multi-factor causal state changes `GMR-CG-0021`–`0029` recorded across all major shifts.
+
+#### Volume 04 Directed-tie ID map (`GMR-REL-0071`–`0103`; Reconciling `GMR-REL-0063`–`0064`)
+
+Every ID binds strictly one-to-one to a single directed edge (matching [GMR_JP_V04_READING.md §5.3](readings/GMR_JP_V04_READING.md)). `GMR-REL-0075`–`0076` explicitly absorb/supersede V03 anonymous-horizon ties `GMR-REL-0063`–`0064` upon `GMR-S-0048` → `GMR-S-0006` resolution. Ties `0101`–`0103` carry strict `POST_FREEZE_BONUS` segregation (`i0193`–`i0197`).
+
+| ID | Direction | Basis | V04 Recorded Conduct & Boundaries (reading §5.3) |
+|---|---|---|---|
+| `GMR-REL-0071` | Kaori Yoshida (`0049`) → Kakki (`0006`) | S | Childhood love → confession (`i0051`) → hurt flight (`i0052`) → reciprocated dating (`i0060`, `i0122`, `i0181`, `i0064` prolepsis) |
+| `GMR-REL-0072` | Kakki (`0006`) → Kaori Yoshida (`0049`) | S | Oblivious `「佳織」` (“Kaori”) → panic rejection (`i0052`) → Yonsu-catalyzed confession (`i0058`–`i0060`) → dating through graduation |
+| `GMR-REL-0073` | Kaori Yoshida (`0049`) → Yonsu (`0005`) | S | Middle-school aversion & jealousy (`i0019`, `i0029`) → horrified flight (`i0054`) → blunt nagging (`i0122` P4) & band continuity |
+| `GMR-REL-0074` | Yonsu (`0005`) → Kaori Yoshida (`0049`) | S | Accepts lyric critique (`i0024`), misread comfort (`i0053`–`i0054`), selflessly helps unite her with Kakki (`i0058`–`i0060`) |
+| `GMR-REL-0075` | Kakki (`0006`) → Yonsu (`0005`) | S | **Absorbs/supersedes V03 `GMR-REL-0063` (`0048→0005`).** Best friend (`i0037`), praises vocals (`i0023` P1), heeds romantic counsel (`i0060`) |
+| `GMR-REL-0076` | Yonsu (`0005`) → Kakki (`0006`) | S | **Absorbs/supersedes V03 `GMR-REL-0064` (`0005→0048`).** Authentic wingman loyalty talking Kakki into confessing (`i0059`–`i0060`) |
+| `GMR-REL-0077` | Rin (`0003`) → Kaori Yoshida (`0049`) | S | Train grooming & Yonsu LINE bait (`i0030`–`i0033`), harvests heartbreak for slot (`i0055`–`i0057`), expects post-festival success (`i0058`) |
+| `GMR-REL-0078` | Kaori Yoshida (`0049`) → Rin (`0003`) | S | Trusts Rin as confidante (`i0032`, `i0055`–`i0057`), backs slot transfer from gratitude (`i0062` P2); wholly unaware of manipulation |
+| `GMR-REL-0079` | Rin (`0003`) → Sōhei Makita (`0050`) | S | Deploys Makita for gym storage lure (`i0045`–`i0050`) & `斥候` (“scout”) reporting (`i0116` P2); leverage `UNRESOLVED` |
+| `GMR-REL-0080` | Sōhei Makita (`0050`) → Rin (`0003`) | S | Dutiful compliance without knowing Rin's scheme (`i0048` P3 `2x`); motive strictly `UNRESOLVED` |
+| `GMR-REL-0081` | Rin (`0003`) → Ryūya Taguchi (`0040`) | S | Enforces school secrecy over first-cousin bond (`i0082`–`i0084` `2x`), flashes rare `「ペッ」` (“bleh [tongue-out SFX]”) (`i0084` P3) |
+| `GMR-REL-0082` | Ryūya Taguchi (`0040`) → Rin (`0003`) | S | Spots AV-room spying (`i0025` P3, `i0067` P3), confronts `厘ちゃん` (“Rin-chan”) off-campus (`i0082`–`i0085`), notes sharp childhood change |
+| `GMR-REL-0083` | Asaka Tsuru (`0057`) → Takami (`0007`) | S | Political meritocracy probe (`i0096`–`i0097`); notes gendered exoneration, calls `protocol.` predictable (`i0115` P3) |
+| `GMR-REL-0084` | Takami (`0007`) → Asaka Tsuru (`0057`) | S | Polite `っす` (“clipped deferential copula”) deflection (`i0096`–`i0097`), coolly tags her as President contender (`i0098` P2) |
+| `GMR-REL-0085` | Kakki (`0006`) → Hatono (`0001`) | S | `La Cittadella` remorse + admiration for empty-classroom effort (`i0028`) driving voluntary slot cession (`i0062`); thrilled in thought (`i0136` P1) |
+| `GMR-REL-0086` | Hatono (`0001`) → Kakki (`0006`) | S | Non-resentful warmth: gratitude montage (`i0126` P6) & Class `1-2` Whac-A-Mole visit (`i0158` P4) |
+| `GMR-REL-0087` | Reiha Tatsumi (`0027`) → Haruichi Mizuo (`0026`) | S | Volatile 9th-grade May–Aug ex-girlfriend (`i0186` P1), visits via grandmother (`i0184`), explodes at hesitation & pushes joint live (`i0185`–`i0187`) |
+| `GMR-REL-0088` | Haruichi Mizuo (`0026`) → Reiha Tatsumi (`0027`) | S | Rare repulsed grimace (`i0184` P2 `2x`), guarded bare `「レイハ」` (“Reiha”), rejects friend framing (`「いや…」` (“No…”), `i0185` P4) |
+| `GMR-REL-0089` | Reiha Tatsumi (`0027`) → Mawari Nikaidō (`0063`) | S | High-handed escort (`i0173` P3), indifferent to solo wandering (`i0176`), forgets Mawari completely at departure (`i0189` P1) |
+| `GMR-REL-0090` | Mawari Nikaidō (`0063`) → Reiha Tatsumi (`0027`) | S | Unintimidated blunt junior (`「しばくぞクソギャル」` (“I'll smack you, you shitty gyaru”), `i0173` P4); politely slips away (`i0176`) |
+| `GMR-REL-0091` | Reiha Tatsumi (`0027`) → Takami (`0007`) | S | Approves Takami adopting joint live (`i0188` P1) while mocking Tanikyū's overall level (`i0188` P2) |
+| `GMR-REL-0092` | Takami (`0007`) → Reiha Tatsumi (`0027`) | S | Recognizes Shichidō model background (`i0183` P2), dry amusement (`i0187` P1), pragmatically accepts joint-live pitch (`i0188` P1) |
+| `GMR-REL-0093` | Unnamed Suited Man (`0060`) → Takami (`0007`) | S | Memory warning `「項希は」` (“Kōki…”) / `「あいつみたいになるなよ」` (“don't become like him”, `i0113` P3 `2x`); identity & `「あいつ」` (“that guy”) `UNRESOLVED` |
+| `GMR-REL-0094` | Takami (`0007`) → Unnamed Suited Man (`0060`) | S | Internalized cautionary weight intruding mid-song (`i0113` P2–P3; illuminates `GMR-D-0007`) |
+| `GMR-REL-0095` | Hatono (`0001`) → Kaori Yoshida (`0049`) | S | Fair-minded empathy refusing Yonsu gossip (`i0019`–`i0021`); gratitude montage (`i0126` P6) |
+| `GMR-REL-0096` | Kaori Yoshida (`0049`) → Hatono (`0001`) | S | Trusts Hatono with venting (`i0019`–`i0020`), attends debut, silently marvels in thought at perceived vocal loudness (`i0136` P1, dotted thought tail) |
+| `GMR-REL-0097` | Ruri Majima (`0015`) → Momo (`0002`) | S | Warm peer solidarity rushing in with Yūki (`i0121` P2–P3) & reacting in awe (`i0145` P1) |
+| `GMR-REL-0098` | Momo (`0002`) → Ruri Majima (`0015`) | S | Mutual given-name closeness (`「るり」` (“Ruri”), `i0015` P1), cheers Day 1 set (`i0094`–`i0095`) |
+| `GMR-REL-0099` | Mawari Nikaidō (`0063`) → Momo (`0002`) | S | Indirect ecstatic devotion to Momo's `どうぶつKINGDOM` exhibit (`i0191` P3) |
+| `GMR-REL-0100` | Momo (`0002`) → Mawari Nikaidō (`0063`) | S | Polite closing-time ushering (`i0191` P3), unaware of Mawari's Shichidō/Reiha tie |
+| `GMR-REL-0101` | Ryūya Taguchi (`0040`) → Yonsu (`0005`) (`POST_FREEZE_BONUS`) | S | Kind accompaniment to Computer Club meme exhibit (`i0196`–`i0197`), inadvertently deflating him via dating history |
+| `GMR-REL-0102` | Yonsu (`0005`) → Ryūya Taguchi (`0040`) (`POST_FREEZE_BONUS`) | S | Tearful rescue gratitude (`i0197` P3) followed by comic deflation (`i0197` P4) |
+| `GMR-REL-0103` | Sōhei Makita (`0050`) → Ruri Majima (`0015`) (`POST_FREEZE_BONUS`) | S | Voluntary devoted crepe tribute queue with Shindō & Nishiyama (`i0195` P2) |
+
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01`–`V03` closed)** | 38 bound 1-to-1 subjects (`GMR-S-0001`–`0016`, `0026`–`0038`, `0040`–`0048`; `0017`–`0025` & `0039` reserved unassigned), `GMR-G-0001`–`0014`, and 70 bound 1-to-1 directed ties (`GMR-REL-0001`–`0070`, `0065`–`0070` `POST_FREEZE_BONUS`) closed at `GMR-TX-0001`–`0003`; next: `GMR_CP01` |
-| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01`–`V03` closed)** | `GMR-O-0001`–`0018` and `GMR-K-0001`–`0028` established through V03; longitudinal audit immediately due at `GMR_CP01` |
-| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01`–`V03` closed)** | `GMR-CG-0001`–`0020` recorded with rivals and zero imagined performance; continues after `GMR_CP01` |
+| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01`–`V04` closed)** | `54` active distinct 1-to-1 subjects (`56` allocated IDs `0001`–`0016`, `0026`–`0038`, `0040`–`0066` minus `2` merged aliases `0034`→`0026` & `0048`→`0006`; `0017`–`0025` & `0039` reserved unassigned; `GMR-DEP-0005` bound `0061`–`0062`), `GMR-G-0001`–`0019`, and `103` recorded 1-to-1 directed-tie IDs (`101` active distinct edges after `0075`–`0076` supersede V03 `0063`–`0064`; `0065`–`0070` & `0101`–`0103` `POST_FREEZE_BONUS`) closed at `GMR-TX-0001`–`0004`; next: `V05` |
+| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01`–`V04` closed)** | `GMR-O-0001`–`0024` and `GMR-K-0001`–`0041` established through V04; next longitudinal audit at `GMR_CP02` (`<= V06`) |
+| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01`–`V04` closed)** | `GMR-CG-0001`–`0029` recorded with rivals and zero imagined performance; continues through `V05`–`V12` |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -229,3 +303,4 @@ Every ID binds strictly one-to-one to a single directed edge (matching [GMR_JP_V
 | GMR-GH-004 | 2026-12-26 | ID binding and context correction (`GMR-R-0001`, `GMR-R-0002`) | Corrects the `GMR-GH-003` totals to 16 bound subjects and 28 bound directed ties; reserves `GMR-S-0017`–`0025` and `GMR-REL-0025`/`0026`; `GMR-CG-0002` read “zero-audience release” |
 | GMR-GH-005 | 2026-12-28 | Atomic V02 closeout (`GMR-TX-0002`) | Bound `GMR-REL-0025` (`Hatono → Takami`) & `GMR-REL-0026` (`Hatono → Ayame`); added 13 1-to-1 subjects `GMR-S-0026`–`0038` (`0039` reserved unassigned) + V01 updates (`森田彩目`, father, homerooms), `GMR-G-0005`–`0010`, 16 1-to-1 directed ties `GMR-REL-0031`–`0046`, `GMR-K-0009`–`0017`, `GMR-O-0007`–`0012`, `GMR-CG-0007`–`0013`; `i0198`–`i0199` V03 preview strictly excluded |
 | GMR-GH-006 | 2026-12-28 | Atomic V03 closeout (`GMR-TX-0003`) | Added 9 1-to-1 subjects `GMR-S-0040`–`0048` (`夏帆` reading `unknown`; `GMR-S-0048` strictly unnamed) + V01–V02 updates (`ハル`, Kawasaki father), `GMR-G-0011`–`0014` (`はーとぶれいく` (“Heartbreak”), full `protocol.`, `性的カスタマーズ` (“Sexual Customers”)), 24 1-to-1 directed ties `GMR-REL-0047`–`0070` (`0065`–`0070` `POST_FREEZE_BONUS`), `GMR-K-0018`–`0028`, `GMR-O-0013`–`0018`, `GMR-CG-0014`–`0020`; `0` Vol. 4 preview exclusions |
+| GMR-GH-007 | 2026-12-29 | Atomic V04 closeout (`GMR-TX-0004`) | Merged `0048`→`0006` (Kakki) & `0034`→`0026` (Mizuo), resolved `0015`→`真島るり`, upgraded `0027`→`巽 玲羽`; added `18` 1-to-1 subjects `GMR-S-0049`–`0066` (`GMR-DEP-0005` bound `0061`–`0062`), `GMR-G-0015`–`0019`, `33` 1-to-1 directed ties `GMR-REL-0071`–`0103` (`0075`–`0076` absorbing V03 `0063`–`0064`; `0101`–`0103` `POST_FREEZE_BONUS`), `GMR-K-0029`–`0041`, `GMR-O-0019`–`0024`, `GMR-CG-0021`–`0029`; `0` Vol. 5 preview exclusions |
