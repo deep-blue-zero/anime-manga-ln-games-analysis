@@ -47,6 +47,7 @@ macrp_run:
   held_artifacts:
   - COTE_CURRENT_STATE_AND_CORPUS_MAP.md
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
+  - 04 Year 3 Rolling Second Pass/03 Rolling Ledgers/ (B claim revision drafts only)
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
   next_action: Continue the remaining independent examinations. Check the full findings head before reconciliation.

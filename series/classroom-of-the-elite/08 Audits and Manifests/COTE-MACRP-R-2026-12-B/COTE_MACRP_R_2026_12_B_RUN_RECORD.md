@@ -30,6 +30,7 @@ macrp_run:
   held_artifacts:
   - COTE_CURRENT_STATE_AND_CORPUS_MAP.md
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
+  - 04 Year 3 Rolling Second Pass/03 Rolling Ledgers/ (B claim revision drafts only)
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
   next_action: Continue the remaining independent examinations. Check the full findings head before reconciliation.
@@ -43,8 +44,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
-  last_audited_head: d0af58e69d96303fb0b50bd95ebf3e2873cefdc2
-  last_verified_checkpoint: "2H \xB7 Address, consent and independent action on d0af58e69d96303fb0b50bd95ebf3e2873cefdc2"
+  last_audited_head: 5ac9d0d3a86a4dabe1590e13d89a71507c3f6f9a
+  last_verified_checkpoint: "2I \xB7 Private evidence, knowledge and initiative on 5ac9d0d3a86a4dabe1590e13d89a71507c3f6f9a"
   evaluation_readiness: PENDING_ANALYSIS
 ```
 
@@ -615,6 +616,163 @@ The first exchange with Hashimoto has an express exemption. His words then do no
 Airi can be frightened, need someone to stay beside her and still decide whom to refuse. Kiyotaka offers to convey an answer. She declines and gives it herself. Yamauchi confounds his expectation of blame. At the study meeting Kiyotaka offers to ask the others. In the later scene Airi insists on friendship after Keisei redirects her. It is safe to retain the earlier reading’s distinction between her initiative and being enrolled on her behalf. It would be a loss to omit the practical help, including the easing of the demand to use given names (PS29-05).
 
 
+## Independent work · 2J
+
+These are proposals from separate examinations of the same locked comparison set. The Japanese observations preceded disclosure of earlier claims to each C, Q, S and G participant. Details in the receipts limit those claims of independence. Cumulative specialist agreement on one event does not add corroboration. No disposition or authority change at this point.
+
+- [Paired character reports](RECEIPTS_C_2J.md) · C36 through C42, 28 analytical files and 6,878 lines. [Rule and citation matrix](CHARACTER_CHECKS_2J.md) · 494 of 494 structured entries with direct tests, including all 103 rules, motives and written speech entries in this group. The reader's reported checks, complete display ranges and unresolved references are distinguished.
+- [Qualification](RECEIPTS_Q_2J.md) · Q31 through Q37, 50 labels including 0 earlier deferrals. One row is provisionally positive. Identity and evidence limits require adjudication.
+- [Synthesis and dependency](RECEIPTS_S_2J.md) · S31 through S36, 22 analytical files and 10,922 lines. [Combined survey](REVIEW_SURVEY_2J.md) gives the component counts, with pointers to adverse evidence and controls.
+- [Principal witness checks](PRINCIPAL_REVIEW_2J.md) examine contested and retained points after the independent returns.
+
+The additional tests for potential subjects were prepared independently before changes to the portraits or models. These commitments can include subjects later deferred. They do not qualify anyone. Custody and exposure follow the earlier D records.
+
+| Design packet | Detached custodian | Declared items | SHA-256 commitment |
+|---|---|---|---|
+| D15 | design15 | 59 | 5c4dbc76cea2c41ee15d6a9f5fe92595d61da37ac0ebe9f6da0f7a40fa37a48c |
+| BD01 | contrast1 | 21 | 8ec679dacf541d918158ae0e75bd4d5fb5653278df75d572c66066029b6e1af1 |
+| BD02 | contrast2 | 19 | 74ffa7015e7dd7db6a8b892a6b3bc83916abf28decac2130f1081675ab1ca153 |
+| BD03 | contrast3 | 16 | 17d636d365fb3a9e5aecfe6e5e8cc1e67621d80b049010ba6d9010ff08a46e28 |
+
+
+
+BD sets add a shared hypothetical contrast for each routed subject. The designer varies one condition within a case and gives the same problem to several subjects, with a separate evidentiary basis for each. This lets the review test warranted agreement as well as difference, including for people with too little evidence for a strict earlier encounter.
+
+### Two pieces of first-person evidence for Sakura
+
+Sakura Airi’s portrait gets something important right. Loneliness and difficulty with contact can coexist. Airi’s own monologue goes further than the cited passage. The line about becoming herself by wearing a mask is the tenth of twenty-two paragraphs. She goes on to ask whether other people have to pretend. She insists that she can manage alone twice, breaks off, then expresses her wish for somebody with whom to connect. Her questions and interruption matter to the speech profile as well as the portrait’s opening argument.
+
+The witness who tells the story of the fight in the first person has yet to be named. The purpose of the trip, the location, Airi’s admission to seeing it and the picture she later produces make the identification very strong in retrospect. She takes the photograph almost without thinking, cannot get her legs to move and subsequently makes a considered decision to leave. The picture has another use later. Sakagami questions the timing of her appearance as a witness and suggests she has been put up to it. The initiative to produce proof comes from her. She makes the offer as he is sitting down. The dated self-portraits can be challenged. The picture of the scene that Manabu uncovers wins a concession on her presence. Neither the first blow nor her presence throughout the fight has been proved to the council (PC36-01 and 03).
+
+### A shift in the grounds for expulsion
+
+The earlier portrait distinguishes rejecting Haruka’s sacrifice from accepting expulsion herself. An earlier turn in the same meeting complicates any general rule about whom Airi would protect. Airi has said that she voted against expulsion. Once everyone accepts that route, she joins in holding the persistent anonymous supporter responsible. Kiyotaka names Kushida only afterward. When he turns to present capacity instead, Airi becomes the person at risk. The school supplies an indicator of ability. He chooses to use it this way (PC36-06–07).
+
+The clearest evidence for varying register occurs within a single decision. A faint request to her classmates gives way to an intimate appeal to Haruka, a formal declaration to Chabashira and a very loud call to Haruka that keeps the familiar suffix. Airi then answers the teacher quietly and without fear. The model can recover the direction of her decision while getting the speaker’s delivery wrong (PC36-08).
+
+### The information a relationship can bear
+
+The Year 2 class ledger at line 657 allows the impression that Kiyotaka has told Sudō of a chance to win without sacrificing Maezono. The calculation is inward. Suzune answers first, defending the necessity of his choice. Sudō explicitly invokes her leadership in accepting it. His own portrait at line 139 keeps that distinction. Similarly, Hiyori does hear Kiyotaka’s wish to spend time with her and his gratitude. The acknowledgment of her right to decline comes between the two spoken remarks, in narration. His invitation also predates the revelation about her father, contrary to the sequence suggested at ledger lines 762–774 (PS31-02 and 06).
+
+Scope can decide a challenge. Satō has reasons of her own for blaming Kiyotaka in conversation with Kei. That supports the narrow claim at line 1431. Kiyotaka later takes that attachment into account in trying to bind Satō to helping Kei after a possible separation. The private calculation remains his. The undertaking he offers Satō cannot serve as evidence that Kei understands the arrangement (PS31-04).
+
+### What repeated mention adds
+
+The case for considering Tamiya Emi reaches beyond a rating and an unanswered question. Her intervention in debate, her rapid objection to Sanada and her later specific alternative in a discussion of priorities give different tests of when she is willing to speak. Accuracy and adoption of the proposals vary. Evidence of her response to a correction remains thin (PQ31-02–03).
+
+By contrast, a single teacher’s statement may have several institutional uses without providing the material for that teacher’s portrait. Sasaki announces the figures. The causal question about Nagumo comes from Kiyotaka, just beyond the range in E193. Ikari’s personal conjecture, offered quietly after Hoshinomiya persists, has greater individual interest. It does not establish the school’s reason or a general willingness to make exceptions. Each deserves its own inquiry (PQ33-04 and PQ32-05).
+
+### How close they already were
+
+Kei privately calls Maya a close friend in the summer. Maya notices that Kei needs privacy and volunteers a secluded table. By autumn the account of Maya’s conflict over Kiyotaka calls Kei her closest friend. A younger student has just presented a chance to alter their situation. Maya has two attachments to reckon with at once. A reader retrieving the two competing motives listed under R02 on the model’s dates could never put them together. One ends with Y2V06 and the other begins with Y2V09.
+
+The fuller confidence that Kiyotaka dates to November has a different evidentiary basis. He tells Tsubaki how he understands the pressure on Maya. He recalls deciding to bring Kei in because Maya had already declined to side with Tsubaki. From his perspective that choice is a reason to trust Maya with the history. Reversing the order would give Maya a reason for her choice that the account withholds (PC37-02–03).
+
+Maya’s protection of Kei has limits. She accepts a refusal to ask around Honami’s class, then sees fresh evidence. When Honami appears Maya questions her directly. Kei tugs at Maya’s sleeve with little force. Honami answers. The narration leaves open what Maya noticed. One condition has been tested directly and a different one remains open. The call in which Kiyotaka promises to protect Kei if Maya cannot do so raises a similar problem for the model. His internal calculation makes it unsafe to rely on the promise. It also allows him to benefit if he actually keeps it. His breakup with Kei does not show what he will do in the specified circumstances or establish when Maya ceased to believe him (PC37-04–05).
+
+### A name and a judgment
+
+Maya names the group led by Minamikawa. The ruby resolves the name that the initial search labeled NANPI. She regrets the last game. She has also been discussing the group’s morale and a purchase she hoped to make. Kiyotaka asks whose group they faced. It is he who remembers Onodera as one of its members. Old friction supplies an explanation for Maya’s apparent discomfort. The two girls’ later efforts to comfort Wang leave room both for reconciliation and for joint concern despite continuing friction. The portrait’s ranking of this loss and the model’s assumption of continuing avoidance each add a different claim to the same account (PC37-06 and PQ34-06).
+
+### Where the arithmetic begins
+
+The English lineup that supplies Tanihara Mao’s full name is also part of the evidence cited for Kōenji withholding his ability in a different contest. The offset matters. E116 goes one paragraph further than a literal lookup suggests. It reaches the name of the flash arithmetic event. E117 covers the earlier blanks, the final problem and the written answer from Matsushita following Kiyotaka’s intervention. It ends before Kōenji speaks. E118 and E119 then take up the difficulty of mobilizing his ability.
+
+Read the whole sequence to assess the claim. Kōenji has all ten spaces blank as papers are being collected. He gives the last answer aloud. Sakayanagi confirms it. The marks go elsewhere. He demonstrates a capacity for the problem in question. A perfect paper remains her counterfactual. Both E116 and E117 need the later evidence if each is to stand on its own (PQ35-05, Y1V11:18:399-483, [RT08](LEXICAL_ROUTES.md)).
+
+### A question and a wave
+
+At the edge of the cast, the answer to a question about conduct can be stronger than the case for a whole portrait. Kikuchi Eita calls to his teacher, stands and waves when speech at close range fails. He gets a brief look before her gaze moves away. The earlier question from Hirata, the position of Kikuchi’s seat and the alarm in the room each matter. Knowing his earlier quiz score and a later mistake on a timed calculation adds little to the explanation of his actions here (PQ35-06).
+
+### A check on consent that can fail
+
+Shiina’s portrait at line 191 gives a telling account of her hands. She catches people, holds them and pulls them into view. The same portrait at 209 assigns freedom to refuse to the ordinary offer of a book. The model extends that freedom much further. Kiyotaka’s first experience of a recommendation in the library puts the ordinary rule to a particularly good test. She notices his hesitation and checks whether she is imposing. He has just tried to leave. He thinks that he lacks the nerve to turn down the book. With Yamamura, the narrator again links acceptance to the difficulty of refusing Hiyori. The new player promptly has to speak up because the next player is skipping her turn. The reply misnames her.
+
+Hiyori also takes care to reserve seats for others, leaves them free to talk and accepts an unwelcome answer on a transfer. She has both a capacity to ease contact and a capacity to apply pressure. Ishizaki’s attempt to join two hands against the wishes of their owners calls for a further distinction. Hiyori’s decision to hold on belongs to her and comes after his hand has been removed (PC38-01–02).
+
+### What the portrait preserves
+
+Hiyori’s portrait at 77–79 gets the chronology of her objection to inducing illness right. Ryūen explains the idea. Ibuki protests. Hiyori has already contributed to another part of the plan. The objection from Hiyori comes in a later account. That is when she agrees to deliver a message. The claim at operational R03 that she treats a remark or message as sufficient and so allows harm to proceed would require an earlier decision. Her estimate of Ryūen’s receptiveness may explain inaction. A message accepted after the event cannot have prevented it (PC38-04).
+
+The direction of a discrepancy can reverse. In Y3V05 the detailed portrait and its model put the elements of an explanation in the right order. First Hiyori tells Kiyotaka that a message seemed better than none. She breaks off and corrects herself. She could not help writing. Next she mentions his possible worry. The closing gloss on E139 and line 261 of the volume reading place his possible worry before her revision. The range at E139 begins at the revision, two paragraphs after the initial explanation (PC38-10).
+
+### What access to the telephone establishes
+
+The Y3V04 ledger preserves an important caution about the tie. Nobody should build a table of the two students’ abilities from Hirata’s claim. Yet its E063 assigns him an admission of ignorance. He gives Kaneda the comparison as a certainty. The narrator discloses the gap in his recollection and the inference that bridges it. He thinks that Ryūen would never have let Kaneda listen had substitution been possible.
+
+The request against spending private points in the same call sequence belongs to Hiyori. Her words appear at paragraph 174, before E059 starts. The specification of one remaining token comes in Ryūen’s next call at 210, after E059 ends. His account has considerable support. Kiyotaka explicitly allows the possibility of more than one. He acts at real cost in case there is only one. Hiyori’s later acknowledgment of her own initiative bears directly on what she agreed to risk. The object of her request is implicit. The discussion at line 205 of Y3V05 takes the original sequence seriously. The closing list of unresolved questions at 291 goes further in positing a dispute over who first thought of the plan. The participants’ choices, the observer’s inference and the question of who conceived which element are separately recoverable (PC38-07–08).
+
+### Two requests at the end of Year 2
+
+When Suzune tells Kiyotaka her aim, she names both herself and her classmates as people to trust. A second aim comes to her while she looks out the window. Now she wants him to recognize her as a classmate. She asks him to stay by her and watch over her. The grammatical object is singular and personal. When she turns back he is gone. Whether he heard the request remains uncertain. The class-wide paraphrase at line 441 also makes her private recognition of the support he provides sound spoken.
+
+The same volume at line 519 is careful about what his new classmates agree to. Shared contributions cover a shortfall after Kiyotaka’s personal funds and Hashimoto’s savings. Kiyotaka has used Sakayanagi’s name to recommend his own plan. Yamamura appeals to their friendship. Morishita notices how strange the route of transmission is, asks what he stands to gain and leaves the choice to the class. Prior notice of his arrival, assent to payment and knowledge of the true provenance are three separate matters (PS33-04).
+
+### Two different ways of ranking a classmate
+
+The class polity ledger at 1212 calls Kamuro a ranked loss. The leader expressly puts the five candidates in the same band. What happens during the draw matters even under that description. Yamamura’s nod permits Kamuro to go first. Sakayanagi takes it for a refusal to draw and Kamuro puts herself back at risk. The way the decision was almost made helps explain why the survivor feels so disposable, even as the leader comes to recognize the extent of her attachment to the other student. See PS32-01 and PS34-01 on the same draw.
+
+On the trip, students have to put one another in order. Here remembered OAA figures are expressly permitted. Unfamiliar students can be ranked arbitrarily. Kiyotaka credits Yōsuke for his contribution to class cooperation. He puts Kushida and Ryūen sixth in their respective classes and allows that even a hostile peer might rank Ryūen highly on leadership. How the school combined the results remains an inference. The teacher gives a reason for mixing classes. She never tells the students that a low rank signifies dislike (PS34-03).
+
+### The meal and the appliance
+
+Meal conversation is permitted during the childhood episode in Volume 0. Asked about carrots, Kiyotaka thinks about nutrients. The first spoken answer comes from Shirō. Kiyotaka decides privately that he does not dislike them. Later in the same scene he does speak, about Yuki’s stumble. An early capacity to retrieve facts and a habit of reciting them aloud to a companion would be different findings (PS34-04).
+
+The later yogurt maker episode also supports a narrower claim than complete suspension of calculation. Kiyotaka stops trying to justify buying one on savings alone. After missing the sale he checks himself at the price of a different model. He tells Kiryūin at length what happened and explains the value of making the food himself. A suggestion from her changes his options. He decides to look for a simpler model. He then puts a mail-order machine to use. Evaluating whether a pleasure is worth pursuing and deciding how much to spend on it can come apart within one episode (PS34-05).
+
+### A surname, a witness and an accusation
+
+Shinohara can say the equivalent of “Kushida” to Ike and “Kushida-san” to Kushida in the same argument. When she tells Kushida to drop the act, she believes no one else can hear them and uses the suffix. At the finish, following two public insults, she holds on to Kushida's arm and appeals to everyone present to recognize the other girl's viciousness. Again she includes the suffix. Anger, audience and addressee each matter. Formal naming can carry an accusation (PC39-08).
+
+In the tent, the earlier volume analysis preserves a distinction that M04 blurs. Kiyotaka sees a face he reads as delighted. From his vantage he can make out the anger in her voice. The words are unclear. Then the account goes back a little in time. Kushida has done what Shinohara demanded. Even the elegance of the posture offends her. The reader learns how unbearable she finds the comparison and why superior force or position might compensate. What she says aloud is that she needs proof of sincerity and has herself been bullied. A witness can report the face. The reader has access to a reason that she gives neither the witness nor the person on the floor (PC39-07).
+
+There is also a precise limit on what a witness could know about the transfers. The watches sound at 277. The amount emerges at 315. The chapter's shorter formulation at 248 can suggest that the balance freezes on entry. The supervisor's instructions at Y3V04:18:99 give thirty seconds from detection of entry into F13 until recognition of a finish. That distinction makes room for a further transfer. The two girls enter the area, the watches meet, then the finish is signaled at 328. A character who has seen Ibuki's fifty has established her balance at the time of the check (PC39-09).
+
+The search for additional people had a different kind of negative result. The match behind Q37-04 joins the word for everyone to the start of an expression for saying something aloud. It is part of Kushida's account of why a group might walk abreast. The name search counts once in the receipt and contributes no person to the index. In contrast, a restricted pattern missed Yanagi losing an archery contest to Horikita even though the roster clearly establishes the pairing. The surrounding lines resolve both questions (PQ37-02 and PQ37-05).
+
+### Who heard the price
+
+When Horikita bargains with Kōenji, she offers 200,000 private points for a week of compliance. The reader learns of a willingness to go to 300,000. Sudō hears the eventual price of 500,000, voices objections and goes on to distinguish who would bear the cost from who would object to the bargain. Horikita had counted on his discretion. He promises silence. Even defeat for reasons beyond Kōenji or a mistake about what the exam will test would leave the price of compliance intact.
+
+Did she pay? The earlier ledger correctly tracks the change from agreement to evidence of expense. The next volume puts the expense in narration, between two spoken assessments of what Horikita can expect from Kōenji. The narration confirms substantial spending. It gives neither a second statement of the precise sum nor an announcement of settlement to the group. “Openly” in the fifth volume synthesis could refer to frank dealing with the counterparty. Applied to the class, it would undo one reason for bringing this particular escort (PC40-09 and PS35-02).
+
+Sudō has already demonstrated a harder kind of discretion. Maezono sees his hesitation. The reader then follows a private decision about whether he can discuss Kiyotaka's ability while protecting the incident that convinced him of it. He can. He tells a story about an encounter of his own that never took place. His actual feelings about what he saw lend the story conviction. Maezono seems to accept it. A model that treats the hesitation as proof that he cannot lie would lose both the distinction he makes and the way he sustains it (PC40-08).
+
+The same question about who hears an explanation arises on a larger scale. Matoba sincerely reopens the alliance question. Yamamura has a sharp objection to the timing. Kiyotaka gives her an answer that leaves her troubled. The disclosure about inviting losses occurs later, to Ryūen. The year synthesis accurately catches the problem of assent under conditions that someone else has arranged. Its wording at line 75 risks giving the class a remedy that readers have and those classmates may still lack. Even after Shiraishi warns him about the demand for reasons, Kiyotaka reserves the timing. Late in Volume 5, talking to Hiyori, he still counts an explanation among the tasks ahead of him (PS35-01 and PS35-03).
+
+### When does Tsubaki give up?
+
+The portrait's compact prediction at line 125 says that when a plan goes wrong Tsubaki stops at once. A single operation gives two quite different answers. A count of five groups pinned down would satisfy a reasonable definition of a setback. Yagami proposes a pause. Tsubaki declines. She can use those five groups to occupy the people who would otherwise interfere. At this point she also has a way of winning without violence. The Year 2 evidence ledger already gives the escape route and the pressure on Kiyotaka's score their own entry at E096. The private preference at paragraph 452 gives it particular force. She has been prepared to use violence all along.
+
+When her best chance of an encounter has gone, continuing at risk for the sake of the other first-years looks different to her. She now argues against it. Kiyotaka's continued movement has already aroused her suspicions. She has a report of Hōsen and Ryūen, while the reader has also seen the work of Ishizaki and Albert. The answer about personal responsibility recorded by Hōsen concerns first-years. The safeguards she describes concern her group. Her strongest veto on deploying a particular person concerns a classmate she names. How far her protection would extend remains an open question (PC41-03 to PC41-06).
+
+The panel covering H03 includes both runs of paragraphs missed on the first display. It also gives a reason to avoid a precise start time for the second round of tracking. At Y2V04:17:464 the edition reads ten at night after a one-hour break following nine in the morning. At Y2V04:18:3–5 the next morning's account places the withdrawal early in the preceding afternoon. A local time error is plausible. No extra night of pursuit is needed to explain her decision.
+
+### What a question can establish
+
+In the lobby she says how she learned of Kiyotaka's early hours. She proposes a walk because someone might come along. He later tells Horikita that Tsubaki happened to get up early. Using that last account for the meeting would suppress initiative visible in the original. When he reopens their conversation the next year, much of the work of connecting a memory with a girl and a name takes place in his thoughts. An association need not settle the question of Tsubaki's family history (PC41-07 and PC41-08).
+
+Horikita has already heard Wang talk about regret and fear when she offers reassurance about the next exam. Once Wang says the competition itself is not what frightens her, Horikita's inner response suggests she had suspected as much. She has more to learn. Wang asks about the day after the exam, when there will be no test to keep them together. The moment of silence, the concession of ignorance and the invitation to think matter as much as the light joke that follows. It is Wang who asks if they can think about it together. The change at the end is in her expression. Her walk has yet to return to normal (PS36-06 and PS36-07).
+
+### What risking the assignment means
+
+Tsukishiro can invite a public objection with considerable confidence. Even the other teachers see that Mashima cannot change the first-years' exam. Telling two pupils how he interfered with their chess match creates a different problem. One of them immediately thinks how much Tsukishiro risks by saying it. Yet that same pupil sees little chance of making it public. The two judgments can stand together.
+
+When Arisu tells Mashima that they heard it from Tsukishiro himself, Mashima refuses to take her word. Why would a man who cheated volunteer the fact? He eventually undertakes to oppose further interference without committing himself to the whole story. Later, in private, Shiba reports difficulty acting freely under the eyes of the teachers. The old rule R06 insightfully describes informed enemies. Its exclusion of taunts that endanger the assignment calls for a separate judgment about danger as Tsukishiro can see it at the time (PC42-04).
+
+A second reason to keep track of audiences emerges in the account of the twenty million points. Yagami describes the witness whose presence made the offer credible. Nagumo claims to have lent his name and privately attributes the funding to Tsukishiro. He has a reason of his own for accepting this particular target. Later he defends himself before other students by invoking school policy. The short entry on p. 105 of Second List credits Tsukishiro with notifying first-years of the special exam. It confirms the earlier identification of his given name. It gives neither an account of the money nor an independent ruling on the school's authority (PC42-01 and PC42-02).
+
+The old deep reading had already recorded the initiative in E137. The immediately preceding entry preserves the other half of the intimidation of Ichinose. Tsukishiro loses the silence he wanted from her or expected to get. By speaking, she lets Kiyotaka prepare. But once he knows of the threat to her classmates he counts staying away as impossible. The change in Kiyotaka's alternatives has more direct support than any claim about whether the acting chairman intended it (PC42-08).
+
+### Limits of this comparison
+
+The first reader of Tsubaki's model did not display every paragraph in one long interval. PC41-04 covers both gaps. The source-only returns of S31 and S35 precede incidental exposure to wording from the earlier Ayanokōji correction. S36's comparisons include other model wording after that reader's seal. Where actor or name readings differ, the printed wording takes priority, including Utomiya in the exchange with Tsubaki. The BD02 custodian reported an immaterial spelling variation with the same reading. No question, answer key or proposed result was disclosed to the integrator. No test in these four commitments has been administered.
+
+### Routing for claims and qualification
+
+One correction to the original description of the write paths applies before reconciliation. The run record holds the findings, reconciliation decisions, receipts and comparison. The integration contract at §§2, 8 and 9 requires substantive claim revisions in the longitudinal ledger and qualification decisions in the monograph index. Each will have its own noncurrent working edition. The new claim pages will use the Y3V05 ledger stem followed by `_AUDIT_B` in the Year 3 rolling ledgers directory. This is the additional path in the held-artifacts list. The monograph index will take the same suffix in the already listed portrait directory. The same approved subjects, states and workstreams remain in scope. No current ledger or index, historical release or earlier assessment will be edited. Evidence common to two claims will keep its occurrence identity across both records.
+
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
@@ -628,8 +786,9 @@ Airi can be frightened, need someone to stay beside her and still decide whom to
 | 2F · Character evidence, later exclusions and class history | VERIFIED | `2006dc293281c9711f64146b6716cb0930d75834`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52433918275) successful at 02:44:37 UTC. 29 December 2026. Seven further pairs, additional candidate labels, Year 1 and Year 2 publications and earlier disputes. New editorial guidance in force. |
 | 2G · Time-specific judgments, ordinary behavior and omissions | VERIFIED | `e72caa369608ce61bfca0779ccc9a0f5df7d39ed`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52449809540) successful at 04:44:21 UTC. 29 December 2026. Seven further pairs, additional candidate labels, Year 2 publications and earlier disputes. Examination of speech evidence across all prior models. |
 | 2H · Address, consent and independent action | VERIFIED | `d0af58e69d96303fb0b50bd95ebf3e2873cefdc2`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52459558983) successful at 06:01:33 UTC. 29 December 2026. Seven further pairs, additional candidate labels, late Year 2 syntheses, earlier Year 1 records and the remaining targeted questions. |
-| 2I · Private evidence, knowledge and initiative | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
-| 2J · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
+| 2I · Private evidence, knowledge and initiative | VERIFIED | `5ac9d0d3a86a4dabe1590e13d89a71507c3f6f9a`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52472844286) successful at 07:37:42 UTC. 29 December 2026. Seven further pairs, more name checks, the close of Year 2 synthesis and the opening Year 3 comparison. |
+| 2J · Who witnessed, decided or learned | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
+| 2K · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
 | 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 
