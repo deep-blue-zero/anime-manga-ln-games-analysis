@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Bakyaku through V07"
 artifact_id: ITEM_BAKYAKU_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -60,7 +60,7 @@ His greater success comes without a clean hit. As attendants move Sakuya, Bakyak
 
 Shizuri catches the motorcycle on foot, drags Bakyaku down and straddles him. Kinuhata throws a stone into the light gathering between Shizuri's hands. The explosion knocks Shizuri clear and draws her attention straight to Kinuhata. In Kinuhata's judgment she is dead if the next shot goes off. Hanagai's demolition of the ground under their feet gives her a way out. Frenda's party barely escapes a flash by diving below ground. The man who claimed to recognize a service even from an enemy has received another one. Kinuhata has good reason to keep alive someone who can hold Shizuri's attention. Whatever her motive, the danger to her is clear. Gratitude on his side can only be guessed at. No answering speech follows (V04/08.374–408, V04/08.773–782, V04/08.925–927).
 
-The absence of an answer matters because the coup has failed. A young butler drags Sakuya out of a trench. Even the servants who followed her kneel when the head arrives. Butlers try to shield her as he announces that he will take her away to be punished. Mujinayama pleads to share her end. Bakyaku is individually identifiable by neither name nor weapon in these gestures. The claim he made in the inn that his allegiance to Sakuya could serve the house faces its hardest test here. There is no warrant for choosing his response from among those of his colleagues (V04/06.823–825, V04/08.838–852, V04/08.927–941).
+The absence of an answer matters because the coup has failed. A young butler drags Sakuya out of a trench. Even the servants who followed her kneel when the head arrives. Butlers try to shield her as he announces that he will take her away to be punished. Mujinayama pleads to be with her at the end. Bakyaku is individually identifiable by neither name nor weapon in these gestures. The claim he made in the inn that his allegiance to Sakuya could serve the house faces its hardest test here. There is no warrant for choosing his response from among those of his colleagues (V04/06.823–825, V04/08.838–852, V04/08.927–941).
 
 ## How much he likes a fight
 
@@ -79,6 +79,8 @@ The change the books allow him is in his circumstances and the use he gets out o
 In another divided command the best guide is his willingness to recognize useful work across a line he still intends to defend. With time to address an opponent he may formalize that recognition before he acts. With Sakuya in immediate danger the better supported expectation is that he will demand coordinated effort, attempt a solution himself and take a supporting part when that buys time. A joke about points is a much weaker basis for expecting humor with anyone besides this particular partner. An order from the head requiring Bakyaku himself to act against Sakuya, or the chance to repay Kinuhata at real cost to his side, would ask him to rank obligations he has so far been able to claim together. How he would choose remains open (V04/05.479–484, V04/06.790–795, V04/06.822–834, V04/08.119–126, V04/08.254–272, V04/08.374–388, V04/08.846–852).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** The butler's unfinished plea leaves open whose last moments he has in mind (V04/07.40–43, V04/08.931–940). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader could distinguish enjoying combat from making it a game with a partner. The ending supplies the expectation about covering fire. Deciding what Bakyaku might let a substitute do required a return to two encounters with Kinuhata. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 

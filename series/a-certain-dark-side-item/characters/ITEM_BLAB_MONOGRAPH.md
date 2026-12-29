@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — B, temporary aliases including the discarde
 artifact_id: ITEM_BLAB_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -68,6 +68,8 @@ B is most likely to tease and explain when she knows something the other person 
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** B can inflict burns. Whether she ever tracked Kinuhata successfully by scent remains open (V05/07.165–180, V05/07.353–375). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader found two possible owners of the instrument in the new question and tested both cases. The stronger analogy requires a difficulty for B herself. Even then, losing a moment to surprise is different from granting a pause. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* Behind the stands, a second opponent notices that a familiar instrument is failing against her, then offers to explain in return for a pause. What could B make of the offer?
@@ -75,7 +77,7 @@ B is most likely to tease and explain when she knows something the other person 
 | Question | What could be recovered from this portrait and where to check it |
 | --- | --- |
 | 1 · Motive | She can relish an enemy’s uncertainty and urgently want an answer herself. Her own stake in recovering Takitsubo is less accessible than her investment in winning the fight (V05/05.344–350, V05/07.28–40, V05/07.169–180, V05/07.376–404). |
-| 2 · Choice and exception | With tracking lost she can go on fighting. The bend in the beam checks her. She can also pull back when hit (V05/07.353–390). |
+| 2 · Choice and exception | Even without scent tracking she can go on fighting. The bend in the beam checks her. She can also pull back when hit (V05/07.353–390). |
 | 3 · Reasoning | She knows enough to object to the distance at which the beam bends. Kinuhata withholds confirmation of the proposed explanation. The lapses over names are poor measures of technical memory (V05/07.41–50, V05/07.151–159, V05/07.389–404). |
 | 4 · Speech | She can initiate the allocation, stumble over an introduction and invite cooperation in a threat. The broken closing word admits more than one sense (V05/07.28–35, V05/07.151–159, V05/07.213–225, V05/07.417–434). |
 | 5 · Relationships | She and C tease A. Takitsubo gives Kinuhata grounds to stop pursuing a false lead. The reply about a festival game offers no measure of what B’s death costs Takitsubo (V05/07.24–35, V05/07.169–192, V05/07.411–414, V05/07.582–590). |
@@ -84,6 +86,6 @@ B is most likely to tease and explain when she knows something the other person 
 | 8 · Comparable case | If it is B’s instrument, she might press for the point that contradicts her understanding while using what still works. If it is the opponent’s, even that interest is less certain. Neither case promises a truce (V05/07.353–390, V05/07.403–419). |
 | 9 · Where to stop | The turn of the weapon and the explosion give good reason to consider the nearby cylinder. Neither the exact aim nor an intention to die is settled (V05/07.417–434, V05/07.582–590). |
 
-**Fidelity.** Accept provisionally. Give surprise its cost before the question. The pain reaches Kinuhata through a defense that has sustained her nerve. Losing track of Kinuhata still leaves B dangerous. The visible impact in the illustration needs the prose to distinguish feint and blow (V05/07.169–192, V05/07.353–390, V05/07.403–419, V05/07.406, i-232.jpg).
+**Fidelity.** Accept provisionally. Give surprise its cost before the question. The pain reaches Kinuhata through a defense that has sustained her nerve. B remains dangerous even when she cannot detect Kinuhata by scent. The visible impact in the illustration needs the prose to distinguish feint and blow (V05/07.169–192, V05/07.353–390, V05/07.403–419, V05/07.406, i-232.jpg).
 
 **§15.6.** Attribute the complaint about the allocation by context and repeated first person. Leave the new alias without a fixed reading. Preserve C’s probable reminder and the difference between Takitsubo’s recollection, the narrated denial that she became D and the later claim A makes for herself (AMBIGUOUS_REFERENT, SOURCE_REQUIRED_ANONYMITY, KNOWLEDGE_BOUNDARY_REQUIRED, V05/05.311–327, V05/07.28–50, V05/07.151–159, V05/07.353–360, V05/07.549–567).

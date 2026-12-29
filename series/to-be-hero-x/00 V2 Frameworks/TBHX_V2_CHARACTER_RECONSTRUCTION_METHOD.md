@@ -6,7 +6,7 @@ artifact_role: project_character_reconstruction_method
 generation: V2
 version: "1.0"
 status: canonical
-method_lifecycle: INITIAL
+method_lifecycle: STABILIZED
 scope: Source-bounded, time-indexed behavioral, decision, speech, relationship and performance modeling of To Be Hero X Season 1 characters for Phase-5 Document 20 and any later subject-specific operational models
 adapted_from: governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md (v1.0, opt-in corpus reference)
 governing_method: TBHX_V2_ANALYTICAL_METHOD.md
@@ -18,7 +18,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-10-25
-last_updated: 2026-10-25
+last_updated: 2026-12-28
+revision: CLOSE-2026-12-28O
 ---
 
 # To Be Hero X V2 — Character Reconstruction Method
@@ -539,6 +540,10 @@ Treat each as a prohibition.
 ---
 
 ## Changelog
+
+### v1.0 · 2026-12-28 · Review after the first application
+
+Lifecycle `STABILIZED` for the admitted Season 1 work. At [entry to Document 20](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_CHARACTER_MODELING_CHECKPOINT.md#opening-review-of-the-reconstruction-method) the method remained initial. The [closure review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#reconstruction-after-its-first-application) tested how well the distinctions between an office and its bearer, audience and participant knowledge, and speech and audible delivery survived application to 50 subjects. The [telephone correction](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_TELEPHONE_EVIDENCE_CHECKPOINT.md) and [the return to the studio, the lift and the ice](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md) preserve the rules under review. Read the first appearance of a state across subjects, with earlier controls kept separate. Keep the existing conditions, artifact homes, abstentions and evaluator boundary. The evidence still has to earn each proposed use. No change to the substantive rules or version.
 
 ### v1.0 — 2026-10-25 — Initial adoption
 

@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — What can Frenda ask of Fremea?"
 artifact_id: ITEM_SISTERS
 artifact_type: specialist_synthesis
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -134,7 +134,7 @@ The illustration immediately after the exchange gives the smiling child with han
 
 ## Who can be asked for help
 
-There is good reason by October to doubt how much any of Frenda's comrades can count on candour. Kinuhata and Takitsubo get Frenda involved in deceiving Mugino by telling her something she emphatically does not want to know. According to Takitsubo, Kinuhata lied to keep Mugino from killing Sudori Sayu, a civilian forced to rob a bank. The telling takes some preparation. At Kinuhata's first declaration of betrayal Frenda bolts. Takitsubo trips her before delivering the particulars. Should Mugino catch them, Takitsubo threatens to tell her Frenda knew everything in advance. A lie detector might establish that Frenda knew about the plan. When she learned of it would be another matter. Frenda knows Mugino's capacity for violence well enough to stop running. Soon she herself helps shape what Mugino will believe about Kinuhata's wound and urges retreat. It takes Takitsubo to insist that Mugino alone must decide, to close off any later appeal to a collective decision to abandon Kinuhata (V06/03.35–39, V06/06.269–303, V06/08.625–643, V06/08.703–719).
+There is good reason by October to doubt how much any of Frenda's comrades can count on candour. Kinuhata and Takitsubo get Frenda involved in deceiving Mugino by telling her something she emphatically does not want to know. According to Takitsubo, Kinuhata lied to keep Mugino from killing Sudori Sayu, a civilian forced to rob a bank. The telling takes some preparation. At the first declaration of betrayal, very likely Kinuhata's, Frenda bolts. Takitsubo trips her before delivering the particulars. Should Mugino catch them, Takitsubo threatens to tell her Frenda knew everything in advance. A lie detector might establish that Frenda knew about the plan. When she learned of it would be another matter. Frenda knows Mugino's capacity for violence well enough to stop running. Soon she herself helps shape what Mugino will believe about Kinuhata's wound and urges retreat. It takes Takitsubo to insist that Mugino alone must decide, to close off any later appeal to a collective decision to abandon Kinuhata (V06/03.35–39, V06/06.269–303, V06/08.625–643, V06/08.703–719).
 
 Kinuhata still believes she was right to help Sudori. She is aghast at how far she has gone to protect herself since then. When she risks her life to speak frankly, Mugino expressly denies that Kinuhata is a traitor. Frenda keeps a careful count of who has missed that opportunity. In the end, she says to Takitsubo with a rueful smile, Mugino may kill them both. Takitsubo claims to know best how to handle Mugino. A reader coming from the embrace at the fair might have expected the two to exchange lines (V02/13.95–144, V06/08.860–864, V06/08.875–885, V06/08.890–921, V06/09.68–81).
 
@@ -191,6 +191,8 @@ Frenda Seiverun and Fremea Seiverun represent フレンダ＝セイヴェルン 
 Azumi is アズミ. Kanō Shinka combines かのうしんか with the attested surname 加納 (かのう), leaving the given name in kana. Hanatsuyu Kuchikusa is 花露腐草 (はなつゆくちくさ). Yamazaki Urika is 山崎うりか (やまざきうりか). For Uikawa Kyūsaku 初河九作 the printed ういかわきゆうさく is normalized to ういかわきゅうさく. Hanano Chōbi is the name used by the operator, 華野超美, printed はなのちようび and normalized はなのちょうび. The laboratory labels A, B and C stand for Ａ子, Ｂ子 and Ｃ子. Sudori Sayu is 巣鳥白湯 (すどりさゆ). The butler is named by surname, 貉山 (むじなやま), Mujinayama. Aihana Etsu is 藍花悦 (あいはなえつ). Official Latin spellings remain unverified here (V01/08.70, V02/02.115, V02/02.144, V02/04.73, V02/08.18, V05/03.154, V05/04.453, V05/05.379, V06/03.36, V07/03.77, V07/08.73, V07/10.29–31, V07/11.29, V07/12.17).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** The style of the first admission points strongly to Kinuhata. The text gives no explicit attribution (V06/06.275–282). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Accepted provisionally through V07 · 2026-12-28.** The [production record](../ITEM_MISSION_AND_PAGE_LEDGER.md#relationship-decisions-at-v07) gives the common source and control commits. Before consulting the earlier five-volume argument the specialist examined the Japanese, with prior notice of disputed dates, sunscreen and personal references. A separate critic first tested what the younger child can see and who makes a decision. The principal accepts the objection to treating greater independence as proof that Fremea has become easier to deceive. An errand within her powers and a wish for eggs suffice. Keep both the force of Frenda’s pledge and the distance between hearing an echo and establishing a conscious recollection. The principal and critic returned to the Japanese, including the headings and breaks around the lunches and the places where illustrations intervene. The critic rechecked the revised study and the subsequent clarifications to the chase, the bus ride and the exchanges with Hanano (V02/13.131–147, V05/03.154–206, V05/04.52–61, V05/05.416–443, V07/08.65–106, V07/08.139–160, V07/08.177–178, V07/12.49–55).
 

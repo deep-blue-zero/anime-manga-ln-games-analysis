@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Ōgigumo through V07"
 artifact_id: ITEM_OGIGUMO_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -72,6 +72,8 @@ His written laugh can carry a taunt as easily as delight. No performed delivery 
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The head boasts of a course he forwent (V07/05.177). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could distinguish taking advantage of a diversion from stepping aside in favor of another fighter. Evidence of coordination improves after the setback. The change of heart a setback might suggest is much harder to establish. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* His partner asks Ōgigumo to take a less conspicuous part while someone else holds a formidable young opponent's attention. What would he make of the offer? Would his response differ before and after a setback?
@@ -84,7 +86,7 @@ His written laugh can carry a taunt as easily as delight. No performed delivery 
 | 4 · Speech | With his partner he can laugh at a late arrival. With Kinuhata he goes from a diminutive address through repeated simplification to a demand for amusement. The name he gives Shizuri in conversation has no test in direct address (V04/05.479–481, V04/06.773–783, V04/08.119–126). |
 | 5 · Relationships | He invites a contest. Bakyaku objects, then complains about losing the chance to work together. The main attempt against Shizuri finally depends on the two acting together (V04/05.479–481, V04/06.789–796, V04/08.366–379). |
 | 6 · Ordinary life | The spinning business uses people in forced labor. How he regards the work, how the people he confines regard him and where he takes his pleasure off duty remain open (V04/06.212–217). |
-| 7 · Change | His delight survives Kinuhata’s reversal. The later threat to deploy the pair is an interested estimate of what he could still do (V04/06.779–792, V04/08.119–126, V07/05.169–188). |
+| 7 · Change | His delight survives Kinuhata’s reversal. The head’s later boast that he could have deployed the pair shows how he rates Ōgigumo as a fighter (V04/06.779–792, V04/08.119–126, V07/05.169–188). |
 | 8 · Comparable case | A role leaving him the chance to strike could appeal. After the blast he exploits just such a chance. A role requiring him to give up the fight has no such precedent (V04/05.469–485, V04/06.779–792, V04/08.119–126, V04/08.366–381). |
 | 9 · Where to stop | A story of personal rescue by Sakuya would rest on an analogy with testimony from the other side. Even the explicit profession of love for the house belongs to his partner (V04/06.823–826, V04/08.146–164). |
 

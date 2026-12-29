@@ -11,7 +11,8 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-28I extends AV-2026-12-21A through AV-2026-12-28H, Mandarin WEB listening and native text checks
+revision: READBACK-2026-12-28N4
+targeted_revision: READBACK-2026-12-28N4 adds LL12 for E01 and E03. PORTRAITS-2026-12-28M adds J21, S54 and U41. PORTRAITS-2026-12-28L adds CY10 and J20. FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -26,7 +27,7 @@ last_updated: 2026-12-28
 
 This ledger is now the stabilized full-series authority for **Mandarin lexical choice, written dialogue structure, register, self-reference, address, naming, and translation-sensitive formulation** through Episode 24.
 
-It does **not** claim that every vocal-performance dimension has been re-auditioned in one continuous Phase-2 pass. Complete Mandarin audio exists in the episode bundles, and episode readings sometimes contain directly verified audio observations, but the present stabilization is primarily text/register based. Claims about pitch contour, timbre, breath, tempo, vocal placement, sung technique, or acoustic recurrence remain bounded to previously verified local evidence or deferred to the later Mandarin-voice and sound specialist phases.
+It does **not** claim that every vocal-performance dimension has been re-auditioned in one continuous Phase-2 pass. Complete Mandarin audio exists in the episode bundles, and episode readings sometimes contain directly verified audio observations, but the present stabilization is primarily text/register based. Read [17](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md) for lexical voice and [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) for delivery, spacing and recurrence in the intervals specified there. Leave unexamined performances and singing technique open.
 
 The source hierarchy is:
 
@@ -228,7 +229,7 @@ The coin is therefore linguistically demoted from ultimate origin to remembered 
 
 ## 10. Character and role register profiles
 
-These profiles concern lexical choice, address, self-reference, and discourse position. They are not substitutes for a later full acoustic voice study.
+These profiles concern lexical choice, address, self-reference, and discourse position. For comparisons of delivery and possible hearing use Document 19 within its stated listening limits.
 
 ### Lin Ling / Nice
 
@@ -282,7 +283,7 @@ X is the person accused of wanting to stand above everything (W482.625–485.375
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.8.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.9.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -385,6 +386,8 @@ Source hashes, actual witness identities, rejected report claims, and cue-number
 
 Apply these corrections to the preserved entries below and to the October limits for the cited passages. W is Mandarin WEB seconds. See [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) and Document 17 §§27–28, 36, 39–40.
 
+**PORTRAITS-2026-12-28L · [CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) and [J20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it).** The director is the one to say `看来事情比我想的还要复杂` (“looks even more complicated than I thought”, E08 W434). Compare the direction of the second person when Micky asks Liu about the survivor (E09 W939.5). At E08 W987–995 keep `灾星`, Luo’s term for himself, apart from `扫把星` in Zhao’s warning. The same Japanese `疫病神` can translate both. CL-094 still concerns Bowa and Qīng. Read the restored spelling of Luo and the address forms for Zhao in NM-023–024. At E18 W725–732, Zac answers Yan Mo’s `自由奔放` with `是开放`. The dispute concerns how to describe a policy. The speaker is one of the people responsible for it.
+
 - **E08, NM-E08-05/06.** `爸` overlaps `我们` at W934.667. The correction of the timetable belongs to the graduate. `小青` already occurs at W1121.417. Recover `能穿想穿的衣服` at W1116.542 within Qīng's account of what she wants to be able to do. Keep `能犯错` (W1136.500–1138.250) where Japanese 259 generalizes. For the later spelling of Luo, Micky's name and Ken's agency see NM-024–026. Qīng tells Luo the director has compared her to a hero. It is Qīng who asks `为什么一定要是我` at W1108.375. Luo hopes to be a hero (W1095.750).
 - **E09 CL-062, 065–066.** Correct the pronoun for Ken. Her card at W1057.625 prints `肯`. E09 W1078.958–1082.5 gives `但我有个条件 / 能不能帮我找个人` in Mandarin, sound and picture. The Japanese question confirms it. Ken agrees. The person sought is unnamed, probably Luo. `联合36年` dates the succeeding tower and radio (W1088). `不久之后` puts the first concert ahead. Restore the last `运` in the earlier hearing rumor (W921.625). Treat `虽然他已经不在了` (W1257.500) as compatible with mourning. At the gate it is Qīng who reports `洛不在了` as something she has been told and says `我不相信他已经死了` (E10 W325.667–333).
 - **CL-E10-01–07.** Ken delivers the contrast with a self-reliant woman (W93–108) and warns against going (W725–732). Keep Qīng's proposed benefit as one possibility before interruption (W309–325). Micky asks about `事实` (W617.750). Qīng protests distortion of `本意`. Read `是属于我的真相 / 必须由我自己去拿回来` at W733.375–737. Withdraw initial `这`. Micky permits it and sees their best chance of a comeback (W742.875). In the later exchange he answers Liu Zhen with the distinction between existing Fear and `契机` (W846.875–850).
@@ -393,6 +396,8 @@ Apply these corrections to the preserved entries below and to the October limits
 ### E01–04 · AV-2026-12-21C
 
 Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with Document 17 §§4–5, 19–20, 23–25 and 38–40. W counts seconds from WEB start. This extends the October erratum where indicated.
+
+**Speaker correction · [LL12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment).** E01 CN256–259, 266–268 belong to Qishi’s accusation. Restore the second half of CN256 and Juān jiě’s challenge after the demand in CN263. Keep the Boss’s claim for additional payment in CN264–265 apart from the host's words about cheap labor. E03 CN264 is a different cue. Firm Man has arranged to meet someone for a meal. The two starts by Lin on either side of the leave-taking matter to the reading of the answer. For the pronoun on the return see LL8.
 
 - **CL-002, 004–005, 010 and ALE-001.** Restore the passive `我怎么就被自杀了` (E01 W424.792–426.500). Japanese 119 loses the passive. LL2 gives ten native displays in the cue 117 region and six around 134, including the turn back to Lin. Separate men commenting on the voice from the manager warning about Trust. Exact male speakers uncertain. The car equation is at W1271.167.
 - **ALE-002/003.** `潇月卿成了我生活中不可缺少的一部分` belongs to Lin before the laptop encouragement (W812–823). Repair cue 319 to `你看看你有什么可以被大家瞩目的地方` (W1150.500). Also recover `我真的能行吗` and `没有可能` before it, `认清现实` after the repeated `普通人` (LL4). Keep public address distinct from the name at W1172.708.
@@ -447,8 +452,10 @@ These corrections govern the preserved entries below, including Clip 02. See [S1
 - **Three rooms.** Shang De reports `诛杀令` (“an order to put [X] to death”, W766.375). JA158 has encirclement. The member treats a high value as evidence of believers. Keep `有可能` (“could”) before divinity, `造福天下` (“bring good to all under heaven”, JA162 gives creation), and the explicit fourth ascent. Smile's `听说` (“I hear”) concerns unseating X in the match. X wants ordinary life. The emphatic refusal of overtime answers a request to change identities, before the news (S11–13).
 - **Family and threat.** Smile repeats `开心` (“happy”) to take back his answer. His wife's reproach as he tells it covers every photograph. The restriction to a solo picture comes from DB SDH 367. Liang uses `遗物` (“what she left behind in death”) after the helmet blow. Compare the condition for locating the ashes. In the next bargain Liang offers to take Smile to see `她` (“her”). Smile asks about `她们` (“them”, feminine). Neither claim proves a death. The fisherman accusation is Liang's. A view of hair and shoulder precedes the name Nice (S14–20).
 - **E22.** Zero gives hope and faith in Yan's account. Recognition of the burden of pain **also** motivates Yan's choice. The first person in `支持我走下去` (“keeps me going”) belongs to **Smile**. Young Nice is listening. In the other instruction the name of the winner is left open. In the reaction to the injection, restore the name Nice and keep `他` (“him”) for Liang (S21–27).
-- **Repayment.** `加倍奉还` (“repay double”) applies even to `恐惧` (“Fear”). JA102 specifies particles. `轮到你` (“your turn”) comes after the spray has reached Nice and Smile. Withdraw choice of target as an implication of the line. At W954–956 Liang supplies **both** `消失吧` (“disappear”) and `垃圾` (“trash”) after two iterations of the woman's insult. DB SDH 226 identifies the mother again. W1053–1060 changes speaker after Nice's `你` (“you”). The rule about clearing away trash is Liang's. Withhold reconstructed Chinese 121 (S28–29, S34–39).
+- **Repayment.** `加倍奉还` (“repay double”) applies even to `恐惧` (“Fear”). JA102 specifies particles. `轮到你` (“your turn”) comes after the spray has reached Nice and Smile. Withdraw choice of target as an implication of the line. At W954–956 Liang supplies **both** `消失吧` (“disappear”) and `垃圾` (“trash”) after two iterations of his mother’s insult. E22 W1416 credits `梁龙母亲`. The same identification in DB SDH 201, 205, 209 and 211 holds for the memory. Reject the attribution in DB SDH 226 for the Mandarin shout ([S54](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice)). W1053–1060 changes speaker after Nice's `你` (“you”). The rule about clearing away trash is Liang's. Withhold reconstructed Chinese 121 (S28–29, S34–39).
 - **At the water.** `一边凉快去吧` (“go cool off somewhere else”) at W1261.875. Distinguish `神了` (“incredible!”) and `他就是神` (“he is a god”). DB SDH 320–321 supplies an apology where Mandarin conveys grief without intelligible words. Keep the SUB-07 clauses, likely spoken by Yan Mo with X as the object of the catch. No demonstrated answer (S47–51).
+
+**PORTRAITS-2026-12-28M · People in an argument.** E17 W236–246 `我们` becomes `我的` (from a family to *my* child). W327–329 `你们` becomes `我们` when A-Sheng tries to count his wife back in ([J21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j21--who-was-fooled)). E23 W194–197 Xinya switches from `你` to `您` in the course of scolding Granny Wang. W537 the older woman supplies `又` (again) as soon as she suspects another clash ([U41](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u41--how-often-does-a-neighbour-have-to-ask)).
 
 ### Names before an audience · AV-2026-12-28I
 

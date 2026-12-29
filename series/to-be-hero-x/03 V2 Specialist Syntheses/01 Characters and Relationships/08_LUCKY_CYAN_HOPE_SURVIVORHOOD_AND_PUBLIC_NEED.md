@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 8
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in formal §21, E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–10 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in formal §21, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH04
@@ -75,12 +75,14 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28L
 ---
 
 # Lucky Cyan: Hope, Survivorhood, and Public Need
 
-> **Current reading · AV-2026-12-28I.** See [E24 Z84–90 and Z97](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the plane, early meeting with Liu Yuwei, music and bow. Use [formal §§21.3 and 21.6–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) for the concert, tickets and the bus.
+> **Current reading · PORTRAITS-2026-12-28L.** For the people at the table and the gate use [CY10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) and the individual portraits of [the director](TBHX_V2_ORPHANAGE_DIRECTOR_CHARACTER_MONOGRAPH.md) and [Supervisor Zhao](TBHX_V2_SUPERVISOR_ZHAO_CHARACTER_MONOGRAPH.md). For the two men on the telephone see §11 and [Liu Zhen](TBHX_V2_LIU_ZHEN_CHARACTER_MONOGRAPH.md).
+
+> **Earlier revision · AV-2026-12-28I.** See [E24 Z84–90 and Z97](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the plane, early meeting with Liu Yuwei, music and bow. Use [formal §§21.3 and 21.6–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) for the concert, tickets and the bus.
 
 ## 0. Authority, scope, and reading rule
 
@@ -224,6 +226,8 @@ Supervisor Zhao's conduct gives E08 a relatively simple baseline.
 
 Adults seek Qīng's lucky choices. Money changes hands. Zhao tells Qīng not to reveal what she has seen. The child is recruited into secrecy around an adult-controlled transaction.
 
+How precisely can the beginning of that secrecy be placed? The name comes out of one game. Liu Zhen chooses it when his friend asks, after the child has picked the right fist. A different game gets her held by the arms and legs. Zhao puts an end to it. In the quiet after the rescue she finds a way to have the girl put a mark on a treasure map. A choice of address in the guise of a drawing lesson. By the time the teacher is telling another adult about the effect on her marriage there is a whole account of the child’s extraordinary powers that Qīng has very little means of testing. How could she have known what would count as getting that map right? ([CY10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs), E08 W462–614.)
+
 The orphanage director rejects this and tells Qīng to report anyone who harasses or uses her.
 
 At this point, his moral position is strong.
@@ -236,6 +240,8 @@ He recognizes exploitation when it is:
 - and easily distinguishable from the child's own interests.
 
 The later tragedy is that he fails to recognize a structurally similar wrong once money is removed and the beneficiaries are genuinely comforted.
+
+Look again at the gate. Zhao takes a parcel after allowing one minute with Qīng. The banknotes scatter. **Five years later** the woman at the center of the distribution of blessings is very probably the one who took the money. A petitioner asks the price and gets a laugh. Of course it’s free. An improvement on the earlier arrangement. The person still without a speaking turn about the terms of her work is the girl who makes it worth coming here (W686–806).
 
 That is why E08 is not a simple story about a hypocritical bad guardian. It is a story about the difficulty of recognizing instrumentalization when the instrumentalization does real good.
 
@@ -476,6 +482,8 @@ That is a difference of degree and governance, not purity.
 ## 11. DOS and resource-dependent consent
 
 DOS recruitment introduces a deliberately ambiguous institutional relation.
+
+When the prospective employer asks Liu Zhen to confirm who rescued the survivor it is **Micky** who already has the story. Liu can confirm it and still be startled at the idea of signing her as a hero (E09 W929–957). Micky will put the old charge to her as `贩卖运气`, selling luck (E10 W624.625). Even the earlier visitor with the parcel got her minute from Zhao. The accusation transfers the adult’s power to grant access to the girl who could scarcely refuse it. Compare [Micky](TBHX_V2_MICKY_CHARACTER_MONOGRAPH.md) and [Ken](TBHX_V2_KEN_CHARACTER_MONOGRAPH.md) with [CY10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs).
 
 Micky's organization can provide:
 
