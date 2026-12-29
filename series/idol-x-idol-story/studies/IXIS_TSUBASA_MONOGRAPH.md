@@ -5,7 +5,7 @@ artifact_id: IXIS_TSUBASA_MONOGRAPH
 artifact_type: character_monograph
 subject_key: IXIS-P0034
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Independently usable portrait of Otoboshi Tsubasa within V01 to V12"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -36,7 +36,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## 1. The man and the claim
 
-Tsubasa is a managing director (専務) of Otoboshi Music, the firm that his father founded, and the founder's only natural child. He was an idol himself, at the head of a group of five that was dissolved three years after its debut. His sister by adoption, Otoboshi Aria, is a singer known throughout the world. She has gathered sixteen contestants on a ship of the firm in order to form an idol group and lets the public watch. Tsubasa comes aboard unannounced, calls himself one of the producers, makes himself a judge, and interferes. Over nine volumes he demands debuts for two trainees of the firm, has a rumour carried to a contestant to spoil her nerve, instructs onlookers to vote as he does, offers another contestant a finished song, has votes bought for her, and pays a journalist to dig up his sister's birth. Almost all of it fails, and much of the failure is funny.
+Tsubasa is a managing director (専務) of Otoboshi Music, the firm that his father founded, and the founder's only natural child. He was an idol himself, at the head of a group of five that was dissolved three years after its debut. His sister by adoption, Otoboshi Aria, is a singer known throughout the world. She has gathered sixteen contestants on a ship in order to form an idol group and lets the public watch. Tsubasa comes aboard unannounced, calls himself one of the producers, makes himself a judge, and interferes. Over nine volumes he demands debuts for two trainees of the firm, has a rumour carried to a contestant to spoil her nerve, instructs onlookers to vote as he does, offers another contestant a finished song, has votes bought for her, and pays a journalist to dig up his sister's birth. Almost all of it fails, and much of the failure is funny.
 
 So far he is a stock figure, the jealous heir. What the later volumes disclose makes a more exact account possible.
 
@@ -194,7 +194,7 @@ Resistance stops him sooner than his manner suggests. Told by Aria to be quiet, 
 
 ### 5.6 What he will not damage
 
-There is a limit to his malice, and he justifies it in the language of business. When Karasu offers to bring out a large disclosure, whose content is not told, he declines: 「いいんだ」「オーディションが台無しになっては困る」 ("It's all right. / I can't have the audition ruined", V05 i0030 P1). A wrecked performance by Karin will do. The audition runs on the firm's ship and money, and the firm is his father's (V04 i0062 P1); what serves the house he leaves standing. His own votes were a danger to it, as his father tells him (V10 i0135 P1); no page shows him thinking of it.
+There is a limit to his malice, and he justifies it in the language of business. When Karasu offers to bring out a large disclosure, whose content is not told, he declines: 「いいんだ」「オーディションが台無しになっては困る」 ("It's all right. / I can't have the audition ruined", V05 i0030 P1). A wrecked performance by Karin will do. The audition runs on the firm's money and on a ship that he says he administers, and the firm is his father's (V04 i0061 P5, i0062 P2); what serves the house he leaves standing. His own votes were a danger to it, as his father tells him (V10 i0135 P1); no page shows him thinking of it.
 
 In V05 he goes on: 「アイドルを目指すような自尊心の高い子供は」「メンタルが一度崩れれば終わりさ」 ("Children with so much self-esteem as to aim at being idols / are finished once their mental state collapses", V05 i0030 P2). He knows this, he says, because he was an idol. Whether it happened to him is not told; what it could do to a contestant he understands.
 

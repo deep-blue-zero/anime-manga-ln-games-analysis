@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_MIMI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of Nagisa Mimi (IXIS-P0001) from the complete Japanese collected volumes V01 to V12, at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -38,7 +38,7 @@ Two other accounts of her are easier to give. One says that she is polite, and t
 
 **Reading conventions.** English renderings are the analyst's working translations. Adjacent brackets hold adjacent balloons or captions, and a slash in the English marks a boundary between two; line breaks and punctuation width are normalised. `V06 i0051 P3` means volume, image and panel. INFERENCE and UNRESOLVED carry the meanings of the [project method](../IXIS_ANALYTICAL_METHOD.md); HIGH, MODERATE and LOW grade confidence. Thought is marked as thought, because nobody in the story hears it.
 
-**The audition from her side.** V01 ends with sixteen contestants on a ship, chosen from fifty in one hall. In V02 and V03 Mimi leads the three last-placed, Koyuki, Tsumugi and Suzu, and her team wins. From V04 to V07 she leads the White Stars (白星) against the Black Stars (黒星) in five duels and they lose by two to three. From V08 to V10 she leads a trio with Hitoe and Anon, which comes second of five teams. In V11 and V12 she is one of six White Stars under Ritsu. The colours are only places: Mimi is Black until V04 i0023, White until V07 i0080, Black until V11 i0014 and White afterwards.
+**The audition from her side.** V01 ends with sixteen contestants on a ship, chosen from 160 at regional screenings, of which hers was a hall of fifty (V01 i0116 P2–P5). In V02 and V03 Mimi leads the three last-placed, Koyuki, Tsumugi and Suzu, and her team wins. From V04 to V07 she leads the White Stars (白星) against the Black Stars (黒星) in five duels and they lose by two to three. From V08 to V10 she leads a trio with Hitoe and Anon, which comes second of five teams. In V11 and V12 she is one of six White Stars under Ritsu. The colours are only places: Mimi is Black until V04 i0023, White until V07 i0080, Black until V11 i0014 and White afterwards.
 
 <a id="s2"></a>
 

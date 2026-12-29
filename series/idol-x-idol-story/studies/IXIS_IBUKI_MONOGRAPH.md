@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_IBUKI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of Nanakusa Ibuki (IXIS-P0002) at the V12 horizon, with sections on Shinobu (IXIS-P0006) and Hinari (IXIS-P0007) as far as they bear on her"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -89,7 +89,7 @@ The four girls of V07 i0019 can be named. Their hair is, from right to left, two
 
 No version contradicts another as to the leaving. They differ by hearer. To the public she blames nobody. To Mimi and to Monaka she says that the others would not or could not practise. The leader's advice is told to Mimi alone as far as the pages show, and it is the one point at which the word "left" becomes doubtful. 「抜けたほうがいいんじゃないか」 ("wouldn't it be better if you left") is Ibuki's report of what Shinobu said (V01 i0081 P2), and Shinobu, who comes to see her soon after, does not mention it.
 
-She insists that she does not regret it, to the group itself (V01 i0097 P4) and to Monaka: 「絶対後悔しないぞって覚悟を決めてから抜けたんだもん」 ("After all, I left only once I'd made up my mind that I'd never regret it", V12 i0089 P1). Monaka had asked something else, whether it was *good* that she left (V12 i0088 P4), and Ibuki answers with her back turned. Between the two stands a wordless picture of a pale-haired girl bent forward in tears, by hair and place most probably Ibuki at the time (V12 i0088 P3; INFERENCE, MODERATE to HIGH). The reading that fits all of it is grief without regret. That she secretly regrets the step has no support.
+She insists that she does not regret it, to the group itself (V01 i0097 P4) and to Monaka: 「絶対後悔しないぞって覚悟を決めてから抜けたんだもん」 ("After all, I left only once I'd made up my mind that I'd never regret it", V12 i0089 P1). Monaka had asked something else, whether it was *good* that she left (V12 i0088 P4), and Ibuki answers with her back turned. Just before Monaka's question stands a wordless picture of a pale-haired girl bent forward in tears, by hair and place most probably Ibuki at the time (V12 i0088 P3; INFERENCE, MODERATE to HIGH). The reading that fits all of it is grief without regret. That she secretly regrets the step has no support.
 
 ### 4.2 Shinobu
 
@@ -257,7 +257,7 @@ Ibuki's Japanese is standard, unmarked by region or by rough pronouns. What iden
 
 What can be said of her singing is what others say and what the page draws. Aria finds a cornered urgency gone after the talk with the old group (V01 i0133 P1), a freer voice when the shoulders loosen (V05 i0143 P2–P3), and in V11 the good sides of Ritsu and Shiori absorbed (V11 i0021 P2). In V07 the judges place her above Mimi on technique and amount of practice (V07 i0062). Of her own singing Ibuki gives no judgement except by comparison with Mimi, to her own disadvantage.
 
-Her places come from different judges on different grounds and do not form one line: first of fifty in the regional round (V01), eighth of the camp (V02), ninth with conduct counted in (V04), second after the star battle, behind Tsumugi (V07 i0099), sixth in V11, where a wish to see Shiori among the Black Stars decided between the two (V11 i0022 P6–P7), and with the viewers seventh, ninth and eighth (V11 i0053, V12 i0034, i0178 P3).
+Her places come from different judges on different grounds and do not form one line: first of fifty in the first screening, by video (V01 i0117 P1), eighth of the camp (V02), ninth with conduct counted in (V04), second after the star battle, behind Tsumugi (V07 i0099), sixth in V11, where a wish to see Shiori among the Black Stars decided between the two (V11 i0022 P6–P7), and with the viewers seventh, ninth and eighth (V11 i0053, V12 i0034, i0178 P3).
 
 On stage she sings to somebody. In the street concert of V01 she sees Mimi in the crowd and stretches out a hand (V01 i0059–i0060). In the song she makes with Ritsu her line runs 「君の足跡を追っていくうちに」「たくさんの出逢いに紡がれて」 ("As I followed your footprints / I was spun into many meetings", V08 i0101). Nobody asks whose footprints they are. That she means Mimi is INFERENCE, MODERATE to HIGH, from the vow in the train.
 

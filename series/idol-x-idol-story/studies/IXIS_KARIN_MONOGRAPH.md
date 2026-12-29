@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KARIN_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of one person, Karin (IXIS-P0016), as far as the supplied volumes V01-V12 show her; no statement on the end of the work and no claim that an operational model exists"
 subject_key: IXIS-P0016
@@ -213,7 +213,7 @@ A usual day in the camp, as far as it can be put together, is running (V04 i0181
 
 ## 14. Leader from the last place
 
-The judges' lists put her ninth of sixteen, eighth, then fifteenth and last at V07, then eleventh. The spectators in the voting at V11 have her fifth (V11 i0053 P2). She has led three times. The first team fell to her by rank, and she led by example and scolding. The second she asked for from the last place; Koyuki and Tsumugi both consented, and Koyuki said that she had thought of nobody else (V07 i0162–i0163). In that team she brought words for the song, let them be criticised, answered questions she disliked, and blamed herself for a score of 477, twenty-four points below the leader (V09 i0162). How she became leader of all the Black Stars is not told; Hibana calls her so (V11 i0166 P2).
+Three fellow entrants put her ninth of sixteen (V02 i0055), the judges eighth (V04 i0022 P4) and later eleventh (V11 i0026 P6); between these a chart that names no maker has her fifteenth and last (V07 i0099). The spectators in the voting at V11 have her fifth (V11 i0053 P2). She has led three times. The first team fell to her by rank, and she led by example and scolding. The second she asked for from the last place; Koyuki and Tsumugi both consented, and Koyuki said that she had thought of nobody else (V07 i0162–i0163). In that team she brought words for the song, let them be criticised, answered questions she disliked, and blamed herself for a score of 477, twenty-four points below the leader (V09 i0162). How she became leader of all the Black Stars is not told; Hibana calls her so (V11 i0166 P2).
 
 By then she leads through accuracy. She refuses to hide the ranking, accepts Urara's rule that they look at it together at fixed times and keep it apart from their dealings (V11 i0163–i0164), and defines the bond among people who are rivals too: 「少なくとも私達は」「フェスが終わるまでは運命共同体」 ("At least until the festival is over / we share one fate", V11 i0165 P1). She rates the opponent honestly and sets the aim of winning every round by better teamwork and strategy than theirs (V11 i0165 P2–i0166 P1). When Urara wants to win a thousand faithful supporters and not to chase figures, Karin replies 「理想ではあるけど」「下位の人間ほど危ない橋を渡ることになる」 ("It's an ideal, certainly, but / it is the lower-placed who will have to walk on thin ice for it", V12 i0175 P2). By the picture beside the sentence she means Koyuki and Hibana, who sit there (INFERENCE, HIGH). She does not oppose the plan; she makes sure that its cost is known to those who bear it. As leader of the camp she is untested on a stage.
 

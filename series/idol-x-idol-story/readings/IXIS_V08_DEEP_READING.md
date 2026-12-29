@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V08_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Complete sequential reading of the V08 Japanese narrative and its classified apparatus at the V08 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -288,7 +288,7 @@ Mimi's guess who will be shown first is lost before it is decided, since the who
 
 ### 8.2 What each hears of herself
 
-**Suzu** had frozen at Sendai, with Urara standing by, and is not shown to have told anybody else (V02 i0119–i0126). The film passes over it. It shows a girl of sixteen who has always loved idols (i0156 P1). While Suzu sits with her arms pressed between her knees, Karin, who has called her own last bout a disgrace (i0076), takes her from behind by the base of the neck, frowning, so that she starts with wide eyes, and then smiles with closed lips; Suzu turns to her and faces the screen again with a slight smile (i0156 P3–P6). No word is spoken. It is what Karin had said to the winners at the jetty, heads high (i0126 P1), in the form of a touch; that this is its sense is INFERENCE, MODERATE to HIGH. What Karin knows of Sendai is not said. She answers the posture.
+**Suzu** had frozen at Sendai, with Urara, most probably, sitting in the front row (V02 i0123 P2, P6), and is not shown to have told anybody else (V02 i0119–i0126). The film passes over it. It shows a girl of sixteen who has always loved idols (i0156 P1). While Suzu sits with her arms pressed between her knees, Karin, who has called her own last bout a disgrace (i0076), takes her from behind by the base of the neck, frowning, so that she starts with wide eyes, and then smiles with closed lips; Suzu turns to her and faces the screen again with a slight smile (i0156 P3–P6). No word is spoken. It is what Karin had said to the winners at the jetty, heads high (i0126 P1), in the form of a touch; that this is its sense is INFERENCE, MODERATE to HIGH. What Karin knows of Sendai is not said. She answers the posture.
 
 **Urara** hears herself say, laughing, that she would like to stand on big stages, 「ドームとかの大きなステージに立ってみたいからです！」 ("Because I want to stand on a big stage, a dome or so!"), and that to win this audition is 「近道」 ("a short cut") compared with going on alone (i0157 P3). Her present face, drawn large, has nothing but dots (i0157 P4). The day before Aria had asked her what she wanted to convey. The old answer contains nothing on that head. That this is what silences her is INFERENCE, MODERATE to HIGH; the attackers, who will be watching as well, are the rival.
 

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ANON_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of Kotomori Anon (琴森愛音, IXIS-P0023) from her first appearance to the end of the supplied corpus"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -45,7 +45,7 @@ Around this centre lies a person whom the word "moody" describes badly. She hear
 
 The audition is filmed for broadcast and is to end in the debut of a group of five. Sixteen entrants live together on a ship, later on an island off Okinawa, and from V11 the Black half lives at a temple. In the first assessment, a show before guests (V03), Anon sings at the centre of a team of four under Hitoe (一青偏), with Ibuki (七種依吹) and Shuri (藤真朱璃). The second (V04 to V07) is a series of five sung bouts between White and Black; before it Aria tries every entrant in a sung duel, Anon last (V05 i0147 P3), which is called here the bout with Aria. Anon is to sing the fourth bout for Black and loses that seat to Tsumugi (双葉紬, V06 i0040 P6). In the third every team makes a song of its own, heard on trial in V08 and finally in V09 and V10. Anon sings with Hitoe under Mimi (渚美海), and the team comes second of five (V10 i0194 P2). After each assessment one entrant leaves. A fourth, a festival, is being prepared when V12 ends. Aria (音星アリア) leads the audition and speaks its verdicts.
 
-Anon is fifteen and in the last year of middle school when the camp begins; the chart at the front of V12 lists her as a first-year pupil at high school. She comes from Okinawa, where she passed the regional audition as the first of ten, and she has never had lessons. She is small (143 centimetres on the character sheet of V02), with long pale hair and a high bare forehead. Her home is a 民宿 ("guest house", a small family inn), and posts of the programme twice show what the house has taught her: she lays out bedding like a professional and is quick at every kind of housework (V04 i0076, V11 i0100). Her companions call her ノン ("Non"), a name she brought with her and offered in the round in which she named the others (V02 i0158 P4 to i0159 P5). Aria calls her 愛音 ("Anon") throughout.
+Anon is fifteen and in the last year of middle school when the camp begins; the chart at the front of V12 lists her as a first-year pupil at high school. She comes from Okinawa, where she passed the regional audition; in the first screening, by video, she had been first of that district's ten (character sheet, V02 i0210), and she has never had lessons. She is small (143 centimetres on the character sheet of V02), with long pale hair and a high bare forehead. Her home is a 民宿 ("guest house", a small family inn), and posts of the programme twice show what the house has taught her: she lays out bedding like a professional and is quick at every kind of housework (V04 i0076, V11 i0100). Her companions call her ノン ("Non"), a name she brought with her and offered in the round in which she named the others (V02 i0158 P4 to i0159 P5). Aria calls her 愛音 ("Anon") throughout.
 
 Her history reaches the reader late and in pieces, and the order in which it comes is easily mistaken for an order of events.
 
@@ -59,7 +59,7 @@ Her history reaches the reader late and in pieces, and the order in which it com
 
 The character sheet at the end of V02 names a household of one, 「父」 ("father"), and as her pastime 「砂浜で一人歌うこと。」 ("Singing alone on the sandy beach", V02 i0210). The sheets are apparatus and not story, and nothing is built on them here.
 
-The entrants' own list of V02 has her fourth, the judges' lists fourteenth in V04 and ninth in V11, a chart of unnamed origin thirteenth (V07 i0099), and the two votes of the public ninth (V11 i0053) and, at the last count, tenth (V12 i0178). No page derives a trait from these places. Both judges' lists come with a word on her conduct, in V04 a warning discussed in §4, in V11 the demand to keep the rules (V11 i0024 P2). Which rule she had broken is not said.
+The entrants' own list of V02 has her fourth, the judges' lists fourteenth in V04 and ninth in V11, a chart of unnamed origin thirteenth (V07 i0099), and the votes of the public ninth (V11 i0053), thirteenth (V12 i0034) and, at the last count, tenth (V12 i0178). No page derives a trait from these places. Both judges' lists come with a word on her conduct, in V04 a warning discussed in §4, in V11 the demand to keep the rules (V11 i0024 P2). Which rule she had broken is not said.
 
 <a id="s3"></a>
 
@@ -203,7 +203,7 @@ Food is the most consistent topic. She does not like meat, more exactly its fat 
 
 She likes water, height and light. She jumps into the sea and gives the season as her excuse (V08 i0020 P4), stands on the ridge of a roof at night with her hair blowing, for a reason the page does not give (V07 i0196), and finds the stage lamps pretty when the electricity fails and Hitoe is thinking of the trouble (V10 i0173 P3 to P4). Persons of rank make little impression on her. Chewing, she asks whether Aria and Tsubasa are brother and sister and finds them not alike (V04 i0059 P2 to P3); of the president of the company she asks, 「誰あのおじさん〜？」 ("Who's that old fellow?", V09 i0124 P6).
 
-Solitude shows her differently. She is seldom alone, and then not talkative: she sings to the gulls (V04 i0128) and is silent on the roof and on the night beach, where she is the only one in a page of night scenes who neither works nor has company (V08 i0051 P6). When the rest of her group goes ashore on their free day and she has to stay on the ship, she wails that she has been left all alone to mind the house and regrets having spent her own day out on her graduation (V06 i0031 P1, i0033 P2). The graduation had been the day on which she visited her mother. The regret is said in a pout and is no judgement on that visit, but it fits a girl for whom company in the present outweighs the occasion.
+Solitude shows her differently. She is seldom alone, and then as a rule not talkative: she sings to the gulls (V04 i0128) and is silent on the roof and on the night beach, where she is the only one in a page of night scenes who neither works nor has company (V08 i0051 P6). When the rest of her group goes ashore on their free day and she has to stay on the ship, she wails that she has been left all alone to mind the house and regrets having spent her own day out on her graduation (V06 i0031 P1, i0033 P2). The graduation had been the day on which she visited her mother. The regret is said in a pout and is no judgement on that visit, but it fits a girl for whom company in the present outweighs the occasion.
 
 <a id="s11"></a>
 
@@ -260,7 +260,7 @@ As to the belief that she is worth nothing without song, V12 tells it in the pas
 
 **What would refute the thesis.** She says that she sings in order to be looked at and is content with that. She loses the voice again as soon as Mimi leaves, though others whom she likes stand beside her. Or it turns out that the mother never sang with her and that Anon has misremembered it.
 
-**Counterexamples kept in view.** What she likes best, she says, is to sing towards the sea, and the page shows her doing it alone (V04 i0128, i0135 P1). She claimed the centre twice and refused to yield a song. She entered the audition for fun, and she shook off everybody who was to accompany her when she visited her mother. Aria calls her childish and speaks of the waves of her mood. These cases show that the wish for company is no general sociability. It concerns singing, and the few persons whom singing has brought near.
+**Counterexamples kept in view.** What she likes best, she says, is to sing towards the sea (V04 i0135 P1), and the page shows her doing it alone (V04 i0128). She claimed the centre twice and refused to yield a song. She entered the audition for fun, and she shook off everybody who was to accompany her when she visited her mother. Aria calls her childish and speaks of the waves of her mood. These cases show that the wish for company is no general sociability. It concerns singing, and the few persons whom singing has brought near.
 
 <a id="s15"></a>
 

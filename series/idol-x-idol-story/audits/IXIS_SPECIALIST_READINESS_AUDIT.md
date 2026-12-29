@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SPECIALIST_READINESS_AUDIT
 artifact_type: specialist_readiness_audit
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Role-gap review of the architecture at sequential completion, list of qualified and deferred people, decision on the specialist studies, their homes, order and debts; no literary finding of its own"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -21,6 +21,8 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # IDOL x IDOL STORY! — Architecture and specialist readiness audit at V12
 
 **Result.** Specialist work may begin. Twenty-one people have earned a portrait, and none of the twenty-one portraits exists yet; the character layer is therefore open, and every later gate has to list what is outstanding. Seventeen people are deferred. Four consolidated studies are earned: directed relationships; the audition as an institution, with what is known and hidden in it; page form and depicted performance; and expression, public role and ordinary life. The records carry this work with two real gaps, the Japanese expression after V03 and comic timing, and with a list of missing rows (§8). No volume has to be read again. Reconstruction stays NOT_READY, and the synthesis waits for the convergence of portraits and studies.
+
+This audit describes the state before the specialist work and keeps its wording. All twenty-one portraits and four studies have since been accepted ([acceptance record](IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md)). One line has been corrected: what the pages give of Mei after her leaving (§5.1).
 
 ## Contents
 
@@ -133,7 +135,7 @@ The decisions, with rationale and triggers, are the rows "V12, reconciliation" o
 | Shuri (藤真朱璃) | good | No thought in twelve volumes; one sample |
 | Shiori (宝龍紫織) | narrow (MODERATE) | Inner view chiefly in V06; the contradiction of V06 i0120 and V09 i0103 is kept |
 | Monaka (日向萌夏) | narrow (MODERATE), bounded V11 i0125 to V12 i0194 | One quarrel within a few days; her two mates are sections here |
-| Mei (如月夢) | narrow (MODERATE), bounded V02 to V04 | Nothing after her leaving; what she blamed in thought |
+| Mei (如月夢) | narrow (MODERATE), bounded V02 to V04 | After her leaving a post, one mute sight at home and a film recorded before the camp (V04 i0052, V08 i0148 P1, i0158 P1); what she blamed in thought |
 | Otoboshi Tetsurō (音星鉄郎) | least (LOW to MODERATE) | About six scenes, no thought, no sample. If the author cannot answer the policy's coverage list without filling gaps, the outcome goes back to REASSESS_AFTER_REVISION and the material into Study 1 |
 
 A portrait is as long as its evidence. The narrow ones are short documents with a stated bound and not smaller versions of a full life.

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_PAGE_FORM_AND_DEPICTED_PERFORMANCE
 artifact_type: specialist_study
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "How the Japanese collected volumes V01 to V12 make performances, listeners and comic turns out of still, silent pages, at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -109,7 +109,7 @@ A verdict exists for twenty-nine performances. The question put to each was whet
 | Hitoe's team (V03) | 143 votes | "So good……" by a rival; angles and timing uneven (i0113–i0114) | part |
 | Mimi's team (V03) | 201 votes | Takeyama in tears; the trainers all for another team (i0189; V04 i0045) | part |
 | Ritsu's team (V03) | 199 votes | First with every trainer (i0195; V04 i0045) | part |
-| Yuri and Mimi (V04) | Yuri, six hands | "A pro and an amateur"; Mimi thinks the same (i0154, i0185) | agree |
+| Yuri and Mimi (V04) | Yuri, five hands of six | "A pro and an amateur"; Mimi thinks the same (i0154, i0185) | agree |
 | Michiru and Karin; Shiori and Suzu (V04) | by the board | none on the page (i0158 P4–P5) | – (two) |
 | First bout (V06) | Ritsu 4–3 | Tsubasa: Ritsu's stage shows why she never debuted; he votes for Hitoe (i0079 P2–P5, i0095 P1) | part |
 | Second bout (V06) | Urara 7–0 | Shiori's dancing praised above all; Takeyama: one against one, Shiori might have had the better of it (i0102–i0103, i0112) | part |
@@ -209,7 +209,7 @@ The habit extends beyond songs. A scene is left out where it happened and is sup
 
 The widest case has eleven volumes between its halves. At V01 Ibuki shouts at her former colleagues in a karaoke room, in what is up to then the largest lettering of the episode (V01 i0098 P1). At V12 the same shout comes out of Hinari's telephone, 「だから見てろよ」「バーーーカ!!!」 ("So just you watch / idiots!!!", V12 i0154 P3, i0169 P1), and the reader learns that it had been recorded and what it could now do to the one who shouted. Then Hinari holds up the screen: 「消した」 ("Deleted", i0169 P5). An act that had seemed complete was waiting for an answer all the while, and the answer is that the evidence is gone.
 
-Two limits belong to this section. Some answers are owed and have not come by V12 i0197: what Shuri whispers before she dances (V10 i0179), what the old letter says, why Koyuki weeps at the end of V10. And a late reason can be a serial author's repair as well as a plan. That the reader regularly knows more than the persons who answer is OBSERVATION, HIGH. That the lateness was designed from the start is not claimed for any case.
+Two limits belong to this section. Some answers are owed and have not come by V12 i0197: what Shuri whispers before she dances (V10 i0179), what the old letter says, why Koyuki weeps near the end of V11 (V11 i0191). And a late reason can be a serial author's repair as well as a plan. That the reader regularly knows more than the persons who answer is OBSERVATION, HIGH. That the lateness was designed from the start is not claimed for any case.
 
 <a id="s7"></a>
 
