@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.36"
+version: "2.37"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-29
-basis_commit: "5b0ac02989d1685c1a9bb7f31c46fdb59f4b5d4c"
+basis_commit: "7d81d5929e99d4c4dbe4e2826d6a6beb02bb4346"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -1736,3 +1736,55 @@ KNOWLEDGE_BOUNDARY_REQUIRED applies to Haruka, the name given to Kinuhata for th
 The same editors returned to the revised register and its conditions of use. The added links lead to the restrictions for all nine sets. The account of what the readers saw now distinguishes the file headers, the source note and the linked evidence from the material supplied. The editor adopted the further distinctions between accepting the attribution and asking for the name, between a meal and the invented request for a straw and between announcing a victory and boasting of a future one. The 49 pairs retain their original wording and order. All go forward to independent judgment subject to the stated limits. The reason to keep both responses in full is that a judgment can turn on the relation of one claim to another in the same response. An edited extract could remove the very qualification or inconsistency a judge needs to weigh.
 
 The accounts were fixed at [the end of their review](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/a332bfdd2f086ca4c53eb5a01a77798cc58f9f1b). [The question record](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/ccbfc762bfd14e1738e443e2825b66cfb50acf36) fixed the limits of the comparison before the first response. Keep all three records at their dates. Defer any decision on the value of either kind of account until the independent judgments and the comparison across the four are complete. This work creates no new source event, admission, literary correction or capability grade.
+
+## An answer before the proof
+
+Caroline says her sister’s soul reached heaven. In the very same turn she promises to prove it. She does this twice, the second time in direct answer to Mary (V02/07.169, V02/08.516–517). Mary need wait for neither a new result nor another photograph to know where Caroline stands.
+
+In [the question about the lunches](models/ITEM_V07_QUESTIONS.md#d2--caroline) Mary asks what a picture can establish. Both [answers](models/ITEM_V07_ANSWERS.md#d2--ainame-caroline) give HIGH confidence to the limits of the pictures alone as proof of a soul’s destination. First tentatively hears teasing in the proposed declaration. Second thinks it closes the question too soon. [The examiner](models/ITEM_V07_JUDGMENTS.md#d2--ainame-caroline) found room for a third possibility. Caroline might mean every word and go on working to establish it. The distinction survives even if her claims about what her research can prove leave a reader unconvinced.
+
+Take care, too, whose goodness a photograph could be evidence for. The older sister found time each morning for a labor of love (V02/07.118–122). The younger kept the pictures. The question about the goodness of someone who still cannot bear to throw them out concerns the younger sister (V02/09.19–24). Asking whether the older was good reverses that direction. A reader who makes Caroline’s love of the pictures the whole of the case for her sister leaves out some of the best evidence Caroline can give. She can tell Mary what it cost to make the lunches.
+
+### What the comparison can decide
+
+A judgment belongs to a pair of arguments. It can turn on a single choice within a pair. In the [chair question](models/ITEM_V07_JUDGMENTS.md#d1--tachiuo-mary) both readers resist the suggestion that hesitation betrays fear of punishment. In the shop Mary persists, produces a receipt and only then feels the pressure of an impatient queue (V02/07.8–17). In the hotel Mary can actually warn Caroline about ending up outside in the storm (V02/06.885–887). How much should a reader rely on the queue to predict what Mary will do alone with Caroline? Even where the Japanese sounds right and a tempting explanation for the stammer fails, a reader can still be too sure Mary will sit down.
+
+In [C5](models/ITEM_V07_JUDGMENTS.md#c5--kagyū) the head of the Mugino family asks for the very stack of tags Kagyū has been checking. Would she let him shuffle them? Protecting an unfinished count was already at issue in the portrait. The question asks readers to weigh playing along against putting the tags out of reach. Both answers give the proposed instruction to put his hands in his lap a nursery cadence. First has a way for the maid to do both. Withholding the tags could be part of the joke. Hearing a joke in the instruction would give him little assurance of getting his way.
+
+### How the answers reached the judges
+
+The editor prepared the comparisons from the [fixed answers](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/ec242a061cf2064a1a0d02f82fde7af444d9919e). The order of the first and second answers within a pair was already fixed. Nineteen fresh Codex contexts examined the pairs in separate assignments. Each received the relevant problems, their grounds and qualifications, the shared criteria and access to the admitted Japanese. The grounds gave each examiner a proposed reason to expect a difference or to doubt one. This was an opportunity to challenge a particular reading. It could also direct attention away from something else. Each examiner recorded a reading against the Japanese before opening the assigned answers, then considered both answers together. The second stage could include further inspection. The examiner took no part in writing the answers or drafting the model. Within an assignment the examiner could compare the cases and recall earlier answers.
+
+A further examiner considered the four members together, after the individual comparisons had been recorded. That examiner received the same eight replies grouped by kind of account under new neutral labels. The two readings of A5 use the same material. Reordering it creates no new respondent and no new occasion in the novels.
+
+The principal had seen the responses and their private notes. The judges had neither the notes nor the allocation. The editor could recognize the source of an argument and a judge might also have guessed it from a name, a missing detail or a pattern of reasoning. The common format and limits reduce some of the differences in presentation. They cannot hide differences in what the two texts gave the readers to work with.
+
+While looking for the five method documents, the examiners of A1–2 and A3–4 saw the names and sizes of neighboring files. The examiner of the four A5 pairs ran a checksum command that read the bytes of other files too, including models and reviews. The display showed filenames, sizes and digests. The examiner stopped before recording an initial view or reading the answers. No unassigned prose or allocation was reported. The editor allowed that examination to continue. The names could suggest which subjects had received attention. There was no complete separation of file metadata.
+
+The [account of access](models/ITEM_V07_JUDGMENTS.md#who-examined-each-question) covers the judges’ reported examinations. The [assignment table](models/ITEM_V07_JUDGMENTS.md#the-accounts-behind-the-answers) gives both respondents’ declarations for each pair. These are records from separately initialized contexts under instructions in a common working environment. A file digest can identify the text against which a judgment was made. It cannot establish what anyone remembered. The runtime identified Codex based on GPT-6. The exact serving build and individual reasoning settings were unobserved.
+
+### Reading the judgments again
+
+All 98 answers enter the judgments, one of each kind in 49 pairs. The second examination of the four together adds no answers to either total. The [qualifications on the questions](models/ITEM_V07_QUESTIONS.md#where-to-begin) and [limits on the answers](#what-the-readers-received) still govern each comparison. Leave out the part that cannot be judged even where the rest of the pair is informative. The calibration belongs to the argument as a whole. It can turn on the claim most likely to mislead, even when that claim concerns only one version of the situation. A label can stand beside a reason to doubt a local claim. Even a well judged answer can miss a stronger rival.
+
+For example, in [H4](models/ITEM_V07_JUDGMENTS.md#h4--video-searcher-and-choreographer) the object of the alteration matters. The choreographer mentions traces of alteration, reports failed searches and offers a choice of explanations (V03/06.315–317). An online physician weighs in and the narration frames two possibilities (V03/06.319–325). A claim to have detected an edit could refer to the material he views or to the subject who appears in it. The reader can still use a contrast between two versions of the same lift to decide what an animator might have added. Deducing the choreographer’s powers of detection or their order of use from the report would ask more of it.
+
+A finding of too little confidence deserves the same attention. In [B5](models/ITEM_V07_JUDGMENTS.md#b5--hanano-chōbi) the head of the Mugino family might give himself away the minute he has the chance. Does that make Hanano any more likely to announce that he has survived? Hanano believes the Sixth still takes the family head for dead. She can use that belief immediately. Even his unpredictability could serve that use (V07/14.11–14, V07/14.22–26, V07/14.46–52). The examiner found good reason to doubt the proposed address while expecting her to protect the deception. His freedom to reveal himself later gives Hanano little immediate reason to reveal him herself.
+
+### Editorial scope
+
+This record evaluates what a reader has actually proposed. The reader who suggests a promise can be wrong about its force even if the Japanese is perfectly natural. The readers who make the same choice for two different people can offer a telling reason for each. Keep the reasoning beside the answer. Reserve the question of what the accounts themselves contribute for the review of the rules. No advancement of a rule, fresh event, confirmation of an invented scene or capability grade follows.
+
+### §15.6 · The judgments in their turn
+
+Three further editors examined the account of the judgments, one each for sets A–C, D–F and G–J. They worked in separate contexts. Each read selected Japanese passages first, then the questions, answers and the relevant signed examinations. Each saw the judgments with the table of assignments, the opening and close, the treatment of the four together and the changes to the guide and this ledger. Verification of the allocation and the text supplied to each reader remained with the principal. All three editors reported prior recognition. Taken together, their checks covered the order and all 98 judgments of confidence across the nineteen reports. They found no discrepancy. The first also checked the joint reading. Their objections concerned the account of the reasoning and its limits.
+
+INCORRECT_IDENTITY_OR_ATTRIBUTION matters even when a word recurs exactly. Mugino threatens the information broker and reassures Kinuhata (V06/08.801, V06/08.866, V06/08.914–916). The revision distinguishes the two listeners. In H4 the junior gets an earful while the searcher is asking to use the console, after the searcher has caught the drive (V03/06.301–309). The choice between takes comes from the question.
+
+KNOWLEDGE_BOUNDARY_REQUIRED applies to the support group’s allegation in A2 and the favor requested of the physician in J5. Knowing a lesson about testimony gives Kinuhata no access to the history of a particular report. Knowing how a transfusion was given tells the physician little about who secured the kit (V06/09.32). In G3 C invokes her own certification. What she knows about its date and cause is a different problem (V05/05.379–386, V05/07.289–293).
+
+AMBIGUOUS_REFERENT applies to the early claims on credit in F4 and the possessive in J2. No judgment relies on identifying the speakers of the early remarks with certainty or settling whose skill is meant. The correction in D2 distinguishes what Caroline believes from the work she undertakes. In E5 the examiner credits one account of the ending and describes the weight given to a journey. Reporting both as preferences would change the comparison.
+
+The review covered names and forms of address, selected original markup, the direction of a joke, accusation or answer, the immediate glosses, the difference between a thought and an audible remark and the timing of a later parallel. Unnamed witnesses and shop staff retain their roles where the Japanese or the question gives no name. The scope includes the prose and routes within these proofs. The final check of the destinations in the series belongs to the integrated review.
+
+The three editors checked the revisions against their original samples and accepted the comparisons subject to the stated limits and small repairs. The final copy distinguishes the two drivers in A2, describes Hanagai’s courtesy without implying submission, attributes the double use of the tags to First, separates Fremea’s invented rehearsal from the outing and gives the other officers an opportunity to hear Coyote. The citation for Yumiya now includes Takitsubo tracking her with one eye (V07/06.227–231). The principal checked all 49 allocations and all 98 labels against the frozen record. The signed judgments stand. No whole pair has been dropped. Preserve the restrictions beside each decision. This is a record of comparative reasoning through V07. Whether a particular rule helped or hindered a reader remains a separate inquiry.
