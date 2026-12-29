@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V06_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Complete sequential reading of the V06 Japanese narrative and its classified apparatus at the V06 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -342,7 +342,7 @@ The last scene repeats the figure. Aria calls Mimi and Ibuki out as two who have
 
 ## 14. Directed relationships at the end of V06
 
-**Yuri and Tsumugi.** Yuri to Tsumugi: an accusation aloud, the judgement that she has no right to see her, and at the end, in thought alone, gladness to be her sister (i0043–i0047, i0186). In public she writes that Tsumugi looked bigger than ever (i0174). Tsumugi to Yuri: a wish to sing together, a message that foresees the other's self-abasement, a guilt older than the slide, gratitude and partisanship (i0041, i0048, i0172–i0173). Each has thought the answer that the other would need, Tsumugi an apology as well, and neither has said it. Tsumugi still does not know of the school trip or of the smile that was to be Yuri's alone.
+**Yuri and Tsumugi.** Yuri to Tsumugi: an accusation aloud, the judgement that she has no right to see her, and at the end, in thought alone, gladness to be her sister (i0043–i0047, i0186). In public she writes that Tsumugi looked bigger than ever (i0174). Tsumugi to Yuri: a wish to sing together, a message that foresees the other's self-abasement, a guilt older than the slide, gratitude and partisanship (i0041, i0048, i0172–i0173). Each has thought the answer that the other would need, Tsumugi an apology as well, and neither has said it. Tsumugi still does not know of the smile that was to be Yuri's alone, or that Mimi is blamed for its loss. That Yuri once stayed at home from a school trip for her she had seen for herself (V04 i0148 P6–i0149 P6); it is not spoken of now.
 
 **Yuri and Mimi.** Mimi to Yuri: anger told to her face, a challenge that is also an encouragement, a raised arm before the bout, a smile at her back, praise (i0051–i0053, i0161, i0180, i0194). Yuri to Mimi: a request in the most formal words, then an apology for a defeat, trust, and the nickname (i0054, i0194–i0195). Mimi still does not know what she had done to Yuri. She may believe that the matter was settled by the match, and nothing on the page tells her otherwise.
 
@@ -530,7 +530,7 @@ What remains is a habit and no rule. Mimi tends to keep back a hurt that others 
 | IXIS-C0035, Karin's wish is addressed to her mother | REVISE | In V06 she measures herself by Michiru and Koyuki, and promises something to Michiru (i0138, i0156). The mother is not mentioned; the older wish is not withdrawn |
 | IXIS-C0058, unreconciled measures | STRENGTHEN | The freedom of standard is now a rule; two of seven points go by liking and by hearsay (i0062, i0064, i0164) |
 | IXIS-C0061, wanted for, and wanting | STRENGTHEN the first half | Michiru is wanted as a lead and as merchandise and wants to owe nothing to it (i0125, i0133–i0136, i0158). The second half, on the occasion of the wish, stays LOW |
-| IXIS-C0063, Yuri's ground and who knows it | REVISE | The sacrifice is known to Tsumugi and by talk to the ship; the school trip, the smile and Mimi's part in it stay with the reader. The mother had asked for company at the lessons and not for the sacrifice (i0167) |
+| IXIS-C0063, Yuri's ground and who knows it | REVISE | The sacrifice is known to Tsumugi and by talk to the ship; the school trip is not named, though Tsumugi was present when it was given up (V04 i0149); the smile and Mimi's part in it stay with the reader. The mother had asked for company at the lessons and not for the sacrifice (i0167) |
 | IXIS-C0064, two directors behind the audition | STRENGTHEN and REVISE | Tsubasa acts under an order of his father's, tries to lead a vote, and fails (i0094–i0098, i0147–i0148); in thought he reckons Karin's collapse a help (i0065 P3). No result is shown to have been altered (§17) |
 | IXIS-C0065, Kaede and Tsubasa | STRENGTHEN | She acts against his men openly enough for him to know her (i0097–i0098); Karin does not learn of it |
 | IXIS-C0066, Koyuki's debt | REVISE | Before her parents she names her own dream and her comrades, and no debt to Mei (i0019). The strain has no visible effect in her bout |

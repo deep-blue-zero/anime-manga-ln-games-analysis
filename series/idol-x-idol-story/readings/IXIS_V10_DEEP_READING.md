@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V10_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Complete sequential reading of the V10 Japanese narrative and its classified apparatus at the V10 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -282,7 +282,7 @@ Two forecasts made during the reading had expected malice in this number, the lo
 
 After the thanks Tsubasa calls Aria aside. He begins, and he begins with the other secret, not the votes but the 斡旋 ("placing") of Michiru (i0119 P6). Aria knows of it. She had taken it for his doing: 「違うんですか？」 ("Isn't it?") (i0120 P3). At that moment the page cuts to the bank. Drops fall from Michiru's chin; she hands Urara the guitar, 「トドちゃん これ」 ("Todo-chan, this") (i0120 P6). 「お父さんの命令なんだよ！」 ("It's father's order!") (i0121 P1), says Tsubasa, and there is a cry, and Michiru lies face down on the ground. Two things strike in one minute, and the page does not join them. Nothing shows that she had heard.
 
-The woman in the white coat speaks of overwork. Michiru had not slept well lately, and with the stage over the thread will have snapped; she has said a few words and fallen asleep again (i0123 P2–P4). Karin crouches beside the couch and says nothing (i0123 P1–P2). Aria does not take comfort. 「大丈夫よ」 ("It's all right"), says Kaede, and she: 「いえ…」 ("No...") (i0123 P6). There had been signs (i0124 P1). Kaede answers in plain speech, where she had otherwise used the polite forms to her, that she had said at the start that this would be a hard audition for Aria, too: 「これが」「人の人生と向き合うってことなのよ」 ("This is / what it means to face people's lives") (i0124 P4). Seven pages earlier Aria had praised a song because the lives of the three were packed into it (i0117 P7). The same word returns as a burden.
+The woman in the white coat speaks of overwork. Michiru had not slept well lately, and with the stage over the thread will have snapped; she has said a few words and fallen asleep again (i0123 P2–P4). Karin crouches beside the couch and says nothing (i0123 P1–P2). Aria does not take comfort. 「大丈夫よ」 ("It's all right"), says Kaede, and she: 「いえ…」 ("No...") (i0123 P6). There had been signs (i0124 P1). Kaede answers in the plain speech that she has used to her since V01 (V01 i0191, V03 i0024, V05 i0168, V07 i0152) that she had said at the start that this would be a hard audition for Aria, too: 「これが」「人の人生と向き合うってことなのよ」 ("This is / what it means to face people's lives") (i0124 P4). Seven pages earlier Aria had praised a song because the lives of the three were packed into it (i0117 P7). The same word returns as a burden.
 
 What wore Michiru out V10 does not say. Aria connects it with the placing: a trust that takes away a young person's smile (i0129 P3). That is her reading. The frozen heart of the look back and a sleeplessness that is known only by report allow others, among them the work of the week and the effort of the song.
 
@@ -513,7 +513,7 @@ In all three songs the past is laid into the performance and withholds from the 
 - 器用 ("deft"). A fault in Hibana (i0081), trustfully denied of Michiru (i0048 P3); 不器用 ("clumsy") a praise of the song (i0118 P1).
 - 宿命 and 運命, two words for fate: what the son believes to be laid on him (i0101 P2), and what the father feels at the sight of a strange child (i0102 P4).
 - 覚悟 ("resolve"). First the father's, as a question (i0133 P3), then granted (i0139 P3). In a brother's rap it had been a joke (i0077 P4).
-- Register. Aria keeps the polite endings です and ます even when she shouts; Kaede drops them with her when they are alone (i0124); the father has soft endings for Aria and imperatives for Tsubasa; Tsubasa says 僕 (a mild masculine "I") everywhere and comes down to a stammered apology before his father (i0135 P4). Michiru's narration hedges when it dates and does not when it blames (S2). At i0170 P4 the print has だかこそ where だからこそ ("for that very reason") must be meant.
+- Register. Aria keeps the polite endings です and ます even when she shouts; Kaede speaks to her in plain forms, as she has since V01 (V01 i0191, V05 i0168), and only the call to go together is polite, 「話をつけにいきましょう」 ("let us go and settle it", i0124 P7); the father has soft endings for Aria and imperatives for Tsubasa; Tsubasa says 僕 (a mild masculine "I") everywhere and comes down to a stammered apology before his father (i0135 P4). Michiru's narration hedges when it dates and does not when it blames (S2). At i0170 P4 the print has だかこそ where だからこそ ("for that very reason") must be meant.
 
 <a id="s18"></a>
 

@@ -4,14 +4,14 @@ series: idol-x-idol-story
 artifact_id: IXIS_HIBANA_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of one person, Hibana (IXIS-P0019), as far as the supplied volumes V01-V12 show her; no statement on the end of the work and no claim that an operational model exists"
 subject_key: IXIS-P0019
 run_id: IXIS-RUN-20261228-V01-V12
 witness_alias: IXIS-JP-V01-W01 to IXIS-JP-V12-W01
 source_boundary: "V01-V12, to V12 i0197; Japanese pages only"
-temporal_boundary: "State at V12 i0197, the eve of the temple festival; earlier states are dated by volume and page"
+temporal_boundary: "State at V12 i0197, the first day of the Otoboshi Idol Festival, before any song of hers there; earlier states are dated by volume and page"
 evidence_base_commit: 6ecd9eccf455447204259da5f12981eee6efe6d1
 canonical_home: series/idol-x-idol-story/studies/IXIS_HIBANA_MONOGRAPH.md
 created: 2026-12-29
@@ -28,7 +28,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## 1. The person in brief
 
-Akagiri Hibana (赤桐火花, read あかぎり ひばな) is eighteen, comes from Hiroshima, and is in her last year at high school when the story meets her. By V12 she has finished school; at V03 she says that she has no other plan (V03 i0015 P1). Her given name means "spark". She is one of sixteen entrants in *Super Star Ship*, an audition that is filmed for broadcast, held first on a ship and then on an island, with a last camp that puts her side in a temple, and meant to end with the debut of a group of five. The star Otoboshi Aria (音星アリア) directs it. The entrants live and train in two camps, the White Stars with the better rooms and the Black Stars with the worse; the camps are formed anew after the assessments. Hibana was Black at first, White from V04 i0023, and Black again from V07 i0080. By the end of V12 three entrants have gone. Thirteen are left, on the eve of a festival at which the camps will sing against each other, and in the public's vote Hibana stands thirteenth (V12 i0178 P3).
+Akagiri Hibana (赤桐火花, read あかぎり ひばな) is eighteen, comes from Hiroshima, and is in her last year at high school when the story meets her. By V12 she has finished school; at V03 she says that she has no other plan (V03 i0015 P1). Her given name means "spark". She is one of sixteen entrants in *Super Star Ship*, an audition that is filmed for broadcast, held first on a ship and then on an island, with a last camp that puts her side in a temple, and meant to end with the debut of a group of five. The star Otoboshi Aria (音星アリア) directs it. The entrants live and train in two camps, the White Stars with the better rooms and the Black Stars with the worse; the camps are formed anew after the assessments. Hibana was Black at first, White from V04 i0023, and Black again from V07 i0080. By the end of V12 three entrants have gone. Thirteen are left, at the opening of a festival at which the camps will sing against each other, and in the public's vote Hibana stands thirteenth (V12 i0178 P3).
 
 Others see a girl with red hair (V02 i0205, PARATEXT; the pages print it pale), dark at the roots and tied high, a grin, and the manners of somebody who has grown up with two elder brothers. She talks roughly, laughs loudly, puts her hands on people and calls half of them by short names. She offers herself first and asks questions afterwards. Off duty she wears round spectacles. The programme has made her its good spirits: Aria places her sixth at V04 in spite of two faults because she had served as the Black Stars' 「ムードメーカー」 ("mood-maker", V04 i0021 P3).
 
@@ -44,7 +44,7 @@ The strongest rival reading is kinder and simpler. On it Hibana is a good-temper
 
 A second rival is common sense. An eighteen-year-old who tries ballet, sport, painting and singing and drops what does not suit her is not in flight; she is looking for an occupation. Her own captions can be read so: 「私に一番向いてるものが見つからない」 ("I can't find the thing that suits me best", V10 i0079 P3). This reading is right about the first years and too mild for the later ones, because Hibana herself passes the harsher judgement, twice and to different hearers: 「逃げっぱなしの人生」 ("a life of nothing but running away", V05 i0072 P1) to Shiori, and 「見切りをつけるのが早かったのかもな」 ("maybe I was too quick to write things off", V10 i0089 P3) in thought. Both sentences are softened, by かな〜 and by かも, and the softening should be kept. She is not certain. She suspects herself.
 
-A third caution concerns the thesis itself. She says that she has never slogged. For her life before the camp there is nothing to set against the sentence. For the camp it is untrue. In V03 she runs on the deck and rehearses until she sits gasping on the floor (V03 i0064 P1, i0070 P2); in V08 she falls out of a pose on one leg on the deck and holds it on the stage a few days later (V08 i0031, i0061); in V04 she tells Mei that she had been able to work hard because Mei did (V04 i0047 P3). When she condemns herself at V10 she is therefore describing somebody whom she has already half ceased to be, and she has not noticed. The judgement on her past stands; as a report on the last months it is too severe.
+A third caution concerns the thesis itself. She says that she has never slogged. For her life before the camp there is nothing to set against the sentence. For the camp it is untrue. In V03 she runs on the deck and rehearses until she sits gasping on the floor (V03 i0064 P1, i0070 P2); in V08 she falls out of a pose on one leg in the practice hut and holds it on the stage a few days later (V08 i0031, i0061); in V04 she tells Mei that she had been able to work hard because Mei did (V04 i0047 P3). When she condemns herself at V10 she is therefore describing somebody whom she has already half ceased to be, and she has not noticed. The judgement on her past stands; as a report on the last months it is too severe.
 
 What would refute the thesis: a page on which she leaves this field, or another, with relief and without regret; a page that shows her first in something and as uneasy as before; or proof that the tears of V12 were meant to be seen. What would decide between the thesis and the supporter's reading is a day on which nobody she likes is beside her and the work goes badly. No such day has been shown.
 
@@ -120,7 +120,7 @@ That verdict is the fullest that she receives. Aria puts the case against the ra
 
 ## 8. Last of the vote
 
-The fourth assessment brings what V05 had imagined. The public votes by telephone, the count can be looked at every day, and the broadcast lags behind life, so that viewers judge her by an earlier stretch, in which she was a substitute. Hibana is second to last in the first list of V12 and last in the next, with a gain of 262 votes (V12 i0032 P1, i0034 P1). The Black Stars look at the figures together, at fixed hours, by a rule of Urara's. When the table is read out the panel shows a hand lying open on a crossed leg, and then the same hand closed (V12 i0034 P4–P5; hers by the posture).
+The fourth assessment brings what V05 had imagined. The public votes by telephone, the count can be looked at every day, and the broadcast lags behind life, so that viewers judge her by an earlier stretch, in which she was a substitute. Hibana is second to last in the first count of V12 and last in the next, with a gain of 262 votes (V12 i0032 P1, i0034 P1). The Black Stars look at the figures together, at fixed hours, by a rule of Urara's. When the table is read out the panel shows a hand lying open on a crossed leg, and then the same hand closed (V12 i0034 P4–P5; hers by the posture).
 
 What she does next would have been hard to predict from V05. She goes looking for what is wrong with her. She takes Koyuki, the other candidate for the last place, to the temple steps and speaks 「単刀直入」 ("straight out"): 「次の脱落者は私かユッキーだと思う」 ("I think the next to drop out will be me or Yukkī", V12 i0036 P2–P3). Then comes the request, in a complete and careful sentence such as she seldom uses: 「私の悪いところ気づいてたら教えて欲しい」 ("if you've noticed what's bad about me, I'd like you to tell me", i0036 P6). Her reasons follow: she cannot afford to leave now, and she wants to do all she can for Michiru's sake too (i0037 P1–P2). Koyuki knows no fault to name; she had liked Urara's team's song best of all, and says so, and Hibana, whom the kindness does not help, thanks her. She also admits why she has come to one person rather than to seven: 「ホントはさっき皆に聞こうと思ったんだ」「でもビビっちまってさ…」 ("Really I meant to ask everyone just now. / But I got cold feet...", i0038 P3).
 
@@ -223,7 +223,7 @@ She was made a public person by a role that suits her and conceals something. Wh
 
 In the programme's posts she writes polite, light sentences with a barb or a boast at the end, and usually about someone else: that all are surprisingly supple, 「私ほどじゃないですけど」 ("though not as much as me", V02 i0116); that she chose Hiroshima's maple-leaf cakes because Karin was sure to bring something stylish, and crackers for Ritsu, who does not like bean paste (V05 i0028); that a room for seven is practically a school trip (V11 i0148). The one imprudent post is the one that worries aloud about Urara.
 
-On a stage she is bodily and direct. Her rap on stage and before Momoko on the steps plays with the fire in her name. On the live channel she is a willing and unpolished host. When she breaks down there, no mask falls, for she had worn none; what is hurt is her sense of fair dealing with the public. She applies the council's rule about fishing for sympathy to herself, aloud and on the air. The cover and title page of V12 show her alone, once with a microphone and a claw-like hand, once in spectacles on a chair (PARATEXT): the volume is hers by its packaging, and by its question.
+On a stage she is bodily and direct. Her rap on stage and before Momoko on the steps plays with the fire in her name. On the live channel she is a willing and unpolished host. When she breaks down there, no false face falls: the cheerful host is one half of her, which the tears interrupt and which she takes up again with an excuse; what is hurt is her sense of fair dealing with the public. She applies the council's rule about fishing for sympathy to herself, aloud and on the air. The cover and title page of V12 show her alone, once with a microphone and a claw-like hand, once in spectacles on a chair (PARATEXT): the volume is hers by its packaging, and by its question.
 
 ## 14. Ordinary days, and what she can do
 

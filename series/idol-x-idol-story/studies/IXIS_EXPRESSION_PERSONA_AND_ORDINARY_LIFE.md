@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_EXPRESSION_PERSONA_AND_ORDINARY_LIFE
 artifact_type: specialist_study
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Japanese register by hearer and occasion, what public roles leave out, and ordinary, school and working life at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -202,7 +202,7 @@ The programme's account prints a photograph and a few lines, mostly with a name 
 
 One post is strained by the pages. Ritsu writes 「オーディション中はさすがにお酒、飲めないじゃないですか〜?」 ("During the audition one can't very well drink, can one?", V12 i0148). She has drunk smuggled beer with Mimi in the camp (V04 i0167–i0168) and a glass at home, where her brother asked whether that was all right in the middle of an audition (V05 i0195 P2). The tone is that of a joke, and Mimi, who knows, sits beside her with a drop on her cheek. No other post has been found to state a fact that the pages refute. Several give a picture of things that is kinder than what the reader has just seen. Shuri writes that since the interim assessment Suzu has become 「少し凛々しくなった気がします」 ("a little more gallant, I feel", V09 i0028), twenty pages after a fright to which Suzu has not owned before her. She had read in the exercise book that Suzu has no confidence (V10 i0160), and the post gives the change its kindest name; whether she noticed the later fright is not shown. The staff praise the stern face with which Otoboshi Tsubasa marks a team, 「真剣に向き合っています」 ("is facing [them] in earnest", V10 i0122), and the reader knows that he is thinking of votes that he has bought. The staff are mistaken and not insincere. Karin comes nearest to a denial, 「え？ なにか言いたいこと？ 特にないですけど？」 ("Eh? Something I want to say? Nothing in particular, why?", V09 i0166), over a photograph in which she stands blushing beside her mother; and the photograph is printed with it.
 
-What do the posts leave out? A total would require a decision, for each of ninety-one pages, on what belonged there, and no such total is offered. Single cases are plain. Koyuki posts a picture of her graduation, with her mother beaming at her side, and thanks for the kimono (V06 i0028); seven pages earlier in the volume, though later on the same day (INFERENCE, HIGH), that mother seizes her by the shoulder because she has refused a post in a firm. Mimi's 「このあと１キロ太る」 ("After this I put on one kilo", V07 i0124) shows Suzu far back in the corner of the picture, alone with a full skewer and a lowered head, and nobody remarks on it. After Ibuki's birthday, on which she had defended Mimi against the charge of luck and Mimi had overheard it, the account shows a forkful of cake (V12 i0104). In each case the omission concerns another person or the bond with her.
+What do the posts leave out? A total would require a decision, for each of ninety-one pages, on what belonged there, and no such total is offered. Single cases are plain. Koyuki posts a picture of her graduation, with her mother beaming at her side, and says that the kimono was handed on to her by her mother (V06 i0028); seven pages earlier in the volume, though later on the same day (INFERENCE, HIGH), that mother seizes her by the shoulder because she has refused a post in a firm. Mimi's 「このあと１キロ太る」 ("After this I put on one kilo", V07 i0124) shows Suzu far back in the corner of the picture, alone with a full skewer and a lowered head, and nobody remarks on it. After Ibuki's birthday, on which she had defended Mimi against the charge of luck and Mimi had overheard it, the account shows a forkful of cake (V12 i0104). In each case the omission concerns another person or the bond with her.
 
 ### 6.2 Owning up in writing
 
@@ -212,7 +212,7 @@ Borderline cases are V03 i0098, V04 i0120 and V10 i0052, where the lack belongs 
 
 Eight of the twenty-two come from two people, four of Suzu's eight posts and four of Koyuki's six. Neither is quick to speak of herself in company. No page before this one shows Koyuki mentioning such a worry to a team-mate, and the post does not name its content. In the picture she stands between Karin and Tsumugi with half-closed eyes and slightly parted lips. The two who might ask her are beside her.
 
-Mimi has the plainest sentence on the public face. After the interim assessment of V08, at which Anon's voice had failed, she writes 「それを受け止めるのはやっぱり大変です」「だけどアイドルなので笑顔！」 ("Taking it in really is hard. / But we're idols, so: smile!", V08 i0100). Behind her in the picture Anon does not smile. The first rival can claim the second sentence. The first sentence stands beside it, and no mask announces that it is hard to wear.
+Mimi has the plainest sentence on the public face. After the interim assessment of V08, at which Anon had been told that she cannot yet sing as before (V08 i0074 P1), she writes 「それを受け止めるのはやっぱり大変です」「だけどアイドルなので笑顔！」 ("Taking it in really is hard. / But we're idols, so: smile!", V08 i0100). Behind her in the picture Anon does not smile. The first rival can claim the second sentence. The first sentence stands beside it, and no mask announces that it is hard to wear.
 
 This is odd if publicity is exposure. It ceases to be odd if the burden on the hearer is what restrains a sentence. A post has no hearer who must respond. Nobody's face falls, nobody offers to run along, nobody has to be reassured. The empty comment box, which looks like mere economy in the drawing, is the condition under which people who seldom speak of themselves write as they do (INFERENCE, MODERATE; the authors never comment on it). A different explanation is that writing gives time, and it probably does so. But Koyuki had time in the café with her parents and in the hut with her team as well.
 
@@ -264,7 +264,7 @@ The line runs from a formula that spares the hearer, by way of a hearer who refu
 
 A smaller formula, 「なんでもない」 ("It's nothing"), was found seven times (V02 i0134; V05 i0071, i0175, i0185; V08 i0022, i0132; V11 i0042). Each time the reader sees or soon learns what the nothing is. The last is the most exact. Michiru has begun to tell Karin a wish, 「華鈴ともおな…」 ("with you too, Karin, on the sa...", V11 i0042 P3), stops, and says that it is nothing. Karin does not let it pass. Michiru, she says, had thought of dropping out and stopped herself, 「いつも人に気を遣って」「全部自分でしょい込んで」 ("always considering others, / taking everything on your own back", i0043 P3). Then she says the lost half on her own account, that she wants to sing on one stage with Michiru (P4). Karin reads the formula as this study does, and objects to it.
 
-Anon gives the other side in the first person. Asked on the beach why nobody was to know of her mother's death, she says 「嫌なの」「気を使わせちゃうし」「暗くなるから」 ("I don't like it. / They'd have to be careful with me, / and it gets gloomy", V08 i0189 P2). No other speaker in the scenes of this section states a motive for such a silence. The motive given here is the hearer (SELF_REPORT, HIGH).
+Anon gives the other side in the first person. On the beach, when Mimi has owned that she knows of her mother's death and pities her a little, she says 「嫌なの」「気を使わせちゃうし」「暗くなるから」 ("I don't like it. / They'd have to be careful with me, / and it gets gloomy", V08 i0189 P2). No other speaker in the scenes of this section states a motive for such a silence. The motive given here is the hearer (SELF_REPORT, HIGH).
 
 ## 8. Where the omitted matter is told
 
@@ -283,7 +283,7 @@ The search found thirty-two scenes in which somebody tells one to five people pr
 | At or on the way to a table | V06 i0017–i0021 (Koyuki to her parents); V12 i0087–i0092 (Ibuki to Monaka); V12 i0159–i0160 (Ibuki and Ritsu to companions); V12 i0180–i0181 (Hitoe to Suzu) |
 | Elsewhere | V09 i0071–i0073 (Aria to Mimi, with Ibuki by, at the pool at dawn) |
 
-Many of these scenes have one of two traits. Either the face of the speaker or hearer is out of view, by darkness, a door, a mirror, a turned back or a page of writing, or because the two look at the same water. Or their hands are occupied by something small, a bottle, a can, a hair-dryer, a notebook, a tray. Yuri tells Ritsu of her bad conscience through the door of a cubicle. Shuri admits to the mirror, with the hair-dryer lowered, that she wants to win with her singing. She also gives Suzu her page of truth and runs out of the hut while it is being read, 「恥ずかしいから私走ってくる」 ("I'm embarrassed, so I'll go for a run", V08 i0042 P5). That lessens what a listener's face can do.
+Many of these scenes have one of two traits. Either the face of the speaker or hearer is out of view, by darkness, a door, a mirror, a turned back or a page of writing, or because the two look at the same water. Or their hands are occupied by something small, a bottle, a can, a hair-dryer, a notebook, a tray. Yuri tells Ritsu of her bad conscience through the door of a cubicle. Shuri admits to the mirror, with the hair-dryer lowered, that she wants to win with her singing. She also gives Suzu her page of truth and runs out of the hut before it can be read, 「恥ずかしいから私走ってくる」 ("I'm embarrassed, so I'll go for a run", V08 i0042 P5). That lessens what a listener's face can do.
 
 This observation was made after the thesis had been formed, by the same reader, and nobody has counted how many scenes *without* confidences have the same traits. It is an illustration and no proof. At least eight scenes of the list do without either trait: the bath of V03 with its four, Koyuki before her parents, Anon on the cabin floor, Michiru in the bath, Karin in the practice hut, Aria by the pool, Ritsu before the dormitory, and Mimi in the ring of her team.
 
@@ -295,7 +295,7 @@ The rival of arithmetic says that all this follows from the number of such scene
 
 | Pair | At hand, and not told | Told |
 | --- | --- | --- |
-| Ibuki and Mimi | In the lesson Ibuki accuses her of excuses and leaves the room (V01 i0078–i0079) | On the floor minutes later (V01 i0080–i0081) |
+| Ibuki and Mimi | At their own practice Ibuki accuses her of excuses and leaves the room (V01 i0078–i0079) | On the floor, when she has come back; the interval is not given (V01 i0080–i0081) |
 | Hitoe and Anon | At breakfast, before the team and the camera (V03 i0010–i0013) | In the bath (V03 i0044–i0051) |
 | Anon and Tsumugi | On a path, an apology without its reason (V08 i0195); in the singing lesson, Anon's startled silence (V12 i0110 P4) | On the temple steps (V12 i0115–i0121) |
 | Suzu and Shuri | In the hut: 「いいと思う」 ("I think it's good", V08 i0041 P4), and the fright hidden, though she had by then written of her want of confidence (V09 i0008) | In the book, about her want of confidence (V10 i0160) |
@@ -325,7 +325,7 @@ At the temple the Black Stars clean what they use. Shiori reports the rule with 
 
 ### 9.2 Food as a form of speech
 
-A common way in which one person approaches another in the series is to offer something to eat or drink. The words that go with it are as short as language allows. Mimi, with a bottle for the exhausted Suzu, says 「お疲れ」 ("Good work", V02 i0136 P1). Karin holds a skewer out to Michiru with 「ん」 ("Here", V07 i0115 P3). Shuri, the first to go up to Suzu that evening, comes with a prawn and 「食べる？」 ("Want some?", V07 i0118 P1). Monaka, who has quarrelled with her two companions, stands at their door with leftover birthday cake: 「…一緒に食べませんか？」 ("...Won't you eat it with me?", V12 i0103 P1). Koyuki sends Hitoe to share a lunch with the lonely Anon (V08 i0178).
+A common way in which one person approaches another in the series is to offer something to eat or drink. The words that go with it are as short as language allows. Mimi, with a bottle for the exhausted Suzu, says 「お疲れ」 ("Good work", V02 i0136 P1). Karin holds a skewer out to Michiru with 「ん」 ("Here", V07 i0115 P3). Shuri, the first to go up to Suzu that evening, comes with a prawn and 「食べる？」 ("Want some?", V07 i0118 P1). Monaka, who has quarrelled with her two companions, stands at Jure's door with her share of a birthday cake: 「…一緒に食べませんか？」 ("...Won't you eat it with me?", V12 i0103 P1). Koyuki sends Hitoe to share breakfast with the lonely Anon (V08 i0178 P2).
 
 An offer of food needs no ground, and it can be accepted without an answer to anything else. It passes by the question of who owes whom an explanation. Karin's one syllable opens a talk in which Michiru says as little as possible, and yet it has been said that somebody noticed her sitting apart.
 
@@ -353,7 +353,7 @@ Opposed to these stands the reproach that the word can carry. The child Karin he
 
 ### 9.5 Ordinary life on show
 
-The programme reaches ordinary life too, and the posts show little else. The breather will be used as 「番組の休憩回」 ("a rest episode of the programme", V11 i0057 P1), and Hibana is embarrassed at the thought of being seen cooking. Mimi's mackerel curry comes back as an answer in a quiz (V12 i0142). Michiru's telephone call with her mother is recorded by permission, and she is told so before it begins (V09 i0039 P1). It is in that call that she opens her mouth to say something of herself, 「母さん」「私さ…」「私…」 ("Mother, / I, you know... / I...", V09 i0041 P3), and ends by promising to debut. Whether the recording or the mother stops her is not decided on the page.
+The programme reaches ordinary life too, and the posts show little else. The breather will be used as 「番組の休憩回」 ("a rest episode of the programme", V11 i0057 P1), and Hibana is embarrassed at the thought of being seen cooking. Hitoe's mackerel curry comes back as an answer in a quiz (V12 i0142 P1). Michiru's telephone call with her mother is recorded by permission, and she is told so before it begins (V09 i0039 P1). It is in that call that she opens her mouth to say something of herself, 「母さん」「私さ…」「私…」 ("Mother, / I, you know... / I...", V09 i0041 P3), and ends by promising to debut. Whether the recording or the mother stops her is not decided on the page.
 
 The ordinary is therefore no region without roles. What distinguishes it is that nobody is placed in it. In twelve volumes there are ranks for songs and for votes, and none for bedding, dishes or cake. When an order does intrude, as in the ranking that Mimi's telephone shows her at the breakfast stove, the [study of form](IXIS_PAGE_FORM_AND_DEPICTED_PERFORMANCE.md) has described what happens: the egg in the pan has the more pressing claim.
 

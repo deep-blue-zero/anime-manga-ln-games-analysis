@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KOYUKI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of Hiiragi Koyuki from the Japanese narrative and its classified apparatus at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -137,7 +137,7 @@ Behaviour before and after can be compared at this point. In V03 the job stood r
 
 ## 7. The face as a craft
 
-Koyuki was told how to look before she was told how to sing. In the second round of V01 she is so frightened that Mimi has to breathe with her (V01 i0112–i0114). In the break Mimi and Ibuki listen to her song and find the flaw: 「強い歌なのにさ」「目が優しいからさ」 ("It's a strong song, you know / but your eyes are gentle") (V01 i0151 P4). Ibuki's remedy is to play a character, and Koyuki, unasked, invents a gesture on the spot. On the stage she throws her forearm over her head, looks out from under half-closed lids and is another person; she loses her words, and finds them again without help (V01 i0152–i0155). Aria is surprised by 「一次の時とは全く違う顔」 ("a completely different face from the first round") (V01 i0156 P2). A memo on the character sheet, in the voice of the audition's maker, speaks of a charm, something like allure, from the bottom of her heart, and hopes to see her transformed (V02 i0200, paratext). So her first success was won by the thing that will later trouble her, and she needed little teaching in it.
+Koyuki was told how to look before she was told how to sing. In the second round of V01 she is so frightened that Mimi has to breathe with her (V01 i0112–i0114). In the break Mimi and Ibuki listen to her song, and Mimi names the flaw: 「強い歌なのにさ」「目が優しいからさ」 ("It's a strong song, you know / but your eyes are gentle") (V01 i0151 P4). Ibuki's remedy is to play a character, and Koyuki, unasked, invents a gesture on the spot. On the stage she throws her forearm over her head, looks out from under half-closed lids and is another person; she loses her words, and finds them again without help (V01 i0152–i0155). Aria is surprised by 「一次の時とは全く違う顔」 ("a completely different face from the first round") (V01 i0156 P2). A memo on the character sheet, in the voice of the audition's maker, speaks of a charm, something like allure, from the bottom of her heart, and hopes to see her transformed (V02 i0200, paratext). So her first success was won by the thing that will later trouble her, and she needed little teaching in it.
 
 V06 is its triumph. In the third bout of the match between the colours she stands against Aoi Michiru, a famous actress, and sings 「化け物のうた」 ("A Monster's Song"). The rival colour has counted the bout as won. Then Karin, at their rail, thinks: 「あれは本当に小雪?」 ("Is that really Koyuki?") (V06 i0125 P2, P4). The page answers with a picture on black ground, the hands of her team reaching up to her, and beside it her face over the whole height of the sheet, one pale eye, the mouth torn wide (V06 i0126). At the table Aria explains the effect: 「小雪は表情管理が上手いんです」 ("Koyuki is good at managing her expression"), and this deceives viewers into seeing more than her ability holds (V06 i0127 P4–P5). The trainer Kageya remarks at the same time that she has not yet caught up with the others (P3).
 

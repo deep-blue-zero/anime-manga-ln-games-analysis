@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE
 artifact_type: portrait_and_study_acceptance
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Record of who wrote and who tested each portrait and specialist study, with which pages, with what two results, corrections, limits and open points; no literary finding of its own"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -270,7 +270,7 @@ For a study the first test asks whether the argument stands without the ledgers 
 - **Pages.** Author 12: V04 i0019, i0047; V05 i0054, i0169; V06 i0023, i0051, i0084; V07 i0095; V08 i0016; V09 i0122; V11 i0020; V12 i0012. Reviewer 14: V01 i0033; V04 i0158, i0165, i0182; V05 i0184; V06 i0089, i0130, i0183; V08 i0048, i0188; V09 i0129; V10 i0141; V12 i0097, i0124. Compactions 4 and 1.
 - **Self-containment of the argument: PASS. Fidelity: PASS_WITH_LIMITS** (54 statements, 153 quotations; findings 10, 19, 8 and in a second round eight small ones; none rejected, one adopted with a limit). The reviewer drew a sample of 304 sentences before opening the author's code, and tallied the count again by script.
 - **Main corrections.** That Ibuki tells Mimi to her face that Mimi is her model (V01 i0033) had been overlooked and is now the strongest case against the thesis; the table of what one person has over another follows a rule that can be tested and has grown from 23 rows to 36; the seven told openly while in force are named; five codings were changed.
-- **What the count decides.** Of 125 statements of attitude 58 are made to the person concerned and 22 only to others. The general finding of the reconciliation, that a feeling is told first to others, fails for feelings in general by the falsifier named beforehand, and stands as a tendency for strained words, 11 of 38 (IXIS-CR-0458).
+- **What the count decides.** Of 125 statements of attitude 58 are made to the person concerned and 23 only to others. The general finding of the reconciliation, that a feeling is told first to others, fails for feelings in general by the falsifier named beforehand, and stands as a tendency for strained words, 11 of 38 (IXIS-CR-0458). At the convergence one figure was corrected and the finding put in the form that the count supports: such words are mostly not said to the person while the strain lasts, which is not the same as being told to others first (IXIS-CR-0460).
 - **Limits.** One author coded; the word list misses what is said without its words; that something is not told means that no page consulted shows it. The second falsifier was added when the table was revised.
 
 <a id="expression"></a>
@@ -295,7 +295,7 @@ The debts that the readiness audit names for these people (§8) are supplied as 
 
 ### Second round
 
-The residues of the reviewers were compared with the page notes and entered by one integrator, the rows and corrections of the ledgers by another. Seven pages were opened for this: V02 i0024 and i0054, V04 i0157, V10 i0176, V11 i0008 and i0052, V12 i0146. Each bore out the wording. The rows entered for the portraits and studies are named by their first numbers in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md); corrections of earlier rows are IXIS-PCR-0096 to IXIS-PCR-0112 and IXIS-FRV-0069 and IXIS-FRV-0070, revisions of claims IXIS-CR-0457 and IXIS-CR-0458. The one that reaches furthest concerns the first vote on the fourth song (V04 i0157): five to one and not unanimous. Errata to readings and checkpoints stand in the [reconciliation](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), §12. These entries have had no independent reader. At the same time the persona records and the samples were moved into a [second file of the person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER_PART_02.md), without a change of wording, because of its size.
+The residues of the reviewers were compared with the page notes and entered by one integrator, the rows and corrections of the ledgers by another. Seven pages were opened for this: V02 i0024 and i0054, V04 i0157, V10 i0176, V11 i0008 and i0052, V12 i0146. Each bore out the wording. The rows entered for the portraits and studies are named by their first numbers in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md); corrections of earlier rows are IXIS-PCR-0096 to IXIS-PCR-0112 and IXIS-FRV-0069 and IXIS-FRV-0070, revisions of claims IXIS-CR-0457 and IXIS-CR-0458. The one that reaches furthest concerns the first vote on the fourth song (V04 i0157): five to one and not unanimous. Errata to readings and checkpoints stand in the [reconciliation](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), §12. These entries had no independent reader at the time; a later one is described below. At the same time the persona records and the samples were moved into a [second file of the person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER_PART_02.md), without a change of wording other than the corrections just named, because of its size.
 
 ### The check of the first round's entries
 
@@ -303,10 +303,14 @@ The repairs, rows and records of the first round had been made without an indepe
 
 The reader did not compare one event of the audition (IXIS-W-0132) and the two corrections in the form ledger (IXIS-FRV-0067 and IXIS-FRV-0068), and left one revision to be seen on the page (IXIS-CR-0455, V02 i0024). An integrator has since compared the first three with the page notes and opened the page for the fourth; all four stand. This was no independent reading, and what the check itself did not question has not been read a third time.
 
+### The check of the second round's entries
+
+At the [convergence](IXIS_CONVERGENCE_RECORD.md) an independent reader who had written none of them compared the entries of the second round with the page notes and opened six pages. The result was eight corrections and six small points. An integrator compared each with the page note before entering it, and all held. They stand as IXIS-PCR-0117 to IXIS-PCR-0124 and IXIS-CR-0460, in the index of the person ledger and in the [reconciliation](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md). Three things were not covered: the total of posts in IXIS-PP-0058; some fifty-five of eighty new samples (IXIS-XS) beyond quotation, speaker, hearer, place and gloss; and the coding of single statements behind IXIS-CR-0458. The portraits and studies themselves were compared with one another at the same time, volume by volume. What changed in them stands in the convergence record.
+
 <a id="s5"></a>
 
 ## 5. What is outstanding
 
 - **Portraits and studies.** None. Seventeen people stay deferred; their next triggers stand in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md).
-- **Unread by a second reader.** The entries of the second round in the ledgers, the repairs left over by its reviewers, and this record.
-- **Later gates.** Convergence, synthesis and validation are open. Reconstruction stays NOT_READY.
+- **Unread by a second reader.** The three things named at the end of [§4](#s4), and the corrections entered at the convergence.
+- **Later gates.** [Convergence](IXIS_CONVERGENCE_RECORD.md) is passed; synthesis and validation are open. Reconstruction stays NOT_READY.

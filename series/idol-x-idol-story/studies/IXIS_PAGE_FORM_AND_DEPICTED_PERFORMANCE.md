@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_PAGE_FORM_AND_DEPICTED_PERFORMANCE
 artifact_type: specialist_study
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "How the Japanese collected volumes V01 to V12 make performances, listeners and comic turns out of still, silent pages, at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -109,12 +109,12 @@ A verdict exists for twenty-nine performances. The question put to each was whet
 | Hitoe's team (V03) | 143 votes | "So good……" by a rival; angles and timing uneven (i0113–i0114) | part |
 | Mimi's team (V03) | 201 votes | Takeyama in tears; the trainers all for another team (i0189; V04 i0045) | part |
 | Ritsu's team (V03) | 199 votes | First with every trainer (i0195; V04 i0045) | part |
-| Yuri and Mimi (V04) | Yuri, five hands of six | "A pro and an amateur"; Mimi thinks the same (i0154, i0185) | agree |
+| Yuri and Mimi (V04) | Yuri, five hands of six | "A pro and an amateur"; Mimi says herself that for now she is the worse singer (i0154, i0187 P3) | agree |
 | Michiru and Karin; Shiori and Suzu (V04) | by the board | none on the page (i0158 P4–P5) | – (two) |
 | First bout (V06) | Ritsu 4–3 | Tsubasa: Ritsu's stage shows why she never debuted; he votes for Hitoe (i0079 P2–P5, i0095 P1) | part |
 | Second bout (V06) | Urara 7–0 | Shiori's dancing praised above all; Takeyama: one against one, Shiori might have had the better of it (i0102–i0103, i0112) | part |
 | Third bout (V06) | Michiru 5–2 | Professional; something lacking; only despair; a search for light (i0128, i0149–i0155) | part |
-| Fourth bout (V06) | Tsumugi 5–2 | A duet and no duel; relief at both rails (i0190–i0191) | agree |
+| Fourth bout (V06) | Tsumugi 5–2 | A duet and no duel; relief at both rails (i0190 P2–i0191, i0193 P4) | agree |
 | Fifth bout (V07) | Ibuki 5–2, all five judges | Aria: what came from the two could hardly be ranked, and practice decides (i0062 P3–P5) | part |
 | Ibuki's team, interim (V08) | first | High finish; songs thrown at one another (i0102–i0106) | agree |
 | Karin's team, interim | second | Her form is back; about the best so far; her gentle side came out (i0079, i0087–i0093) | agree |
@@ -171,7 +171,7 @@ From the second screening onward the page opens a singer's past while the singer
 
 The arrangement would be ordinary sentiment if the past were a promise of victory. It is not. Hitoe and Shiori are given pasts in V06 and lose. Urara beats Shiori by seven flags to none with nothing behind her but the practice of the last few days (V06 i0114–i0117). Mimi's memory opens in the bout that she loses (V07 i0037–i0039). In the final each of the three before the stands has a memory, and their team comes last (V10 i0033–i0038, i0057–i0060, i0077–i0080). Winners have pasts as well, Ritsu, Michiru, Tsumugi and Ibuki in the bouts and Suzu and Shuri at the final, so that a past told is a sign neither of victory nor of defeat. It divides the audience of the book from the audience in the book. The reader learns why the song matters to the one who sings it and sees at the same time that the people who have to answer do not know it.
 
-Twice in the bouts the border leaks, and the page treats each leak as an event. Hitoe sings against the woman she has admired since her first audition and thinks that she does not want to see her in so poor a live. The thought then breaks out of her. In brush letters across two thirds of a page she shouts 「こんなもんかよ!!」 ("Is that all you've got!!"), the two dancers behind her stop, and both rails answer with one jagged 「!?」 (V06 i0085). The hearers have the outburst without the reason, and the reader has both. In V07 it is a judge who opens a past aloud. While Mimi sings with one dancer short, Aria tells the table that the staff have seen her at night on deck, practising the parts of others as well as her own (V07 i0024 P4), and two pages later says of the gap made good, over Ibuki's outstretched hand, 「依吹」「あなたが手を差し伸べたおかげですよ」 ("Ibuki / that is thanks to your having held out your hand", V07 i0026 P3). Ibuki cannot hear it. The answer is given in full, to the wrong people.
+Twice in the bouts the border leaks, and the page treats each leak as an event. Hitoe sings against the woman she has admired since her first audition and thinks that she does not want to see her in so poor a live. The thought then breaks out of her. In brush letters across two thirds of a page she shouts 「こんなもんかよ!!」 ("Is that all you've got!!"), the two dancers behind her stop, and both rails answer with one jagged 「!?」 (V06 i0085). The hearers have the outburst without the reason, and the reader has both. In V07 it is a judge who opens a past aloud. While Mimi sings, Aria tells the table that the staff have seen her at night on deck, practising the parts of others as well as her own (V07 i0024 P4), and two pages later says of the gap made good, over Ibuki's outstretched hand, 「依吹」「あなたが手を差し伸べたおかげですよ」 ("Ibuki / that is thanks to your having held out your hand", V07 i0026 P3). Ibuki is not shown to hear it. The answer is given in full, to the wrong people.
 
 The rival explanation is pacing: a song without sound has to be filled with something, and memories are at hand. Pacing explains that the pages are filled. It does not explain why the filling is so regularly something that the persons who answer lack.
 

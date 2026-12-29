@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: IXIS-G1
-version: "1.6"
+version: "1.7"
 status: canonical
 authority_scope: "One-lane idol-manga longitudinal architecture and derived-use contract, stabilized at sequential completion"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -76,7 +76,7 @@ Day-one homes: method, architecture, source inventory, [person/relationship ledg
 | Adaptation, recording, translation and other-franchise claims | Excluded | Not applicable without a separate source and assignment | N/A |
 | Incidental detail | Local reading only | No persistent class without retrieval need | local-only |
 
-The column "Initialization" records the opening of the project and what has changed since. The state of each dimension at sequential completion, with evidence, impact and repair owner, stands in the [readiness audit, §3](audits/IXIS_SPECIALIST_READINESS_AUDIT.md#s3). Two cumulative homes are thin after V03, the Japanese samples and the ordinary-life samples, and comic timing has single mentions only; §5 names who repairs them.
+The column "Initialization" records the opening of the project and what has changed since. The state of each dimension at sequential completion, with evidence, impact and repair owner, stands in the [readiness audit, §3](audits/IXIS_SPECIALIST_READINESS_AUDIT.md#s3). The samples of Japanese and of ordinary life, which that audit found thin after V03, have since been filled for V04 to V12, and Study 3 (§5) accounts for comic timing. Ordinary life stays thin for school before V05, for a whole day in the household and for the staff off duty.
 
 ### Independent strip and performance reading
 
@@ -125,7 +125,7 @@ Production order: source binding and authorized OPEN run → ordered volume read
 
 Within the stage of studies the order is this. Missing rows are entered before a text that rests on them is accepted. Portraits and Studies 2 and 3 depend on nothing further and may run side by side. Studies 1 and 4 may be drafted beside the portraits and are accepted only after comparison with the portraits of the people they treat. Convergence needs all four studies and all portraits, or a recorded reason for each that is missing; synthesis needs convergence; a reconstruction needs the accepted portrait of its person and stands outside the literary synthesis.
 
-At V12 the gates up to and including specialist readiness are passed: [sequential completion](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), [readiness](audits/IXIS_SPECIALIST_READINESS_AUDIT.md). The stage of studies is complete: twenty-one portraits and Studies 1 to 4 are accepted, Studies 1 and 4 after comparison with the portraits. Convergence is the next gate; it and the later ones are open.
+At V12 the gates up to and including specialist readiness are passed: [sequential completion](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), [readiness](audits/IXIS_SPECIALIST_READINESS_AUDIT.md). The stage of studies is complete: twenty-one portraits and Studies 1 to 4 are accepted, Studies 1 and 4 after comparison with the portraits. The gate of convergence is passed as well: the [convergence record](audits/IXIS_CONVERGENCE_RECORD.md) says what was compared, which conflicts were settled and how, which stay open, and what a synthesis may argue. Synthesis is the next gate; it and the later ones are open.
 
 | Gate | Acceptance condition |
 |---|---|
@@ -173,7 +173,8 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.3 | 2026-12-28 | First-volume gate passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). Volume 01 is continuous-page manga: strip fields stay empty and the form ledger continues as a page-form ledger; locators and schemas need no change. For the rest of the run, two specialists (form/performance; character/register) and two critical reviewers work on each volume, participants return no findings by message, and quoted arguments are checked balloon by balloon on the cited page and the pages beside it. No duty changed. |
 | 1.4 | 2026-12-29 | Review at sequential completion ([readiness audit](audits/IXIS_SPECIALIST_READINESS_AUDIT.md)). Lifecycle INITIAL to STABILIZED. All sixteen duties and the dimensions of §4 assessed; none MISROUTED. Four consolidated studies earned and named, twenty-one portraits due, homes and file names fixed, order of portraits, studies and convergence added to §6. Gags and motifs activated; contexts of ethics assigned to Study 2. Thin homes named with their repair owners. No duty removed and no ledger added. |
 | 1.5 | 2026-12-29 | State of production only: ten portraits and Studies 2 and 3 accepted and linked, the acceptance record placed under `audits/`. No duty, dimension, study or gate changed. |
-| 1.6 | 2026-12-29 | State of production only: the eleven other portraits and Studies 1 and 4 accepted and linked, the gate of studies passed. The person ledger divided into two files for its size, without a change of wording. No duty, dimension, study or gate changed. |
+| 1.6 | 2026-12-29 | State of production only: the eleven other portraits and Studies 1 and 4 accepted and linked, the gate of studies passed. The person ledger divided into two files for its size; no row was lost, and wording changed only where the table of corrections (IXIS-PCR) says so. No duty, dimension, study or gate changed. |
+| 1.7 | 2026-12-29 | State of production only: the portraits and studies compared with one another, with the reconciliation and with the entries of the ledgers; gate of convergence passed ([record](audits/IXIS_CONVERGENCE_RECORD.md)). The sentence of §4 on thin homes brought up to date. No duty, dimension, study or gate changed. |
 
 ## 9. Execution and retrieval
 

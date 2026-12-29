@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V04_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Complete sequential reading of the V04 Japanese narrative and its classified apparatus at the V04 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -213,7 +213,7 @@ Before these three stands an exchange between two who do not share a cabin. At t
 
 Suzu's part in the first evening is comic in form and exact in content. At school she had always been the one left over (V04 i0065 P3–P4). She corrects the grammar of her wish: 「いいなぁ…」「じゃないんだ私!」「ミミ助さんと同室になるんだよ!」 ("'It would be nice…' / is not enough, me! / I am going to share with Mimisuke-san!") (V04 i0066 P6). Then she asks aloud. That cabins go by rank makes the act useless two pages later and does not undo it (V04 i0068 P4–i0070 P4). V03 had shown her looking at people without help from her mates (IXIS-C0050); here she addresses one, and what follows takes place with the person of whom she had thought 「華鈴さんとだけは」「絶対に嫌だ…!!!!」 ("With Karin-san of all people / I absolutely won't…!!!!") (V04 i0067 P2).
 
-Alone with her in the cabin, Karin uses the nickname without suffix, 「マル」 ("Maru"), and states a fact that shows attention: she has never seen Suzu take care of her skin (V04 i0087 P3–P4). When Suzu pleads want of pocket money she stands on the same ground, 「私もモデルしてなきゃ厳しいかも」 ("If I weren't modelling it might be hard for me too") (V04 i0088 P2). Then she does it for her, as a duty of the trade: 「人前に出る仕事なんだから」「こういうのも仕事の一つよ」 ("It's work in front of people, after all; / this sort of thing is one part of the work too") (V04 i0089 P5). Karin's kindness still takes the form of a technical remark, as it did to Mimi's team in V03 (V03 i0117), with the difference that her hands now contradict her tone. From close by the frightening person has long lashes and smells nice (V04 i0090 P1). The nickname that Suzu makes up for Karin, ココちゃん ("Coco-chan"), is met with a blushing 「は?」 ("Hah?") and taken back (V04 i0090 P2–P7). Next morning Michiru calls Karin by that very name (V04 i0096 P5): the blush was that of someone who had been found out. Suzu is not shown to hear it.
+Alone with her in the cabin, Karin uses the nickname without suffix, 「マル」 ("Maru"), and states a fact that shows attention: she has never seen Suzu take care of her skin (V04 i0087 P3–P4). When Suzu pleads want of pocket money she stands on the same ground, 「私もモデルしてなきゃ厳しいかも」 ("If I weren't modelling it might be hard for me too") (V04 i0088 P2). Then she does it for her, as a duty of the trade: 「人前に出る仕事なんだから」「こういうのも仕事の一つよ」 ("It's work in front of people, after all; / this sort of thing is one part of the work too") (V04 i0089 P5). Karin's kindness still takes the form of a technical remark, as it did to Mimi's team in V03 (V03 i0117), with the difference that her hands now contradict her tone. From close by the frightening person has long lashes and smells nice (V04 i0090 P1). The nickname that Suzu makes up for Karin, ココちゃん ("Koko-chan"), is met with a blushing 「は?」 ("Hah?") and taken back (V04 i0090 P2–P7). Next morning Michiru calls Karin by that very name (V04 i0096 P5): the blush was that of someone who had been found out. Suzu is not shown to hear it.
 
 <a id="s8-3"></a>
 
@@ -461,8 +461,8 @@ The proposed form of the second test, two voices on one song, had been tried out
 - **絶対** ("absolutely") passes through five mouths in one evening: Tsubasa of a debut to be fixed (i0062), Suzu of a cabin (i0066–i0067), Ritsu of the one seat (i0075), Hitoe and Ibuki of another's debut (i0081–i0082). Only Tsubasa has the means to make it true.
 - **Aria** keeps です/ます (polite endings) to everybody, her brother and her colleague included. The は ("as for") of 配慮はしています ("consideration I am giving") (i0063 P1) makes a concession sound like consent.
 - **Karin's mother** changes with the addressee: blunt before her helper, 慎重にやれ ("do it carefully") (i0122 P2), polite to his face until 翼ぼっちゃま ("young lord Tsubasa") (i0138 P4) turns politeness into mockery; a notice in です (polite), then 「風邪?」 ("a cold?") and なさい ("do so") to Ritsu (i0177–i0178).
-- **Yuri** has three registers for three listeners: apology for ツム ("Tsumu") to Mimi, easy リッちゃん ("Rit-chan") to Ritsu, and in thought Mimi's full name and こんな女 ("a woman like this").
-- **Names.** Nicknames spread sideways: リッちゃん, ミミ助 ("Mimisuke") now in the mouths of Karin and Ritsu, マル ("Maru") from Karin, ココちゃん ("Coco-chan") as a name from an earlier life. 夢 ("Mei") is written with the sign for "dream", and Tsubasa's 若者の夢が潰える瞬間 ("the moment when a young person's dream collapses") (i0061 P1) is said on the evening of her departure; the page does not mark a play on it.
+- **Yuri** has three registers for three listeners: apology for ツム ("Tsumu") to Mimi, easy リッちゃん ("Ricchan") to Ritsu, and in thought Mimi's full name and こんな女 ("a woman like this").
+- **Names.** Nicknames spread sideways: リッちゃん, ミミ助 ("Mimisuke") now in the mouths of Karin and Ritsu, マル ("Maru") from Karin, ココちゃん ("Koko-chan") as a name from an earlier life. 夢 ("Mei") is written with the sign for "dream", and Tsubasa's 若者の夢が潰える瞬間 ("the moment when a young person's dream collapses") (i0061 P1) is said on the evening of her departure; the page does not mark a play on it.
 
 <a id="s19"></a>
 
