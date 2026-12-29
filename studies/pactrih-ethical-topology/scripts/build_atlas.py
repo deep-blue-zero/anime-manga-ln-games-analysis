@@ -23,6 +23,7 @@ AXES = list("PACTRIH")
 UNIT_CODES = {"Character": 0, "Faction": 1, "Historical Agent": 2}
 SOLUTIONS = (8, 10, 12)
 COORDINATE_DIGITS = 6
+SERIES_FILE = "data/series_index.json"
 
 
 def rounded(value: float, digits: int = 12) -> float:
@@ -179,9 +180,27 @@ def inline_json(value: object) -> str:
     return embedded.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
 
 
+def series_groups(rows: list[dict[str, str]], records: list[dict], index: dict) -> list[list]:
+    """Group every subject except historical agents by series title, for display only.
+
+    A series ID recorded in the ledgers wins over the index's hand-assigned one.
+    An ID without a title shows as its words, so a new series never blocks a release.
+    """
+    slugs = dict(index["imported"])
+    slugs.update((record["csv_character"], record["profile_id"].split(":", 1)[0]) for record in records
+                 if record["record_type"] in {"BASELINE", "ASSESSMENT"} and record.get("profile_id"))
+    groups: dict[str, list[int]] = {}
+    for position, row in enumerate(rows):
+        if row["Unit"] != "Historical Agent":
+            slug = slugs.get(row["Character"])
+            title = index["titles"].get(slug) or slug.replace("-", " ").title() if slug else "Other"
+            groups.setdefault(title, []).append(position)
+    return [[title, groups[title]] for title in sorted(groups, key=lambda title: (title.casefold(), title))]
+
+
 def generate(rows: list[dict[str, str]], reference: dict, template: str,
-             history: dict[str, list[dict]] | None = None) -> tuple[bytes, dict]:
-    """Project the current profiles once. Earlier assessments are display-only."""
+             history: dict[str, list[dict]] | None = None, series: list[list] | None = None) -> tuple[bytes, dict]:
+    """Project the current profiles once. Earlier assessments and series are display-only."""
     names = [row["Character"] for row in rows]
     vectors = [[scale.parse_score(row[axis]) for axis in AXES] for row in rows]
     coordinates, pca_metadata = pca(vectors)
@@ -196,6 +215,7 @@ def generate(rows: list[dict[str, str]], reference: dict, template: str,
             labels[8][i], labels[10][i], labels[12][i], UNIT_CODES[row["Unit"]], priority.get(row["Character"], 0)]
            for i, (row, vector, coordinate) in enumerate(zip(rows, vectors, coordinates))]
     tokens = {"@@RAW@@": inline_json(raw),
+              "@@SERIES@@": inline_json(series or []),
               "@@COUNT@@": str(len(rows)),
               "@@PC1_VARIANCE@@": f"{100 * pca_metadata['explained_variance_ratios'][0]:.1f}",
               "@@PC2_VARIANCE@@": f"{100 * pca_metadata['explained_variance_ratios'][1]:.1f}"}
@@ -235,7 +255,9 @@ def build(root: Path) -> tuple[bytes, bytes]:
     current, history = validate_scores.apply_successors(root, rows)
     reference = json.loads((root / "data/atlas_reference.json").read_text(encoding="utf-8"))
     template = (root / "scripts/atlas_template.html").read_text(encoding="utf-8")
-    html, metadata = generate(current, reference, template, history)
+    index = json.loads((root / SERIES_FILE).read_text(encoding="utf-8"))
+    series = series_groups(current, validate_scores.publication_records(root), index)
+    html, metadata = generate(current, reference, template, history, series)
     return html, (json.dumps(metadata, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
