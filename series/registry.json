@@ -1959,7 +1959,8 @@
       "canonical_entrypoint_status": "PRESENT_VERIFIED",
       "materialization_status": "PRESENT_REVIEWED",
       "migration_scope": "G5_T06_V2_ANALYTICAL_CORPUS",
-      "authority_status": "GIT_PRIMARY"
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED"
     },
     {
       "series_id": "yuru-camp",

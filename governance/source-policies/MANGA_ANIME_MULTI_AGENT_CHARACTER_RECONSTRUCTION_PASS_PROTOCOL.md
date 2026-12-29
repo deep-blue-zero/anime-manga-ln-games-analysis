@@ -2,11 +2,11 @@
 title: Manga / Anime Multi-Agent Character Reconstruction Pass (MACRP) Protocol
 artifact_id: MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL
 artifact_type: character_reconstruction_pass_protocol
-version: "1.1"
+version: "1.2"
 status: canonical
 scope: corpus-wide, owner-invoked post-analysis operation for deepening the character evidence and reconstruction models of a mature series or study, in any medium
 created: 2026-11-24
-last_updated: 2026-12-20
+last_updated: 2026-12-28
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -37,6 +37,7 @@ A project needs no amendment to become eligible. It adopts the protocol for a ru
 | Responsibility | Governing document, which remains binding |
 |---|---|
 | Model structure, evidence classes, voice, conditioning, confidence and distance, validation records, failure modes | [Generic character reconstruction method](../analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md), or the project's own adapted reconstruction method |
+| Presentation of standalone operational models | [Character reconstruction editorial standard and template](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md) under handoff Section 15.9 |
 | Monograph qualification, coverage, self-containment and fidelity acceptance | [Initiation policy Section 5.5.1](MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard) |
 | Independent participation in substantive source readings | [Topology policy Section 4.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) |
 | Run authorization, atomic units, high-water marks, prospective discipline, recovery | [Continuation policy](MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) |
@@ -408,6 +409,8 @@ Re-extraction of an occurrence the baseline already cites is never `NEW_EVIDENCE
 
 Where the scope calls for them, a pass produces or improves: individual monographs; operational models; state and transition records; relationship-conditioned models; ordinary-life and preference evidence; source-language communication profiles; conditional decision rules; negative constraints and abstention boundaries; and source-indexed diagnostic examples. Each output goes to its existing canonical home, or to a successor of it when that home is frozen, byte-locked or `NONE_FROZEN` (Section 9.5). A new home is created only when the architecture's extension rule supports it (initiation Section 5.12), recorded in the architecture's revision history, never as a parallel authority for a subject that already has one.
 
+Apply the editorial standard in Section 1.2 to standalone models within the authorized scope. Use the rule in Section 7.3 and the selectors in Section 7.4 to fill the template. Preserve occurrence IDs, local evidence records and the version actually tested. Include presentation in the existing Section 12.1 editorial review.
+
 ### 9.2 Drafts before acceptance
 
 This section governs MACRP-R and MACRP-T outputs, and the MACRP-F outputs that revise or supersede an existing current artifact. A MACRP-F unit transaction follows the continuation policy instead: its reading, the new generation's own cumulative ledgers and its entrypoint state become current as each unit closes, at new paths that replace nothing. Until the affected subjects are accepted (Section 12.2), a new or revised monograph, model, ledger section or MACRP-T record that would become current is published only as a working draft under the `draft_noncurrent` quartet at its own working path (`characters/README.md`). It never edits a current artifact in place, and never supersedes one. A change's in-place revisions, promotions to current status and supersession links land together in the acceptance tranche that accepts its affected subjects (Section 13.1). At acceptance, a draft either becomes the current successor at its own path, or its accepted content is applied to the current artifact in place and the draft is retired as `historical_legacy`. Discovery and the evaluator therefore never meet an unreviewed revision as current evidence.
@@ -613,6 +616,10 @@ An owner instruction names the mode, the project, and the subjects or a selectio
 When an instruction omits an element its mode requires (Section 3.1), the agent configures the run, records the gap and proposes the missing element, and does not execute beyond what the instruction covers.
 
 ## Changelog
+
+### v1.2 - 2026-12-28 - Operational model presentation
+
+Sections 1.2 and 9.1 route standalone models to the shared editorial standard. Pass scope, evidence, testing, promotion and authority rules are unchanged.
 
 ### v1.1 - 2026-12-20 - Cross-domain behavioral inference
 

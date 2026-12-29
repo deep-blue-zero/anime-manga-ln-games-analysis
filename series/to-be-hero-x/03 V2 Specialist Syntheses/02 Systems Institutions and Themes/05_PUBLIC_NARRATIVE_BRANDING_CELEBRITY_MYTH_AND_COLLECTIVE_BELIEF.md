@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 5
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-N01
@@ -182,6 +182,11 @@ supporting_evidence_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -192,13 +197,17 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
-last_updated: 2026-12-27
-revision: AV-2026-12-27F
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 ---
 
 # Public Narrative, Branding, Celebrity, Myth, and Collective Belief
 
+> **Current reading · AV-2026-12-28I.** Read [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the polling notice, accounts of A-Hu, the next public death, the limits of X's charge against the Commission and a separate ballot.
+
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S12, S15–17, S26, S29, S32–41 and S48–50](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) distinguish two photographs and several audiences. In §§25–26 the order in which people recognise a hero and witness a victory has consequences for both Nice and Liang.
 
 This is the fifth and final Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. Document 01 established broadcast order as an ethics of provisional classification. Document 02 established a layered social-material ontology in which representation can become materially effective. Document 03 separated power, protection, heroism, dignity, legitimacy, and coercion. Document 04 mapped the polycentric institutions that organize, price, circulate, and govern socially generated power. This document asks what happens when those institutions and publics turn events and persons into stories that can be remembered, desired, feared, bought, worshiped, and acted upon.
 
@@ -300,7 +309,7 @@ The better distinction is:
 
 > **Which persons, causes, relations, and options become visible in a story, and what does that visibility authorize others to do?**
 
-The Demon King Zero account preserves a real catastrophe while suppressing its heroic origin. A-Hu's sole-credit account is causally false or incomplete while protecting X's civilian privacy. God Eye's exposure is factually accurate while threatening Lin's authorship. The crash recorder corrects a curse narrative through testimony that is itself mediated and partial.
+A-Hu's account of the victory over the Demon King leaves out Zero's heroic origin. Suppressing that origin could be part of the falsification X attributes to the Commission (Z63–66). A-Hu's sole-credit account is causally false or incomplete and defended on the ground of protecting Xinya. X's name stays out too. God Eye's exposure is factually accurate while threatening Lin's authorship. The crash recorder corrects a curse narrative through testimony that is itself mediated and partial.
 
 Private knowledge is not exempt. Shang De's grief history becomes an instrument of revenge. Yan Mo's suppressed history becomes a restoration theology. Bowa's private memory preserves real exclusion while overclosing causality into conspiracy.
 
@@ -431,7 +440,9 @@ A story can determine:
 - which action is legible as heroic;
 - which person becomes disposable.
 
-The story need not be fully true. A-Hu's incomplete sole-credit story produces real rank and capacity. The curse narrative around Qīng produces Fear-confirming harms. Nice's public perfection attracts Trust while hiding Fear engineering. Zero's Demon King story stabilizes institutions built against a danger whose real origin the story obscures.
+The story need not be fully true. A-Hu already has the voice he needs to claim sole credit. He reaches eighth place amid incompatible accounts. The curse narrative around Qīng produces Fear-confirming harms. Nice's public perfection attracts Trust while his employer privately claims to have made it with Fear (E22 W440–465, S26). An account of the Demon King like A-Hu's can justify the institutions built against that danger while leaving its origin obscure.
+
+Look at the size of the correction needed to make an illustration substantiate a headline. At E20 W1406.917 the hand of Nice and his enemy are apart. By W1408.250 the enemy has moved with the pointer until head and fingers overlap. The physical finger that comes in from the left indicates another part of the work. Nobody needs to tell a lie aloud. Ordinary work on an illustration is quite enough to produce a convincing blow. Whether there was a real victory to illustrate remains a separate question ([R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 Narrative can thus become self-reinforcing:
 
@@ -482,6 +493,8 @@ Original Nice's death is concealed because the brand's uninterrupted existence h
 The brand is materially real. It can sustain Trust, bodily form, contracts, and public action. That reality does not make Lin personally identical to Original Nice or authorize the transfer of memory, intimacy, grievance, and guilt.
 
 E24's separate presentation of Lin Ling and the cracked Nice-like entrant makes the problem stranger. Nice continuity may fork rather than merely transfer. The brand can apparently persist through multiple bodies or identity surfaces while the ontology of the returned entrant remains unresolved.
+
+The FOCUS report survives intact for six frames before a reply starts to cover the claim of orchestration (Z106–108). The attribution to experts carries `可能` (possibly) before Fear as a cause of revival. A sceptic counts up three deaths for Xiao Yueqing, offering a bet on a fourth. A reader citing an interview a little later asserts the cause of the revival as certain. She can be named in public now. That name can be used to demand justice or make a joke of the very prospect of believing in her death again. No event count from the jibe.
 
 The ethical failure is not construction itself. It is the institution's claim that continuity of the asset settles continuity of the person.
 
@@ -684,6 +697,8 @@ The E-Soul story shows how a role can be inherited through public contest withou
 
 Yang's heroism precedes office. Yòuzi, Xia Qing, and Shang Chao recognize conduct before the public system stabilizes it. The veteran remains sincere. Equipment, practice, brand history, staged conflict, scandal, and live spectatorship then convert the succession into a referendum.
 
+Even that figure of speech has a limit. The invitation on FOCUS at E07 W832.500 is to vote on a prediction. The station can use the public's wish for the return of a move to make a market in its chances. No evidence a ballot goes directly onto either wrist (formal §21.10). A separate ballot even offers a field containing E-Soul and Nice with no place for Lin, after the story has just presented ten including Lin (Z116–117).
+
 The public will expressed in that referendum is real. It is also agenda-set.
 
 Participants encounter:
@@ -797,6 +812,8 @@ The smiling public image has authentic provenance in A-Sheng's teaching and grie
 
 A-Sheng credits his wife with the lesson he demonstrates at her grave (E17, J4). By the time of the rescue Little Johnny has already thought of training his son as a hero like Grandpa. Years later, the work that has worn him down still fits the description of what he once wanted to do. Smile for the appearance, smile for the publicity, smile for the fans. The hopeful words come back to him when he is lying down in the dark (E17 W878–882, E18 W520–551, J5, J12).
 
+Consider the later change in what sells. E20 W1373–1395. Micky and Zac arrive. The little white creature has to be held back. Hands in the next shot can safely pass round the giant as a toy. The difference is control over the reproduction. For the children, fury can be part of what recommends the object. There is no corresponding shot of the family authorizing the use (R25).
+
 ---
 
 ## 25. Smile: celebrity affect becomes bodily infrastructure
@@ -814,7 +831,7 @@ The smile becomes:
 - brand recognition;
 - channel through which Fear later corrupts the bearer.
 
-The public knows the smile more reliably than it knows the family behind the unsmiling photograph. The affective sign becomes so central that Fear can occupy it and reverse its direction without needing to invent an unrelated monster identity.
+One photograph shows a serious little girl on her own. The next shows a child very likely to be the same girl beaming on Smile's arm. The second image has the power to hurt precisely because it restores a happiness the first leaves out. That is one way Liang can use the same bond that made the first picture worth carrying (E21 W1066–1074 and W1179–1211, S15, S17).
 
 Smile's case demonstrates that public authenticity can be extracted until it becomes compulsory infrastructure. The problem is not that audiences valued something false. It is that a valuable truth became the bearer’s only permitted public function.
 
@@ -822,23 +839,11 @@ Smile's case demonstrates that public authenticity can be extracted until it bec
 
 ## 26. Dragon Boy: a visible emergency becomes moral certification
 
-The crowd sees real facts during the Smile catastrophe:
+A first voice asks what the monster is. Another can already name the hero, Liang Long. The objection that follows concerns the fight. It looks as though only one of them is landing blows, and the hero is on the receiving end. All this before the result that will make Liang's reputation (E22 W765–777, S32).
 
-- a corrupted and dangerous Smile-form;
-- Liang being attacked;
-- Liang enduring;
-- Liang ultimately stopping the visible threat.
+Nice comes to public notice twice in this sequence. A spectator points him out after he has already intervened, been splashed with Fear and suffered injury. A question about his failure to act seems reasonable from that distance. The second time, a man has seen him strike Liang. Now someone remembers how passive he was before. The act and the apparent omission each make the other worse (W630–654, W781–810 and W1016–1049, S29, S32, S38–39).
 
-It does not see the whole causal field:
-
-- Liang's provocation through the family wound;
-- Nice's hidden Fear injection;
-- Liang's damage-return rule;
-- Fear redirection;
-- Yan Mo's cultivation project;
-- the difference between Smile and the corrupted form.
-
-The public story is powerful because its visible fragments are genuine. Liang can become the apparent hero without the crowd being wholly irrational.
+On the phone Nice gets up. Hearts rise. One comment asks whether Nice hit Liang. Another already has the explanation in his status as a celebrity. A single view can accommodate curiosity, scorn and approval without identifying whose conduct the hearts reward (W1050–1053, S39). The film gives unusually good evidence for the construction of a verdict and very little for the reach of any particular recording.
 
 Administrative arbitration later converts the event into rank-three standing. The result is **narrative laundering** without requiring total fabrication: a distributed catastrophe becomes one legible hero's qualification.
 
@@ -848,24 +853,13 @@ The case shows why moral certification through spectacle is unreliable. Protecti
 
 ## 27. A-Hu: strategic fiction, protective omission, and public singularization
 
-Xinya deliberately constructs an A-Hu hero story before the public identity exists. The costume, video, and neighborhood campaign are aspirational fiction. They are not merely cynical manipulation because A-Hu can eventually answer the story and choose its protective direction.
+Xinya constructs a hero before the public identity exists. An unwilling actor on a box, a bark, a fall, a glow added in the editor. One reply, suggesting AI could do better. She wanted this to work (U9). She has the greater resource of being able to give him a job worth doing and taking a share of its risks herself (U14–16, U29–32).
 
-After the neighborhood crisis, A-Hu accepts sole public credit. That account is causally incomplete. X, Xinya, residents, FOCUS, inherited Trust knowledge, and A-Hu all contribute.
+The victory has several authors even among those who tell it. Granny Wang credits the dog. FOCUS credits a stray with helping and the media with settling the trouble. The podium question concerns the destruction of the entire organization single-handed. The assertion is on the board already. A-Hu takes nearly twelve seconds to make it his own (U34–35).
 
-The lie performs at least two functions:
+In the interval a snap and a view of X in white. The customer who stood in that place wore black. It is a remarkable image of the person about to go missing. A-Hu can protect his identity without an agreement to keep him out of the story. At the table he gives a reason of his own. He wanted to protect **Xinya** (Z48). He also stands to gain from the account. Leave the proportions open.
 
-- it protects X's civilian anonymity;
-- it gives the public one recognizable hero around whom protection and Trust can organize.
-
-Its consequences are real:
-
-- speech and bodily capability;
-- rank;
-- institutional standing;
-- public memory;
-- recruitment pressure.
-
-The omission is comparatively defensible because it preserves another person's options rather than claiming ownership of X. It remains accountable for erasing distributed contributors and making A-Hu singularly responsible for a networked victory.
+The speech and strength precede the answer. Shang De reports eighth place. In E24 Zac disclaims expectations and the dog volunteers to stop X (Z7). Cost as well as benefit. The dog's face is selling dog food the very moment he produces a plan for a killing (Z8). The one identity for public use can conduct several kinds of business at once.
 
 **SP05-11 — Strategic fiction can be ethically defensible when it preserves another person's privacy or exit, but protective purpose does not erase responsibility for causal compression and downstream capture.**
 
@@ -881,7 +875,7 @@ FOMO expands circulation, discovers emergent identities, lowers some older gates
 - reprices people rapidly;
 - turns authenticity and crisis into content.
 
-FOCUS operates as counter-visibility. A live camera can interrupt covert coercion before a complete story has been written because perpetrators must now act under public witness. Yet the footage can later be edited into a singular hero account that omits the network of action the camera originally exposed.
+FOCUS can change a confrontation even before publishing. Nice names its drones and leaves. He is already in a panic over his arms. There is no image from one of those cameras to settle what reached the editor before the broadcast (U33–34).
 
 The two systems show that scale changes the ethics of narration. Small publics may preserve relational detail while lacking protection. Large publics can provide protection while flattening provenance.
 
@@ -893,7 +887,7 @@ The answer is not choosing local intimacy over mass visibility in every case. It
 
 X becomes publicly legible through discontinuity.
 
-He defeats Queen before the event can be understood, defeats Liang by changing the representational terms of conflict, and occupies the apex title while institutions cannot easily classify his identity or power. The public reaches for `神`—god—because ordinary causal vocabulary fails.
+After X intervenes in the fight, a voice from the rail asks how Liang got into the river. Another moves from praising X by name to an exclamation that invokes divinity. A lower voice makes a much stronger claim. He **is** a god. The question of means stays unanswered. The leap from bewilderment to deification takes seconds, but it takes several voices to make it (E22 W1274–1283, S48).
 
 God-language is not only praise. It compresses uncertainty into a role with political implications:
 
@@ -915,15 +909,9 @@ The X problem is therefore partly narrative and constitutional. Society needs an
 
 The Demon King Zero story is the full-series limit case of myth as governance.
 
-It preserves real truths:
+X describes a hero who remade the world, killed someone who defied him and then killed other heroes. The dog remembers an enemy called Demon King Zero and a coalition victory. These are different questions. Who made the enemy? Who defeated him? A voice in the square even repeats the title the dog knows. Japanese makes the stronger claim that the Demon King was invented (Z60–66).
 
-- catastrophic violence;
-- concentration of power;
-- killing of dissenters;
-- coalition resistance;
-- need for anti-apotheosis institutions.
-
-It suppresses the decisive causal classification:
+The victory story can keep much that is true. Read the following as the most consequential omissions suggested by X's accusation. No exact inventory of excisions survives.
 
 - Zero was the first hero;
 - mass Trust made the hero into a god;
@@ -1079,7 +1067,7 @@ Protective opacity includes:
 
 - Xiao's staged death creating an exit;
 - Liu Zhen hiding a vulnerable child from malicious speculation;
-- A-Hu concealing X's civilian identity;
+- A-Hu leaving X unnamed at the microphones,
 - X preserving a life outside public godhood;
 - intimate objects and relations remaining outside mass circulation.
 
@@ -1104,6 +1092,8 @@ A person may need privacy in order to remain more than the public role. An insti
 ## 38. Secrecy and countermemory: monopoly can be official or insurgent
 
 The Commission's historical secrecy creates a monopoly over the causal meaning of Zero. Yan Mo challenges that monopoly with suppressed knowledge.
+
+A different challenge comes in a bar. Micky wants to convince Shang De that they can make an entire company pay for a disaster. The question about the reach of the media is answered with a story connecting the head of MG to the making of a god. The shift from argument to genealogy is itself a demonstration of how blame might travel. Keep the story's power as an argument apart from its standing as history and the separate question of its eventual circulation (E20 W755–882, R18–20).
 
 Neither possession of official memory nor possession of forbidden memory guarantees legitimacy.
 
@@ -1137,13 +1127,13 @@ Several objects repeatedly resist total public narration:
 - Qīng and Luo's guitar;
 - the crash recorder;
 - Ghostblade's notebook;
-- Smile's pendant;
+- the two lockets,
 - family photographs;
 - X's coin.
 
 They preserve traces that institutions and public stories omit. Their value lies less in being perfect evidence than in keeping another causal person or relation available for later interpretation.
 
-The recorder carries the passengers' agency. The pendant carries Smile's family wound beneath the public grin. The notebook carries paternal interiority that Wang Yi never made publicly legible. The coin preserves X's subjective threshold while E24 recontextualizes it inside prior causes.
+The recorder carries the passengers' agency. The two images of the child survive in the viewer's memory even when the disc in X's hand is closed (S15, S17, S50). The notebook carries paternal interiority that Wang Yi never made publicly legible. The coin preserves X's subjective threshold while E24 recontextualizes it inside prior causes.
 
 The notebook has a particularly unruly route to its reader. It falls when Nuonuo moves. Wang Yi, who thinks of listening to a song as reducing a distance, has no control over whether she will think it has done that. As the song ends it is Luo Li who stays beside Nuonuo, the friend of whom he has so emphatically disapproved (E15 W1129–1133, E16 W1261–1372, G10, G20–22).
 
@@ -1190,7 +1180,7 @@ They distribute:
 - access to institutions;
 - custody and violence.
 
-The A-Hu story gives one bearer rank while erasing distributed contributors. The Lucky Cyan story creates public hope while burdening Qīng with service expectation. The Nice story preserves commercial continuity while forcing Lin, Xiao, and Wreck into roles. The Zero story legitimizes the Commission while limiting public capacity to judge its origin.
+The A-Hu story concentrates credit on one ranked bearer at the expense of others. The Lucky Cyan story creates public hope while burdening Qīng with service expectation. The Nice story preserves commercial continuity while forcing Lin, Xiao, and Wreck into roles. The Zero story legitimizes the Commission while limiting public capacity to judge its origin.
 
 Narrative ethics must therefore follow the burden:
 

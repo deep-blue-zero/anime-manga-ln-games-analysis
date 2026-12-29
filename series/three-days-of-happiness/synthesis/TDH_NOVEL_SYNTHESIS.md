@@ -14,7 +14,7 @@ canonical_home: series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
 

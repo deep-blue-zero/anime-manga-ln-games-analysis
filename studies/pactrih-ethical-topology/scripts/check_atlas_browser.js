@@ -32,8 +32,10 @@ async function main() {
   assert.ok(browser, 'No browser found; set CHROME_PATH');
   fs.mkdirSync(output, { recursive: true });
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'pactrih-browser-'));
+  // Beyond-viewport screenshots temporarily hide scrollbars. Keep layout width
+  // stable through capture and real pointer input, including wrapped selections.
   const child = spawn(browser, ['--headless=new', '--no-sandbox', '--no-first-run', '--disable-background-networking',
-    '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--window-size=1280,1600', 'about:blank'], { stdio: 'ignore' });
+    '--hide-scrollbars', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--window-size=1280,1600', 'about:blank'], { stdio: 'ignore' });
   try {
     await check(profile);
   } finally {

@@ -55,6 +55,7 @@ from generate_reconstruction_index import (  # noqa: E402
 )
 from prepare_commit import active_rules, missing_required_output_paths  # noqa: E402
 from reconstruction_registry import normalize as normalize_reconstruction_registry  # noqa: E402
+from character_evaluation_hold import evaluation_holds  # noqa: E402
 from reconstruction_status import (  # noqa: E402
     _discovery_at,
     analysis_frontier,
@@ -1284,6 +1285,61 @@ class WorkDiscoveryTests(unittest.TestCase):
         self.assertEqual(queue["items"][0]["reasons"], ["EVIDENCE_BYTES_CHANGED"])
         self.assertFalse(any(item["advisory_hint"] for item in queue["items"]))
 
+    def test_a_hold_leaves_only_mechanical_reconciliation_in_the_queue(self) -> None:
+        stale_subject, held_subject, free_subject = (
+            "example:alice@anime", "example:alice@novel", "example:alice@manga"
+        )
+        discovery = [self._discovery(item) for item in (stale_subject, held_subject, free_subject)]
+        currentness = {
+            0: AssessmentCurrentness(
+                "alice-anime-v1", stale_subject, "CANDIDATE", "EFFECTIVELY_STALE",
+                ("EVIDENCE_BYTES_CHANGED",),
+            )
+        }
+        hold = {"project": "series/example", "source": "RUN_STATE", "reason": "Reading continues"}
+        queue = self._queue(
+            [candidate("a" * 40, GOLDEN_EVIDENCE_SET_SHA256)], currentness, discovery,
+            holds={stale_subject: [hold], held_subject: [hold]},
+        )
+        self.assertEqual(
+            [(item["analysis_subject_id"], item["kind"], "evaluation_hold" in item) for item in queue["items"]],
+            [
+                (stale_subject, "EFFECTIVELY_STALE_ASSESSMENT", True),
+                (free_subject, "BACKFILL_UNASSESSED", False),
+            ],
+        )
+        self.assertEqual(
+            queue["held"],
+            [{"analysis_subject_id": held_subject, "kind": "BACKFILL_UNASSESSED", "projects": ["series/example"]}],
+        )
+        self.assertEqual(queue["evaluation_holds"], [{**hold, "subjects": 2}])
+
+    def test_completed_reading_reopens_only_after_accepted_closeout(self) -> None:
+        subject = "example:alice@anime"
+        discovery = self._discovery(subject)
+        entrypoint = "series/example/STATE.md"
+        registry = json.dumps({"series": [{"repository_path": "series/example/", "canonical_entrypoint": entrypoint}]})
+        since = {subject: discovery}
+        for state, readiness, expected in (
+            ("active", None, False), ("paused", None, False),
+            ("completed", "PENDING_ANALYSIS", False), ("completed", "PENDING_AUDIT", False),
+            ("completed", "PENDING_CORRECTIONS", False), ("completed", "ACCEPTED", True),
+        ):
+            with self.subTest(state=state, readiness=readiness):
+                body = f"```yaml\nsequential_execution:\n  run_state: {state}\n"
+                if readiness is not None:
+                    body += f"  evaluation_readiness: {readiness}\n"
+                body += "```\n"
+                entries = {path: SnapshotEntry(path, "100644", data.encode("utf-8"))
+                           for path, data in (("series/registry.json", registry), (entrypoint, body))}
+                held = evaluation_holds(GitSnapshot(Path("."), "TEST", entries), {subject: ("series/example",)})
+                queue = self._queue([], {}, [discovery], since_records=since, holds=held)
+                self.assertEqual(bool(queue["items"]), expected)
+                if expected:
+                    self.assertEqual(queue["items"][0]["kind"], "BACKFILL_UNASSESSED")
+                else:
+                    self.assertEqual(queue["held"][0]["analysis_subject_id"], subject)
+
     def test_duplicate_hints_never_duplicate_work_or_create_it(self) -> None:
         subject = "example:alice@anime"
         queue = self._queue(
@@ -2164,6 +2220,18 @@ class DeferredEvidenceChangeTests(GitRepositoryFixture):
         target = self.repository / Path(path)
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
+
+    def test_hold_release_is_detected_without_evidence_or_discovery_edit(self) -> None:
+        path = "series/example/STATE.md"
+        registry = "series/registry.json"
+        self._write(path, b"```yaml\nsequential_execution:\n  run_state: completed\n  evaluation_readiness: PENDING_AUDIT\n```\n")
+        self._write(registry, json.dumps({"series": [{"repository_path": "series/example/", "canonical_entrypoint": path}]}).encode())
+        self._commit("hold while source complete and audit pending", path, registry)
+        since = self._git_output("rev-parse", "HEAD")
+        self._write(path, b"```yaml\nsequential_execution:\n  run_state: completed\n  evaluation_readiness: ACCEPTED\n```\n")
+        self._commit("accept closeout without editing discovery or evidence", path)
+        self.assertEqual(self._changes(since), {SUBJECT: ["EVALUATION_HOLD_RELEASED_SINCE_CHECKPOINT"]})
+        self.assertEqual(self._changes(self._git_output("rev-parse", "HEAD")), {})
 
     def test_byte_change_without_discovery_edit_is_detected(self) -> None:
         self._write(EVIDENCE_PATH, authority_artifact(b"# Revised analysis\n"))
