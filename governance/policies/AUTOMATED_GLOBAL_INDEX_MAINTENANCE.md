@@ -16,7 +16,7 @@ The repository audit of a `series/` or `studies/` push validates the authored co
 
 ## Disposable train projection
 
-In [train preview](NIGHTLY_ANALYTICAL_INTEGRATION.md#selection-and-construction), keep the five files from pinned main as the starting projection. Verify the authors' generated children separately. Apply each accepted descriptor through the existing registry synchronizer and render the combined catalogs once. Compare the result by exact bytes. Any other conflict stops the combination. A pending projection or a local success cannot certify a serial merge or replace the final full audit. Existing push housekeeping remains in force.
+In [train preview](ANALYTICAL_TRAIN_PREVIEW.md#selection-and-construction), keep the five files from pinned main as the starting projection. Verify the authors' generated children separately. Apply each accepted descriptor through the existing registry synchronizer and render the combined catalogs once. Compare the result by exact bytes. Any other conflict stops the combination. A pending projection or a local success cannot certify a serial merge or replace the final full audit. Existing push housekeeping remains in force.
 
 ## Declaring routing
 

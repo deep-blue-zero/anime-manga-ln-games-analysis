@@ -106,7 +106,7 @@ Stage only the declared analytical files and any routing descriptor, then run au
 
 Use `studies/<stable-slug>` for a study. Preflight validates a read-only projection of the five routing outputs and confines the branch to its own root, the routing outputs and a character repair that touches only discovery outputs. `AWAITING_SYNCHRONIZATION` means housekeeping will regenerate routing after the push; it is not a failure. A real new root needs its routing descriptor and a current-eligible entrypoint with complete authority metadata. For a noncurrent working draft, use the `draft_noncurrent` template in `../../characters/README.md`; never promote a draft to current authority to pass a check.
 
-The [train preview procedure](NIGHTLY_ANALYTICAL_INTEGRATION.md#operator-procedure) adds an optional review of the committed delta from its unique merge base. It grants no exception to author preflight, publication order, synchronization before authoring or successful exact-head certification for a serial merge. An analytical push awaiting routing may be inspected only under the preview's explicit deferral rules.
+The [train preview procedure](ANALYTICAL_TRAIN_PREVIEW.md#operator-procedure) adds an optional review of the committed delta from its unique merge base. It grants no exception to author preflight, publication order, synchronization before authoring or successful exact-head certification for a serial merge. An analytical push awaiting routing may be inspected only under the preview's explicit deferral rules.
 
 ## Local or cross-cutting profile
 

@@ -1,8 +1,4 @@
-"""Read-only admission and verification boundaries for the analytical train.
-
-The controller has no aggregate GitHub writer. A shared reservation and an
-independent owner decision are mandatory even in the disposable rehearsal.
-"""
+"""Read-only admission and verification boundaries for the analytical train."""
 from __future__ import annotations
 
 import hmac
@@ -20,7 +16,6 @@ from train_author import Refusal, canonical, digest, sha256, snapshot
 from validate_repository import TRAIN_CONTROL_PATH, TRAIN_POLICY, validate_train_controls
 
 REVIEW_SCHEMA = "analytical-train-review/v1"
-CONTINUING_RULESET = 25700804
 RESERVED = TRAIN_POLICY["staging_prefix"]
 TRUSTED_PATHS = ("tools", ".github", "governance/repository-controls", "governance/policies",
                  "governance/schemas", "AGENTS.md", ".gitattributes")
@@ -113,6 +108,11 @@ def same_audit_inputs(graph, base: str, head: str) -> bool:
                          *TRUSTED_PATHS)
 
 
+def require_audit_inputs(graph, base: str, head: str) -> None:
+    if not same_audit_inputs(graph, base, head):
+        raise Refusal("Audit inputs differ from main. For a stale source branch, merge main and push again.", "audit")
+
+
 AUDIT_JOBS = {
     "Read-only integrity and publication audit": [
         "Check out the exact public commit", "Install hash-locked validation dependencies",
@@ -176,9 +176,9 @@ def trusted_push(api, graph, base: str, branch: str, sha: str, *, pending=False,
             or status.get("target_url") != f"https://github.com/{gate.REPOSITORY}/actions/runs/{run['id']}"
             or run.get("status") != "completed" or run.get("conclusion") != "success"
             or any(run.get(field) != latest.get(field) for field in ("id", "run_attempt", "status", "conclusion"))
-            or instant(status.get("created_at")) < instant(run.get("run_started_at"))
-            or not same_audit_inputs(graph, base, sha)):
+            or instant(status.get("created_at")) < instant(run.get("run_started_at"))):
         raise Refusal("Untrusted, stale, incomplete or mismatched push audit", "audit")
+    require_audit_inputs(graph, base, sha)
     return {"context": gate.AUDIT, "state": state, "sha": sha, "branch": branch, "event": "push",
             "workflow_id": gate.AUDIT_WORKFLOW_ID, "run": run["id"], "attempt": run["run_attempt"],
             "actor": run["actor"]["login"], "reporter": gate.AUDIT_REPORTER_ID,
@@ -209,9 +209,10 @@ def trusted_source(api, graph, base: str, author: dict) -> dict:
             or run.get("display_title") != f"Routing audit {sha}"
             or any(run.get(k, {}).get("login") != "github-actions[bot]" for k in ("actor", "triggering_actor"))
             or instant(status.get("created_at")) < instant(run.get("run_started_at"))
-            or not graph.ancestor(dispatcher, base)
-            or not same_audit_inputs(graph, base, dispatcher) or not same_audit_inputs(graph, base, sha)):
+            or not graph.ancestor(dispatcher, base)):
         raise Refusal("Dispatch does not prove an audited housekeeping child", "audit")
+    require_audit_inputs(graph, base, dispatcher)
+    require_audit_inputs(graph, base, sha)
     dispatches = api.request("GET", "actions/workflows/repository-audit.yml/runs?"
                              "event=repository_dispatch&per_page=100")["workflow_runs"]
     latest = next((r for r in dispatches if r.get("display_title") == run["display_title"]), None)
@@ -278,26 +279,6 @@ def recheck(api, graph, plan: dict, key: bytes) -> None:
         raise Refusal("Main advanced during final reads", "race")
 
 
-def require_protections(api) -> None:
-    repository = api.request("GET", "")
-    if (repository.get("full_name") != gate.REPOSITORY or repository.get("default_branch") != "main"
-            or api.request("GET", "/user").get("login") != gate.OWNER):
-        raise gate.Halt("Wrong repository, default branch or principal")
-    main = api.request("GET", f"rulesets/{gate.MAIN_RULESET_ID}")
-    gate.protection_method(main, repository)
-    if main.get("bypass_actors") != []:
-        raise gate.Halt("Main protection bypass list is unreadable or nonempty")
-    rules = api.request("GET", f"rulesets/{CONTINUING_RULESET}")
-    refs = rules.get("conditions", {}).get("ref_name", {})
-    if (rules.get("id") != CONTINUING_RULESET or rules.get("target") != "branch"
-            or rules.get("enforcement") != "active" or rules.get("bypass_actors") != []
-            or rules.get("current_user_can_bypass") != "never" or refs.get("exclude") != []
-            or not {"refs/heads/series/**", "refs/heads/studies/**", f"refs/heads/{RESERVED}**"}
-            <= set(refs.get("include", []))
-            or not {"non_fast_forward", "deletion"} <= {r["type"] for r in rules.get("rules", [])}):
-        raise gate.Halt("Continuing and staging ref protection is unverified")
-
-
 def persist(path: Path, report: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_name(path.name + "." + secrets.token_hex(8) + ".tmp")
@@ -307,39 +288,3 @@ def persist(path: Path, report: dict) -> None:
         stream.flush()
         os.fsync(stream.fileno())
     os.replace(temp, path)
-
-
-class Reservation:
-    """One writer per shared, trusted store. No TTL or automatic orphan takeover.
-
-    All writers must use the SAME atomic-create filesystem. Use a single
-    exclusive file so failure to remove a directory cannot lose its holder.
-    A private runner's disk is only suitable for the disposable rehearsal.
-    """
-    def __init__(self, shared: Path, train_id: str):
-        self.path = shared / "integration-writer"
-        self.token = train_id + "-" + secrets.token_hex(16)
-
-    def acquire(self) -> None:
-        try:
-            with self.path.open("x", encoding="ascii") as stream:
-                stream.write(self.token)
-                stream.flush()
-                os.fsync(stream.fileno())
-        except (FileExistsError, IsADirectoryError):
-            raise gate.Halt("Integration writer already reserved or awaiting recovery") from None
-        except OSError as exc:
-            # An uncertain creation may already have left an exclusive marker.
-            raise gate.Halt("Cannot confirm writer reservation, reconcile before retrying") from exc
-
-    def verify(self) -> None:
-        try:
-            current = self.path.read_bytes()
-        except OSError as exc:
-            raise gate.Halt("Unreadable writer reservation") from exc
-        if current != self.token.encode("ascii"):
-            raise gate.Halt("Lost writer reservation")
-
-    def release(self) -> None:
-        self.verify()
-        self.path.unlink()

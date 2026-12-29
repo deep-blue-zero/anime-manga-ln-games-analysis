@@ -16,9 +16,15 @@ The binding forms of these controls are `tools/validate_repository.py` and `../r
 - Native-sheet structure manifests: Draft 2020-12 schema validation plus contiguous ordinals, unique names, declared shapes, exact `.tabs/` containment, rectangular UTF-8/LF TSVs and committed-byte hashes.
 - Workflow permissions, triggers and the preview-only [train contract](../repository-controls/integration-train.json), including SHA-256 bindings for all three approved workflows.
 
-The [check placement table](NIGHTLY_ANALYTICAL_INTEGRATION.md#check-placement) distinguishes local author checks, complete prospective validation and the post-merge audit. Both complete tiers run the entire current validator and every discovered regression. A local receipt never replaces the protected status.
+The [check placement table](ANALYTICAL_TRAIN_PREVIEW.md#check-placement) distinguishes local author checks, complete prospective validation and the post-merge audit. Both complete tiers run the entire current validator and every discovered regression. A local receipt never replaces the protected status.
 
 The Git tree or staged index is the only live path inventory; there is no separate path list.
+
+## Regression execution
+
+`tools/audit_execution.py` verifies the checkout against the requested commit or staged index and discovers the complete suite once. The analytical preflight module runs in a separate Python process alongside the remaining tests. Its CLI fixtures use private clones. Both processes read the same audited checkout and history with the same interpreter, dependencies and starting environment. Keeping the entire module together preserves its shared fixtures.
+
+Every discovered test must finish exactly once. The runner compares completed IDs and counts with discovery, combines per-test timings and totals, and fails on worker loss, missing or duplicate results, failures, errors, unexpected successes or skips. There is no independent status or reusable success for either process.
 
 ## Local Git settings and staging
 

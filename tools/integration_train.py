@@ -284,6 +284,12 @@ def inventory(api, graph, report: dict, reviews: dict, key: bytes, limit: int, d
                 continue
             report["members"].append(candidate)
             row.update(outcome="selected", reason="Reviewed, validated and independent")
+        except gate.UnapprovedIdentity as exc:
+            # Publication policy treats a possible non-owner commit as a repository-wide stop.
+            reason = f"PR #{number} ({branch}) — {exc}"
+            row["tier_a"].update(outcome="blocked", reason=reason)
+            row.update(kind=exc.kind, reason=reason)
+            raise gate.UnapprovedIdentity(reason) from exc
         except (gate.Blocked, DomainError) as exc:
             if row["tier_a"] and row["tier_a"]["outcome"] == "checking":
                 row["tier_a"].update(outcome="blocked", reason=str(exc))
@@ -397,7 +403,9 @@ def cli(args) -> int:
                     raise Refusal("Discovery ref changed during validation", "race")
             result = int(args.audit_train and report["outcome"] != "local_audit_passed")
     except (gate.Halt, gate.Blocked, gate.ApiError, DomainError, OSError, ValueError, KeyError, TypeError) as exc:
-        report.update(outcome="blocked", kind=getattr(exc, "kind", "infrastructure"), reason=str(exc))
+        if report["outcome"] not in {"construction_failed", "local_audit_failed"}:
+            report["outcome"] = "blocked"
+        report.update(kind=getattr(exc, "kind", "infrastructure"), reason=str(exc))
     finally:
         report["finished"] = now()
         persist(path, report)

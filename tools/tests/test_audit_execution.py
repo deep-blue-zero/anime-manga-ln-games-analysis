@@ -3,6 +3,7 @@ from __future__ import annotations
 import contextlib
 import io
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -13,6 +14,11 @@ TOOLS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOLS))
 import audit_execution as execution
 from audit_timing import AuditTimer, write_report
+
+
+def record_worker():
+    with Path(os.environ["AUDIT_TEST_WORKER_LOG"]).open("a", encoding="ascii") as stream:
+        print(os.getpid(), file=stream)
 
 
 class ExecutionResultTests(unittest.TestCase):
@@ -55,6 +61,48 @@ class ExecutionResultTests(unittest.TestCase):
             def test_failure(self):
                 self.fail("expected fixture failure")
         self.assertEqual(self.run_main(unittest.defaultTestLoader.loadTestsFromTestCase(Cases)), 1)
+
+    def test_separate_process_preserves_discovery_and_parent_fixtures(self):
+        class Other(unittest.TestCase):
+            def test_here(self):
+                record_worker()
+        case = unittest.FunctionTestCase(record_worker)
+        with tempfile.TemporaryDirectory() as temp:
+            log = Path(temp) / "worker.log"
+            report = Path(temp) / "result.json"
+            other = Other("test_here")
+            with mock.patch.dict(os.environ, AUDIT_TEST_WORKER_LOG=str(log)), \
+                    mock.patch.object(execution, "PREFLIGHT_MODULE", type(case).__module__):
+                self.assertEqual(self.run_main(unittest.TestSuite([case, other]), ["--report-json", str(report)]), 0)
+            pids = log.read_text().splitlines()
+            self.assertEqual(len(pids), 2)
+            self.assertEqual(pids.count(str(os.getpid())), 1)
+            data = json.loads(report.read_bytes())
+            self.assertEqual([row["tests_run"] for row in data["partitions"]], [1, 1])
+            self.assertCountEqual([row["id"] for row in data["tests"]], [case.id(), other.id()])
+
+    def test_failed_skipped_or_lost_worker_cannot_certify(self):
+        class Cases(unittest.TestCase):
+            def test_here(self):
+                pass
+        case = Cases("test_here")
+        for field in ("failures", "errors", "skipped", "unexpected_successes", "lost"):
+            with self.subTest(field=field), mock.patch.object(execution, "run_discovery") as run:
+                if field == "lost":
+                    run.side_effect = execution.BrokenProcessPool("worker interrupted")
+                else:
+                    part = dict.fromkeys(execution.COUNTS, 0)
+                    part.update(tests_run=1, tests=[dict(id=case.id(), seconds=0)], seconds=0, successful=True)
+                    part[field] = 1
+                    run.return_value = [part]
+                self.assertEqual(self.run_main(unittest.TestSuite([case])), 1)
+
+    def test_incomplete_or_duplicate_worker_results_are_rejected_even_if_counts_match(self):
+        def partition(name):
+            return dict(dict.fromkeys(execution.COUNTS, 0), tests_run=1, tests=[{"id": name}], seconds=0)
+        for workers in ([], ["one"], ["one", "one"], ["one", "other"], ["one", "two", "extra"]):
+            with self.subTest(workers=workers), self.assertRaises(execution.DomainError):
+                execution.combine_results(["one", "two"], [partition(name) for name in workers])
 
     def test_a_skipped_test_fails_the_run_and_is_reported(self):
         class Cases(unittest.TestCase):

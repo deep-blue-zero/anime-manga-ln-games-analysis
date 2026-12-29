@@ -62,8 +62,10 @@ GUARDRAIL_ROOTS = (".github/", "crosswalk/", "provenance/", "governance/reposito
 GUARDRAIL_FILES = frozenset({"AGENTS.md", "LICENSE.md", "THIRD_PARTY_NOTICES.md", CONTROLLER,
                              "tools/integration_train.py", "tools/train_author.py",
                              "tools/train_audit.py", "tools/train_gate.py",
+                             "tools/tests/train_rehearsal.py",
                              "tools/pactrih_scale.py",  # The permitted PACTRIH scores.
                              "governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md",
+                             "governance/policies/ANALYTICAL_TRAIN_PREVIEW.md",
                              PACTRIH + "audits/release_manifest.json",
                              PACTRIH + "maintenance/baseline_profiles.jsonl",
                              PACTRIH + "maintenance/calibration/anchor_bank.json"})
@@ -88,6 +90,11 @@ class Deferred(RuntimeError):
 
 class Halt(RuntimeError):
     """Stop the run: main or shared controls require attention."""
+
+
+class UnapprovedIdentity(Halt):
+    """An unexpected upstream identity requires owner investigation."""
+    kind = "identity"
 
 
 class GitError(Halt):
@@ -309,7 +316,7 @@ class Graph:
         for line in self.git("log", "--format=%H%x09%an%x09%ae%x09%cn%x09%ce", f"{base}..{head}").splitlines():
             sha, author, email, committer, committer_email = line.split("\t")
             if (author, email) not in authors or (committer, committer_email) not in committers:
-                raise Halt("Unapproved commit identity at " + sha)
+                raise UnapprovedIdentity("Unapproved commit identity at " + sha)
 
     def verify_curation_commits(self, base: str, head: str) -> None:
         for line in self.git("rev-list", "--parents", f"{base}..{head}").splitlines():

@@ -20,7 +20,7 @@ from pathlib import Path
 from test_analytical_preflight import DESCRIPTOR, ENTRYPOINT, fixture
 from test_integration_train import (
     PERMISSIONS, ROUTING_OUTPUTS, TOOLS, LocalGraph, Provider, admission, audit, author, gate,
-    preview, provision, seed, sign, train,
+    preview, provision, rehearsal, seed, sign, train,
 )
 
 
@@ -82,14 +82,14 @@ def simulate_train(graph, provider, plan, key, directory):
     graph.git("update-ref", "refs/rehearsal/main", plan["base"])
     provider.follow_rehearsal = True
     provider.add(42, stage["branch"], stage["head"])
-    lease = admission.Reservation(directory, stage["id"])
+    lease = rehearsal.Reservation(directory, stage["id"])
     lease.acquire()
     receipt = admission.trusted_push(provider, graph, plan["base"], stage["branch"], stage["head"])
-    decision = audit.owner_subject(plan, 42, receipt, lease)
+    decision = rehearsal.owner_subject(plan, 42, receipt, lease)
     owner_key = secrets.token_bytes(32)
     approval = hmac.digest(owner_key, author.canonical(decision), "sha256").hex()
-    audit.rehearse(provider, graph, plan, key, 42, lease, directory / "result.json",
-                   approval, owner_key, PERMISSIONS)
+    rehearsal.rehearse(provider, graph, plan, key, 42, lease, directory / "result.json",
+                       approval, owner_key, PERMISSIONS)
 
 
 def compare(first_current: bool) -> dict:

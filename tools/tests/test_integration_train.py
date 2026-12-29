@@ -12,6 +12,7 @@ import time
 import unittest
 import urllib.parse
 from pathlib import Path
+from types import SimpleNamespace
 from unittest import mock
 
 TOOLS = Path(__file__).resolve().parents[1]
@@ -21,6 +22,7 @@ import nightly_integration as gate
 import train_audit as audit
 import train_author as author
 import train_gate as admission
+import train_rehearsal as rehearsal
 from test_analytical_preflight import fixture
 from test_nightly_integration import RULESET
 from update_repository_indexes import ROUTING_OUTPUTS
@@ -112,7 +114,7 @@ class Provider(gate.GitHub):
         self.graph, self.base = graph, base
         self.prs, self.statuses, self.runs = {}, {}, {}
         self.main_rule = copy.deepcopy(RULESET)
-        self.refs_rule = {"id": admission.CONTINUING_RULESET, "enforcement": "active", "target": "branch",
+        self.refs_rule = {"id": rehearsal.CONTINUING_RULESET, "enforcement": "active", "target": "branch",
                           "conditions": {"ref_name": {"include": [
                               "refs/heads/series/**", "refs/heads/studies/**", "refs/heads/integration-train/**"
                           ], "exclude": []}}, "current_user_can_bypass": "never", "bypass_actors": [],
@@ -194,7 +196,7 @@ class Provider(gate.GitHub):
             return {"workflow_runs": [r for r in reversed(list(self.runs.values())) if r["head_sha"] == sha]}
         if path == f"rulesets/{gate.MAIN_RULESET_ID}":
             return self.main_rule
-        if path == f"rulesets/{admission.CONTINUING_RULESET}":
+        if path == f"rulesets/{rehearsal.CONTINUING_RULESET}":
             return self.refs_rule
         if not path:
             return {"allow_merge_commit": True, "full_name": gate.REPOSITORY, "default_branch": "main"}
@@ -344,15 +346,23 @@ class TrainTests(unittest.TestCase):
 
     def test_scope_and_owner_exclusions_even_when_reverted(self):
         for path in ("tools/train_author.py", "tools/train_gate.py", "tools/train_audit.py",
-                     "tools/integration_train.py"):
+                     "tools/integration_train.py", "tools/tests/train_rehearsal.py",
+                     "governance/policies/ANALYTICAL_TRAIN_PREVIEW.md"):
             self.assertFalse(gate.eligible_paths("agent/fix", {path}))
         self.assertFalse(gate.eligible_paths(self.stage["branch"], {"series/alpha/reading.md"}))
         for path in ("series/other/file.md", "governance/policies/a.md", ".github/workflows/a.yml",
                      "series/alpha/SOURCE_BOUNDARY.json", "series/alpha/.repository/run-closure.json",
+                     "series/alpha/Ledger.tabs/Sheet1.tsv", "series/alpha/Sub/Ledger.tabs",
+                     "series/alpha/SOURCE_BOUNDARIES.json", "series/alpha/source_locks.json",
+                     "series/alpha/RUN_CLOSURES.md", "series/alpha/source admissions.md",
+                     "series/alpha/publication-manifests.json", "series/alpha/authority_scopes.md",
+                     "series/alpha/Licences.txt", "series/alpha/Licenses.txt",
                      "series/alpha/rights.md", "series/alpha/analysis.py", "characters/registry/a.jsonl",
                      "characters/reconstruction_capabilities/a/b.jsonl", "provenance/rights.md"):
             with self.subTest(path=path), self.assertRaises(gate.Blocked):
                 author.scope("series/alpha", {path: ["000000", "100644", "", "", "A"]})
+        for name in ("Bright.md", "Ledger.tabsheet.tsv", "sources.md"):
+            author.scope("series/alpha", {"series/alpha/" + name: ["000000", "100644", "", "", "A"]})
         with self.assertRaises(gate.Blocked):
             author.scope(gate.PACTRIH.rstrip("/"), {gate.PACTRIH + "maintenance/checkpoint.json": []})
         path = gate.AUDIT_WORKFLOW
@@ -376,6 +386,21 @@ class TrainTests(unittest.TestCase):
         foreign = graph.commit(self.original, {"series/alpha/reading.md": b"ok\n"}, identity="untrusted")
         with self.assertRaisesRegex(gate.Halt, "identity"):
             author.author_check(graph, self.base, foreign, "series/alpha")
+
+    def test_identity_stop_records_pr_commit_and_cause_before_aborting(self):
+        branch = "series/zeta"
+        foreign = self.graph.commit(self.original, {branch + "/reading.md": b"new\n"}, identity="untrusted")
+        self.api.add(4, branch, foreign)
+        report = {}
+        with self.assertRaisesRegex(gate.Halt, f"PR #4.*{foreign}"):
+            train.plan_train(self.api, self.graph, report, {}, self.key, 3, time.monotonic() + 120)
+        row = report["dispositions"][-1]
+        self.assertEqual((row["pr"], row["kind"], row["tier_a"]["outcome"]), (4, "identity", "blocked"))
+        self.assertIn(foreign, row["reason"])
+        self.assertNotIn("staging", report)
+        with mock.patch.object(self.graph, "verify_identities", side_effect=gate.GitError("log", 128)), \
+                self.assertRaises(gate.GitError):
+            preview(self.api, self.graph, {}, self.key)
 
     def test_generated_files_are_not_an_authored_escape_hatch(self):
         graph = self.graph
@@ -500,6 +525,10 @@ class TrainTests(unittest.TestCase):
                    triggering_actor={"login": "github-actions[bot]"})
         receipt = admission.trusted_source(self.api, self.graph, self.base, member["author"])
         self.assertEqual(receipt["parent"]["sha"], parent)
+        for inputs in ([False], [True, False]):
+            with mock.patch.object(admission, "same_audit_inputs", side_effect=inputs), \
+                    self.assertRaisesRegex(author.Refusal, "Audit inputs differ"):
+                admission.trusted_source(self.api, self.graph, self.base, member["author"])
         for field, value in (("display_title", "Routing audit " + parent), ("head_branch", member["branch"]),
                              ("triggering_actor", {"login": gate.OWNER}), ("run_attempt", 2)):
             with self.subTest(field=field), mock.patch.dict(run, {field: value}), self.assertRaises(gate.Blocked):
@@ -607,6 +636,30 @@ class TrainTests(unittest.TestCase):
             with self.assertRaisesRegex(author.Refusal, "provenance"):
                 author.author_check(self.graph, self.base, edited, "series/alpha")
 
+    def test_nested_boundary_edits_are_held_even_if_reverted_with_unchanged_key(self):
+        for name, data in (
+                ("reading.md", b"~~~yaml\nsource_boundary:\n  through: S01E12\n~~~\n"),
+                ("limits.yaml", b"source_boundary:\n  - S01E12\n  - extra\n"),
+                ("limits.yaml", b"source_boundary:\n- S01E12\n"),
+                ("limits.yaml", b"source_boundary:\n# admitted range\n  through: S01E12\n"),
+                ("limits.yaml", b"  - source_boundary:\n      included:\n        - S01E12\n"),
+                ("limits.json", b'{\n  "source_boundary": {\n    "through": "S01E12"\n  }\n}\n'),
+                ("limits.json", b'{\n"rights": {\n"through": "S01E12"\n}\n}\n'),
+                ("reading.md", b'~~~json\n{\n  "rights": {\n    "through": "S01E12"\n  }\n}\n~~~\n')):
+            path = "series/alpha/" + name
+            base = self.graph.commit(self.base, {path: data})
+            changed = self.graph.commit(base, {path: data.replace(b"S01E12", b"S02E12")})
+            reverted = self.graph.commit(changed, {path: data, "series/alpha/other.md": b"Ordinary\n"})
+            with self.subTest(data=data), self.assertRaisesRegex(author.Refusal, "provenance"):
+                author.author_check(self.graph, base, reverted, "series/alpha")
+
+    def test_unchanged_boundary_allows_sibling_edits(self):
+        path = "series/alpha/reading.md"
+        data = b"source_boundary:\n  through: S01E12\nobservations:\n  note: old\n"
+        base = self.graph.commit(self.base, {path: data})
+        head = self.graph.commit(base, {path: data.replace(b"old", b"new")})
+        self.assertEqual(author.author_check(self.graph, base, head, "series/alpha")["head"], head)
+
     def test_singletons_are_only_bounded_diagnostics(self):
         results = audit.isolate(self.members, lambda subset, _: train.assemble(self.graph, self.base, subset),
                                 time.monotonic() + 120)
@@ -651,10 +704,41 @@ class TrainTests(unittest.TestCase):
         self.assertEqual(audit.failure_kind("validate", 2, self.out, self.head), "infrastructure")
         regression = {"commit": self.head, "tests_run": 2, "discovered_tests": 2,
                       "failures": 1, "errors": 0, "skipped": 0}
-        for changes, expected in [({}, "validator"), ({"skipped": 1}, "infrastructure"),
+        for changes, expected in [({}, "regression"), ({"skipped": 1}, "infrastructure"),
                                   ({"errors": 1}, "infrastructure"), ({"tests_run": 1}, "infrastructure")]:
             admission.persist(self.out / "tests.json", {**regression, **changes})
             self.assertEqual(audit.failure_kind("regressions", 1, self.out, self.head), expected)
+
+    def test_cli_retains_specific_failures_and_blocks_later_races(self):
+        def construct(api, graph, report, *args):
+            report.update(self.plan)
+            if outcome == "construction_failed":
+                report.update(outcome=outcome, isolation=[{"diagnostic_only": True}])
+                raise author.Refusal("construction conflict", "conflict")
+
+        def local(graph, report, *args):
+            report["outcome"] = outcome
+            if outcome == "local_audit_failed":
+                raise author.Refusal("suite failed", "regression")
+
+        for outcome, expected, kind in (("construction_failed", "construction_failed", "conflict"),
+                                        ("local_audit_failed", "local_audit_failed", "regression"),
+                                        ("local_audit_passed", "blocked", "race")):
+            path = self.out / (outcome + ".json")
+            args = SimpleNamespace(report=path, reviews=self.out / "reviews", batch_size=3, audit_train=True)
+            with self.subTest(outcome=outcome), mock.patch.dict(os.environ, {
+                    "GITHUB_ACTIONS": "false", "GITHUB_STEP_SUMMARY": "", "TRAIN_REVIEW_KEY": self.key.hex()
+            }), mock.patch.object(train, "read_reviews", return_value={}), \
+                    mock.patch.object(train, "TrainGraph") as graph, mock.patch("builtins.print"), \
+                    mock.patch.object(train, "plan_train", side_effect=construct), \
+                    mock.patch.object(audit, "run_local_audit", side_effect=local), \
+                    mock.patch.object(train, "recheck", side_effect=author.Refusal("main moved", "race")):
+                graph.return_value.discovery_tip.return_value = None
+                self.assertEqual(train.cli(args), 1)
+                saved = json.loads(path.read_bytes())
+                self.assertEqual((saved["outcome"], saved["kind"]), (expected, kind))
+                if expected == "construction_failed":
+                    self.assertTrue(saved["isolation"][0]["diagnostic_only"])
 
     def test_cli_never_routes_a_train_to_apply(self):
         for args in (["--mode", "apply", "--train"], ["--batch-size", "2"],
@@ -668,11 +752,11 @@ class TrainTests(unittest.TestCase):
         self.graph.git("update-ref", "refs/rehearsal/main", self.base)
         self.api.follow_rehearsal = True
         self.api.add(42, self.stage["branch"], self.stage["head"])
-        lease = admission.Reservation(self.out, self.stage["id"])
+        lease = rehearsal.Reservation(self.out, self.stage["id"])
         lease.acquire()
         owner_key = secrets.token_bytes(32)
         receipt = admission.trusted_push(self.api, self.graph, self.base, self.stage["branch"], self.stage["head"])
-        subject = audit.owner_subject(self.plan, 42, receipt, lease)
+        subject = rehearsal.owner_subject(self.plan, 42, receipt, lease)
         approval = hmac.digest(owner_key, author.canonical(subject), "sha256").hex()
         return dict(api=self.api, graph=self.graph, plan=self.plan, key=self.key, number=42,
                     reservation=lease, approval=approval, owner_key=owner_key, permissions=PERMISSIONS)
@@ -680,7 +764,7 @@ class TrainTests(unittest.TestCase):
     def test_end_to_end_local_cas_preserves_history_and_only_succeeds_after_c(self):
         args = self.setup_rehearsal()
         path = self.out / "result.json"
-        audit.rehearse(**args, path=path)
+        rehearsal.rehearse(**args, path=path)
         receipt = json.loads(path.read_bytes())
         self.assertEqual(receipt["outcome"], "rehearsal_verified")
         self.assertEqual(receipt["request"], {"path": "pulls/42/merge", "sha": self.stage["head"],
@@ -692,47 +776,47 @@ class TrainTests(unittest.TestCase):
         self.assertEqual(self.graph.git("rev-parse", "refs/heads/main"), self.base)
         self.assertFalse(args["reservation"].path.exists())
         with self.assertRaisesRegex(gate.Halt, "already attempted"):
-            audit.rehearse(**args, path=path)
+            rehearsal.rehearse(**args, path=path)
 
     def test_staging_head_mutation_and_wrong_owner_or_scope_block_handoff(self):
         args = self.setup_rehearsal()
         with self.assertRaisesRegex(gate.Halt, "credential scope"):
-            audit.protected_request(**{**args, "permissions": {}})
-        with mock.patch.object(audit, "verify_combination") as replay:
+            rehearsal.protected_request(**{**args, "permissions": {}})
+        with mock.patch.object(rehearsal, "verify_combination") as replay:
             self.api.prs[42]["head"]["sha"] = self.base
             with self.assertRaises(gate.Blocked):
-                audit.protected_request(**args)
+                rehearsal.protected_request(**args)
             self.api.prs[42]["head"]["sha"] = self.stage["head"]
             with mock.patch.dict(self.api.main_rule, clear=False):
                 self.api.main_rule.pop("bypass_actors", None)
                 with self.assertRaisesRegex(gate.Halt, "bypass"):
-                    audit.protected_request(**args)
+                    rehearsal.protected_request(**args)
             with self.assertRaisesRegex(gate.Blocked, "Owner did not accept"):
-                audit.protected_request(**{**args, "approval": "0" * 64})
+                rehearsal.protected_request(**{**args, "approval": "0" * 64})
             self.api.refs_rule["enforcement"] = "disabled"
             with self.assertRaisesRegex(gate.Halt, "protection"):
-                audit.protected_request(**args)
+                rehearsal.protected_request(**args)
             self.assertEqual(replay.call_count, 4)
         self.assertEqual(self.graph.git("rev-parse", "refs/rehearsal/main"), self.base)
 
     def test_race_after_final_read_is_not_retried_and_blocks_the_next_writer(self):
         args = self.setup_rehearsal()
         path = self.out / "ambiguous.json"
-        checked = audit.protected_request
+        checked = rehearsal.protected_request
 
         def move_main(**kwargs):
             result = checked(**kwargs)
             self.graph.git("update-ref", "refs/rehearsal/main", self.head, self.base)
             return result
 
-        with mock.patch.object(audit, "protected_request", side_effect=lambda *a: move_main(**args)) as intent:
+        with mock.patch.object(rehearsal, "protected_request", side_effect=lambda *a: move_main(**args)) as intent:
             with self.assertRaisesRegex(gate.Halt, "not confirmed"):
-                audit.rehearse(**args, path=path)
+                rehearsal.rehearse(**args, path=path)
             intent.assert_called_once()
         self.assertEqual(json.loads(path.read_bytes())["kind"], "race")
         self.assertEqual(self.graph.git("rev-parse", "refs/rehearsal/main"), self.head)
         with self.assertRaisesRegex(gate.Halt, "reserved"):
-            admission.Reservation(self.out, "another").acquire()
+            rehearsal.Reservation(self.out, "another").acquire()
 
     def test_wrong_tree_timeout_and_failed_main_are_integrated_unverified(self):
         stage = self.stage
@@ -745,7 +829,7 @@ class TrainTests(unittest.TestCase):
             self.api.certify(merged, "main", {"failure": "failure", "timeout": "pending"}.get(failure, "success"))
             path = self.out / f"{failure}.json"
             with self.subTest(failure=failure), self.assertRaises((gate.Halt, gate.Blocked)):
-                audit.verify_integrated(self.api, self.graph, plan, merged, path, wait_seconds=0)
+                rehearsal.verify_integrated(self.api, self.graph, plan, merged, path, wait_seconds=0)
             receipt = json.loads(path.read_bytes())
             self.assertEqual(receipt["outcome"], "integrated_unverified")
             self.assertEqual(receipt["post_integration"]["merge"], merged)
@@ -760,7 +844,7 @@ class TrainTests(unittest.TestCase):
         self.api.prs[1]["head"]["sha"] = advanced
         self.api.prs[2].update(state="closed", merged=True, merge_commit_sha=merged)
         self.api.prs[3].update(state="closed", merged=True, merge_commit_sha=self.stage["merges"][0]["commit"])
-        audit.verify_integrated(self.api, self.graph, self.plan, merged, self.out / "post.json", wait_seconds=0)
+        rehearsal.verify_integrated(self.api, self.graph, self.plan, merged, self.out / "post.json", wait_seconds=0)
         rows = self.plan["post_integration"]["members"]
         self.assertEqual(rows[0]["integrated_head"], self.head)
         self.assertEqual(rows[0]["observed_head"], advanced)
@@ -776,12 +860,13 @@ class TrainTests(unittest.TestCase):
                 self.assertRaisesRegex(author.Refusal, "cross-project"):
             audit.run_local_audit(self.graph, self.plan, path, self.key)
         self.assertEqual(check.call_count, 3)
+        self.assertEqual([call.kwargs["validator_only"] for call in check.call_args_list], [False, True, True])
         self.assertEqual(self.plan["tier_b"]["outcome"], "failure")
         self.assertEqual(len(self.plan["isolation"]), 2)
         self.assertNotIn("request", self.plan)
         self.assertIsNone(self.plan["post_integration"])
         with self.assertRaises(gate.Halt):
-            audit.rehearse(**self.setup_rehearsal(), path=self.out / "attempt.json")
+            rehearsal.rehearse(**self.setup_rehearsal(), path=self.out / "attempt.json")
 
     def test_tampered_saved_manifest_and_changed_control_bytes_are_not_authority(self):
         self.stage["head"] = self.head
@@ -792,12 +877,25 @@ class TrainTests(unittest.TestCase):
             train.verify_combination(self.graph, self.plan, self.key)
         changed = self.graph.commit(self.base, {gate.AUDIT_WORKFLOW: b"forged audit\n"})
         self.api.add(86, "series/untrusted", changed)
-        with self.assertRaisesRegex(author.Refusal, "Untrusted"):
+        with self.assertRaisesRegex(author.Refusal, "Audit inputs differ.*merge main.*push"):
             admission.trusted_push(self.api, self.graph, self.base, "series/untrusted", changed)
 
+    def test_regression_failure_preserves_evidence_without_splitting(self):
+        path = self.out / "regression.json"
+        with mock.patch.object(audit, "verify_combination"), mock.patch.object(
+                audit, "audit_commit", side_effect=author.Refusal("suite failed", "regression")) as check, \
+                self.assertRaisesRegex(author.Refusal, "suite failed"):
+            audit.run_local_audit(self.graph, self.plan, path, self.key)
+        check.assert_called_once()
+        saved = json.loads(path.read_bytes())
+        self.assertEqual(saved["outcome"], "local_audit_failed")
+        self.assertEqual(saved["tier_b"]["kind"], "regression")
+        self.assertNotIn("isolation", saved)
+        self.assertNotIn("request", saved)
+
     def test_lease_is_exclusive_and_not_automatically_reclaimed_after_interruption(self):
-        a = admission.Reservation(self.out, "first")
-        b = admission.Reservation(self.out, "second")
+        a = rehearsal.Reservation(self.out, "first")
+        b = rehearsal.Reservation(self.out, "second")
         a.acquire()
         with self.assertRaises(gate.Halt):
             b.acquire()
@@ -837,17 +935,17 @@ class TrainTests(unittest.TestCase):
             train.check_combined_impacts(self.graph, joined, members)
 
     def test_partial_and_legacy_reservations_remain_blocked_without_takeover(self):
-        lease = admission.Reservation(self.out, "original")
+        lease = rehearsal.Reservation(self.out, "original")
         with mock.patch.object(os, "fsync", side_effect=OSError("uncertain write")), \
                 self.assertRaisesRegex(gate.Halt, "Cannot confirm"):
             lease.acquire()
         self.assertTrue(lease.path.is_file())
         with self.assertRaises(gate.Halt):
-            admission.Reservation(self.out, "second").acquire()
+            rehearsal.Reservation(self.out, "second").acquire()
         lease.path.write_bytes(b"")
         with self.assertRaisesRegex(gate.Halt, "Lost"):
             lease.release()
-        legacy = admission.Reservation(self.out / "prior", "next")
+        legacy = rehearsal.Reservation(self.out / "prior", "next")
         legacy.path.mkdir(parents=True)
         with self.assertRaises(gate.Halt):
             legacy.acquire()
@@ -868,7 +966,7 @@ class TrainTests(unittest.TestCase):
 
         with mock.patch.object(lease, "release", side_effect=deny) as release, \
                 self.assertRaisesRegex(gate.Halt, "release unconfirmed"):
-            audit.rehearse(**args, path=path)
+            rehearsal.rehearse(**args, path=path)
         release.assert_called_once()
         receipt = json.loads(path.read_bytes())
         self.assertEqual(receipt["outcome"], "release_unconfirmed")
@@ -876,9 +974,9 @@ class TrainTests(unittest.TestCase):
         self.assertNotIn("reservation_released_at", receipt)
         lease.verify()
         with self.assertRaises(gate.Halt):
-            admission.Reservation(self.out, "another").acquire()
+            rehearsal.Reservation(self.out, "another").acquire()
         with self.assertRaisesRegex(gate.Halt, "already attempted"):
-            audit.rehearse(**args, path=path)
+            rehearsal.rehearse(**args, path=path)
         self.assertEqual(self.graph.git("rev-parse", "refs/rehearsal/main"), receipt["post_integration"]["merge"])
 
     def test_an_independent_process_cannot_acquire_a_held_writer(self):
@@ -888,7 +986,8 @@ class TrainTests(unittest.TestCase):
             "import sys\n"
             "from pathlib import Path\n"
             "import nightly_integration as gate\n"
-            "from train_gate import Reservation\n"
+            "sys.path.insert(0, 'tests')\n"
+            "from train_rehearsal import Reservation\n"
             "lease = Reservation(Path(sys.argv[1]), 'child')\n"
             "try:\n"
             "    lease.acquire()\n"
@@ -905,7 +1004,7 @@ class TrainTests(unittest.TestCase):
                 env=audit.audit_environment(self.out, "main", "lease"), text=True,
             ).strip()
 
-        lease = admission.Reservation(self.out, "parent")
+        lease = rehearsal.Reservation(self.out, "parent")
         lease.acquire()
         self.assertIn("already reserved", attempt())
         lease.verify()

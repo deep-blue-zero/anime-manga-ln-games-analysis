@@ -35,15 +35,19 @@ AUTHOR_CHECK = "Analytical author validation"
 FOCUSED_TESTS = ("test_character_evaluation_hold.py", "test_global_index_automation.py")
 # Pilot scope is intentionally smaller than the serial branch contract.
 BOUNDARY_PATH = re.compile(
-    r"(?:^|[^a-z])(?:rights?|licen[cs]e|provenance|source[-_ ]?(?:lock|admission|boundary)|"
-    r"publication[-_ ]?manifest|run[-_ ]?closure|\.tabs|authority[-_ ]?scope)(?:[^a-z]|$)", re.I
+    r"\.tabs(?:/|$)|(?:^|[^a-z])(?:rights?|licen[cs]es?|provenance|"
+    r"source[-_ ]?(?:locks?|admissions?|boundar(?:y|ies))|publication[-_ ]?manifests?|"
+    r"run[-_ ]?closures?|authority[-_ ]?scopes?)(?:[^a-z]|$)", re.I
 )
-BOUNDARY_FIELD = re.compile(
-    rb"(?im)^[+-](?:[ \t-]*|[^\n]*?[\{,][ \t]*)['\"]?"
-    rb"(?:source_(?:admission|boundary|boundaries|rights|scope|lock|license|provenance)|"
-    rb"rights(?:_basis)?|licen[cs]e|provenance|authorized_start|terminal_boundary|"
-    rb"authority_epoch|publication_grant)['\"]?[ \t]*[:=]"
+DECLARATION = (
+    r"(?:[ \t-]*|[^\n]*?[{,][ \t]*)['\"]?"
+    r"(?:source_(?:admission|boundary|boundaries|rights|scope|lock|license|provenance)|"
+    r"rights(?:_basis)?|licen[cs]e|provenance|authorized_start|terminal_boundary|"
+    r"authority_epoch|publication_grant)['\"]?[ \t]*[:=]"
 )
+BOUNDARY_FIELD = re.compile(rb"^[+-]" + DECLARATION.encode(), re.I | re.M)
+BOUNDARY_LINE = re.compile(DECLARATION, re.I | re.ASCII)
+VALUE_SPACE = re.compile(r"\s*")
 WHITESPACE = (
     ".", ":(top,glob,exclude)**/*.md",
     ":(top,literal,exclude)series/idoly-pride/V2 Analysis/02 Source Audits and Longitudinal Ledgers/"
@@ -160,6 +164,43 @@ def scope(branch: str, delta: dict) -> None:
             raise Refusal(f"Outside routine analytical content: {path}")
 
 
+def boundary_blocks(data: bytes) -> list[str]:
+    """Compare declarations in prose, YAML and JSON even when only a child line changed."""
+    text = data.decode("utf-8-sig")
+    lines = text.splitlines(keepends=True)
+    blocks = []
+    offset = 0
+    for i, line in enumerate(lines):
+        field = BOUNDARY_LINE.match(line)
+        start = offset
+        offset += len(line)
+        if not field:
+            continue
+        indent = len(line) - len(line.lstrip(" \t-"))
+        empty_value = not line[field.end():].split("#", 1)[0].strip()
+        end = i + 1
+        for j in range(end, len(lines)):
+            child = lines[j].lstrip(" \t")
+            depth = len(lines[j]) - len(child)
+            if not child.strip() or child.startswith("#"):
+                continue
+            # YAML also permits a sequence at the same indentation as its key.
+            sequence = empty_value and depth == indent and (child.startswith("- ") or child.strip() == "-")
+            if depth <= indent and not sequence:
+                break
+            end = j + 1
+        blocks.append("".join(lines[i:end]).rstrip("\r\n"))
+        # JSON objects and arrays need not use indentation, even inside a Markdown fence.
+        value = VALUE_SPACE.match(text, start + field.end()).end()
+        if text.startswith(("{", "["), value):
+            try:
+                _, stop = json.JSONDecoder().raw_decode(text, value)
+                blocks.append(text[value:stop])
+            except json.JSONDecodeError:
+                pass  # YAML flow syntax still has the line and indentation checks.
+    return blocks
+
+
 def verify_history(graph, base: str, head: str, branch: str, policy: dict) -> list[str]:
     """Check even reverted paths. The only side parents admitted are clean main imports."""
     graph.verify_identities(base, head)
@@ -206,6 +247,12 @@ def verify_history(graph, base: str, head: str, branch: str, policy: dict) -> li
                               parent, commit, "--", branch + "/", raw=True)
             if BOUNDARY_FIELD.search(patch):
                 raise Refusal("Source, rights or provenance declaration needs owner review")
+            old_ids = [old for _, _, old, _, change in delta.values() if change == "M"]
+            previous = read_blob_objects(graph.directory, old_ids, cache=getattr(graph, "blob_cache", None))
+            for path, (_, _, old, _, change) in delta.items():
+                before = previous[old] if change == "M" else b""
+                if boundary_blocks(before) != boundary_blocks(checked.entries[path].data):
+                    raise Refusal(f"Source, rights or provenance block needs owner review in {path}")
             if descriptor(branch) in delta:
                 prior = snapshot(graph, parent, paths=ROUTING_OUTPUTS)
                 checked_descriptor(checked.entries, branch, routing_row(prior.entries, branch))
