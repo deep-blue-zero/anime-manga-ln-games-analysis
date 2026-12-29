@@ -68,7 +68,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 8 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
-| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 41 |
+| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 49 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
 | [`tomozaki`](characters/index/tomozaki.md) | 18 |
 | [`uma-musume`](characters/index/uma-musume.md) | 4 |
@@ -208,6 +208,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Boren](characters/index/konosuba.md#boren) | Authored TRPG component, unplayed source-specific scope | `konosuba:boren@trpg-advanced-supplied-scenario` | ボーレン |
 | [Boris Konev](characters/index/legend-of-the-galactic-heroes.md#boris-konev) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:boris-konev@original-novels` | — |
 | [Boss](characters/index/to-be-hero-x.md#boss) | To Be Hero X animated series | `to-be-hero-x:boss@animated-series` | 社长; 老板 |
+| [Bowa](characters/index/to-be-hero-x.md#bowa) | To Be Hero X animated series | `to-be-hero-x:bowa@animated-series` | ボワール; 波娃; Bōwá |
 | [Brad](characters/index/konosuba.md#brad) | Original light-novel continuity, bounded expanded cohort | `konosuba:brad@original-light-novel` | ブラッド |
 | [Brain Unglaus](characters/index/overlord.md#brain-unglaus) | Japanese light novels | `overlord:brain-unglaus@japanese-light-novels` | ブレイン・アングラウス |
 | [Brant](characters/index/wuthering-waves.md#brant) | Wuthering Waves game | `wuthering-waves:brant@game` | — |
@@ -679,7 +680,9 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Lucky Cyan](characters/index/to-be-hero-x.md#lucky-cyan) | To Be Hero X animated series | `to-be-hero-x:lucky-cyan@animated-series` | — |
 | [Lucy](characters/index/konosuba.md#lucy) | Original light-novel continuity, bounded expanded cohort | `konosuba:lucy@original-light-novel` | ルーシー |
 | [Luna](characters/index/konosuba.md#luna) | Original light-novel continuity, bounded character study | `konosuba:luna@original-light-novel` | ルナ |
+| [Luo](characters/index/to-be-hero-x.md#luo) | To Be Hero X animated series | `to-be-hero-x:luo@animated-series` | ルオ; 洛; Luò |
 | [Luo Li](characters/index/to-be-hero-x.md#luo-li) | To Be Hero X animated series | `to-be-hero-x:luo-li@animated-series` | — |
+| [Luo Tong](characters/index/to-be-hero-x.md#luo-tong) | To Be Hero X animated series | `to-be-hero-x:luo-tong@animated-series` | ルォ・トン; 罗同; Luó Tóng |
 | [Luomen](characters/index/the-apothecary-diaries.md#luomen) | Japanese light novels | `the-apothecary-diaries:luomen@japanese-light-novels` | Luomen; 羅門; ルォメン |
 | [Lutz](characters/index/ascendance-of-a-bookworm.md#lutz) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:lutz@light-novel` | — |
 | [Luuk Herssen](characters/index/wuthering-waves.md#luuk-herssen) | Wuthering Waves game | `wuthering-waves:luuk-herssen@game` | — |
@@ -874,6 +877,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Plana](characters/index/blue-archive.md#plana) | Blue Archive game | `blue-archive:plana@game` | — |
 | [Platypus tissue cover](characters/index/shuukura.md#platypus-tissue-cover) | Original Japanese light-novel continuity and author supplements | `shuukura:platypus-tissue-cover@original-light-novel` | — |
 | [Pochita](characters/index/chainsaw-man.md#pochita) | Japanese main manga | `chainsaw-man:pochita@japanese-manga` | チェンソーマン; ポチタ |
+| [Pomelo](characters/index/to-be-hero-x.md#pomelo) | To Be Hero X animated series | `to-be-hero-x:pomelo@animated-series` | ユズ; 小柚子; Yòuzi; Xiǎo Yòuzi |
 | [Power](characters/index/chainsaw-man.md#power) | Japanese main manga | `chainsaw-man:power@japanese-manga` | パワー |
 | [Prenapates](characters/index/blue-archive.md#prenapates) | Blue Archive game | `blue-archive:prenapates@game` | — |
 | [Priscilla Barielle](characters/index/re-zero.md#priscilla-barielle) | Re:Zero main light novel | `re-zero:priscilla-barielle@light-novel` | プリシラ・バーリエル |
@@ -981,6 +985,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Serizawa Momoka](characters/index/tokyo-7th-sisters.md#serizawa-momoka) | Tokyo 7th Sisters game | `tokyo-7th-sisters:serizawa-momoka@game` | — |
 | [Setsuna](characters/index/shiboyugi.md#setsuna) | Japanese light-novel continuity | `shiboyugi:setsuna@light-novel` | 雪乃七見; 雪名; Yukino Nanami |
 | [Shalltear Bloodfallen](characters/index/overlord.md#shalltear-bloodfallen) | Japanese light novels | `overlord:shalltear-bloodfallen@japanese-light-novels` | Shalltear; シャルティア・ブラッドフォールン |
+| [Shang Chao](characters/index/to-be-hero-x.md#shang-chao) | To Be Hero X animated series | `to-be-hero-x:shang-chao@animated-series` | シャン・チャオ; 尚超; Shàng Chāo |
 | [Shang De](characters/index/to-be-hero-x.md#shang-de) | To Be Hero X animated series | `to-be-hero-x:shang-de@animated-series` | Shand; 尚德 |
 | [Shaula](characters/index/re-zero.md#shaula) | Re:Zero main light novel | `re-zero:shaula@light-novel` | シャウラ |
 | [Shiba Seki master](characters/index/blue-archive.md#shiba-seki-master) | Blue Archive game | `blue-archive:shiba-seki-master@game` | — |
@@ -1118,6 +1123,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Utomiya Riku](characters/index/classroom-of-the-elite.md#utomiya-riku) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:utomiya-riku@original-light-novels-through-year-3` | 宇都宮陸; Utomiya Riku |
 | [Vanir](characters/index/konosuba.md#vanir) | Original light-novel continuity, scoped current monograph | `konosuba:vanir@original-light-novel` | バニル |
 | [Vashilov](characters/index/harmony.md#vashilov) | Original Japanese novel continuity | `harmony:vashilov@original-novel` | — |
+| [Veteran E-Soul](characters/index/to-be-hero-x.md#veteran-e-soul) | To Be Hero X animated series | `to-be-hero-x:veteran-e-soul@animated-series` | E-Soul; 老魂电; 魂电; Húndiàn |
 | [Vice](characters/index/konosuba.md#vice) | Original light-novel continuity, scoped cohort monograph | `konosuba:vice@original-light-novel` | バイス |
 | [Video searcher and choreographer (A Certain Dark Side ITEM)](characters/index/a-certain.md#item-video-searcher-choreographer) | A Certain Dark Side ITEM Japanese light novels | `a-certain:item-video-searcher-choreographer@item-japanese-light-novels` | 動画捜索屋; 振りつけ師 |
 | [Viktor Idinarohk](characters/index/86-eighty-six.md#viktor-idinarohk) | 86 - Eighty-Six original light novels | `86-eighty-six:viktor-idinarohk@original-light-novels` | Vika; ヴィークトル・イディナローク |
@@ -1147,6 +1153,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Woo Jinchul](characters/index/solo-leveling.md#woo-jinchul) | Solo Leveling original Korean novel | `solo-leveling:woo-jinchul@original-korean-novel` | — |
 | [Wreck](characters/index/to-be-hero-x.md#wreck) | To Be Hero X animated series | `to-be-hero-x:wreck@animated-series` | King Destruction; 破坏王 |
 | [X](characters/index/to-be-hero-x.md#x) | To Be Hero X first season | `to-be-hero-x:x@animated-series` | — |
+| [Xia Qing](characters/index/to-be-hero-x.md#xia-qing) | To Be Hero X animated series | `to-be-hero-x:xia-qing@animated-series` | シア・チン; 夏晴; Xià Qíng |
 | [Xiao Qiang's mother](characters/index/to-be-hero-x.md#xiao-qiang-mother) | To Be Hero X animated series | `to-be-hero-x:xiao-qiang-mother@animated-series` | 小强母亲 |
 | [Xiao Yueqing](characters/index/to-be-hero-x.md#xiao-yueqing-moon) | To Be Hero X animated series | `to-be-hero-x:xiao-yueqing-moon@animated-series` | Moon |
 | [Xinya](characters/index/to-be-hero-x.md#xinya) | To Be Hero X animated series | `to-be-hero-x:xinya@animated-series` | シンヤー; 新芽; Xīnyá |
@@ -1216,6 +1223,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Zereschilt](characters/index/konosuba.md#zereschilt) | Original light-novel continuity, scoped current monograph | `konosuba:zereschilt@original-light-novel` | 残虐公; ゼーレシルト |
 | [Zesshi](characters/index/overlord.md#zesshi) | Japanese light novels | `overlord:zesshi@japanese-light-novels` | Zesshi; Zesshi Zetsumei; 絶死絶命 |
 | [Zesta](characters/index/konosuba.md#zesta) | Original light-novel continuity, bounded character study | `konosuba:zesta@original-light-novel` | ゼスタ |
+| [Zhang Lan](characters/index/to-be-hero-x.md#zhang-lan) | To Be Hero X animated series | `to-be-hero-x:zhang-lan@animated-series` | ジャン・ラン; 张兰; Zhāng Lán |
 | [Ōgaki Chiaki](characters/index/yuru-camp.md#ogaki-chiaki) | Japanese manga | `yuru-camp:ogaki-chiaki@manga` | 大垣千明 |
 | [Ōgigumo](characters/index/a-certain.md#ogigumo) | A Certain Dark Side ITEM Japanese light novels | `a-certain:ogigumo@item-japanese-light-novels` | おうぎぐも; 扇蜘蛛; Ōgigumo |
 | [シャオ・ヘイフォン](characters/index/tokyo-7th-sisters.md#xiao-heifeng) | Tokyo 7th Sisters game | `tokyo-7th-sisters:xiao-heifeng@game` | — |
