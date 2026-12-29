@@ -132,7 +132,7 @@ All `71` freezes and `CM-FC-0001`–`0092` remain strictly **`CONTAMINATED_PROSP
 ## 7. Deterministic Continuation Counters for Final Volume `V24` (`CM-TX-0024`)
 
 `CM-JP-V24` (`CM-WV-0024`, `95,412,097` B, `181` spine leaves, native `1304x2048`) resumes cleanly atop `CM_CP16` with exact starting IDs:
-- Source / Witness / Transaction: **`CM-WV-0024`**, **`CM-TX-0024`**, **`CM-SD-0131+`**, **`CM-COMP-0159+`**, **`CM-PG-0461+`** (strictly applying Steward `930940904` Rule A Turn 4 post-freeze dating for non-bonus back matter whenever Principal Reader reads it post-freeze)
+- Source / Witness / Transaction: **`CM-WV-0024`**, **`CM-TX-0024`**, **`CM-SD-0131+`**, **`CM-COMP-0161+`**, **`CM-PG-0456+`** (strictly applying Steward `930940904` Rule A Turn 4 post-freeze dating for non-bonus back matter whenever Principal Reader reads it post-freeze)
 - Subjects / Knowledge / Actions / Ties / Ordinary / Institutional: **`CM-S-0258+`** (`0` new `CM-S` consumed by `CM_CP16`), **`CM-K-0337+`**, **`CM-A-0298+`** (`296` active), **`CM-REL-0893+`** (`890` active rows in `445` reciprocal row pairs; `0` backfills needed at `CM_CP16`), **`CM-O-0224+`**, **`CM-I-0227+`**
 - Evidence / Claims / Revisions / Disputes / Forecasts / Visual / Checkpoint: **`CM-E-0373+`**, **`CM-C-0222.v1+`**, **`CM-R-0277+`** (`0` `CM-R` consumed by `CM_CP16`; **`CM-C-0044.v1` preserved sole current**), **`CM-D-0104+`**, **`CM-FC-0093+`**, **`CM-V-0192+`**, **`CM-L-0249+`**, **`CM-F-0141+`**, **`CM-X-0155+`**, **`CM-VD-0182+`**, **`CM-CP-17`**, **`CM-DEP-0108+`**, **`CM-RG-0060+`**, **`CM-MC-0028+`**
 
