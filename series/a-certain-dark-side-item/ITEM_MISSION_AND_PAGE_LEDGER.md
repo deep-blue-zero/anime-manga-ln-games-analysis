@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.31"
+version: "2.32"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "df0475ba364eb3feae99e3b3e78569eaf8170cd2"
+basis_commit: "933bda172a9744cf23c303d72f9700f8718dcba0"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -1346,3 +1346,56 @@ The first integrated reading named Azumi as the child who might seek revenge. Th
 The principal had the earlier studies, the literary integration and the short accounts in view. Selections for these documents are retrospective. Codex contexts with a GPT-6 basis, without independent access to serving build or effort setting, worked under DEEP_SYNTHESIS for construction and PREMIUM_QUALITY_FIRST for the principal's decisions on contested premises. PowerShell 7.7 and Python 3.12.4 for retrieval and checks. Keep [the editorial limits](models/ITEM_V07_MODELS.md#editorial-checks), including the distinction between knowing a voice and knowing its holder. Reopen the relevant grounds on a corrected witness or attribution, changed evidence of access, a difficulty exposed in testing or a separately authorized new state. If a cited text changes, recheck the affected decision at the new basis. Keep the previous version and assessment retrievable.
 
 Independent questions are still sealed from the principal and separate from model writing and review. The 41 other proposed attempts require their own decisions, followed by a fixed basis for the comparison, question review, separate responses and independent judgments. No prospective evidence beyond the V07 boundary is available. No claim of evaluation readiness, permission for operational use or grade follows.
+
+## Rivals and the house
+
+[Who has to ask?](models/ITEM_V07_MODELS_HOUSE.md#who-has-to-ask) starts with a chorus of four that has a detectable delay. The four girls make very different uses of a reply. At the close of [the ten readings](models/ITEM_V07_MODELS_HOUSE.md#what-can-a-silence-tell-you), the head of the Mugino house has a name he can still put to his opponent. Follow the pause after he mentions Shizuri. Hanano is pleased at the prospect he raises. The effect he intended this warning to have and what he expects now are separate questions (V01/07.590–597, V07/14.27–41).
+
+### Two corrections to the comparison
+
+The first account of Inoue let one blow develop into a beating. The mistake matters. When Waniguchi punches Hanano, Inoue has no time to stop her. Afterward she can complain about the cleaning. Waniguchi leaves the room. There will be time on the later visit to advise consulting Kaede and to refuse to fetch her. Inoue's intervention comes in response to something else again. Why is Hanano making no effort to get away? This change concerns both the [grounds for selecting the subject](models/ITEM_V07_ELIGIBILITY.md) and the [ordinary account](models/ITEM_V07_SKETCHES.md#rasupetsia). The evidence writer and independent examiner each challenged the account of the guards. The earlier [portrait](characters/ITEM_RASUPETSIA_MONOGRAPH.md) distinguishes the two visits (V01/08.625–640, V01/08.738–748, V01/08.759–788).
+
+A separate reader checked both [short accounts](models/ITEM_V07_SKETCHES.md#waniguchi) without access to the long accounts and returned to the revised paragraphs. The explanation Waniguchi offers for the punch comes after Inoue has objected. The account now gives the smile, the blow and the explanation in order. The thought available just before the smile concerns the problem of forcing good work from an artist. Nothing resolves how much the smile itself owed to an act. The examination of the longer treatment led to the same restriction. The shorter Inoue account now uses her own enthusiastic claim about the traps in preference to an inference from the reply about the switch. Keep the qualification on that reply (V01/08.625–640, V01/08.644–646, V01/08.738–746, V01/14.55–62).
+
+Both common documents advance to version 1.1. Compare the originals at `2a54c4b8fd181a54783d62f006b94b5fac445bc2`. The changes precede access to the new questions. The subjects and the proposed limits of use remain the same. Only the words before the bold source marker enter the short account comparison.
+
+### Individual decisions
+
+The [directory](models/ITEM_V07_MODELS_HOUSE.md#kaede-and-her-colleagues) gives individual limits and links to both documents per subject. The links here go directly to the reviews. Count numbered proposals within the state. A later assessment of the same moment confers no new opportunity to demonstrate a preference.
+
+| Person | Candidates | Observations only | Most useful limit |
+| --- | ---: | ---: | --- |
+| [Kaede](models/ITEM_KAEDE_V07_MODEL.md#review-of-the-rules) | 4 | 2 | The decision to go home early precedes Inoue's profession of loneliness. A promise to hurry home can answer it without settling the prisoner's fate. |
+| [Hanayama](models/ITEM_HANAYAMA_V07_MODEL.md#review-of-the-rules) | 1 | 3 | The interception costs Mugino a shot before Hanayama has had to guess why her introduction brings no answer. |
+| [Inoue](models/ITEM_RASUPETSIA_V07_MODEL.md#review-of-the-rules) | 2 | 3 | Permission for her own assistance, advice to a colleague and the power to enforce that advice must be separated. |
+| [Waniguchi](models/ITEM_WANIGUCHI_V07_MODEL.md#review-of-the-rules) | 3 | 3 | The sudden punch requires no new audience. The appeal for one comes after the claim of virtue and the lesson to Hanano. |
+| [Hanano](models/ITEM_OPERATOR_V07_MODEL.md#review-of-the-rules) | 7 | 1 | She forgoes a cigarette when it could give her away and takes extraordinary trouble to imitate the smell of sweat. Both decisions concern a particular inspection risk. |
+| [The head](models/ITEM_HEAD_V07_MODEL.md#review-of-the-rules) | 7 | 2 | In one ordeal he twice asks what happened to his butler. Authority over his house after Hanano's reply remains open. |
+| [Mujinayama](models/ITEM_MUJINAYAMA_V07_MODEL.md#review-of-the-rules) | 4 | 3 | He still teaches his adversary. What she learns does not protect her from him. |
+| [Sakuya](models/ITEM_SAKUYA_V07_MODEL.md#review-of-the-rules) | 2 | 3 | Admitting she was late and vowing to find a way quickly belong to one conversation. Keep R2 at observation even with the weaker comparison available. |
+| [Hanagai](models/ITEM_HANAGAI_V07_MODEL.md#review-of-the-rules) | 2 | 3 | The maid gives the head an answer about killing the driver. Her part in recruiting him is a different question. |
+| [Kagyū](models/ITEM_KAGYU_V07_MODEL.md#review-of-the-rules) | 3 | 2 | She can qualify an estimate even where her employer might like certainty. The story about her response to railway talk comes from him. |
+
+Retain the ten for comparison, **PASS_WITH_BOUND** in each case. Of the 60 rules, 35 make conditional proposals and 25 stay with the attested occasion. The latter are valuable precisely where they stop a plausible extension of the former. Sakuya can put a particular duty to work more than once. Her statement that she was late and her decision to hurry come from a single planning occasion. The writer and the independent examiner allowed a narrow candidate for persistence. The editor retained a weak possibility beyond the observed decision. The missing evidence is another occasion to pursue the larger goal after an apparent success (V04/06.223–236).
+
+### Reading across the accounts
+
+Two more readers divided these ten after the individual examinations. Both went to the Japanese, including the placed illustrations. Both checked the opening and closing arguments and read the five assigned accounts, their evidence, the decisions in the guide and the corresponding eligibility rows. The reader of the four rivals and Hanano selected Japanese before consulting those parts of the guide. The household reader saw the framing first and also encountered Hanano's eligibility row after checking the household. These are retrospective source checks, with the earlier decisions visible. The readers had no new tests.
+
+**Who can ask?** At the vote Waniguchi nuzzles Kaede from one side. Exactly where she touches her is unspecified. The insurance reply is very likely Kaede's. Only the acknowledgment has a direct tag. In the later telephone exchange Inoue can ask Kaede directly. Nothing obliges Kaede to give a ruling. The reply to her suggestion that failure means killing Hanano is a question. Kaede's own proposal involves acting together after normal arrangements resume. The reader of the rivals pressed all three points. The two reviews distinguished the refusals. Waniguchi refuses consultation. Inoue refuses to fetch a spectator. Neither is Kaede refusing permission after news of a return. The search as Inoue describes it must also be distinguished from its actual result (V01/07.566–570, V01/07.590–597, V01/08.304–312, V01/08.330–335, V01/08.545–549, V01/08.753–788).
+
+**How far can a title travel?** In the library the narration itself calls Kaede the Sixth. Treat it as a serious identification there and carry the question into the school exchange and the doubts in the aftermath (K05, V01/07.891–897, V01/08.254–256, V01/11.57–69). No evidence of a loan to her follows from the later appearance of Aihana (V07/10.28–47). One of the unnamed descriptions in the author's afterword fits Hanayama's interest in watching clients come to ruin. That fit is worth recording outside the model. It supplies no occasion in the fiction on which she chooses to stay and watch. The account of the practice there belongs to Mugino (H09, V01/08.414–417, V01/13.13–17). In the restaurant the reply about ventilation is very likely Hanano's. The reader asked for it alongside the attested private choice to forgo a cigarette. It identifies no flavor (OP05, OP17, V01/07.126–130, V02/04.451–455).
+
+**Who still serves?** The reader of the household caught an unsupported extension of Mujinayama's rank. He led the executives. After their realignment his presence on duty establishes his return to service. His rank remains open. On the telephone it is the girls who first bring up pressure on bank accounts. The head sees the international connection. Hanagai reads the absence of a signature as a failure of interest in leaving one. Its practical value to the maker is explained in narration. The pride Shizuri thinks of belongs to Frenda (V04/06.461, V04/08.850–852, V05/04.154–160, V05/04.367–375, V06/05.8–17, V07/06.710–724).
+
+**What reaches the listener?** The child's insistence that nobody can beat Mujinayama gives the adult Sakuya one more reason to be shaken. The wording of her question after the shot still singles out allegiance. For Shizuri the debt is a possibility and the duty to protect a certainty. His hand reaches her first. His words and the simple fact that he is still alive coincide at the turn. By the time of his plea Sakuya is unconscious. Nothing gives the words to Shizuri either. The head, shot in turn, initially names the trusted man. His attacker corrects him. His later warning depends on the house continuing to think him dead. Hanano answers about the likelihood of being killed, which leaves the likelihood of a hunt open (V04/06.1076–1119, V04/07.31–43, V04/08.774–798, V04/08.931–940, V07/10.119–150, V07/14.27–41).
+
+Both readers returned to the changed prose, the eligibility rows, the two comparisons and the Japanese. Both accepted all five assigned accounts on that check. The household reader passed the framing. The other retained a bound on it. The editor adopted the readers' timing clarification, named both claims to ITEM and checked and corrected the references to the settlement and to the two separate passages about the head and Hanano (M09, H17a and H17c, OP35a and OP37). For §15.6 the historical office, the substituted face and the servant asked about in his absence require different names or restrictions. These editorial decisions leave the rule limits above in force.
+
+### Record of the decision
+
+The common basis, codes, tools and working conditions are those of the [first four](#scope-of-the-new-work). The ten are at model version 1.0 within this V07 set, built from the reading and portrait basis `953248b16177824f14783eba00a615948aaddcb3`. They span different usable intervals. The [guide](models/ITEM_V07_MODELS_HOUSE.md#what-the-dates-permit) gives exposure and restrictions. Use the evidence dates when transferring a rule. Keep the earlier decision in view if a witness, speaker, time of access or working opportunity changes.
+
+The separate editorial corrections at `933bda172a9744cf23c303d72f9700f8718dcba0` stand. The objection to mayonnaise is very likely Mugino's. The organizer's gender is left open in both the Mugino evidence and the eligibility decision. The account of Yamagami retains the means and purpose of the blow. The gas cylinder is a possible target when B turns the laser aside. The editor checked the five changes against V05/05.261–277, V06/04.194–204, V06/08.90–93, V02/06.594–614, V03/04.211–214 and V05/07.417–434 before applying the changes to the accounts of the guards.
+
+Thirty-one further proposed models await decisions. The independent questions remain separate and unopened by the editor. The new proposals have no predictive result.

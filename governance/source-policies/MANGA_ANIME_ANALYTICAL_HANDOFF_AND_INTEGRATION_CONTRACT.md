@@ -2,11 +2,11 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.6"
+version: "1.7"
 status: canonical
 scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -201,7 +201,7 @@ Repair the missing component or deliver truthfully bounded work. Do not solve a 
 
 > **Analyze characters as identifiable individuals, not interchangeable narrative functions. Keep a role when it explains the story; keep anonymity when the source requires it.**
 
-This section applies to all substantial analytical prose in the corpus, whether or not the work crosses sessions: sequential readings and synopses, character monographs, relationship studies, specialist and integrated syntheses, causal analyses and event reconstructions, and longitudinal or retrospective commentary, for manga, anime, light novels, visual novels, game scripts and comparable sources. It is a writing and acceptance standard. It does not prescribe document structure, and project methods apply it through their existing authority without restructuring.
+This section applies to all substantial analytical prose in the corpus, whether or not the work crosses sessions: sequential readings and synopses, character monographs, operational reconstruction models, relationship and comparative studies, specialist and integrated syntheses, causal analyses and event reconstructions, and longitudinal or retrospective commentary, for manga, anime, light novels, visual novels, game scripts and comparable sources. It is a writing and acceptance standard. Project methods retain their document structures except for the presentation of standalone operational character models specified in section 15.9.
 
 ### 15.1 Named-subject default
 
@@ -251,7 +251,8 @@ Before semantic acceptance, authority promotion, or integration of substantial a
 2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary? For newly introduced or substantively revised Japanese names, check the recorded original form, reading, official spelling or labeled transliteration, source locator, and unresolved status against section 15.2; a name is not verified merely by repeated use.
 3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
 4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
-5. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
+5. For sustained argument, trace a central judgment through a concrete detail to its implications and strongest material qualification. For shorter records, check that the wording preserves attribution, uncertainty and limits. For standalone operational character models, include the [model review](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md#editorial-review) in this same sample, within the scope of the work.
+6. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
 
 A mechanical scanner may list candidate labels for review. It must not certify correctness by frequency counts, and it must not perform automatic substitution. The check requires human-readable semantic judgment.
 
@@ -279,7 +280,39 @@ This prohibition does not apply to attributed source quotations, character dialo
 
 For example, replace "I interpret the pause as reluctance" with "The pause supports an inference of reluctance," retaining the evidence and any alternative explanations. Replace "I did not find an earlier occurrence" with "A search of the admitted earlier material did not identify an occurrence," retaining the actual search scope and limitations. Do not convert a bounded negative finding into proof of absence. Editorial conversion must preserve the claim, evidentiary basis, locators, knowledge boundary, uncertainty, counterarguments and substantive reasoning. Apply section 15.10; no retrospective rewrite or new edit authority is implied.
 
-Monographs and syntheses may develop a more expansive critical voice. Keep audiovisual observations precise, ledger entries concise and operational models explicit about behavior and conditions. Figurative language may clarify an argument but cannot supply missing evidence. No uniform outline, jargon, sentence pattern or per-claim label is required.
+#### Analytical Monograph Register
+
+Write substantial analysis across the corpus in an impersonal, thesis-driven scholarly voice. Give the reader an interpretation worth testing and the means to judge it. A synthesis should state its governing thesis early, identify the question it answers and let the evidence determine how far the answer holds. If the evidence leaves the central question open, explain what can still be established and where the alternatives diverge.
+
+**Develop the argument.** Start from something specific that a person says, does, perceives or fails to notice, or from a choice of language, framing, sequence or form. Explain why that detail bears on the claim. A description such as *self-sacrificing* leaves several questions open. Who chose the cost? Who else incurred it? What happened when the same choice was available at someone else's expense? Pursue the distinctions that change the reading. Use an abstract term only when its meaning is clear in the conduct or form it explains.
+
+**Test the explanation.** Give a credible competing reading its strongest evidence. Identify what it explains well, where it fails and what would distinguish the accounts if the evidence cannot. Follow changes across occasions when the scope permits. A character may recognize a mistake long before gaining the capacity to act differently. Preserve such uneven development, genuine contradictions and disagreement between observers. Avoid inventing a motive, a rival or a developmental arc to complete an argument.
+
+**Write with a discernible judgment.** Name the actor and use direct verbs. State supported conclusions plainly and place uncertainty beside the proposition it qualifies. Give headings enough substance to orient the reader. A precise contrast, a change of pace or a brief concluding sentence can make a difficult inference memorable. The preceding analysis must earn that emphasis. Avoid conversational asides, repeated declarations of importance, stock reversals and strings of abstract labels. A strong conclusion tells the reader what the evidence changes about the opening claim.
+
+#### Stylistic exemplar
+
+The reference is [*Hikigaya Hachiman — Narration, Self-Deception, and Growth*, V2](../../series/oregairu/V2%20Analysis/05%20Specialist%20Synthesis/02_HIKIGAYA_HACHIMAN_NARRATION_SELF_DECEPTION_AND_GROWTH.md) (full-series spoilers). Section 2 distinguishes detecting possible interest, judging how likely it is and allowing it to guide action. Section 7 shows how a familiar explanation can retain its force within a narrower range. Section 12 tracks two related capacities developing at different rates. Section 23 turns the argument's own assumptions into questions that could weaken it. Section 25 returns to the opening problem with a more precise answer.
+
+These passages illustrate how to reason in prose. Follow this contract for names, translations, attribution and evidence. The exemplar supplies no findings for another work and prescribes no jargon, cadence, paragraph length or quota of rhetorical contrasts. Consulting it is optional. Keep it outside blind and restricted reading assignments unless expressly within scope.
+
+#### Application by artifact
+
+| Artifact | What the register requires |
+|---|---|
+| Sequential reading or synopsis | Preserve the events, viewpoint and knowledge available at the unit. Keep the synopsis intelligible as a sequence of events. Develop local interpretations in the analysis and leave later outcomes open. |
+| Monograph, relationship study, specialist or integrated synthesis | Sustain a thesis across the most informative cases. Explain ordinary conduct as well as exceptional decisions. Account for changes of perspective, form and relationship where they affect the argument. |
+| Comparative study | Establish the basis for comparison. Explain which differences in context, medium or evidence could account for the apparent contrast and qualify the conclusion accordingly. |
+| Ledger, table or audiovisual observation | Keep the entry concise and attributable. Preserve locators, the channel inspected and the distinction between observation and inference. A short record need not contain an essay. |
+| Operational reconstruction model | State the conditions, expected conduct and limits in concise prose. Use the [character reconstruction editorial standard and model template](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md) for standalone models, including those built under project-specific methods. |
+
+**Illustration with invented evidence.** At two rehearsals, Nell volunteered to play first. At the public recital she asked to go second. A ledger can stop with those observations and their locators. A synthesis might continue as follows.
+
+> At rehearsal, the other players had been waiting for someone to begin. Nell broke the silence both times. At the recital the order was already settled when she asked to exchange places. The contrast suggests that Nell is willing to end a delay even if she has little preference for the opening spot. Yet she may simply enjoy playing first in private. What would she do at a rehearsal where another player was already scheduled to open?
+
+The same distinction matters in a model. A stalled rehearsal supports a conditional expectation that Nell might volunteer again. Whether she would volunteer to open a public performance remains uncertain. The [model template](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md#worked-rule) shows how to preserve that limit.
+
+Other artifacts retain the outline, evidence labels, coverage and review standards their methods require.
 
 ### 15.10 Applicability and preservation
 
@@ -290,6 +323,10 @@ Source transcripts, raw evidence fields, machine syntax and creative passages re
 This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
 
 ## Changelog
+
+### v1.7 - 2026-12-28 - Analytical Monograph Register
+
+Sections 15.6 and 15.9 apply the register by analytical purpose, identify the Hachiman synthesis as a stylistic exemplar and include standalone model presentation in the existing editorial review. Section 15.10 continues to govern revisions and exceptions.
 
 ### v1.6 - 2026-12-24 - Japanese name evidence
 
