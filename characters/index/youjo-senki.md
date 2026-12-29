@@ -181,6 +181,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V01, V06, V07, V10, V11, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Lergen's duty, alarm, staff and diplomatic conduct, civilian and specialist relations, Japanese speech and memoir voice.](../../series/youjo-senki/CMR/Models/ERICH_VON_LERGEN_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="grantz"></a>
 
@@ -203,6 +204,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V02, V03, V04, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Grantz from new officer to courier: Arene protest, quiet watch, desert safety, rescue warning and fear before Zettour.](../../series/youjo-senki/CMR/Models/GRANTZ_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="hans-von-zettour"></a>
 
@@ -225,6 +227,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V01, V08, V11, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Zettour reconstruction: strategic and institutional judgment, moral recoil, risk and command conduct, professional speech, and ties to Rudersdorf, Tanya, Uger and Grantz.](../../series/youjo-senki/CMR/Models/HANS_VON_ZETTOUR_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="igor-gassman"></a>
 
@@ -313,6 +316,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V01, V02, V09, V10, V11; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Bounded model of Rudersdorf’s operational judgment, duty to prior sacrifice, directed staff relationships and written speech.](../../series/youjo-senki/CMR/Models/KURT_VON_RUDERSDORF_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="liliya-ivanova-tanechka"></a>
 
@@ -379,6 +383,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V02, V03, V04, V06, V12; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Mary Sue reconstruction: developmental states from farewell and enlistment through training, prisoner dispute and late justice-driven protest, with written voice.](../../series/youjo-senki/CMR/Models/MARY_SUE_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="matheus-johann-weiss"></a>
 
@@ -401,6 +406,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V02, V03, V04, V06, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Weiss as deputy: practical care, rescue feasibility, legal reservation, peace opinion, holiday and late-duty speech.](../../series/youjo-senki/CMR/Models/MATHEUS_JOHANN_WEISS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="meybert"></a>
 
@@ -423,6 +429,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V05, V09, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Narrow model of Meybert’s artillery judgment, rule conflict, responsibility under impossible orders and crisis speech.](../../series/youjo-senki/CMR/Models/MEYBERT_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="mikel"></a>
 
@@ -489,6 +496,8 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V01, V02, V03, V04, V05, V06, V07, V08, V09, V10, V11, V12, V13, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Conditional model of Tanya’s motives, decisions, ethics, relationships and written Japanese voice across LN V01-V14.](../../series/youjo-senki/CMR/Models/TANYA_DEGURECHAFF_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
+  - [`cmr-rule-register` — Tanya operational rule register: conditional decision and voice rules behind the model](../../series/youjo-senki/CMR/Diagnostics/TANYA_OPERATIONAL_RULE_REGISTER.md) — **active provisional authority**
 
 <a id="uger"></a>
 
@@ -511,6 +520,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V01, V06, V09, V10, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Uger's fatherhood, peace objection, critique of Tanya, rail burden for Lergen and constrained transmission for Zettour.](../../series/youjo-senki/CMR/Models/UGER_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="viktoriya-ivanovna-serebryakov"></a>
 
@@ -535,6 +545,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
   - `model-volumes`: LIGHT_NOVEL VOLUME V01, V03, V04, V05, V06, V10, V12, V13, V14; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`cmr-model` — Visha reconstruction: early friendship, adjutant work, correction and dissent, late commitment, ties to Tanya, Erya and Weiss, and written voice.](../../series/youjo-senki/CMR/Models/VISHA_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`cmr-relationship-register` — Directed relationship register: this subject's directed episodes, with actor access, speech and inference limits](../../series/youjo-senki/CMR/Relations/YOUJO_SENKI_DIRECTED_RELATIONSHIP_REGISTER.md) — **active provisional authority**
 
 <a id="wustemann"></a>
 
