@@ -23,6 +23,8 @@ The [release and edition register](../../Extension%202026/Admission.md) records 
 
 **OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. The [main audit](../../Extension%202026/Audit.md) and [targeted decisions](../../Extension%202026/Hearing.md) are available for review. Next reconcile expansion evidence and prepare bounded analytical successors. The run record distinguishes the earlier publication hold from the ordinary admission route following PR #1114. No successor is current.
 
+Read [the T24 corrections](../../Extension%202026/Corrections24.md) with the main audit and Toki comparisons. The proposal gives no reading for 大町小町. D13 includes V13 S26 P517–518. At V13 S34 P266–270 distinguish the instruction, single spoken confirmation and nod.
+
 ```yaml
 macrp_run:
   run_id: OR26
