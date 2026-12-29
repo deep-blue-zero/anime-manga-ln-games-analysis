@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SECOND_CREW_HANDOFF
 artifact_type: handoff
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "For the owner, and for the second crew after its blind freeze: order of reading, freeze and comparison, what may be opened when, what is in dispute, and what the first crew owes; no new finding"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -32,7 +32,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Entrypoint.** [Current state and corpus map](../CURRENT_STATE_AND_CORPUS_MAP.md), after the freeze.
 
-**Next authorized action.** None follows from this page. The owner appoints the crew, answers the question in [§8](#s8) and hands over the neutral material.
+**Next authorized action.** None follows from this page. The owner appoints the crew and hands over the neutral material. The question of the order of opening is answered ([§8](#s8)).
 
 ```yaml
 handoff_id: IXIS-HANDOFF-20261229-FIRST-PASS
@@ -82,7 +82,7 @@ receiver:
 | Stage | The crew has | It does not have |
 | --- | --- | --- |
 | 1. Preparation | The text of the neutral baseline, the unpacked neutral commit, the packages and their digests, the assignment, the general rules of the repository | Everything else of this project |
-| 2. Blind reading | The volumes, in order, and its own records. If it wants to test models of its own, it writes the forecasts at the end of V10 and commits them before it opens V11 | The same |
+| 2. Blind reading | The volumes, in order, the story pages of all twelve before any apparatus, and its own records. If it wants to test models of its own, it writes the forecasts at the end of V10 and commits them before it opens V11 | The same |
 | 3. First freeze | Its readings, its list of qualified persons and its general findings, in one commit whose identifier and date it reports to the owner | The same |
 | 4. Second freeze, if the crew means to write portraits, studies or a synthesis of its own | These products, committed in the same way | The same. This stage may be left out, but once stage 5 has begun it cannot be made up for |
 | 5. Opening | This page, the [closeout](IXIS_FIRST_PASS_CLOSEOUT.md), the [manifest](IXIS_EVIDENCE_MANIFEST.md); then checkpoints, readings and ledgers | The portraits, studies and synthesis, until the readings have been compared |
@@ -196,7 +196,7 @@ No claim is changed by this handoff. The transitions made during the closeout st
 
 ## 8. Obligations and questions
 
-**A question that only the owner can answer, before the handover.** V02 i0192–i0212 follow the last story page: an afterword (i0192–i0195), a page with the logo (i0196) and sixteen character sheets that exist only in the digital edition (i0197–i0212). The sheets name traits of the entrants which later volumes bring out. The first crew opened them after the story of V02 and gave less credit to forecasts that touch them. The [baseline](IXIS_BLIND_CREW_BASELINE.md) says only that a question is held.
+**A question that only the owner could answer. Answered on 2026-12-29: a general order, the story first and the apparatus afterwards.** V02 i0192–i0212 follow the last story page: an afterword (i0192–i0195), a page with the logo (i0196) and sixteen character sheets that exist only in the digital edition (i0197–i0212). The sheets name traits of the entrants which later volumes bring out. The first crew opened them after the story of V02 and gave less credit to forecasts that touch them. These were the choices.
 
 | Choice | For it | Against it |
 | --- | --- | --- |
@@ -204,7 +204,7 @@ No claim is changed by this handoff. The transitions made during the closeout st
 | A general order for all volumes, without numbers: "the story pages first, all apparatus afterwards" | The same protection; the inventory of the neutral commit already asks that profiles and afterwords be kept apart | The crew must recognize the apparatus by itself |
 | No word | No trace of the first crew | The crew meets the sheets unwarned, on the way to V03 |
 
-The first crew would choose the second. The decision belongs to the owner.
+The first crew had recommended the second, and the owner chose it. The [baseline](IXIS_BLIND_CREW_BASELINE.md) carries it from version 1.1 on, for all twelve volumes and without a number: the story pages of every volume come before any apparatus. Whoever hands over the text adds nothing about V02. The baseline, this page, the closeout and the entrypoint were changed for this after the closing commit; the [manifest](IXIS_EVIDENCE_MANIFEST.md) gives their state at that commit.
 
 **What the comparison should answer.**
 

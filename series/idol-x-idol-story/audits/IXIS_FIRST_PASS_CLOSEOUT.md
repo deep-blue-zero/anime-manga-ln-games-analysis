@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_FIRST_PASS_CLOSEOUT
 artifact_type: closeout_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "What the first pass V01 to V12 read, made and accepted, at which commits, with which limits and debts, and how it is frozen; no literary finding of its own, no grade, and no claim that anything has been published"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -248,7 +248,7 @@ The models are descriptions with a test, and no capability has been graded. That
 | --- | --- | --- | --- |
 | F1 | Push of the branch, one pull request, the audit of its exact head | Owner | Next |
 | F2 | A second copy of the private notes, the binding record and the scripts | Owner | Before the machine is restarted or cleaned |
-| F3 | Independent blind reading, comparison, final versions | A second crew of the owner's choice, under the [handoff](IXIS_SECOND_CREW_HANDOFF.md) | After the owner has answered the question of access that stands there |
+| F3 | Independent blind reading, comparison, final versions | A second crew of the owner's choice, under the [handoff](IXIS_SECOND_CREW_HANDOFF.md) | After the owner has appointed the crew; the order of opening was settled on 2026-12-29 ([handoff, §8](IXIS_SECOND_CREW_HANDOFF.md#s8)) |
 | F4 | A check of the Japanese by a person | Owner | Before anything is called final |
 | F5 | Change of the evaluation readiness from PENDING_AUDIT | Author or owner, in the commit that accepts the second crew's audit and its corrections; a green repository audit alone does not suffice | After F3 |
 | F6 | A second reader for the 1,299 pages with one ([annex](#annex)) | Second crew; its own reading of all pages pays this debt | With F3 |

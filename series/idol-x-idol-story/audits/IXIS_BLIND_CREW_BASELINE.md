@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_BLIND_CREW_BASELINE
 artifact_type: handoff
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "The only project material that an independent crew may receive before its own reading is frozen: a neutral commit, the witness list, the locator rule and the list of what stays closed"
 source_boundary: "Japanese collected volumes V01 to V12 (IXIS-JP-V01-W01 to IXIS-JP-V12-W01), the assigned corpus"
@@ -83,9 +83,11 @@ None of this is in Git, and none of it is to be put there.
 
 A crew that has seen any of this says so in its record, names what it saw and when, and lets the owner decide whether it can go on.
 
-## One question that the owner decides
+## The order of opening
 
-One mechanical question of access is held for the owner, who answers it before the handover or leaves it unanswered. If no instruction comes with this page, the crew reads each volume in the order of its images.
+The story pages come first, through all twelve volumes in the order of the table. The apparatus is opened only afterwards: covers, inserts, profiles, afterwords, bonus strips, guest pages, previews and colophons. The rule is general and is the same for every volume.
+
+The crew tells the one from the other by itself. A page that proves to be apparatus is closed at once and noted by its locator, and the reading goes on with the next story page. What the crew later takes from the apparatus is recorded apart from the story.
 
 ## What the crew is asked for
 
