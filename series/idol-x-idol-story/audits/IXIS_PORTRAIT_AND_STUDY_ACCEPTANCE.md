@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE
 artifact_type: portrait_and_study_acceptance
 generation: IXIS-G1
-version: "1.5"
+version: "1.6"
 status: canonical
 authority_scope: "Record of who wrote and who tested each portrait and specialist study and the integrated synthesis, with which pages, with what results, corrections, limits and open points; no literary finding of its own"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -341,4 +341,4 @@ Three validators who had taken no part in the project tested portraits, studies,
 - **Portraits and studies.** None. Seventeen people stay deferred; their next triggers stand in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md).
 - **Character models.** Eighteen of these people have since been given a tested character model ([coverage record](../reconstruction/IXIS_RECONSTRUCTION_COVERAGE.md)). After the tests eleven of the portraits were corrected in content and four in the sentence on their status. An independent reader has compared the changes with the page notes and found no error; the versions in use are therefore later than those accepted here. Whoever uses a model beside a portrait should know three things. Of Urara's R10 the first half passed the audit, and the second has INSUFFICIENT_EVIDENCE for her last state; Karin's R10 is divided too. Urara's R03 and the changed form of Tsumugi's R07 are untested in their present wording. And the authors did not promote rules by one measure, so that the mark says nothing when two models are compared.
 - **Unread by a second reader.** The three things named under the check of the second round's entries in [§4](#s4), and what was changed in answer to the last reading of the entries of the final validation ([record](IXIS_FINAL_VALIDATION.md), §5).
-- **Later gates.** [Convergence](IXIS_CONVERGENCE_RECORD.md) and synthesis are passed, and the [final validation](IXIS_FINAL_VALIDATION.md) with limits; the freeze is open. The capability of reconstruction stays NOT_READY until the closeout gate: nobody has graded the models.
+- **Later gates.** [Convergence](IXIS_CONVERGENCE_RECORD.md) and synthesis are passed, and the [final validation](IXIS_FINAL_VALIDATION.md) with limits; the first pass is frozen ([closeout](IXIS_FIRST_PASS_CLOSEOUT.md)). The capability of reconstruction stays NOT_READY while the evaluation readiness is PENDING_AUDIT: nobody has graded the models.

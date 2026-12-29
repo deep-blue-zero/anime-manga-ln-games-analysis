@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_FINAL_VALIDATION
 artifact_type: final_validation_record
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Who validated the first pass V01 to V12 as a whole, at which state, with which verdicts, limits and pages; what became of the findings; what nobody has read independently; no literary finding of its own and no grade"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -20,7 +20,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # IDOL x IDOL STORY! — Final validation of the first pass
 
-**Result.** The first pass was tested as a whole by three independent validators. All seven verdicts are PASS_WITH_LIMITS. In the sample drawn for fidelity no page contradicted a passage, and no thesis of the synthesis, of a portrait or of a study fell. Five statements or groups of statements of the [synthesis](../studies/IXIS_SERIES_SYNTHESIS.md) had to be repaired, and three steps of its argument are weaker since. The corrections made in answer to the validators were read once more by an independent reader, at commit `e04f4a3db`, and pass with limits. What was changed in answer to that last reading nobody has read independently ([§5](#s5)). The freeze is a later step and is open.
+**Result.** The first pass was tested as a whole by three independent validators. All seven verdicts are PASS_WITH_LIMITS. In the sample drawn for fidelity no page contradicted a passage, and no thesis of the synthesis, of a portrait or of a study fell. Five statements or groups of statements of the [synthesis](../studies/IXIS_SERIES_SYNTHESIS.md) had to be repaired, and three steps of its argument are weaker since. The corrections made in answer to the validators were read once more by an independent reader, at commit `e04f4a3db`, and pass with limits. What was changed in answer to that last reading nobody has read independently ([§5](#s5)). The freeze followed ([closeout](IXIS_FIRST_PASS_CLOSEOUT.md)).
 
 <a id="s1"></a>
 
