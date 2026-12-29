@@ -12,7 +12,8 @@ Reviewed analysis subjects in the `oregairu` namespace of the [Character Analysi
 
 - Entity ID: `oregairu:ebina-hina`
 - Entity aliases:
-  - 海老名姫菜 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V13_DEEP_READING.md, line 69 (reviewed project file). No kana reading verified in a reviewed project record.
+  - 海老名姫菜 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V13_DEEP_READING.md, line 69 (reviewed project file). Kana reading recorded at Extension 2026/K02.md.
+  - えびな ひな (ja, SPELLING) — Kana reading (Extension 2026/K02.md, K02.F3); a reading recorded in the Ketsu-line readings, not a verified official publisher romanization.
 
 #### Subject: Original Japanese light novels, mainline
 
@@ -164,7 +165,8 @@ Reviewed analysis subjects in the `oregairu` namespace of the [Character Analysi
 
 - Entity ID: `oregairu:hiratsuka-shizuka`
 - Entity aliases:
-  - 平塚静 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V14_DEEP_READING.md, line 77 (reviewed project file). No kana reading verified in a reviewed project record.
+  - 平塚静 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V14_DEEP_READING.md, line 77 (reviewed project file). Kana reading recorded at Extension 2026/K02.md.
+  - ひらつか しずか (ja, SPELLING) — Kana reading (Extension 2026/K02.md, name table, K02.F2 to F3); a reading recorded in the Ketsu-line readings, not a verified official publisher romanization.
 
 #### Subject: Original Japanese light novels, mainline
 
@@ -229,7 +231,8 @@ Reviewed analysis subjects in the `oregairu` namespace of the [Character Analysi
 
 - Entity ID: `oregairu:kawasaki-saki`
 - Entity aliases:
-  - 川崎沙希 (ja, ORIGINAL_SCRIPT) — As printed at OREGAIRU_V2_SOURCE_INVENTORY.md, line 174 (reviewed project file). No kana reading verified in a reviewed project record.
+  - 川崎沙希 (ja, ORIGINAL_SCRIPT) — As printed at OREGAIRU_V2_SOURCE_INVENTORY.md, line 174 (reviewed project file). Kana reading recorded at Extension 2026/K01.md.
+  - かわさき さき (ja, SPELLING) — Kana reading (Extension 2026/K01.md, line 34, S8 P1 cast sheet); a reading recorded in the Ketsu-line readings, not a verified official publisher romanization.
 
 #### Subject: Original Japanese light novels, mainline
 
@@ -251,7 +254,8 @@ Reviewed analysis subjects in the `oregairu` namespace of the [Character Analysi
 
 - Entity ID: `oregairu:miura-yumiko`
 - Entity aliases:
-  - 三浦優美子 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V10_DEEP_READING.md, line 81 (reviewed project file). No kana reading verified in a reviewed project record.
+  - 三浦優美子 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V10_DEEP_READING.md, line 81 (reviewed project file). Kana reading recorded at Extension 2026/K02.md.
+  - みうら ゆみこ (ja, SPELLING) — Kana reading (Extension 2026/K02.md, K02.F3); a reading recorded in the Ketsu-line readings, not a verified official publisher romanization.
 
 #### Subject: Original Japanese light novels, mainline
 
@@ -276,7 +280,8 @@ Reviewed analysis subjects in the `oregairu` namespace of the [Character Analysi
 
 - Entity ID: `oregairu:sagami-minami`
 - Entity aliases:
-  - _None._
+  - 相模南 (ja, ORIGINAL_SCRIPT) — As printed in Extension 2026/K02.md, K02.F3 (reviewed project file).
+  - さがみ みなみ (ja, SPELLING) — Kana reading (Extension 2026/K02.md, K02.F3, and K01.md, line 245); a reading recorded in the Ketsu-line readings, not a verified official publisher romanization.
 
 #### Subject: Original Japanese light novels, mainline
 
@@ -298,7 +303,8 @@ Reviewed analysis subjects in the `oregairu` namespace of the [Character Analysi
 
 - Entity ID: `oregairu:totsuka-saika`
 - Entity aliases:
-  - 戸塚彩加 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V10_DEEP_READING.md, line 82 (reviewed project file). No kana reading verified in a reviewed project record.
+  - 戸塚彩加 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V10_DEEP_READING.md, line 82 (reviewed project file). Kana reading recorded at Extension 2026/K02.md.
+  - とつか さいか (ja, SPELLING) — Kana reading (Extension 2026/K02.md, name table, K02.F2 to F3); a reading recorded in the Ketsu-line readings, not a verified official publisher romanization.
 
 #### Subject: Original Japanese light novels, mainline
 
@@ -449,7 +455,8 @@ Reviewed analysis subjects in the `oregairu` namespace of the [Character Analysi
 
 - Entity ID: `oregairu:zaimokuza-yoshiteru`
 - Entity aliases:
-  - 材木座義輝 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V10_5_DEEP_READING.md, line 61 (reviewed project file). No kana reading verified in a reviewed project record.
+  - 材木座義輝 (ja, ORIGINAL_SCRIPT) — As printed in a chapter title or record quoted at OREGAIRU_V2_V10_5_DEEP_READING.md, line 61 (reviewed project file). Kana reading recorded at Extension 2026/K02.md.
+  - ざいもくざ よしてる (ja, SPELLING) — Kana reading (Extension 2026/K02.md, K02.F3); a reading recorded in the Ketsu-line readings, not a verified official publisher romanization.
 
 #### Subject: Original Japanese light novels, mainline
 

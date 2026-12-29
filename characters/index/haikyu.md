@@ -63,7 +63,7 @@ Reviewed analysis subjects in the `haikyu` namespace of the [Character Analysis 
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `accepted-volumes`: MANGA VOLUME V09, V10, V11, V12, V22, V26, V28, V29, V30, V33, V35, V37, V38; continuity `japanese-manga`
+  - `accepted-volumes`: MANGA VOLUME V10, V11, V12, V22, V26, V28, V29, V30, V33, V35, V37, V38; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`hq-language-v06-v10` — V10 (unnamed first sight V09): direct teaching and criticism, narrative of own career, ties with Tsukishima and Akaashi](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V06_V10.md)
   - [`hq-language-v11-v15` — V11-V12: slumps and restoration by praise, teaching Hinata the feint, wording of calm](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V11_V15.md)
@@ -136,7 +136,7 @@ Reviewed analysis subjects in the `haikyu` namespace of the [Character Analysis 
   - [`hq-language-v21-v25` — States, ties and expressions: end of the final, the uninvited camp as ball boy, practice matches](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V21_V25.md)
   - [`hq-language-v26-v30` — States, ties and expressions for practice matches and national-tournament play, including receiving and the quick](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V26_V30.md)
   - [`hq-language-v31-v35` — Densest late rows: states, ties and expressions through the Inarizaki and Nekoma matches](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V31_V35.md)
-  - [`hq-language-v36-v40` — States, ties and expressions for the Kamomedai match and the final volumes, including the later career](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V36_V40.md)
+  - [`hq-language-v36-v40` — States, ties and expressions in V36–V40, including the Kamomedai match, still unfinished at V40](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V36_V40.md)
   - [`hq-v01-reading` — Section 5.2: nerves, a sober account of defeat, reading of Kageyama, unfairness to old friends, change in understanding of height](../../series/haikyu/readings/HQ_COL_V01_READING.md)
   - [`hq-v02-reading` — Section 5.2: relies on Kageyama in play while believing the worst of him off court on an enemy's word](../../series/haikyu/readings/HQ_COL_V02_READING.md)
   - [`hq-v05-reading` — Section 5.2: makes beating Kageyama a life plan and asks for the ball without reserve](../../series/haikyu/readings/HQ_COL_V05_READING.md)
@@ -205,7 +205,7 @@ Reviewed analysis subjects in the `haikyu` namespace of the [Character Analysis 
   - [`hq-language-v21-v25` — Youth camp and the return: heavy rows on demanding, 'king' wording and run-ups against Date](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V21_V25.md)
   - [`hq-language-v26-v30` — States, ties and expressions for practice and national matches, including Atsumu comparison](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V26_V30.md)
   - [`hq-language-v31-v35` — States, ties and expressions through Inarizaki and Nekoma](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V31_V35.md)
-  - [`hq-language-v36-v40` — States, ties and expressions for Kamomedai and after](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V36_V40.md)
+  - [`hq-language-v36-v40` — States, ties and expressions in V36–V40, including the Kamomedai match, still unfinished at V40](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V36_V40.md)
   - [`hq-v01-reading` — Section 5.2: judges himself by his own standard, answers honestly against interest, regard for Hinata revealed rather than new](../../series/haikyu/readings/HQ_COL_V01_READING.md)
   - [`hq-v02-reading` — Sections 5.2-5.3: apologises for tosses not words; competing accounts of him by former team, Hinata and Irihata; Oikawa](../../series/haikyu/readings/HQ_COL_V02_READING.md)
   - [`hq-v03-reading` — Section 5.3: attention to Hinata grows; 'if I'm there'; equal talk with Sugawara](../../series/haikyu/readings/HQ_COL_V03_READING.md)
@@ -332,7 +332,7 @@ Reviewed analysis subjects in the `haikyu` namespace of the [Character Analysis 
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `accepted-volumes`: MANGA VOLUME V03, V05, V11, V12, V14, V17, V18, V19, V20, V21, V22, V25, V26, V27, V29, V30, V31, V33, V34, V35, V36, V39, V40; continuity `japanese-manga`
+  - `accepted-volumes`: MANGA VOLUME V03, V05, V11, V12, V14, V17, V18, V19, V20, V21, V25, V26, V27, V29, V30, V31, V33, V34, V35, V36, V39, V40; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`hq-language-v01-v05` — States and ties: ban, condition for Azumane, saves and promise to guard their backs](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V01_V05.md)
   - [`hq-language-v11-v15` — Digs, toss in a match, will not have his error excused](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V11_V15.md)
@@ -399,7 +399,7 @@ Reviewed analysis subjects in the `haikyu` namespace of the [Character Analysis 
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `accepted-volumes`: MANGA VOLUME V01, V02, V03, V04, V05, V06, V08, V09, V10, V12, V13, V14, V15, V16, V17, V18, V19, V20, V21, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40; continuity `japanese-manga`
+  - `accepted-volumes`: MANGA VOLUME V01, V02, V03, V05, V06, V08, V09, V10, V12, V13, V14, V15, V16, V17, V18, V19, V20, V21, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`hq-language-v01-v05` — Sets terms for the newcomers with a hidden hope, says he cannot direct the team alone, handles Azumane's return, accepts Ikejiri's share of victory; repeated maxim on trying to win.](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V01_V05.md)
   - [`hq-language-v06-v10` — Weighs retiring after the Aoba Jōsai defeat and stays when asked his real feeling; cuts off Yamaguchi's apology; compels nobody and seeks practice space.](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V06_V10.md)
@@ -628,7 +628,7 @@ Reviewed analysis subjects in the `haikyu` namespace of the [Character Analysis 
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `accepted-volumes`: MANGA VOLUME V02, V03, V04, V05, V06, V07, V08, V09, V10, V11, V12, V13, V14, V15, V17, V18, V19, V20, V21, V24, V25, V26, V27, V28, V29, V30, V31, V33, V34, V35, V37, V39; continuity `japanese-manga`
+  - `accepted-volumes`: MANGA VOLUME V03, V04, V05, V06, V07, V08, V09, V10, V11, V12, V13, V14, V15, V17, V18, V19, V20, V21, V24, V25, V26, V27, V28, V29, V30, V31, V33, V34, V35, V37, V39; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`hq-language-v01-v05` — Refuses then coaches, chooses the setter, asks for a new toss, shopkeeper and field work, Nekomata tie.](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V01_V05.md)
   - [`hq-language-v06-v10` — Order changes, doubts own plan, sides against then reverses on the quick, fetches grandfather's advice.](../../series/haikyu/ledgers/HQ_CHARACTER_LANGUAGE_V06_V10.md)
