@@ -2,14 +2,14 @@
 title: "Girl meets Rock! — Depicted Music and Page Form Register"
 artifact_id: GMR_FORM_REGISTER
 artifact_type: depicted_music_page_form_register
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative depicted-music, page-form, expressive-economy, and Japanese graphic-voice records through closed Volume 02 (GMR-JP-V01..V02 / GMR-TX-0001..0002); permanent absent-audio boundary enforced"
-source_boundary: "Japanese collected manga V01–V02 admitted and closed (GMR-WV-0001..0002; 414/414 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded); V03–V12 unadmitted; no audio or audiovisual witness supplied"
+authority_scope: "Cumulative depicted-music, page-form, expressive-economy, and Japanese graphic-voice records through closed Volume 03 (GMR-JP-V01..V03 / GMR-TX-0001..0003); next operation GMR_CP01; permanent absent-audio boundary enforced"
+source_boundary: "Japanese collected manga V01–V03 admitted and closed (GMR-WV-0001..0003; 611/611 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03 0 preview pages); V04–V12 unadmitted; no audio or audiovisual witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-28
 ---
@@ -113,11 +113,40 @@ Each ID binds one-to-one to the matching row/cell of the seven-row table in [GMR
 - `GMR-J-0006`–`0010`: 4-layer narrator voice architecture (impersonal/omniscient `i0064` → first-person Hatono `i0065`; Hatono polite `です/ます` self-confession `i0083`–`i0086`; Tamaki epistolary `ひかり先生` address `i0160` P3–`i0162` P3; Ayame `あたし` collapse `i0171`–`i0185`); `2x`-verified hexagonal phone balloons (`i0151` P3/P5); explicit Osaka City Kansai-ben vs. Standard geography (Tamaki relocated `i0161` P3; Hatono's Standard `わかんないけど` corroborates `i0168` P1; Takami retains Kansai-ben `んよなあ` on `i0173` P1 before shifting to cold Standard Japanese on `i0175` P1 & P3); strict lyric (`僕`/`おれ`) vs. personal (`私`) pronoun segregation.
 - `GMR-RD-0005`–`0008`: Three unattributed Nagai Park songs (`i0087` P2, `i0102` P1, `i0128` P1–P2) and Tetsuo Ideuchi's unattributed flap song title (`i0203`) held strictly non-expanded.
 
+## Volume 03 Additions & Updates (`GMR-JP-V03` / `GMR-TX-0003`)
+
+Full developed prose arguments for all Volume 03 records reside in [GMR_JP_V03_READING.md](readings/GMR_JP_V03_READING.md) (§§4.2–4.3, §6). Zero audio or heard-execution claims exist (`GMR-SG-003`).
+
+### V03 Depicted Action (`GMR-DA-0019`–`0026`), Lettering (`GMR-L-0019`–`0026`), Assertions (`GMR-PA-0019`–`0026`) & Audience Responses (`GMR-AR-0013`–`0018`)
+- **Eight V03 Environments (`GMR-DA-0019`–`0026`):** `protocol.` clubroom debut with Mizuo on single-cut Les Paul-style guitar (`i0018` P1) & routine club controls; Nagai Park solo #1 for Ayame (`i0073`–`i0085`, bare frets `i0073` P1 vs. `2x`-verified `4カポ` (“capo on 4th fret”) `i0080` P1); Ayame's karaoke solo (`i0110`) & taste/band-name scenes (`i0088`, `i0102` P1, `i0105` P2); Nagai Park solo #2 for Mizuo (`i0130`–`i0145`, `2x`-verified `i0142` P1 smartphone video playback); `はーとぶれいく` (“Heartbreak”) 1st AV-room ensemble jam (`i0148`–`i0159`, tuner-less peg turn `i0155` P1) & Gen Tōno drum coaching (`i0151`–`i0153`); childhood paternal guitar origin (`i0169`), `2x`-verified `BOSS OverDrive OD-3` transfer (`i0172` P1), and native-verified bedroom pedal-to-headphones wiring (`i0180` P1); dual-guitar `BPM 150` hallway metronome drill (`i0185` P4–`i0186` P4); and segregated post-freeze bonus/paratext (`i0190` P3, `i0193`, `i0195`–`i0197`).
+- **Lettering, Attributed Claims & Confounded Audiences (`GMR-L-0019`–`0026`, `GMR-PA-0019`–`0026`, `GMR-AR-0013`–`0018`):** Verified ink transcriptions include `2x` `i0079` P2 illegible warped brush ink (`GMR-RD-0012`), `2x` `i0142` P1 hexagonal smartphone `「ジャン」` (“jan [recorded chord strum]”), `2x` `i0186` P3–P4 `BPM 150` + `「チッドッドッド」` (“chi-do-do-do [4/4 metronome pulse]”), and `2x` `i0022` P5 LINE send SFX `「シュポ」` (“shupo [LINE send whoosh-pop]”). Key attributed clashes: Hatono's `「しかし 水尾くん ギター めちゃくちゃ うまいな」` (“Still, Mizuo-kun is insanely good at guitar”, `i0019` P3) vs. Momo's loyal defense of Ayame (`i0020` P1) and Mizuo's self-deflation (`i0144` P3); Ayame's gold-standard non-binary park appraisal separating lingering clumsiness (`たどたどしい` (“halting/clumsy”), `i0078` P1) & `変わった声` (“unusual voice”, `i0078` P2) from `「声……でっか!!」` (“Her voice…… is huge!!”, `i0079` P3) & `「かっこいいわ こいつ……」` (“She's cool, this girl……”, `i0081` P3); Tōno's 3-point drum diagnosis (`i0153` P1); and Hatono's novice jam euphoria (`i0158` P4) vs. Ayame's blunt tuning/rushing indictment (`i0159` P1–P2) and `BPM 150` drift (`i0186` P2–P3). Front-matter `i0005` Takami/Ayame skill lines stay strictly non-audio paratext.
+
+#### Volume 03 Passage ID map (`GMR-DA-0019`–`0026`, `GMR-L-0019`–`0026`, `GMR-PA-0019`–`0026`, `GMR-AR-0013`–`0018`)
+
+Each ID binds one-to-one to the matching row/cell of the eight-row table in [GMR_JP_V03_READING.md §6.1](readings/GMR_JP_V03_READING.md). Rows 7 (unobserved 2-person metronome drill) and 8 (segregated bonus/paratext) carry no `GMR-AR` ID.
+
+| §6.1 row | Passage | `GMR-DA` | `GMR-L` | `GMR-PA` | `GMR-AR` |
+|---|---|---|---|---|---|
+| 1 | `protocol.` clubroom debut & routine club controls (`i0001`–`i0067` P4) | `GMR-DA-0019` | `GMR-L-0019` | `GMR-PA-0019` | `GMR-AR-0013` (`i0018` P2) |
+| 2 | Nagai Park solo #1 for Ayame (`a flood of circle`, `i0073`–`i0085`) | `GMR-DA-0020` | `GMR-L-0020` | `GMR-PA-0020` | `GMR-AR-0014` (`i0074`–`i0085`) |
+| 3 | Ayame's karaoke solo & taste/band-name references (`i0088`–`i0110`) | `GMR-DA-0021` | `GMR-L-0021` | `GMR-PA-0021` | `GMR-AR-0015` (`i0110` P2) |
+| 4 | Nagai Park solo #2 for Mizuo (`Mr. Children`, `i0130`–`i0145`) | `GMR-DA-0022` | `GMR-L-0022` | `GMR-PA-0022` | `GMR-AR-0016` (`i0143`–`i0145`) |
+| 5 | `はーとぶれいく` (“Heartbreak”) 1st ensemble jam & Tōno coaching (`i0148`–`i0159`) | `GMR-DA-0023` | `GMR-L-0023` | `GMR-PA-0023` | `GMR-AR-0017` (`i0155` P4, `i0157` P4) |
+| 6 | Childhood paternal guitar origin & bedroom `BOSS OD-3` chain (`i0169`, `i0172`, `i0180`) | `GMR-DA-0024` | `GMR-L-0024` | `GMR-PA-0024` | `GMR-AR-0018` (`i0169` P2–P4) |
+| 7 | Dual-guitar `BPM 150` hallway metronome drill (`i0185` P4–`i0186` P4) | `GMR-DA-0025` | `GMR-L-0025` | `GMR-PA-0025` | — |
+| 8 | Segregated post-freeze bonus & paratext (`i0190` P3, `i0193`, `i0195`–`i0197`) | `GMR-DA-0026` | `GMR-L-0026` | `GMR-PA-0026` | — |
+
+### V03 Page Form, Expressive-Economy Verdict (`GMR-V-0006` / `GMR-R-0014`), Graphic Voice (`GMR-J-0011`–`0015`) & Debts (`GMR-RD-0009`–`0013`)
+- `GMR-V-0012`–`0016`: **`0`** narrative cross-gutter spreads (`1` paratextual spread `i0004`–`i0005`); **`3`** standalone full-page narrative splashes (`i0080`, `i0122`, `i0148` color); **`4`** smooth vertical black↔white gradient gutters (`i0058`, `i0142`, `i0182`–`i0183`); `i0036` P4 pure-white blank pause bar; `6` wordless panels across `9` panels (`i0060` P1–`i0063` P2); confirmed Fret-4 capo shift (`i0073` P1 vs. `i0080` P1) & electrically coherent `OD-3` chain (`i0180` P1).
+- `GMR-V-0006` **V03 Re-Test (`GMR-R-0014` — `PARTIALLY_CONFIRMED_WITH_STRENGTHENED_QUALIFICATION`, zero creator-intent claims):** Relational micro-shifts verified (`i0035` P2 & `i0147` P4 smile-dropped Takami, `i0085` P1 Ayame laugh, `i0177` P4 / `i0179` P4 parental relief), bounded by Gen Tōno's 4-page retroactive irony reversal (`i0151`–`i0154`), **3 new explicit facial-opacity testimonies** (`i0130` P4, `i0136` P1, `i0168`), polysemous beaming smiles (Takami, Momo, Rin), and slapstick/high-detail escalations.
+- `GMR-J-0011`–`0015`: Multi-layer editorial/comic narration (`ハトラップ` (“Hato-rap”), `i0131`–`i0132`), strict aloud vs. unvoiced thought-dot separation (`i0009` P2, `i0081`, `i0105` P2, `i0121`, `i0154`–`i0155`) and solo train soliloquy (`i0124` P3, P5–P6), Kawasaki-father vs. Osaka-mother biographical explanation of Hatono's Standard Japanese (`i0170`, `i0176`, `i0179`), Rin's Kansai-ben intensity gradient (`i0011` P3 excited slip vs. sustained Ayame persuasion `i0038`–`i0118`), strict lyric (`僕`) vs. personal (`俺`) segregation beside Mizuo (`i0143` P3), address shifts (`Hatono → Ayame` `彩目ちゃん` (`i0097` P3, `i0163` P5, `i0181`), `Ayame → Rin` `厘` (`i0184` P3), `Tōno → Momo` aloud `内田` vs. thought `内田さん`), and vertical black redaction bars (`i0117` P3).
+- `GMR-RD-0009`–`0013`: 6 uncredited song titles on `i0088`, obscured YouTube video `i0102` P1, uncredited karaoke lyric `i0110` P1, warped illegible brush ink `i0079` P2, and uncredited occluded `Bling Bang Bang` under-jacket `i0197` strictly held non-expanded.
+
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
-| GMR-FA-001 | No pages/lettering/depicted instruments inspected | **IN_PROGRESS (`V01`–`V02` closed)** | `GMR-DA`/`L`/`PA`/`AR`/`V`/`J` populated 1-to-1 for `V01`–`V02` (`GMR-TX-0001`–`0002`); continues `V03`–`V12` |
-| GMR-FA-002 | No on-page song/reference or audience argument established | **IN_PROGRESS (`V01`–`V02` closed)** | `18` V01–V02 musical environments & `GMR-RD-0001`–`0008` bounded; longitudinal audit at `GMR_CP01` (`V03`) |
-| GMR-FA-003 | Audio/AV not supplied | **SOURCE_SCOPE_LIMIT** | Permanently enforced in V01–V02; zero heard-performance claims |
+| GMR-FA-001 | No pages/lettering/depicted instruments inspected | **IN_PROGRESS (`V01`–`V03` closed)** | `GMR-DA`/`L`/`PA`/`AR`/`V`/`J` populated 1-to-1 for `V01`–`V03` (`GMR-TX-0001`–`0003`); next: `GMR_CP01` |
+| GMR-FA-002 | No on-page song/reference or audience argument established | **IN_PROGRESS (`V01`–`V03` closed)** | `26` V01–V03 musical environments & `GMR-RD-0001`–`0013` bounded; longitudinal audit immediately due at `GMR_CP01` |
+| GMR-FA-003 | Audio/AV not supplied | **SOURCE_SCOPE_LIMIT** | Permanently enforced in V01–V03; zero heard-performance claims |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -125,3 +154,4 @@ Each ID binds one-to-one to the matching row/cell of the seven-row table in [GMR
 | GMR-FH-002 | 2026-12-26 | Atomic V01 closeout (`GMR-TX-0001`) | Added `GMR-DA`/`L`/`PA`-`0001`–`0011`, `GMR-AR-0001`–`0006`, `GMR-V-0001`–`0006` (qualified expressive-economy test + `2x` `i0185` P2 correction), `GMR-J-0001`–`0005`, `GMR-RD-0001`–`0004`; zero audio inference |
 | GMR-FH-003 | 2026-12-26 | Passage ID map added (`GMR-R-0002`) | Binds `GMR-DA`/`L`/`PA`-`0001`–`0011` and `GMR-AR-0001`–`0006` one to one; no finding changed |
 | GMR-FH-004 | 2026-12-28 | Atomic V02 closeout (`GMR-TX-0002`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0012`–`0018`, `GMR-AR-0007`–`0012` (with Passage ID map), `GMR-V-0007`–`0011`, sharpened `GMR-V-0006` (4 diegetic opacity testimonies + `2x` `i0022` P1 beauty mark confirmed present), `GMR-J-0006`–`0010` (`i0175` P1/P3 Standard shift), `GMR-RD-0005`–`0008`; zero audio inference |
+| GMR-FH-005 | 2026-12-28 | Atomic V03 closeout (`GMR-TX-0003`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0019`–`0026`, `GMR-AR-0013`–`0018` (with Passage ID map), `GMR-V-0012`–`0016` (`4` vertical gradient gutters, `3` standalone splashes, `0` narrative cross-gutter spreads), re-tested `GMR-V-0006` (`GMR-R-0014`: Tōno 4-page irony reversal + 3 opacity testimonies), `GMR-J-0011`–`0015`, `GMR-RD-0009`–`0013`; zero audio inference |
