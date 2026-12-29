@@ -51,8 +51,8 @@
       "sha256": "e4c2c87ef7857317b8468fe2ef1d680ae171a929c253865e0a3b6fc0f05eadcf"
     },
     "README.md": {
-      "bytes": 9729,
-      "sha256": "703f9a832c976ce789cb0808f8a84210a72e566709bd59701d835b9e4a57e4e2"
+      "bytes": 9668,
+      "sha256": "3f4b77fbdf6791e8b8ba7046e006c010989768114721e11492ac4ff231fb393e"
     },
     "audits/ADDITION_REVIEW.md": {
       "bytes": 12695,
@@ -119,8 +119,8 @@
       "sha256": "ba76dd2be0f242c456f46f8f6b7f9c42b40acb4178158c5de03443e9edd48506"
     },
     "interactive/README.md": {
-      "bytes": 2201,
-      "sha256": "6808987f086b3d10e1d636d501dd5587596b51e2ad990d157111059ce9ca3110"
+      "bytes": 2171,
+      "sha256": "03ef8801e1b3311acc1102894d2959b09baffc600acff09e5d9727365e31f06d"
     },
     "interactive/atlas.html": {
       "bytes": 67104,
