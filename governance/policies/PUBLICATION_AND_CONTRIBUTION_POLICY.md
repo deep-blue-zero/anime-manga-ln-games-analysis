@@ -14,11 +14,12 @@ The `main` ruleset must stay active with no bypass actors, block deletion and fo
 
 The bulk-merge workflow's apply runs confirm that there is no other collaborator, pending invitation or write-enabled deploy key, and halt otherwise. The CI agent's runs can't read those lists from its cloud environment. So the owner confirms owner-only access, installed GitHub Apps and Actions permissions whenever changing repository settings, and before merging a pull request by hand. The G3 public-visibility activation evidence is archived in `../archive/migration/public-activation-bindings.json`; it is historical, not a live provider reading.
 
-Three workflows are approved:
+Four workflows are approved:
 
 - `.github/workflows/repository-audit.yml` validates with `contents: read`; its separate reporter has only `statuses: write` and reports the exact audited commit.
 - `.github/workflows/global-index-housekeeping.yml` may append one ordinary commit, containing only the five routing outputs in `AUTOMATED_GLOBAL_INDEX_MAINTENANCE.md`, to a series or study branch.
 - `.github/workflows/nightly-integration.yml` is the owner-dispatched bulk merge under `NIGHTLY_ANALYTICAL_INTEGRATION.md`.
+- `.github/workflows/pages.yml` publishes the exact files allowlisted in `../repository-controls/pages-publication.json` from audited `main` to GitHub Pages, under `PAGES_PUBLICATION.md`. It never writes to Git.
 
 Any other automation capability needs a separately reviewed owner amendment.
 
