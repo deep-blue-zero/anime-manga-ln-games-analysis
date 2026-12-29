@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.35"
+version: "2.37"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-29
-basis_commit: "7d81d5929e99d4c4dbe4e2826d6a6beb02bb4346"
+basis_commit: "d040b338afd84883dad1e588e21325471c1c1baf"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -43,7 +43,7 @@ sequential_execution:
   next_candidate_operation: NONE
   confirmation_between_units: false
   run_state: completed
-  evaluation_readiness: PENDING_ANALYSIS
+  evaluation_readiness: ACCEPTED
 execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
@@ -152,6 +152,8 @@ The [register](models/ITEM_V07_ANSWERS.md) gives two answers to each question, w
 
 At what point can a reader be sure [Caroline has an answer](models/ITEM_V07_JUDGMENTS.md#d2--ainame-caroline)? Start with [the judgments](models/ITEM_V07_JUDGMENTS.md), then read [how the answers reached the judges](ITEM_MISSION_AND_PAGE_LEDGER.md#how-the-answers-reached-the-judges) and [which account each reader had](models/ITEM_V07_JUDGMENTS.md#the-accounts-behind-the-answers). All 49 pairs are hypothetical. The judgments concern arguments a reader can make from the accounts.
 
+Read [A hand held still](models/ITEM_V07_REVIEW.md) alongside the models. See [what was familiar](ITEM_MISSION_AND_PAGE_LEDGER.md#what-was-familiar) and [the corrections and limits](models/ITEM_V07_REVIEW.md#where-to-take-the-objection). **Read Kinuhata’s R10 with one correction. Frenda chooses the café. The novel leaves open who entrusted her with the choice.** The tested versions remain available. The comparison supplies no literary evidence, predictive validation or capability grade.
+
 ### The V03 checkpoint
 
 For both the V03 portrait of Mugino and the study of capability at V07, read the qualification of what she could hear in [Fox and the second shot](ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot). For the opening of the V03 synthesis and later accounts of this scene, see [how many lives Fox offers](ITEM_MISSION_AND_PAGE_LEDGER.md#how-many-lives-does-fox-offer).
@@ -172,10 +174,12 @@ All seven [registered witnesses](ITEM_SOURCE_REGISTER.md) are admitted through V
 
 The seven readings account for 193 spine occurrences across the seven editions. Keep the [V02 inspection correction at C02.E2](ITEM_MISSION_AND_PAGE_LEDGER.md#v06--2026-12-27--who-counts-as-a-traitor) with the V06 checkpoint and the provenance limitation on reconstructed V07 with its [coverage record](readings/ITEM_V07.md#coverage-and-decision-record). The present archive matches the reading witness. An older checksum differs for unknown reasons. Each reading separates commentary, the disposition of supplements and the exclusions.
 
-Read the [qualification record at closure](ITEM_MISSION_AND_PAGE_LEDGER.md#q07--person-decisions-at-v07) with the [later decisions and directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) and [audit of responsibilities](ITEM_MISSION_AND_PAGE_LEDGER.md#responsibilities-at-the-transition). Further work under the existing commission uses closed snapshots for independently reviewed provisional analysis, with no further sequential admission. The earlier checkpoints and the limit on model comparisons stand.
+Read the [qualification record at closure](ITEM_MISSION_AND_PAGE_LEDGER.md#q07--person-decisions-at-v07) with the [later decisions and directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) and [audit of responsibilities](ITEM_MISSION_AND_PAGE_LEDGER.md#responsibilities-at-the-transition). The earlier checkpoints and the limit on model comparisons stand.
+
+**The closing decision.** Read [Who called Frenda?](ITEM_MISSION_AND_PAGE_LEDGER.md#who-called-frenda) for the last test of the six relationships, [whom Fox would repay](ITEM_MISSION_AND_PAGE_LEDGER.md#whom-fox-would-repay) for the correction to [Yanagisako Aomi](characters/ITEM_YANAGISAKO_MONOGRAPH.md#getting-ones-due), [what Erina could pass on](ITEM_MISSION_AND_PAGE_LEDGER.md#what-erina-could-pass-on) for its last check and [the record of acceptance](ITEM_MISSION_AND_PAGE_LEDGER.md#what-ends-at-v07) for the boundaries of the finished work. The interpretation of a quiet call in the synthesis remains an inference. At V07/06.625 the text leaves open who calls and how loudly.
 
 ## Restart
 
 The [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) and [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) govern the paired foundation and run. The register records seven verified witnesses and the V07 provenance limit. Both day-one records are initialized. The provisional studies above have their own stated boundaries.
 
-The source run has ended. Resume provisional work from the accepted documents listed here, the governing pair and the latest production decisions in the ledger. Preserve the earlier exposure records and verify the live branch before editing. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs. Repository housekeeping owns the generated catalogs.
+The [decision at closure](ITEM_MISSION_AND_PAGE_LEDGER.md#what-ends-at-v07) completes the commissioned analysis through V07. Evaluation readiness records acceptance of the declared evidence and its dependencies. The studies, portraits and models remain provisional. No capability or ethical assessment has been made here. Evaluators use the integrated record on `main`. Publication requires an audit of the exact revision and remains subject to the owner’s decision. A material correction would require checking the affected passages and their dependents under the governing pair. Preserve the working versions, decisions and exposure history at each date. A new witness or extension needs separate authority. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs. Repository housekeeping owns the generated catalogs.
