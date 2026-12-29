@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_HITOE_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
-model_version: "1.0"
+version: "1.1"
+model_version: "1.1"
 status: canonical
 authority_scope: "Conditional expectations of Hitoe at V12; no findings on the work"
 subject: "Hitoto Hitoe (一青偏)"
@@ -462,7 +462,7 @@ Romance: no evidence; the model abstains. For any setting outside the story a us
 
 **Adverse cases that changed the model.** V12 i0181 ended the claim of silence about comparison (HC02; R08, R09), V12 i0160 the claim that she misses causes in general (HC03; R07), and V11 i0076 the unlimited rule of anger (HC01; R03).
 
-**Relation to the portrait.** The model agrees with the accepted portrait and says less: the portrait reads the omissions as one habit from V03 to V12, while the model keeps V03 apart, since there the omission served her own side.
+**Relation to the portrait.** The model agrees with the accepted portrait and says less: the portrait reads the omissions as one habit from V03 to V12, while the model keeps V03 apart, since there the omission served her own side. Two expectations differ. For a friend in distress the portrait has her ask somebody better at it first; the model has a plain question to the friend, and others open the deeper matter (R07). For a wish that stands against the right the portrait has MODERATE on two occasions, the model LOW on one (R10).
 
 ## 12. Known Limits and Abstention Conditions
 

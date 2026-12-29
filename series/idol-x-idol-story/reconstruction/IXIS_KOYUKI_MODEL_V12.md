@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KOYUKI_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Conditional model of Koyuki's conduct and speech at the V12 horizon; no literary findings"
 do_not_use_as_current_authority: false
@@ -19,7 +19,7 @@ continuity: "Manga, Japanese collected volumes; no adaptation"
 source_boundary: "V01-V12, Japanese; to V12 i0197"
 temporal_boundary: "V01 i0112 to V12 i0194; earlier life as remembered in V02, V03 and V06"
 basis_commit: b111c0f564f3d5158a80ee32f4eb43c2870968c5
-model_version: "1.1"
+model_version: "1.2"
 inspection_lanes: ["native page images (11, listed in the evidence map)", "page notes and accepted readings"]
 excluded_evidence: "Later volumes, translations, adaptations, other works; singing, dance and sound, which are not modelled"
 canonical_home: series/idol-x-idol-story/reconstruction/IXIS_KOYUKI_MODEL_V12.md
@@ -45,7 +45,7 @@ In the last volume two things are new. She asks a rival to tell her what is wron
 
 **Access to her mind.** Her thoughts are given on the page in V02, V03, V04, V06, V09 and V12, always to the reader alone. They are viewpoint-bound: what she thinks of herself is harsher than what others see. Between these places her motives are inference and are marked so. Her signed posts are public speech and select what they tell.
 
-**Boundary.** V12 is the end of the supply and not of the work. Five orders of rank occur (judges' lists, marks of teams, the guests' vote of V04, the camp's vote, the live vote); they have different voters and are never treated as one curve.
+**Boundary.** V12 is the end of the supply and not of the work. Five orders of rank are kept apart here (judges' lists, marks of teams, the guests' vote of V04, the camp's vote, the live vote); they have different voters and are never treated as one curve.
 
 **Where the dimensions are treated.**
 
@@ -288,7 +288,7 @@ Fourteen rules. Each names the training rule (T) of the [register](IXIS_KOYUKI_P
 
 **Trigger.** Somebody blames, doubts or belittles herself before her.
 
-**Expected behavior.** Often 「ううん」 ("no") first; then a specific good thing about what the other did or meant. She gives no technical correction and may add a small weakness of her own (V09 i0135 P1).
+**Expected behavior.** Often 「ううん」 ("no", V09 i0134 P6) first; then a specific good thing about what the other did or meant. She gives no technical correction and may add a small weakness of her own (V09 i0135 P1).
 
 **Inhibitors and exceptions.** If the hard forecast is true for both, she grants it (V12 i0036). If the other *asks* for a fault, the kind description stands in the place of the answer. She seems to notice that it was no help (INF, MODERATE) and does not go back to supply it (C08).
 
@@ -454,7 +454,7 @@ Two points limit forecasts: Shiori and Momoko have seen her weep and say nothing
 
 **Hard cases kept visible.** The council against T07 (C01), the apology against T03 (C02), the break against T06 (C03), the post on Karin against discretion (C05). The first changed the model most: the size of the meeting had been the wrong variable, and the topic seems a better one. This repair was made with the answer known and may have to be repaired again.
 
-**Relation to the monograph.** No contradiction was found. The monograph treats the closing sentence as a strong habit with exceptions; R02 states the exceptions as conditions.
+**Relation to the monograph.** No contradiction of fact was found. The monograph treats the closing sentence as a strong habit with exceptions; R02 states the exceptions as conditions. Two expectations differ. For decisions about her own life the monograph has MODERATE, the model LOW on one occasion (R09). In common work the monograph says that she insists; the model expects one repetition after a protest (R05).
 
 ## 12. Known Limits and Abstention Conditions
 

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SPECIALIST_READINESS_AUDIT
 artifact_type: specialist_readiness_audit
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Role-gap review of the architecture at sequential completion, list of qualified and deferred people, decision on the specialist studies, their homes, order and debts; no literary finding of its own"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Result.** Specialist work may begin. Twenty-one people have earned a portrait, and none of the twenty-one portraits exists yet; the character layer is therefore open, and every later gate has to list what is outstanding. Seventeen people are deferred. Four consolidated studies are earned: directed relationships; the audition as an institution, with what is known and hidden in it; page form and depicted performance; and expression, public role and ordinary life. The records carry this work with two real gaps, the Japanese expression after V03 and comic timing, and with a list of missing rows (§8). No volume has to be read again. Reconstruction stays NOT_READY, and the synthesis waits for the convergence of portraits and studies.
 
-This audit describes the state before the specialist work and keeps its wording. All twenty-one portraits and four studies have since been accepted ([acceptance record](IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md)). One line has been corrected: what the pages give of Mei after her leaving (§5.1).
+This audit describes the state before the specialist work and keeps its wording. All twenty-one portraits and four studies have since been accepted ([acceptance record](IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md)). Eighteen of the people have a tested character model ([coverage record](../reconstruction/IXIS_RECONSTRUCTION_COVERAGE.md)). Two lines have been corrected: what the pages give of Mei after her leaving (§5.1), and what they say of pay, hours and consent (§3).
 
 ## Contents
 

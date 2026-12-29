@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_DIRECTED_RELATIONSHIPS
 artifact_type: specialist_study
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "What one person holds about another, to whom she says it, and what follows, in seven principal relationships at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -261,7 +261,7 @@ Anon has supplied a kindly ground: they sang with me because we wanted to. It ha
 
 If acts were enough, the star match should have freed Hitoe from her measure. In V12, shortly before the fourth assessment, she tells Suzu what frightens her: however hard she works, she may never become an idol 「律やミミ助みたいな」 / 「人から愛されるような」 ("like Ritsu or Mimisuke, / whom people love", V12 i0181 P1). What Ritsu said by the hedge would answer at least half of this, if she heard it (EVALUATION). Suzu gives an answer from the seat of the fan: the idol should look at the hundred who support her and not at the other's thousand (V12 i0182). Hitoe hears for once an answer to the fear itself. What becomes of it the volumes do not show.
 
-Ritsu too tells somebody else. To her team she admits that she had not believed in Monaka's trio, 「全然信じてなかったんだなー」 ("I didn't believe in them one bit, did I", V12 i0160 P3), because she could not bear to see juniors vanish again (P5). She has closed herself against that pain. Hitoe is in the room and learns something about her. That Ritsu has been her goal since her first day, and is now the measure of her fear, Hitoe does not say to her on that evening either.
+Ritsu too tells somebody else. To her team she admits that she had not believed in Monaka's trio, 「全然信じてなかったんだなー」 ("I didn't believe in them one bit, did I", V12 i0160 P3), and that she had "muted", without saying what, because she could not bear to see juniors vanish again (P5). That she closed herself against that pain is INFERENCE, MODERATE. Hitoe is in the room and learns something about her. That Ritsu has been her goal since her first day, and is now the measure of her fear, Hitoe does not say to her on that evening either.
 
 ## 9. Aria, Tsubasa and their father
 
@@ -370,7 +370,7 @@ The thesis stands up to V12 i0197 as a tendency with named exceptions. Its first
 
 | Direction | Finding | Ground |
 | --- | --- | --- |
-| Ibuki → Mimi | AMBIGUOUS | For: with Shuri asleep in her arms she thinks 「まだミミ助とも自然に手を繋げてないのに」 ("though I still haven't managed to hold hands naturally even with Mimisuke", V02 i0156 P3) and asks the absent Mimi's pardon (V02 i0157 P1); she is jealous of Ritsu's ease with her (V05 i0172). Against: the scenes are comic, she explains the jealousy by her own difficulty in making friends, and where she speaks in earnest it is of a course of life and of an idol (V07 i0008, V12 i0094) |
+| Ibuki → Mimi | AMBIGUOUS | For: with Shuri asleep in her arms she thinks 「まだミミ助とも自然に手を繋げてないのに」 ("though I still haven't managed to hold hands naturally even with Mimisuke", V02 i0156 P3) and asks the absent Mimi's pardon (V02 i0157 P1); she is jealous of Ritsu's nearness to her and measures herself against Mimi's own ease with everybody (V05 i0171 P4–i0172 P4). Against: the scenes are comic, she explains the jealousy by her own difficulty in making friends, and where she speaks in earnest it is of a course of life and of an idol (V07 i0008, V12 i0094) |
 | Ibuki → Shuri | AMBIGUOUS, and slighter | Thanked by Shuri she wonders 「黒髪の子が好みだったりするのかな…」 ("Could it be that I have a thing for black-haired girls…?", V02 i0134 P4). No name falls; Shuri sits before her, and Mimi enters only by the sneeze of the next panel. A doubly hedged joke about her own fluster |
 | Mimi → Ibuki | Unsupported | The 「好きです!!」 ("I love you!!", V01 i0013 P1) is called out as a fan. Asked by Ritsu whether that person is a lover, she cries 「違うよ!!」 ("No!!", V04 i0164 P6); what she claims is to be Ibuki's idol |
 | Shuri → Ibuki | Unsupported | "Like a big sister", in her own words (V02 i0154 P2) |

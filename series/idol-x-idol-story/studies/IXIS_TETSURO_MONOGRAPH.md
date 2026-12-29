@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_TETSURO_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of Otoboshi Tetsurō at V12 i0197, narrow and bounded, for later synthesis and reconstruction assessment"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -115,7 +115,7 @@ Angry, he turns on his son with 「翼 おまえもおまえだ！」 ("Tsubasa,
 
 He built a one-floor office into a group and recognised a singer in a child in a park. At the pool he tells struggle from failure and joy from gift; of technique he says nothing. Two limits he names himself, that he could not bring Aria to sing with enjoyment and does not know how to treat his children. Aria adds that he may not see the talents in front of him. Both children have wanted his acknowledgement, and nothing shows that he knows it.
 
-At the end of V12 he knows of the placing, the fraud in the vote and the stake, and, from Nishiki, that Michiru demands to decide about work and pay without her parents, or else to retire (V12 i0009 P3). He is not shown to know that Karasu, paid by Tsubasa, has searched into Aria's birth, that a letter from Aria's mother has come to light, or that Tsubasa suspects some secret of his and means to clear him.
+At the end of V12 he knows of the placing, the fraud in the vote and the stake, and, from Nishiki, that Michiru demands to decide about work and pay without her parents, or else to retire (V12 i0009 P3). He is not shown to know that Karasu, paid by Tsubasa, has searched into Aria's birth, that a letter, in all likelihood from Aria's mother, has come to light, or that Tsubasa suspects some secret of his and means to clear him.
 
 Little of this is development. The adoption, the regret and the friendship are old facts disclosed late. Story time brings one reversal, in an old pattern: he trusted Nishiki's word, then Aria's. That he brings up Tsubasa unasked is new to the reader in V12; whether it is new in him is unknown.
 

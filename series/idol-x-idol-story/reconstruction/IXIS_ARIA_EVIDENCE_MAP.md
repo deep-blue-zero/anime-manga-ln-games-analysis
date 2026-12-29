@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ARIA_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Retrieval map of the observations that ground the V12 conduct model of Otoboshi Aria; no new literary findings"
 subject: "Otoboshi Aria (音星アリア), IXIS-P0003"
@@ -92,7 +92,7 @@ This map lists the observations on which the [conduct model of Aria at V12](IXIS
 | E45 | V11 i0108 P2 – i0109 P2 | Hitoe asks whether the vote alone decides | All thirteen | S3 | 「そうなります」 ("That is so"); an accident is possible; 「受け入れてください」 ("please accept it") | DS | R03 | Follows a public rule |
 | E46 | V11 i0123 P1; i0142 P1 | The Black Stars reach the temple | Black Stars; the children | S3 | Her childhood home named in a relative clause; 「実は私もここでお世話になっていました」 ("To tell the truth, I too was cared for here") | DS | R09 | No one asks |
 | E47 | V11 i0141 P5 | Soup of her childhood | None marked | S3 | 「葛念さんの味だ」 ("It's Katsunen-san's taste") | DS | R08, R09 | One line |
-| E48 | V12 i0014 P4 – i0016 P4* | A lost letter from her mother, a reporter's card | The old monk | S3 | Recalls being cast down; thanks him when told that she was loved; 「私が知りたいくらいですが…」 ("I should rather like to know myself...") | DS+DB | R09 | Letter not shown opened |
+| E48 | V12 i0014 P4 – i0016 P4* | A lost letter, in all likelihood from her mother, a reporter's card | The old monk | S3 | Recalls being cast down; thanks him when told that she was loved; 「私が知りたいくらいですが…」 ("I should rather like to know myself...") | DS+DB | R09 | Letter not shown opened |
 | E49 | V12 i0032 P4 – i0033 P4 | Koyuki and Hibana low in the vote | Kaede | S3 | 「負け癖がついてしまっている」 ("have got into a habit of losing") | DS | R02, R08 | Neither girl hears it |
 | E50 | V12 i0112 P2 – i0113 P2 | Tsumugi stopped her medicine | Kaede | S3 | Praise may have cornered her; 「私も明日直接話してみます」 ("I'll try talking to her directly tomorrow, too") | DS | R04, R02 | Her own praise not named |
 | E51 | V12 i0121 – i0125 P1* | Tsumugi laughs beside Anon | Yuri, Anon | S3 | 「杞憂だったのかも」 ("Perhaps we worried for nothing"); keeps Yuri there; strokes Anon's head, 「ありがとう」 ("Thank you") | DS+DB | R04, R08 | No word of hers to Tsumugi drawn |

@@ -5,7 +5,7 @@ artifact_id: IXIS_TSUBASA_MONOGRAPH
 artifact_type: character_monograph
 subject_key: IXIS-P0034
 generation: IXIS-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Independently usable portrait of Otoboshi Tsubasa within V01 to V12"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -38,7 +38,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 Tsubasa is a managing director (専務) of Otoboshi Music, the firm that his father founded, and the founder's only natural child. He was an idol himself, at the head of a group of five that was dissolved three years after its debut. His sister by adoption, Otoboshi Aria, is a singer known throughout the world. She has gathered sixteen contestants on a ship in order to form an idol group and lets the public watch. Tsubasa comes aboard unannounced, calls himself one of the producers, makes himself a judge, and interferes. Over nine volumes he demands debuts for two trainees of the firm, has a rumour carried to a contestant to spoil her nerve, instructs onlookers to vote as he does, offers another contestant a finished song, has votes bought for her, and pays a journalist to dig up his sister's birth. Almost all of it fails, and much of the failure is funny.
 
-So far he is a stock figure, the jealous heir. What the later volumes disclose makes a more exact account possible.
+So far he is known only as a jealous heir. What the later volumes disclose makes a more exact account possible.
 
 **The claim.** Tsubasa treats worth as something that one person confers on another. Above him stand people who could confer it on him, first of all his father, and to them he can only listen for a word that does not come. Below him stand people on whom he can confer it, and toward them he acts as the giver: he selects, backs, grants, pays, forgives and threatens to withhold. Between the two positions he often hears accurately what a singer is worth, and he says a good opinion aloud when it serves what he wants or touches nothing that he wants. In the one clear case where it would have worked against him he keeps it back, as one keeps back a favour that has a price. The president's chair, which he openly wants, belongs to the same picture. His father once told him that it would not go to him for being his son (V10 i0100 P4), and since then the chair has been a verdict on him as well as an office.
 
@@ -380,7 +380,7 @@ He does not know, as far as is shown, that Kaede has kept a recording of Michiru
 
 ## 15. What may be expected of him
 
-The table gives conditional expectations for situations close to those on the pages. No tested model stands behind it.
+The table gives conditional expectations for situations close to those on the pages. An operational [model](../reconstruction/IXIS_TSUBASA_MODEL_V12.md) has since been built and tested as a separate document; it does not certify this table.
 
 | Situation | What he is likely to see in it | Likely conduct | What would change it | Support |
 |---|---|---|---|---|

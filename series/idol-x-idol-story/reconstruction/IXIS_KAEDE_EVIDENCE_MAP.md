@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KAEDE_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Observations that ground the operational model of Kaede; no new findings on the work"
 source_boundary: "Japanese collected volumes V01–V12, V12 to i0197"
@@ -80,7 +80,7 @@ This table lists the observations on which the [operational model](IXIS_KAEDE_MO
 | KD32 | V02 i0018 P3–i0019 P4, i0030–i0031 | Karin introduces herself on a monitor | Aria | K1 | Why was she passed; compares her with Aria at fourteen; 「…綺麗な色だといいわね」 ("...I hope it's a beautiful colour") | DS | R05 | Hope or irony |
 | KD33 | V03 i0055 P2–i0058 P1 | Minutes before Karin's first show | Karin, alone (Mimi unseen) | K1 | Defied three times, she goes on twice, harder: 「デビュー5人の中に」「あなたが入れるわけないでしょう!?」 ("There's no way you'd / get in among the five who debut, is there!?"), 「恥をかくのはあなたなのよ?」 ("The one who's put to shame will be you, you know?"); asked about the other eleven: 「…ちが」「それは…」 ("...No / that's...") | DS | R05, R06 | Fear, shame or professional verdict |
 | KD34 | V03 i0067 P3, i0068 P2 | Karin sings | Nobody | K1 | Stands at the back among the public; a hand rises before her mouth | DB | R05 | Meaning open |
-| KD35 | V04 i0010 P3, i0023 P1 | After the shows | Eight entrants; hall | K1 | Praises every team in one sentence, Karin's too, in her hearing; no word or smile when Aria calls Karin's singing free | DS, DB | R05, R09 | – |
+| KD35 | V04 i0010 P3, i0023 P1 | After the shows | Eight entrants; hall | K1 | Praises every team in one sentence, Karin's too, in her hearing; no word or smile when Aria says that Karin looked as though she were beating her wings freely | DS, DB | R05, R09 | – |
 | KD36 | V05 i0010 P4–i0012 P3 | On the way to Karin's graduation | Karin | K2 | 「私も客席から見てた」 ("I was watching too, from the audience"); asked for more: 「他に何があるっていうの?」 ("What else is there supposed to be?"), a blush, then footage for the programme | DS, DB | R05, R06 | Karin takes her question back |
 | KD37 | V05 i0103 P2, i0106 P2 | Karin breaks while singing against Aria | Karin, room | K2 | A sigh; looks after her, no word, no step | DB | R06 | Meaning of the sigh UNRESOLVED |
 | KD38 | V09 i0129 P2–i0130 P4 | Karin is about to sing and calls her back | Aria, Karin, Tetsurō | K2 | 「私は見ていない方がいいでしょ？」 ("It's better if I'm not looking, isn't it?"); no answer to Karin; stays at Tetsurō's word | DS, DB | R06 | For whom it is better is not said |

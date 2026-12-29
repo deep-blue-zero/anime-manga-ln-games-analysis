@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_URARA_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of Todoroki Urara at the boundary V12 i0197: how she reckons with audiences and rules, what she needs from other people's judgement, her flight from a dancers' camp, her dealings, speech and public roles, what changed and what came to light late; no operational model, nothing beyond V12"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -279,7 +279,7 @@ What she lives on is not said. Friends outside the audition do not occur, apart 
 
 **Only came to light.** The flight, the skill, the years of dancing behind others, the calculation with the cow and the wish for a dome belong to the time before V01. V05 and V09 disclose them; they do not add anything to her. The third place in the viewers' vote is, by Aria's guess, a late yield of what she had built up, the old video included. The fall from fourth to seventh in the running vote of V12 (i0034, i0178) follows a broadcast that is still showing earlier months. None of this is development.
 
-**Changed for a time.** In V05 she speaks up, against her own thought that she has no right to, and offers to give up her seat (i0047 P4, i0049–i0050); after Ibuki's rebuke (i0054) she keeps it; Aria notices before the match: 「ずいぶん変わりましたね」 ("You've changed a good deal") (V05 i0145 P1). In V06 she wins. In V08 a single post undoes much of it, and in V10 she says so herself: she had thought she had shaken it off. At V06 this confidence had not yet been tried by the thing she feared.
+**Changed for a time.** In V05 she speaks up, against her own thought that she has no right to, and offers to give up her seat (i0047 P4–i0050); after Ibuki's rebuke (i0054) she keeps it; Aria notices before the match: 「ずいぶん変わりましたね」 ("You've changed a good deal") (V05 i0145 P1). In V06 she wins. In V08 a single post undoes much of it, and in V10 she says so herself: she had thought she had shaken it off. At V06 this confidence had not yet been tried by the thing she feared.
 
 **Changed as far as the pages reach.** Four differences can be set side by side without joining the lists of ranks into a curve.
 

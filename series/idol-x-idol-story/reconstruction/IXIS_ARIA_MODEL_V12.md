@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ARIA_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -17,7 +17,7 @@ continuity: "Japanese manga, collected volumes; the only continuity admitted"
 source_boundary: "V01–V12, to V12 i0197, Japanese digital edition"
 temporal_boundary: "V01 i0008 to V12 i0164"
 basis_commit: b111c0f564f3d5158a80ee32f4eb43c2870968c5
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: ["Japanese page text", "drawn conduct and face"]
 excluded_evidence: "Later volumes, translations, adaptations and other works; singing and voice as performance"
 authority_scope: "Conditional expectations about Aria's conduct and written speech; no finding about the work"
@@ -79,7 +79,7 @@ These recur in all three states or in at least three independent settings.
 |---|---|---|---|---|
 | **S1** `Aria@selection-and-camp` | V01 i0008 – V08 i0197 | Frank about persons; her own measures go to colleagues or to an uninvolved entrant | Hitoe's and Ritsu's debuts are demanded (V04); Anon's loss (V06) | None shown: complete at the start |
 | **S2** `Aria@final` | V09 i0068 – V11 i0048 | Three personal pardons, each with a part left out; open contradiction of her father | From V10: false votes, arranged debut, the stake | UNRESOLVED. Kaede's demand to change (V07 i0154) and E25 precede it; no page joins them to the pardons |
-| **S3** `Aria@V12` | V11 i0056 – V12 i0164 | Host, organiser, guest at her childhood home; worries go to Kaede | A letter from her mother has turned up; a weekly asks about her birth | CONTEXT: no assessment is judged |
+| **S3** `Aria@V12` | V11 i0056 – V12 i0164 | Host, organiser, guest at her childhood home; worries go to Kaede | A letter with the name Kimura Ai, in all likelihood her mother's, has turned up; a weekly asks about her birth | CONTEXT: no assessment is judged |
 
 **Late disclosure, not change** (REVEALED_NOT_NEW): she lived by song alone (V08 i0186), had wished to debut in a group (V08 i0153), had meant to drop Anon (V07 i0193), grew up beside a temple (V11 i0123) and had letters from her mother (V12 i0014).
 

@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_URARA_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.2"
-model_version: "1.2"
+version: "1.3"
+model_version: "1.3"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -16,7 +16,7 @@ analysis_subject_id: null
 state: "Urara@V12"
 continuity: "Manga ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！, Japanese collected volumes"
 source_boundary: "IXIS-JP-V01-W01 to IXIS-JP-V12-W01; the end of the supply and not of the work"
-temporal_boundary: "V01 i0184 to V12 i0197, the eve of the festival; earlier years only as disclosed"
+temporal_boundary: "V01 i0184 to V12 i0197, the first day of the festival; earlier years only as disclosed"
 basis_commit: b111c0f564f3d5158a80ee32f4eb43c2870968c5
 inspection_lanes: ["still page image: fourteen pages", "page notes and readings: all other pages"]
 excluded_evidence: "Adaptations, translations, author statements, later chapters: outside the corpus. Character sheets: outside the story, used for identity only"

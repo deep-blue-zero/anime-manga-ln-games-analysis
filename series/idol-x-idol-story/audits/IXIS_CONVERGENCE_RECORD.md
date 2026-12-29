@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_CONVERGENCE_RECORD
 artifact_type: convergence_record
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Comparison of the portraits and specialist studies with one another, the reconciliation and the ledgers at V12: contradictions settled or open, general findings as tested, count of the thirteen, review of duties, bounds of a synthesis"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -267,7 +267,7 @@ The eleven points of the reconciliation, [§13](../checkpoints/IXIS_LONGITUDINAL
 
 **Independence.** Readers, authors, reviewers and integrator are agents of one and the same model family, so that a shared bias is not excluded. The coding of the 125 statements in Study 1 was recounted and not repeated; that of the thirteen has not been repeated either.
 
-**The check of these entries.** The corrections entered in the portraits, studies, readings, ledgers and reconciliation at this stage, their new rows, and this record were at first without an independent reader. One who had written none of them has since compared them with the page notes, recounted the figures and opened four native pages: V05 i0193, V10 i0074, V12 i0004 and i0160. The result was one grave finding, eight others and five notes. The grave one lay in §5 of this record, which had given Ritsu's word 「ミュートしてた」 ("I'd muted it") an object that the page does not have. An integrator tested each finding on the page note and opened V05 i0024, V10 i0074, V12 i0160 and i0188; all held, one was entered with a more cautious wording, and none changes a class in §5, an argument in §7.1 or a thesis. What changed stands in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts), from "Ritsu's mute" on. These last corrections have had no independent reader. The three things that the check of the second round did not cover are named in the [acceptance record](IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md#s4).
+**The check of these entries.** The corrections entered in the portraits, studies, readings, ledgers and reconciliation at this stage, their new rows, and this record were at first without an independent reader. One who had written none of them has since compared them with the page notes, recounted the figures and opened four native pages: V05 i0193, V10 i0074, V12 i0004 and i0160. The result was one grave finding, eight others and five notes. The grave one lay in §5 of this record, which had given Ritsu's word 「ミュートしてた」 ("I'd muted it") an object that the page does not have. An integrator tested each finding on the page note and opened V05 i0024, V10 i0074, V12 i0160 and i0188; all held, one was entered with a more cautious wording, and none changes a class in §5, an argument in §7.1 or a thesis. What changed stands in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts), from "Ritsu's mute" on. These last corrections have since been checked by another independent reader ([final validation](IXIS_FINAL_VALIDATION.md)); two wordings, one in the synthesis and one in an erratum, had to be repaired. The three things that the check of the second round did not cover are named in the [acceptance record](IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md#s4).
 
 **Horizon.** V12 i0197. "Not shown" means that no page consulted shows it.
 

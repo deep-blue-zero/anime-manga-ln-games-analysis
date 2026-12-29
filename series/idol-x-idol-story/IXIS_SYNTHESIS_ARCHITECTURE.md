@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: IXIS-G1
-version: "1.9"
+version: "1.10"
 status: canonical
 authority_scope: "One-lane idol-manga longitudinal architecture and derived-use contract, stabilized at sequential completion"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -125,7 +125,7 @@ Production order: source binding and authorized OPEN run → ordered volume read
 
 Within the stage of studies the order is this. Missing rows are entered before a text that rests on them is accepted. Portraits and Studies 2 and 3 depend on nothing further and may run side by side. Studies 1 and 4 may be drafted beside the portraits and are accepted only after comparison with the portraits of the people they treat. Convergence needs all four studies and all portraits, or a recorded reason for each that is missing; synthesis needs convergence; a reconstruction needs the accepted portrait of its person and stands outside the literary synthesis.
 
-At V12 the gates up to and including specialist readiness are passed: [sequential completion](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), [readiness](audits/IXIS_SPECIALIST_READINESS_AUDIT.md). The stage of studies is complete: twenty-one portraits and Studies 1 to 4 are accepted, Studies 1 and 4 after comparison with the portraits. The gate of convergence is passed as well: the [convergence record](audits/IXIS_CONVERGENCE_RECORD.md) says what was compared, which conflicts were settled and how, which stay open, and what a synthesis may argue. The [integrated synthesis](studies/IXIS_SERIES_SYNTHESIS.md) was written after it and is accepted, with limits that the [acceptance record](audits/IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md#synthesis) names; the reviews that §8 asks for before synthesis and before release stand [there](#architecture-reviews-at-the-end-of-the-first-pass). Final validation is the next gate; it and the freeze are open.
+At V12 the gates up to and including specialist readiness are passed: [sequential completion](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), [readiness](audits/IXIS_SPECIALIST_READINESS_AUDIT.md). The stage of studies is complete: twenty-one portraits and Studies 1 to 4 are accepted, Studies 1 and 4 after comparison with the portraits. The gate of convergence is passed as well: the [convergence record](audits/IXIS_CONVERGENCE_RECORD.md) says what was compared, which conflicts were settled and how, which stay open, and what a synthesis may argue. The [integrated synthesis](studies/IXIS_SERIES_SYNTHESIS.md) was written after it and is accepted, with limits that the [acceptance record](audits/IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md#synthesis) names; the reviews that §8 asks for before synthesis and before release stand [there](#architecture-reviews-at-the-end-of-the-first-pass). The final validation is passed with limits: the [record](audits/IXIS_FINAL_VALIDATION.md) gives the seven verdicts, what each leaves open, and what nobody has read independently. The freeze is the next gate and is open.
 
 | Gate | Acceptance condition |
 |---|---|
@@ -177,6 +177,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.7 | 2026-12-29 | State of production only: the portraits and studies compared with one another, with the reconciliation and with the entries of the ledgers; gate of convergence passed ([record](audits/IXIS_CONVERGENCE_RECORD.md)). The sentence of §4 on thin homes brought up to date. No duty, dimension, study or gate changed. |
 | 1.8 | 2026-12-29 | State of production only: §7 names the eighteen tested models and links the [coverage record](reconstruction/IXIS_RECONSTRUCTION_COVERAGE.md). Synthesis stays the next gate. No duty, dimension, study or gate changed. |
 | 1.9 | 2026-12-29 | State of production: the integrated synthesis accepted and linked, the gate of synthesis passed. The reviews before synthesis and before release entered below. The row on reconstruction in §4 names the tested models. No duty, dimension, study or gate changed. |
+| 1.10 | 2026-12-29 | State of production: the final validation carried out and its [record](audits/IXIS_FINAL_VALIDATION.md) linked; three results of the review before release lowered or limited. No duty, dimension, study or gate changed. |
 
 ### Architecture reviews at the end of the first pass
 
@@ -198,7 +199,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 5.9 time, knowledge, continuity | End of §2, §§6.1 and 10.3; the calendar is left to Study 2 | SATISFIED |
 | 5.10 contradiction | §1 for the order of authority, §12 for the rivals | SATISFIED |
 | 5.11 dependencies, 5.14 reasoning, 5.15 states | §§1 and 14, front matter | SATISFIED |
-| 5.12 extension, 5.13 gates | This document and the entrypoint. No extension is due; validation and freeze are open | 5.12 SATISFIED, 5.13 PARTIALLY_SATISFIED |
+| 5.12 extension, 5.13 gates | This document and the entrypoint. No extension is due; the freeze is open | 5.12 SATISFIED, 5.13 PARTIALLY_SATISFIED |
 
 *Does it carry the dimensions of §4?*
 
@@ -209,17 +210,17 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Directed relationships, units and rivalries | §7, the group in §§7.5 and 8.4 | SATISFIED |
 | Stage persona and offstage conduct | §8 | SATISFIED |
 | Ordinary, school and working life | §11 | SATISFIED for ordinary life; school TOO_THIN here, as on the pages before V05, and carried by Study 4 and the portraits |
-| Japanese speech and register | §§5.4, 8.3 and 12.1; forms of address in Study 4 | SATISFIED |
+| Japanese speech and register | §§5.4 (本当は, "in truth") and 8.3 (大丈夫, "I'm all right"); speech towards different hearers and forms of address left to Study 4, as §13 says | PARTIALLY_SATISFIED here, SATISFIED with Study 4 |
 | Page composition, comic timing, gags | §9 | SATISFIED |
-| Depicted performance, lyrics, audience | §§9.1 and 9.3 | SATISFIED |
+| Depicted performance, lyrics, audience | §§9.1 and 9.3; lyrics only in passing (§§4.2, 5.1, 7.5) and carried by Study 3 | SATISFIED for performance and audience; lyrics TOO_THIN here |
 | Idol work and its institutions | §§4.1, 8.4 and 10 | SATISFIED |
-| Contexts of ethics, money, pressure | §§8.2, 8.4, 10.3 and 11.4 | SATISFIED for money, consent and pressure; appearance TOO_THIN. It has no paragraph here or in Study 2, and what there is of it stands in Study 4 and in single portraits, among them those of Ibuki, Karin and Suzu. No argument rests on it; the repair belongs to the next revision of Study 2 |
+| Contexts of ethics, money, pressure | §§8.2, 8.4, 10.3 and 11.4 | SATISFIED for money, consent and pressure; the contract has one clause (§11.4); workload is not treated here and stands in Study 2, §12, hostile posts in the portraits of Urara and Karin; appearance TOO_THIN. It has no paragraph here or in Study 2, and what there is of it stands in Study 4 and in single portraits, among them those of Ibuki, Karin and Suzu. No argument rests on it; the repair belongs to the next revision of Study 2 |
 | Real-world industry and genre, adaptations | Excluded | NOT_APPLICABLE |
 | Reconstruction | Separate, §7 of this document; the synthesis used no model | NOT_APPLICABLE |
 
-*Does any document rest on a superseded claim?* None was found. No claim is superseded as a whole. Of the 147 claims ten are HISTORICAL_ONLY at V12. The synthesis and the models name no claim by its number, and of the portraits and studies only the portrait of Ritsu names one of the ten: it cites IXIS-C0079, on her relief in V05, for V05, which its row in the claim ledger allows. The [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md) names IXIS-C0089 beside later evidence and lists the theses on single volumes as such. A search of portraits, studies, synthesis and models for the wordings that its §12 corrects found none still in use. The accepted readings that were corrected in place say so; the others keep their wording and are to be used with that list.
+*Does any document rest on a superseded claim?* None was found. No claim is superseded as a whole. Of the 147 claims ten are HISTORICAL_ONLY at V12. The synthesis and the models name no claim by its number, and of the portraits and studies only the portrait of Ritsu names one of the ten: it cites IXIS-C0079, on her relief in V05, for V05, which its row in the claim ledger allows. The [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md) names IXIS-C0089 beside later evidence and lists the theses on single volumes as such. A search of portraits, studies, synthesis and models for the wordings that its §12 corrects found one still in use, in the model of Ritsu, on the object of "muted"; it is repaired. The accepted readings that were corrected in place say so; the others keep their wording and are to be used with that list.
 
-This review was made by the integrator who entered the synthesis and has had no independent reader.
+This review was made by the integrator who entered the synthesis. An independent reader has since checked it against the synthesis; three results in the second table were lowered or limited and one survivor was found.
 
 ## 9. Execution and retrieval
 

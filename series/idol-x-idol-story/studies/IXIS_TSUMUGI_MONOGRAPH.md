@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_TSUMUGI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of Futaba Tsumugi (IXIS-P0020) from the complete Japanese collected volumes V01 to V12, at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -92,7 +92,7 @@ Thus the typical decision contains a real regard for others and is not identical
 
 Her reasoning, when it is spoken out, starts from acts and precedents. What people have done counts for more with her than what they feel at the moment. Her sister has shouted that she wants her life back, and Tsumugi thinks: 「でもユウちゃんがどんなに私のことを嫌いになっても」「私にしてくれたことは変わったりしない!」 ("But however much Yuu-chan may come to hate me, / what she did for me doesn't change!") (V06 i0172 P2). She does not argue that Yuri cannot mean it. She allows for the hatred and sets a ledger of deeds against it. The same habit shows when, once her memory has been jogged, she corrects Yuri's story of the zoo point by point (V07 i0086–i0087), and in the way she keeps other people's useful sentences. A term from the voice teacher solves a puzzle for Anon, 「それグルーヴって言うんだと思う」 ("I think that's what they call groove") (V04 i0134 P3). The doctor's and Mimi's explanation, that everybody is afraid, becomes the ground on which she can own to being afraid herself (V03 i0137–i0138).
 
-The habit has a weak side. A single case can convince her. In V12 one forgotten dose, one day on which the voice seemed clearer and one remark by a friend are enough for a rule, that she sings better without the medicine (V12 i0107 P2–P3, i0110 P3). As an observation it is sound, for the doctor confirms that hoarseness can be a side effect (V12 i0111 P4). The conclusion drawn from it sets aside a case that she knew much better, the months of coughing after the earlier stop. She has the evidence against herself and does not mention it until the matter is over. Her intelligence is practical and honest about particulars, and it bends where a gain in voice promises a safer place.
+The habit has a weak side. A single case can convince her. In V12 one forgotten dose, one day on which the voice seemed clearer and one remark by a friend are enough for a rule, that she sings better without the medicine (V12 i0107 P2–P3, i0110 P3). As an observation it may be sound: after the visit to the doctor it is reported that such a medicine can make the voice hoarse (V12 i0111 P4, a balloon without a tail, by the next page most probably Kaede's). The conclusion drawn from it sets aside a case that she knew much better, the months of coughing after the earlier stop. She has the evidence against herself and does not mention it until the matter is over. Her intelligence is practical and honest about particulars, and it bends where a gain in voice promises a safer place.
 
 <a id="s5"></a>
 

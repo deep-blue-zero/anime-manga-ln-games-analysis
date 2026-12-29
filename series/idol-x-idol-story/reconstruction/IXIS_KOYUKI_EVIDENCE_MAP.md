@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KOYUKI_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Retrieval map of the observations that ground the model of Koyuki; no new findings"
 source_boundary: "Japanese collected volumes V01-V12"
@@ -95,7 +95,7 @@ The map lists the occasions on which the [model](IXIS_KOYUKI_MODEL_V12.md) rests
 | C01 | V12 i0176 P4–i0177 P3 | She argues before seven although her own place hangs on it | Training rule T07; prediction P11 CONTRADICTED | T07 withdrawn in its old extent; R05 and R06 divide the field |
 | C02 | V11 i0191 P2 | "Sorry" after a failure that Karin puts to all | T03, clause on verdicts for the whole team | Clause withdrawn |
 | C03 | V11 i0191 P3–P6 | She breaks off and rests from the group; no work alone | T06 as a standing disposition | R08 bound to K2 |
-| C04 | V03 i0129 | In the second attack she stands off, looking on | R04 | Named exception; others are at Tsumugi's side |
+| C04 | V03 i0129 | In the second attack she looks on, alarmed, beside Mimi and is not shown going to her | R04 | Named exception; others are at Tsumugi's side |
 | C05 | V09 i0120 | A post tells the public that Karin looks lonely after all | R04, discretion | Named exception; consent not shown |
 | C06 | V08 i0177 P3; V05 i0034 P5 | "I don't know" and "I'm all right" are not the whole truth | R02, "no untruth" | Rule states it |
 | C07 | V12 i0042 P1 | To a voter not polite forms but the raised idol voice | Speech; P16 | Added to the register matrix |

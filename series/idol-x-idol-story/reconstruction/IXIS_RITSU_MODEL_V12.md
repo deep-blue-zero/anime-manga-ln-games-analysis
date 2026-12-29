@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_RITSU_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -17,7 +17,7 @@ continuity: "Manga, Japanese collected volumes, single continuity"
 source_boundary: "Japanese collected volumes V01–V12 as registered in the source inventory"
 temporal_boundary: "V01 to V12, last page read i0197 of V12; the work is not finished at this point"
 basis_commit: b111c0f564f3d5158a80ee32f4eb43c2870968c5
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: ["printed page: written dialogue and drawn conduct"]
 excluded_evidence: "Later volumes, adaptations and translations (outside the boundary); generated text (never evidence); voice, singing and dancing (not recoverable from a page)"
 authority_scope: "Behavioral constraints for Ritsu at the named states; the literary interpretation stays with the portrait"
@@ -426,7 +426,7 @@ Decision fidelity ranks before surface fidelity. A line that sounds like Ritsu a
 
 **Toward Yuri.** Tactless by error in V03, generous in V05, a pupil and keeper of her secret from V11 i0174.
 
-**Toward Aria.** Brief politeness, curiosity about intentions, complaint only behind her back. After V11 i0019 she has Aria's promise.
+**Toward Aria.** Brief politeness, curiosity about intentions, complaint only behind her back. After V11 i0019 P3 she has Aria's promise that the audition will not be stopped as long as Aria is there.
 
 **Toward Shiori and Shuri.** Easy trust. Shiori has rescued her on the air (O35); Shuri is the name she offers for the lead (O06).
 
@@ -478,7 +478,7 @@ Decision fidelity ranks before surface fidelity. A line that sounds like Ritsu a
 2. What she does on learning that her debut was demanded and traded. Nothing comparable is shown.
 3. Whether she would put a friend's debut before her own. Yielding an office is no evidence for it.
 4. Whether the resignation is over. Past, by her tense and her wish: MODERATE.
-5. Whether "muted" covers her own old hope as well as the juniors. Not said.
+5. What "muted" covers, the news of the juniors, her own old hope or both. The word has no object (V12 i0160 P5).
 6. Why she was watching a video of Mimi's former group (V04 i0162) and what she held back before saying good night (V04 i0093).
 
 A continuation that lets Mimi know of the relief, or lets Ritsu know of the bargain or of Hitoe's goal, adds an event and leaves the model's knowledge boundary.
