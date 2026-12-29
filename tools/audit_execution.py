@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Run every discovered regression test against the exact audited snapshot.
+"""Run the discovered regression tests against the exact audited snapshot.
 
-Every audit runs every test; nothing is selected or skipped by path. The
-report records per-test timings for the audit summary.
+Every test runs by default. With ``--scope auto``, a commit that changes only
+analytical content leaves the tests in ``DEFERRED_FOR_CONTENT`` to main's own
+audit, which always runs every test. The report names the deferred tests and
+records per-test timings for the audit summary.
 """
 from __future__ import annotations
 
@@ -15,6 +17,38 @@ from pathlib import Path
 
 from audit_timing import AuditTimer, report_path, write_report
 from character_index_core import DomainError, FULL_COMMIT_RE, run_git
+
+# The paths an analytical change may touch. The repository's own tools, tests
+# and controls all live elsewhere.
+CONTENT_ROOTS = ("series/", "studies/", "characters/")
+CONTENT_FILES = frozenset({"CHARACTER_ANALYSIS_INDEX.md", "governance/MANGA_ANIME_CORPUS_INDEX.md"})
+# Slow tests that such a change does not need before it merges. The first three
+# repeat a stage the validator already runs on the same commit; the others clone
+# the repository to exercise the preflight tooling.
+DEFERRED_FOR_CONTENT = frozenset({
+    "test_character_index_v2.LiveCurationTests.test_current_registry_satisfies_live_discovery_contract",
+    "test_project_initiation_gate.ProjectInitiationGateTests.test_current_repository_examples_remain_compatible",
+    "test_reconstruction_capability.IntegrationControlTests"
+    ".test_live_production_registry_and_index_follow_the_activation_contract",
+    "test_analytical_preflight.AnalyticalPreflightTests.test_cli_fixture_does_not_mix_unpublished_reconstruction_outputs",
+    "test_analytical_preflight.AnalyticalPreflightTests.test_cli_fixture_from_a_policy_amending_checkout",
+    "test_analytical_preflight.AnalyticalPreflightTests.test_cli_pending_then_materialized_integration",
+})
+
+
+def content_only(root: Path, commit: str) -> bool:
+    """Whether a commit differs from main only in analytical content.
+
+    Any doubt means no. A commit main already contains has no difference left,
+    so main's audits always run every test.
+    """
+    try:
+        base = run_git(root, "merge-base", commit, "refs/remotes/origin/main").decode("ascii").strip()
+        changed = run_git(root, "diff", "--name-only", "--no-renames", "-z", base, commit, "--")
+    except DomainError:
+        return False
+    paths = [path for path in changed.decode("utf-8", "replace").split("\0") if path]
+    return bool(paths) and all(path.startswith(CONTENT_ROOTS) or path in CONTENT_FILES for path in paths)
 
 
 def flatten(suite):
@@ -49,9 +83,16 @@ def main(argv=None) -> int:
     parser.add_argument("--repo", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--snapshot", choices=("index", "commit"), default="index")
     parser.add_argument("--commit")
+    parser.add_argument("--scope", choices=("full", "auto"), default="full",
+                        help="auto: defer DEFERRED_FOR_CONTENT when the commit changes only analytical content")
+    parser.add_argument("--print-scope", action="store_true",
+                        help="print what --scope auto selects for --commit, content or full, and run nothing")
     parser.add_argument("--report-json", type=Path)
     args = parser.parse_args(argv)
     root = args.repo.resolve()
+    if args.print_scope:
+        print("content" if args.commit and content_only(root, args.commit) else "full")
+        return 0
     timer = AuditTimer()
     report = {"schema": "repository-test-execution/v2", "outcome": "failure", "snapshot": args.snapshot, "commit": args.commit}
     output = None
@@ -66,8 +107,8 @@ def main(argv=None) -> int:
                 raise DomainError("test checkout does not match the audited commit")
             run_git(root, "diff", "--exit-code", "HEAD", "--")
         else:
-            if args.commit:
-                raise DomainError("--commit is valid only with --snapshot commit")
+            if args.commit or args.scope != "full":
+                raise DomainError("--commit and --scope auto are valid only with --snapshot commit")
             run_git(root, "diff", "--exit-code", "--")
         loader = unittest.TestLoader()
         suite = timer.call("discovery", loader.discover, str(root / "tools/tests"), pattern="test_*.py")
@@ -76,12 +117,17 @@ def main(argv=None) -> int:
         ids = [test.id() for test in flatten(suite)]
         if not ids or len(ids) != len(set(ids)):
             raise DomainError("empty or duplicated test discovery")
-        report["discovered_tests"] = len(ids)
-        print(f"EXECUTION: full ({len(ids)} tests)", flush=True)
+        deferred = []
+        if args.scope == "auto" and content_only(root, args.commit):
+            deferred = sorted(DEFERRED_FOR_CONTENT.intersection(ids))
+            suite = unittest.TestSuite(test for test in flatten(suite) if test.id() not in DEFERRED_FOR_CONTENT)
+        report.update(discovered_tests=len(ids), deferred=len(deferred), deferred_tests=deferred)
+        print(f"EXECUTION: {'content change' if deferred else 'full'} ({len(ids) - len(deferred)} tests, "
+              f"{len(deferred)} deferred to main's audit)", flush=True)
         result = timer.call("regressions", execute_suite, suite)
         report.update(tests_run=result.testsRun, failures=len(result.failures), errors=len(result.errors), skipped=len(result.skipped), expected_failures=len(result.expectedFailures), unexpected_successes=len(result.unexpectedSuccesses), tests=result.timings)
-        if result.testsRun != len(ids):
-            raise DomainError("test execution did not cover every discovered test")
+        if result.testsRun != len(ids) - len(deferred):
+            raise DomainError("test execution did not cover every selected test")
         success = result.wasSuccessful() and not result.skipped
         report["outcome"] = "success" if success else "failure"
         return 0 if success else 1
@@ -95,6 +141,7 @@ def main(argv=None) -> int:
             write_report(root, output, report)
         summary = {key: report[key] for key in ("outcome", "seconds")}
         summary["tests_run"] = report.get("tests_run", 0)
+        summary["deferred"] = report.get("deferred", 0)
         summary["slowest_tests"] = sorted(report.get("tests", []), key=lambda row: row["seconds"], reverse=True)[:20]
         summary["git_in_process"] = report.get("git_in_process", {})
         print("TEST_EXECUTION_SUMMARY: " + json.dumps(summary, sort_keys=True), flush=True)
