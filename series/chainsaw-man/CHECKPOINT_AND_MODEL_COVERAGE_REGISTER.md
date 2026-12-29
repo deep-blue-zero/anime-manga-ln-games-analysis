@@ -1196,6 +1196,15 @@ These entries correct the [V22 reading](readings/CM_JP_V22_READING.md) and the l
   3. **Dependencies, §5.5.1 Role Gaps, & Project-Local `CM-MC` Updates (`0` `studies/` Files):** Added **`CM-DEP-0102`–`0107`**; upgraded **`CM-RG-0059`** (`THEMATIC_CONCEPT_ERASURE_HUMAN_REINVENTION_AND_PRIMAL_CEILINGS`, `V08_V23`) → **`QUALIFIED_PENDING`** (`23` character monographs + **`5` thematic studies `QUALIFIED_PENDING`**, ALL `NOT_YET_AUTHORED`, **`0` `studies/` files**); retained `0038, 0046, 0049, 0057, 0058` deferred pending `V24` (`0` `CM-MC-0028` minted); updated strictly the **`10` returning `CM-MC` rows** (`0001, 0013` [`S6: SPARSE → EXT`], `0014, 0015, 0016, 0019` [`S6: WITHHELD → EXT`], `0020, 0021, 0022, 0027`) while preserving all **`17` non-returning `CM-MC` rows `100.00%` byte-identical** and `100%` of Steward-restored bounds verbatim (`C10 = NOT_ASSESSED`).
 - **Next Permitted Operation & Final Cadence:** **`V24` (`CM-JP-V24` / `CM-WV-0024`)**, followed immediately by mandatory final post-`V24` checkpoint **`CM_CP17` (`V01_V24`)** and terminal sequential closeout **`CM-HO-0001`**.
 
+### Errata to `CM-TX-0024` and the V24 records (2026-12-29)
+
+These entries correct the live rows of `CM-TX-0024`. The [V24 reading](readings/CM_JP_V24_READING.md) keeps its accepted wording. The corrections rest on the committed records. No page was reinspected, no forecast label or total changes, and no new `CM-R` ID is used.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| The claim revised for Power: `CM-R-0281`, recorded as `CM-C-0015.v3` → `.v4`; the current row `CM-C-0015.v4`; V24 reading, "Power (`0015.v4`)" | `CM-C-0015` is Kobeni's recruitment claim and has only `.v1`, which stays current. Power's claim is `CM-C-0008`, last revised to `.v7` in V11. The V24 revision is `CM-C-0008.v7` → `.v8`. | CORRECTED in the live rows; read the V24 reading's `0015.v4` as `CM-C-0008.v8`. The text of the claim is unchanged. |
+| Earlier-volume locators in `CM-X-0156`, `CM-X-0157` and `CM-X-0159` | Per the accepted readings: the V19 ear sequence runs to its restoration at `i0146`, not `i0134`; the love-not-attack loophole is `V11 / i0175`, not `i0144`; Kokepī is crushed at `V12 / i0024`–`i0026`, not `i0020`; Pochita's hug dream is `V11 / i0186`–`i0187`, not `i0175`. | CORRECTED in the live rows. |
+
 ## Cross-Artifact Dependencies (`CM-DEP`)
 
 | Dependency ID | Upstream | Downstream | Trigger | Owner / Review | Disposition |
