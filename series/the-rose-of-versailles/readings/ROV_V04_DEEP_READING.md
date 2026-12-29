@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V04_DEEP_READING
 artifact_type: deep_reading
 generation: ROV-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Integrated reading of volume 04 at the volume 04 boundary"
 source_boundary: "ROV-JP-V04-W01; story evidence i0006-i0195, other images inspected as apparatus; volumes 01 to 03 as accepted; nothing later admitted"
@@ -82,7 +82,7 @@ At the other end stand a list of thirteen titles that counts the main work as ni
 
 The story takes up in morning sun, with two cries of pain from the Jarjayes house (i0006 p1). The page before it had shown André by night, meaning to carry Oscar until morning (V03/i0208); who received the two at home is left out. オスカル (Oscar, PROJECT_FORM) lies on her front in a loose shirt while the nurse, ばあや (“Nurse”), paints a wound on her arm. She asks for gentler hands and hears 「やさしくしてほしい人がこんなケガしてきますか！」 (“Does a person who wants gentleness come home with injuries like these!”) (i0006 p2 b2). Then she asks after アンドレ (André, PROJECT_FORM), who must have had the worst of it. The nurse has treated him, and beaten him too, for what happened to 「だいじなお嬢さまを…」 (“my precious young lady …”) (p3 b3). Beside his bandages a small handwritten note observes 「ナゼカ キズがふえている」 (“Somehow the injuries have multiplied”) (p4). No word or look of his on this page recalls that he kissed Oscar in the night, and nothing shows that she knows of it.
 
-What she does remember is printed. ロベスピエール (Robespierre, PROJECT_FORM) has come to Paris as an advocate, and a man in his company shouted 「近衛士官だと!?王妃の犬か!?」 (“A Guards officer!? The Queen's dog!?”). His name, which Robespierre spoke before her (V03/i0203 p5), is gone; the phrase is not (i0007 p1–p3). She does not think of her own cry for Fersen in the same room (V03/i0206). She may have forgotten it or put it away, or the page is keeping to the insult.
+What she does remember is printed. ロベスピエール (Robespierre, PROJECT_FORM) has come to Paris as an advocate, and a man in his company shouted 「近衛士官だと!?王妃のイヌか!?」 (“A Guards officer!? The Queen's dog!?”). His name, which Robespierre spoke before her (V03/i0203 p5), is gone; the phrase is not (i0007 p1–p3). She does not think of her own cry for Fersen in the same room (V03/i0206). She may have forgotten it or put it away, or the page is keeping to the insult.
 
 ロザリー (Rosalie, PROJECT_FORM) has waited up without a wink of sleep, as the nurse reports, and is crying behind a curtain (i0007 p4–i0008 p1). Oscar calls her to the bed and apologizes. Rosalie asks for nothing: that Oscar has come back safe is enough for her (i0009 p1). Oscar holds her head against her breast and says the kindest thing that she has to give: 「もしわたしがほんとうの男性だったら…」 (“If I were a real man …”), 「まちがいなくおまえを妻にするよ……ほんとだ」 (“I would without fail make you my wife …… truly”) (p3). At V03/i0131 she had answered Rosalie's unfinished avowal with 「わたしは女だ」 (“I am a woman”), a warning. The limit is the same here, and it is now spoken as a regret. The word “wife” also answers what Rosalie had left unsaid.
 

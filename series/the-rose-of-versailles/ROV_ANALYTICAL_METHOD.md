@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ROV-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Historical shōjo-manga method for one source lane; no narrative findings"
-source_boundary: "Reviewed against accepted Japanese volumes 01-03; the entrypoint records the reading high-water"
+source_boundary: "Reviewed against accepted Japanese volumes 01-06; the entrypoint records the reading high-water"
 canonical_home: series/the-rose-of-versailles/ROV_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -31,7 +31,7 @@ The [architecture](ROV_SYNTHESIS_ARCHITECTURE.md) defines where findings accumul
 
 The title is ベルサイユのばら. ベルサイユ is the katakana rendering of Versailles, a real place; ばら is "rose", written in hiragana. The title names a place and a flower; it does not establish who or what the rose is (a person, an epithet, a flower, an emblem, several of these or something else), whether the story stays at Versailles, or which period it covers. Those are open questions for the pages to answer.
 
-The setting was expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. Volume 01 confirms a French court setting from 1770, dated historical narration, and a gender role assigned to Oscar by her father. No revolution is shown to V03/i0208, though the narration names one ahead of the story (V02/i0059, V03/i0167), so that part stays an expectation. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) records what follows for the homes. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
+The setting was expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. Volume 01 confirms a French court setting from 1770, dated historical narration, and a gender role assigned to Oscar by her father. No revolution is shown to V06/i0162, though the narration names one ahead of the story (V02/i0059, V03/i0167, V06/i0146) and calls a revolt of nobles its prelude (V06/i0146), so that part stays an expectation. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) records what follows for the homes. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
 
 ## Historical-context boundary
 
@@ -109,7 +109,7 @@ L1 exact image/panel/balloon or caption supports disputed wording or form; L2 bo
 
 Raw pages, derivatives and private access data stay in the evidence plane. Git carries safe aliases, actual coverage and exclusions, limits and brief quotations only.
 
-Each major thesis records support, inferential warrant, strongest counterreading and falsifier. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes.
+Each major thesis records support, inferential warrant, strongest counterreading and falsifier. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes. A new formulation states the whole claim as it now stands, names its persons, and can be read without the older rows. A finding from one scene enters as evidence, or as a revision, under a live claim where one can hold it; a new claim is opened only where none can. A claim that a wider or stronger one takes over is merged into it by a revision that names the claim which carries it on. The carrying claim takes over what is still to be tested, each part with its own grade, state and rival, because later volumes test that claim alone.
 
 ## Complete volume and acceptance
 
@@ -119,7 +119,7 @@ A future `readings/ROV_VNN_DEEP_READING.md` carries `artifact_type: deep_reading
 
 Update source, person/relationship, history/framing/page-form and claim records and the current state together with acceptance. A justified "no material change" stays in the reading manifest rather than filler rows.
 
-Before acceptance the principal makes four closing checks on the finished text and rows, and the transaction records them. Each statement about a turned leaf or a facing page is held against the image numbers. Each sentence that refers to an earlier volume is held against the accepted reading of that volume. The falsifier of every live claim of an earlier volume is read against the new pages, and a claim without a falsifier is given one. Each older pattern row is continued with the new occurrences and counter-instances, or named as not continued.
+Before acceptance the principal makes four closing checks on the finished text and rows, and the transaction records them. Each statement about a turned leaf or a facing page is held against the image numbers. Each sentence that refers to an earlier volume is held against the accepted reading of that volume. The falsifier of every live claim of an earlier volume is read against the new pages, and a claim without a falsifier is given one. A claim that another carries on is not tested again. A claim that a semantic checkpoint lists by its ID as closed is tested only when a page brings back its person or its matter, and a question that it marks as dormant needs a new entry only then or at the end of the supplied volumes. At a checkpoint the word search for outside knowledge is run last, over the draft and its rows as well. Each older pattern row is continued with the new occurrences and counter-instances, or named as not continued.
 
 Write and review under the whole of the handoff contract's §15: English exposition, a parenthetical English translation directly after each Japanese quotation, impersonal third-person analysis, named subjects and recorded name evidence. Apply its §15.6 bounded editorial check across the opening, substantive middle, exit synthesis and each major relationship. Repair genericization, ambiguity and wrong attribution with evidence. Passing repository checks is not semantic acceptance.
 

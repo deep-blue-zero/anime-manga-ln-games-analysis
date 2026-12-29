@@ -127,7 +127,7 @@ Rebuilt from the rows with each volume; IDs only, and no source for a claim. Pos
 | Maria Christina (ROV-P0066) | — | — | — | — | — | — | — | — | — | — |
 | Maria Carolina (ROV-P0067) | — | — | — | — | — | — | — | — | — | — |
 | Madame Campan (ROV-P0068) | — | — | — | — | — | — | — | — | — | — |
-| Girodelle (ROV-P0069) | ROV-PO-0084 | ROV-S-0230 | ROV-K-0168 | ROV-V-0071 | ROV-PR-0049 | ROV-E-0246, ROV-E-0248 | ROV-E-0247, ROV-E-0249 | ROV-O-0230 | ROV-C0085, ROV-C0117, ROV-C0121, ROV-C0123, ROV-C0127, ROV-C0131, ROV-C0138, ROV-C0144 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0018, ROV-Q-0031, ROV-Q-0054, ROV-Q-0055 |
+| Girodelle (ROV-P0069) | ROV-PO-0084 | ROV-S-0230 | ROV-K-0168 | ROV-V-0071 | ROV-PR-0049 | ROV-E-0246, ROV-E-0248 | ROV-E-0247, ROV-E-0249 | ROV-O-0230 | ROV-C0085, ROV-C0117, ROV-C0121, ROV-C0123, ROV-C0127, ROV-C0131, ROV-C0137, ROV-C0138, ROV-C0144 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0018, ROV-Q-0031, ROV-Q-0054, ROV-Q-0055 |
 | Saint-Just (ROV-P0070) | — | — | — | — | — | — | — | — | — | — |
 | The Duke of Orléans (ROV-P0071) | ROV-PO-0087 | — | ROV-K-0118 | — | — | ROV-E-0189 | ROV-E-0188, ROV-E-0212 | — | ROV-C0087 | ROV-Q-0035, ROV-Q-0048 |
 | The official who orders the arrests (ROV-P0072) | — | — | — | — | — | — | — | — | — | — |
