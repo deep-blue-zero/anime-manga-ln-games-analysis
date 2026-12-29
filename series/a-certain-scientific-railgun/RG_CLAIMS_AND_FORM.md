@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Claims, counterreadings and form"
 artifact_id: RG_CLAIMS_AND_FORM
 artifact_type: claim_revision_and_form_register
 series: a-certain-scientific-railgun
-version: "2.11"
+version: "2.12"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_claims_and_form_register
 scope: "Claims, counterreadings and form"
-source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V12 complete & reconciled (2,781/2,781 spines accounted for, V01-V12 checkpoints frozen; 133p V03-V12 extras excluded; 74p V01-V12 front/back paratext technically verified; 2,574 cumulative main-chapter span pages across 88 accepted chapters V01_CH001-V12_CH088); historical V01-V12 claims/form/transactions partitioned losslessly under ledgers/ per RG_SYNTHESIS_ARCHITECTURE.md v1.4; RG-JP-V13 main chapters complete through finale V13_CH096 (@5-@230, 226/232 spines = V13_CH089 42p + V13_CH090 18p + V13_CH091 32p + V13_CH092 32p + V13_CH093 30p + V13_CH094 12p + V13_CH095 30p + V13_CH096 30p [26p Lane 1 @201-@226 + 4p segregated Lane 2 @227-@230]; 3,007 cumulative spines across V01-V13_CH096; 2,800 cumulative main-chapter span pages across 96 accepted chapters V01_CH001-V13_CH096; V13_PARATEXT_FRONT @1-@4 and V13_PARATEXT_BACK @231-@232 pending V13_RECONCILIATION; 0 bonus extras in V13; V13_RECONCILIATION authorized next); V14_CH097-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
+source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V12 complete & reconciled (2,781/2,781 spines accounted for, V01-V12 checkpoints frozen; 133p V03-V12 extras excluded; 74p V01-V12 front/back paratext technically verified; 2,574 cumulative main-chapter span pages across 88 accepted chapters V01_CH001-V12_CH088); historical V01-V12 claims/form/transactions partitioned losslessly under ledgers/ per RG_SYNTHESIS_ARCHITECTURE.md v1.4; RG-JP-V13 fully reconciled (232/232 spines accounted for, V13 checkpoint frozen; 0 bonus extras in V13; 6p V13 front/back paratext technically verified with 0 TOC misprints; 3,013/3,013 cumulative spines across V01-V13; 2,800 cumulative main-chapter span pages across 96 accepted chapters V01_CH001-V13_CH096); RG-JP-V14 queued next (231 spines, V14_CH097-V14_CH106 @3-@225 [223p], 0 extras, V14_PARATEXT_FRONT @1-@2 and V14_PARATEXT_BACK @226-@231 sealed until V14_RECONCILIATION; V14_CH097 authorized next); V14_CH097-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
 canonical_home: series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: false
 
 # A Certain Scientific Railgun — claim and form register
 
-This distinct cumulative home preserves versions, formal evidence routes, and multi-agent unit transactions; full argument remains in full readings. Current admitted horizon: **`V13_CH096` (`第96話：再会`, Volume 13 Finale)** (`RG-JP-V13` `226/232` spines admitted [`8/8` main chapters complete]; `3,007` cumulative spines across `V01`–`V13_CH096`; `2,800` cumulative main-chapter span pages across **`96` accepted chapters** `V01_CH001`–`V13_CH096`; `0/96` same-model debt; **`V13_RECONCILIATION`** authorized next in `RG-JP-V13`).
+This distinct cumulative home preserves versions, formal evidence routes, and multi-agent unit transactions; full argument remains in full readings. Current admitted horizon: **`V13_RECONCILIATION` (`RG-JP-V13` Complete & Frozen)** (`RG-JP-V13` `232/232` spines accounted for; `3,013/3,013` cumulative spines across `V01`–`V13`; `2,800` cumulative main-chapter span pages across **`96` accepted chapters** `V01_CH001`–`V13_CH096`; `0/96` same-model debt; **`V14_CH097`** authorized next in `RG-JP-V14`).
 
 ## Archive partition index (`RG_SYNTHESIS_ARCHITECTURE.md` v1.4)
 
@@ -29,7 +29,7 @@ To keep every tracked text file cleanly below the repository `1 MiB` review thre
 | [ledgers/RG_CLAIMS_AND_FORM_V04_V06.md](ledgers/RG_CLAIMS_AND_FORM_V04_V06.md) | `RG-JP-V04`–`RG-JP-V06` (`V04_CH018`–`V06_CH037`) | `RG-C172`–`RG-C395` (`224` rows) | `RG-F104`–`RG-F206` (`103` rows) | `20` unit transactions + `3` reconciliations |
 | [ledgers/RG_CLAIMS_AND_FORM_V07_V09.md](ledgers/RG_CLAIMS_AND_FORM_V07_V09.md) | `RG-JP-V07`–`RG-JP-V09` (`V07_CH038`–`V09_CH061`) | `RG-C396`–`RG-C605` (`210` rows) | `RG-F207`–`RG-F372` (`166` rows) | `24` unit transactions + `2` PR `#1019` errata + `V07`–`V08` reconciliations |
 | [ledgers/RG_CLAIMS_AND_FORM_V10_V12.md](ledgers/RG_CLAIMS_AND_FORM_V10_V12.md) | `RG-JP-V10`–`RG-JP-V12` (`V10_CH062`–`V12_CH088`) | `RG-C606`–`RG-C787` (`182` rows) | `RG-F373`–`RG-F549` (`177` rows) | `27` unit transactions + `V10_CH067` erratum + `V09`–`V11` reconciliations |
-| `RG_CLAIMS_AND_FORM.md` *(this file)* | `RG-JP-V13`–`RG-JP-V15` (`V13_CH089`+) | `RG-C788`–`RG-C863` (`76` active rows through `V13_CH096`) | `RG-F550`–`RG-F603` (`54` active rows through `V13_CH096`) | `V12` reconciliation + compatibility anchor crosswalk (`V01`–`V12`) + active `V13_CH089`–`V13_CH096` transactions |
+| `RG_CLAIMS_AND_FORM.md` *(this file)* | `RG-JP-V13`–`RG-JP-V15` (`V13_CH089`+) | `RG-C788`–`RG-C863` (`76` active rows through `V13_CH096`) | `RG-F550`–`RG-F603` (`54` active rows through `V13_CH096`) | `V12`–`V13` reconciliations + compatibility anchor crosswalk (`V01`–`V12`) + active `V13_CH089`–`V13_CH096` transactions |
 
 ## Claims, questions and predictions
 
@@ -478,3 +478,11 @@ Preserve frozen readings and earlier state/claim versions. Correct by linked err
   - `RG_CLAIMS_AND_FORM.md` (`v2.11`): Appended `RG-C855`–`RG-C863` (`9` claims incl. `RG-Q473`–`RG-Q476`) and `RG-F597`–`RG-F603` (`7` form rows).
   - `CURRENT_STATE_AND_CORPUS_MAP.md` (`v2.12`), `RG_SOURCE_AND_FRANCHISE_MAP.md` (`v2.11`), `RG_RECONSTRUCTION_CONTRACT.md` (`v2.02`, `REVIEWED / NO_READINESS_ASSESSMENT_CHANGE`).
 - **Next Permitted Operation:** **`V13_RECONCILIATION`** (unseal & technically inspect `V13_PARATEXT_FRONT` `@1`–`@4` & `V13_PARATEXT_BACK` `@231`–`@232`, verify `232/232` `RG-JP-V13` spines [`3,013/3,013` cumulative `V01`–`V13`], freeze `checkpoints/RG_V13_CHECKPOINT.md`, and open non-spoiler `RG-JP-V14` unit table).
+
+<a id="volume-reconciliation-v13"></a>
+
+### Volume Reconciliation — `RG-JP-V13` (`V13_RECONCILIATION`, Full-Container Disposition `232/232`, Technical Paratext Audit, Frozen `RG_V13_CHECKPOINT.md` & `RG-JP-V14` Queueing, `2026-12-29`)
+- **Date & Run ID:** `2026-12-29` | `RG-RUN-20261220-V01-V20` | **Status:** `RECONCILED_AND_FROZEN` (`0/8` same-model acceptance debt across `V13_CH089`–`V13_CH096` [`0/96` cumulative]; `100%` detached source-first review compliance [`POST = 0` on `8/8`]; `0` Volume 13 errata).
+- **Full-Container Disposition (`232 / 232` spines accounted for and `100%` directly inspected via `STILL_IMAGE`; `3,013 / 3,013` cumulative spines across `V01`–`V13`):** Unsealed and technically verified `V13_PARATEXT_FRONT` (`@1`–`@4`, `4/4`: full-color `ドッペル`/`美琴`/`操歯` cover, lightning-over-river night endpaper, `田中久仁彦` color `初春`/`黒子` guest frontispiece, dark circuit `13` `CONTENTS` + `操歯涼子 ※ラフ案` [`はいむらきよたか`] verifying **`0` publisher misprints** across all `8` main chapters `>>003/@5`–`>>199/@201` and `0` bonus entries) and `V13_PARATEXT_BACK` (`@231`–`@232`, `2/2`: `奥付` **`2017年11月27日 発行`** `発行者 郡司 聡` KADOKAWA / アスキー・メディアワークス + `BOOK☆WALKER` endplate), strictly excluding paratext from narrative claims; verified all `8` admitted chapters (`226`p = `215`p Lane 1 diegesis + `4`p inline editorial character dossiers `@7`/`@49`/`@66`/`@160` + `1`p segregated delayed title splash `@136` + `6`p strictly segregated Lane 2 concept sheets / volume-end back-matter [`@46`, `@128`, `@227`–`@230`], `105` paired RTL spreads incl. `3` cross-gutter merges in `V13_CH092`, `61` printed Arabic folios `100%` obeying `f+2=@`, cumulative physical Lane 1 ruby-track small `ッ`/`っ` `75 -> 92` [`+17`; `91` lexical-only excluding `@217::p6` `痛[っ]っ` DTP slip]) and `0` excluded bonus extras in `RG-JP-V13`.
+- **Frozen Checkpoint:** [checkpoints/RG_V13_CHECKPOINT.md](checkpoints/RG_V13_CHECKPOINT.md)
+- **Ledger Footprint & Next Operation:** Active `RG_STATE_LEDGER.md` (`~94 KB`) and `RG_CLAIMS_AND_FORM.md` (`~250 KB`) stay well under `< 1 MiB` (next 3-volume archive shard `V13`–`V15` and **Publication Tranche 3 `V11`–`V15` PR** scheduled at `V15_RECONCILIATION`); appended `RG-JP-V14` non-spoiler structural unit table (`231` spines, `10` integer chapters `V14_CH097`–`V14_CH106` `@3`–`@225` [`223`p], `0` extras, `2`p sealed front paratext `@1`–`@2` [cover + dust-jacket flap `目次`] & `6`p sealed back paratext `@226`–`@231`) in [RG_SOURCE_AND_FRANCHISE_MAP.md](RG_SOURCE_AND_FRANCHISE_MAP.md); authorized next unit **`V14_CH097`** (`第97話`, `@3`–`@20`, `18`p, `8` spreads).
