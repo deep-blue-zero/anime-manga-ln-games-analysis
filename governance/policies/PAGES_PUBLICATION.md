@@ -2,7 +2,7 @@
 
 This policy permits one workflow, `.github/workflows/pages.yml`, to publish a few accepted, already public files from `main` as a GitHub Pages site. It covers hosting only. A hosted page is a copy for reading. It holds no analytical authority, accepts no score and admits no source.
 
-The intended address is `https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/`, with the PACTRIH Interactive Ethical Atlas at `pactrih/`.
+The site is at `https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/`, with the PACTRIH Interactive Ethical Atlas at `pactrih/`.
 
 ## What may be published
 
@@ -39,6 +39,8 @@ The owner does this once, before or after merging the workflow. Until Pages is o
 3. **Actions → Publish GitHub Pages → Run workflow** on `main`, or wait for the next merge.
 
 Adding required reviewers to the environment is optional. It would hold every deployment until the owner approves it.
+
+The owner completed these steps on 2026-12-29. [Run 52607017899](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52607017899) made the first deployment, from commit `5102abc4b831cb586a64d80c52d9e1a809310d37` with dataset v37. The three public files matched the staged bytes, a sample of unpublished repository paths returned 404, and the atlas passed the study's browser check at its public address.
 
 ## How a run works
 
