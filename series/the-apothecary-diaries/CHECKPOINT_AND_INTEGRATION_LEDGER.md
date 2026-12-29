@@ -88,7 +88,7 @@ A cross-session handoff follows the [full-output contract](../../governance/sour
 
 ### Errata to `AP-TX-0001` and the V01 reading (2026-12-26)
 
-These entries correct the [V01 reading](readings/AP_JP_V01_READING.md), whose text stays as accepted, and record the earlier wording of corrected ledger rows. They rest on committed records; no source page was reinspected.
+These entries correct the [V01 reading](readings/AP_JP_V01_READING.md), whose text stays as accepted, and record the earlier wording of corrected ledger rows. They rest on committed records; no source page was reinspected, except for the rows marked `2026-12-29`.
 
 | Record corrected | Correction | State |
 |---|---|---|
@@ -145,7 +145,7 @@ These entries reconcile the accepted [V02 reading](readings/AP_JP_V02_READING.md
 
 ### Errata to `AP-TX-0003` and the V03 reading (2026-12-26)
 
-These entries correct the accepted [V03 reading](readings/AP_JP_V03_READING.md) and the ledger rows that repeat it. The reading and the frozen forecasts keep their wording. The corrections rest on the committed evidence rows. No Japanese passage was reopened, and no `AP-R` ID was used.
+These entries correct the accepted [V03 reading](readings/AP_JP_V03_READING.md) and the ledger rows that repeat it. The reading and the frozen forecasts keep their wording. The corrections rest on the committed evidence rows. No Japanese passage was reopened, except for the row marked `2026-12-29`, and no `AP-R` ID was used.
 
 | Record corrected | Correction | State |
 |---|---|---|
@@ -238,3 +238,4 @@ The active integration owner updates this register when a real operation complet
 | AP-INT-H005a | 2026-12-26 | Recorded [errata](#errata-to-ap-tx-0003-and-the-v03-reading-2026-12-26) to `AP-TX-0003` and the V03 records | Corrections on committed evidence only; the V03 reading, the frozen forecasts, the high-water mark and the next operation are unchanged |
 | AP-INT-H006 | 2026-12-29 | Closed atomic Volume 04 transaction `AP-TX-0004` (`AP-JP-V04` / `AP-WV-0004`, 5-subagent topology + transcript-verified sequential/freeze/image timestamps + Pass B `ACCEPT_WITH_TARGETED_REPAIRS` clearance with all `6` repairs `AP-REV-V04-01`–`06` verified + deterministic locator/quote round-trip pass) and resolved three non-blocking upstream author checks (`V03 S49 P0038`–`P0042`, `V01 S18 P0044`/`P0049` & `S54 P0072`–`P0073`, and `AP-GR-0002` `2026-12-26` owner run-authorization reference) | Committed `readings/AP_JP_V04_READING.md` and synchronized all five cumulative ledgers (`AP-R-0022`–`0041`, `AP-C-0025.v1`–`0030.v1`, `AP-REL-0042`–`0078` strictly single-direction); `committed_high_water_mark: V04`; scheduled checkpoint **`AP_CP01`** due next prior to `V05` |
 | AP-INT-H007 | 2026-12-29 | Closed longitudinal checkpoint `AP_CP01` (`AP-CP-01`, [checkpoints/AP_CP01.md](checkpoints/AP_CP01.md), `V01`–`V04`, `2` fresh `DEEP_SYNTHESIS` subagents + Pass B `ACCEPT_WITH_TARGETED_REPAIRS` clearance [`13` fresh `TEXT` windows + `4` high-res `STILL_IMAGE` checks, all `7` repairs `AP-REV-CP01-01`–`07` applied & verified]) synchronizing all five cumulative ledgers and entrypoint (`34` `.ab`/`.ba` directional sub-bindings + `6`-row composite index, `25`-subject §5.5.1 monograph qualification [`6` `QUALIFIED_PENDING`, `19` `DEFERRED_EVIDENCE`, all `NOT_ASSESSED`], `AP-RG-0001`–`0006`, `AP-SA-003` deferred to `AP_CP02`/G5, `23` `AP-DEP` reconciled, `CP01-A01`–`A06` applied) | Advanced G3/G4/G5 to `IN_PROGRESS` (`1/4` scheduled checkpoints closed); frozen readings & forecasts untouched; `committed_high_water_mark: V04`; next permitted operation **`V05`** |
+| AP-INT-H007a | 2026-12-29 | Restored text dropped while recording `AP-TX-0004` and `AP_CP01`: the V01 unnamed-figure roster (`AP-CR` ledger), and the earlier locators, rival readings and V01–V03 links of `AP-D-0001`, `0002`, `0007`, `0010` and `0013`. Limited `AP-K-0058` to the personal name; its earlier wording also listed the “Emperor–Jinshi wager terms”, which `AP-K-0013` tracks and `AP-D-0001` keeps open. Noted the `2026-12-29` primary checks in the V01 and V03 errata introductions | Integration review on committed records only; no source reopened. Dispute states, claims, forecasts, the high-water mark and the next operation are unchanged |

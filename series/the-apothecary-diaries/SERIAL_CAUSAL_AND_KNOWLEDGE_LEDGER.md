@@ -373,7 +373,7 @@ All rows below share state key `AP-WV-0004 + frontier V04 + prospective_ja_mode`
 | `AP-K-0055` | V03 `飛発` clique interrogations failed irreversibly via excessive torture (`加減を間違えた` “miscalculated the force”). | Lakan, Shishou (deceased), Ah-Duo, Basen, interrogators, Reader | Maomao, public | `S26 P0060`–`P0062` (`CONFIRMED_INTERNAL_FAILURE`) |
 | `AP-K-0056` | Rear Palace Quack Doctor’s real name is **`虞淵` (`Guen`)**. | Luomen, Maomao (`S22 P0034`–`P0039`), Guen, Reader | Generally ignored by Maomao (`やぶ医者のままでいい` “Quack Doctor is fine as-is”) | `S22 P0034`–`P0039` (`ESTABLISHED_DETAIL`) |
 | `AP-K-0057` | Jinshi’s overt romantic/physical advances (carriage press, neck-bite `これで意味が分かるか？` “Do you understand what this means?”, lap-sleep) vs. Maomao’s clinical deflection (`人の唾液には毒が…` “Human saliva contains poison…”). | Jinshi, Maomao, Madam/Gaoshun (peeking `S46 P0191`–`P0195`), Reader | Chou-u (`S46 P0185`) | `S45 P0096`–`P0124`, `S46 P0156`–`P0209`, `S48 P0001`–`P0008` (`ASYMMETRIC_PRAGMATICS`) |
-| `AP-K-0058` | Maomao’s explicit non-knowledge of Jinshi’s personal name `華瑞月` & Emperor–Jinshi wager terms (`AP-K-0013`). | Emperor, Jinshi, Gaoshun, Basen, Anshi, Reader | **Maomao** (`本来の名前を猫猫は知らない` “Maomao does not know his real name”, `S46 P0064`) | `S46 P0064` (`EXPLICIT_NON_KNOWLEDGE`) |
+| `AP-K-0058` | Maomao’s explicit non-knowledge of Jinshi’s personal name `華瑞月` (the Emperor–Jinshi wager is tracked separately in `AP-K-0013`). | Emperor, Jinshi, Gaoshun, Basen, Anshi, Reader | **Maomao** (`本来の名前を猫猫は知らない` “Maomao does not know his real name”, `S46 P0064`) | `S46 P0064` (`EXPLICIT_NON_KNOWLEDGE`) |
 
 ### Depicted causal models (`AP-M-0034`–`0049` + Revisions to Prior Models)
 
