@@ -1,0 +1,99 @@
+---
+title: "A Certain Dark Side ITEM — Tanaka Jackal through V07"
+artifact_id: ITEM_JACKAL_MONOGRAPH
+artifact_type: character_monograph
+series: a-certain-dark-side-item
+version: "1.0"
+status: active_provisional
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: ITEM-LN-01
+authority_scope: "Standalone portrait through V07 · Japanese LN V01–V07 · provisional"
+source_boundary: "Japanese Dengeki Bunko LN V01 through V07 only. See ITEM_SOURCE_REGISTER.md."
+basis_commit: "68d57894b5e927343a6d857333d4106c53174cd4"
+canonical_home: series/a-certain-dark-side-item/characters/ITEM_JACKAL_MONOGRAPH.md
+created: 2026-12-28
+last_updated: 2026-12-28
+recommended_reasoning_class: DEEP_SYNTHESIS
+---
+
+# Tanaka Jackal and the value of a save
+
+> Spoilers through V07 of the Japanese Dengeki Bunko ITEM light novels alone. The reconstructed V07 digital copy has a different checksum from an earlier record for unknown reasons. V03/08.29 means the twenty-ninth paragraph of p-008.xhtml in volume three, counting from one and including pictures and breaks. English translations are supplied here. Names in Latin script are working renderings in source order. Speech is read on the page.
+
+Tanaka Jackal has a grievance about doing her job well. Give someone the shield and how is she supposed to run up an individual score? She makes the complaint to an enemy in the middle of a remarkably successful demonstration. Frenda, the explosives specialist in the underground group ITEM, has launched a barrage of missiles and rockets at that shield. Jackal has not so much as taken cover. It is easy to see why she enjoys the work. The question is what would count as a success of her own (V03/08.246–258, V03/08.346–355, V03/08.401–408).
+
+## The prospect of getting a turn
+
+「タナカジャッカル」 (Tanaka Jackal) is the girl with wavy black hair among the four in white military uniforms. She nods to Satō Rikaon, who is rubbing her own shoulder. Yamada Coyote has just wondered aloud whether the frequency of their deployments means that Judgment, Academy City’s student security organization, is losing respect. Someone proposes putting violence into the streets to recover the old 「レアリティ」 (rarity). The placement after the nod and the taste for the vocabulary of games favor Jackal. The nod itself is secure. The proposal has no speaker tag (V03/08.24–37, V03/08.61–71, V03/08.355).
+
+Their leader Inoue Fox gives the four names to Mugino Shizuri, leader of ITEM. Mugino suspects aliases. Jackal’s identity is secure under the name the narrator also uses, with no civil name established. The Special Exceptions Unit, Judgment Branch 000, is absent from the public record. Each girl individually is a recognized student officer. The girls can therefore consult the city’s official database, the Bank. Other officers will learn of their defeat without learning what they were sent to do (V03/08.59–75, V03/08.175–184, V03/08.277–285, V03/09.6–24).
+
+A file left by the detective Shiratori Okibi says Number 000 signals that an officer has died. For the secret unit the work extends to killing everyone implicated, even people who might have tried to help. Approval keys from at least seven directors offer another way to end the order. A cult had already killed Minamioki Sarusa by the time ITEM and the assassination group Sadistic Dolls arrived, yet both groups are listed for their failure to save her. Jackal wants credit for a victory. Her targets include girls who, on this account, had already lost before they could act. Nothing says how much of that chronology Jackal has learned (V03/06.1114–1125, V03/06.1173–1178, V03/06.1205–1216, V03/06.1281–1294, V03/08.173–184).
+
+Three early remarks sound like Jackal. Someone wants the next score for herself. The singsong assent 「りょーかーい☆」 (roger thaaat!) leads into a chant about high scores. Finally someone objects that the opening barrage will do nothing for her own score. None carries a name. The combination of a casual 「あたし」 (I) with competitive chagrin in the first and third, and the extraordinary repetition of the score in the second, makes a strong case for the same girl who complains to Frenda. The star alone would be poor evidence. Fox can decorate a greeting with one too. A later casual endorsement of teamwork is appreciably harder to assign to Jackal (V03/08.59–71, V03/08.89–92, V03/08.269, V03/08.351–355, V03/08.528–531).
+
+The comic impatience sits awkwardly beside the apparent wish for fewer deployments. There is a difference between wanting the unit to be feared enough to stay home and wanting a proper turn when it does go out. How seriously Jackal wants the first is less clear than how much she wants the second. The four board a tank at a school with practiced ease. The threat that they themselves might need disposing of if they oversleep at the start of term draws the exuberant answer with the star. No school or disciplinary record for Jackal comes with the joke. The shells kill members of ITEM’s support crew while the four principal targets get away. The score complaint is about what counts for her. It gives no indication that Jackal counts these casualties herself (V03/08.26–37, V03/08.52–71, V03/08.89–96, V03/08.101–119, V03/12.42).
+
+An officer’s eagerness to distinguish herself has been heard before. Sarusa wanted something to show for her efforts too. She complained to Yamagami Erina that a friend with achievements to her name could hardly understand how it felt to be left behind. One of the girls sent to avenge Sarusa now wants a high score. A smaller echo connects two ways of bringing Judgment into the streets. The call to inject violence recalls the repeated 「情報注入」 (injection of information) in the search for the missing girl. This resemblance is available to the reader without supposing that Jackal heard the private conversation or even knew Sarusa (V03/06.543, V03/06.1252–1255, V03/07.6–24, V03/08.19–20, V03/08.26–30, V03/08.59–75).
+
+The desire for recognition is plausible even if the points are entirely a joke. There is no visible table of scores, reward schedule or ranking of colleagues. Neither a history of losing out to a particular girl nor a settled taste for games in private follows from the talk. Fox is the one shown resisting an offer in a puzzle game. Jackal’s choice of amusement in company is easier to recover than her life outside it. Her earlier circumstances, family, romances and intimate preferences remain unreported (V03/08.8–25, V03/08.61–71, V03/08.350–355, V03/08.405–408).
+
+## The opponent who ought to count most
+
+In the turret with Fox and Rikaon, Jackal hears the list of four remaining targets. 「いないじゃん」 (they’re not there!) gets the rare explicit attribution to her, with a note of incredulity. The colloquial ending invites everyone else to see the absurdity too. The search has returned nothing. Coyote wonders over the radio whether the records have been set apart. The squad can gather clues to the three espers’ abilities elsewhere. Frenda, a Level 0 with no such power to classify, is harder to anticipate. Jackal will take this assessment straight to Frenda herself (V03/08.173–195, V03/08.401–408).
+
+Jackal can be a good observer. High on a stack of containers in the refrigerated warehouse, Frenda thinks Kinuhata Saiai may need help against Rikaon. 「行かせると思う？」 (think I’ll let you go?) comes back almost as if it were an answer to the unspoken thought. Jackal grins and raises a guard like a boxer’s. The suggestion that she read the movement of Frenda’s eyes is a question in the narration. The evidence supports an accurate interception of intent. It gives her neither access to Frenda’s thoughts nor a history of boxing (V03/08.399–404).
+
+Jackal tells Frenda that the unit rates her the greatest danger of the four. To hear her own full name put ahead of Mugino’s sounds like sarcasm to Frenda. Jackal proceeds to boast that once she has pinned this one unpredictable opponent the other three can lose their heads one by one. The verb in 「刈ってやるよ」 (I’ll cut them down) has no expressed subject. Jackal’s claims for herself on either side make it easy to hear a personal threat. Her unit could share the killing. But she reserves Frenda expressly for herself. 「アンタはあたしのスコアだ」 (you’re my score) brings the elaborate third-person compliment to a close with the familiar *anta*. The more difficult the prize, the more the boast of winning it will be worth (V03/08.401–408).
+
+Now Frenda laughs. She apologizes aloud for bad manners. The private reaction concerns the dismissal of her friends as predictable and dull. Even the researchers, Frenda reflects, have yet to discover just how much the newest member Kinuhata might do. Jackal has successfully read one intention and given Frenda reason to doubt she knows the first thing about the other three (V03/08.399–402, V03/08.408–415).
+
+Jackal calls her wall 「正面突破」 (frontal breakthrough), read スイングシールド (Swing Shield). The aggressive written name suits her ambition to turn defense into a personal victory. The heat and shock of Frenda’s first barrage have given her reason to feel secure. The satisfaction comes through in 「きひっ」 (a sharp little giggle) and the long, disappointed 「なーんだ」 (is that all?), as if she had expected Frenda to be more interesting. A first shot by Mugino glanced off before reaching Fox. As Mugino presses the attack, the defense is judged capable of turning even her Meltdowner, while Fox has to cut down cover to alter its course. The shield is the strongest explanation of that first deflection. The moment itself gives no view of Jackal making it (V03/08.267–276, V03/08.346–355, V03/08.405–408, V03/08.481–487).
+
+What sort of protection is it? As Frenda talks about liquid nitrogen, Jackal’s confident patter dwindles to what sounds like 「それが……」 (and that…?). She realizes something too late. A white explosion follows. Frenda gets past her and joins Kinuhata against Rikaon. Frenda thinks the defender disliked the prospect of instant freezing and leaves open an attack coming round the side or behind. Watching Jackal move in relation to her enemies, Takitsubo Rikō of ITEM favors incomplete coverage and a blind spot. Frenda escapes. Even that outcome could be explained by Jackal breaking contact to avoid a risk. There need never have been a breach (V03/08.416–423, V03/08.427–441, V03/08.455–460).
+
+## The trouble with the printed name
+
+At V03/08.445 the prose puts Tanaka Jackal herself opposite Takitsubo on the roof girders. The placement is possible. Jackal was already fighting high up and will come down with Coyote. But the next lines make both parties specialists in aiming. The low whisper belongs expressly to 「ヤマダコヨーテ」 (Yamada Coyote). The shoulder gun, Coyote’s earlier challenge under her own name and the return of her grand first person all connect the standoff to that challenge. Takitsubo herself assigns the aiming role to Coyote and the defense to Jackal. A momentary change of opponent would entail an otherwise unreported substitution and still leave the double description of their powers unexplained. A discrepancy in the naming is far more likely. There is no sound basis for giving Jackal a second ability, a shotgun or Coyote’s style of address (V03/08.358–369, V03/08.399–402, V03/08.445–456, V03/08.490–503, V03/08.552–553).
+
+## The part she plays for the other three
+
+Jackal’s boast has an echo in the calculation that accompanies Mugino’s advance. Each can imagine disposing of three opponents once she has decided what to do about a fourth. Jackal wants to occupy the most dangerous. Mugino would leave the one who may pose the least direct threat until last. If the shield has no power to kill, Jackal will be out of moves once her friends are dead. Mugino will have time to try freezing her or burying her alive. Nothing in the reversal requires Mugino to have heard Jackal threaten the other members of ITEM (V03/08.405–408, V03/08.481–489).
+
+Frenda fires upward. Coyote and Jackal leap down over the collapsing stacks. As the four draw together, a second prospect opens up. If Jackal steps in front to protect the rest, her position will be fixed and Frenda or Kinuhata can strike from the side. That might thin the ranks. There is no certainty who would take the blow, or how much of a plan the attackers share (V03/08.490–502).
+
+What their convergence actually gives the officers is the chance to fire a combined laser. In Fox’s quiet check of the four contributions Jackal’s shield comes last. Fox supplies light, Rikaon energy and Coyote the aim. Jackal protects the four against the heat and shock of their own attack. The shot goes through the building and its wake hurls Mugino back first against a collapsed container. All four have survived the attempt to bring Mugino down. Their safety depended on the job Jackal says brings so little credit (V03/08.346–355, V03/08.503–506, V03/08.510–524).
+
+When Takitsubo works out that somebody needs time before the next shot, someone calls out to Rikaon. They have been found out and can forget about a high score. The word returns at the very moment of alarm. Jackal is the likely speaker. The alarm could give away the identity of the very person who needs protection. Rikaon herself goes on to say she needs time to recover her breath and concentrate. She asks the others to cover her. The exchange suggests a limit to Jackal’s discretion under pressure if the attribution holds. It offers little support for a deliberate choice of personal credit over a colleague’s safety (V03/08.535–553, V03/08.355, V03/08.408).
+
+A harsher use of the same language comes when Kinuhata refuses to give up a friend. Fox has demanded a choice between Mugino in Kinuhata’s arms and Takitsubo at sword point. Coyote calls the refusal foolish and probably goes on to pity Kinuhata for letting the chance to run away slip by. A voice very like Rikaon’s discounts the value of a last good deed. Then comes 「スコアはゼロのまんま」 (the score’s still zero). The casual interruption disputes even the concession that the deed was good. It makes a charge of harboring offenders. On that account, whose life the shield protects could matter more to the officer than the difficulty of the task. The reader has just learned what Kinuhata thinks her friends earned by rescuing her, despite the use they had for her powers. She owes them her entire ordinary life. Jackal’s earlier grievance and her diction make her the strongest candidate for this untagged turn. If it is hers, the defender who resents how little her own protection counts is perfectly prepared to assign no value at all to someone else’s (V03/08.598–608, V03/08.623–642, V03/08.343–355, V03/08.661–668).
+
+The unit completes a second combination. Mugino’s returning beam throws the laser off course. By the time Rikaon tries to catch Fox, fragments of a shattered crate have already knocked Jackal unconscious. The account does not give her an opportunity to choose whom to save in that last scramble. Nor does it establish whether the fragments went around an active shield. Mugino spares the defeated officers. The later assurance of no deaths applies inside the warehouse, and nothing in the notice to their colleagues establishes that the original order has been lifted (V03/08.675–707, V03/08.750–767, V03/08.791–802, V03/09.6–17, V03/12.42).
+
+The firmest expectation is that when ordinary force seems to confirm her advantage Jackal will want a difficult opponent to know both her estimate of the danger and her claim on the victory. A change of attack can elude her while she waits for an opponent to make the point of a story clear. When the four regroup she can perform the less celebrated work without bargaining over the credit. A real conflict between individual reward and keeping another girl alive would be the better test of her priorities. A named speaker for the zero, or a clearer view of what happened above the warehouse floor, could change the reading of her judgment and her skill. Neither question receives a secure later answer through V07 (V03/08.351–355, V03/08.399–432, V03/08.445–456, V03/08.493–506, V03/08.637–642).
+
+The [volume three reading](../readings/ITEM_V03.md) follows the fight. The [study of capability](../synthesis/ITEM_CAPABILITY.md) considers how the officers manage the first shot.
+
+## Evidence and review
+
+**Standalone · 2026-12-28 · V07.** Pass. Both readers kept Jackal’s wish for an individual victory in view when explaining her contribution to a collective one. The second reading follows clarification of Mugino’s calculation. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
+
+*New case for question 8.* Fox offers Jackal a choice between guarding the team during a collective success and pursuing a difficult opponent for personal credit. What can be inferred about what she would say and do?
+
+| Question | What could be recovered from this portrait and where to check it |
+| --- | --- |
+| 1 · Motive | She wants distinction, especially against a dangerous opponent. No score table is shown, and the danger Frenda poses gives the unit a good reason to take her out of play (V03/08.346–355, V03/08.399–408). |
+| 2 · Choice and exception | She intercepts Frenda and claims her for herself. When the four converge she guards them without bargaining (V03/08.399–408, V03/08.493–506). |
+| 3 · Reasoning | She can read Frenda’s immediate intention. Her confidence about the other three looks less well founded. She realizes the import of the nitrogen story too late (V03/08.399–423, V03/08.427–441). |
+| 4 · Speech | The short exclamation in the turret invites agreement. She builds Frenda up by full name before claiming her with a familiar pronoun. The star by itself would identify no speaker (V03/08.59–71, V03/08.182–184, V03/08.269, V03/08.405–408). |
+| 5 · Relationships | Frenda hears mockery. Fox counts on a defense that Mugino thinks may let her leave Jackal until last. A warning meant for Rikaon could give her away (V03/08.405–415, V03/08.481–489, V03/08.503–506, V03/08.545–553). |
+| 6 · Ordinary life | She enjoys competitive talk and can protect against heat and shock. A guard like a boxer’s proves no training. Fox has the puzzle game (V03/08.8–25, V03/08.346–355, V03/08.399–408, V03/08.503). |
+| 7 · Change | The convergence reveals a use of an existing skill. There is no need to infer that she has learned to cooperate since losing Frenda (V03/08.427–441, V03/08.490–506, V03/08.675–679). |
+| 8 · Comparable case | She has grounds to press for the prize and a precedent for guarding. Claiming Frenda served both ends. Neither a private reply to Fox nor a choice at the cost of the others’ safety is available (V03/08.346–355, V03/08.405–408, V03/08.503–506). |
+| 9 · Where to stop | The conflicting name gives insufficient grounds for a second ability. Debris felling the defender establishes no precise gap in an active shield (V03/08.445–456, V03/08.763). |
+
+**Fidelity.** Accept provisionally. The readers recovered the conditional force of Mugino’s estimate. The shield appears able to turn a beam. If it has no direct power to kill, there will be time to experiment. Frenda’s escape is consistent with Jackal’s breaking contact. Neither episode tells where a projectile can reliably get through (V03/08.267–276, V03/08.416–441, V03/08.455, V03/08.481–489, V03/08.763).
+
+**§15.6.** Distinguish the attributed complaint to Frenda from the early chant, the warning and the judgment of zero. Keep the latter three probable. Jackal’s name on the girders conflicts with the whisper attributed to Coyote and the division of labor Takitsubo reports. The order in which the officers fall differs from the order of disclosure (AMBIGUOUS_REFERENT, KNOWLEDGE_BOUNDARY_REQUIRED, V03/08.61–71, V03/08.355, V03/08.445–456, V03/08.550–553, V03/08.637–642, V03/08.763).

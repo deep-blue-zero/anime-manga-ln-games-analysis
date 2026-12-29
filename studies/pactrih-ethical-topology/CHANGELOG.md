@@ -1,5 +1,27 @@
 # PACTRIH Study Changelog
 
+## 2026-12-27 — Dataset v35 / Interactive Atlas v4
+
+- Publish Aki Hayakawa (Chainsaw Man manga, V01–V09) with P7 A5 C8 T4 R7 I4 H4.
+- Publish Hazuki Ren (Love Live! Superstar!! TV, S1E01–S3E12) with P7 A6 C7 T7 R7 I3 H2.
+- Publish Onitsuka Tomari (Love Live! Superstar!! TV, S3E01–S3E12) with P7 A6 C6 T3 R6 I3 H2.
+- Publish Sakurakoji Kinako (Love Live! Superstar!! TV, S2E01–S3E12) with P8 A6 C7 T5 R5 I2 H1.
+- Publish Yoneme Mei (Love Live! Superstar!! TV, S2E01–S3E12) with P7 A6 C6 T4 R5 I2 H1.
+- Publish Luo Li (To Be Hero X, Season 1, E13–E20) with P7 A6 C6 T6 R3 I2 H4.
+- Publish Kanon Shibuya with P8 A6 C7 T5 R6 I2 H1.
+- Publish Queen (To Be Hero X) with P7 A6 C6 T8 R5 I2 H3.
+- `assessment:love-live-superstar:shibuya-kanon@television-anime~inherited-v12.r1` supersedes `baseline:kanon-shibuya`. The v12 row is preserved.
+- `assessment:to-be-hero-x:queen@animated-series~inherited-v12.r1` supersedes `baseline:queen-to-be-hero-x`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 151 profiles. Among profiles already published, the cluster changes for 45 at k=8, 31 at k=10 and 6 at k=12.
+
+## 2026-12-26 — Dataset v34 / Interactive Atlas v4
+
+- Publish Ayanokōji Kiyotaka with P4 A2 C3 T5 R5 I9 H8.
+- Publish Lin Ling with P8 A7 C7 T5 R7 I2 H3.
+- `assessment:classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-2~inherited-v12.r1` supersedes `baseline:ayanokoji-kiyotaka`. The v12 row is preserved.
+- `assessment:to-be-hero-x:lin-ling@animated-series~inherited-v12.r1` supersedes `baseline:lin-ling`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 149 profiles. Among profiles already published, the cluster changes for 34 at k=8, 23 at k=10 and 43 at k=12.
+
 ## 2026-12-26 — Dataset v33 / Interactive Atlas v4
 
 - Publish Asumi Ogasawara (Kamakura Police Station novels, V01–V07) with P7 A4 C6 T6 R4 I6 H3.

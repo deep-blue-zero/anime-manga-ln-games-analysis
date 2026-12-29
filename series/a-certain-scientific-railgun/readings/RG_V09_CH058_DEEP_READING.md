@@ -1,3 +1,20 @@
+---
+title: "A Certain Scientific Railgun — V09_CH058 Deep Reading (第58話：疑心)"
+artifact_id: RG_V09_CH058_DEEP_READING
+artifact_type: unit_deep_reading
+series: a-certain-scientific-railgun
+version: "1.0"
+generation: INITIAL_BOOTSTRAP
+status: canonical
+authority_scope: sequential_unit_reading
+scope: "RG-JP-V09 V09_CH058 (@133-@154, 第58話：疑心)"
+source_boundary: "Japanese collected manga witness RG-JP-V09 item/image/i-131.jpg@133 through item/image/i-152.jpg@154 (22p); prospective horizon through V09_CH058; the unit's exact exclusions, page accounting and exposure limits are stated in the body"
+canonical_home: series/a-certain-scientific-railgun/readings/RG_V09_CH058_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 # Deep Analytical Reading — `RG-JP-V09` `V09_CH058` (`第58話：疑心`, `@133`–`@154`)
 
 - **Series / Witness:** *A Certain Scientific Railgun* (`とある魔術の禁書目録外伝 とある科学の超電磁砲`), Japanese Collected Tankōbon Edition, Volume `RG-JP-V09` (`第9巻`)

@@ -13,6 +13,9 @@ status: canonical
 authority_scope: unit_deep_reading
 source_boundary: "Japanese collected manga witness RG-JP-V08 item/image/i-179.jpg@181 through item/image/i-202.jpg@204 (24/24 native monochrome pages, 11/11 paired RTL spreads, plus 56 diagnostic magnification crops); strictly bounded prospective horizon through V08_CH051 (@204); V08_PARATEXT_FRONT (@1-@4) & V08_PARATEXT_BACK (@244-@245) sealed until V08_RECONCILIATION; V08_EXTRA_001-005 (7p) strictly excluded/uninspected; all later chapters (V08_CH052+) and external franchise works/adaptations strictly excluded"
 canonical_home: series/a-certain-scientific-railgun/readings/RG_V08_CH051_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 ---
 
 # `V08_CH051` Deep Reading — `第51話：解析` (`RG-JP-V08`, `@181`–`@204`)

@@ -1,3 +1,20 @@
+---
+title: "A Certain Scientific Railgun — V09_CH060 Deep Reading (第60話：友達)"
+artifact_id: RG_V09_CH060_DEEP_READING
+artifact_type: unit_deep_reading
+series: a-certain-scientific-railgun
+version: "1.0"
+generation: INITIAL_BOOTSTRAP
+status: canonical
+authority_scope: sequential_unit_reading
+scope: "RG-JP-V09 V09_CH060 (@183-@208, 第60話：友達)"
+source_boundary: "Japanese collected manga witness RG-JP-V09 item/image/i-181.jpg@183 through item/image/i-206.jpg@208 (26p); prospective horizon through V09_CH060; the unit's exact exclusions, page accounting and exposure limits are stated in the body"
+canonical_home: series/a-certain-scientific-railgun/readings/RG_V09_CH060_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 # Deep Analytical Reading — `RG-JP-V09` `V09_CH060` (`第60話：友達`, `@183`–`@208`)
 
 - **Series / Witness:** *A Certain Scientific Railgun* (`とある魔術の禁書目録外伝 とある科学の超電磁砲`), Japanese Collected Tankōbon Edition, Volume `RG-JP-V09` (`第9巻`)

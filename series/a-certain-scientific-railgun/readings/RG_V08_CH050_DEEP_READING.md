@@ -13,6 +13,9 @@ status: canonical
 authority_scope: unit_deep_reading
 source_boundary: "Japanese collected manga witness RG-JP-V08 item/image/i-147.jpg@149 through item/image/i-178.jpg@180 (32/32 native monochrome pages, 15/15 paired RTL spreads, plus 76 diagnostic magnification crops); strictly bounded prospective horizon through V08_CH050 (@180); V08_PARATEXT_FRONT (@1-@4) & V08_PARATEXT_BACK (@244-@245) sealed until V08_RECONCILIATION; V08_EXTRA_001-005 (7p) strictly excluded/uninspected; all later chapters (V08_CH051+) and external franchise works/adaptations strictly excluded"
 canonical_home: series/a-certain-scientific-railgun/readings/RG_V08_CH050_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 ---
 
 # `V08_CH050` Deep Reading — `第50話：開戦` (`RG-JP-V08`, `@149`–`@180`)

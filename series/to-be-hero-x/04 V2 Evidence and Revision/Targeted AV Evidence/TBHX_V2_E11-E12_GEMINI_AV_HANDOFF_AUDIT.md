@@ -3,8 +3,8 @@ series: TBHX
 artifact_type: evidence_audit
 generation: V2
 status: canonical
-last_updated: 2026-12-21
-revision: AV-2026-12-21D
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 scope: E11–E12 Gemini handoff acceptance and post-freeze reconciliation
 source_boundary: Complete README, arc report, all1415 E11 granular lines and peer-complete694 E12 granular lines, two structured clusters and all8 curated correction candidates; complete supplemental quote-scan E11–E12 sections; selected native Bilibili stills and English reference subtitle spans; initial review without continuous playback or Mandarin audition. QR1–13 add timed image samples, native presentations, 1× Mandarin WEB audition, signal, credit and local translation tests
 created: 2026-10-25
@@ -14,6 +14,8 @@ superseded_by: []
 ---
 
 # E11–E12 Gemini handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z87–89 and Z102](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). The child watching in QR1 is Luo Li. Compare the clock, toys, room and date in E13. Different girl, childhood meeting with Queen in the E24 image of two children reaching towards one another. Preserve QR7 and the limits on recollection.
 
 ## Intake and authority boundary
 

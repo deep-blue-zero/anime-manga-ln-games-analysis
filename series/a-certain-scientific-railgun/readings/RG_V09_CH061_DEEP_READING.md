@@ -1,3 +1,20 @@
+---
+title: "A Certain Scientific Railgun — V09_CH061 Deep Reading (第61話：SYSTEM)"
+artifact_id: RG_V09_CH061_DEEP_READING
+artifact_type: unit_deep_reading
+series: a-certain-scientific-railgun
+version: "1.0"
+generation: INITIAL_BOOTSTRAP
+status: canonical
+authority_scope: sequential_unit_reading
+scope: "RG-JP-V09 V09_CH061 (@209-@241, 第61話：SYSTEM)"
+source_boundary: "Japanese collected manga witness RG-JP-V09 item/image/i-207.jpg@209 through item/image/i-239.jpg@241 (33p); prospective horizon through V09_CH061; the unit's exact exclusions, page accounting and exposure limits are stated in the body"
+canonical_home: series/a-certain-scientific-railgun/readings/RG_V09_CH061_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 # Deep Reading Record: V09_CH061 — Chapter 61 (`第61話：SYSTEM`)
 
 - **Run ID:** `RG-RUN-20261220-V01-V20`

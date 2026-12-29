@@ -33,7 +33,9 @@ To keep every tracked text file cleanly below the repository `1 MiB` review thre
 
 ## Claims, questions and predictions
 
-**Row unit:** one stable claim, open question or prospective prediction (`RG-Cnnn`). Fields: claim ID; formulation and class; speaker/narrative voice, witness/disclosure horizon and linked states; route to full reading and exact anchors; strongest rival interpretation, counterevidence and discriminating condition; confidence, transition status (`confirm`, `qualify`, `falsify`, `revise`, `reconfigure`, `keep_open`) and prior claim lineage.
+**Row unit:** one formulation/version of a bounded claim or prospective question. Fields: `RG-Cnnn`, formulation, observation/report/inference/hypothesis/value class, asserting voice, work/witness/horizon and state IDs, full argument's reading/study heading, precise page/panel evidence, rival/counterevidence, discriminating condition, confidence limits, transition, prior version, reason and dependent artifacts.
+
+Update on proposal, retest, new contrary evidence, source correction or retrospective reinterpretation. Transitions are `PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN`; preserve earlier formulations and reasons. Predictions are frozen at their pre-exposure boundary and later adjudicated without repairing the original prediction. Distinguish a textual inconsistency from a translation/edition difference, character ignorance or an unproven franchise bridge. Unresolved claims remain visible through synthesis. Rows from `V10` onward also carry the transition labels `confirm`, `qualify`, `falsify`, `revise`, `reconfigure` and `keep_open`.
 
 ### Active Claims & Frozen Prospective Questions (`V13`–`V15` Active Tranche — Next Unused ID `RG-C788` at `V13_CH089`)
 
@@ -42,7 +44,9 @@ To keep every tracked text file cleanly below the repository `1 MiB` review thre
 
 ## Visual form, Japanese register and ordinary expression
 
-**Row unit:** one inspected formal/linguistic/behavioral instance or justified linked pattern. Fields: form ID; exact page/panel/lettering coordinate; context, short Japanese anchor and working gloss; visual observation vs. inference and counterinstance; route to full reading, linked claims and responsibility.
+**Row unit:** one inspected formal/linguistic/behavioral instance or justified linked pattern. Fields: form ID; exact page/panel/lettering coordinate; speaker/thinker/addressee; context and information state; original-language short anchor and working translation/alternatives if needed; visual observation versus inference; recurrence/dedup basis; counterinstance; complete reading argument; claim IDs and final analytical responsibility.
+
+Update when a detail constrains a claim or recurrence creates an independent question. Keep mundane expression, failed approaches, humor, repair and silence as well as dramatic speech. An isolated local detail may stay in a full reading with `LOCAL_ONLY` routing; promotion later links that argument rather than recreating it from memory. Do not infer voice acting or animation from a manga image. Never fill a sample row with uninspected dialogue.
 
 ### Active Form, Register & Ordinary-Expression Rows (`V13`–`V15` Active Tranche — Next Unused ID `RG-F550` at `V13_CH089`)
 
@@ -51,7 +55,11 @@ To keep every tracked text file cleanly below the repository `1 MiB` review thre
 
 ## Transaction, freeze and amendment
 
-Each accepted unit records exact source coverage, full reading path, State changes, Claims transitions, Form/register entries, reconstruction-coverage implications, gaps and reviewer disposition. Every required home is updated or explicitly reviewed/no-supported-change. A finished reading with pending required updates is incomplete. Stable IDs and historical rows are preserved append-only across lossless archive rotations.
+Each accepted unit records exact source coverage, full reading path, State changes, Claims transitions, Form/register entries, reconstruction-coverage implications, gaps and reviewer disposition. Every required home is updated or explicitly reviewed/no-supported-change. A finished reading with pending required updates is incomplete. Stable IDs and full reasoning survive transfers; a checkpoint summary cannot replace them. Stable IDs and historical rows are preserved append-only across lossless archive rotations.
+
+In that transaction, identify the principal, specialist and reviewer, their contexts (each separate from the principal's; a reduced configuration names its one shared specialist/reviewer context), assignments, actual exposure and inspected page/panel routes. Preserve each material finding and its evidence, rival or correction, any remaining debt, and the principal's grounds for adoption, qualification, rejection or an open decision. Link affected `RG-S` states, `RG-C` claim versions and full reading arguments. Record the reason for any reduced configuration and actual settings where known.
+
+Preserve frozen readings and earlier state/claim versions. Correct by linked errata or a superseding generation with reciprocal authority metadata. If a recurring dimension needs independent retrieval beyond these sections, record the source-earned rationale, preserve all rows/IDs and add a crosswalk during architectural amendment. Do not create a specialist folder merely for symmetry.
 
 **Archived Historical Transaction Anchor Crosswalk (Preserving Frozen `V01`–`V12` Links, PR `#1019` Errata & `V10_CH067` Erratum):**
 - <a id="unit-transaction-v01_ch002"></a>`V01_CH002` transaction archived verbatim at [ledgers/RG_CLAIMS_AND_FORM_V01_V03.md#unit-transaction-v01_ch002](ledgers/RG_CLAIMS_AND_FORM_V01_V03.md#unit-transaction-v01_ch002).

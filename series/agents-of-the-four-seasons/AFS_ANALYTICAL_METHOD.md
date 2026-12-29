@@ -3,17 +3,17 @@ title: "Agents of the Four Seasons — Analytical method"
 artifact_id: AFS_ANALYTICAL_METHOD
 artifact_type: analytical_method
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AFS-INITIAL
 authority_scope: "Source inspection and evidentiary judgment for future authorized readings"
-source_boundary: "Japanese Dengeki Bunko Spring, Summer and Autumn pairs plus two Archer books, metadata only; no admitted narrative"
+source_boundary: "Designed from metadata of the eight Japanese Dengeki Bunko books before any narrative was admitted; applied from AFS-JP-SPR1-W01 onward"
 canonical_home: series/agents-of-the-four-seasons/AFS_ANALYTICAL_METHOD.md
 created: 2026-11-15
-last_updated: 2026-11-15
+last_updated: 2026-12-28
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -32,7 +32,7 @@ Preserve named agents, protectors or officials as persons with distinct goals. F
 
 ## Prose and original art
 
-Japanese narration, dialogue and interiority govern wording. Attribute excerpts/ellipsis; preserve Japanese titles, name readings, honorifics and official versus personal forms of address where their distinctions affect power, familiarity or attribution. Label source observation, narrator presentation, testimony/self-report, inference and open uncertainty; use a brief verified Japanese anchor and marked gloss only where needed. Pair title/part, chapter/section and paragraph with a public evidence key resolving privately to digest, spine member and range. Inspect only authorized same-edition illustrations in the still-image lane and classify map, plate, cover and preview separately; symbolic seasonal framing and placed illustrations can shape reader exposure without establishing an occurrence.
+Japanese narration, dialogue and interiority govern wording. Attribute excerpts/ellipsis; preserve Japanese titles, name readings, honorifics and official versus personal forms of address where their distinctions affect power, familiarity or attribution. Label source observation, narrator presentation, testimony/self-report, inference and open uncertainty; use a brief verified Japanese anchor only where the wording carries the point, followed immediately by a parenthetical English translation. Pair title/part, chapter/section and paragraph with a public evidence key resolving privately to digest, spine member and range. Inspect only authorized same-edition illustrations in the still-image lane and classify map, plate, cover and preview separately; symbolic seasonal framing and placed illustrations can shape reader exposure without establishing an occurrence.
 
 ## Read-through transaction
 
@@ -41,3 +41,10 @@ Obtain the approved configuration and record actual exposure separately for ever
 After brief witness and entering context, place a clearly labeled **Current-unit story synopsis** before the thesis, close reading or ledger inventory. Once the applicable prospective captures are frozen, write coherent, accessible prose following the participants, stakes, concrete actions and mechanics, material disclosures, causal turning points and ending. Attribute testimony, inference and disputed outcomes; retain actual source limits and give stable evidence pointers for load-bearing events. It is a spoiler-bearing orientation to the admitted unit only, kept from all earlier-horizon participants. It neither substitutes for causal argument nor supplies independent evidence.
 
 Complete the canonical reading with a witness/coverage receipt, entering and exit records, the synopsis, causal and formal close reading of decisive and countervailing scenes, character and directed relationship changes, independent review and reconciliation, and a ledger delta or explicit no material change in each required home. Cite source evidence, distinguish reports and inferences, and keep each unresolved material question or coverage debt visible. Freeze prospective judgments separately from later outcomes and synopsis. Unit completion requires the architecture's source and contribution checks, not just a readable draft.
+
+All analytical prose follows [handoff contract section 15](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#15-named-subjects-and-referential-clarity-in-analytical-prose): English exposition in an impersonal voice, named subjects, brief attributed quotations with translations, and name evidence recorded with its witness. The principal gives these conventions to every contributor before drafting and applies the section 15.6 check before accepting a unit.
+
+## Revision history
+
+- 1.2, 2026-12-28: the source boundary records that the method was designed from metadata and is applied from AFS-JP-SPR1-W01 onward. No analytical rule changed.
+- 1.1, 2026-12-28: adopted contract section 15 explicitly and aligned the quotation rule with section 15.8, after independent readiness review and before any narrative exposure.

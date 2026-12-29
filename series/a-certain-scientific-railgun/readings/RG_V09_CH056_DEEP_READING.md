@@ -1,3 +1,20 @@
+---
+title: "A Certain Scientific Railgun — V09_CH056 Deep Reading (第56話：分進)"
+artifact_id: RG_V09_CH056_DEEP_READING
+artifact_type: unit_deep_reading
+series: a-certain-scientific-railgun
+version: "1.0"
+generation: INITIAL_BOOTSTRAP
+status: canonical
+authority_scope: sequential_unit_reading
+scope: "RG-JP-V09 V09_CH056 (@87-@112, 第56話：分進)"
+source_boundary: "Japanese collected manga witness RG-JP-V09 item/image/i-085.jpg@87 through item/image/i-110.jpg@112 (26p); prospective horizon through V09_CH056; the unit's exact exclusions, page accounting and exposure limits are stated in the body"
+canonical_home: series/a-certain-scientific-railgun/readings/RG_V09_CH056_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 # Deep Reading: *A Certain Scientific Railgun* — Volume 9, Chapter 56 (`V09_CH056`: `第56話：分進`)
 
 - **Canonical Unit ID:** `V09_CH056`

@@ -118,6 +118,11 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her six episodes, BW-E02–BW-E04 and BW-E06–BW-E08. The monograph records her absent and unmentioned in BW-E01, BW-E05 and BW-E09–BW-E25. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Anri: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md)
+  - [`e02-deep-reading` — BW-E02 episode reading: Anri's rigged putting hustle and its defeat](../../series/birdie-wing/episodes/e02/BW_E02_DEEP_READING.md)
+  - [`e04-deep-reading` — BW-E04 episode reading: Anri's laser sabotage and driving for Rose](../../series/birdie-wing/episodes/e04/BW_E04_DEEP_READING.md)
+  - [`e08-deep-reading` — BW-E08 episode reading: Anri's rooftop knife, warning and departure](../../series/birdie-wing/episodes/e08/BW_E08_DEEP_READING.md)
+  - [`ledger-person-state` — Person-level state entries BW-PS-012, 016, 022, 032, 043 and 049](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
+  - [`ledger-relationships` — Directed relationship entries BW-RL-011, 019, 041 and 047](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
 
 <a id="aoi-amawashi"></a>
 
@@ -561,9 +566,13 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `bw-e18-reading`: ANIME EPISODE BW-E18; continuity `birdie-wing-television-anime`
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her one active episode, BW-E18, an off-screen mention in BW-E19 and a silent BW-E25 appearance. The monograph records her absent from BW-E20–BW-E24. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Rimelda: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_RIMELDA_CHARACTER_MONOGRAPH.md)
+  - [`directed-relationship-ledger` — Rimelda: directed relationship rows BW-RL-108 and BW-RL-109](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`e18-deep-reading` — BW-E18 deep reading: the B18 match against Eve](../../series/birdie-wing/episodes/e18/BW_E18_DEEP_READING.md)
+  - [`person-level-state-ledger` — Rimelda: person-level state row BW-PS-107](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
 
 <a id="rose-aleon"></a>
 
