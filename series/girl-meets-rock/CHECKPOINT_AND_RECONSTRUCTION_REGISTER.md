@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Checkpoint and Reconstruction Register"
 artifact_id: GMR_CHECKPOINT_REGISTER
 artifact_type: checkpoint_reconstruction_register
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Active continuous_sequential run GMR-RUN-20261226-V01-V12 through closed Volume 03 (GMR-TX-0001..0003); next operation GMR_CP01 across V01–V03"
+authority_scope: "Active continuous_sequential run GMR-RUN-20261226-V01-V12 through closed Volume 03 (GMR-TX-0001..0003) and longitudinal checkpoint GMR_CP01 (GMR-CP-01); next operation V04"
 source_boundary: "Japanese collected manga V01–V03 admitted and closed (GMR-WV-0001..0003; 611/611 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03 0 preview pages); V04–V12 verified and authorized unadmitted; no audio witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-28
@@ -18,7 +18,7 @@ last_updated: 2026-12-28
 
 ## Responsibility and schemas
 
-Volumes 01–03 (`GMR-JP-V01`–`V03` / `GMR-WV-0001`–`0003`) are canonically closed (`GMR-TX-0001`–`0003`) under active owner-authorized run `GMR-RUN-20261226-V01-V12` (`continuous_sequential`, `V01`–`V12`, `committed_high_water_mark: V03`, next operation **`GMR_CP01`** across `V01`–`V03`). No completed checkpoint, character model, or readiness grade exists yet. This surface separates source closure, role readiness, convergence and independent model assessment without inventing audio completion.
+Volumes 01–03 (`GMR-JP-V01`–`V03` / `GMR-WV-0001`–`0003`) are canonically closed (`GMR-TX-0001`–`0003`) and reconciled through full longitudinal checkpoint **`GMR_CP01`** (`GMR-CP-01`, [checkpoints/GMR_CP01.md](checkpoints/GMR_CP01.md)) under active owner-authorized run `GMR-RUN-20261226-V01-V12` (`continuous_sequential`, `V01`–`V12`, `committed_high_water_mark: V03`, next operation **`V04`**). No operational character model, separate character monograph, or global readiness grade exists yet (`G10 = NOT_ASSESSED`). This surface separates source closure, role readiness, convergence and independent model assessment without inventing audio completion.
 
 | Record / key | Required fields |
 |---|---|
@@ -52,15 +52,15 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | G0 foundation | **PASSED (`GMR-GR-0001`, 2026-12-26)** | Independent G0 audit (`gmr_foundation_reviewer`) verified all 9 files, 16 duties, absent-audio boundary, §5.3 synopsis, §5.5.1 monograph standard, and targeted v1.3 live-governance riders (handoff §15 v1.6, topology §4.1 v1.5, inspection-lane §2.2 v1.1). |
 | G1 admission | **PASSED / OPEN (`GMR-GR-0002`, 2026-12-26)** | All 12 witnesses byte-hashed/CRC-verified/mapped (`GMR-WV-0001`–`0012`), `STILL_IMAGE` legibility verified across 2 independent contexts on `V01` non-narrative apparatus (`gmr_source_custodian`, `gmr_foundation_reviewer`), owner authorization recorded for `GMR-RUN-20261226-V01-V12` (`continuous_sequential`, `V01`–`V12`, `<= 3`-vol checkpoints `V03`/`V06`/`V09`/`V12`), and `SEQUENTIAL_ANALYSIS_LOCK = OPEN`. |
-| G2 sequential | **IN_PROGRESS (`3/12` closed: `V01`–`V03` / `GMR-TX-0001`–`0003`; next `GMR_CP01`)** | Actual page coverage and full atomic readings (`V01`–`V12`) |
-| G3 longitudinal | NOT_STARTED | Group/subject/tie/knowledge/depicted-expression histories reconciled (`GMR_CP01`–`GMR_CP04`) |
-| G4 claims | NOT_STARTED | Retrieval, rivals and propagated revisions |
-| G5 role readiness | NOT_STARTED | Context/channel and specialist gap audit (`GMR-RG`) |
+| G2 sequential | **IN_PROGRESS (`3/12` closed: `V01`–`V03` / `GMR-TX-0001`–`0003`; `GMR_CP01` closed; next `V04`)** | Actual page coverage and full atomic readings (`V01`–`V12`) |
+| G3 longitudinal | **IN_PROGRESS (`GMR_CP01` [`V01`–`V03`] closed; `GMR_CP02`–`CP04` pending)** | Group/subject/tie/knowledge/depicted-expression histories reconciled (`GMR_CP01`–`GMR_CP04`) |
+| G4 claims | **IN_PROGRESS (`GMR_CP01` audited `GMR-C-0001`–`0028`, `GMR-R-0001`–`0020`, `GMR-FC-0001`–`0018`)** | Retrieval, rivals and propagated revisions |
+| G5 role readiness | **IN_PROGRESS (`GMR_CP01` logged `GMR-RG-0001`–`0008`, `GMR-DEP-0001`–`0006` at `V03`)** | Context/channel and specialist gap audit (`GMR-RG`) |
 | G6 specialists | NOT_STARTED | Full scoped outputs with source returns |
 | G7 convergence | NOT_STARTED | Conflicts/dependencies handled; no-specialist route justified |
 | G8 synthesis readiness | NOT_STARTED | Complete full inputs and stable channel boundary |
 | G9 synthesis acceptance | NOT_STARTED | Sustained interpretation without imagined sound |
-| G10 reconstruction | NOT_ASSESSED | Independent source/channel-bounded model evaluation |
+| G10 reconstruction | **NOT_ASSESSED** (`GMR-MC-0001`–`0004` project-local coverage mapped only; zero model/grade/PACTRIH) | Independent source/channel-bounded model evaluation |
 | G11 final validation | NOT_ASSESSED | Actual-file source/authority/depth/name-reference checks |
 | G12 release/freeze | NOT_ASSESSED | Defined immutable corpus, limits, current routes and acceptance |
 
@@ -114,10 +114,51 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 
 | Initial dependency | Upstream gap | Effect / closure |
 |---|---|---|
-| GMR-DEP-A001 | `GMR-SG-001` closed at G1; `GMR-SG-002` `3/12` closed (`V01`–`V03`), `V04`–`V12` frontier-bound | IN_PROGRESS; closes unit-by-unit across `V04`–`V12` after `GMR_CP01` |
-| GMR-DEP-A002 | GMR-SG-003 no audio/AV supplied | ACCEPTED_LIMITATION (source scope); heard-performance claims permanently unavailable for this run |
-| GMR-DEP-A003 | `GMR-SG-004` bounded to V01–V12 run order; `GMR-SG-005` `3/12` closed (`V01`–`V03`), `V04`–`V12` frontier-bound | IN_PROGRESS; no ending, remembered-song or unattested creator-intent assumptions |
-| GMR-DEP-A004 | Longitudinal ordinary/group/relationship/voice evidence accumulating (`3/12`: `V01`–`V03`) | IN_PROGRESS; formal `GMR-RG` / `GMR-MC` audit immediately due at `GMR_CP01` |
+| GMR-DEP-A001 | `GMR-SG-001` closed at G1; `GMR-SG-002` `3/12` closed (`V01`–`V03`), `V04`–`V12` frontier-bound | IN_PROGRESS; closes unit-by-unit across `V04`–`V12` (tracked via `GMR-DEP-0001`) |
+| GMR-DEP-A002 | GMR-SG-003 no audio/AV supplied | ACCEPTED_LIMITATION (source scope); heard-performance claims permanently unavailable for this run (tracked via `GMR-DEP-0002`) |
+| GMR-DEP-A003 | `GMR-SG-004` bounded to V01–V12 run order; `GMR-SG-005` `3/12` closed (`V01`–`V03`), `V04`–`V12` frontier-bound | IN_PROGRESS; no ending, remembered-song or unattested creator-intent assumptions (tracked via `GMR-DEP-0001`) |
+| GMR-DEP-A004 | Longitudinal ordinary/group/relationship/voice evidence accumulating (`3/12`: `V01`–`V03`) | IN_PROGRESS; initial `GMR-RG-0001`–`0008` / `GMR-MC-0001`–`0004` baseline closed at `GMR_CP01` (`GMR-DEP-0006`); next audit at `GMR_CP02` (`<= V06`) |
+
+## Longitudinal Checkpoints (`GMR-CP`)
+
+| Checkpoint ID | Date | Authorized Tranche & Canonical Artifact | Cumulative Denominators & Direct Re-Inspection | Reconciliation Summary, Errata & Next Permitted Operation |
+|---|---|---|---|---|
+| `GMR-CP-01` | 2026-12-28 | `GMR-RUN-20261226-V01-V12` tranche `V01`–`V03` (`GMR-WV-0001`–`0003`, `231,271,190` B, `GMR-TX-0001`–`0003`); canonical [checkpoints/GMR_CP01.md](checkpoints/GMR_CP01.md) (`v1.0`, `DEEP_SYNTHESIS`) | `615` spine occ. (`213`+`205`+`197`), `611/611` admitted (`599` `REVIEWED_MATERIAL`, `12` `NO_MATERIAL_ADDITION`), `4` `EXCLUDED` previews (`V01 i0206`–`i0207`, `V02 i0198`–`i0199`, `V03 0`), `538` narrative story occ. (Ch. 1–30), `213` printed folios (`offset = 0`), `2` narrative spreads + `1` paratext spread, `9` standalone splashes, `2` `V01` diptychs, `4` `V03` gradient gutters, `GMR-COMP-0001`–`0060`; fresh `STILL_IMAGE` (`MediaResolution: "high"`) re-inspection of `15` diagnostic primary pages across `V01`–`V03` (`V01 i0108`/`0171`/`0185`/`0196`, `V02 i0022`/`0061`/`0141`/`0168`/`0181`, `V03 i0035`/`0080`/`0122`/`0154`/`0165`/`0187`, confirming `V03 i0187` P5 halftone SFX `「ヨッ…」` (“yo… [Yonsu-pun SFX]”)). | Zero chronological contradictions (April → Aug 29; post-freeze extras & `V03` `9/11` (“September 11”) segregated); anti-compression ordinary-life audit passed (`GMR-O-0001`–`0018`, `38` bound 1-to-1 `GMR-S` + `10` retired reserved, `70` bound 1-to-1 `GMR-REL` [`6` `POST_FREEZE_BONUS`]); `GMR-V-0006` hardened (`8` opacity testimonies + `4` irony reversals); `0` `GMR-SG-003` audio violations across `26` environments & `13` non-expanded `GMR-RD`; `GMR-R-0020` erratum routed preserving frozen bytes; `GMR-RG-0001`–`0008`, `GMR-MC-0001`–`0004`, `GMR-DEP-0001`–`0006` logged (`G10 = NOT_ASSESSED`). **Authorized next operation: `V04` (`GMR-JP-V04`), next checkpoint `GMR_CP02 <= V06`.** |
+
+## Character Monograph Qualification & Role-Gap Records (`GMR-RG-0001`–`0008`, Frontier `V03`)
+
+| Role-Gap ID | Stable Subject ID | Frontier | Qualification Outcome | Core Source Grounds & Absent Channels | Largest Gaps & Reassessment Trigger | Prospective Path & Review Requirement |
+|---|---|---|---|---|---|---|
+| `GMR-RG-0001` | `GMR-S-0001` (Chihiro Hatono) | `V03` | `QUALIFIED_AT_V03_DEFERRED_UNTIL_LATER_FRONTIER` | Full 30-ch. POV: debt/shifts/`3000円` (“3,000 yen”) lag, Kawasaki divorce & `OD-3` healing, Midori anchor, dialect/lyric segregation, park-to-jam arc; no audio (`GMR-SG-003`). | Untested post-summer live stage (`GMR-D-0009`), Takami/Reiha live clash, unaware of Dark Side; reassess `GMR_CP02` (`V06`). | `studies/GMR_GMR-S-0001_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+| `GMR-RG-0002` | `GMR-S-0002` (Momo Uchida) | `V03` | `QUALIFIED_AT_V03_DEFERRED_UNTIL_LATER_FRONTIER` | `sound sleep` arc, 8th-grade non-romantic disclosure, Yūki/Ayame ties, Tōno coaching, Band Leader growth, 4-register iris economy, Rin boundary; no audio (`GMR-SG-003`). | No home/family scenes, deferred Maika reunion, blind to Dark Side & Tōno crush; reassess `GMR_CP02` (`V06`). | `studies/GMR_GMR-S-0002_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+| `GMR-RG-0003` | `GMR-S-0003` (Rin Kōyama) | `V03` | `QUALIFIED_AT_V03_DEFERRED_UNTIL_LATER_FRONTIER` | Club surveillance, Ch. 8 devotion pivot, `地雷` (“landmine”)/Dark Side/`プランY` (“Plan Y”), `「弱い人間」` (“weak human”) disclosure, Kansai/Standard gradient, `2x` micro-control; no audio (`GMR-SG-003`). | April first-sight cue (`GMR-D-0001`), intel sources (`GMR-D-0006`), redacted `来年` (“next year”) plot (`GMR-D-0010`), family past, blind to Ayame counter-plot; reassess `GMR_CP02` (`V06`). | `studies/GMR_GMR-S-0003_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+| `GMR-RG-0004` | `GMR-S-0008` (Ayame Fujii) | `V03` | `QUALIFIED_AT_V03_DEFERRED_UNTIL_LATER_FRONTIER` | Ten-year 3-school wound (`森田彩目` (“Ayame Morita”)/`草壁` (“Kusakabe”)/`protocol.`), April longing, Nagai Park conversion, technical coaching, Class 1-7 play, hidden counter-plot; no audio (`GMR-SG-003`). | Counter-plot execution (`GMR-D-0013`), festival debut, family context; reassess `GMR_CP02` (`V06`). | `studies/GMR_GMR-S-0008_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+| `GMR-RG-0005` | `GMR-S-0007` (Kōki Takami) | `V03` | `DEFERRED_INSUFFICIENT_CONTEXT` | `A+` frontman, breakup detachment (`V02 i0141`, `i0175`), two unmaskings (`V03 i0035` P2, `i0147` P4), headliner ambition; no audio (`GMR-SG-003`). | Academic #2 paradox & alienation root (`GMR-D-0007`), zero home life, unhearing of post-summer Hatono (`GMR-FC-0015`); reassess `GMR_CP02` (`V06`). | `studies/GMR_GMR-S-0007_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+| `GMR-RG-0006` | `GMR-S-0026` (Haruichi Mizuo) | `V03` | `DEFERRED_INSUFFICIENT_CONTEXT` | Restaurant shifts, grandmother tie, 7-page Volleyball/family flashback, `protocol.` entry, deadpan opacity, Takami warning; no audio (`GMR-SG-003`). | Only 2 volumes exposure (`V02`–`V03`), unresolved `ハル` (“Haru”) ↔ `ハルくん` (“Haru-kun”)/Reiha link (`GMR-D-0008`), untested festival ensemble; reassess `GMR_CP02` (`V06`). | `studies/GMR_GMR-S-0026_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+| `GMR-RG-0007` | `GMR-S-0009` (Tamaki Nitta) | `V03` | `DEFERRED_INSUFFICIENT_CONTEXT` | Alt-rock mentorship, `V02` pedagogical restraint & `ひかり先生` (“Hikari-sensei”) flashback, `性的カスタマーズ` (“Sexual Customers”) grand finale setup; no audio (`GMR-SG-003`). | Retirement finale & unglossed `夏帆` (`reading: unknown`) reunion (`GMR-D-0012` / `GMR-FC-0016`) directly ahead in `V04+`; reassess `GMR_CP02` (`V06`). | `studies/GMR_GMR-S-0009_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+| `GMR-RG-0008` | `GMR-S-0004` (Midori Yaga) | `V03` | `HOLD` | Non-club ordinary anchor (`GMR-C-0006.v1`), 3x club refusal, Monster Energy visit, Day-1 pencil-case gamble, Update Horii show; no audio (`GMR-SG-003`). | Zero visual appearance in `V03` (`NO_OPPORTUNITY`), zero domestic interiority; reassess `GMR_CP02` (`V06`) if autonomous subplot emerges. | `studies/GMR_GMR-S-0004_V03_CHARACTER_MONOGRAPH.md` — **`NOT_YET_AUTHORED`** (separate self-containment & fidelity reviews required) |
+
+*(Retrospective Domain Specialist Readiness at `V03`: Visual Expressive Economy & Page Form, Japanese Graphic Voice & Dialect, and Institutional/Group Dynamics = `EARNED_CANDIDATE_DEFERRED_TO_POST_V12`; Audio/Acoustic Musicology = `PERMANENTLY_UNNEEDED_AND_EXCLUDED` [`GMR-SG-003`]; Intertextual Song Catalogue = `UNNEEDED_AT_V03` [`JUSTIFIED_NO_SPECIALIST_ROUTE`, owned by `DEPICTED_MUSIC_AND_PAGE_FORM_REGISTER.md`].)*
+
+## Project-Local Model Coverage Records (`GMR-MC-0001`–`0004`, Frontier `V03`; `G10 = NOT_ASSESSED`)
+
+| Model Coverage ID | Subject@Witness/Frontier/State | 12-Dimension / 6-Scenario Coverage (`STILL_IMAGE`/`TEXT` Only) | Excluded Scope (`GMR-SG-003`) | Missing/Contrary Evidence & Abstention Bounds | Holdout / Evaluator / Gate |
+|---|---|---|---|---|---|
+| `GMR-MC-0001` | `GMR-S-0001@GMR-WV-0001..0003/V03/GMR-FREEZE-V03-MAIN-EXIT` (Chihiro Hatono) | `11/12` `WELL_EVIDENCED`, `1/12` `PARTIALLY_EVIDENCED` (`D12`); `S1`–`S6` `WELL_EVIDENCED` (non-festival). Uses `GMR-R-0001` perceived-solitude singing rule. | Singing pitch, timbre, volume delivery, vocal imitation, tuning ear, overdrive tone & continuous guitar motor execution permanently excluded. | Missing post-summer live stage (`GMR-D-0009`) & Dark-Side discovery response; contrary corridor boldness (`V03 i0035`) prevents passive caricature; abstain on audio & retain dual-response range under conflict. | `NO_MODEL_AUTHORED`; Evaluator `NOT_ASSIGNED`; **`G10 = NOT_ASSESSED`** (no grade / no PACTRIH) |
+| `GMR-MC-0002` | `GMR-S-0002@GMR-WV-0001..0003/V03/GMR-FREEZE-V03-MAIN-EXIT` (Momo Uchida) | `9/12` `WELL_EVIDENCED`, `3/12` `PARTIALLY_EVIDENCED` (`D4`, `D5`, `D12`); `S1`/`S2`/`S4`/`S5`/`S6` `WELL_EVIDENCED`, `S3` `PARTIALLY_EVIDENCED`. | Drum feel, acoustic rhythmic timing, fill execution & continuous drumming motor performance permanently excluded. | Missing domestic/family context & Maika reunion; contrary window intimidation (`V03 i0090`) & bitter Maika reply (`V01 i0147`); abstain on drum timing, family domain & external diagnostic labels (`V01 i0134` P1). | `NO_MODEL_AUTHORED`; Evaluator `NOT_ASSIGNED`; **`G10 = NOT_ASSESSED`** (no grade / no PACTRIH) |
+| `GMR-MC-0003` | `GMR-S-0003@GMR-WV-0001..0003/V03/GMR-FREEZE-V03-MAIN-EXIT` (Rin Kōyama) | `7/12` `WELL_EVIDENCED`, `3/12` `PARTIALLY_EVIDENCED` (`D2`, `D3`, `D6`), `2/12` `THIN_OR_GAP` (`D4`, `D7`); `S2`/`S4`/`S5`/`S6` `WELL_EVIDENCED`, `S1` `PARTIALLY_EVIDENCED`, `S3` `THIN_OR_GAP`. | Acoustic bass execution, groove, pitch & vocal performance (`i0197` segregated) permanently excluded. | Missing family/origin, first-sight cue (`GMR-D-0001`), redacted `来年` (“next year”) plot (`GMR-D-0010`), reaction to counter-deception; contrary fatalistic trick pause (`V03 i0012`) & Kakki kindness; abstain on devotion root & lost-control regimes. | `NO_MODEL_AUTHORED`; Evaluator `NOT_ASSIGNED`; **`G10 = NOT_ASSESSED`** (no grade / no PACTRIH) |
+| `GMR-MC-0004` | `GMR-S-0008@GMR-WV-0001..0003/V03/GMR-FREEZE-V03-MAIN-EXIT` (Ayame Fujii) | `10/12` `WELL_EVIDENCED`, `2/12` `PARTIALLY_EVIDENCED` (`D4`, `D12`); `S1`–`S6` `WELL_EVIDENCED`. | Guitar execution, tone, timing ear & karaoke vocal delivery permanently excluded. | Missing home/family life, counter-plot tactics (`GMR-D-0013`) & live reunion opposite `protocol.`; contrary self-accountable pardon (`V03 i0116` P1) & race aid (`V01 i0169`); abstain on audio & unexecuted counter-plot methods. | `NO_MODEL_AUTHORED`; Evaluator `NOT_ASSIGNED`; **`G10 = NOT_ASSESSED`** (no grade / no PACTRIH) |
+
+## Active Longitudinal Dependency Records (`GMR-DEP-0001`–`0006`)
+
+| Dependency ID | Upstream Source / Gap / Dispute | Downstream Study / Model / Gate | Trigger & Owner | State |
+|---|---|---|---|---|
+| `GMR-DEP-0001` | `GMR-SG-002` & `GMR-SG-005` (`V04`–`V12` unadmitted) | `G2`–`G9`, `GMR-RG`, `GMR-MC` | Unit-by-unit closure across `V04`–`V12` (`GMR_CP02`–`CP04`); sequential reading team | `OPEN` (`IN_PROGRESS`, `3/12`) |
+| `GMR-DEP-0002` | `GMR-SG-003` (absent audio/AV witness) | `GMR-C-0002`/`0011`/`0024`, `GMR-D-0003`, `GMR-MC-0001`–`0004`, `G9`–`G10` | Permanent source-scope limit unless separate future audio witness admitted; Integrator | `ACCEPTED_LIMITATION` |
+| `GMR-DEP-0003` | `GMR-D-0001`/`0006`/`0010`/`0011`/`0013` (Rin intel/plots & Ayame counter-plot) | `GMR-RG-0003`–`0004`, `GMR-MC-0003`–`0004`, Institutional study | Reassess at `GMR-FC-0013`/`0018` resolution or `GMR_CP02` (`V06`); reading team / `CP02` | `OPEN` |
+| `GMR-DEP-0004` | `GMR-D-0007`/`0008`/`0012` (Takami paradox, `ハル` (“Haru”) ↔ `ハルくん` (“Haru-kun”), unglossed `夏帆`) | `GMR-RG-0005`–`0007`, `GMR-FC-0015`–`0017` | Reassess upon festival live, Tamaki retirement, Reiha return, or `GMR_CP02`; reading team | `OPEN` |
+| `GMR-DEP-0005` | `GMR-R-0020` (§15.2/header/FC erratum) & unnumbered `GMR-S` for Hatono's parents (`GMR-REL-0027`–`0030`) | Cross-register hygiene, `GMR-RG-0001`, `G11` validation | Apply `GMR-R-0020` at `GMR_CP01`; assign `GMR-S-0049+` to Hatono's parents on next appearance; Integrator | `OPEN` |
+| `GMR-DEP-0006` | `GMR-D-0009` (ensemble readiness) & post-`V12` deferral of `GMR-RG`/`GMR-MC` | `G5`–`G8`, `G10` (`NOT_ASSESSED`), `GMR-HO-0001` (`V12`) | Track through `GMR_CP02`–`CP04`; no separate monograph/model authorized mid-run; Checkpoint Analyst | `OPEN` |
 
 Append actual outcomes and preserve former holds. Never invent hashes, authorization, model settings, recordings, tests or review results. Publication facts belong to Git/workflow receipts.
 
@@ -129,3 +170,4 @@ Append actual outcomes and preserve former holds. Never invent hashes, authoriza
 | GMR-INT-H004 | 2026-12-26 | Corrections to accepted receipts, which keep their wording | `GMR-TX-0001` lists `GMR-S-0001`–`0025` and `GMR-REL-0001`–`0030`: 16 subjects and 28 directed ties are bound, the rest reserved (`GMR-R-0002`). The reading's `GMR-TX-V01` is `GMR-TX-0001` (`GMR-R-0003`). `GMR-FREEZE-V01-CH01`–`CH11` and `MAIN-EXIT` are recorded in reading §1.4, not here. `GMR-GR-0001` says v1.2 prose was not rewritten; the v1.3 architecture did replace the independent-source-reading paragraphs, whose v1.2 text remains at Git commit `63bcb9f38` |
 | GMR-INT-H005 | 2026-12-28 | Atomically closed `GMR-JP-V02` (`GMR-TX-0002`) reconciled cleanly onto `main` (`ed682a7a6` 1-to-1 ID bindings, `GMR-R-0005`–`0010`, `GMR-EA-003` preview-touch disclosure, Handoff §15 `v1.7`) with `205/205` Critical Reviewer coverage and `11/11` fixes adopted | `committed_high_water_mark: V02` (`2/12` volumes closed; `203/203` admitted occ. + `2/2` sealed V03 preview excluded); next operation `V03`; `GMR_CP01` confirmed on schedule at `V03` |
 | GMR-INT-H006 | 2026-12-28 | Atomically closed `GMR-JP-V03` (`GMR-TX-0003`) with 5-context multi-agent reconciliation (`197/197` Critical Reviewer coverage, `46` Principal + `30` Reviewer native zooms, `18/18` `2x` crops, `14/14` fixes adopted) | `committed_high_water_mark: V03` (`3/12` volumes closed; `197/197` admitted occ., `0` preview/ad exclusions; `GMR-S-0040`–`0048` & `GMR-REL-0047`–`0070` strict 1-to-1; `GMR-R-0011`–`0019`); next operation `GMR_CP01` |
+| GMR-INT-H007 | 2026-12-28 | Executed full longitudinal reconciliation checkpoint `GMR_CP01` (`V01`–`V03`, `GMR-CP-01`) in fresh `DEEP_SYNTHESIS` context with `15` direct `STILL_IMAGE` diagnostic re-inspections (`MediaResolution: "high"`) | Published canonical [checkpoints/GMR_CP01.md](checkpoints/GMR_CP01.md); logged `GMR-RG-0001`–`0008`, `GMR-MC-0001`–`0004`, `GMR-DEP-0001`–`0006`; routed erratum `GMR-R-0020`; advanced `G3`/`G4`/`G5` to `IN_PROGRESS` (`G10 = NOT_ASSESSED`); authorized progression to `V04` (`GMR-JP-V04`) |

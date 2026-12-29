@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Evidence, Claim and Revision Ledger"
 artifact_id: GMR_CLAIM_LEDGER
 artifact_type: evidence_claim_revision_ledger
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative evidence anchors, claims, revisions, disputes, and frozen forecasts through closed Volume 03 (GMR-JP-V01..V03 / GMR-TX-0001..0003); next operation GMR_CP01; no audio witness supplied"
+authority_scope: "Cumulative evidence anchors, claims, revisions, disputes, and frozen forecasts through closed Volume 03 (GMR-JP-V01..V03 / GMR-TX-0001..0003) and longitudinal checkpoint GMR_CP01 (GMR-R-0020); next operation V04; no audio witness supplied"
 source_boundary: "Japanese collected manga V01–V03 admitted and closed (GMR-WV-0001..0003; 611/611 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03 0 preview pages); V04–V12 unadmitted; no audio witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-28
@@ -121,11 +121,19 @@ Full developed prose arguments for all Volume 03 records reside in [GMR_JP_V03_R
 - **Adjudicated V02 Forecasts (`GMR-FC-0007`–`0012`, frozen at `V02 i0189`):** `GMR-FC-0007` **`PARTIALLY_CONFIRMED / REFINED`** (resistance & park song confirmed; Yūki's disclosure substituted for a formal elementary apology); `GMR-FC-0008` **`CONFIRMED`** (`ハル` attested; Reiha link still open); `GMR-FC-0009` **`PARTIALLY_CONFIRMED / REFINED`** (auditions already closed, pivoting conflict to gaining a slot); `GMR-FC-0010` **`CONFIRMED`** (father reunion & `BOSS OD-3`); `GMR-FC-0011` **`PARTIALLY_CONFIRMED / REFINED`** (Rin confessed voluntarily to Ayame, triggering covert counter-plot rather than open rupture); `GMR-FC-0012` **`NO_OPPORTUNITY`** (Reiha absent from V03; remains open for V04+). *(Preview-touch disclosure per `GMR-EA-003`: `V02 i0198`–`i0199` touched ONLY the opening Aug 22 resistance premise of `GMR-FC-0007`, already established at `V02 i0185` P3 / `i0189` P2, and did NOT touch `GMR-FC-0008`–`0012`.)*
 - **Frozen V04-Targeted Forecasts (`GMR-FC-0013`–`0018`, frozen at `GMR-FREEZE-V03-MAIN-EXIT` `i0187`–`i0188`; `0` V03 preview pages touching them; strictly insulated from post-freeze `i0189`–`i0197`):** `GMR-FC-0013` (Yonsu's appeal `i0187` intersects Rin's `プランY` (“Plan Y”) to create a festival opening for Heartbreak); `GMR-FC-0014` (studio prep + `BOSS OD-3` + rhythm drills still leave realistic beginner roughness alongside emotional punch); `GMR-FC-0015` (Takami hears post-summer Hatono live, confronting Mizuo's warning); `GMR-FC-0016` (`夏帆` & Tamaki's `性的カスタマーズ` (“Sexual Customers”) grand finale converge); `GMR-FC-0017` (Reiha re-enters around open Day 2 `9/14` or joint live testing `ハル`↔`ハルくん`); `GMR-FC-0018` (Class 1-7 mashup play creates festival friction while Ayame's counter-plot begins testing Rin).
 
+## Checkpoint 01 Reconciliation Erratum (`GMR_CP01`, `V01`–`V03`)
+
+Frozen readings `V01`–`V03` retain their immutable bytes. Attributable cross-volume checkpoint erratum `GMR-R-0020` governs where frozen historical text or prior summary wording differs from audited three-volume rules:
+
+| Revision ID | Date | Earlier wording and location | Current authoritative rule | Transition and evidence | Propagation |
+|---|---|---|---|---|---|
+| `GMR-R-0020` | 2026-12-28 | (a) Frozen `V01` §1.2 `i0208` & frozen `V02` §1.2 `i0200` / §5.1 / §6.1 printed unverified romanizations on unglossed kanji (including conflicting readings for `尚企画`, plus `中野絵美`, `吉野`, `村松`, `林 萌々子`); (b) frozen `V02` §7.2 heading & §7.4 #4 printed `GMR-R-0009`–`0010`; (c) Claim Ledger `V03` summary compressed `GMR-FC-0011` to `PARTIALLY_CONFIRMED / REFINED` | (a) All unglossed kanji (`尚企画`, `中野絵美`, `吉野`, `村松`, `林 萌々子`, `店長`, `夏帆`, `湯らりひょん`, `佐々木`, `牧田`, `山田`, `[?]田`, Hatono's father's personal name) carry `reading: unknown` per §15.2; (b) authoritative `V02` revision range is `GMR-R-0005`–`0010`; (c) authoritative `GMR-FC-0011` outcome is `PARTIALLY_DISCONFIRMED / SUBVERTED` | `REVISE` (attributable checkpoint erratum preserving frozen reading bytes; verified at `GMR_CP01` against `GMR-CR-V03-06`, `V02` §7.2 table, and `V03` §7.3A) | `checkpoints/GMR_CP01.md`, `EVIDENCE_CLAIM_AND_REVISION_LEDGER.md`, `V04`–`V12` readings |
+
 | Administrative ID | Initial condition | State | Closure |
 |---|---|---|---|
-| GMR-EA-001 | No admitted evidence/claims or tested locators | **IN_PROGRESS (`V01`–`V03` closed)** | `GMR-E-0001`–`0070`, `GMR-C-0001`–`0028`, `GMR-R-0001`–`0019`, `GMR-D-0001`–`0013` established and locator-checked at `GMR-TX-0001`–`0003`; next: `GMR_CP01` |
-| GMR-EA-002 | Depicted-versus-heard inference not yet applicable to inspected scenes | **ACTIVE_ENFORCED (`V01`–`V03` closed)** | `GMR-C-0002.v3`, `GMR-C-0011.v1`, `GMR-C-0024.v1` & `GMR-D-0003` enforce exact page warrants under `GMR-SG-003` |
-| GMR-EA-003 | No predictions or independent tests | **IN_PROGRESS (`V01`–`V03` closed)** | `GMR-FC-0001`–`0012` adjudicated with full preview-touch disclosures; `GMR-FC-0013`–`0018` frozen at `V03 i0187`–`i0188` (`0` V03 preview pages; insulated from `i0189`–`i0197`) for V04+ |
+| GMR-EA-001 | No admitted evidence/claims or tested locators | **IN_PROGRESS (`V01`–`V03` & `GMR_CP01` closed)** | `GMR-E-0001`–`0070`, `GMR-C-0001`–`0028`, `GMR-R-0001`–`0020`, `GMR-D-0001`–`0013` established, locator-checked, and audited at `GMR_CP01`; next: `V04` |
+| GMR-EA-002 | Depicted-versus-heard inference not yet applicable to inspected scenes | **ACTIVE_ENFORCED (`V01`–`V03` & `GMR_CP01` closed)** | `GMR-C-0002.v3`, `GMR-C-0011.v1`, `GMR-C-0024.v1` & `GMR-D-0003` enforce exact page warrants under `GMR-SG-003` (`0` violations at `GMR_CP01`) |
+| GMR-EA-003 | No predictions or independent tests | **IN_PROGRESS (`V01`–`V03` & `GMR_CP01` closed)** | `GMR-FC-0001`–`0012` adjudicated & calibrated with full preview-touch disclosures (`GMR-FC-0011` aligned via `GMR-R-0020`); `GMR-FC-0013`–`0018` frozen at `V03 i0187`–`i0188` (`0` V03 preview pages; insulated from `i0189`–`i0197`) for V04+ |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -134,3 +142,4 @@ Full developed prose arguments for all Volume 03 records reside in [GMR_JP_V03_R
 | GMR-EH-003 | 2026-12-26 | Post-closeout corrections | Added `GMR-R-0001`–`0004`; no claim proposition changed |
 | GMR-EH-004 | 2026-12-28 | Atomic V02 closeout (`GMR-TX-0002`) | Added `GMR-E-0025`–`0046`, revisions `GMR-R-0005`–`0010` preserving `.v1` history, new `GMR-C-0011.v1`–`0019.v1` (`GMR-R-0004` warrant classes), updated/new `GMR-D-0001`–`0009`, adjudicated `GMR-FC-0001`–`0006` with `GMR-EA-003` preview-touch disclosure, and froze `GMR-FC-0007`–`0012` |
 | GMR-EH-005 | 2026-12-28 | Atomic V03 closeout (`GMR-TX-0003`) | Added `GMR-E-0047`–`0070`, revisions `GMR-R-0011`–`0019`, new `GMR-C-0020.v1`–`0028.v1` (`0020`–`0027` `INFERENCE`, `0028` `OBSERVATION`), updated/new `GMR-D-0001`–`0013`, adjudicated `GMR-FC-0007`–`0012` with `GMR-EA-003` disclosure, and froze `GMR-FC-0013`–`0018` (`0` preview pages) |
+| GMR-EH-006 | 2026-12-28 | Longitudinal reconciliation checkpoint `GMR_CP01` (`V01`–`V03`) claim, revision, dispute & forecast audit | Audited `GMR-E-0001`–`0070`, `GMR-C-0001`–`0028`, `GMR-R-0001`–`0019`, `GMR-D-0001`–`0013`, `GMR-FC-0001`–`0018`; appended attributable erratum `GMR-R-0020` (§15.2 unglossed kanji normalization, frozen `V02` header range fix, `GMR-FC-0011` calibration alignment) preserving frozen reading bytes |
