@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 396; `STALE` 33; `SUPERSEDED` 74
+- Recorded totals: `CANDIDATE` 398; `STALE` 33; `SUPERSEDED` 74
 
 ## Namespaces
 
@@ -32,7 +32,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
-| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 8 | 8 |
+| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 10 | 10 |
 | [`delicious-in-dungeon`](reconstruction_index/delicious-in-dungeon.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genocidal-organ`](reconstruction_index/genocidal-organ.md) | 3 | 4 |
@@ -169,9 +169,11 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `days-with-my-stepsister:kikuchi-yuma@original-light-novels` | [`days-with-my-stepsister-kikuchi-yuma-light-novels-monograph-ledger-20261229-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-kikuchi-yuma-light-novels-monograph-ledger-20261229-01) | `CANDIDATE` | `C` | `e90c64366bb1539f45783dfef0eea8d9f3e43c45` |
 | `days-with-my-stepsister:maru-tomokazu@original-light-novels` | [`days-with-my-stepsister-maru-tomokazu-light-novels-monograph-model-ledger-20261227-04`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-maru-tomokazu-light-novels-monograph-model-ledger-20261227-04) | `CANDIDATE` | `B` | `7d86b177d0a6a8825e16036e5aca6fc8f4f79f63` |
 | `days-with-my-stepsister:melissa-wu@original-light-novels` | [`days-with-my-stepsister-melissa-wu-light-novels-monograph-ledger-v07-reading-20261228-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-melissa-wu-light-novels-monograph-ledger-v07-reading-20261228-01) | `CANDIDATE` | `C` | `bfed5f5a4d77f5eba21029482042b5501a85fc1c` |
+| `days-with-my-stepsister:mizukami-kyoka@original-light-novels` | [`days-with-my-stepsister-mizukami-kyoka-light-novels-monograph-ledger-20261229-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-mizukami-kyoka-light-novels-monograph-ledger-20261229-01) | `CANDIDATE` | `C` | `5102abc4b831cb586a64d80c52d9e1a809310d37` |
 | `days-with-my-stepsister:nakamura-hironobu@original-light-novels` | [`days-with-my-stepsister-nakamura-hironobu-light-novels-monograph-ledger-20261229-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-nakamura-hironobu-light-novels-monograph-ledger-20261229-01) | `CANDIDATE` | `C` | `e90c64366bb1539f45783dfef0eea8d9f3e43c45` |
 | `days-with-my-stepsister:narasaka-maaya@original-light-novels` | [`days-with-my-stepsister-narasaka-maaya-light-novels-monograph-model-ledger-20261227-04`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-narasaka-maaya-light-novels-monograph-model-ledger-20261227-04) | `CANDIDATE` | `B` | `7d86b177d0a6a8825e16036e5aca6fc8f4f79f63` |
 | `days-with-my-stepsister:yomiuri-shiori@original-light-novels` | [`days-with-my-stepsister-yomiuri-shiori-light-novels-monograph-model-ledger-20261227-04`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-yomiuri-shiori-light-novels-monograph-model-ledger-20261227-04) | `CANDIDATE` | `B` | `7d86b177d0a6a8825e16036e5aca6fc8f4f79f63` |
+| `days-with-my-stepsister:yoshida-masaya@original-light-novels` | [`days-with-my-stepsister-yoshida-masaya-light-novels-monograph-ledger-20261229-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-yoshida-masaya-light-novels-monograph-ledger-20261229-01) | `CANDIDATE` | `C` | `5102abc4b831cb586a64d80c52d9e1a809310d37` |
 | `delicious-in-dungeon:chilchuck@manga` | [`delicious-in-dungeon-chilchuck-manga-v01-v14-readings-errata-20261222-01`](reconstruction_index/delicious-in-dungeon.md#delicious-in-dungeon-chilchuck-manga-v01-v14-readings-errata-20261222-01) | `CANDIDATE` | `D` | `5d98a07fc8fcd1c63cbf2905d0ec10ad235795ed` |
 | `fx-fighter-kurumi-chan:fukuga-ikuo@manga` | [`fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `C` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
 | `fx-fighter-kurumi-chan:fukuga-kozue@manga` | [`fx-fighter-kurumi-chan-fukuga-kozue-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-kozue-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `B` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
