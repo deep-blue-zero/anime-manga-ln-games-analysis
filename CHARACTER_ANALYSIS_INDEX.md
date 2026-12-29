@@ -67,7 +67,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
-| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 9 |
+| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 13 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 49 |
@@ -96,6 +96,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Adrian Rubinsky](characters/index/legend-of-the-galactic-heroes.md#adrian-rubinsky) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:adrian-rubinsky@original-novels` | — |
 | [Aemeath](characters/index/wuthering-waves.md#aemeath) | Wuthering Waves game | `wuthering-waves:aemeath@game` | — |
 | [Aging Devil](characters/index/chainsaw-man.md#aging-devil) | Japanese main manga | `chainsaw-man:aging-devil@japanese-manga` | 老いの悪魔 |
+| [Ah-Duo](characters/index/the-apothecary-diaries.md#ah-duo) | Japanese light novels | `the-apothecary-diaries:ah-duo@japanese-light-novels` | Ah-Duo; 阿多; アードゥオ |
 | [Aigis](characters/index/konosuba.md#aigis) | Original light-novel continuity, scoped current monograph | `konosuba:aigis@original-light-novel` | アイギス |
 | [Aihana Etsu](characters/index/a-certain.md#aihana-etsu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:aihana-etsu@item-japanese-light-novels` | あいはなえつ; 第六位; 藍花悦; Aihana Etsu |
 | [Ainame Caroline](characters/index/a-certain.md#ainame-caroline) | A Certain Dark Side ITEM Japanese light novels | `a-certain:ainame-caroline@item-japanese-light-novels` | Caroline; 鮎魚女キャロライン; Ainame Kyarorain |
@@ -203,6 +204,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Barem Bridge](characters/index/chainsaw-man.md#barem-bridge) | Japanese main manga | `chainsaw-man:barem-bridge@japanese-manga` | Barem; バルエム; バルエム・ブリッチ |
 | [Bartholomeus Baal](characters/index/silent-witch.md#bartholomeus-baal) | Silent Witch Japanese light novels | `silent-witch:bartholomeus-baal@light-novel` | バルトロメウス・バール |
 | [Barton](characters/index/konosuba.md#barton) | Original light-novel continuity, scoped current monograph | `konosuba:barton@original-light-novel` | バートン |
+| [Basen](characters/index/the-apothecary-diaries.md#basen) | Japanese light novels | `the-apothecary-diaries:basen@japanese-light-novels` | Basen; 馬閃; バセン |
 | [Basori Tiara](characters/index/makeine.md#basori-tiara) | Makeine light novel | `makeine:basori-tiara@light-novel` | 馬剃 天愛星 |
 | [Beam](characters/index/chainsaw-man.md#beam) | Japanese main manga | `chainsaw-man:beam@japanese-manga` | サメの魔人; ビーム |
 | [Beatrice](characters/index/blue-archive.md#beatrice) | Blue Archive game | `blue-archive:beatrice@game` | — |
@@ -397,6 +399,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Grethe Wenzel](characters/index/86-eighty-six.md#grethe-wenzel) | 86 - Eighty-Six original light novels | `86-eighty-six:grethe-wenzel@original-light-novels` | グレーテ・ヴェンツェル |
 | [Gunther](characters/index/ascendance-of-a-bookworm.md#gunther) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gunther@light-novel` | — |
 | [Gustav](characters/index/ascendance-of-a-bookworm.md#gustav) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gustav@light-novel` | — |
+| [Gyokuyou](characters/index/the-apothecary-diaries.md#gyokuyou) | Japanese light novels | `the-apothecary-diaries:gyokuyou@japanese-light-novels` | Gyokuyou; 玉葉; ギョクヨウ |
 | [Gōzō Amawashi](characters/index/birdie-wing.md#gozo-amawashi) | Birdie Wing television anime | `birdie-wing:gozo-amawashi@television-anime` | 天鷲剛三 |
 | [Hagen](characters/index/konosuba.md#hagen) | Original light-novel continuity, scoped current monograph | `konosuba:hagen@original-light-novel` | ハーゲン |
 | [Hakamada Sousuke](characters/index/makeine.md#hakamada-sousuke) | Makeine light novel | `makeine:hakamada-sousuke@light-novel` | 袴田 草介 |
@@ -711,6 +714,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Lily Lipman](characters/index/birdie-wing.md#lily-lipman) | Birdie Wing television anime | `birdie-wing:lily-lipman@television-anime` | Lily Clara; リリィ・リップマン |
 | [Lin Ling](characters/index/to-be-hero-x.md#lin-ling) | To Be Hero X animated series | `to-be-hero-x:lin-ling@animated-series` | — |
 | [Lisa](characters/index/sayonara-lara.md#lisa) | Television anime continuity | `sayonara-lara:lisa@anime` | Shiomi Lisa; 潮見リサ |
+| [Lishu](characters/index/the-apothecary-diaries.md#lishu) | Japanese light novels | `the-apothecary-diaries:lishu@japanese-light-novels` | Lishu; 里樹; リーシュ |
 | [Little Johnny](characters/index/to-be-hero-x.md#little-johnny) | To Be Hero X animated series | `to-be-hero-x:little-johnny@animated-series` | — |
 | [Liu Zhen](characters/index/to-be-hero-x.md#liu-zhen) | To Be Hero X animated series | `to-be-hero-x:liu-zhen@animated-series` | 刘真; Liú Zhēn |
 | [Lolierina](characters/index/konosuba.md#lolierina) | Original light-novel continuity, scoped current monograph | `konosuba:lolierina@original-light-novel` | ロリエリーナ |
