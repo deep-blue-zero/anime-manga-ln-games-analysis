@@ -3,14 +3,14 @@ title: Generic Character Reconstruction Method
 artifact_id: GENERIC_CHARACTER_RECONSTRUCTION_METHOD
 artifact_type: generic_character_reconstruction_method_reference
 artifact_role: reusable_corpus_level_analytical_reference_method
-version: "1.3"
+version: "1.4"
 status: canonical
 scope: source-bounded, time-indexed character modeling and validation in any medium, and new-project reconstruction bootstrap
 authority_scope: this_reusable_reference_only
 adoption: opt_in
 project_local_authority: false
 created: 2026-10-24
-last_updated: 2026-12-20
+last_updated: 2026-12-28
 maintainer: Claude + user
 source_boundary: "Methodological reference only; no series findings or primary-source evidence"
 do_not_use_as_current_authority: false
@@ -128,6 +128,8 @@ Absence of a behavior counts as evidence only where the situation gave the chara
 ---
 
 # III. Model structure
+
+For the published organization of standalone models, use the [character reconstruction editorial standard and annotated template](CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md) under [handoff §15.9](../source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#159-register-by-analytical-purpose). Its presentation requirements apply independently of adoption of this reference method. Map the header below to the model front matter and scope, the layers to sections 3–12 of the template and the test history to section 13. Retain separate evidence and validation records.
 
 ## 9. Header
 
@@ -417,6 +419,8 @@ To test reconstruction itself:
 - [Project initiation and architecture policy](../source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md): Section 5.5, character and reconstruction responsibilities, and Section 5.5.1, the self-contained character monograph standard.
 
 # Revision history
+
+- **1.4 — 2026-12-28** • Part III connects the analytical layers to the standalone model template. Method adoption remains opt-in.
 
 - **1.3 — 2026-12-20** • Sections 11.1 and 16.1 connect cross-domain behavioral inference to existing rules, evidence and tests. The [worked examples](CROSS_DOMAIN_BEHAVIORAL_INFERENCE_EXAMPLES.md) illustrate the method only.
 - **1.2 — 2026-11-24:** Repository context links the Multi-Agent Character Reconstruction Pass protocol, which applies this method in post-analysis passes. The method itself is unchanged.

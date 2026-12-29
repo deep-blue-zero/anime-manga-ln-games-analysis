@@ -1,5 +1,35 @@
 # PACTRIH Study Changelog
 
+## 2026-12-28 — CSV v37 / Interactive Atlas v4
+
+- Publish Narasaka Maaya (Days with My Stepsister LN, V01–V18) with P8 A6 C6 T2 R5 I3 H1.
+- Publish John Paul (Genocidal Organ novel, first seeding to death) with P4 A1 C6 T8 R7 I9 H10.
+- Publish Williams (Genocidal Organ novel, main narrative) with P4 A2 C6 T4 R3 I6 H8.
+- Publish Motoya Kitsukawa (Kamakura Police Station novels, V01–V07) with P6 A6 C7 T5 R5 I3 H2.
+- Refit the PCA and Ward projection over 159 profiles. Among profiles already published, the cluster changes for 64 at k=8, 24 at k=10 and 34 at k=12.
+
+## 2026-12-28 — CSV v36 / Interactive Atlas v4
+
+- Publish Clavis Shepherd (Genocidal Organ novel, active service) with P5 A3 C5 T3 R7 I7 H8.
+- Publish Heanna Sumire (Love Live! Superstar!! TV, S1E01–S3E12) with P7 A5 C6 T4 R5 I4 H2.5.
+- Publish Remedios Custodio (Overlord LN, V12–V13) with P5 A3 C7 T6 R2 I6 H6.
+- Publish Sebas Tian (Overlord LN, V01–V06) with P7 A5 C8 T6 R5 I5 H7.
+- Refit the PCA and Ward projection over 155 profiles. Among profiles already published, the cluster changes for 55 at k=8, 55 at k=10 and 46 at k=12.
+
+## 2026-12-27 — Dataset v35 / Interactive Atlas v4
+
+- Publish Aki Hayakawa (Chainsaw Man manga, V01–V09) with P7 A5 C8 T4 R7 I4 H4.
+- Publish Hazuki Ren (Love Live! Superstar!! TV, S1E01–S3E12) with P7 A6 C7 T7 R7 I3 H2.
+- Publish Onitsuka Tomari (Love Live! Superstar!! TV, S3E01–S3E12) with P7 A6 C6 T3 R6 I3 H2.
+- Publish Sakurakoji Kinako (Love Live! Superstar!! TV, S2E01–S3E12) with P8 A6 C7 T5 R5 I2 H1.
+- Publish Yoneme Mei (Love Live! Superstar!! TV, S2E01–S3E12) with P7 A6 C6 T4 R5 I2 H1.
+- Publish Luo Li (To Be Hero X, Season 1, E13–E20) with P7 A6 C6 T6 R3 I2 H4.
+- Publish Kanon Shibuya with P8 A6 C7 T5 R6 I2 H1.
+- Publish Queen (To Be Hero X) with P7 A6 C6 T8 R5 I2 H3.
+- `assessment:love-live-superstar:shibuya-kanon@television-anime~inherited-v12.r1` supersedes `baseline:kanon-shibuya`. The v12 row is preserved.
+- `assessment:to-be-hero-x:queen@animated-series~inherited-v12.r1` supersedes `baseline:queen-to-be-hero-x`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 151 profiles. Among profiles already published, the cluster changes for 45 at k=8, 31 at k=10 and 6 at k=12.
+
 ## 2026-12-26 — Dataset v34 / Interactive Atlas v4
 
 - Publish Ayanokōji Kiyotaka with P4 A2 C3 T5 R5 I9 H8.

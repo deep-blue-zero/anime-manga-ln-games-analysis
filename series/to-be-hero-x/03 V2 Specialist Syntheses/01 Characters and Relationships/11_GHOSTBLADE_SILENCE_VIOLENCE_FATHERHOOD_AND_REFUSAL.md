@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 11
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E15-E16 with E17-E20 retrospective resolution and E19-E20 motion evidence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E15-E16 with E17-E20 retrospective resolution and E19-E20 motion evidence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH08
@@ -66,23 +66,29 @@ supporting_episode_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27F
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Ghostblade: Silence, Violence, Fatherhood, and Refusal
+
+> **Current reading · AV-2026-12-28I.** Read G1, G14, G20 and R24 with [E24 Z81–82, Z88 and Z99–101](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Separate the two falls in the montage and the two pictures associated with March 17.
 
 ## 0. Authority, scope, and reading rule
 
 This is the sixth numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. Its subject is Wang Yi / Ghostblade, but its actual problem is larger than one silent assassin.
 
 **Revision AV-2026-12-27F.** [G1–23](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J3, 7, 11, 13–17](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) give the WEB evidence and tests behind this revision. W denotes seconds from file start. Parenthetical translations in this revision are analytical glosses unless identified as screen or track text. E15 supplies a name and a charge. It takes two more episodes to fill in the family biography. Keep the spectator's increasing knowledge distinct from the killer's.
+
+**Revision AV-2026-12-27G.** [R2–9, R17, R21, R23–24](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) correct the kitchen lesson, the first opportunity to kill, the positions of father and son and the visit inferred from the flowers. Use §§27, 29–30 and 34 here in place of the corresponding inferences in the frozen E19 and E20 readings.
 
 The arc asks what happens when a private coping strategy becomes a public vocation, when the public then rewards that vocation until it hardens into a bodily and relational constraint, and when a person who has organized his life around action without explanation finally discovers situations in which action is not enough.
 
@@ -99,11 +105,11 @@ The mature synthesis must preserve several distinctions:
 7. A capacity for lethal violence can be redirected without becoming morally purified.
 8. Institutional disobedience can be genuine moral change before it becomes verbal confession.
 9. Refusing to know a target and refusing to obey a corrupt kill order are both refusals, but ethically opposite ones.
-10. E20 gives Wang Yi a meaningful endpoint for Season 1 without completing his obligations to Nuonuo, Zhang Lan, Little Johnny, Big Johnny, or A-Sheng's memory.
+10. The fight in E20 ends with obligations to Nuonuo, Zhang Lan, Little Johnny, Big Johnny and A-Sheng's memory still outstanding. A page of the notebook reappears before Wang Yi enters the tournament (Z99).
 
 The governing thesis is:
 
-> **Wang Yi's Season-1 development is a change in what he refuses. He begins by refusing noise, disclosure, target biography, emotional legibility, and the burden of testing the reason offered for another person's death. Those refusals protect him from intimacy and moral complication while making him extraordinarily useful as Ghostblade. Fatherhood then exposes the cost of that protection. By E19–20 he refuses the institutional story that makes Little Johnny and Big Johnny killable, the order to complete A-Sheng's annihilation, MG's claim on his role, and finally the impulse to force entry into his daughter's hospital room. Silence as insulation has given way to a willingness to answer for particular refusals. He still owes truths his actions alone cannot supply.**
+> **Wang Yi's Season-1 development is a change in what he refuses. He begins by refusing noise, disclosure, target biography, emotional legibility, and the burden of testing the reason offered for another person's death. Those refusals protect him from intimacy and moral complication while making him extraordinarily useful as Ghostblade. Fatherhood then exposes the cost of that protection. By E19–20 his conduct defies the order to kill Little Johnny and Big Johnny. He breaks with MG. The cut to his daughter's bedside leaves him out of the picture. There could be a form of care that gives him no claim on her space. He still owes truths his actions alone cannot supply.**
 
 ---
 
@@ -200,7 +206,7 @@ He knows how to reduce noise.
 
 He knows how to move efficiently.
 
-Later he knows how to protect, how to track, how to cook, how to teach knife technique, and how to shield another body under electrical assault.
+Later he knows how to track people, adapt to instruction in a kitchen and shield other bodies under electrical assault.
 
 None of those capacities contains its own moral instruction.
 
@@ -209,10 +215,10 @@ The same disciplined hand can:
 - slaughter;
 - assassinate;
 - prepare food;
-- demonstrate safe cutting technique;
+- follow a lesson in safe cutting,
 - improvise defense with a dining knife;
 - hold a defensive sword line;
-- shelter Big Johnny.
+- defend Big Johnny and his father.
 
 The series therefore refuses both demonization and purification of technique.
 
@@ -378,6 +384,8 @@ It is the professional device that keeps them separable in his own mind.
 ## 8. A-Sheng: the biography he chose not to know
 
 A-Sheng’s name is already audible and printed in E15. `联合22年` (“Union Year 22”) and `阿生是我完成的第175项任务` (“A-Sheng was the 175th assignment I completed”) arrive only after the broken plea for somebody else. The victim used a pronoun. The killer can supply a number and a name and still take years to understand the look that accompanied `他` (“him”, W69–94, G1).
+
+The later angle adds something even to the question of what his hands did. A steadying right hand. A blade low in the left. W1150.542 blade beside a knee. W1150.583 blood. An apparent handle at A-Sheng's chest as he falls. The next pale head falling the same way belongs to the **killer**, by the mask and crossed weapons (Z82). The two tellings complement each other about the site of injury. Neither supplies uninterrupted entry of the blade. The cut gives a man who has been upright for so much of this story a turn to fall.
 
 E17 then restores the person.
 
@@ -692,7 +700,7 @@ The end of E15 offers a particularly good check. Yan Mo cannot finish his propos
 
 Technology cannot solve a relationship if the communication it carries remains unreadable.
 
-This is also why E20's flowers matter later: they use an object and a boundary in a way that does not require Nuonuo to decode a hidden watcher in real time.
+That is why the hospital flowers matter later. A bouquet can be received without the recipient having to work out in real time why somebody is watching her. Section 34 asks how far the scene commits to a giver.
 
 ---
 
@@ -736,7 +744,9 @@ His interior grammar remains absolute: harm Nuonuo and the answer is death witho
 
 Put two appeals for mercy together. Shindig asks it for himself, A-Sheng for someone else. A beaded hand over Shindig's face, the face visible again and the knife still low. Shindig is pleading coercion. Then he is screaming about rank and raising his fist again. The renewed attack precludes a test of whether Wang Yi would grant mercy to a man who stopped (W1207–1227, G19).
 
-This is the same moral habit that once made assassination easy.
+Shindig says he was coerced. In RL27 a man demands further work as the price of help. The job remains unspecified. Compare the man reporting an experiment in G14 with E24 W1187.792–1189.292. A hood comes over Liu's spectacles and then the plate appears. Compare the overlap in E18 J15. The rings and green light put the E14 staff in the hand of the figure Liu Zhen becomes. Strong identification in retrospect, still short of excluding another wearer. No proof of an order to attack this group or that Wang Yi knows who was speaking (Z88).
+
+In Wang Yi's readiness to kill for Nuonuo there is still something of the habit that once made assassination easy.
 
 The object of protection has changed.
 
@@ -764,7 +774,7 @@ The formal meaning is larger.
 
 The scene strips away prestige equipment and returns Ghostblade to embodied practice.
 
-That same practice has already appeared in the butcher shop and will appear again in the kitchen with Little Johnny.
+The butcher shop has already shown what this hand can do. In the kitchen with Nuonuo it will have to learn a new movement.
 
 The object changes.
 
@@ -985,27 +995,15 @@ Secret fatherhood cannot function indefinitely as a defense against the accusati
 
 ---
 
-## 27. E19 kitchen scene: the assassin's hand becomes teachable care
+## 27. A daughter teaches her father to use a knife
 
-E19 first lets Little Johnny regard Ghostblade as cold and ruthless.
+Luo Tong supplies the judgment about Ghostblade's coldness. Listen to the end of his observation over the sight of a father at work beside his daughter (E19 W286–301, R3). His inference rests on a report of apparent immunity to DJ Shindig. Yan Mo has also heard of a change in Wang Yi's condition (W375, R4). Little Johnny's doubt about his suspicions belongs to a separate return to the marked tree. The three observers leave considerable room for different accounts of the same man.
 
-Then the scene puts them in a communal kitchen.
+W302–367. Nuonuo tastes the food. After three slashes she has to stop him. Carrot flies. She takes the knife, demonstrates the position of hand and nail, teaches him how to establish a thickness and keep time. There is something funny and terrible about her wondering how he has managed on his own for years. The child who did manage without him sees a problem she can help with.
 
-Wang Yi checks seasoning, teaches vegetable-cutting safety, demonstrates the hand position that protects the fingers, emphasizes rhythm and patience, and then makes coffee.
+She sends him back to work and leaves to make coffee. The cut away to Little Johnny leaves time for practice. Two quick rattling bursts, now with a steadying hand. After the call about another possible killing, Nuonuo comes back expecting a mess. A change of breath at the sight of a whole board of vegetable roses (W406–415). It would be easy to credit every petal to fatherly affection. What the scene gives much more firmly is an exchange. He has taken direction from someone he used to study from a distance.
 
-The scene is small but structurally exact.
-
-It takes the body trained for cutting and puts it inside a practice whose purpose is nourishment and injury prevention.
-
-The scene does not say killing was merely misunderstood.
-
-It says capacities can be reorganized.
-
-That is the precondition for meaningful moral change.
-
-If Ghostblade had to stop being the person who knows how to cut in order to become decent, his arc would be about replacement.
-
-Instead, E19 asks whether the same person can redirect the skill while remaining answerable for where it was previously directed.
+His skill survives contact with another person's standard of success. That modest result makes it possible to imagine a change in the use of his hand without absolving its owner of what he has done.
 
 ---
 
@@ -1039,47 +1037,25 @@ Will the man who now knows what it means to be a father still accept the categor
 
 ---
 
-## 29. Ghostblade's disobedience begins before E-Soul attacks
+## 29. The blade is already up
 
-This point is important because otherwise his later protection could be misread as mere self-defense.
+The easiest version of Wang Yi's defence would be that he had decided against murder before anybody attacked him. The most inconvenient image for it arrives well before the fight. At W1098.083–1100.458 the two portraits marked for assassination have given way to the people themselves. Wang Yi has a blade up behind Little Johnny. Big Johnny reaches a panel. A click. The blade is still up. The door opens (R6).
 
-The E19 evidence indicates that Ghostblade has an unusually favorable opportunity to complete the covert assignment inside the ship and does not do so.
+The son may have interrupted his father's murder. Ordinary readiness for danger is possible too, though the position, order and isolation make a threat more likely. A call to follow, a short delay and Wang Yi back behind the two supply no safe point of decision. The film has allowed him a particular opportunity. It has also given him an interruption.
 
-His protection of the Johnnies later makes the refusal visually unmistakable, but the refusal is already underway before the secondary betrayal becomes active.
+Yan Mo's suspicion about why Ghostblade volunteered increases the plausibility of an earlier private change of heart. It remains a suspicion voiced by the man who stands to lose from it (W1261–1276, R8). Neither the content of Wang Yi's knowledge nor the moment he decided what to do with it is settled.
 
-This strengthens the moral interpretation:
-
-> **he is not simply defending himself after E-Soul turns on him; he has already ceased to inhabit the original kill order as legitimate.**
-
-The precise contents of Wang Yi's private knowledge remain partly open.
-
-Yan Mo suspects he volunteered because he had recognized hidden circumstances around A-Sheng's old mission.
-
-The source does not give a complete confession monologue.
-
-The conduct is enough to establish institutional disobedience.
-
-**SP11-13 - Ghostblade's late refusal is morally substantive because it begins as noncompliance with the target story, not merely reaction to becoming a target himself.**
+**SP11-13 — The assignment goes unfulfilled. Early repudiation remains open. Judge the eventual refusal by what he does when there is already a fight.**
 
 ---
 
-## 30. The E-Soul fight: protection becomes bodily interposition
+## 30. The second time he steps in
 
-The motion audit makes Ghostblade's change visible without requiring dialogue.
+The first rush across Little Johnny's path could belong to either story. Little Johnny's feet leave the ground in the blast, before Yang's pursuit. A helpful push is possible. The later turn by Wang Yi cannot explain that first displacement. Big Johnny cuts across the pursuit and ends up in electrical restraint. Little Johnny tries to break him out (W1174–1249, R7–8).
 
-He detects the initial E-Soul attack.
+Later Little Johnny supplies the axe and Ghostblade uses it. There is still a persuasive account in terms of self-defence. But Yang gets past him. Wang Yi has to get back between the attacker and the pair. Knocked back and disarmed, he is there again after another strike. At W1323.375 and W1334.875–1336.667 **Little Johnny** has his son in his arms (R9). There are two protectors in this picture. If Little Johnny learns what Wang Yi did to A-Sheng, he will have good reason to fear the person he has just helped.
 
-He repositions Little Johnny out of the strike path.
-
-He holds a compact defensive line rather than pursuing assassination.
-
-Most importantly, he places Big Johnny inside his protective guard/body space while electrical pressure crosses them.
-
-The image reverses the logic of mission 175.
-
-Old Ghostblade accepts a story that allows him to kill A-Sheng without knowing the family.
-
-Current Ghostblade uses his own body to protect the surviving being the false story calls monster/root of calamity.
+The image reverses the logic of mission 175. Wang Yi once accepted a story sufficient to kill A-Sheng without learning about his family. He now bears the cost of keeping that family together. His account of the old story could still be incomplete.
 
 This is reparative conduct in a precise sense:
 
@@ -1090,7 +1066,7 @@ This is reparative conduct in a precise sense:
 It is not reparative in a complete sense because:
 
 - A-Sheng remains dead;
-- Little Johnny does not know the killer;
+- Little Johnny has yet to show that he knows who killed A-Sheng,
 - no confession or negotiated accountability occurs.
 
 **SP11-14 - E19 interposition is the strongest behavioral repudiation of Ghostblade's old assassin identity, but behavioral repudiation does not complete accountability.**
@@ -1101,7 +1077,11 @@ It is not reparative in a complete sense because:
 
 Yan Mo and E-Soul's planning conversation exposes the institutional reciprocity of Ghostblade's old worldview.
 
-When the assassin begins to know too much, he becomes another cleanup problem.
+The proposal has two speakers in unequal positions. Yan Mo reasons about what Wang Yi may have learned. Yang proposes killing Ghostblade along with the Johnnies. He counts one fewer tournament rival as a possible gain. No answer from Yan authorizing that addition is heard. Wang Yi can experience the betrayal without knowing the words spoken in the car (W1252–1284, R8).
+
+An especially deceptive meeting occurs at the water's edge in the last montage (Z81 W1145.875–1147.542). The successor's armour beside the blood on Lin, then a blade against the arm and sparks. Surf still visible. Compare the hand and weapons at E19 W1194 and E20 W735, W800. The match is good enough to take the possibility of a clash there seriously. A transition to the fight in the wreck accounts just as well for the pairing. Keep Wang Yi out of the list of known witnesses to the attack on Xiao Yueqing.
+
+Even the suspicion that an assassin knows too much can make him a target.
 
 The same system that once taught him to treat targets as categories can now categorize him as disposable.
 
@@ -1144,13 +1124,14 @@ These refusals narrow the world enough for him to function efficiently.
 
 ### Later refusals
 
-Wang Yi refuses:
+Wang Yi acts against
 
-- Yan Mo's target story;
-- completion of A-Sheng's family annihilation;
-- E-Soul's attempt to dispose of the family;
-- MG's continuing institutional claim;
-- forced access to Nuonuo's recovery space.
+- the logic of Yan Mo's target story,
+- the destruction of A-Sheng's surviving family,
+- E-Soul's attempt to dispose of them,
+- MG's continuing institutional claim.
+
+The hospital sequence asks whether that capacity for refusal could extend to a claim of his own.
 
 The form is similar.
 
@@ -1162,13 +1143,15 @@ A mature person still needs refusal.
 
 The question is what deserves to be refused.
 
-**SP11-15 - Ghostblade's growth is not abandonment of refusal but reorientation of refusal from insulation against personhood toward resistance against dehumanizing command and possessive access.**
+**SP11-15 — Refusal changes direction. A man practiced at keeping people out can stand against an order that makes people disposable.**
 
 ---
 
 ## 33. E20: survival and institutional exit
 
 E20 confirms that Ghostblade survives the E-Soul attack with serious injuries.
+
+Little Johnny uses the familiar name Lao Mo as he runs to cover him. Later he credits the fallen man with his survival. It takes a moment for Qīng to make her assurance specific. He is alive (E20 W719–721 and W1256–1265, R17 and R23).
 
 The credits later show a public announcement that he is leaving MG.
 
@@ -1198,41 +1181,17 @@ The agent no longer remains silently inside the institution.
 
 ---
 
-## 34. Flowers outside the hospital: presence without jurisdiction
+## 34. The second bouquet
 
-The credits give Wang Yi his most ethically mature action of Season 1 precisely because it is so small.
+A few seconds before the report that Ghostblade is leaving MG, the viewer gets a small lesson in what a gift of flowers looks like. Two hands lower them against a grave and let go. The visitor is Luo Li. By her father's name there is also a place for the flowers to remain after she goes (W1285–1291, R24).
 
-He sees the public withdrawal display.
+Watch how much of that action is missing the second time. A man in a light coat passes the report and turns his head as he passes flowers. Cut to Nuonuo in hospital, Zhang Lan bending over her. The focus moves to a bouquet on a cart (W1328–1346). The chain of associations strongly favours Wang Yi as giver. The memory of the notebook makes it possible to understand the kind of attention such a gift might express. Another visitor could have brought it. Neither a purchase nor a stop at the door is shown.
 
-He notices flowers associated with Nuonuo's preferences.
+His old surveillance secured access without giving Nuonuo much chance to interpret or refuse it. Flowers could reverse that structure. A gift can wait. She can have it without having to see the giver or make him welcome. The film gives Wang Yi no place at the bedside on the strength of his change in conduct elsewhere.
 
-He buys them.
+**One more visit to the notebook.** Her father's private moment just before his public entrance (Z99 E24 W1287.625–1289.500). A portrait set down opposite writing that matches the March 17 entry in G20, E16 W1276.875. Same flower name circled. Blank lines where the two blooms used to be. Nuonuo is a good reading of the new picture by fringe and collar. No name on the portrait. No sight of her giving him back the book, putting a picture in it or even knowing he has it. The book can turn up again before either has found a way to talk about what is in it.
 
-He reaches the hospital.
-
-Nuonuo is inside with Zhang Lan.
-
-He does not enter and reclaim the room.
-
-He leaves the bouquet outside.
-
-Earlier paternal care took the form of covert surveillance: he wanted access to Nuonuo without giving her a relation through which that access could be interpreted or refused.
-
-The hospital gesture reverses the structure.
-
-He makes care available **without forcing access**.
-
-This is not passivity.
-
-It is restraint.
-
-The same person whose old code solved problems by entering, cutting, and eliminating chooses not to cross a relational boundary simply because he can reach it.
-
-The act is especially important after Specialist 10's analysis of protection and jurisdiction.
-
-> **Care becomes more legitimate when the protected person's space is allowed to remain theirs.**
-
-**SP11-16 - The hospital flowers are Wang Yi's clearest movement from surveillance toward presence without jurisdiction.**
+**SP11-16 — The bouquet makes care without a claim on the room imaginable. Wang Yi's intentions and movements at the hospital remain matters of inference.**
 
 ---
 
@@ -1243,7 +1202,7 @@ The temptation to call the scene reconciliation should be resisted.
 The source does not establish:
 
 - that Nuonuo sees him;
-- that she knows he brought the flowers;
+- that he brought these flowers or that she knows their source,
 - that they discuss the surveillance;
 - that he apologizes;
 - that Zhang Lan accepts him back;
@@ -1251,9 +1210,7 @@ The source does not establish:
 - that Nuonuo knows his role in A-Sheng's death;
 - that Little Johnny knows anything about mission 175.
 
-The action demonstrates changed discipline.
-
-It does not create a new relationship contract.
+Even on the most generous reading of the gift, Nuonuo has yet to set the terms of a renewed relationship.
 
 That distinction is central to the whole corpus's answerability model.
 
@@ -1271,9 +1228,7 @@ She correctly recognized that the relationship no longer met her needs and asked
 
 She then lived as the parent who was actually present for Nuonuo.
 
-E20 places her at Nuonuo's bedside while Wang Yi remains outside.
-
-That blocking matters.
+Zhang Lan is the person E20 puts beside Nuonuo. The film can suggest a father's concern without displacing the mother from this position.
 
 His improvement does not entitle him to restoration of the previous family arrangement.
 
@@ -1448,7 +1403,7 @@ Yan Mo's later euphemism converts the continued existence of Little Johnny and B
 
 The label turns persons into future-risk causality. Continued survival itself becomes the offense.
 
-The E15–18 returns below distinguish a number of these deliveries. Leave a wider comparison with the kitchen and other combat sequences to Document 19.
+The targeted returns include the kitchen. Nuonuo changes from rapid interruption to careful instruction. Wang Yi's most audible reply is a pair of rattling runs across the board (R3). Reserve wider comparison for Document 19.
 
 ---
 
@@ -1478,17 +1433,15 @@ After Fear and violence, the episode slows into dated notes about flowers, songs
 
 ### Kitchen hand to protective hand
 
-E19 moves from safe cutting instruction to defensive sword choreography. The same hand becomes a visual continuity across care and violence.
+E19 makes the same fingers answerable first to a lesson in safe cutting, then to a choice of whom to defend.
 
 ### Interposition
 
-Ghostblade shielding Big Johnny is the decisive late image because it gives moral change bodily geometry: the former assassin is between the institutional weapon and the target.
+The decisive late image has two parts. Little Johnny has his son in his arms. Wang Yi gets between the two and Yang Cheng, then does it again (R9).
 
-### Hospital threshold
+### The hospital cut
 
-E20 ends his Season-1 relational movement not by crossing into the room but by stopping outside it.
-
-The threshold is formal ethics.
+The edit can put a father in mind without putting him in the room. The missing action is as important here as the visible placement at the grave (R24).
 
 ---
 
@@ -1506,7 +1459,7 @@ The current corpus securely supports the placement and narrative function of:
 - Shindig's Fear event;
 - Lucky Cyan music as an accessibility channel;
 - the notebook sequence;
-- sparse kitchen instruction.
+- Nuonuo’s instruction and Wang Yi’s change of rhythm.
 
 It does **not** yet authorize a fine-grained season-level account of:
 
@@ -1579,11 +1532,9 @@ The action prevents repetition and revises current trajectory. It cannot reverse
 
 Public institutional separation is secure. Long-term Trust, hero activity, speech constraint, material livelihood, and identity consequences remain unknown.
 
-### ALT-10 - The hospital flowers are cowardice because he refuses to enter
+### ALT-10 — Cowardice keeps him outside
 
-**Reject.**
-
-Given the prior history of unilateral access, restraint is ethically meaningful. Whether Nuonuo later wants direct contact remains her answer to give.
+**Unproved.** Even a deliberate decision to leave flowers and go could reflect respect, fear of a rebuff or both. The edit withholds the decision. Nuonuo’s wishes are a separate question.
 
 ---
 
@@ -1621,7 +1572,7 @@ Protection is genuine. Lethal absolutism, prior absence, and lack of confession 
 
 ### STRENGTHEN - institutional refusal
 
-E19-E20 give the arc a much stronger endpoint than V1 could fully specify: protection of the old mission's survivors, survival of E-Soul's cleanup, departure from MG, and bounded hospital presence.
+E19-E20 give the arc a much stronger endpoint than V1 could fully specify: protection of the old mission's survivors, survival of E-Soul's cleanup, departure from MG, and a possible gift to Nuonuo.
 
 ---
 
@@ -1641,10 +1592,10 @@ E19-E20 give the arc a much stronger endpoint than V1 could fully specify: prote
 | `SP11-10` Surveillance may improve accuracy without answerability | `STRENGTHEN` | High | E15-E16 |
 | `SP11-11` Protective violence is genuine but incomplete fatherhood | `STRENGTHEN` | High | E16 |
 | `SP11-12` Self-authored trace produces partial re-legibility | `STRENGTHEN` | High | E16 |
-| `SP11-13` Disobedience begins before self-defense | `STRENGTHEN` | High | E19 |
-| `SP11-14` Interposition repudiates mission logic without absolution | `STRENGTHEN` | High | E19 motion |
+| `SP11-13` Disobedience in action, earlier decision open | `REVISE` | High on action | E19 R6–9 |
+| `SP11-14` Repeated interposition in front of father and son, no absolution | `REVISE` | High | E19 R9 |
 | `SP11-15` Growth reorients refusal rather than eliminating it | `INT` | High | full arc |
-| `SP11-16` Hospital flowers = presence without jurisdiction | `STRENGTHEN` | High | E20 credits/motion audit |
+| `SP11-16` Bouquet as possible care without possession | `REVISE` | Medium | E20 R24 |
 
 Primary Phase-2 anchors remain `P2-CR-CH08`, `P2-CR-P14`, `P2-CR-R05`, `P2-CR-R13`, and `P2-CR-F08`.
 
@@ -1701,26 +1652,11 @@ Consult `TBHX_V2_E18_DEEP_READING.md` for:
 
 ### E19 - refusal and interposition
 
-Consult `TBHX_V2_E19_DEEP_READING.md` and motion ledger/audit for:
+Read the frozen E19 and motion audit with the corrections in R2–9. Nuonuo teaches Wang Yi, Yan Mo supplies the target story and Yang proposes the additional killing. Preserve the interrupted threat, uncertain first displacement and later interposition in front of **both** targets.
 
-- kitchen instruction;
-- Yan Mo's kill order and false biography;
-- Ghostblade noncompliance;
-- E-Soul ambush;
-- physical extraction of Little Johnny;
-- shielding of Big Johnny;
-- Yan Mo/E-Soul disposal logic.
+### E20 — Exit and a possible gift
 
-### E20 - exit and bounded presence
-
-Consult `TBHX_V2_E20_DEEP_READING.md` and `TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md` for:
-
-- Ghostblade survival;
-- withdrawal from MG;
-- flower-shop movement;
-- Nuonuo as hospitalized patient;
-- Zhang Lan at bedside;
-- bouquet left outside the room.
+Use R17, R21, R23 and R24 with the E20 reading and motion audit. Survival, public withdrawal from MG, a turn by flowers, Nuonuo as patient and Zhang Lan at the bedside are secure. Leave the giver of the hospital flowers inferential.
 
 ---
 
@@ -1735,17 +1671,17 @@ Specialist 11 does not resolve:
 5. whether Little Johnny learns Wang Yi physically killed A-Sheng;
 6. whether Wang Yi confesses voluntarily;
 7. what accountability, restitution, or forgiveness would look like if the truth becomes reciprocal;
-8. whether Nuonuo knows Wang Yi brought the hospital flowers;
+8. who brought the hospital bouquet and what Nuonuo knows about it,
 9. whether Nuonuo wants a renewed father-daughter relationship;
 10. whether Zhang Lan wants any renewed relationship with Wang Yi;
 11. whether Ghostblade's Trust-based speech constraint weakens after leaving MG;
-12. whether he leaves hero work entirely or only MG;
+12. what work and affiliations follow his return to competition (Z99, Z105, Z116),
 13. how material livelihood and safety function after institutional exit;
 14. the identity of any additional follower/watcher around Nuonuo left open by E15;
 15. the exact fate of DJ Shindig after Ghostblade 'deals with' him;
 16. the complete proportionality rules governing Ghostblade's lethal ability;
 17. whether E-Soul's attack becomes publicly known;
-18. whether the Association or MG recognizes Ghostblade's disobedience as ethical rather than merely disloyal;
+18. whether the Commission or MG recognizes Ghostblade's disobedience as ethical rather than merely disloyal;
 19. whether later seasons allow Wang Yi to communicate through modalities beyond notebook, objects, and action;
 20. a complete acoustic analysis of his silence, narration, breath, and vocal performance.
 
@@ -1817,7 +1753,7 @@ The secret environment removes witnesses.
 
 The assassin receives the chance to finish the job.
 
-This time he refuses.
+Only later, when he gets between the family and Yang again, is the refusal clear.
 
 That is the core moral event.
 
@@ -1825,37 +1761,17 @@ He does not become nonviolent.
 
 He becomes discriminating about what violence is for.
 
-The hand that once killed without biography teaches a younger man how not to cut his fingers.
+The hand that killed without biography follows a daughter's instructions about how to cut vegetables.
 
-The body once sent to complete targets moves Little Johnny out of danger.
+That hand holds a blade behind Little Johnny.
 
-The assassin once told that Big Johnny is a monster places that monster inside his own guard and takes the attack.
+Later the man who had every opportunity to hurt him goes back into the line of fire. Behind Wang Yi, Little Johnny holds Big Johnny. Wang Yi will survive and leave the company that has found him useful and then expendable.
 
-The institution that rewarded his opacity then marks him disposable when he begins to know too much.
+There is no grand speech. There are flowers.
 
-He survives and leaves.
+The father who once wanted access without relation could leave a sign his daughter might receive without having to answer on the spot. The scene allows him that possibility. It gives the bedside to Zhang Lan.
 
-And Season 1 gives him no grand speech.
-
-Instead, it gives him flowers and a doorway.
-
-The father who once wanted access without relation reaches the hospital and does not force entry.
-
-The gesture cannot confess A-Sheng.
-
-It cannot restore Nuonuo's childhood.
-
-It cannot repair Zhang Lan's marriage.
-
-It cannot answer whether he deserves forgiveness.
-
-But it does reveal that the architecture of his care has changed.
-
-He can act without possessing the space his action concerns.
-
-He can refuse access even when love motivates him.
-
-He can leave a sign that another person may receive without demanding an immediate answer.
+A gift could do very little of the remaining work. It cannot confess the killing of A-Sheng, restore Nuonuo's childhood, repair a marriage or settle forgiveness.
 
 That is why the mature Ghostblade thesis is not 'silence is bad' and not 'actions speak louder than words.'
 
@@ -1875,7 +1791,7 @@ He is finally willing to protect people whom his role tells him are targets.
 
 He is finally willing to leave an institution that made his wound useful.
 
-He is finally willing to stop at a daughter's door.
+Whether he can make himself available on his daughter's terms remains to be seen.
 
 What remains is the hardest form of refusal still ahead of him:
 
