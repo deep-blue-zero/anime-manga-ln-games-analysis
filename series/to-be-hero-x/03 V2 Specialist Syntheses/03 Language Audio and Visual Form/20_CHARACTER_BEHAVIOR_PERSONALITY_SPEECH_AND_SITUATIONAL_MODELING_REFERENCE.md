@@ -211,7 +211,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: READBACK-2026-12-28N4
+revision: CLOSE-2026-12-28O
 ---
 
 # 20 · Character behavior, personality, speech and situational modeling
@@ -1160,7 +1160,7 @@ Rescue, anniversary speech, a commercial routine with the man in pink, public ch
 
 ```yaml
 subject: Veteran E-Soul
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:veteran-e-soul@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P05 rows only · E24 coda excluded
@@ -3454,7 +3454,7 @@ Very good evidence of an argument about the value of an act before and during a 
 
 ```yaml
 subject: Yòuzi
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:pomelo@animated-series
 model_version: '1.0'
 coverage_tier: BOUNDED_PROFILE
 source_boundary: Season 1 WEB · P17 rows only · E24 coda excluded
@@ -3551,7 +3551,7 @@ Repeated choices as a sister, friend, witness, potential partner and participant
 
 ```yaml
 subject: Xia Qing
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:xia-qing@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P18 rows only · E24 coda excluded
@@ -3707,7 +3707,7 @@ Student ambition, place on a judging panel, cooperative invention, promotion, pr
 
 ```yaml
 subject: Shang Chao
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:shang-chao@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P19 rows only · E24 coda excluded
@@ -3830,7 +3830,7 @@ Substantial evidence in ordinary play, music, flight and an extremely dangerous 
 
 ```yaml
 subject: Luo
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:luo@animated-series
 model_version: '1.0'
 coverage_tier: BOUNDED_PROFILE
 source_boundary: Season 1 WEB · P20 rows only · E24 coda excluded
@@ -3960,7 +3960,7 @@ Contender, titleholder discussing succession, investigator of a grievance and as
 
 ```yaml
 subject: Bowa
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:bowa@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P21 rows only · E24 coda excluded
@@ -4094,7 +4094,7 @@ Father, scientist, petitioner, expedition leader and putative interpreter of ano
 
 ```yaml
 subject: Luo Tong
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:luo-tong@animated-series
 model_version: '1.0'
 coverage_tier: FULL_PROFILE
 source_boundary: Season 1 WEB · P22 rows only · E24 coda excluded
@@ -4282,7 +4282,7 @@ Several occasions in a single family. Strong evidence for a change in the terms 
 
 ```yaml
 subject: Zhang Lan
-discovery_subject_id: null
+discovery_subject_id: to-be-hero-x:zhang-lan@animated-series
 model_version: '1.0'
 coverage_tier: BOUNDED_PROFILE
 source_boundary: Season 1 WEB · P23 rows only · E24 coda excluded
