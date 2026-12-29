@@ -2,14 +2,14 @@
 title: "Chainsaw Man — State, Knowledge and Relationship Ledger"
 artifact_id: CM_STATE_LEDGER
 artifact_type: state_knowledge_relationship_ledger
-version: "2.30"
+version: "2.32"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V22 (CM-TX-0022; CM_CP01–CM_CP15 reconciled; next permitted operation V23)"
-source_boundary: "Japanese main manga V01–V22 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V22 / CM-WV-0022); CM_CP01–CM_CP15 closed; next permitted operation V23; V23–V24 unadmitted"
+authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V23 (CM-TX-0023; CM_CP01–CM_CP16 reconciled; next permitted operation V24)"
+source_boundary: "Japanese main manga V01–V23 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V23 / CM-WV-0023); CM_CP01–CM_CP16 closed; next permitted operation V24; V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-29
 ---
@@ -43,9 +43,9 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 
 | Administrative gap | Current state | Required evidence |
 |---|---|---|
-| CM-SA-001 No identities/events/ties admitted | **POPULATED_THROUGH_V22 (`CM_CP15`)** (`245` subjects `CM-S-0001`–`0245`; **`828` active directed ledger rows in `414` reciprocal row pairs** [not a count of individually evidenced directions or distinct dyads; `CM-REL-0827`–`0830` CP15 backfill, `9` `V22`/CP15 placeholders `0806, 0808, 0809, 0811, 0813, 0816, 0822, 0826, 0830`; `0253`/`0254` retracted]) | `V23`–`V24` |
-| CM-SA-002 Time/knowledge/state continuity unknown | **POPULATED_THROUGH_V22 (`CM_CP15`)** (`320` knowledge `CM-K-0001`–`0320`, `282` active causal `CM-A-0001`–`0283` [`0103` retracted]; Death kill-subjugation & `死(し)ーちゃん` (“Shī-chan”), Fire `V12` reckoning, inferred U.S. nuclear reinvention challenging `CM-D-0044` [`930940904`; `CM-D-0098` `OPEN`], Yoru transmuting Falling & `CM-D-0090`; `0/179` scars; `V12/i0031` `1/3,875`) | `V23`–`V24` |
-| CM-SA-003 Ordinary/relationship/opportunity coverage unknown | **POPULATED_THROUGH_V22 (`CM_CP15`)** (`213` ordinary `CM-O-0001`–`0213` [`0` bonus; Part 2 `公(こう)安(あん)` (“Public Safety”) `32/1,944` explicit / `39/1,944` (`40/1,944` w/ `V19/i0101`) incl. div.; years `1/3,875`], `213` institutional `CM-I-0001`–`0213`) | `V23`–`V24` |
+| CM-SA-001 No identities/events/ties admitted | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`257` subjects `CM-S-0001`–`0257`; **`890` active directed ledger rows in `445` reciprocal row pairs** [not a count of individually evidenced directions or distinct dyads; `26` returning pairs + `CM-REL-0831`–`0892`, `15` `V23` placeholders `0836, 0837, 0846, 0848, 0850, 0852, 0862, 0866, 0868, 0871, 0874, 0884, 0886, 0888, 0891`; `0671` upgraded; `0253`/`0254` retracted]) | Reconciled `CM_CP16`; advance `V24` |
+| CM-SA-002 Time/knowledge/state continuity unknown | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`336` knowledge `CM-K-0001`–`0336`, `296` active causal `CM-A-0001`–`0297` [`0103` retracted]; Death consumed/erased `i0137`–`i0139`, Yoshida `PRESUMED_DECEASED` `i0056`–`i0058`, Barem swallowed `i0062`–`i0064`, Fumiko STD `SELF_REPORT` `i0031`, `CM-D-0053` closed, `CM-D-0090` corroborated, RPS `CM-D-0050` block & `デンジーマン` (“Denjiman”) `i0180`–`i0184`; `0/177` scars; `V12/i0031` `1/4,052`) | Reconciled `CM_CP16`; advance `V24` |
+| CM-SA-003 Ordinary/relationship/opportunity coverage unknown | **POPULATED_THROUGH_V23 (`CM-TX-0023`)** (`223` ordinary `CM-O-0001`–`0223` [`0` bonus; Part 2 `公(こう)安(あん)` (“Public Safety”) `34/2,121` explicit / `41/2,121` (`42/2,121` w/ `V19/i0101`) incl. div.; years `1/4,052`; Reze `0/2,182` pure story live post-`V11/i0127` P1], `226` institutional `CM-I-0001`–`0226`) | Reconciled `CM_CP16`; advance `V24` |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -91,6 +91,8 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 | CM-ST-H038 | 2026-12-27 | Applied `CM_CP14` (`V21` / cumulative `V01`–`V21`) direct `STILL_IMAGE` state & relationship reconciliation ([checkpoints/CM_CP14.md](checkpoints/CM_CP14.md); `0` new `CM-S` IDs) | Backfilled `5` missing high-salience on-panel `V21` reciprocal pairs **`CM-REL-0777`–`0786`** (`Pochita / Black CSM (0002) ↔ Octopus (0096)`, `Denji (0001) ↔ Octopus (0096)`, `Hasegawa Tadashi (0205) [VISUAL_CONTINUITY_INFERENCE] ↔ Pochita / Black CSM (0002)` [`0782` placeholder], `Loincloth Ex-Devil-Hunter (0227) ↔ Octopus (0096)` [`0784` placeholder], & `Mifune Fumiko (0168) ↔ War Devil / Yoru (0126)`) → **`784` active directed ledger rows in `392` reciprocal row pairs (not a count of individually evidenced directions or distinct dyads)** (`9` `V21`/`CM_CP14` unobserved placeholders flagged: `0746, 0751, 0754, 0756, 0768, 0774, 0775, 0782, 0784`; `V22` starts **`CM-REL-0787`**; `CM-REL-0253`/`0254` remain retracted); synced `5` direct-pixel micro-precisions in live `V21` records (`i0065` P1 literal `チョコんケーキを丸々ホールで` (“a whole chocolate cake”); `i0032` P3 ↔ `i0047` P3–P4 verbatim corpse-pile echo; `i0048` P1 `Body #2` Fumiko shoeless [barefoot or pale-socked]; `i0058` Spread `#135` Aging seated atop crawling Hasegawa `0205` entering Aging's World; & `i0115`–`i0117` sleeping Yoru retaining facial scars) without mutating frozen `V01`–`V21` readings or `V01`–`V20` ledger rows |
 | CM-ST-H039 | 2026-12-27 | Integrated `CM-JP-V22` (`CM-WV-0022`, Ch. 199–210; [V22 reading](readings/CM_JP_V22_READING.md)) under `CM-TX-0022` (`CLEARED_AFTER_REMEDIATION`, `F01`–`F08`) | Preserved `CM-S-0001`–`0240` & `CM-REL-0001`–`0786`; updated returning states (`0150` `42/179` → `104/1,944` Part 2 embodied, `0181` physical debut `12/179`, `0233` `CONFIRMED DECEASED`); added `CM-S-0241`–`0245` (`0243` `MORTALLY_IMPALED / DEATH_UNCONFIRMED_ON_PANEL`), `CM-K-0311`–`0320`, `CM-A-0276`–`0283`, `15` returning dyads + `CM-REL-0787`–`0826` (`8` placeholders `0806, 0808, 0809, 0811, 0813, 0816, 0822, 0826` → `824` active directed ledger rows in `412` reciprocal row pairs [not a count of individually evidenced directions or distinct dyads]), `CM-O-0206`–`0213`, & `CM-I-0204`–`0213` |
 | CM-ST-H040 | 2026-12-29 | Applied `CM_CP15` (`V22` / `V01`–`V22`; [CM_CP15.md](checkpoints/CM_CP15.md); `0` new `CM-S` IDs) | Fixed stale YAML `source_boundary`; qualified live `V22` nuclear cells (`CM-SA-002`, `CM-K-0318`, `CM-A-0282`, `CM-I-0210`, `0211`) to `930940904` `INFERENCE` + `V18/i0076` weakened-summon rival; backfilled `CM-REL-0827`–`0830` (`0136↔0241`, `0150↔0242` [`0830` placeholder]) + returning `0126↔0022` (`15→16`) → `828` active directed ledger rows in `414` reciprocal row pairs (not a count of individually evidenced directions or distinct dyads; `9` placeholders; `V23` starts `CM-REL-0831`); clarified Reze `0/2,005` spine convention (`CM-O-0213`); `V01`–`V21` untouched |
+| CM-ST-H041 | 2026-12-29 | Appended `CM-JP-V23` (`CM-TX-0023`; [CM_JP_V23_READING.md](readings/CM_JP_V23_READING.md)) | Added `CM-S-0246`–`0257`, `CM-K-0321`–`0336`, `CM-A-0284`–`0297` (`296` active), `26` returning `CM-REL` pairs (upgrading `0671`) + `CM-REL-0831`–`0892` (`890` active directed ledger rows in `445` reciprocal row pairs [not a count of individually evidenced directions or distinct dyads]; `15` placeholders), `CM-O-0214`–`0223`, `CM-I-0214`–`0226`; `V01`–`V22` byte-identical |
+| CM-ST-H042 | 2026-12-29 | Applied `CM_CP16` (`V23` / `V01`–`V23`; [CM_CP16.md](checkpoints/CM_CP16.md); `0` new `CM-S`/`CM-REL` IDs) | Verified `257` subjects (`0001`–`0257`), `336` knowledge (`0001`–`0336`), `296` active causal (`0001`–`0297`), `890` active directed ledger rows in `445` reciprocal row pairs (`0` backfills needed; `V24` starts `CM-S-0258`, `CM-REL-0893`), `223` ordinary (`0` bonus; Part 2 `公(こう)安(あん)` (“Public Safety”) `34/2,121` explicit; Reze `0/2,182`), & `226` institutional via `161` `STILL_IMAGE` checks (`0` failed); `V01`–`V23` bodies byte-identical; cleared `V24` |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Accumulated State Records
 
@@ -3055,3 +3057,164 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 | `CM-I-0211` | Primal ceiling challenged (`OBSERVATION` vs. `INFERENCE`/`SELF_REPORT`) | `i0145,0161–0184` | Yoru blitzes/transmutes Falling (`i0161–0184`), challenging `i0145` Primal supremacy (nuclear cause = `INFERENCE` per `930940904` vs. `V18/i0076` weakened-summon rival; `CM-D-0096` `OPEN`). |
 | `CM-I-0212` | Blackout vs. U.S.–Soviet war (`OBSERVATION`+`THIRD_PARTY_REPORT`) | `i0039,0042,0093–0094,0169–0171,(i0182,i0183)` | `0/179` diegetic Public Safety leaves civilians citing `自(じ)警(けい)団(だん)` (“Vigilante Corps”), while **`アメリカ合(がっ)衆(しゅう)国(こく)` (“United States of America”)** deploys `核(かく)兵(へい)器(き)` (“Nuclear Weapons”) originally planned against devils onto cities of the still-extant **`ソ連(れん)` (“Soviet Union”)** (`i0170–0171`). |
 | `CM-I-0213` | Pawn framing & reveal (`OBSERVATION`+`THIRD_PARTY_REPORT`) | `i0123,0186–0188` | Falling labels Denji pawn (`i0123`); post-ripcord cut (`i0186`, `CM-D-0099`), `0138` reveals `死(し)ーちゃん` (“Shī-chan”, `i0188`). |
+
+## Volume 23 (`CM-JP-V23` / `CM-WV-0023`) Accumulated State Records
+
+Full prose in [CM_JP_V23_READING.md](readings/CM_JP_V23_READING.md). Pure story `N=177` (`i0007`–`0184` excl. `i0038`; `4,052` cum./`2,121` P2; `0` bonus).
+
+### Returning (`CM-S-0001`–`0245`; Through `V23/i0184`)
+- `0001` Denji (`80/177`, **`1/177` int. `i0026`**): parricide (`i0110`), 3rd-world pact (`i0128`–`0132`), RPS block (`i0180`–`0182`), `デンジーマン` (“Denjiman”, `i0184`); `ALIVE/MERGED`.
+- `0002` Pochita/Black CSM (`58/177`, `0/4,052` int.): eats Barem (`i0062`–`0064`), beheads allies (`i0124`–`0125`), consumes Death (`i0137`–`0139`), merges (`i0184`); `ALIVE/MERGED`.
+- `0126` Yoru (`68/177`, `0/177` int.→`4/4,052`, `0/177` scars): hostage (`i0072`), U.S. weapons (`i0085`–`0169`), `0090` rapture (`i0174`–`0178`), RPS fail (`i0182`); `ALIVE`.
+- `0125` Asa (`34/177`, `0/177` int.→`32/2,121`): closes `CM-D-0053` (`i0098`–`0109`), temple-shot (`i0120`), pact (`i0130`–`0132`); `ALIVE/SHARED`.
+- `0138`=`0191` Death (`37` live/`39` tot.→`179/2,121`, `0/2,121` int.): **`EATEN_AND_CONCEPTUALLY_ERASED_ON_PANEL` (`i0137`–`0139`; `0bdd59c97` `V15/i0160` abstention intact)**.
+- `0232` True Famine (`15/177`→`78/2,121`, `0/2,121` int.): blood-revives (`i0118`–`0119`); **`DECAPITATED_ON_PANEL/DEATH_UNCONFIRMED_ON_PANEL`** (`i0124`–`0126`).
+- `0080` Yoshida (`13/177` [`0` body `i0058`]→`181/2,121`, `0/4,052` strict int.): PS guard, `スイッチ` (“switch”) blast & cremation (`i0052`–`0058`); **`PRESUMED_DECEASED` (`DEATH_UNCONFIRMED_ON_PANEL` floor)**.
+- `0168` Fumiko (`11` live/`12` tot.→`141/1,406`, `0/1,406` int.): STD `SELF_REPORT` (`i0031`, `CM-D-0093`; `0bdd59c97` `0089` open), Michigan (`i0155`–`0162`); `ALIVE/GLOBAL`.
+- `0116` Miri (`9/177`, `DECAPITATED/UNCONFIRMED`); `0117` Barem (`7/177`, `0/2,472` int., `DEVOURED_WHOLE` `i0062`–`0064`); `0192` Guillotine (`3/177`, `IMPALED/UNCONFIRMED`); `0150` Falling (`0/177` emb., `61`–`67` cape, `0096` `OPEN`); `0135` Mother (`11/177` mem.); `0181` Fire (`i0040` P3), `0004, 0005` (`i0047` P3): `0/177` live; `0063` Reze **`0/2,182` pure story live post-`V11/i0127` P1**; `0120, 0028, 0025, 0043, 0087, 0200` & `0062` wall `0/177`.
+
+### New Subjects (`CM-S-0246`–`0257` → `257` Cum.; ALL `0/177` Int.)
+| ID | Designation (§15.2) | First | Pages (`N=177`) & Status |
+|---|---|---|---|
+| `CM-S-0246` | STD Devil (`性(せい)病(びょう)の悪(あく)魔(ま)` (“STD Devil”), `SELF_REPORT`) | `i0031` | `0/177`; Fumiko pact; `ACTIVE_OFF_PANEL`. |
+| `CM-S-0247` | CA Governor (`カリフォルニア知(ち)事(じ)` (“Governor of California”), `ANON`) | `i0085` | `0/177` (`SELF_REPORT`); `32M` pact; `ACTIVE_OFF_PANEL`. |
+| `CM-S-0248` | CA Citizens (`カリフォルニアの市(し)民(みん)` (“Citizens of California”), `ANON`) | `i0086` | `2/177` (`i0086, 0093`); `2` `COLLAPSED_MOTIONLESS/PRESUMED_DECEASED` (`INF`: Yoru `SELF_REP`+collapse; `0` wound). |
+| `CM-S-0249` | Accident Devil (`事(じ)故(こ)の悪(あく)魔(ま)` (“Accident Devil”)) | `i0087` | `9/177` (`i0087`–`0094, 0112`); `TRANSMUTED`. |
+| `CM-S-0250` | Asa's Father (`お父(とう)さん` (“Dad”), `ANON`) | `i0098` | `5/177` mem.; `CONFIRMED DECEASED` (closes `0053`). |
+| `CM-S-0251` | River Devil (`川(かわ)から悪(あく)魔(ま)` (“river devil”), `ANON`) | `i0099` | `3/177` mem.; `CONFIRMED DECEASED`. |
+| `CM-S-0252` | Riverbank Hunters (`デビルハンター` (“Devil Hunter”), `ANON`) | `i0103` | `2/177` mem.; `ALIVE_AT_EXIT`. |
+| `CM-S-0253` | Moray Eel Devil (`ウツボの悪(あく)魔(ま)` (“Moray Eel Devil”)) | `i0144` | `2/177` (`i0144`–`0145`); `DISMEMBERED_YET_ALIVE`. |
+| `CM-S-0254` | Hell-Door Kin (`眷(けん)属(ぞく)達(たち)` (“familiars”), `ANON`) | `i0148` | `10/177`; `DISMEMBERED_YET_ALIVE`. |
+| `CM-S-0255` | Michigan Citizens (`ミシガン州(しゅう)` (“Michigan”), `ANON`) | `i0154` | `5/177` (`i0154`–`0157, 0162`); `ALIVE_IN_WATER` (`i0157`)→`VANISHED_IN_SPLASH/STATUS_UNSHOWN_POST_i0162`. |
+| `CM-S-0256` | Virginia Crowd (`バージニア州(しゅう)のみんな` (“Everyone in Virginia”), `ANON`) | `i0165` | `1/177` (`i0165`); `UNSHOWN_POST_CONVERSION`. |
+| `CM-S-0257` | Post-Blast Tokyo Civilians & Street Woman (`ANON`) | `i0167` | `8/177` (`i0167, 0172`–`0179`); `ALIVE_IN_AGONY`. |
+
+### Knowledge (`CM-K-0321`–`0336`) & Causal (`CM-A-0284`–`0297` → `296` Active)
+| ID | Scope | Warrant & Summary |
+|---|---|---|
+| `CM-K-0321` | `0001←0138` (`i0007`–`0022`) | `SELF_REPORT`+`OBS`: `0232`=real Kiga, `0138`=Death; hollow proof. |
+| `CM-K-0322` | `0001←0138` (`i0010`–`0016`) | `3P_REP`+`SELF_REP`: USSR nukes (`0098`), endless WWII (`0090`), worsening. |
+| `CM-K-0323` | `0116,0001` (`i0018`–`0026`) | `OBS`: Miri knows `3` plans; Denji misses half (`i0026` int.). |
+| `CM-K-0324` | `0001←0168` (`i0029`–`0036`) | `SELF_REP` (corrob. `i0157, 0162`): PS deaths, age-14 STD global clone net (`0093`). |
+| `CM-K-0325` | `0001` (`i0040`–`0041`) | `INF`: maps factions onto Fire's `2つの選(せん)択(たく)肢(し)` (“two choices”, `i0040` P3). |
+| `CM-K-0326` | `0001←0080` (`i0044`–`0052`) | `SELF_REP`: PS guard, farewell, `スイッチ` (“switch”; sponsor `OPEN`). |
+| `CM-K-0327` | `0001,0117` (`i0056`–`0060`) | `OBS`+`SELF_REP`: Barem intact, names Yoshida, pairs thankless roles. |
+| `CM-K-0328` | `0138,0126` (`i0070`–`0075`) | `SELF_REP`+`OBS`: Death's unthrottled power, Yoru's `0238` hostage check. |
+| `CM-K-0329` | `0126,0002` (`i0085`–`0093`) | `SELF_REP`+`OBS`: CA `32M` death-transfer pact corroborated (`i0086, 0093`). |
+| `CM-K-0330` | `0125,0001` (`i0098`–`0109`) | `MEM`+`SELF_REP`: Mother killed Father (`0053` closed); Asa tripped on purpose. |
+| `CM-K-0331` | `0125←0001` (`i0110`–`0111`) | `DISCLOSURE`: Denji discloses parricide first time to living peer. |
+| `CM-K-0332` | `0001←0125` (`i0112`–`0117`) | `SELF_REP`: Asa mourns Yoru trust, refuses self-forgiveness, plans sacrifice. |
+| `CM-K-0333` | `0001,0125` (`i0127`–`0132`) | `INF`: Denji decodes Pochita's ally beheading as 3rd-world message. |
+| `CM-K-0334` | `0126,0138` (`i0133`–`0135`) | `SELF_REP`+`3P_REP`: Killing Death triggers power; Death wants `文(ぶん)化(か)祭(さい)` (“cultural festival”). |
+| `CM-K-0335` | Global (`i0137`–`0178`) | `OBS`: Swallowing Death erases `死` (“Death”)→`シ` (“*Shi*”, `i0139`), ends mortality, confirms `0090`. |
+| `CM-K-0336` | `0126,0001` (`i0155, 0180`–`0184`) | `OBS`+`SELF_REP`: Fumiko record; RPS blocks weaponization; `デンジーマン` (“Denjiman”). |
+| `CM-A-0284` | `0138,0116→0001` (`i0017`–`0026`) | Skepticism → hollow/panties display → belief yet missed plan. |
+| `CM-A-0285` | `0168→0001` (`i0028`–`0037`) | STD pitch + Polaroid → praise yet deception alarm (`i0040`). |
+| `CM-A-0286` | `0080→0001` (`i0042`–`0053`) | Farewell pizza → `スイッチ` (“switch”) blast impaling Yoshida. |
+| `CM-A-0287` | `0117→0080,0002` (`i0057`–`0064`) | Cremation → Black CSM erupts & devours Barem alive. |
+| `CM-A-0288` | `0126 vs. 0138` (`i0070`–`0075`) | Karaoke-friend hostage threat neutralizes Death (`i0072`). |
+| `CM-A-0289` | `0126 vs. 0002` (`i0078`–`0094`) | CA pact heals Yoru; `チェンソーウィップ` (“Chainsaw Whip”) bisects Black CSM. |
+| `CM-A-0290` | `0135,0125→0250` (`i0098`–`0109`) | River Devil bite → Asa's deliberate trip & Mother's rock murder. |
+| `CM-A-0291` | `0001↔0125` (`i0109`–`0117`) | Mutual parricide confession & laughter; Denji rejects `私(わたし)を食(た)べて！` (“Eat me!”). |
+| `CM-A-0292` | `0232,0125,0116,0138` (`i0118`–`0123`) | Famine blood-revives → Asa temple-shot (`i0120`) → Miri & Guillotine mince Yoru. |
+| `CM-A-0293` | `0002,0001` (`i0124`–`0132`) | Black CSM spares Asa/Yoru & beheads allies → Denji's 3rd-world pact. |
+| `CM-A-0294` | `0126→0138,0002` (`i0132`–`0140`) | `デスソード` (“Death Sword”) attempt → Black CSM swallows Death erasing `死` (“Death”). |
+| `CM-A-0295` | `0126` (`i0144`–`0169`) | Moray/Kin `絆(きずな)` (“bonds”) + MI/OR/VA strikes → deathless stalemate. |
+| `CM-A-0296` | `0126→0257` (`i0172`–`0179`) | Agony → ecstatic `0090` rapture (`i0175`), casual decapitation kick (`i0177`). |
+| `CM-A-0297` | `0001,0002→0126` (`i0180`–`0184`) | RPS Scissors beats Paper blocking `i0182` → `デンジーマン` (“Denjiman”, `i0184`). |
+
+### Directed Relationships (`CM-REL-0001`–`0830` Preserved; `26` Returning Pairs [incl. `0671` Upgraded] + `CM-REL-0831`–`0892` → `890` Active Directed Ledger Rows in `445` Reciprocal Row Pairs [Not a Count of Individually Evidenced Directions or Distinct Dyads])
+- **Returning (`26`):** `0001/0002, 0005/0006, 0007/0008, 0157/0158, 0247/0248, 0311/0312, 0337/0338, 0339/0340, 0345/0346, 0361/0362, 0379/0380, 0405/0406, 0441/0442, 0447/0448, 0451/0452, 0549/0550, 0583/0584, 0663/0664`, **`0671/0672` (`0671` upgraded `i0060`–`0064`)**, `0677/0678, 0679/0680, 0735/0736, 0737/0738, 0765/0766, 0785/0786, 0793/0794`.
+- **`15` `V23` `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` rows:** `0836, 0837, 0846, 0848, 0850, 0852, 0862, 0866, 0868, 0871, 0874, 0884, 0886, 0888, 0891`.
+
+| ID | Pair | Basis (`V23`) |
+|---|---|---|
+| `CM-REL-0831` | `0001→0232` | Peers at `0232` (`i0007`–`0008`). R:`0832` |
+| `CM-REL-0832` | `0232→0001` | Co-carried (`i0007` `3P_REP`). R:`0831` |
+| `CM-REL-0833` | `0138→0116` | Obeys prompt (`i0019`), throws `0192` (`i0122`). R:`0834` |
+| `CM-REL-0834` | `0116→0138` | Coordinates (`i0018, 0122`). R:`0833` |
+| `CM-REL-0835` | `0168→0246` | `SELF_REP` pact (`i0031`). R:`0836` |
+| `CM-REL-0836` | `0246→0168` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0031`). R:`0835` |
+| `CM-REL-0837` | `0080→0117` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0057`–`0058`). R:`0838` |
+| `CM-REL-0838` | `0117→0080` | Cremates & eulogizes (`i0057`–`0060`). R:`0837` |
+| `CM-REL-0839` | `0002→0138` | Spares (`i0064`), beheads (`i0125`), devours (`i0137`–`0139`). R:`0840` |
+| `CM-REL-0840` | `0138→0002` | Expects ally (`i0064, 0124`), eaten (`i0137`–`0138`). R:`0839` |
+| `CM-REL-0841` | `0002→0232` | Revived (`i0118`–`0119`), beheads (`i0124`–`0126`). R:`0842` |
+| `CM-REL-0842` | `0232→0002` | Blood-revives & pulls cord (`i0118`–`0119`). R:`0841` |
+| `CM-REL-0843` | `0126→0232` | Scorns (`i0118`–`0119`). R:`0844` |
+| `CM-REL-0844` | `0232→0126` | Defies (`i0119`). R:`0843` |
+| `CM-REL-0845` | `0126→0238` | `SELF_REP` hostage check (`i0072`). R:`0846` |
+| `CM-REL-0846` | `0238→0126` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0072`). R:`0845` |
+| `CM-REL-0847` | `0126→0247` | `SELF_REP` CA pact (`i0085`). R:`0848` |
+| `CM-REL-0848` | `0247→0126` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0085`). R:`0847` |
+| `CM-REL-0849` | `0126→0248` | Transfers deaths (`i0086, 0093`). R:`0850` |
+| `CM-REL-0850` | `0248→0126` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0086, 0093`). R:`0849` |
+| `CM-REL-0851` | `0126→0249` | Transmutes whip (`i0087`–`0088`). R:`0852` |
+| `CM-REL-0852` | `0249→0126` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0087`). R:`0851` |
+| `CM-REL-0853` | `0002→0249` | Bisected & grapples (`i0088`–`0094`). R:`0854` |
+| `CM-REL-0854` | `0249→0002` | Wielded whip cleaves (`i0088`–`0094`). R:`0853` |
+| `CM-REL-0855` | `0125→0250` | Tripped on purpose (`i0102`–`0109`; past). R:`0856` |
+| `CM-REL-0856` | `0250→0125` | Abusive yet shielded (`i0100, 0108`; past). R:`0855` |
+| `CM-REL-0857` | `0135→0250` | Stones wounded husband (`i0103`–`0107`; past). R:`0858` |
+| `CM-REL-0858` | `0250→0135` | Reported violent/unfaithful (`i0106`–`0108`; past). R:`0857` |
+| `CM-REL-0859` | `0250→0251` | Shields Asa (`i0098`–`0100`; past). R:`0860` |
+| `CM-REL-0860` | `0251→0250` | Bites left leg (`i0099`–`0100`; past). R:`0859` |
+| `CM-REL-0861` | `0135→0251` | Stones devil dead (`i0099`–`0100`; past). R:`0862` |
+| `CM-REL-0862` | `0251→0135` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0099`; past). R:`0861` |
+| `CM-REL-0863` | `0125→0252` | Summons hunters (`i0103`–`0104`; past). R:`0864` |
+| `CM-REL-0864` | `0252→0125` | Drive & comfort (`i0103`–`0104`; past). R:`0863` |
+| `CM-REL-0865` | `0001→0135` | Watches apparition (`i0098`). R:`0866` |
+| `CM-REL-0866` | `0135→0001` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0098`). R:`0865` |
+| `CM-REL-0867` | `0116→0126` | Bisects headless (`i0121`–`0122`). R:`0868` |
+| `CM-REL-0868` | `0126→0116` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0121`). R:`0867` |
+| `CM-REL-0869` | `0002→0116` | Decapitates Miri (`i0125`–`0126`). R:`0870` |
+| `CM-REL-0870` | `0116→0002` | Urges eating (`i0124`). R:`0869` |
+| `CM-REL-0871` | `0126→0192` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0123`). R:`0872` |
+| `CM-REL-0872` | `0192→0126` | Minces Yoru (`i0123`). R:`0871` |
+| `CM-REL-0873` | `0002→0192` | Impales `0192` (`i0125`). R:`0874` |
+| `CM-REL-0874` | `0192→0002` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0125`). R:`0873` |
+| `CM-REL-0875` | `0126→0253` | Summons favorite kin (`i0144`–`0145`). R:`0876` |
+| `CM-REL-0876` | `0253→0126` | Answers summon (`i0144`–`0145`). R:`0875` |
+| `CM-REL-0877` | `0002→0253` | Chops `7` pieces (`i0145`). R:`0878` |
+| `CM-REL-0878` | `0253→0002` | Charges & roars alive (`i0144`–`0145`). R:`0877` |
+| `CM-REL-0879` | `0126→0254` | Rallies (`i0148`–`0151`), apologizes (`i0171`). R:`0880` |
+| `CM-REL-0880` | `0254→0126` | Swarm (`i0148`–`0151`), replies (`i0171`). R:`0879` |
+| `CM-REL-0881` | `0002→0254` | Shreds swarm (`i0150`–`0153`). R:`0882` |
+| `CM-REL-0882` | `0254→0002` | Dogpile Black CSM (`i0148`–`0152`). R:`0881` |
+| `CM-REL-0883` | `0126→0255` | Collapses MI (`i0154`–`0157`). R:`0884` |
+| `CM-REL-0884` | `0255→0126` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0154`–`0157`). R:`0883` |
+| `CM-REL-0885` | `0168→0255` | Swims beside & logs (`i0155, 0157, 0162`). R:`0886` |
+| `CM-REL-0886` | `0255→0168` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0157, 0162`). R:`0885` |
+| `CM-REL-0887` | `0126→0256` | Invokes VA crowd (`i0165`). R:`0888` |
+| `CM-REL-0888` | `0256→0126` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0165`). R:`0887` |
+| `CM-REL-0889` | `0126→0257` | Ecstatic (`i0175`), kicks head off (`i0177`). R:`0890` |
+| `CM-REL-0890` | `0257→0126` | Begs water (`i0172`); head gasps (`i0177`). R:`0889` |
+| `CM-REL-0891` | `0002→0257` | `UNOBSERVED_STRUCTURAL_RECIPROCAL_PLACEHOLDER` (`i0173, 0176`). R:`0892` |
+| `CM-REL-0892` | `0257→0002` | Feeds blood pleading (`i0173, 0176`). R:`0891` |
+
+### Ordinary-Life (`CM-O-0214`–`0223`, `0` Bonus) & Institutional/Cosmological (`CM-I-0214`–`0226`)
+| ID | Domain | Locators | Baseline / Warrant / Denominators |
+|---|---|---|---|
+| `CM-O-0214` | Classroom | `i0007`–`0016` | Desks, `KEIHIN SOKO` (“Keihin Warehouse”), `コスモ開発` (“Cosmo Development”). |
+| `CM-O-0215` | Infirmary | `i0026`–`0037` | `保健室` (“Infirmary”) bin & `FuwaFuwa` (“FuwaFuwa”) tissues. |
+| `CM-O-0216` | Pizza/P1 mem. | `i0043`–`0053` | Soccer ball, pizza, Aki/Power `美(び)味(み)水(すい)` (“Delicious Water”, `i0047`), `数学I` (“Math I”). |
+| `CM-O-0217` | CA routine | `i0086, 0093` | Bayfront & diner punctured by contract deaths. |
+| `CM-O-0218` | Back alley | `i0080`–`0132` | AC units, pipes, `BEER` (“BEER”) crate. |
+| `CM-O-0219` | Riverbank | `i0098`–`0108` | Outing, strip, futons, insurance envelopes (`i0106`). |
+| `CM-O-0220` | Festival | `i0072, 0134` | Karaoke friends & `文(ぶん)化(か)祭(さい)` (“cultural festival”) anchor Death. |
+| `CM-O-0221` | Tokyo/MI/VA | `i0146`–`0165` | Upside-down bars, `11:23` MI malls, VA stage. |
+| `CM-O-0222` | Shops & RPS | `i0168`–`0184` | `うどん・そば` (“Udon & Soba”), `メガネのツル` (“Tsuru Eyeglasses”), playground RPS. |
+| `CM-O-0223` | **Cum. `V01`–`V23`** | `177` pp. | `4,053`/`4,052` pp. (`2,121` P2); years `1/4,052`; P2 `公(こう)安(あん)` (“Public Safety”) **`34/2,121` (`41`/`42` w/ div.)**; Denji `1/177` int., `0`-pillars unbroken; Reze `0/2,182` live; `0056` `0/177`; `V12/i0031` `1/4,052`; `44/44` Pochita; `offset=-2`. |
+| `CM-I-0214` | Death erasure | `i0137`–`0177` | `OBS`: swallowing `0138` erases `死` (“Death”)→`シ` (“*Shi*”) & mortality; reversibility `OPEN` (`0101`). |
+| `CM-I-0215` | Death trigger | `i0016`–`0136` | Unthrottled (`i0072`), kill-trigger (`i0133`), living weapon (`i0136`); `V15/i0160` untested. |
+| `CM-I-0216` | `CM-D-0090` | `i0014`–`0178` | Deathless endless WWII reported (`i0014`) & corroborated by Yoru (`i0174`–`0178`). |
+| `CM-I-0217` | Nuclear (`930940904`) | `i0010, 0166` | `0138` `3P_REP` + `核(かく)パーンチ‼` (“Nuclear Puuunch!!”); `0` Nuclear Devil (`0098` `OPEN`). |
+| `CM-I-0218` | State pacts/RPS | `i0085`–`0182` | CA/MI/OR/VA weapons; Scissors beats Paper blocking `i0182` (`CM-D-0050`). |
+| `CM-I-0219` | STD net (`0093`) | `i0030`–`0162` | Age-14 `SELF_REP` corroborated in MI; `0bdd59c97` `CM-D-0089` `OPEN`. |
+| `CM-I-0220` | PS, switch, Barem | `i0044`–`0064` | Yoshida `PRESUMED_DECEASED`, Barem swallowed; sponsor & erasure `OPEN` (`0100`). |
+| `CM-I-0221` | 3rd world/fusion | `i0060`–`0184` | Transcends Fire binary (`0097`), fuses as `デンジーマン` (“Denjiman”, `0041, 0103` `OPEN`). |
+| `CM-I-0222` | Devil insurance | `i0104`–`0106` | Devil-death payout motivates `0135` murder (`SELF_REP`, closes `0053`). |
+| `CM-I-0223` | Alley hijack | `i0080`–`0132` | White-margined alley; unscarred Asa shoots temple (`i0120`). |
+| `CM-I-0224` | Hell-Door sky | `i0065`–`0153` | Door army & `180°` Tokyo (Falling-cape gravity `INF`, `0096` `OPEN`). |
+| `CM-I-0225` | Famine defiance | `i0070, 0118` | Wrist-blood revives Black CSM before decapitation (`UNCONFIRMED`). |
+| `CM-I-0226` | Blackout walls | `i0007`–`0184` | `0/177` live Reze (`0/2,182`), Kishibe, Quanxi, Samurai, Nayuta, Blood, Aging, `0062` wall. |
