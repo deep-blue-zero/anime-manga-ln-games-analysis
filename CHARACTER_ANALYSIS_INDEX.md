@@ -31,7 +31,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 8 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
-| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 3 |
+| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 7 |
 | [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`harmony`](characters/index/harmony.md) | 6 |
 | [`idoly-pride`](characters/index/idoly-pride.md) | 22 |
@@ -174,6 +174,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Awa Subaru](characters/index/girls-band-cry.md#awa-subaru) | Girls Band Cry television anime | `girls-band-cry:awa-subaru@television-anime` | — |
 | [Awa Tendo](characters/index/girls-band-cry.md#awa-tendo) | Girls Band Cry television anime | `girls-band-cry:awa-tendo@television-anime` | — |
 | [Ayame](characters/index/blue-archive.md#ayame) | Blue Archive game | `blue-archive:ayame@game` | — |
+| [Ayame Fujii](characters/index/girl-meets-rock.md#ayame-fujii) | Japanese collected manga | `girl-meets-rock:ayame-fujii@japanese-manga` | 藤井彩目; ふじい あやめ; Fujii Ayame; 森田彩目 |
 | [Ayane](characters/index/blue-archive.md#ayane) | Blue Archive game | `blue-archive:ayane@game` | — |
 | [Ayano Mitsuki](characters/index/makeine.md#ayano-mitsuki) | Makeine light novel | `makeine:ayano-mitsuki@light-novel` | 綾野 光希 |
 | [Ayanokōji Atsuomi](characters/index/classroom-of-the-elite.md#ayanokoji-atsuomi) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:ayanokoji-atsuomi@original-light-novels-through-year-3` | 綾小路篤臣; Ayanokōji Atsuomi |
@@ -395,6 +396,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Haoran](characters/index/agents-of-the-four-seasons.md#haoran) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:haoran@japanese-light-novels` | Haoran; ハオラン |
 | [Haru](characters/index/kimishinu.md#haru) | KimiShinu manga through Volume 9 and side stories | `kimishinu:haru@manga-v09-side-stories` | ハル |
 | [Haru Aomi](characters/index/chiramune.md#haru-aomi) | Chiramune light novel | `chiramune:haru-aomi@light-novel` | — |
+| [Haruichi Mizuo](characters/index/girl-meets-rock.md#haruichi-mizuo) | Japanese collected manga | `girl-meets-rock:haruichi-mizuo@japanese-manga` | 水尾春一; みずお はるいち; Mizuo Haruichi; ハル |
 | [Haruka](characters/index/blue-archive.md#haruka) | Blue Archive game | `blue-archive:haruka@game` | — |
 | [Haruka](characters/index/project-sekai.md#haruka) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:haruka@game` | — |
 | [Harukawa Fuki](characters/index/lycoris-recoil.md#harukawa-fuki) | Lycoris Recoil television anime | `lycoris-recoil:harukawa-fuki@television-anime` | — |
@@ -638,6 +640,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kōenji Rokusuke](characters/index/classroom-of-the-elite.md#koenji-rokusuke) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-2` | 高円寺六助; Koenji Rokusuke; Kōenji Rokusuke |
 | [Kōenji Rokusuke](characters/index/classroom-of-the-elite.md#koenji-rokusuke) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-3` | 高円寺六助; Koenji Rokusuke; Kōenji Rokusuke |
 | [Kōgami Shinya](characters/index/psycho-pass.md#kogami-shinya) | Psycho-Pass anime | `psycho-pass:kogami-shinya@anime` | 狡噛慎也 |
+| [Kōki Takami](characters/index/girl-meets-rock.md#koki-takami) | Japanese collected manga | `girl-meets-rock:koki-takami@japanese-manga` | 鷹見項希; たかみ こうき; Takami Kōki; Koki Takami |
 | [Kōsaka Kirino](characters/index/oreimo.md#kosaka-kirino) | Oreimo original light novels | `oreimo:kosaka-kirino@original-light-novels` | — |
 | [Kōsaka Kyousuke](characters/index/oreimo.md#kosaka-kyousuke) | Oreimo original light novels | `oreimo:kosaka-kyousuke@original-light-novels` | — |
 | [Kōzaku Mitori](characters/index/a-certain.md#kozaku-mitori) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kozaku-mitori@item-japanese-light-novels` | 警策看取; Kōzaku Mitori |
@@ -1067,6 +1070,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Takitsubo Rikō](characters/index/a-certain.md#takitsubo-riko) | A Certain Dark Side ITEM Japanese light novels | `a-certain:takitsubo-riko@item-japanese-light-novels` | 滝壺理后; Takitsubo Rikō |
 | [Taku](characters/index/a-certain.md#item-taku) | A Certain Dark Side ITEM Japanese light novels | `a-certain:item-taku@item-japanese-light-novels` | タクさん; Taku |
 | [Tamaki Kyoka](characters/index/shine-post.md#tamaki-kyoka) | SHINE POST television anime | `shine-post:tamaki-kyoka@television-anime` | — |
+| [Tamaki Nitta](characters/index/girl-meets-rock.md#tamaki-nitta) | Japanese collected manga | `girl-meets-rock:tamaki-nitta@japanese-manga` | 新田たまき; にった たまき; Nitta Tamaki |
 | [Tamaki Shintarou](characters/index/makeine.md#tamaki-shintarou) | Makeine light novel | `makeine:tamaki-shintarou@light-novel` | 玉木 慎太郎 |
 | [Tamasaka Makoto](characters/index/tokyo-7th-sisters.md#tamasaka-makoto) | Tokyo 7th Sisters game | `tokyo-7th-sisters:tamasaka-makoto@game` | — |
 | [Tamura Manami](characters/index/oreimo.md#tamura-manami) | Oreimo original light novels | `oreimo:tamura-manami@original-light-novels` | — |
@@ -1223,7 +1227,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Zereschilt](characters/index/konosuba.md#zereschilt) | Original light-novel continuity, scoped current monograph | `konosuba:zereschilt@original-light-novel` | 残虐公; ゼーレシルト |
 | [Zesshi](characters/index/overlord.md#zesshi) | Japanese light novels | `overlord:zesshi@japanese-light-novels` | Zesshi; Zesshi Zetsumei; 絶死絶命 |
 | [Zesta](characters/index/konosuba.md#zesta) | Original light-novel continuity, bounded character study | `konosuba:zesta@original-light-novel` | ゼスタ |
-| [Zhang Lan](characters/index/to-be-hero-x.md#zhang-lan) | To Be Hero X animated series | `to-be-hero-x:zhang-lan@animated-series` | ジャン・ラン; 张兰; Zhāng Lán |
+| [Zhang Lan](characters/index/to-be-hero-x.md#zhang-lan) | To Be Hero X animated series | `to-be-hero-x:zhang-lan@animated-series` | チャン・ラン; 张兰; Zhāng Lán |
 | [Ōgaki Chiaki](characters/index/yuru-camp.md#ogaki-chiaki) | Japanese manga | `yuru-camp:ogaki-chiaki@manga` | 大垣千明 |
 | [Ōgigumo](characters/index/a-certain.md#ogigumo) | A Certain Dark Side ITEM Japanese light novels | `a-certain:ogigumo@item-japanese-light-novels` | おうぎぐも; 扇蜘蛛; Ōgigumo |
 | [シャオ・ヘイフォン](characters/index/tokyo-7th-sisters.md#xiao-heifeng) | Tokyo 7th Sisters game | `tokyo-7th-sisters:xiao-heifeng@game` | — |

@@ -455,6 +455,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-hanagai-monograph` — Hanagai: portrait of the Mugino maid's service, discretion and advice](../../series/a-certain-dark-side-item/characters/ITEM_HANAGAI_MONOGRAPH.md) — **active provisional authority**
   - [`item-household-serve-the-house` — Hanagai: the reason given for saving both heirs and the alliance with ITEM](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
   - [`item-household-substitute-on-line` — Hanagai: taking over the butler's calls and advising on the counterfeit](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#a-substitute-on-the-line) — **active provisional authority**
+  - [`model-evidence-v07` — Hanagai@V05: HG-numbered service occasions, distinguishing direct speech and conduct from reports](../../series/a-certain-dark-side-item/models/ITEM_HANAGAI_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Hanagai@V05: rules on practical qualification, asking what help is wanted, the estate attack, changing collaborators and acknowledging an act, with written forms by recipient and limits](../../series/a-certain-dark-side-item/models/ITEM_HANAGAI_V07_MODEL.md) — **active provisional authority**
 
 <a id="hanano-chobi"></a>
 
@@ -480,6 +482,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-groups-the-chief-is-busy` — Hanano as prisoner: recruitment, the stratagem between two teams and escape](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-chief-is-busy) — **active provisional authority**
   - [`item-groups-when-the-answer-comes-back` — Hanano's invitation, wagers, restraint toward Fremea and last calls](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#when-the-answer-comes-back) — **active provisional authority**
+  - [`model-evidence-v07` — OPERATOR@V07: OP-numbered occasions under cover, behind the office and in late October, with speech, conduct and access limits](../../series/a-certain-dark-side-item/models/ITEM_OPERATOR_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — OPERATOR@V07: eight rules on disguise, preferences, control of information, superiors, recognition, revenge and survival, with address and performance by recipient and limits](../../series/a-certain-dark-side-item/models/ITEM_OPERATOR_V07_MODEL.md) — **active provisional authority**
   - [`operator-monograph` — The operator using Hanano Chōbi through V07: disguise, the Voice on the Phone office, speech registers, ties to ITEM, the killings and the unsettled limits of identification](../../series/a-certain-dark-side-item/characters/ITEM_OPERATOR_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01-debut` — V01: her arrival at ITEM in character and how Mugino assigns her the lesser role](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#the-fifth-place-and-the-manufacture-of-assent)
   - [`reading-v05-beyond-the-ending` — V05: the calls and the shooting after the ending, and the challenge to her identity](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-two-scenes-beyond-the-ending)
@@ -555,6 +559,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-groups-the-chief-is-busy` — Hanayama keeps reservations about Inoue while risking her life for her](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-chief-is-busy) — **active provisional authority**
   - [`item-hanayama-monograph` — Hanayama Kamitsu: portrait of the courier in the rival ITEM, her place among colleagues, her speech and her fight and death](../../series/a-certain-dark-side-item/characters/ITEM_HANAYAMA_MONOGRAPH.md) — **active provisional authority**
+  - [`model-evidence-v07` — Hanayama@V01: H-numbered occasions at the July 7 library and planetarium, with conduct, speech and later testimony kept apart](../../series/a-certain-dark-side-item/models/ITEM_HANAYAMA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Hanayama@V01: one candidate rule and three observations on her two interruptions at the library, with written voice and limits](../../series/a-certain-dark-side-item/models/ITEM_HANAYAMA_V07_MODEL.md) — **active provisional authority**
 
 <a id="harusawa-meruhen"></a>
 
@@ -610,6 +616,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v04-arrest` — The head, the maid beside him and the arrest used to stop the attack](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-arrest-that-can-stop-an-attack)
   - [`item-v07-request-to-be-shot` — The head's wish to be shot and Kagyū's objection, with her count of the dead](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-request-to-be-shot)
   - [`item-v07-shopping` — The head's shopping expedition, his company and his question after the shot](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-shopping-expedition)
+  - [`model-evidence-v07` — Head@V07: H-numbered occasions from Yokohama to the interrupted outing, with access limits](../../series/a-certain-dark-side-item/models/ITEM_HEAD_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Head@V07: nine rules on admitting defeat, explanation, sanctions, personal exposure, requests and the last questions, with written speech and limits](../../series/a-certain-dark-side-item/models/ITEM_HEAD_V07_MODEL.md) — **active provisional authority**
 
 <a id="ibotanokikoji-kaede"></a>
 
@@ -639,6 +647,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-kaede-monograph` — Ibotanokikōji Kaede: portrait of the rival ITEM leader, her school and arena life, her collection of companions, her speech and her death](../../series/a-certain-dark-side-item/characters/ITEM_KAEDE_MONOGRAPH.md) — **active provisional authority**
   - [`item-team-the-fifth-member` — Kaede: her attachment to her own members and the chorus that waited on her reaction](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
   - [`item-v01-second-colosseum` — Kaede: rebuilding her team as a collection, her choices under siege and the last exchange](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#a-second-colosseum)
+  - [`model-evidence-v07` — Kaede@V01: K-numbered occasions on who gets an answer from her, with conduct, attributable speech and limits](../../series/a-certain-dark-side-item/models/ITEM_KAEDE_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Kaede@V01: rules on answering requests, objections, hiding, challenges, rebuilding and the last fight, with written voice by listener and limits](../../series/a-certain-dark-side-item/models/ITEM_KAEDE_V07_MODEL.md) — **active provisional authority**
 
 <a id="inoue-fox"></a>
 
@@ -693,6 +703,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `v01`: LIGHT_NOVEL VOLUME 1–1 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-groups-the-chief-is-busy` — Inoue on the chief, the prisoner and the dispute with Waniguchi over killing](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-chief-is-busy) — **active provisional authority**
+  - [`model-evidence-v07` — Inoue@V01: RP-numbered occasions on July 7 and 14, separating what she had time to prevent from what she could dispute](../../series/a-certain-dark-side-item/models/ITEM_RASUPETSIA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Inoue@V01: rules on objecting, offering her own work, permission, a companion's violence and the alarm, with how intention reaches the page and limits](../../series/a-certain-dark-side-item/models/ITEM_RASUPETSIA_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Inoue Rasupetsia: fabricated evidence, pleasure in ruining reputations, attachment to Kaede, speech and the cell](../../series/a-certain-dark-side-item/characters/ITEM_RASUPETSIA_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — Inoue Rasupetsia: her part in Kaede's team, manipulation, attachment and the guarding of Hanano](../../series/a-certain-dark-side-item/readings/ITEM_V01.md)
 
@@ -798,6 +810,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-kagyu-monograph` — Kagyū: portrait of her reports, her restraint of the head, bodyguard work and license with her employer](../../series/a-certain-dark-side-item/characters/ITEM_KAGYU_MONOGRAPH.md) — **active provisional authority**
   - [`item-v04-arrest` — The head, the maid beside him and the arrest used to stop the attack](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-arrest-that-can-stop-an-attack)
   - [`item-v07-request-to-be-shot` — The head's wish to be shot and Kagyū's objection, with her count of the dead](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-request-to-be-shot)
+  - [`model-evidence-v07` — Kagyū@V07: K-numbered occasions in immediate service to the head, with speaker attribution and limits](../../series/a-certain-dark-side-item/models/ITEM_KAGYU_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Kagyū@V07: five rules on reporting, giving the head a reason to stop, danger, joking and surprise, with register and relationships and limits](../../series/a-certain-dark-side-item/models/ITEM_KAGYU_V07_MODEL.md) — **active provisional authority**
 
 <a id="kamigi-ryoichi"></a>
 
@@ -1397,6 +1411,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-household-sakuyas-advantage` — Mugino Sakuya: the case against Shizuri, the order to dispose of her and the advantage Sakuya counts on](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#sakuyas-one-certain-advantage) — **active provisional authority**
   - [`item-mugino-sakuya-monograph` — Mugino Sakuya: portrait of the succession bid, the childhood promise and the shot](../../series/a-certain-dark-side-item/characters/ITEM_SAKUYA_MONOGRAPH.md) — **active provisional authority**
   - [`item-v04-voices-sakuya-hears` — Mugino Sakuya: the self-assessment in the car and the listening room](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-voices-sakuya-wants-to-hear)
+  - [`model-evidence-v07` — Sakuya@V04: S-numbered occasions of the succession bid, with the childhood account and later information kept apart](../../series/a-certain-dark-side-item/models/ITEM_SAKUYA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Sakuya@V04: decisions on directing the butler, pressing on, documentary proof, confidence in him and the final question, with language by recipient and limits](../../series/a-certain-dark-side-item/models/ITEM_SAKUYA_V07_MODEL.md) — **active provisional authority**
 
 <a id="mugino-shizuri"></a>
 
@@ -1515,6 +1531,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-household-call` — Mujinayama's telephone etiquette and family history lesson to Shizuri](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#who-is-allowed-to-call) — **active provisional authority**
   - [`item-household-without-him` — Mujinayama in service against his former pupil: principle, office and the defense of the residence](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#what-shizuri-learned-without-him) — **active provisional authority**
   - [`item-mujinayama-monograph` — Mujinayama: portrait of service, teaching, divided loyalty and the wish to be found](../../series/a-certain-dark-side-item/characters/ITEM_MUJINAYAMA_MONOGRAPH.md) — **active provisional authority**
+  - [`model-evidence-v07` — Mujinayama@V04: M-numbered telephone, succession-contest and later occasions, with the impersonated V07 outing excluded](../../series/a-certain-dark-side-item/models/ITEM_MUJINAYAMA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Mujinayama@V04: rules on entry, correction, claims on his service, withheld explanation and the settlement, with written speech by purpose and limits](../../series/a-certain-dark-side-item/models/ITEM_MUJINAYAMA_V07_MODEL.md) — **active provisional authority**
 
 <a id="norushitoro-shateruni"></a>
 
@@ -2282,6 +2300,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `v01`: LIGHT_NOVEL VOLUME 1–1 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-groups-the-chief-is-busy` — Waniguchi turns knowledge of Kaede toward killing the prisoner](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-chief-is-busy) — **active provisional authority**
+  - [`model-evidence-v07` — Waniguchi@V01: WN-numbered occasions before the hall and in the cell, with conduct, speech and limits](../../series/a-certain-dark-side-item/models/ITEM_WANIGUCHI_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Waniguchi@V01: rules on competing for an audience, performance, her ring name, delegated skill, the chief's authority and access, with directed speech and limits](../../series/a-certain-dark-side-item/models/ITEM_WANIGUCHI_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Waniguchi Nokoba: performance, violence, attachment to Kaede, rivalry with Inoue, speech and the prisoner](../../series/a-certain-dark-side-item/characters/ITEM_WANIGUCHI_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — Waniguchi Nokoba: her part in Kaede's team, the library fight, ring name and guarding Hanano](../../series/a-certain-dark-side-item/readings/ITEM_V01.md)
 
