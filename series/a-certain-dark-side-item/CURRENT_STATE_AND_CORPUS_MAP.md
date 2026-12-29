@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.30"
+version: "2.31"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "933bda172a9744cf23c303d72f9700f8718dcba0"
+basis_commit: "589c1a05145a8adc4d97232b3e23ec53eb4d765a"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -140,7 +140,9 @@ Why does a reason to listen fail as a reason to stop shooting? Start with [One m
 
 The filename gives the end of the analyst's evidence. For what a character can know and do, use the dates **inside** the model. The [record of the first group](ITEM_MISSION_AND_PAGE_LEDGER.md#the-four-members-at-v07) distinguishes the older, spent comparisons from the new work. These are provisional research versions.
 
-In [Rivals and the house](models/ITEM_V07_MODELS_HOUSE.md) the four who compete for the name ITEM vote to keep their enterprise going. How many of those votes are independent? Follow [the captive](models/ITEM_V07_MODELS_HOUSE.md#operator) to the other side of a question in [the Mugino household](models/ITEM_V07_MODELS_HOUSE.md#the-mugino-household). The [ten decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#rivals-and-the-house) include the changes to the accounts of the two guards. Further decisions and independent comparisons remain open.
+In [Rivals and the house](models/ITEM_V07_MODELS_HOUSE.md) the four who compete for the name ITEM vote to keep their enterprise going. How many of those votes are independent? Follow [the captive](models/ITEM_V07_MODELS_HOUSE.md#operator) to the other side of a question in [the Mugino household](models/ITEM_V07_MODELS_HOUSE.md#the-mugino-household). The [ten decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#rivals-and-the-house) include the changes to the accounts of the two guards.
+
+In [Who can expect protection?](models/ITEM_V07_MODELS_CITY.md) the question changes hands. Start with the last word [Mary](models/ITEM_V07_MODELS_CITY.md#mary) gets to say or [the two passengers](models/ITEM_V07_MODELS_CITY.md#the-responsibilities-of-a-passenger) and the reasons they are given for stopping or going. The [sixteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-expect-protection) include a nonverbal account of [Rōzeki](models/ITEM_V07_MODELS_CITY.md#rozeki). Fifteen further decisions and the independent comparisons remain open.
 
 ### The V03 checkpoint
 
