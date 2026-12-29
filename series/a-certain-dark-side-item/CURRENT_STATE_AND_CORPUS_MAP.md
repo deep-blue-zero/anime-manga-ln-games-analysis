@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.35"
+version: "2.36"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-29
-basis_commit: "7d81d5929e99d4c4dbe4e2826d6a6beb02bb4346"
+basis_commit: "3d4345874a3c4b4f607a8b6b837120451a441b07"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -43,7 +43,7 @@ sequential_execution:
   next_candidate_operation: NONE
   confirmation_between_units: false
   run_state: completed
-  evaluation_readiness: PENDING_ANALYSIS
+  evaluation_readiness: PENDING_CORRECTIONS
 execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
@@ -151,6 +151,10 @@ Start with [the offer at the pastry counter](models/ITEM_V07_QUESTIONS.md#a5--al
 The [register](models/ITEM_V07_ANSWERS.md) gives two answers to each question, with a separate pair for each of the four at the counter. Read the [conditions](ITEM_MISSION_AND_PAGE_LEDGER.md#what-the-readers-received) before comparing them. The answers are hypothetical. They supply no evidence about the story.
 
 At what point can a reader be sure [Caroline has an answer](models/ITEM_V07_JUDGMENTS.md#d2--ainame-caroline)? Start with [the judgments](models/ITEM_V07_JUDGMENTS.md), then read [how the answers reached the judges](ITEM_MISSION_AND_PAGE_LEDGER.md#how-the-answers-reached-the-judges) and [which account each reader had](models/ITEM_V07_JUDGMENTS.md#the-accounts-behind-the-answers). All 49 pairs are hypothetical. The judgments concern arguments a reader can make from the accounts.
+
+Read [A hand held still](models/ITEM_V07_REVIEW.md) alongside the models. See [what was familiar](ITEM_MISSION_AND_PAGE_LEDGER.md#what-was-familiar) and [the corrections and limits](models/ITEM_V07_REVIEW.md#where-to-take-the-objection). **Read Kinuhata’s R10 with one correction. Frenda chooses the café. The novel leaves open who entrusted her with the choice.** The tested versions remain available. The comparison supplies no literary evidence, predictive validation or capability grade.
+
+The remaining correction concerns [Fox’s debt](ITEM_MISSION_AND_PAGE_LEDGER.md#how-many-lives-does-fox-offer) in the [portrait of Aomi](characters/ITEM_YANAGISAKO_MONOGRAPH.md#getting-ones-due). In V03/08.600–603 the party Fox addresses is ITEM. Treat an extension to any rescuer as an inference. The final review of the evidence remains open.
 
 ### The V03 checkpoint
 
