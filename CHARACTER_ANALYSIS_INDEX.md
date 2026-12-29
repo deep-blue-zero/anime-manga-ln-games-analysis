@@ -65,7 +65,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
-| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 8 |
+| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 9 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 49 |
@@ -695,6 +695,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Louis Mashengo](characters/index/legend-of-the-galactic-heroes.md#louis-mashengo) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:louis-mashengo@original-novels` | — |
 | [Louis Miller](characters/index/silent-witch.md#louis-miller) | Silent Witch Japanese light novels | `silent-witch:louis-miller@light-novel` | 結界の魔術師; ルイス・ミラー |
 | [Louise](characters/index/agents-of-the-four-seasons.md#louise) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:louise@japanese-light-novels` | Louise; ルイーズ |
+| [Loulan](characters/index/the-apothecary-diaries.md#loulan) | Japanese light novels | `the-apothecary-diaries:loulan@japanese-light-novels` | Loulan; Shisui; Tamamo; 子翠; 玉藻; 楼蘭; ロウラン |
 | [Lucia Schkroup](characters/index/genocidal-organ.md#lucia-schkroup) | Original novel | `genocidal-organ:lucia-schkroup@original-novel` | ルツィア・シュクロウプ |
 | [Lucius](characters/index/genocidal-organ.md#lucius) | Original novel | `genocidal-organ:lucius@original-novel` | ルーシャス |
 | [Lucky Cyan](characters/index/to-be-hero-x.md#lucky-cyan) | To Be Hero X animated series | `to-be-hero-x:lucky-cyan@animated-series` | — |
