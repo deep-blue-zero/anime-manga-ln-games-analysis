@@ -152,7 +152,7 @@ At the van Hanatsuyu professed an inability to tolerate the sacrifice of childre
 
 **Appraisal.** The threat to a child bore on Hanatsuyu’s spoken appraisal. Frenda had supplied a commercial reason to intervene. Her later recollection supports the view that she commissioned a killing.
 
-**Expected behavior.** Hanatsuyu intervened before any abduction or shot from the men. When the first man disappeared, the others fired. The moving mass shielded Hanatsuyu, who spoke and crushed the van with the remaining men inside.
+**Expected behavior.** Hanatsuyu intervened before any abduction or shot from the men. When the first man disappeared, the others fired. The moving mass shielded Hanatsuyu, who spoke and crushed the van. The text does not account for each man’s position.
 
 **Inhibitors and exceptions.** The protection gave Hanatsuyu room to act and speak. No exchange establishes freedom to choose the means. The reported field restriction on the twins coexists with their training (HT2a, V02/04.78).
 
