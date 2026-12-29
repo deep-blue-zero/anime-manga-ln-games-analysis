@@ -1,0 +1,17 @@
+{
+  "series_id": "redo-of-healer",
+  "stable_slug": "redo-of-healer",
+  "canonical_title": "Redo of Healer",
+  "media": [
+    "LIGHT_NOVEL",
+    "ANIME"
+  ],
+  "repository_path": "series/redo-of-healer/",
+  "canonical_entrypoint": "series/redo-of-healer/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "G5_FINAL_AGGREGATE",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light novels, volumes 1–10. The frozen V2 synthesis and separate sequential audit cover narration, personhood, power and institutions."
+}
