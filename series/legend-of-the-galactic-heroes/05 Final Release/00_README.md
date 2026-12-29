@@ -50,14 +50,14 @@ project_initialization:
     - series/legend-of-the-galactic-heroes/07 Sequential Reread/STATE.md
     - series/legend-of-the-galactic-heroes/07 Sequential Reread/TRANSACTIONS.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: M10
+  next_permitted_operation: G01
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: M01
   terminal_boundary: G05
-  committed_high_water_mark: M09
-  next_candidate_operation: M10
+  committed_high_water_mark: M10
+  next_candidate_operation: G01
   confirmation_between_units: false
   run_state: active
 sequential_reread:
