@@ -4,19 +4,19 @@ artifact_type: crosswalk
 artifact_role: name_localization_crosswalk
 scope: S01E01-S01E24_plus_official_multilingual_naming_sources
 generation: V2
-phase: 7
-tranche: names_and_order
-status: active_provisional
-version: '3.0'
+phase: 9
+tranche: archival_freeze
+status: canonical
+version: '3.1'
 last_updated: 2026-12-29
-revision: NAMES-2026-12-29Q
+revision: ARCHIVE-2026-12-29U
 source_boundary: Episode-primary Mandarin evidence through E24; aligned Japanese captions; official English/Japanese character pages; verified official Chinese naming/promotional materials. Second audit with the same sources, targeted WEB frame checks and the available English DB SDH as a separate localization witness.
 first_systematic_audit: complete
 phase5_language_synthesis_pass: complete
 phase5_language_synthesis_artifact: 17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md
 phase5_language_synthesis_drive_id: 13z_uNfrjV7GBcO6XaZ5ivn01fdjC6jA7
 second_evidence_routing_audit: complete
-archival_freeze: pending_phase_9
+archival_freeze: true
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -26,7 +26,9 @@ prospective_rule: Full-series equivalences may be recorded here but must not be 
 
 # TBHX Name and Localization Crosswalk
 
-> **Current reading · NAMES-2026-12-29Q.** v3.0. The [second audit](#phase-7-evidence-routing-audit) retains all 78 keys and adds NM-079–107. It moves several references earlier, distinguishes the two kinds of English evidence and corrects the Japanese form for Zhang Lan. For the news of Smile and Liang see [LL13](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items).
+> **Current reading · ARCHIVE-2026-12-29U.** [Version 3.1](#phase-9-archival-freeze) preserves all 107 entries audited in v3.0. The labels in each column still determine what a reader may infer from it.
+
+> **Earlier reading · NAMES-2026-12-29Q.** v3.0. The [second audit](#phase-7-evidence-routing-audit) retains all 78 keys and adds NM-079–107. It moves several references earlier, distinguishes the two kinds of English evidence and corrects the Japanese form for Zhang Lan. For the news of Smile and Liang see [LL13](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items).
 
 > **Earlier reading · PORTRAITS-2026-12-28L.** Version 2.9 keeps the 78 keys. See [CY10](Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) for NM-019, 023–024, 029 and 043. Keep the official fields distinct from the witnesses. Second systematic audit in Phase 7, archival freeze in Phase 9.
 
@@ -43,7 +45,7 @@ This is the current identity-resolution layer for the *To Be Hero X* V2 corpus. 
 - historical project forms;
 - and identity-state distinctions that cannot safely be represented by one interchangeable name.
 
-This file governs current name resolution. Phase 2 completed the first E01–24 audit. The second audit in §11 checks episode locators, official forms and the usage in the studies. Status remains `active_provisional` until the Phase 9 archival check.
+This file governs current name resolution. Phase 2 completed the first E01–24 audit. The second audit in §11 checks episode locators, official forms and the usage in the studies. Version 3.1 preserves that evidence and its limits.
 
 This file is not a license to alternate surfaces freely. A name can identify a private person, a hero role, a brand, a family address, a professional title, a group identity, a hostile epithet, an institutional category, or a later historical reframing. The corpus must preserve those semantic responsibilities.
 
@@ -334,9 +336,13 @@ Examples:
 
 Current synthesis uses the audited form; prospective history remains intact.
 
-## 11. Remaining lifecycle
+<a id="11-remaining-lifecycle"></a>
+
+## 11. Revision history and archival status
 
 ### Phase 5 language synthesis — complete
+
+> **Historical record.** The next paragraph describes v2.1 at Phase 5. Its instruction to defer freezing was fulfilled by the [second audit](#phase-7-evidence-routing-audit) and the [Phase 9 decision](#phase-9-archival-freeze) below.
 
 The crosswalk has completed its v2.1 language/localization synthesis pass alongside `17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md`. It is the identity appendix for that document and the current retrieval authority for Mandarin-primary names, official English/Japanese surfaces, addresses, titles, organizations, and identity-state distinctions. It remains mutable and must not yet be frozen.
 
@@ -449,7 +455,7 @@ Japanese captions sometimes print a small reading or add it in parentheses. For 
 
 ### Phase 9 archival freeze
 
-Promote `status` from `active_provisional` to `canonical`, checksum the file, include it in the release manifest, and require a later corpus revision for subsequent corrections.
+**v3.1 · canonical and frozen.** The condition in [P2-CR-L07](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#77-mandarin-language-naming-and-register) is met. Compare the [second audit](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) with the [archival record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE9_CLOSURE_CHECKPOINT.md). All name rows, episode references, readings and unresolved forms stand as assessed. A localization available to a later viewer cannot supply a name to an earlier speaker. The [manifest](../99%20V2%20Archive%20and%20Delivery/CORPUS_MANIFEST.md) identifies these bytes. Preserve this edition and issue any subsequent correction through a separately recorded corpus revision.
 
 ## 12. Preserved prospective revision log
 
