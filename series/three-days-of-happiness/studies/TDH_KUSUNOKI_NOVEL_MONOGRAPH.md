@@ -15,7 +15,7 @@ canonical_home: series/three-days-of-happiness/studies/TDH_KUSUNOKI_NOVEL_MONOGR
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
