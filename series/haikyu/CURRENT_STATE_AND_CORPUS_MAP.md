@@ -2,16 +2,16 @@
 title: "Haikyu!! — Current State and Corpus Map"
 artifact_id: HQ_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.1"
+version: "1.49"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: HQ-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no narrative findings"
-source_boundary: "Metadata only: Japanese colour-edition main V01–45 plus separate 10th Chronicle and Final Guidebook; no narrative admitted"
+authority_scope: "Accepted INITIAL foundation, byte-verified source inventory, active run HQ-RUN-20261226-COL-V01-V45 and accepted readings of V01–V40"
+source_boundary: "Japanese colour-edition main V01–V40 admitted and closed; V41–V45 byte-verified and authorized, not yet admitted; 10th Chronicle and Final Guidebook byte-verified, held for a separate later admission"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-28
 project_initialization:
   status: canonical
   architecture_lifecycle: INITIAL
@@ -29,16 +29,26 @@ project_initialization:
     - VISUAL_FORM_AND_COLOUR_REGISTER.md
     - CLAIM_EVIDENCE_AND_REVISION_LEDGER.md
     - CHECKPOINT_AND_HANDOFF_REGISTER.md
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: HQ-COL-V41
+sequential_execution:
+  run_id: HQ-RUN-20261226-COL-V01-V45
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: HQ-COL-V01
+  terminal_boundary: HQ-COL-V45
+  committed_high_water_mark: HQ-COL-V40
+  next_candidate_operation: HQ-COL-V41
+  confirmation_between_units: false
+  run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
 
 # Haikyu!! current entrypoint
 
-**Haikyu!! / ハイキュー!!**, credited in source metadata to **古舘春一**, has the canonical root `series/haikyu/`. This is its single current retrieval surface. Canonical authority is confined to INITIAL foundation rules and attributed metadata; no source-facing reading, cast, plot, character model or literary finding exists.
+**Haikyu!! / ハイキュー!!**, credited in source metadata to **古舘春一**, has the canonical root `series/haikyu/`. This is its single current retrieval surface. The INITIAL foundation passed independent review (`HQ-GR-0001`), and the source, capability and authorization checks passed (`HQ-GR-0002`). Accepted readings run from V01 to V40.
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No run or owner architecture acceptance has been recorded. The next narrative operation is **NONE_AWAITING_RUN_AUTHORIZATION**. Foundation and metadata review may proceed; publication or a complete scaffold does not authorize admission.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner authorized run `HQ-RUN-20261226-COL-V01-V45`: `continuous_sequential`, HQ-COL-V01 to HQ-COL-V45, no confirmation between volumes, a checkpoint at least every five volumes. Volumes closed: 40 of 45. The next permitted operation is `HQ-COL-V41`. The authorization and its limits are recorded in the [checkpoint register](CHECKPOINT_AND_HANDOFF_REGISTER.md#run-authorization-and-gate-reviews).
 
 ## Source scope and uncertainty
 
@@ -46,9 +56,9 @@ The 2026-11-04 import manifest and 2026-11-07 campaign metadata reconciliation i
 
 The colour edition is the current supplied main witness. Its correspondence to original monochrome form, colouring responsibility and edition revisions are unverified. The Chronicle and Final Guidebook are separate publications whose individual components require classification; their presence does not grant early readers later facts.
 
-No narrative pages, EPUB spine, chapter boundaries, page order/completeness, spread pairing or rendered legibility were inspected for this bootstrap. Historical import technical checks were not rerun. Japanese language metadata does not independently certify every component. Primary bytes and immutable source mapping remain unverified here.
+On 2026-12-26 all 47 EPUBs were checked against the import manifest: SHA-256, byte count, archive CRC, right-to-left reading direction, spine order and declared page side. The 45 main volumes contain 8,975 images. Chapter boundaries, component types, true two-page compositions and legibility are verified by eye when each volume is admitted.
 
-`source_reconnaissance_complete: true` means the source inventory shape and material risks are sufficient for architectural design. It does not mean source lock, visual inspection, analysis completion or readiness. Source obligations HQ-SG-001–005 remain in the [source register](SOURCE_AND_PARATEXT_REGISTER.md).
+`source_reconnaissance_complete: true` means the source inventory shape and material risks are sufficient for architectural design. It does not mean source lock, visual inspection, analysis completion or readiness. Open source obligations are in the [source register](SOURCE_AND_PARATEXT_REGISTER.md).
 
 ## Current routes
 
@@ -63,14 +73,66 @@ Read the [analytical method](HQ_ANALYTICAL_METHOD.md) and [synthesis architectur
 | [Claim/evidence/revision ledger](CLAIM_EVIDENCE_AND_REVISION_LEDGER.md) | Deterministic retrieval, full argument routes, rivals and historical transitions |
 | [Checkpoint/handoff register](CHECKPOINT_AND_HANDOFF_REGISTER.md) | Atomic closeout, tranche freezes, role gaps, convergence, evaluation and full-output transfer |
 
-No future reading, monograph, specialist, synthesis or archive is represented as existing. Independent foundation audit and owner acceptance remain unclaimed.
+## Accepted readings and checkpoints
+
+| Unit | Chapters | Images | Reading | Record |
+|---|---|---:|---|---|
+| HQ-COL-V01 | 1–7 | 193/193 | [reading](readings/HQ_COL_V01_READING.md) | [HQ-TX-0001](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| HQ-COL-V02 | 8–16 | 203/203 | [reading](readings/HQ_COL_V02_READING.md) | [HQ-TX-0002](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| HQ-COL-V03 | 17–25 | 203/203 | [reading](readings/HQ_COL_V03_READING.md) | [HQ-TX-0003](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| HQ-COL-V04 | 26–34 | 201/201 | [reading](readings/HQ_COL_V04_READING.md) | [HQ-TX-0004](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| HQ-COL-V05 | 35–44 | 211/211 | [reading](readings/HQ_COL_V05_READING.md) | [HQ-TX-0005](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| HQ-CP-01 | V01–V05 | all of the block | [checkpoint 01](checkpoints/HQ_CP01.md) | [HQ-CP-01](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| HQ-COL-V06 | 45–53 | 195/195 | [reading](readings/HQ_COL_V06_READING.md) | [HQ-TX-0006](ledgers/HQ_TRANSACTIONS_V06_V10.md) |
+| HQ-COL-V07 | 54–62 | 193/193 | [reading](readings/HQ_COL_V07_READING.md) | [HQ-TX-0007](ledgers/HQ_TRANSACTIONS_V06_V10.md) |
+| HQ-COL-V08 | 63–71 | 193/193 | [reading](readings/HQ_COL_V08_READING.md) | [HQ-TX-0008](ledgers/HQ_TRANSACTIONS_V06_V10.md) |
+| HQ-COL-V09 | 72–80 | 195/195 | [reading](readings/HQ_COL_V09_READING.md) | [HQ-TX-0009](ledgers/HQ_TRANSACTIONS_V06_V10.md) |
+| HQ-COL-V10 | 81–89 | 193/193 | [reading](readings/HQ_COL_V10_READING.md) | [HQ-TX-0010](ledgers/HQ_TRANSACTIONS_V06_V10.md) |
+| HQ-CP-02 | V06–V10 | all of the block | [checkpoint 02](checkpoints/HQ_CP02.md) | [HQ-CP-02](ledgers/HQ_TRANSACTIONS_V06_V10.md) |
+| HQ-COL-V11 | 90–98 | 193/193 | [reading](readings/HQ_COL_V11_READING.md) | [HQ-TX-0011](ledgers/HQ_TRANSACTIONS_V11_V15.md) |
+| HQ-COL-V12 | 99–107 | 211/211 | [reading](readings/HQ_COL_V12_READING.md) | [HQ-TX-0012](ledgers/HQ_TRANSACTIONS_V11_V15.md) |
+| HQ-COL-V13 | 108–117 | 219/219 | [reading](readings/HQ_COL_V13_READING.md) | [HQ-TX-0013](ledgers/HQ_TRANSACTIONS_V11_V15.md) |
+| HQ-COL-V14 | 118–125 | 193/193 | [reading](readings/HQ_COL_V14_READING.md) | [HQ-TX-0014](ledgers/HQ_TRANSACTIONS_V11_V15.md) |
+| HQ-COL-V15 | 126–135 | 221/221 | [reading](readings/HQ_COL_V15_READING.md) | [HQ-TX-0015](ledgers/HQ_TRANSACTIONS_V11_V15.md) |
+| HQ-CP-03 | V11–V15 | all of the block | [checkpoint 03](checkpoints/HQ_CP03.md) | [HQ-CP-03](ledgers/HQ_TRANSACTIONS_V11_V15.md) |
+| HQ-COL-V16 | 136–144 | 197/197 | [reading](readings/HQ_COL_V16_READING.md) | [HQ-TX-0016](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
+| HQ-COL-V17 | 145–153 | 205/205 | [reading](readings/HQ_COL_V17_READING.md) | [HQ-TX-0017](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
+| HQ-COL-V18 | 154–162 | 197/197 | [reading](readings/HQ_COL_V18_READING.md) | [HQ-TX-0018](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
+| HQ-COL-V19 | 163–171 | 205/205 | [reading](readings/HQ_COL_V19_READING.md) | [HQ-TX-0019](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
+| HQ-COL-V20 | 172–180 | 197/197 | [reading](readings/HQ_COL_V20_READING.md) | [HQ-TX-0020](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
+| HQ-CP-04 | V16–V20 | all of the block | [checkpoint 04](checkpoints/HQ_CP04.md) | [HQ-CP-04](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
+| HQ-COL-V21 | 181–190 | 221/221 | [reading](readings/HQ_COL_V21_READING.md) | [HQ-TX-0021](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
+| HQ-COL-V22 | 191–199 | 197/197 | [reading](readings/HQ_COL_V22_READING.md) | [HQ-TX-0022](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
+| HQ-COL-V23 | 200–207 | 189/189 | [reading](readings/HQ_COL_V23_READING.md) | [HQ-TX-0023](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
+| HQ-COL-V24 | 208–216 | 197/197 | [reading](readings/HQ_COL_V24_READING.md) | [HQ-TX-0024](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
+| HQ-COL-V25 | 217–224 | 187/187 | [reading](readings/HQ_COL_V25_READING.md) | [HQ-TX-0025](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
+| HQ-CP-05 | V21–V25 | all of the block | [checkpoint 05](checkpoints/HQ_CP05.md) | [HQ-CP-05](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
+| HQ-COL-V26 | 225–233 | 195/195 | [reading](readings/HQ_COL_V26_READING.md) | [HQ-TX-0026](ledgers/HQ_TRANSACTIONS_V26_V30.md) |
+| HQ-COL-V27 | 234–242 | 195/195 | [reading](readings/HQ_COL_V27_READING.md) | [HQ-TX-0027](ledgers/HQ_TRANSACTIONS_V26_V30.md) |
+| HQ-COL-V28 | 243–251 | 197/197 | [reading](readings/HQ_COL_V28_READING.md) | [HQ-TX-0028](ledgers/HQ_TRANSACTIONS_V26_V30.md) |
+| HQ-COL-V29 | 252–260 | 197/197 | [reading](readings/HQ_COL_V29_READING.md) | [HQ-TX-0029](ledgers/HQ_TRANSACTIONS_V26_V30.md) |
+| HQ-COL-V30 | 261–269 | 197/197 | [reading](readings/HQ_COL_V30_READING.md) | [HQ-TX-0030](ledgers/HQ_TRANSACTIONS_V26_V30.md) |
+| HQ-CP-06 | V26–V30 | all of the block | [checkpoint 06](checkpoints/HQ_CP06.md) | [HQ-CP-06](ledgers/HQ_TRANSACTIONS_V26_V30.md) |
+| HQ-COL-V31 | 270–278 | 195/195 | [reading](readings/HQ_COL_V31_READING.md) | [HQ-TX-0031](ledgers/HQ_TRANSACTIONS_V31_V35.md) |
+| HQ-COL-V32 | 279–287 | 197/197 | [reading](readings/HQ_COL_V32_READING.md) | [HQ-TX-0032](ledgers/HQ_TRANSACTIONS_V31_V35.md) |
+| HQ-COL-V33 | 288–296 | 195/195 | [reading](readings/HQ_COL_V33_READING.md) | [HQ-TX-0033](ledgers/HQ_TRANSACTIONS_V31_V35.md) |
+| HQ-COL-V34 | 297–305 | 203/203 | [reading](readings/HQ_COL_V34_READING.md) | [HQ-TX-0034](ledgers/HQ_TRANSACTIONS_V31_V35.md) |
+| HQ-COL-V35 | 306–314 | 195/195 | [reading](readings/HQ_COL_V35_READING.md) | [HQ-TX-0035](ledgers/HQ_TRANSACTIONS_V31_V35.md) |
+| HQ-CP-07 | V31–V35 | all of the block | [checkpoint 07](checkpoints/HQ_CP07.md) | [HQ-CP-07](ledgers/HQ_TRANSACTIONS_V31_V35.md) |
+| HQ-COL-V36 | 315–322 | 189/189 | [reading](readings/HQ_COL_V36_READING.md) | [HQ-TX-0036](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
+| HQ-COL-V37 | 323–331 | 195/195 | [reading](readings/HQ_COL_V37_READING.md) | [HQ-TX-0037](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
+| HQ-COL-V38 | 332–340 | 197/197 | [reading](readings/HQ_COL_V38_READING.md) | [HQ-TX-0038](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
+| HQ-COL-V39 | 341–349 | 203/203 | [reading](readings/HQ_COL_V39_READING.md) | [HQ-TX-0039](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
+| HQ-COL-V40 | 350–357 | 187/187 | [reading](readings/HQ_COL_V40_READING.md) | [HQ-TX-0040](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
+
+No monograph, specialist study or synthesis exists.
 
 The [standing source-reading configuration](HQ_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at the first separately authorized unit. The `HQ-TX` transaction retains the contribution evidence and its disposition.
 
-## Next permitted bootstrap work and resumption
+## Next operation and resumption
 
-Review all sixteen architectural duties, source/colour boundaries and the sufficiency of the six justified registers. Before a future run, bind selected witness bytes, verify spine/page occurrence order and readable STILL_IMAGE inspection, establish chapter/frontier/spread mapping, confirm numbered source order and record bounded authorization under the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). Companion publications require a separately stated scope and spoiler boundary.
+The next operation is the complete `HQ-COL-V41` transaction. Resume from the last accepted `HQ-TX` record. Chronicle and Final Guidebook content stays closed until HQ-COL-V45 and the main-only checkpoint are accepted; that phase needs its own admission record and run state.
 
 Architecture and full-series integration use PREMIUM_QUALITY_FIRST to reduce high-cost propagation of false action order, ensemble-state loss and edition conflation. Sequential interpretation uses SUBSTANTIVE_ANALYSIS; checkpoints, monographs, retrospective specialist studies and reconstruction use DEEP_SYNTHESIS; stable indexing uses BOUNDED_STANDARD; hashes use ROUTINE_FAST. Actual model settings are not invented.
 
-The preferred execution is source-capable local readings/ledgers, fresh fully supplied synthesis sessions, independent assessment and designated integration. Current capability is metadata/local-document access only. Manga requires STILL_IMAGE inspection; TEXT/OCR is a retrieval aid. No animation, sound or performed-voice inference is licensed. Resume from the full linked corpus and last actual accepted register state, not a compressed handoff. Git holds analysis; primary pages, private receipts and source identifiers stay outside it. [Local descriptor](.repository/series-registry.json) routes this root; housekeeping owns global registry updates.
+The preferred execution is source-capable local readings/ledgers, fresh fully supplied synthesis sessions, independent assessment and designated integration. Direct STILL_IMAGE inspection of rendered Japanese pages is verified for separate agent contexts (`HQ-GR-0002`). Manga requires STILL_IMAGE inspection; TEXT/OCR is a retrieval aid. No animation, sound or performed-voice inference is licensed. Resume from the full linked corpus and last actual accepted register state, not a compressed handoff. Git holds analysis; primary pages, private receipts and source identifiers stay outside it. [Local descriptor](.repository/series-registry.json) routes this root; housekeeping owns global registry updates.
