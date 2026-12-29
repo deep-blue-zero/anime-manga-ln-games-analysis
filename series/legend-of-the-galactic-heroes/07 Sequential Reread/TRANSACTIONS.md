@@ -239,3 +239,21 @@ Key ranges include E01–E217, K01–K32, P01–P54, S01–S186, R01–R192, F01
 Freeze this account of the ten main volumes at COL.6. Take the full claims, records of objection and earlier horizons into G01. Give the book its own reading in the order of disclosure and establish its internal dates and each person’s access there from the text. Record separately what may now be said in retrospect about the main series. Check the early accounts of privilege and promotion, the meaning of command on both sides, claims of friendship and the limits of a witness’s knowledge. No later evidence can enter an earlier forecast. Keep the five last stories separate from one another and from the interview at their own boundary.
 
 This is the main-only freeze. All earlier arguments and original entry judgments remain available through these digests and this commit’s project tree. Later material may add retrospective dispositions only.
+
+### G01 · 銀河英雄伝説外伝１　星を砕く者
+
+Entry after M10 at `6c75dcba6ad21c67b5c37cad525e551a78b43014`. Integration of the analysis belongs to the principal. The unit advances only in the commit containing this partition, the present entry and the updated operational fields. The resulting mark is G01. The next authorized reading is G02.
+
+Who can speak for a friend, a fleet, a whole political order? Reinhard wants a larger command. Yang would like to give up military employment altogether. Between the battles Mittermeyer swears loyalty to the man who will win his release. Under sentence of death, Susanna von Benemünde claims the right to accuse. Reinhard has still to learn how much authority he must concede on his own flagship. Even the identity of the victor changes in the course of a few words.
+
+| File | Responsibility | SHA-256 |
+|---|---|---|
+| [Reading](G01/READING.md) | Interpretation, narrative and exit | `41e32d274cc787aa03957f3a051bc46a7b46457a508daa626b087755efd1cd00` |
+| [Ledger](G01/LEDGER.md) | Cumulative partition and immutable forecasts | `03d5763a69f3eabaae44ccfec9ee78cbf11688a2f01f92395472736487878a63` |
+| [Findings](G01/FINDINGS.md) | Legacy comparison and dependencies | `87185d54b4947ef83e744c6f792803627a32fca0953183ca410deb02e9e8bc98` |
+| [Checkpoint](G01/CHECKPOINT.md) | Substantive state reconciliation | `bde9194297c738ae25a3a8fbe6aeca1a027c91488aab0e37b5781cb2181ac8e2` |
+| [Review](G01/REVIEW.md) | Participation, coverage, revisions and decision | `8f5400328be8073071edce68f9a3208176a6f91b89ccdeb8d428f3e3f1b48e07` |
+
+Key ranges include E01–E183, K01–K30, P01–P48, S01–S134, R01–R122, F01–F191, V01–V130. The participants’ unique counts and spans are in [Review](G01/REVIEW.md). 4915 explicit locator expressions across the files above resolved against the locked witness records. The union covers 3661 distinct addressed blocks, including any cited predecessors and coverage spans. This count measures retrievability. 463 Japanese corner-bracket spans received literal lookup. All 469 Japanese script groups matched their cited positions. The return distinguishes a promise of a hearing from delivery of sentence, armed entry in a duke’s name from a personal privilege and the two maneuvers at Legnica and Fourth Tiamat. The dynastic comparison corrects M06-E84 without changing its signed text.
+
+Carry the main-only judgment and this separately dated revision into the next volume. Reconstruct the record keeper’s access and date before aligning any incident to a main volume or intervening silence. Test remembered intimacy against new witnesses, including the difference between a household expectation and a power of decision. Continue the checks on advisers, the protection actually afforded to civilians and refusals of institutional responsibility. Preserve the unanswered questions in the full checkpoint. G02 remains a new disclosure horizon. Nothing learned there can enter a prior prediction.
