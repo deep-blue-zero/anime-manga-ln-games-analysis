@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-28
-revision: READBACK-2026-12-28N4
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Public Narrative / Private Event Ledger
@@ -804,6 +804,12 @@ Apply [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evide
 - **A real victory.** Three claims at the end of E23. The dog beat the people trying to cheat the residents. Exposure by the media brought the property abuse to an end. The dog wiped out an entire organization on his own. He ratifies the last. He says later it was to protect Xinya. X goes unnamed as well. The dog endorses dog food on a billboard behind him. Shang De can use the dog's rank to reject Nice (U34–37, Z8, Z48, Z109). No measure of how much either depends on the lie.
 - **A dangerous victory.** A-Hu's history and the report in the square share a name for Zero. X himself can speak of demise even as he denies extinction. Keep the Commission's falsification as an accusation, the loss of the god's heroic origin as a very strong reading of its scope. Leave the particular decisions and the ultimate survival of the enemy open (Z59–72, Z82–83).
 - **Six clear pictures.** FOCUS has space enough for three assertions in a post. Six pictures later a reaction begins to cover the one which credits Treeman with arranging two entrants. A reader appeals to an interview and asserts a possible cause as certain. A joke about dying three times can put the personal name of Xiao Yueqing at the service of disbelief. Two comments under the same wording for a handle can go in different directions. No headcount or direct reading of collective belief (Z106–108).
+
+### Which recovery belongs to Nice?
+
+**NAMES-2026-12-29Q · REVISE PN-010 and qualify PN-057–058, PN-E21-01 and P2-PN-05.** In E02 the attack on the live programme marks the turn in Nice’s fortunes. The shadow he is said to have emerged from belongs to the Smile incident. FOCUS can enlist Lin and Xiao’s performance of a couple to suggest another person has recovered. E11 makes the same viewer a latecomer to a controversy. MG’s new hero Liang Long has been in the news repeatedly. The mention of aggressive conduct gives way to news of a fire before the report can tell the viewer much more ([LL13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items)). Retain the proposed winter swimming title within the recruitment story, with publication open. A camera supplies one possible audience. A bulletin already presumes another.
+
+**PRESERVE** the disagreement visible in PN-E22 and PN-E24. Neither the rail’s enthusiasm nor a decision on eligibility measures opinion at large. E24 W136–147 even lets readers accept the danger and dispute the remedy. The viewer can recover missing causes without knowing what the Commission considered. See [S32](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s32--who-is-fighting-whom), [S39](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s39--what-can-the-stream-show)–41, [Z3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers), [06 §2.3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md#23-nice-brand-body-office-and-relational-system) and [13 §28](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#28-e24-arbitration-institutional-laundering-without-a-single-mastermind) under [C11](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) · [N07](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#74-public-narrative-media-evidence-and-history).
 
 ### Current source qualification — E24 public replacement account
 

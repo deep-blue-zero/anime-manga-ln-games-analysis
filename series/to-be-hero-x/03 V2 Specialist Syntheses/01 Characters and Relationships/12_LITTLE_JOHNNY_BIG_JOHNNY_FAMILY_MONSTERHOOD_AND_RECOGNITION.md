@@ -80,8 +80,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28M
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Little Johnny and Big Johnny: Family, Monsterhood, and Recognition
@@ -660,7 +660,7 @@ Big Johnny's possible relation to that substrate makes him strategically valuabl
 
 The wrong conclusion would be:
 
-> therefore the state, Commission, Association, corporation, or research group owns his body and life.
+> therefore the state, Commission, corporation, or research group owns his body and life.
 
 The mature V2 rule is instead:
 

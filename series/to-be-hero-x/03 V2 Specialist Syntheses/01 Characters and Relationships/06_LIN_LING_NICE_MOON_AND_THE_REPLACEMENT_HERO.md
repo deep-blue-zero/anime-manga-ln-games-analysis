@@ -6,10 +6,10 @@ scope: Lin Ling, Original Nice, Nice as role/brand/office, and Xiao Yueqing/Moon
 generation: V2
 phase: 3
 status: canonical
-revision: '1.6'
-revision_reason: 'AV-2026-12-28I distinguishes the two exposures, the rooftop overlap, the judgment on the beach and the terms of the two entries.'
-revision_supersedes_sha256: a8b71307b47d776839bded44274cd2b48feea3b1e604d21b000e023e61b626ef
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture, targeted E01–04 Mandarin WEB returns LL1–11, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
+revision: '1.7'
+revision_reason: 'NAMES-2026-12-29Q restores the scope of the E02 recovery report after checking the Mandarin image.'
+revision_supersedes_sha256: c7079476616e4c28f5973cae19bf1728d411477a044d512906d0a31f1c181228
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture, targeted E01–04 Mandarin WEB returns LL1–13, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH01
@@ -78,12 +78,14 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 ---
 
 # Lin Ling, Nice, Moon, and the Replacement Hero
 
-> **Current reading · AV-2026-12-28I.** Revision 1.6. Read [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with §§4.5, 6 and 9.5–6 below. Use [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) with §5 for Shang Chao. Distinguish his own reported placements from his father's interests. Use U39 to locate the join with E01 and Z116 for the scope of the ten.
+> **Current reading · NAMES-2026-12-29Q.** Revision 1.7. Compare [LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) with §2.3. The report treats two performances as one man’s emotional history.
+
+> **Earlier reading · AV-2026-12-28I.** Revision 1.6. Read [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with §§4.5, 6 and 9.5–6 below. Use [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) with §5 for Shang Chao. Distinguish his own reported placements from his father's interests. Use U39 to locate the join with E01 and Z116 for the scope of the ten.
 
 ## 0. Authority, scope, and reading rule
 
@@ -242,6 +244,8 @@ Original Nice is thus neither “the true Nice” in a morally privileged sense 
 ### 2.3 Nice: brand, body, office, and relational system
 
 Nice is larger than either bearer.
+
+In E02 even the wound passes to the next bearer. Since the attack on the dating show, says FOCUS, Nice has left the shadow of the Smile incident behind. Rising Trust and the sight of a perfect couple can serve as evidence of this recovery. Consider what the audience would have to know in order to dispute it. Lin can tell the truth about his own part in the show and still have little idea what Smile meant to the man whose face he wears. Only much later will the viewer be in a position to grieve for the person who might actually have needed to hear that he could recover ([LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items), [13 §3](13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first)).
 
 Juān jiě's E02 definition is explicit:
 
@@ -1890,6 +1894,7 @@ Use LL1–11 for corrected attributions, the order of events and the native WEB 
 | Lin's factual denial / sincere admiration | `S01E01 · source 00:13:07.880–00:14:07.120 · program +00:12:14.380–+00:13:13.620 · CN 227–245` | truth becomes stronger romantic myth. |
 | Pre-role protective conviction | `S01E01 · source 00:18:59.250–00:20:04.620 · program +00:18:05.750–+00:19:11.120 · CN 317–337` | Lin recovers ordinary dream and protective intent. |
 | E01 Nice adoption | `S01E01 · source 00:21:11.120 · program +00:20:17.620 · CN 348` | `现在的我就是奈斯`. |
+| A recovery for Nice | E02 WEB W55.500, 57.000, 59.750, 61.500, [LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) | Two incidents. The public name carries the account across the substitution. |
 | Moon detects substitution | `S01E02 · source 00:04:30.500 · program +00:03:37.250 · CN 25` | `你并不是奈斯`. |
 | Nice defined as brand | `S01E02 · source 00:04:57.000–00:05:02.250 · program +00:04:03.750–+00:04:09.000 · CN 33–35` | person becomes company's top brand, maintained at any cost. |
 | Moon rejects goddess/marriage role | `S01E02 · source 00:06:01.380–00:06:12.880 · program +00:05:08.130–+00:05:19.630 · CN 56–60` | private register and demand for freedom. |
