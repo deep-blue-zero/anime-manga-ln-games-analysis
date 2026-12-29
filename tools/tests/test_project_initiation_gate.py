@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 
 TOOLS = Path(__file__).resolve().parents[1]
@@ -1885,6 +1886,87 @@ class RunAdmissionTests(unittest.TestCase):
                 run_git(root, "cat-file", "-e", completion)
             self.assertEqual(self.failures(GitSnapshot.from_commit(root, squash)), [])
         self.assertEqual(self.failures(GitSnapshot.from_commit(self.root, squash)), [])
+
+    def legacy_batch(self, *, activation_entry, main_entry, reading):
+        # Real fixture trees stand in for activation and the pinned admission base.
+        def publish_prior(entry):
+            prior = self.fixture.snapshot(marker=False, migration_scope="G5_FINAL_AGGREGATE")
+            if entry is not None:
+                prior.entries[entry.path] = entry
+            return self.publish(prior)
+
+        activation = publish_prior(activation_entry)
+        publish_prior(main_entry)
+        active, completed = self.candidate("active"), self.candidate(new=True)
+        for view in (active, completed):
+            view.entries[reading.path] = reading
+        candidate, completion = self.completed_batch(active=active, completed=completed)
+        return activation, candidate, completion
+
+    def legacy_errors(self, activation, candidate):
+        control = self.fixture.control()
+        control["activation_baseline_commit"] = activation
+        with patch("validate_repository.PROJECT_INITIATION_BASELINE", activation):
+            paths = project_initiation_baseline_paths(candidate.root, control)
+            return validate_project_initiation_gate(candidate, paths, control)
+
+    def test_portable_completion_preserves_untyped_activation_reading(self):
+        path = self.fixture.prefix + "03 Volume Deep Readings/OLD.md"
+        old = SnapshotEntry(path, "100644", b"---\ntitle: Old\n---\nFrozen\n")
+        activation, candidate, completion = self.legacy_batch(
+            activation_entry=old, main_entry=old, reading=old,
+        )
+        self.assertEqual(self.legacy_errors(activation, candidate), [])
+
+        # Re-export with the original blob available. The fallback must still
+        # participate in the completed/current reading-set comparison.
+        for replacement in (None, authority_markdown("ledger"), old.data + b"edit"):
+            with self.subTest(replacement=replacement):
+                altered = GitSnapshot(self.root, "ALTERED", candidate.entries)
+                if replacement is None:
+                    del altered.entries[path]
+                else:
+                    altered.entries[path] = SnapshotEntry(path, "100644", replacement)
+                self.bind_completion(altered, completion)
+                errors = self.legacy_errors(activation, altered)
+                self.assertTrue(any("reading set or bytes differ" in e for e in errors), errors)
+
+        squash = self.publish(candidate)
+        self.assertEqual(self.legacy_errors(activation, GitSnapshot.from_commit(self.root, squash)), [])
+
+    def test_portable_completion_rejects_unproven_or_invalid_fallback(self):
+        path = self.fixture.prefix + "03 Volume Deep Readings/OLD.md"
+        old = SnapshotEntry(path, "100644", b"---\ntitle: Old\n---\nFrozen\n")
+        changed = SnapshotEntry(path, "100644", old.data + b"edit")
+        link = SnapshotEntry(path, "120000", old.data)
+        moved = SnapshotEntry(path.replace("OLD.md", "MOVED.md"), "100644", old.data)
+        bare = SnapshotEntry(path, "100644", b"# No front matter\n")
+        wrong = SnapshotEntry(path, "100644", b"---\nartifact_type: false\n---\n")
+        null = SnapshotEntry(path, "100644", b"---\nartifact_type: null\n---\n")
+        malformed = SnapshotEntry(path, "100644", b"---\ntitle: Old\n")
+        for case, baseline, main, reading in (
+            ("new", None, None, old),
+            ("post-activation", None, old, old),
+            ("renamed", old, moved, moved),
+            ("changed since activation", old, changed, changed),
+            ("missing on main", old, None, old),
+            ("different on main", old, changed, old),
+            ("changed in batch", old, old, changed),
+            ("activation mode", link, old, old),
+            ("main mode", old, link, old),
+            ("proof mode", old, old, link),
+            ("no front matter", bare, bare, bare),
+            ("wrong type", wrong, wrong, wrong),
+            ("explicit null", null, null, null),
+            ("invalid YAML", malformed, malformed, malformed),
+        ):
+            with self.subTest(case=case):
+                activation, candidate, _ = self.legacy_batch(
+                    activation_entry=baseline, main_entry=main, reading=reading,
+                )
+                errors = self.legacy_errors(activation, candidate)
+                self.assertTrue(any("invalid completed-run publication proof" in e
+                                    and reading.path in e for e in errors), errors)
 
     def test_completion_proof_rejects_missing_or_corrupt_historical_objects(self):
         candidate, _ = self.completed_batch()

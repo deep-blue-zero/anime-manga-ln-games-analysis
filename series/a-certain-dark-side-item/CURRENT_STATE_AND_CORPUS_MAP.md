@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.31"
+version: "2.37"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,8 +13,8 @@ authority_scope: "Japanese LN routing, admission and transaction checkpoint"
 source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
-last_updated: 2026-12-28
-basis_commit: "589c1a05145a8adc4d97232b3e23ec53eb4d765a"
+last_updated: 2026-12-29
+basis_commit: "d040b338afd84883dad1e588e21325471c1c1baf"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -43,7 +43,7 @@ sequential_execution:
   next_candidate_operation: NONE
   confirmation_between_units: false
   run_state: completed
-  evaluation_readiness: PENDING_ANALYSIS
+  evaluation_readiness: ACCEPTED
 execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
@@ -136,13 +136,23 @@ See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) f
 
 ### Reconstruction through V07
 
-Why does a reason to listen fail as a reason to stop shooting? Start with [One more shot](models/ITEM_V07_MODELS.md#one-more-shot) and the [four dated models](models/ITEM_V07_MODELS.md#the-four-members). Read the proposed rules alongside their source evidence and the **Review of the rules** in each file. The [eligibility decisions](models/ITEM_V07_ELIGIBILITY.md) cover all 63 portraits, including 18 deferrals. The [short comparison accounts](models/ITEM_V07_SKETCHES.md) are for a separate test. None of this material supplies literary evidence.
+Why does a reason to listen fail as a reason to stop shooting? Start with [One more shot](models/ITEM_V07_MODELS.md#one-more-shot) and the [four dated models](models/ITEM_V07_MODELS.md#the-four-members). Read the proposed rules alongside their source evidence and the **Review of the rules** in each file. The [eligibility decisions](models/ITEM_V07_ELIGIBILITY.md) cover all 63 portraits, including 18 deferrals. The [short accounts](models/ITEM_V07_SKETCHES.md) give another reader a basis for comparison. None of this material supplies literary evidence.
 
 The filename gives the end of the analyst's evidence. For what a character can know and do, use the dates **inside** the model. The [record of the first group](ITEM_MISSION_AND_PAGE_LEDGER.md#the-four-members-at-v07) distinguishes the older, spent comparisons from the new work. These are provisional research versions.
 
 In [Rivals and the house](models/ITEM_V07_MODELS_HOUSE.md) the four who compete for the name ITEM vote to keep their enterprise going. How many of those votes are independent? Follow [the captive](models/ITEM_V07_MODELS_HOUSE.md#operator) to the other side of a question in [the Mugino household](models/ITEM_V07_MODELS_HOUSE.md#the-mugino-household). The [ten decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#rivals-and-the-house) include the changes to the accounts of the two guards.
 
-In [Who can expect protection?](models/ITEM_V07_MODELS_CITY.md) the question changes hands. Start with the last word [Mary](models/ITEM_V07_MODELS_CITY.md#mary) gets to say or [the two passengers](models/ITEM_V07_MODELS_CITY.md#the-responsibilities-of-a-passenger) and the reasons they are given for stopping or going. The [sixteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-expect-protection) include a nonverbal account of [Rōzeki](models/ITEM_V07_MODELS_CITY.md#rozeki). Fifteen further decisions and the independent comparisons remain open.
+In [Who can expect protection?](models/ITEM_V07_MODELS_CITY.md) the question changes hands. Start with the last word [Mary](models/ITEM_V07_MODELS_CITY.md#mary) gets to say or [the two passengers](models/ITEM_V07_MODELS_CITY.md#the-responsibilities-of-a-passenger) and the reasons they are given for stopping or going. The [sixteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-expect-protection) include a nonverbal account of [Rōzeki](models/ITEM_V07_MODELS_CITY.md#rozeki).
+
+In [Work and its price](models/ITEM_V07_MODELS_WORK.md), B starts the division of work and gets the last choice. Follow [what a threat is worth](models/ITEM_V07_MODELS_WORK.md#the-value-of-letting-someone-finish) or [the offer of a longer stay](models/ITEM_V07_MODELS_WORK.md#the-price-of-another-day). The [fifteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#work-and-its-price) bring the total to 45 individual accounts. Each has a review against known sources. The questions for the comparison now have a separate record.
+
+Start with [the offer at the pastry counter](models/ITEM_V07_QUESTIONS.md#a5--all). Would the same choice count against an account of what distinguishes the four? The [forty-six questions](models/ITEM_V07_QUESTIONS.md#where-to-begin) and the [decision on their use](ITEM_MISSION_AND_PAGE_LEDGER.md#before-anyone-answers) precede the responses and judgments.
+
+The [register](models/ITEM_V07_ANSWERS.md) gives two answers to each question, with a separate pair for each of the four at the counter. Read the [conditions](ITEM_MISSION_AND_PAGE_LEDGER.md#what-the-readers-received) before comparing them. The answers are hypothetical. They supply no evidence about the story.
+
+At what point can a reader be sure [Caroline has an answer](models/ITEM_V07_JUDGMENTS.md#d2--ainame-caroline)? Start with [the judgments](models/ITEM_V07_JUDGMENTS.md), then read [how the answers reached the judges](ITEM_MISSION_AND_PAGE_LEDGER.md#how-the-answers-reached-the-judges) and [which account each reader had](models/ITEM_V07_JUDGMENTS.md#the-accounts-behind-the-answers). All 49 pairs are hypothetical. The judgments concern arguments a reader can make from the accounts.
+
+Read [A hand held still](models/ITEM_V07_REVIEW.md) alongside the models. See [what was familiar](ITEM_MISSION_AND_PAGE_LEDGER.md#what-was-familiar) and [the corrections and limits](models/ITEM_V07_REVIEW.md#where-to-take-the-objection). **Read Kinuhata’s R10 with one correction. Frenda chooses the café. The novel leaves open who entrusted her with the choice.** The tested versions remain available. The comparison supplies no literary evidence, predictive validation or capability grade.
 
 ### The V03 checkpoint
 
@@ -164,10 +174,12 @@ All seven [registered witnesses](ITEM_SOURCE_REGISTER.md) are admitted through V
 
 The seven readings account for 193 spine occurrences across the seven editions. Keep the [V02 inspection correction at C02.E2](ITEM_MISSION_AND_PAGE_LEDGER.md#v06--2026-12-27--who-counts-as-a-traitor) with the V06 checkpoint and the provenance limitation on reconstructed V07 with its [coverage record](readings/ITEM_V07.md#coverage-and-decision-record). The present archive matches the reading witness. An older checksum differs for unknown reasons. Each reading separates commentary, the disposition of supplements and the exclusions.
 
-Read the [qualification record at closure](ITEM_MISSION_AND_PAGE_LEDGER.md#q07--person-decisions-at-v07) with the [later decisions and directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) and [audit of responsibilities](ITEM_MISSION_AND_PAGE_LEDGER.md#responsibilities-at-the-transition). Further work under the existing commission uses closed snapshots for independently reviewed provisional analysis, with no further sequential admission. The earlier checkpoints and the limit on model comparisons stand.
+Read the [qualification record at closure](ITEM_MISSION_AND_PAGE_LEDGER.md#q07--person-decisions-at-v07) with the [later decisions and directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) and [audit of responsibilities](ITEM_MISSION_AND_PAGE_LEDGER.md#responsibilities-at-the-transition). The earlier checkpoints and the limit on model comparisons stand.
+
+**The closing decision.** Read [Who called Frenda?](ITEM_MISSION_AND_PAGE_LEDGER.md#who-called-frenda) for the last test of the six relationships, [whom Fox would repay](ITEM_MISSION_AND_PAGE_LEDGER.md#whom-fox-would-repay) for the correction to [Yanagisako Aomi](characters/ITEM_YANAGISAKO_MONOGRAPH.md#getting-ones-due), [what Erina could pass on](ITEM_MISSION_AND_PAGE_LEDGER.md#what-erina-could-pass-on) for its last check and [the record of acceptance](ITEM_MISSION_AND_PAGE_LEDGER.md#what-ends-at-v07) for the boundaries of the finished work. The interpretation of a quiet call in the synthesis remains an inference. At V07/06.625 the text leaves open who calls and how loudly.
 
 ## Restart
 
 The [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) and [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) govern the paired foundation and run. The register records seven verified witnesses and the V07 provenance limit. Both day-one records are initialized. The provisional studies above have their own stated boundaries.
 
-The source run has ended. Resume provisional work from the accepted documents listed here, the governing pair and the latest production decisions in the ledger. Preserve the earlier exposure records and verify the live branch before editing. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs. Repository housekeeping owns the generated catalogs.
+The [decision at closure](ITEM_MISSION_AND_PAGE_LEDGER.md#what-ends-at-v07) completes the commissioned analysis through V07. Evaluation readiness records acceptance of the declared evidence and its dependencies. The studies, portraits and models remain provisional. No capability or ethical assessment has been made here. Evaluators use the integrated record on `main`. Publication requires an audit of the exact revision and remains subject to the owner’s decision. A material correction would require checking the affected passages and their dependents under the governing pair. Preserve the working versions, decisions and exposure history at each date. A new witness or extension needs separate authority. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs. Repository housekeeping owns the generated catalogs.
