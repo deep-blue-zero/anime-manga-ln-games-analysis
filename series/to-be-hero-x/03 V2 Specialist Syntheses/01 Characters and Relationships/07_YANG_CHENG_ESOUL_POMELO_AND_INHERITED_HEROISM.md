@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 7
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E19 motion/video evidence and E20-E24 convergence evidence where relevant; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E19 motion/video evidence and E20-E24 convergence evidence where relevant; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in formal §21, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH03
@@ -56,15 +56,19 @@ supporting_episode_artifacts:
 - TBHX_V2_E21_DEEP_READING.md
 - TBHX_V2_E24_DEEP_READING.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 ---
 
 # Yang Cheng, E-Soul, Pomelo, and Inherited Heroism
+
+> **Current reading · AV-2026-12-28I.** Use [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) with §§16–19 of that audit for the memorial, dates, audition and the work the suit gets Yang. See [E24 Z65–77, Z80–81, Z95–101 and Z106–117](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the title, file, waterline, Yan and the report of displacement.
 
 ## 0. Authority, scope, and reading rule
 
@@ -104,7 +108,7 @@ The strongest source spine is:
 - **E07** — grief, counterweight ethics, live Trust referendum, engineered agency, veteran death, succession;
 - **E19** — contemporary E-Soul's participation in covert assassination under Yan Mo;
 - **E20** — survival, public rank nine, and the sharp separation between ranking legitimacy and moral heroism;
-- **E24** — historical E-Soul as a title/bearer category in public Zero history, without proving uninterrupted personal or metaphysical continuity.
+- **E24** — E-Soul in the history of Zero and E-Soul beside Yan. At the beach, very strong evidence for the successor's armour. Keep the identity within it and the person's fate apart from the news about the office (§22).
 
 **Revision AV-2026-12-21A.** The October return is extended by the formal audit §§15–20 and Yan §9 (links in §35). W is seconds from Mandarin WEB start. The cited interventions draw on original-speed listening, sampled moving image and separate source-frame and timing checks. Acoustic generalization beyond those intervals belongs to Document 19.
 
@@ -122,7 +126,7 @@ The child answers:
 
 That opening establishes the standard against which the whole inheritance story should be judged. Physical rescue is followed by recognition of a person. The mask matters, but it does not eliminate the child standing in front of it.
 
-Sixteen years later, Yang is paid to reproduce E-Soul as children's entertainment. His replica and its working effects can simulate a hero’s power. His institutional status is nonexistent. His Trust Value is zero. He is embarrassed by the job and imagines legitimacy as the day he can finally stand `堂堂正正`—openly, proudly, legitimately—before the hero who once rescued him.
+Sixteen years on, Yang plays E-Soul for children. He has a replica, working effects and three years in the theatre. His Trust Value is zero. He wants to stand `堂堂正正` (openly and proudly) before the hero who once rescued him. Yan attributes his difficulties in love to embarrassment about the job. When Xia asks, Yang evades the question. The man's reading of him has force even if an offer of another role gives him a reason to exaggerate.
 
 Yòuzi sees something Yang cannot yet name. When cheap spectacle is added to the show, the child rejects the added effects as fake but says of Yang's earlier performance:
 
@@ -140,7 +144,7 @@ E07 then makes that legitimacy dangerous. Shang Chao's death turns grief into vo
 
 The succession is therefore neither free in a vacuum nor puppeteered from outside. It is **engineered agency**.
 
-The later E19–E20 material supplies the final complication. This reading depends on identifying the E19 bearer as Yang, a strong inference from design, cast and affiliation tested in §22. Yang's E-Soul is no longer the excluded claimant fighting a closed system. He is an institutional actor operating inside classified violence. He attacks Ghostblade and the Johnny family and states that Ghostblade's death would remove a ranking rival. E20 shows him at nine, with a downward marker.
+The later E19–E20 material supplies a new complication. This reading depends on identifying the E19 bearer as Yang, a strong inference from design, cast and affiliation tested in §22. Yang's E-Soul is no longer the excluded claimant fighting a closed system. He is an institutional actor operating inside classified violence. He attacks Ghostblade and the Johnny family and states that Ghostblade's death would remove a ranking rival. E20 shows him at nine, with a downward marker.
 
 The mature E-Soul thesis is thus:
 
@@ -154,7 +158,9 @@ The title's temporal depth is central.
 
 By E07 Yang states that `魂电这个名号经历了34个年头`—the E-Soul name has existed for thirty-four years. The wording already pushes the identity beyond one biological person. E-Soul has duration as a public category.
 
-The name and the move keep different time. E07 W985.708 already advertises the stroke against Zero at the Downfall, with 37 years of disuse. The publicity has an interest in magnifying an unprecedented return. Read it against E24 W1021–1030 and the veteran’s mechanical arm at E07 W482.25. We have a strong referent for the battle, an image compatible with the story and very little means of identifying a man across 37 years (formal §18.7).
+Count several different things here (formal §§18.7, 21.2–4, 21.9 and Z66–68). At W233.875 in E05 a recruitment notice bills E-Soul as the first ever to hold the title X. The strongest reading of the next line celebrates **34 years since first reaching the top**. The opening number is much softer. The veteran gives **34** as the length of his career. Count from Year 36, the year on Yang's school records and the best date for the duel. That points to Year 2, the year of the first ranking tournament. A strong candidate for its winner. No result given.
+
+The **37** at E07 W985.708 belongs to the disuse of a stroke against Zero. The publicity has an interest in magnifying the return. Compare a report of the last blow in the year before Union and a memorial speaker who warns what excess trust can do (Z66–67). A long history of the move, even a count embracing both end years, is easier to defend than a single biography certified by anniversary arithmetic.
 
 E24 gives that claim institutional weight by placing an E-Soul bearer/title inside the official history of Zero's defeat, where `电光斩` appears in founding mythology. The current corpus does **not** prove that the E05–E07 veteran is personally continuous with that historical bearer, nor that the contemporary Yang inherits one unbroken metaphysical essence. The secure conclusion is narrower:
 
@@ -212,6 +218,8 @@ The arc is built from alternating person-name and role-name recognition. Neither
 
 Yang's ordinary job is analytically indispensable. If he had first put on the E-Soul suit after receiving superpowers, the role could be read as a simple costume attached to prior heroic essence. Instead, he performs E-Soul while materially powerless and socially marginal.
 
+The chance to go on stage with E-Soul is expressly contingent. The audition, assessment and rehearsal fall outside formal employment in the recruitment notice. Yan's joke takes the money out of the overtime pitch without settling ordinary pay (formal §21.4). The dossier calls the theatre work part time. That and a missing company entry in a form about placement and internships can be true together (§§21.2, 21.8).
+
 The cheap children's show establishes three levels:
 
 1. **material simulation** — plastic suit, staged effects, scripted combat;
@@ -228,21 +236,19 @@ Yang's shame initially prevents him from recognizing that possibility. He thinks
 
 The MG audition is one of the season's clearest cases of an institution being simultaneously rational and unjust.
 
-Yang performs well enough to remain competitive, but the decisive institutional line is effectively: the one with zero Trust can be dropped.
+Numbers 2, **4** and 14 tie for first on the judges' vote (E05 W722–731). Number 4 can lose after being chosen. Yan Mo dismisses the zero. Compare the tablet, the voice and the reverse in E07 W1290.288 (formal §21.6). No written Trust threshold for this part in the legible notice. The remembered hiring refusal in E06 W957–962 mentions a threshold for **interns**. Compare the three years of experience the announcer has just credited to the candidate.
 
 The young man introduced to the room at E05 W699.5 is Shang Chao. Return to him at W1370. The judge who can name Yang then is part of a selection which has already failed the performer. The movement between those two acts of naming makes even a business opportunity a second judgment on a person (formal §§16.1, 16.4).
 
-In this world, that criterion is not arbitrary. Trust can affect operational capability. A hero organization has legitimate reasons to care whether a prospective bearer can actually produce or sustain the power expected of the role.
+Three invited judges, named in order. `陆阳` (Lu Yang), `马丽娜` (Marina in DB), `尚超` (Shang Chao). The last name is clear in Mandarin as well as in the English dub captions (DB SDH 336). Shang applauds and reaches out. Nothing secure in his voice to settle whom he favours. The presenter, the seats at the table and the person who can disqualify a performer give very different answers to the question of who has standing here.
+
+For a bearer going into danger the Trust figure can be a practical consideration. What power can the hero produce and sustain? Yan is looking at a candidate for a stage part. The presenter has just supplied quite another measure of fitness to do that work.
 
 But Trust is also socially distributed. Yang has little visibility, low occupational status, no established hero office, and little public following under his own name. The children have come to see E-Soul. The metric therefore rewards the very social recognition that the institution controls access to acquiring.
 
-The loop is:
+A possible loop runs from low recognition through low Trust to lost opportunities for hero work. That leaves the applicant little chance to become better known.
 
-`low recognition` → `low Trust` → `exclusion from recognized hero labor` → `low visibility` → `continued low Trust`.
-
-That is why `P2-CR-I07` is important: Trust-based gatekeeping can be **rational and unequal at the same time**.
-
-The episode does not need the institution to be malicious. Structural exclusion is more interesting because it can reproduce itself through defensible criteria.
+`P2-CR-I07` matters because Trust can be both an aid to judgment and a way to perpetuate inequality. The spectator can see how the second works at this audition. Yan has yet to justify the first.
 
 ---
 
@@ -332,6 +338,8 @@ The contest is not truth versus falsehood. It is a conflict over whether a publi
 
 Shang Chao is one of the strongest arguments in the series against the fantasy of a self-made hero.
 
+Yang has left the company rows empty. Shang has twenty lines and two columns for acceptance and internship. His report includes internships with the teams of E-Soul at MG and Lucky Cyan at DOS (formal §21.3). His ambition to manage heroes gives the list a point well beyond the humiliation of the man standing by. No entitlement to speak for either team. No demonstration that he got the concert tickets that way. Xia says Shang told her his father supplied the extra tickets (§21.7).
+
 Yang's emerging E-Soul identity depends upon:
 
 - technical stabilization of dangerous electricity;
@@ -344,11 +352,9 @@ Yang's emerging E-Soul identity depends upon:
 
 Shang Chao does not hide that help from Yang. That transparency matters.
 
-His core formulation is not “you are secretly the true E-Soul.” It is:
+Who arranged for them to work together? At the milk tea shop a child's hair stands up. Yang checks that he is safe. Soon the bonus hairstyle is part of a promotion that has raised the price for two handshakes from three cups to nine. Yan offers the tired performer help with business. Shang Chao, arriving just then, says **he asked** Yan. Shang is willing to approach an unsuccessful candidate. Yan can arrange a meeting even when someone else has taken the initiative (E06 W291–403, formal §21.7).
 
-> a hero identity cannot be possessed merely because you want it;
-
-and then:
+Shang's offer depends on a distinction. Wanting to be a hero gives Yang no property in another man's identity. Shang invites him to make one of his own.
 
 > `用你的方式 / 成为一个属于你的全新魂电` — **in your own way, become a new E-Soul that belongs to you.**
 
@@ -379,6 +385,10 @@ This distinction will matter throughout the episode:
 ## 10. Xia Qing: recognition through and beyond performance
 
 Xia Qing is Yang's most important protection against role totalization because her relation does not require him to successfully remain E-Soul.
+
+In the first meeting with him in the helmet she gives him his proper credit as an actor. She asks for a meeting. Only at the milk tea shop does she explain how much it meant to Yòuzi to talk to him and ask for help. Yang bargains for an hour with a boy who has every reason to suspect that his sister put them together. Later that same boy has spent two days looking for him (§§21.5, 21.7).
+
+When Yang claims to like Cyan too he types it (W668.200). The exchange on the bus will test the ease of that agreement. *My Color* comes through very faintly as the challenge begins. The presence of her music in the scene leaves the question of what he has listened to wide open (§§21.6–7).
 
 In E06 she calls the performed hero `另一个你`—**another you**. That phrase rejects two thin models:
 
@@ -470,6 +480,10 @@ Yang does not inherit only equipment from Shang Chao. He inherits an unfinished 
 ## 13. Engineered agency: Yan Mo does not need puppets
 
 **`TBHX-AV-E07-002`, Yan §9.** The job offer, threat and weapon make Yan's commission a strong inference. The intended target was very likely Yang. The actual casualty was Shang. A thumb presses the control (E07 W1326.125). The cuts connect Yan to the descent. A wider view shows two men bound together at W1331.625. The descent, muffled cries and bubbles support intentional lethal disposal. The investigator’s disappearance is conjectural and the order for the transfer unseen. The limit cuts both ways. We can hold Yan responsible for what he does with the men without crediting him with foreknowledge of the mistake or all that follows.
+
+The two phone offers do not share the close recording match of the dismissal. Even the classifiers differ (§21.6). Neither supplies the target's name. In E24 W1112.875 the FOMO card puts Yang's job, birthday, district, height and zero in front of a man very likely Yan. The earlier dossier even offers an estimate of his confidence and sense of belonging. Good grounds to infer access to useful intelligence. Neither display dates a preselection or gives the institution a privileged account of the subject's motives (Z75–76).
+
+In the next passage a cup tips. The reaching hand at that table finds a terrible second setting in the rain. The empty place in front of Xia eventually has Yan in it (Z77). The price of getting near his hero can be made visible without a claim that Yang spilled that drink during either remembered meeting or that the spill caused Shang's injury.
 
 Yan Mo's most important E07 proposition is not a threat. It is a theory of environment.
 
@@ -746,6 +760,10 @@ This contradicts E05–E07 evidence. He chose rescue before power, was recognize
 
 The same performer is credited for 杨澄 in E05 and E07 and 魂电 in E19 (W1401.5, W1421 and W1400.5 respectively). The veteran has a separate credit. Add the suit design and the continuing relationship with Yan and the case for Yang becomes strong independently of how we judge the act (formal §18.8). Another bearer with the same performer cannot be absolutely excluded. This places the succession very probably before the ruins and therefore before Lin's time as Nice.
 
+**Two more tests of the armour.** Red reaches Lin's face one frame before a cyan palm and crest fill the view at the water's edge (E24 W1145.833–.875, Z80–81). Compare the shoulder plates and the gold on the arm to the E07 successor. Very strong on that design. Its wearer most likely struck Xiao Yueqing. No entire path from hand to victim. The hand could be responding. The following blade meets the armour while the surf is still visible. It can be the means of getting to the clash in the wreck. No secure evidence of Ghostblade at the attack on Xiao.
+
+At W1296.500–1301.792 the successor's armour appears beside Yan. A turn away from the crowd in the middle of Liang's entrance, no announcement, no step through a gate. FOCUS later calls the displaced hero tenth. A decline from nine fits those two reports. No authority here for the cause of that decline, admission to the field or the content of any loyalty to Zero (Z101, Z106, Z116). The separate vote with E-Soul and Nice has room for both because the list differs even in the absence of Lin (Z117).
+
 ### 22.3 “Yan Mo manipulated him, therefore Yang has no responsibility”
 
 The exact degree of later coercion/manipulation remains open. E07 already taught that engineered context and real agency can coexist.
@@ -805,7 +823,7 @@ The source does not answer. The question is precisely why secrecy matters.
 
 E24 places E-Soul inside the official history by which hero society narrates the defeat of Zero. That fact deepens the role's status as historical institution.
 
-But official history is itself shown to be selective. The Commission's founding story turns the first hero's apotheosis into the story of an external Demon King and uses E-Soul's final blow as part of institutional legitimacy.
+X charges the Commission with falsifying history. A-Hu can accurately remember heroes acting together and still be missing what happened to the first of them. Listen for the report that gives the last blow to one, the victory to several (Z63–67). A young man growing up with the name of the one has little reason to doubt the power of his move. He has just as little reason to know the whole history of the enemy.
 
 This creates a further warning:
 
@@ -914,6 +932,8 @@ At W1295 there is spray from the motorcycle. Arcs persist after we see the weapo
 ### 28.5 Duel as spectacle
 
 E07 makes the arena an instrument of causation. The crowd's changing judgment is not merely represented; it changes the combat field.
+
+FOCUS invites a prediction by phone and online. The Commission, according to the earlier report, has already closed the Downfall Memorial Plaza and its surroundings. The stone and star recur at the speech warning against unrestrained trust in Z67. A particularly cruel place to ask a man for the stroke the crowd remembers. Keep the predictive poll distinct from a vote to determine the outcome and from the change in Trust (formal §21.10).
 
 It is also possible to hear an offer over the sight of someone else wearing a helmet. At W1196–1201 the presenter and Shang’s VIP invitation return from E05. The helmeted figures pass the youth in yellow. He can be present in Yang’s account as someone heard, imagined and envied, even where the image of the speaker is withheld or damaged. The last calls still resist division. As singing carries the duel into closing hands, a stripped room and unused tickets, there is space for Xia’s loss too. Neither this arrangement nor the singer’s intensity establishes that Lucky Cyan can see the fight (formal §§18.3–5, 19).
 
@@ -1128,7 +1148,7 @@ For future evidence backfill, use the following canonical routes rather than thi
 ### E24
 
 - historical E-Soul in official Zero chronology — `TBHX_V2_E24_DEEP_READING.md` and E24 visual/history evidence;
-- use only for title/history depth, not proof of uninterrupted bearer continuity.
+- compare Z65–69 for the limits of title continuity, Z75–77 for Yan's interest, Z80–81 for Xiao and the blade, Z101 and Z106–117 for armour, rank and the vote.
 
 ---
 
@@ -1146,6 +1166,7 @@ The following remain open after Specialist 07 and must not be resolved for thema
 - whether Fear, additional coercion, blackmail, or undisclosed pressure materially alters Yang's E19 agency;
 - whether ranking advantage is Yang's principal motive or only one disclosed incentive;
 - whether contemporary Yang knows the true Zero/E-Soul founding history;
+- who wore the successor's armour at the beach, the exact path and purpose of the blow, the source of any orders and Xiao's fate,
 - exact limits of E-Soul electrical abilities and the role of engineering across bearers;
 - whether Yang has a survivable right to leave the E-Soul office;
 - full acoustic analysis of Yang, veteran E-Soul, Yòuzi, Xia Qing, Shang Chao, and Yan Mo.
@@ -1170,7 +1191,7 @@ Then E19 asks the harder question:
 
 The answer is that authenticity is not a vaccine against capture.
 
-The same hero who once acted before reward can later act in secrecy for an institution. The same identity once justified as a covenant of public Trust can be used where the public cannot see. The same ranking system that once excluded Yang for zero Trust can still place him among the top ten without reporting conduct that would matter to the people supplying that Trust.
+The same hero who once acted before reward can later act in secrecy for an institution. The same identity once justified as a covenant of public Trust can be used where the public cannot see. Yan could use a Trust Value of zero to exclude Yang from a stage. A ranking can now put him in the top ten without reporting conduct that would matter to the people supplying that Trust.
 
 This does not make Yang's earlier story a lie. It makes it a history.
 

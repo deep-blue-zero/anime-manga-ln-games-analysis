@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Public Narrative / Private Event Ledger
@@ -23,7 +23,7 @@ Track the difference among what happened, what institutions say happened, what m
 | PN-003 | The figure publicly seen is Nice. | Lin is abducted, trained, styled, and transformed through public Trust. | Public belief helps make the substitution physically real. | High |
 | PN-004 | Nice and Xiao Yueqing are a perfect couple. | Lin truthfully says she is not his girlfriend; he sincerely admires her as an inspirational public figure. | Audience rewrites truth into “Nice became hero to protect her.” | High |
 | PN-005 | Nice knows Xiao Yueqing's career intimately. | Lin knows 134 ads / 285m48s because he worked on the advertising. | Invisible labor authenticates the false public identity. | High |
-| PN-006 | Former boss is a ruined attacker blaming Nice. | His company has credible unpaid-revision/subcontracting grievances; he had also scapegoated Lin and later terrorizes workers. | Public story compresses distributed responsibility. | High |
+| PN-006 | Qishi blames Nice for the supplier's bankruptcy, the reported suicide of Lin and the exploitation of cheap labor. | Lin is in front of him. The Boss claims losses and unpaid compensation for changes. Juān jiě disputes a balance. His dismissal of Lin and his threats to workers stand. | Publicity gives a disputed account an audience and the living man a part in a story of his death. E01 [LL12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) corrects §4.7 and E01-E012. | High on attribution, liability open |
 | PN-007 | Live incident is organized terrorism. | Fear amplifier linked to `探照灯` is real; local labor grievance and boss's personal choices also remain causal. | Security frame is true but incomplete. | High |
 | PN-008 | Nice makes a spectacular comeback/new battle performance. | Lin is a novice replacement who nearly fails and recovers through personal conviction. | Authentic action is absorbed into brand continuity. | High |
 | PN-009 | Lin Ling has died by suicide (story used around former employer). | Lin is alive as Nice; his supposed death has almost no public attention. | Shows asymmetry between value of person and hero brand. | High |
@@ -786,9 +786,34 @@ Apply [R6–13, R16–20 and R24–29](../04%20V2%20Evidence%20and%20Revision/Ta
 - Nice elicits the question whether help has arrived and asks for other people's positions. The viewer who hears his threat in E19 can judge how much the E20 presentation omits. In the credits a worker closes the space between Nice's hand and an enemy's head. There is no proof that the illustration records this attack, that the public saw the illustration or that the worker is already the replacement.
 - The hospital cut offers the viewer more than the public report of Ghostblade's departure. It still does not supply a bedside encounter. Keep the physical toy, the downward indicator beside nine and the bulletin on suspension distinct. Their audiences have no demonstrated access to the proposal in the bar or the proposal in the car.
 
+### AV-2026-12-28H · A hero before a victory
+
+Apply [S2, S5–10, S16–18, S27–32, S35–41 and S47–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) to the E21 accounts, PN-E22-01–04 and the private aftermath.
+
+- The cold open separates making a recording, proposing a post and inventing a hero name. The fate of that footage remains open. So does the audience for the bright rectangle above the steps when Liang is taking blows. Yan thinks the depth of the impression Smile has made protects him against scandal while making a fall newsworthy.
+- The same man who has exploited a photograph to draw out a fighter gets a sympathetic public hearing. The cry of recognition gives Liang a title before he wins. What gets corrected at once is the description of the fight. He is taking a beating. The charge against Nice joins two observations. He stood by, then he hit Liang. The sources leave open how much any one spectator knew about the cause.
+- The phone shows Nice getting up. Questions about whether the blow fell coexist with a derisive explanation. Some still want Nice to win. The images give no measure of the reach of a particular verdict. Later at the same rail a question about how Liang got into the river gives way to praise and then to a claim that X is a god. No single speaker has to make that entire journey.
+- The killing leaves a recognisable body. The extent of dismemberment remains uncertain. The film makes room for grief within a space still under observation. Tears precede the reach for the locket. What a private loss might disclose to someone watching on a screen is a different question from what the viewer knows.
+
+### AV-2026-12-28I · Who can answer for an audience?
+
+Apply [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) to PN-E23-01–09, PN-E24-01–08, SUB-08 and the comparisons in the tables below.
+
+- **Public predictions.** Promotional promises to let somebody else enact the historic blow. A vote to predict the victor at the actual memorial. A demand that the veteran himself perform. No proof the ballots set either man's Trust (formal §§21.4, 21.10). The separate coda shows viewers a ballot with a different field of ten from the one just presented in the arena. Open whether anyone can actually vote there (Z116–117).
+- **A manufactured victory.** Xinya acts the villain, the dog's bark helps her fall, the effects are added later. One person takes the trouble to ridicule it. Granny Wang will remember the boast Xinya made when she translated his bark. The girl already believed his act at the circus. A failure of persuasion on one screen does little to discredit what she has seen in him (U3, U8–9, U31).
+- **A real victory.** Three claims at the end of E23. The dog beat the people trying to cheat the residents. Exposure by the media brought the property abuse to an end. The dog wiped out an entire organization on his own. He ratifies the last. He says later it was to protect Xinya. X goes unnamed as well. The dog endorses dog food on a billboard behind him. Shang De can use the dog's rank to reject Nice (U34–37, Z8, Z48, Z109). No measure of how much either depends on the lie.
+- **A dangerous victory.** A-Hu's history and the report in the square share a name for Zero. X himself can speak of demise even as he denies extinction. Keep the Commission's falsification as an accusation, the loss of the god's heroic origin as a very strong reading of its scope. Leave the particular decisions and the ultimate survival of the enemy open (Z59–72, Z82–83).
+- **Six clear pictures.** FOCUS has space enough for three assertions in a post. Six pictures later a reaction begins to cover the one which credits Treeman with arranging two entrants. A reader appeals to an interview and asserts a possible cause as certain. A joke about dying three times can put the personal name of Xiao Yueqing at the service of disbelief. Two comments under the same wording for a handle can go in different directions. No headcount or direct reading of collective belief (Z106–108).
+
+### Which recovery belongs to Nice?
+
+**NAMES-2026-12-29Q · REVISE PN-010 and qualify PN-057–058, PN-E21-01 and P2-PN-05.** In E02 the attack on the live programme marks the turn in Nice’s fortunes. The shadow he is said to have emerged from belongs to the Smile incident. FOCUS can enlist Lin and Xiao’s performance of a couple to suggest another person has recovered. E11 makes the same viewer a latecomer to a controversy. MG’s new hero Liang Long has been in the news repeatedly. The mention of aggressive conduct gives way to news of a fire before the report can tell the viewer much more ([LL13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items)). Retain the proposed winter swimming title within the recruitment story, with publication open. A camera supplies one possible audience. A bulletin already presumes another.
+
+**PRESERVE** the disagreement visible in PN-E22 and PN-E24. Neither the rail’s enthusiasm nor a decision on eligibility measures opinion at large. E24 W136–147 even lets readers accept the danger and dispute the remedy. The viewer can recover missing causes without knowing what the Commission considered. See [S32](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s32--who-is-fighting-whom), [S39](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s39--what-can-the-stream-show)–41, [Z3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers), [06 §2.3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md#23-nice-brand-body-office-and-relational-system) and [13 §28](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#28-e24-arbitration-institutional-laundering-without-a-single-mastermind) under [C11](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) · [N07](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#74-public-narrative-media-evidence-and-history).
+
 ### Current source qualification — E24 public replacement account
 
-Post-freeze qualification (2026-10-25; [SUB-08](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-08)): the FOCUS post during the live tournament presentation reports that **Nice replaces tenth-ranked E-Soul** and that **Treeman arranged Nice and Lin Ling's dual entry**. The rank glyph `第十` is legible in the retained full-resolution screenshot at **WEB 00:22:26.417** (supplied window mapping: nominal WEB 22:26). Preserve the reporting channel: the post describes a public eligibility/management account, while its explanation of Nice's apparent return invokes experts and **`可能` / possible Fear involvement**. That speculation is not an established private mechanism. The already supported separate presentations of Nice and Lin remain distinct from unresolved continuous Original Nice personhood or literal resurrection. Full current roster/order remains open under `E24-D02`; later promotional voting graphics do not supply a tournament-result table. This adds the source-qualified account to `P2-PN-05`'s E24 cases and `P2-PN-08`'s media distinction while preserving every prospective entry.
+Post-freeze qualification (2026-10-25; [SUB-08](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-08)): the FOCUS post during the live tournament presentation reports that **Nice replaces tenth-ranked E-Soul** and that **Treeman arranged Nice and Lin Ling's dual entry**. The rank glyph `第十` is legible in the retained full-resolution screenshot at **WEB 00:22:26.417** (supplied window mapping: nominal WEB 22:26). Preserve the reporting channel: the post describes a public eligibility/management account, while its explanation of Nice's apparent return invokes experts and **`可能` / possible Fear involvement**. That speculation is not an established private mechanism. The already supported separate presentations of Nice and Lin remain distinct from unresolved continuous Original Nice personhood or literal resurrection. Z116 supports ten presented units under `E24-D02`. Full rank order and ultimate participation remain open. Keep the later promotional vote separate. This adds the source-qualified account to `P2-PN-05`'s E24 cases and `P2-PN-08`'s media distinction while preserving every prospective entry.
 
 ## P2-PN-01 — the public/private distinction is not truth versus falsehood
 
@@ -852,11 +877,11 @@ This is why public narrative is not downstream commentary. It is part of the wor
 | Narrative type | Example | Phase-2 judgment |
 |---|---|---|
 | **False + coercive** | Lin presented as uninterrupted Original Nice; Treeman Group’s claim to legitimate development; artificial-monster cleanup story | mechanically/politically powerful and personhood-erasing |
-| **False/staged + protective** | Xiao's fake death; A-Hu concealing anonymous X | ethically defensible only because it preserves another person's options/privacy rather than claiming ownership |
+| **Staged or incomplete + claimed protection** | Xiao's staged death, A-Hu omitting Xinya and X | test whose options survive and who can speak for the people left out |
 | **True + reductive** | youngest genius; Firm Man stood in the fire; Big Johnny dangerous; Nice operationally attacks Liang | factual accuracy does not supply adequate biography or causality |
 | **True + reparative** | Lin's public confession; crash-recorder testimony; Qīng crediting Luo as an unnamed friend at the E09 concert (PN-045–047); X showing Zero's hero origin | can restore provenance while remaining mediated and incomplete |
 | **Accurate exposure + authorship risk** | God Eye's Nice investigation | truth can still become coercive if disclosure is seized from the person whose identity is at stake |
-| **Mixed / administratively necessary** | Commission's Zero containment history | preserves real danger and institutional memory while falsifying the source of catastrophe |
+| **Mixed / possible containment** | reported alteration of history | a public memory of danger can lose the identity of the first hero |
 
 No ethical theory of narrative in *TBHX* can rely on factual accuracy alone.
 
@@ -876,13 +901,13 @@ No ethical theory of narrative in *TBHX* can rely on factual accuracy alone.
 | **Glimmer/Ghostblade replay** | one dangerous scientific incident | institutional and family perspectives reveal different causes/relations | same event supports incompatible roles | narrative perspective is itself causal evidence |
 | **A-Sheng/Big Johnny** | Clipping on the failure to rescue Vortex. No established publication of Yan Mo's full account. | Yan Mo briefs Wang Yi on a controlled monster. Compare rescue, adoption, chosen family and hidden investigation. | Compare the charge of disclosure (G5) with the later argument for killing both survivors (R6). | A private briefing can remove kinship from a decision to kill. |
 | **Little Johnny mascot** | a duo bringing hope through smiles | grief practice, loss of the chance to question Vortex, platform labor | visibility protects body and captures career | public recognition changes who can protect the pair |
-| **Original Nice perfection** | ideal polished hero | genuine Smile faith + Fear engineering + revenge program | public trust becomes legal/economic collateral; self collapses | authentic aspiration and manufactured persona coexist |
-| **Smile as monster** | Liang fights a monstrous attacker | Nice injects Liang; Liang redirects Fear; Smile is corrupted | Liang becomes apparent hero; Nice appears aggressor | locally accurate images compose causally false moral story |
-| **A-Hu hero** | singular hero acted alone | X, Xinya, neighborhood, media and A-Hu all causal | public Trust creates rank-eight hero | incomplete story is protective and metaphysically productive |
+| **Original Nice perfection** | ideal polished hero | childhood admiration, Shang De's account of the image and demand for revenge | public trust becomes legal/economic collateral; self collapses | authentic aspiration and manufactured persona coexist |
+| **Smile as monster** | a hero is taking a beating | Nice injects Liang, Fear splashes both Nice and Smile, Smile changes | Liang has support, Nice faces both attack and defence | a partial view invites incompatible judgments (S27–41) |
+| **A-Hu** | single-handed victory | X, Xinya, the neighbourhood and the media also contribute | rank eight reported later | protection of Xinya avowed, no measured share of Trust for the story |
 | **Treeman Group / Original Nice** | trusted hero guarantees development | coercive acquisition, opaque contracts, violent enforcement | residents may surrender property | hero reputation becomes transferable financial/legal collateral |
 | **Eve reports** | two death reports, cooperation, reviewed entry | withheld findings, no terms, disputed conduct | public repair of Treeman, Liang eligible | the speed of the montage can obscure both who died and who benefits |
 | **X as god-risk** | secretive unmanaged apex hero seeks to stand above all | private worker preserving boundaries and ordinary life; risk still real | preventive coalition violence | autonomy is narrated as sovereignty because institution lacks a category for bounded power |
-| **Zero founding myth** | external Demon King defeated by united heroes | first hero becomes god through Trust and turns tyrant | Commission legitimacy and memory containment | selective truth externalizes heroism's own catastrophe |
+| **Zero** | Demon King defeated by united heroes | the first hero made a god through Trust | institutional legitimacy and possible containment | a society of heroes can forget its part in the catastrophe |
 | **E24 credits coda** | no settled diegetic story | future-facing opening-form paratext | creates anticipatory motif memory | earliest witness for later comparison, not chronology |
 
 ## P2-PN-06 — “the public” is segmented, not a single mind
@@ -903,8 +928,8 @@ They do not share identical information or interests.
 
 Examples:
 - villagers can fear city heroes while children admire Vortex;
-- Smile's durable reputation prevents ordinary scandal but leaves family relation vulnerable;
-- spectators correctly see Nice strike Liang while lacking the cause that gives the act meaning;
+- in Yan Mo's judgment, scandal alone could hardly hurt Smile (S6),
+- a spectator reports Nice striking Liang without giving the earlier history (S39),
 - FOCUS can expose coercion even while later media compresses the event into A-Hu's singular hero story.
 
 **Stabilized rule:** do not write “the public believes” without specifying which audience, what evidence it has, and through which medium it encounters the event.
@@ -955,7 +980,7 @@ Generate immediate images and moral stories from partial views while events are 
 
 ### Objects and traces
 
-The notebook, pendant, flight recorder, photograph, guitar, and other material witnesses preserve private provenance against public compression.
+The notebook, pair of lockets, flight recorder, photograph, guitar, and other material witnesses preserve private provenance against public compression.
 
 These channels cannot be treated as one generic “media.”
 
@@ -995,7 +1020,7 @@ Examples:
 - Lin reclaims acts performed under Nice;
 - Qīng restores passengers' active wishes and Luo's contribution;
 - Ghostblade's notebook discloses paternal interiority;
-- Smile's pendant preserves family relation beneath the public grin;
+- the lockets bring a family into view under very different conditions (S15–17, S50),
 - X restores Zero's origin as first hero without absolving his tyranny;
 - E24's dominoes place every hero inside antecedent causes.
 
@@ -1008,7 +1033,7 @@ The series does not endorse universal transparency.
 Protective opacity includes:
 - Xiao's staged death enabling exit;
 - Liu Zhen hiding a vulnerable child from malicious public speculation;
-- A-Hu concealing anonymous civilian X;
+- A-Hu claiming the whole victory in an answer he later defends as protecting Xinya (Z48),
 - X preserving a civilian identity separate from public godhood;
 - intimate objects/relations remaining outside mass circulation.
 
@@ -1020,20 +1045,11 @@ It is:
 
 > **whose options the secrecy preserves, whose responsibility it hides, and who controls the terms of later disclosure.**
 
-## P2-PN-12 — the founding lie is political legitimation and possible affective containment
+## P2-PN-12 — The charge of falsification and the fear of remembering
 
-The Commission's Demon King Zero story is the full-series limit case.
+A-Hu recounts the victory of the heroes. The announcement names the Demon King too. X accuses the Commission of falsifying history. He does not list the changes (Z59–72).
 
-It preserves real elements:
-- catastrophic violence;
-- god-risk;
-- coalition resistance;
-- need for restraint.
-
-It suppresses the causal classification:
-- Zero was the first hero;
-- public Trust produced the god;
-- hero worship generated the catastrophe from inside the system.
+The strongest candidate for suppression is the beginning X supplies. A first hero became a god through public Trust. The threat came from inside the system. Leave that much out and a story about what saved people from catastrophe can confer immense authority on institutions founded to avert the next one. The warning about excessive Trust is itself public. How much of its force would survive losing the example?
 
 In a world where memory and belief can become power, historical control may also function as affective/metaphysical containment.
 
@@ -1041,7 +1057,7 @@ Phase-2 disposition:
 
 > **The founding lie is rationalizable without becoming innocent.**
 
-It reduces one danger while monopolizing the historical terms through which citizens can judge the institution built afterward.
+The account may reduce one danger while narrowing the terms in which people can judge their institutions.
 
 ## P2-PN-13 — narrative legitimacy test
 
@@ -1090,7 +1106,7 @@ Youngest genius, Firm Man, Big Johnny's danger, and Nice's visible aggression ar
 
 **Disposition:** `REJECT`.
 
-Xiao's staged death and A-Hu's protective lie preserve agency/privacy. They remain accountable to consequences and cannot be generalized into license for deception.
+Xiao and A-Hu put an incomplete or false story to work for someone they want to protect. A-Hu can say exactly whom he meant. Whether he had to take all the credit to do that is a much harder question.
 
 ### “The audience is passive and institutions manufacture belief from nothing”
 
@@ -1146,7 +1162,7 @@ versus
 
 > **narratives that monopolize causality until people become brands, threats, saints, weapons, or disposable pieces.**
 
-This is why the same series can condemn the Commission's founding lie, defend A-Hu's protective omission, value Lin's confession, distrust God Eye's exposure methods, and still insist that no hero can remain outside narration.
+This is why the same series can give such weight to X's charge that the Commission falsified history, credit A-Hu's concern while questioning his claim, value Lin's confession, distrust God Eye's exposure methods, and still insist that no hero can remain outside narration.
 
 The final full-series principle is:
 

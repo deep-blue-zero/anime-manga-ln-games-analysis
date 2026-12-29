@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 11
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E15-E16 with E17-E20 retrospective resolution and E19-E20 motion evidence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E15-E16 with E17-E20 retrospective resolution and E19-E20 motion evidence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH08
@@ -67,17 +67,20 @@ supporting_episode_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Ghostblade: Silence, Violence, Fatherhood, and Refusal
+
+> **Current reading · AV-2026-12-28I.** Read G1, G14, G20 and R24 with [E24 Z81–82, Z88 and Z99–101](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Separate the two falls in the montage and the two pictures associated with March 17.
 
 ## 0. Authority, scope, and reading rule
 
@@ -102,7 +105,7 @@ The mature synthesis must preserve several distinctions:
 7. A capacity for lethal violence can be redirected without becoming morally purified.
 8. Institutional disobedience can be genuine moral change before it becomes verbal confession.
 9. Refusing to know a target and refusing to obey a corrupt kill order are both refusals, but ethically opposite ones.
-10. E20 gives Wang Yi a meaningful endpoint for Season 1 without completing his obligations to Nuonuo, Zhang Lan, Little Johnny, Big Johnny, or A-Sheng's memory.
+10. The fight in E20 ends with obligations to Nuonuo, Zhang Lan, Little Johnny, Big Johnny and A-Sheng's memory still outstanding. A page of the notebook reappears before Wang Yi enters the tournament (Z99).
 
 The governing thesis is:
 
@@ -381,6 +384,8 @@ It is the professional device that keeps them separable in his own mind.
 ## 8. A-Sheng: the biography he chose not to know
 
 A-Sheng’s name is already audible and printed in E15. `联合22年` (“Union Year 22”) and `阿生是我完成的第175项任务` (“A-Sheng was the 175th assignment I completed”) arrive only after the broken plea for somebody else. The victim used a pronoun. The killer can supply a number and a name and still take years to understand the look that accompanied `他` (“him”, W69–94, G1).
+
+The later angle adds something even to the question of what his hands did. A steadying right hand. A blade low in the left. W1150.542 blade beside a knee. W1150.583 blood. An apparent handle at A-Sheng's chest as he falls. The next pale head falling the same way belongs to the **killer**, by the mask and crossed weapons (Z82). The two tellings complement each other about the site of injury. Neither supplies uninterrupted entry of the blade. The cut gives a man who has been upright for so much of this story a turn to fall.
 
 E17 then restores the person.
 
@@ -739,7 +744,9 @@ His interior grammar remains absolute: harm Nuonuo and the answer is death witho
 
 Put two appeals for mercy together. Shindig asks it for himself, A-Sheng for someone else. A beaded hand over Shindig's face, the face visible again and the knife still low. Shindig is pleading coercion. Then he is screaming about rank and raising his fist again. The renewed attack precludes a test of whether Wang Yi would grant mercy to a man who stopped (W1207–1227, G19).
 
-This is the same moral habit that once made assassination easy.
+Shindig says he was coerced. In RL27 a man demands further work as the price of help. The job remains unspecified. Compare the man reporting an experiment in G14 with E24 W1187.792–1189.292. A hood comes over Liu's spectacles and then the plate appears. Compare the overlap in E18 J15. The rings and green light put the E14 staff in the hand of the figure Liu Zhen becomes. Strong identification in retrospect, still short of excluding another wearer. No proof of an order to attack this group or that Wang Yi knows who was speaking (Z88).
+
+In Wang Yi's readiness to kill for Nuonuo there is still something of the habit that once made assassination easy.
 
 The object of protection has changed.
 
@@ -1072,6 +1079,8 @@ Yan Mo and E-Soul's planning conversation exposes the institutional reciprocity 
 
 The proposal has two speakers in unequal positions. Yan Mo reasons about what Wang Yi may have learned. Yang proposes killing Ghostblade along with the Johnnies. He counts one fewer tournament rival as a possible gain. No answer from Yan authorizing that addition is heard. Wang Yi can experience the betrayal without knowing the words spoken in the car (W1252–1284, R8).
 
+An especially deceptive meeting occurs at the water's edge in the last montage (Z81 W1145.875–1147.542). The successor's armour beside the blood on Lin, then a blade against the arm and sparks. Surf still visible. Compare the hand and weapons at E19 W1194 and E20 W735, W800. The match is good enough to take the possibility of a clash there seriously. A transition to the fight in the wreck accounts just as well for the pairing. Keep Wang Yi out of the list of known witnesses to the attack on Xiao Yueqing.
+
 Even the suspicion that an assassin knows too much can make him a target.
 
 The same system that once taught him to treat targets as categories can now categorize him as disposable.
@@ -1179,6 +1188,8 @@ A few seconds before the report that Ghostblade is leaving MG, the viewer gets a
 Watch how much of that action is missing the second time. A man in a light coat passes the report and turns his head as he passes flowers. Cut to Nuonuo in hospital, Zhang Lan bending over her. The focus moves to a bouquet on a cart (W1328–1346). The chain of associations strongly favours Wang Yi as giver. The memory of the notebook makes it possible to understand the kind of attention such a gift might express. Another visitor could have brought it. Neither a purchase nor a stop at the door is shown.
 
 His old surveillance secured access without giving Nuonuo much chance to interpret or refuse it. Flowers could reverse that structure. A gift can wait. She can have it without having to see the giver or make him welcome. The film gives Wang Yi no place at the bedside on the strength of his change in conduct elsewhere.
+
+**One more visit to the notebook.** Her father's private moment just before his public entrance (Z99 E24 W1287.625–1289.500). A portrait set down opposite writing that matches the March 17 entry in G20, E16 W1276.875. Same flower name circled. Blank lines where the two blooms used to be. Nuonuo is a good reading of the new picture by fringe and collar. No name on the portrait. No sight of her giving him back the book, putting a picture in it or even knowing he has it. The book can turn up again before either has found a way to talk about what is in it.
 
 **SP11-16 — The bouquet makes care without a claim on the room imaginable. Wang Yi's intentions and movements at the hospital remain matters of inference.**
 
@@ -1664,13 +1675,13 @@ Specialist 11 does not resolve:
 9. whether Nuonuo wants a renewed father-daughter relationship;
 10. whether Zhang Lan wants any renewed relationship with Wang Yi;
 11. whether Ghostblade's Trust-based speech constraint weakens after leaving MG;
-12. whether he leaves hero work entirely or only MG;
+12. what work and affiliations follow his return to competition (Z99, Z105, Z116),
 13. how material livelihood and safety function after institutional exit;
 14. the identity of any additional follower/watcher around Nuonuo left open by E15;
 15. the exact fate of DJ Shindig after Ghostblade 'deals with' him;
 16. the complete proportionality rules governing Ghostblade's lethal ability;
 17. whether E-Soul's attack becomes publicly known;
-18. whether the Association or MG recognizes Ghostblade's disobedience as ethical rather than merely disloyal;
+18. whether the Commission or MG recognizes Ghostblade's disobedience as ethical rather than merely disloyal;
 19. whether later seasons allow Wang Yi to communicate through modalities beyond notebook, objects, and action;
 20. a complete acoustic analysis of his silence, narration, breath, and vocal performance.
 

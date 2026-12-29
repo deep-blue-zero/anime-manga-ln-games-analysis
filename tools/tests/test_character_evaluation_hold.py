@@ -57,6 +57,22 @@ class EvaluationHoldTests(unittest.TestCase):
         past = RUN.format("interrupted_pending_recovery").replace("sequential_execution", "historical_pause")
         self.assertEqual(holds(RUN.format("completed") + past), {})
 
+    def test_current_declarations_allow_uniform_indentation_without_promoting_history(self) -> None:
+        paused = "```yaml\n# Comment outside the root indentation\n  sequential_execution:\n    run_state: paused\n```\n"
+        self.assertEqual(self.sources(paused), {ALICE: ["RUN_STATE"], BOB: ["RUN_STATE"]})
+        tag = "```yaml\n  character_evaluation:\n    state: [OPEN]\n    reason: x\n```\n"
+        self.assertEqual(self.sources(tag), {ALICE: ["MALFORMED_TAG"], BOB: ["MALFORMED_TAG"]})
+        unreadable = "```yaml\n  sequential_execution: [\n```\n"
+        self.assertEqual(self.sources(unreadable), {ALICE: ["UNREADABLE_RUN_STATE"], BOB: ["UNREADABLE_RUN_STATE"]})
+        misindented = "```yaml\n  note: x\nsequential_execution:\n  run_state: paused\n```\n"
+        self.assertEqual(self.sources(misindented), {ALICE: ["UNREADABLE_RUN_STATE"], BOB: ["UNREADABLE_RUN_STATE"]})
+        for prefix in ("", "  "):
+            historical = ("```yaml\n" + prefix + "historical:\n" + prefix + "  sequential_execution:\n" +
+                          prefix + "    run_state: paused\n" + prefix + "  character_evaluation: [OPEN]\n```\n")
+            self.assertEqual(holds(historical), {})
+        completed = paused.replace("run_state: paused", "run_state: completed")
+        self.assertTrue(completion_transition_errors(paused.encode(), completed.encode(), "series/example/STATE.md"))
+
     def test_the_tag_overrides_the_run_state_in_both_directions(self) -> None:
         found = holds(RUN.format("completed") + HOLD.format(""))
         self.assertEqual(found[ALICE], [{"project": "series/example", "source": "TAG", "reason": "Reread in progress",

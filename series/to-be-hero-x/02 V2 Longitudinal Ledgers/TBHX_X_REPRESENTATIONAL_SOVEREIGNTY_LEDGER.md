@@ -5,10 +5,10 @@ scope: X_E20-E24
 scale: longitudinal_specialist
 responsibility: x_representational_world_state_mechanics
 status: active_provisional
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 generation: V2
-source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5, E20 return with E11 and E18 controls in R27–28
+source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5, E20 return with E11 and E18 controls in R27–28, E21–22 direct WEB listening and picture sequences in S1–53, E23 U1–40 and E24 Z1–125 including original-speed sound, sample sequences and native picture timing
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -16,6 +16,18 @@ title: To Be Hero X — X Representational Sovereignty Ledger
 ---
 
 # To Be Hero X — X Representational Sovereignty Ledger
+
+**AV-2026-12-28I · Evidence through the arena.** [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) amend the numbered states and earlier motion findings below. The word **snap** can identify a gesture, a sound or a word written into an image. The three have different counts.
+
+| State or proposal | Current use |
+|---|---|
+| X-RS-02, 05–07 | Dark clothes at the machine, the public figure of X already on the paving across a seam and on the shutter in front of a dog with volume. No view of the change of clothes or crossing between the two. At the lectern the light and the sign come back with X in white. The same sound can also accompany a change of depth of **Nice** without a sign of X (U20–24, U35, U38). |
+| X-RS-08–10 | Two moves at home to catch the dog, another to get him under the table. White suit at W391.375, before the first kicks. Even the people sharing the room can have volume at different times. Later the man Micky pitches as a counter is dangerous to his own side. The times when X has to defend himself with a foot or a forearm make useful controls (Z9–16, Z22–31). |
+| RS-E24-02/03 | The dog charges of his own accord and is then thrown at a man. THUNDERSTEED projects from the advertisement before X can get behind the wheel. A coin design interposed. Dog, man and coin land **outside**. The gesture at the door has one counterpart on the DB clock for two copies of the snap. Two others are inside the advertisement. He does invite A-Hu to a drink. He drinks from both cans himself. The pursuers catch up. Danger follows him even into the leisure he wants (Z32–43, Z47, Z50–54). |
+| RS-E24-04–06 | A change even of the name of a bar around a revolving can. A question about where they are and an objection to a history. Strong grounds for a shared experience. A less direct case for A-Hu hearing or seeing the entire presentation. Compare the seven panels, the beats between them and the two flashes at the tunnel. No secure count of requirements or rule for keeping or dropping a passenger or object (Z56–58, Z63–73, Z92). |
+| RS-E24-07–13 | One gift and two pings before the crack. X isn't seen checking the result. X waves before he begins the correction. Getting to the arena costs the dog a fall. The man stays on his feet. The two halves of an answer to the dog bind two presentations of X, even as his position is lost. Compare a very similar gesture without the match in the separate coda (Z90–94, Z109–120). |
+
+The **45** candidates at Z2 yield 42 strong or probable placements in the story, 41 counting the doorway once (Z1). Preserve the lower result for the middle barrage near W918. It has a good match to the crash in E23 at W995.636. The firmer matches can have uses far beyond recording an act of power. At W1223.157 a hand in a reconstruction. At E23 W1344.011 the hand inside a hesitation before the press. Those two noises can put a gift and a lie in the same series. Neither has to act on a coin (Z57, Z91, Z124).
 
 ## 0. Responsibility
 
@@ -75,7 +87,7 @@ Evidence:
 - presentation switching;
 - interruption/resolution of attacks;
 - Liang image-object sequence;
-- A-Hu recollection of civilian-X intervention.
+- insertion of public X into the probable recollection of a civilian encounter (U35).
 
 **State:** `STRONGLY SUPPORTED CUE`.
 
@@ -99,7 +111,7 @@ Liang:
 - ceases ordinary embodied participation;
 - becomes cel/paper-like representation;
 - is handled/crumpled/discarded by X;
-- reconstitutes bodily in water.
+- reconstitutes bodily in the water while still drawn (S47).
 
 **State:** `CONFIRMED MOTION PHENOMENOLOGY / HIGH`.
 
@@ -107,14 +119,26 @@ Preferred term: **diegetic metalepsis / representational-layer manipulation**.
 
 Protected limit: no proof X knows he is fictional or perceives an extradiegetic audience.
 
+**AV-2026-12-28H · X-RS-01–04.** [S12–15, S42–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) places the recurring sound, the handling and the spectators in relation. W gives absolute Mandarin WEB seconds.
+
+| E | W | Observation and limit |
+|---|---|---|
+| 21 | 920–926 | A can opens. Smile asks for a snap and an identity change. X declines. A positive witness to the association, a poor acoustic match to the snap. |
+| 22 | 1164.397 | The E11 sound as Nice disappears. No visible hand establishes contact. |
+| 22 | 1204.218, 1208.213, 1212.416, 1216.754 | Four strong acoustic matches in the fall. More changes of drawing than sounds. Compare the fingers against the bridge and the gesture held through several treatments (S44–45). |
+| 22 | 1241–1248 | Fingers poised, cut away. Liang already slowing at the sixth strong match, W1245.783. Forty-two nearly still presentations. The hand enters at W1247.875, then a crinkle. A glove and a literal arrest of time are both uncertain. |
+| 22 | 1261–1271 | Throw, first splash, interval afloat, change and second splash. No secure seventh match. Liang comes up gasping. The return of bodily agency and a return to the previous way of drawing him would be different events. |
+| 22 | 1274–1283 | A question about what just happened. Praise, then an assertion of godhood. A social risk even if some of the audience saw quite clearly. |
+| 22 | 1345–1397 | Cord across fingers after a cut. X opens his palm and closes it on a closed locket. Yan Mo has a wide view. The audience gets a closer one. Neither the contents nor an exchange of looks through the screen is secured. Keep the later account in E24 separate. |
+
 ### X-RS-05 — shared planar-state transposition
 
 **Episode:** E23.
 
-X and multiple attackers:
-- become flat active figures on pavement;
-- continue combat inside 2D surface-state;
-- move to a vertical shutter/wall surface;
+The sequence presents X and several adversaries in two dimensions. They
+- appear flat on pavement,
+- continue to fight,
+- appear on a shutter after a cut (U22),
 - coexist with volumetric A-Hu in the same shot.
 
 **State:** `CONFIRMED MOTION PHENOMENOLOGY / HIGH`.
@@ -125,7 +149,7 @@ This rejects whole-scene stylistic flourish as the primary explanation.
 
 **Episode:** E23.
 
-Unlike E22's higher-order handling of Liang, X enters the same planar layer as the opponents.
+Unlike his handling of Liang, X occupies the same planar layer as the opponents. His entry is elided (U21–22).
 
 **State:** `CONFIRMED`.
 
@@ -137,31 +161,31 @@ The active planar fight occupies horizontal pavement and vertical wall/shutter.
 
 **State:** `CONFIRMED AT LEAST TWO SURFACE ORIENTATIONS`.
 
-### X-RS-08 — multi-subject multi-state combat in civilian form
+### X-RS-08 — capture in civilian dress, a change of clothes and a change of depth
 
 **Episode:** E24.
 
-Frame archive shows:
+Use Z9–16, Z22–31. The sequence includes
 - coordinated attackers;
 - 3D, pop-art, shadow/ink, planar, and geometric states;
 - coin emphasis;
 - A-Hu present through transitions;
-- civilian X performing effects without needing stable public-X presentation.
+- the block figure of the dog before the breach and the change to white before the first kick.
 
-**State:** `CONFIRMED BROADLY / MOTION-PENDING`.
+**State.** Strong for both actions. Withdraw continuous combat in civilian dress here.
 
 ### X-RS-09 — didactic truth/history world-state
 
 **Episode:** E24.
 
 X takes A-Hu into a stylized chamber where:
-- true Zero history is made visually present;
+- X's account of Zero is visualized,
 - public history appears as media/monuments;
-- Yan Mo's child/adult identity is shown;
+- an adult Yan Mo takes the place of the image of the child (Z73),
 - domino slabs contain prior causal events;
 - coin/fate reflection occurs.
 
-**State:** `CONFIRMED PHENOMENOLOGY / MOTION-PENDING ONTOLOGY`.
+**State.** Shared experience strongly supported, nature of the place and extent of access open (Z58, Z71).
 
 Possible models:
 - projection;
@@ -190,7 +214,7 @@ Current evidence:
 - handled before the E20 transition, several seconds before the louder crack (R27),
 - recurrent X motif;
 - appears in action/history imagery;
-- E24: X says he thought the coin invited him onto the hero path;
+- E24 W1221.500. X once thought his path as a hero **began** with the coin. Compare the invitation in Japanese (Z91),
 - E09, identified retrospectively (`RS-E24-13`): X, in civilian presentation, gave a coin to young Qīng busking at night; E24 re-stages that gift as the event he once took for his beginning.
 
 Current best model:
@@ -267,17 +291,17 @@ Frozen E11/E12 bodies remain immutable.
 | Is snap necessary? | `OPEN`. |
 | Is coin mechanical? | `OPEN`. |
 | Can X permanently rewrite a person? | `OPEN`; observed effects are reversible. |
-| Is historical truth-state objective memory or authored reconstruction? | `OPEN / E24 motion needed`. |
+| Is historical truth-state objective memory or authored reconstruction? | `OPEN / Z58, Z63–71`. |
 | Is power produced by Trust, innate, or another source? | `OPEN`. |
 | Does civilian role reduce public-Trust control or godhood risk? | `OPEN / character-political inference only`. |
 
-## 8. E24 motion-audit requirements
+## 8. E24 motion audit and original target windows
 
 1. `00:06:20–00:11:25` — multi-state assault, snap, coin, target continuity.
 2. `00:14:05–00:18:25` — transition into Zero-history truth-state.
 3. `00:18:25–00:20:55` — domino archive, coin, fate, return transition.
 
-This ledger remains active provisional until those clips are reviewed.
+Use the episode's WEB clock for inspection. The earlier target windows above are approximate. See Z1 for two breaks and Z2–116 for actual returns, including the answer outside these windows.
 
 ### X-RS-10 — home-phase multi-target representational combat
 
@@ -288,14 +312,14 @@ SHA-256: `65d537d5015c599f23874699b5766cb8425275cc72222d8483d7ffd482a01ca7`
 
 Motion confirms:
 - civilian X is attacked inside his living space;
-- the initial response rapidly shifts selected combatants into a flattened graphic/comic-like regime;
+- at W391.375 X is in white as the rendering changes (Z13),
 - combat returns to ordinary volumetric presentation and then passes through additional stylized spatial states;
-- civilian presentation is sufficient for these effects;
+- in a separate return to the WEB before this clip, effects on one dog precede the change to white (W299.930, W304.563, W356.863, Z2, Z9–12),
 - multiple opponents can be affected within one combat sequence.
 
 **State:** `STRENGTHEN / MOTION-CONFIRMED BROAD PHENOMENOLOGY`.
 
-Exact subroutine boundaries remain OPEN pending the second city-phase combat clip.
+The intervals between distinct effects often remain hard to attribute even in the city passage (Z21–42).
 
 ### Role-sovereignty corollary — the right to exit
 
@@ -313,9 +337,9 @@ This is a character/institutional interpretation, not a proven mechanics gate.
 
 X demonstrates:
 - discontinuous relocation to a skyscraper rooftop;
-- causing a usable car to become present;
+- bringing a usable car into the scene from the position of a billboard (Z34),
 - using ordinary driving inside an otherwise extraordinary chase;
-- another discontinuous relocation into a bar to escape the confrontation.
+- another discontinuous relocation to the street **outside** the bar. The pursuit resumes inside (Z41–43, Z50–54).
 
 ### Current classification
 
@@ -341,7 +365,7 @@ This includes:
 - spatial transposition;
 - object-state/presence manipulation.
 
-The filename remains stable until the E24 audit is complete; no premature architecture migration.
+The broader proposal has to accommodate a vehicle that looks just like a picture of one and a defensive surface with the design of a coin. No proof of creation from nothing in either case.
 
 ## RS-E24-03 — exit as the ethical limit on sovereignty
 
@@ -352,8 +376,8 @@ Examples:
 - preserves civilian employment;
 - maintains private friendships;
 - retains home/private space;
-- escapes the city-scale assault rather than converting it into a campaign of domination;
-- uses a car and ultimately a bar as mundane endpoints after extraordinary manipulations.
+- leaves opponents behind in the city, at considerable risk to others (Z33–41),
+- gets to the bar only to find the fight has followed him (Z50–56).
 
 Interpretive formulation:
 
@@ -377,7 +401,7 @@ A-Hu asks where they are. X invites him to look at the truth and proceeds to pre
 
 ### Demonstrated properties
 
-- multiple passengers can be carried into the altered state;
+- at least one other subject can share an altered state with X,
 - both retain selfhood and conversation;
 - an ordinary object (the beverage can) remains visually coherent through multiple transition regimes;
 - the environment can instantiate historical figures, monuments, and chronology;
@@ -401,7 +425,7 @@ Not yet established:
 
 ## RS-E24-05 — snap is not a proven prerequisite
 
-The history-space transition does not present a clearly visible finger snap as the exclusive activation mechanism.
+Two particularly good matches to the sound and gesture bracket the change to the place of instruction. Keep the middle burst at W918.151 at a lower confidence for sound (Z56–57).
 
 The sequence instead centers:
 - gesture/object movement;
@@ -476,7 +500,7 @@ This principle is formally consonant with X's philosophy:
 
 ## RS-E24-10 — coin as non-origin inside causal world-state
 
-Motion shows X tossing the coin while saying he once believed his hero path began there, followed by:
+The release occurs before the statement about the beginning. See the ping and landing at W1212.708 and the narration returning after W1221 (Z90–91). The correction follows the change back to white.
 
 `但其实一切的因果 / 都早已被种下`
 

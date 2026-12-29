@@ -3,14 +3,14 @@ title: "Agents of the Four Seasons — Synthesis architecture"
 artifact_id: AFS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AFS-INITIAL
 authority_scope: "Future corpus construction, review and convergence for the initial generation"
-source_boundary: "Japanese Dengeki Bunko Spring, Summer and Autumn pairs plus two Archer books, metadata only; no admitted narrative"
+source_boundary: "Designed from metadata of the eight Japanese Dengeki Bunko books before any narrative was admitted; reviewed after AFS-JP-SPR2-W01, AFS-JP-SUM1-W01 and AFS-JP-TWILIGHT-W01"
 canonical_home: series/agents-of-the-four-seasons/AFS_SYNTHESIS_ARCHITECTURE.md
 created: 2026-11-15
 last_updated: 2026-12-28
@@ -20,7 +20,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 # Synthesis architecture
 
-This is the INITIAL architecture for Agents of the Four Seasons, governed by [method](AFS_ANALYTICAL_METHOD.md), the [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), the [archive authority policy](../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md), and the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) is the sole first-read surface. This generation has no predecessor or admitted analytical claims. [source register](AFS_SOURCE_REGISTER.md) scopes candidate units, conflicts, and exclusions one witness at a time.
+This is the INITIAL architecture for Agents of the Four Seasons, governed by [method](AFS_ANALYTICAL_METHOD.md), the [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), the [archive authority policy](../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md), and the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) is the sole first-read surface. This generation has no predecessor. Its claims are those of the two ledgers. [source register](AFS_SOURCE_REGISTER.md) scopes candidate units, conflicts, and exclusions one witness at a time.
 
 ## Two views of the same chronology
 
@@ -38,7 +38,7 @@ Apparent conflicts can arise from local variation in a seasonal effect, uncertai
 
 ## Record homes and identifiers
 
-Readings live at `readings/AFS_<UNIT>_DEEP_READING.md` with `artifact_type: deep_reading`. Each unit's entering freeze is `checkpoints/AFS_<UNIT>_ENTERING_STATE.md` and its transaction record is `checkpoints/AFS_<UNIT>_CHECKPOINT.md`, both with `artifact_type: checkpoint`. `<UNIT>` is SPR1, SPR2, SUM1, SUM2, DAWN, AUT1, AUT2 or TWILIGHT. Specialist and integrated syntheses live under `studies/`, person-level portraits and separately commissioned models under `characters/`, and acceptance records under `audits/`; each directory is created with its first real document.
+Readings live at `readings/AFS_<UNIT>_DEEP_READING.md` with `artifact_type: deep_reading`. Each unit's entering freeze is `checkpoints/AFS_<UNIT>_ENTERING_STATE.md` and its transaction record is `checkpoints/AFS_<UNIT>_CHECKPOINT.md`, both with `artifact_type: checkpoint`. `<UNIT>` is SPR1, SPR2, SUM1, SUM2, DAWN, AUT1, AUT2 or TWILIGHT. Specialist and integrated syntheses live under `studies/`, person-level portraits and separately commissioned models under `characters/`, and acceptance records under `audits/`; each directory is created with its first real document. Operational models follow the [reconstruction specification](AFS_RECONSTRUCTION_SPECIFICATION.md).
 
 Identifiers are never renumbered or reused: `AFS-P-<NAME>` for a person, `AFS-<UNIT>-E###` for an event or observation group, `AFS-B-<ACTOR>-<RECIPIENT>` for a directed bond, `AFS-C###` for a claim, `AFS-<UNIT>-T##` for a frozen test and `AFS-<UNIT>-F##` for a contributor or reviewer finding. A source locator has the form `SPR1:s013:p0042`, giving unit, spine position and numbered nonblank paragraph, or `SPR1:s016:i-080-081` for a named image. It resolves through the private manifest to the witness digest, spine member and paragraph recorded in the [source register](AFS_SOURCE_REGISTER.md).
 
@@ -48,9 +48,25 @@ The configuration adopted on 2026-12-28 for every unit of the authorized run req
 
 The unit checkpoint is the contribution and reconciliation record. Keep participant identity/role and separation, assignment, actual exposure and inspected coverage, material locator-backed observations, rivals and corrections, unresolved evidence obligations, and explicit adoption, qualification, rejection or open disposition for each material finding. Keep the finding and its reasoning recoverable; no generic participation summary, duplicated canonical artifact, or permanent per-agent ledger. Freeze prospective captures before resolution, separately by context where needed. Only the integrator updates shared readings, cumulative state and entrypoint after reconciliation. Record observed execution facts without inferring model settings. Keep source material and private transcripts in the evidence plane.
 
+## Closeout: gates and dependencies
+
+The third review, made after the last book of the run, fixed the order of the closeout. Each gate is recorded in the [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md) or its successor when it is passed.
+
+| Gate | What must be complete | What it opens |
+| --- | --- | --- |
+| 1. Reading | All eight books accepted, with checkpoints | Audit of the evidence |
+| 2. Evidence | Claims tested against the whole text, a random sample of statements checked, corrections entered in the ledgers | The register and the specialist work |
+| 3. Persons | Every person with differentiated evidence assessed in the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md) | Monographs |
+| 4. Specialists | The studies of offices, of bonds, and of chronology and narration, each reviewed by somebody who did not write it | Convergence |
+| 5. Portraits and models | Every qualified person has an accepted monograph; every person marked for a model has one with a validation record | Convergence |
+| 6. Convergence | Disagreements between studies, portraits and models listed and settled at the source, or left open by name | The integrated synthesis |
+| 7. Release | The synthesis reviewed; unresolved findings, manifest and handoff written | The second crew |
+
+The study of offices limits what the study of bonds may call a duty, and the study of bonds limits what the study of offices may call power. The study of chronology is a check on both. The three can be written at the same time because all rest on the same audited ledgers; their contradictions are settled at gate 6. Monographs may cite the studies but do not depend on them. A model is written from the Japanese text and the ledgers by an author who is kept from the monograph, because the monograph retells the scenes reserved for the test; the two are compared afterwards. The synthesis comes last.
+
 ## Convergence and acceptance
 
-Review initial ledgers after the first completed upper/lower pair or first approved arc boundary and again when the first Archer book is actually admitted. These reviews run inside the authorized continuous run and do not pause it. Check whether institutional state, personal choice and disclosure position remain recoverable without guessing inter-book chronology. When the authorized tranche closes, stabilize the release/admission and narrative-order crosswalk and reconcile open claims. The office and seasonal-causality account supplies tested constraints to the protective-bond account; the latter supplies evidence of real discretion, cost and response that can correct an empty model of a formal office. Where book structures make timing independently consequential, mature formal and chronology analysis must precede integration; where diagnostic patterns are absent, retain further formal profiling in the readings. A qualified character workstream and reconciled specialist arguments underpin the final bounded integration of cyclical obligation and personal action. Treat an Archer and Dance comparison as an evidence-dependent result after both horizons exist.
+Review initial ledgers after the first completed upper/lower pair or first approved arc boundary and again when the first Archer book is actually admitted. These reviews run inside the authorized continuous run and do not pause it. Check whether institutional state, personal choice and disclosure position remain recoverable without guessing inter-book chronology. The [first review](checkpoints/AFS_SPR2_CHECKPOINT.md#first-architecture-and-ledger-review) found the architecture adequate and added two standing duties: a dated note on any knowledge row that later evidence overtakes, and a table of office holders renewed at the end of each unit. The [second review](checkpoints/AFS_SUM1_CHECKPOINT.md#second-architecture-and-ledger-review) was made when the Archer of Dusk entered in a Summer book, before either Archer book. It kept the architecture and added three rules: a daily office records how often its duty recurs, when it was last seen done, what is believed to follow if it fails, and who governs it; the table of holders names the attendant's own office; and where a reader would look for a rule that the books do not give, the ledger says that they do not. The checkpoint of AFS-JP-DAWN-W01 states that these fields also fit the Archer of Dawn, and adds that a daily office records who did the work on a given day. The third review is recorded in the [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md). When the authorized tranche closes, stabilize the release/admission and narrative-order crosswalk and reconcile open claims. The office and seasonal-causality account supplies tested constraints to the protective-bond account; the latter supplies evidence of real discretion, cost and response that can correct an empty model of a formal office. Where book structures make timing independently consequential, mature formal and chronology analysis must precede integration; where diagnostic patterns are absent, retain further formal profiling in the readings. A qualified character workstream and reconciled specialist arguments underpin the final bounded integration of cyclical obligation and personal action. Treat an Archer and Dance comparison as an evidence-dependent result after both horizons exist.
 
 The principal closes each source transaction only with full assigned primary coverage, source-grounded independent contribution, independent critical examination, reconciled material disagreements, preserved evidence and counterexamples, consistent cumulative history and truthful exposure and authority boundaries. This is the sequential completion gate; the admitted, committed run boundary must also reconcile with its declared stop. Confirm longitudinal state and still-open evidence before a role-gap and specialist readiness review; require the qualified character work and the material specialist roles before authorizing a full synthesis. Review fidelity, locator retrieval, counterreadings, referential clarity and handoff acceptance separately from the decision to freeze or release. Any separately commissioned reconstruction model needs evidence-bounded validation of its own; a monograph or qualified portrait supplies no capability grade.
 
@@ -64,4 +80,8 @@ Keep the entrypoint and cumulative views mutable; dated claim changes preserve t
 
 ## Revision history
 
+- 1.5, 2026-12-28: the dependency of models is corrected. The pilot of the reconstruction models showed that an author who reads the monograph has seen the reserved scenes.
+- 1.4, 2026-12-28: the third architecture and ledger review, after AFS-JP-TWILIGHT-W01, kept the two ledgers and the method, named the reconstruction specification, and fixed the gates and dependencies of the closeout.
+- 1.3, 2026-12-28: the second architecture and ledger review, at the admission of the first Archer in AFS-JP-SUM1-W01, kept the architecture and added three recording rules for daily offices, attendants and unstated rules. The source boundary was restated.
+- 1.2, 2026-12-28: the first architecture and ledger review, after AFS-JP-SPR2-W01, found the architecture adequate and added two standing duties, dated notes on overtaken knowledge rows and a table of office holders renewed each unit. The source boundary was restated.
 - 1.1, 2026-12-28: before any narrative exposure, an independent readiness review found no home for person-level state and no defined record paths or identifiers. Both were added, the reading topology was adopted for the authorized run, and reviewer sampling outside the principal's claim list was made explicit.

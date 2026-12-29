@@ -9,12 +9,14 @@ do_not_use_as_current_authority: false
 scope: E15–E16 Gemini V1 receipt, Ghostblade/Nuonuo claim reconciliation, and bounded text/form adjudication
 source_boundary: Supplied Gemini reports, addendum and derived Chinese/English witnesses; targeted native Bilibili stills; additional supplied 1 fps window pixels for written recruitment and music-credit evidence; current claim authority; later quote/name scans; initial intake without direct playback or audition. G1–23 add Mandarin WEB 1× listening, sampled sequences, native images, signal tests, credits and local translation checks
 created: 2026-10-25
-last_updated: 2026-12-27
-revision: AV-2026-12-27F
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 evidence_id: TBHX-AV-E15-001
 ---
 
 # E15–E16 Gemini handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z82, Z88 and Z99](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Read G1 with the complementary angle on Ah Sheng, G14 with the second change of face and G20 with the portrait beside the March 17 entry. No view of a daughter returning the book or the person who moved a picture.
 
 > **AV-2026-12-27F.** For current decisions use G1–23 below and [the direct review checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md). The October intake and its matrix remain for comparison. G5 recovers the charge against Ah Sheng. G22 corrects the writing credit in SUB-02. G23 records the eleven decisions.
 
