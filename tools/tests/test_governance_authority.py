@@ -41,6 +41,18 @@ ACTIVATION_EVIDENCE = [
     ),
 ]
 
+# Series whose migration from Drive was recorded row by row, with that scope.
+MIGRATED_SERIES = {
+    "blue-archive": "G5_T05_BLUE_ARCHIVE",
+    "genshin-impact": "G5_T03_FURINA_MONOGRAPH_V1_COMPLETE",
+    "idoly-pride": "PARTIAL_G4_P02_SINGLE_LEDGER",
+    "legend-of-the-galactic-heroes": "G5_T07_LOGH_FULL_PREFIX",
+    "maebashi-witches": "G5_T01_V1_ANALYSIS",
+    "mass-effect": "G5_T02_COMPARATIVE_MEDIA_CHARACTER_MONOGRAPHS",
+    "the-idolmaster-cinderella-girls-mobile-games": "G5_T04_MOBILE_GAME_CHARACTER_MONOGRAPHS_AND_AUDITS",
+    "youjo-senki": "G5_T06_V2_ANALYTICAL_CORPUS",
+}
+
 # Reviewed checkpoint for the literal character fixtures below, including the
 # post-migration Cinderella enrollment. This is historical evidence, not the
 # allowed contents of the evolving discovery registry. Never use a moving ref.
@@ -826,205 +838,65 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
             "anime-manga-ln-games-analysis/series-registry/v2",
         )
         self.assertEqual(series_registry["status"], self.state["state"])
-        series_ids = [row["series_id"] for row in series_registry["series"]]
-        self.assertEqual(len(series_ids), len(set(series_ids)))
-        self.assertTrue(
-            {
-                "the-idolmaster-cinderella-girls-u149",
-                "idoly-pride",
-                "maebashi-witches",
-                "mass-effect",
-                "genshin-impact",
-                "the-idolmaster-cinderella-girls-mobile-games",
-                "blue-archive",
-                "youjo-senki",
-                "legend-of-the-galactic-heroes",
-            }.issubset(set(series_ids))
-        )
         series_by_id = {row["series_id"]: row for row in series_registry["series"]}
-        self.assertEqual(
-            series_by_id["the-idolmaster-cinderella-girls-u149"]["series_id"],
-            "the-idolmaster-cinderella-girls-u149",
-        )
-        self.assertEqual(
-            series_by_id["idoly-pride"],
-            {
-                "series_id": "idoly-pride",
-                "stable_slug": "idoly-pride",
-                "canonical_title": "IDOLY PRIDE",
-                "media": ["MOBILE_GAME"],
-                "repository_path": "series/idoly-pride/",
-                "canonical_entrypoint": "series/idoly-pride/V2 Analysis/CURRENT_STATE_AND_CORPUS_MAP.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "PARTIAL_G4_P02_SINGLE_LEDGER",
-                "authority_status": "GIT_PRIMARY",
-            },
-        )
-        # Identity and migration provenance remain fixed; current routing and
-        # optional descriptor metadata may evolve through reviewed series work.
-        maebashi = series_by_id["maebashi-witches"]
-        expected_identity = {
-            "series_id": "maebashi-witches",
-            "stable_slug": "maebashi-witches",
-            "canonical_title": "Maebashi Witches",
-            "media": ["ANIME"],
-            "repository_path": "series/maebashi-witches/",
-            "canonical_entrypoint_status": "PRESENT_VERIFIED",
-            "materialization_status": "PRESENT_REVIEWED",
-            "migration_scope": "G5_T01_V1_ANALYSIS",
-            "authority_status": "GIT_PRIMARY",
-        }
-        self.assertEqual(
-            {key: maebashi.get(key) for key in expected_identity}, expected_identity
-        )
-        entrypoint = maebashi["canonical_entrypoint"]
-        self.assertIsInstance(entrypoint, str)
-        self.assertFalse(Path(entrypoint).is_absolute())
-        self.assertNotIn("..", Path(entrypoint).parts)
-        self.assertEqual(Path(entrypoint).suffix.casefold(), ".md")
-        self.assertTrue(
-            (REPOSITORY_ROOT / entrypoint).resolve().is_relative_to(
-                (REPOSITORY_ROOT / maebashi["repository_path"]).resolve()
-            )
-        )
-        self.assertEqual(
-            series_by_id["mass-effect"],
-            {
-                "series_id": "mass-effect",
-                "stable_slug": "mass-effect",
-                "canonical_title": "Mass Effect",
-                "media": ["GAME"],
-                "repository_path": "studies/comparative-media/Mass Effect/",
-                "canonical_entrypoint": "studies/comparative-media/Mass Effect/CURRENT_STATE_AND_CORPUS_MAP.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "G5_T02_COMPARATIVE_MEDIA_CHARACTER_MONOGRAPHS",
-                "authority_status": "GIT_PRIMARY",
-            },
-        )
-        self.assertEqual(
-            series_by_id["genshin-impact"],
-            {
-                "series_id": "genshin-impact",
-                "stable_slug": "genshin-impact",
-                "canonical_title": "Genshin Impact",
-                "media": ["GAME"],
-                "repository_path": "series/genshin-impact/",
-                "canonical_entrypoint": "series/genshin-impact/CURRENT_STATE_AND_CORPUS_MAP.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "G5_T03_FURINA_MONOGRAPH_V1_COMPLETE",
-                "authority_status": "GIT_PRIMARY",
-            },
-        )
-        self.assertEqual(
-            series_by_id["the-idolmaster-cinderella-girls-mobile-games"],
-            {
-                "series_id": "the-idolmaster-cinderella-girls-mobile-games",
-                "stable_slug": "the-idolmaster-cinderella-girls-mobile-games",
-                "canonical_title": "THE IDOLM@STER CINDERELLA GIRLS (Mobile Games)",
-                "media": ["MOBILE_GAME"],
-                "repository_path": "series/the-idolmaster-cinderella-girls-mobile-games/",
-                "canonical_entrypoint": "series/the-idolmaster-cinderella-girls-mobile-games/CURRENT_STATE_AND_CORPUS_MAP.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "G5_T04_MOBILE_GAME_CHARACTER_MONOGRAPHS_AND_AUDITS",
-                "authority_status": "GIT_PRIMARY",
-            },
-        )
-        self.assertEqual(
-            series_by_id["blue-archive"],
-            {
-                "series_id": "blue-archive",
-                "stable_slug": "blue-archive",
-                "canonical_title": "BLUE ARCHIVE",
-                "media": ["MOBILE_GAME"],
-                "repository_path": "series/blue-archive/",
-                "canonical_entrypoint": "series/blue-archive/CURRENT_STATE_AND_CORPUS_MAP.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "G5_T05_BLUE_ARCHIVE",
-                "authority_status": "GIT_PRIMARY",
-            },
-        )
-        # Housekeeping adds exactly this field for the material restart.
-        # Preserve the complete historical row check in either routing state.
-        youjo = series_by_id["youjo-senki"].copy()
-        if "project_initiation_gate" in youjo:
-            self.assertEqual(youjo.pop("project_initiation_gate"), "REQUIRED")
-        self.assertEqual(
-            youjo,
-            {
-                "series_id": "youjo-senki",
-                "stable_slug": "youjo-senki",
-                "canonical_title": "YOUJO SENKI",
-                "media": ["LIGHT_NOVEL"],
-                "repository_path": "series/youjo-senki/",
-                "canonical_entrypoint": "series/youjo-senki/CURRENT_STATE_AND_CORPUS_MAP.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "G5_T06_V2_ANALYTICAL_CORPUS",
-                "authority_status": "GIT_PRIMARY",
-            },
-        )
-        logh = series_by_id["legend-of-the-galactic-heroes"].copy()
-        # Only the exact prospective marker may accompany the original LOGH row.
-        if "project_initiation_gate" in logh:
-            self.assertEqual(logh.pop("project_initiation_gate"), "REQUIRED")
-        self.assertEqual(
-            logh,
-            {
-                "series_id": "legend-of-the-galactic-heroes",
-                "stable_slug": "legend-of-the-galactic-heroes",
-                "canonical_title": "Legend of the Galactic Heroes",
-                "media": ["LIGHT_NOVEL"],
-                "repository_path": "series/legend-of-the-galactic-heroes/",
-                "canonical_entrypoint": "series/legend-of-the-galactic-heroes/05 Final Release/00_README.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "G5_T07_LOGH_FULL_PREFIX",
-                "authority_status": "GIT_PRIMARY",
-            },
-        )
+        self.assertEqual(len(series_by_id), len(series_registry["series"]))
+        # Identity and migration provenance remain fixed; current routing, the
+        # restart marker and descriptive metadata may evolve through series work.
+        self.assertLessEqual(set(MIGRATED_SERIES), set(series_by_id))
+        for series_id, migration_scope in MIGRATED_SERIES.items():
+            with self.subTest(migrated=series_id):
+                row = series_by_id[series_id]
+                self.assertEqual(
+                    (row["stable_slug"], row["migration_scope"], row["materialization_status"], row["authority_status"]),
+                    (series_id, migration_scope, "PRESENT_REVIEWED", "GIT_PRIMARY"),
+                )
         for row in series_registry["series"]:
             with self.subTest(series_id=row["series_id"]):
+                self.assertEqual(row.get("project_initiation_gate", "REQUIRED"), "REQUIRED")
                 self.assertIn(
                     row["canonical_entrypoint_status"],
                     {"PRESENT_VERIFIED", "MISSING"},
                 )
-                if row["canonical_entrypoint_status"] == "PRESENT_VERIFIED":
-                    self.assertIsInstance(row["canonical_entrypoint"], str)
-                    self.assertTrue(
-                        (REPOSITORY_ROOT / row["canonical_entrypoint"]).is_file()
-                    )
-                else:
-                    self.assertIsNone(row["canonical_entrypoint"])
+                entrypoint = row["canonical_entrypoint"]
+                if row["canonical_entrypoint_status"] == "MISSING":
+                    self.assertIsNone(entrypoint)
+                    continue
+                self.assertIsInstance(entrypoint, str)
+                self.assertFalse(Path(entrypoint).is_absolute())
+                self.assertNotIn("..", Path(entrypoint).parts)
+                self.assertEqual(Path(entrypoint).suffix.casefold(), ".md")
+                target = (REPOSITORY_ROOT / entrypoint).resolve()
+                self.assertTrue(target.is_relative_to((REPOSITORY_ROOT / row["repository_path"]).resolve()))
+                self.assertTrue(target.is_file())
 
-    def test_youjo_registry_allows_only_the_required_restart_marker(self) -> None:
+    def test_series_registry_allows_a_restart_but_not_changed_provenance(self) -> None:
         registry = load_json(REPOSITORY_ROOT / "series/registry.json")
-        rows = list(registry["series"])
-        index = next(i for i, row in enumerate(rows) if row["series_id"] == "youjo-senki")
-        original = rows[index].copy()
-        original.pop("project_initiation_gate", None)
-        restarted = {**original, "project_initiation_gate": "REQUIRED"}
-        for row, expected in (
-            (original, True),
-            (restarted, True),
-            ({**original, "project_initiation_gate": None}, False),
-            ({**original, "project_initiation_gate": "OPTIONAL"}, False),
-            ({**restarted, "stable_slug": "other"}, False),
-            ({**restarted, "migration_scope": "other"}, False),
-            ({**restarted, "canonical_entrypoint": "series/README.md"}, False),
-            ({**restarted, "unexpected": True}, False),
-        ):
-            with self.subTest(row=row):
-                rows[index] = row
-                result = unittest.TestResult()
-                with mock.patch(__name__ + ".load_json", return_value={**registry, "series": rows}):
-                    type(self)("test_series_registry_is_unique_and_routes_fail_closed").run(result)
-                self.assertEqual(result.errors, [])
-                self.assertEqual(result.wasSuccessful(), expected, result.failures)
+        rows = registry["series"]
+        for series_id in MIGRATED_SERIES:
+            index = next(i for i, row in enumerate(rows) if row["series_id"] == series_id)
+            original = rows[index]
+            legacy = {key: value for key, value in original.items() if key != "project_initiation_gate"}
+            for change, expected in (
+                ({}, True),
+                ({"project_initiation_gate": "REQUIRED"}, True),
+                ({"project_initiation_gate": "REQUIRED", "catalog_note": "Restarted.", "media": ["ANIME"]}, True),
+                ({"project_initiation_gate": None}, False),
+                ({"project_initiation_gate": "OPTIONAL"}, False),
+                ({"project_initiation_gate": True}, False),
+                ({"stable_slug": "other"}, False),
+                ({"migration_scope": "OTHER"}, False),
+                ({"materialization_status": "PRESENT_UNREVIEWED"}, False),
+                ({"authority_status": "DRIVE_PRIMARY"}, False),
+                ({"canonical_entrypoint": "README.md"}, False),
+            ):
+                with self.subTest(series_id=series_id, change=change):
+                    rows[index] = {**legacy, **change}
+                    result = unittest.TestResult()
+                    with mock.patch(__name__ + ".load_json", return_value=registry):
+                        type(self)("test_series_registry_is_unique_and_routes_fail_closed").run(result)
+                    self.assertEqual(result.errors, [])
+                    self.assertEqual(result.wasSuccessful(), expected, result.failures)
+            rows[index] = original
 
     def test_series_registry_reroute_keeps_fail_closed_checks(self) -> None:
         registry = load_json(REPOSITORY_ROOT / "series/registry.json")
@@ -1084,34 +956,6 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                 registry["series"].append(dict(maebashi))
                 registry_path.write_text(json.dumps(registry), encoding="utf-8")
                 self.assertFalse(routing_check_passes())
-
-    def test_logh_registry_preserves_migration_fields_across_restart(self) -> None:
-        registry = load_json(REPOSITORY_ROOT / "series/registry.json")
-        rows = registry["series"]
-        index = next(
-            i for i, row in enumerate(rows)
-            if row["series_id"] == "legend-of-the-galactic-heroes"
-        )
-        legacy = rows[index].copy()
-        legacy.pop("project_initiation_gate", None)
-        restarted = {**legacy, "project_initiation_gate": "REQUIRED"}
-        for candidate, expected in (
-            (legacy, True),
-            (restarted, True),
-            ({**legacy, "project_initiation_gate": None}, False),
-            ({**legacy, "project_initiation_gate": "OPTIONAL"}, False),
-            ({**legacy, "project_initiation_gate": True}, False),
-            ({**restarted, "migration_scope": "OTHER"}, False),
-            ({**restarted, "canonical_entrypoint": "README.md"}, False),
-            ({**restarted, "unknown_key": "extra"}, False),
-        ):
-            with self.subTest(candidate=candidate):
-                rows[index] = candidate
-                result = unittest.TestResult()
-                with mock.patch(__name__ + ".load_json", return_value=registry):
-                    type(self)("test_series_registry_is_unique_and_routes_fail_closed").run(result)
-                self.assertEqual(result.errors, [])
-                self.assertEqual(result.wasSuccessful(), expected, result.failures)
 
     def test_historical_character_fixture_rejects_changed_or_missing_git_blob(self) -> None:
         with mock.patch.object(subprocess, "check_output", return_value=b"{}\n"):

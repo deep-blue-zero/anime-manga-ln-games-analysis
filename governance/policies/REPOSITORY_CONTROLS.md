@@ -15,6 +15,7 @@ The binding forms of these controls are `tools/validate_repository.py` and `../r
 - Closure across the frozen migration ledgers (`crosswalk/drive-to-git.jsonl`, `materialization-results.jsonl`, `path-plan.jsonl`), bound to the archived migration baseline.
 - Native-sheet structure manifests: Draft 2020-12 schema validation plus contiguous ordinals, unique names, declared shapes, exact `.tabs/` containment, rectangular UTF-8/LF TSVs and committed-byte hashes.
 - Workflow permissions and triggers.
+- The regression tests in `tools/tests/`. A commit whose whole change against `main` is in `series/`, `studies/`, `characters/` or their generated indexes leaves six slow tests to `main`'s audit of the merge; `tools/audit_execution.py` names them and the audit summary lists them. Every other commit, and every commit on `main`, runs all tests.
 
 The Git tree or staged index is the only live path inventory; there is no separate path list.
 

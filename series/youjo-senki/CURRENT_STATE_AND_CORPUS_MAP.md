@@ -1,9 +1,9 @@
 ---
 series: YOUJO_SENKI
 artifact_type: corpus_map
-scope: V01-V14 mature V2 synthesis + active Character Modeling and Reconstruction layer
-generation: V2_CMR
-version: '2.9'
+scope: V01-V14 mature V2 synthesis, bounded CMR and V3 sequential review
+generation: V2_CMR_YS_V3
+version: '3.0'
 status: active_provisional
 source_boundary: Original Japanese light novels Volumes 01-14
 current_entrypoint: CURRENT_STATE_AND_CORPUS_MAP.md
@@ -14,15 +14,48 @@ cmr_root: 1z-U_tluPeOwMuRIVzEbQOOxrI1cYlMK4
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-updated: '2026-10-13'
+updated: '2026-12-27'
 analytical_body_authority: "VERIFIED_ACCEPTED_MAIN_WITH_LIMITS"
 native_predecessor_pointers: "VERIFIED_NATIVE_CUTOVER"
 accepted_analytical_main_sha: "813cc91553f99e2de7c357794897bb8c59b2f548"
 authority_promotion_record: "series/youjo-senki/CMR/Provenance/YOUJO_SENKI_CMR_AUTHORITY_PROMOTION.json"
 promotion_status: "VERIFIED_ACCEPTED_MAIN_BODY_AND_NATIVE_POINTERS"
+project_initialization:
+  status: canonical
+  architecture_lifecycle: INITIAL
+  governing_method: V3/Method.md
+  synthesis_architecture: V3/Architecture.md
+  method_status: canonical
+  architecture_status: canonical
+  source_reconnaissance_complete: true
+  required_ledgers_initialized: true
+  required_day_one_infrastructure:
+    - V3/Foundation.md
+    - V3/Witnesses.md
+    - V3/Members.tsv
+    - V3/Register.md
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: V01
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V14
+  committed_high_water_mark: NONE
+  next_candidate_operation: V01
+  confirmation_between_units: false
+  run_state: active
 ---
 
 # YOUJO SENKI — CURRENT STATE AND CORPUS MAP
+
+## Sequential reread and audit
+
+The [V3 method](V3/Method.md) and [architecture](V3/Architecture.md) govern the new Japanese volume readings. Start with the [register and accepted units](V3/Register.md), then follow the pertinent reading and ledger entry to the [witness crosswalk](V3/Witnesses.md). The [foundation review](V3/Foundation.md) records the recovered second-pass framework, inheritance, scope and exceptions. This is an expressly commissioned new reading within the same series. V2 retains mature thematic authority. CMR retains its bounded operational role. Any later successor proposal must identify its evidence and disposition before changing those roles.
+
+The accepted analytical SHA, promotion and native predecessor fields above refer to the earlier CMR delivery alone.
+
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. The authorized run covers V01–V14. No V3 volume is committed yet. Next is V01.
 
 ## 1. Current state
 
