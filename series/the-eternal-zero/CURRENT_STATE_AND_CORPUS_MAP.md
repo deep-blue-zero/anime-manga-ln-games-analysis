@@ -4,10 +4,10 @@ series: the-eternal-zero
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Single INITIAL one-lane manga route; no narrative or run authority"
-source_boundary: "Japanese manga volumes 01-05 metadata verified; no narrative admission or inspection"
+source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; no narrative admission"
 canonical_home: series/the-eternal-zero/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -27,7 +27,7 @@ project_initialization:
     - ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md
     - ETZ_CLAIM_REVISION_LEDGER.md
   sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  next_permitted_operation: NONE_AWAITING_EVALUATION_HOLD_ON_MAIN
 character_evaluation:
   state: HOLD
   reason: 'Two independent Japanese readings of volumes 01-05, their comparison and the final authorship are planned or in progress on branches that this file on main does not show'
@@ -36,11 +36,11 @@ character_evaluation:
 
 # The Eternal Zero — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No run exists or is authorized; next narrative operation **NONE_AWAITING_RUN_AUTHORIZATION**. No sequential-execution block exists.
+**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** The owner authorized a first-crew run of volumes 01–05 on 2026-12-30 ([run authorization](ETZ_SOURCE_INVENTORY.md#run-authorization)). It is not active and no page has been read as a reading: the lock opens only after the evaluation hold above is effective on `main`. Next narrative operation **NONE_AWAITING_EVALUATION_HOLD_ON_MAIN**. No sequential-execution block exists.
 
-Canonical root `series/the-eternal-zero/`; identity The Eternal Zero / 永遠の0, creator metadata 百田尚樹/須本壮一 (one string, no roles stated), import medium `manga`. No publisher value is recorded. One source lane exists. ETZ-G1 is INITIAL procedural authority only; independent foundation review remains required. Canonical metadata is not owner approval or literary analysis.
+Canonical root `series/the-eternal-zero/`; identity The Eternal Zero / 永遠の0, credited 原作 (“original work”) 百田尚樹 and 作画 (“art”) 須本壮一, publisher 双葉社, import medium `manga`. One source lane exists. ETZ-G1 is INITIAL procedural authority only; an [independent foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) accepted it with repairs, which are applied. Canonical metadata is not owner approval or literary analysis.
 
-Five Japanese EPUBs (volumes 01–05) are metadata-verified and all unadmitted and uninspected. That the work is set in the Pacific War and concerns naval aviation is outside knowledge, recorded as an expectation for the pages to confirm. What 0 names in the work, who its principal figures are, whether it has one time layer or several (for example a wartime past and a later present from which it is recalled), the chapter structure, colour pages, reading order, the publisher and why volume 05 holds more images than the others are unverified. Witness binding, image and chapter mapping, layout and Japanese inspection capability remain pending. Five supplied volumes are not a claim that the adaptation is complete.
+Five Japanese EPUBs (volumes 01–05) are bound to immutable packages and edition-checked; none is admitted. That the work is set in the Pacific War and concerns naval aviation is outside knowledge, recorded as an expectation for the pages to confirm. What 0 names in the work, who its principal figures are, whether it has one time layer or several, the printed chapter labels and any colour pages inside the volumes are unverified. Story lettering is probed at activation. The edition presents the serialization as finished in volume 05.
 
 | Home | Responsibility |
 |---|---|
@@ -51,13 +51,14 @@ Five Japanese EPUBs (volumes 01–05) are metadata-verified and all unadmitted a
 | [Depicted history, accounts and page form](ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md) | Depicted-history, outside-context, time-layer, account, action, framing, disclosure, page-form, rendering and lettering schemas; zero observations |
 | [Claims/revisions](ETZ_CLAIM_REVISION_LEDGER.md) | History, open-question and prediction schemas; zero claims |
 | [Producer review](ETZ_BOOTSTRAP_REVIEW.md) | Transfer and receiving obligations |
+| [Foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) | Independent receiving review, dispositions and limits |
 
 Real history, real military units, real places, real equipment and real people named on the page are page evidence of what the work depicts. They are never checked or corrected against the historical record inside the analysis, and historical accuracy is out of scope. General historical knowledge is labelled OUTSIDE_CONTEXT and may frame a question only. The method takes no side on the war, the state, the military or the work's politics and reception; it records how the work frames them, by which channel, with rival readings.
 
 The prose novel and the film of the same title are not supplied and are excluded; they are the main contamination risks, with general historical knowledge, reception and controversy about the work and its author, and outside summaries. Each is disclosed and tested at every unit and checkpoint. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
-Next work is independent foundation review and repository validation. A narrative run needs owner-defined units, verified sources and gates, and consistent OPEN fields. Publication does not authorize it.
+Next work is integration of the evaluation hold into `main`, then activation: a probe of story lettering, consistent OPEN fields and an active run block for V01 to V05. Two [independent readings](ETZ_SYNTHESIS_ARCHITECTURE.md#two-independent-readings) are planned; this run is the first.
 
 For future authorized readings, the [standing configuration](ETZ_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
 
-Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Future inspection requires verified STILL_IMAGE plus Japanese TEXT; only metadata access was used at bootstrap. Reasoning classes and execution ownership are in the architecture.
+Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Future inspection requires verified STILL_IMAGE plus Japanese TEXT; bootstrap used metadata only, and the edition check opened covers, title pages and end matter. Reasoning classes and execution ownership are in the architecture.

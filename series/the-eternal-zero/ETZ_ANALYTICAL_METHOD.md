@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL manga method for one source lane; no narrative findings"
 source_boundary: "Japanese manga volumes 01-05 metadata verified; no narrative admission or inspection"
@@ -23,7 +23,7 @@ The source is the Japanese manga edition of 永遠の0, volumes 1–5, creator m
 
 This method analyzes the supplied volumes. A prose novel and a film of the same title exist; that is outside knowledge, and neither is supplied. The method does not import the novel, the film, any other adaptation, a translation, magazine serialization, an outside synopsis, a review, a wiki, an interview, the author's public statements or the work's reception. Where an analyst has read the novel, seen the film or met descriptions of the work, its author or the debates about it, they disclose that exposure before each unit and test their reading against it as a contamination risk, not as evidence. The novel is the nearest and strongest risk: it can supply a scene, a line, a motive or an outcome that the manga presents differently or not at all.
 
-The [architecture](ETZ_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, bound witnesses, verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
+The [architecture](ETZ_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). Admission and lock state are recorded in the entrypoint and the source inventory. A reading needs owner-defined units, bound witnesses, verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
 
 ## What the title does and does not establish
 
@@ -43,7 +43,7 @@ General historical knowledge the analyst brings is labelled OUTSIDE_CONTEXT. It 
 
 The work's subject is expected, from outside knowledge only, to include war, military duty and death in service, and the work and its author are the subject of political debate outside it. The method takes no position on the war, the state, the military, any operation or doctrine, the work's politics, its author or its reception. It neither defends nor condemns them, and does not soften or heighten what the pages depict.
 
-Three claims are kept separate: what a character holds (speech, thought, conduct), what the narration, captions or apparatus present, and the work's overall stance. A character's view is not the narration's, and neither is the work's stance; a claim about the work's stance needs a pattern across channels, with counterexamples and the strongest rival reading. How the work frames a death, an order, a refusal, a sacrifice, survival, the state, the enemy or memory is recorded as framing, with the device that carries it and its rival accounts. The analyst's own moral or political evaluation, where offered at all, is labelled EVALUATION and kept apart from description. Reception debates, critical controversy and the author's public positions are outside context; they may frame a question, never supply the work's meaning or settle a reading.
+Three claims are kept separate: what a character holds (speech, thought, conduct), what the narration, captions or apparatus present, and the work's overall stance. A character's view is not the narration's, and neither is the work's stance; a claim about the work's stance needs a pattern across channels, with counterexamples and the strongest rival reading. How the work frames a death, an order, a refusal, survival, the state, the military, opposing forces, civilians, families or memory is recorded as framing, with the device that carries it and its rival accounts. The analyst's own moral or political evaluation, where offered at all, is labelled EVALUATION and kept apart from description. Reception debates, critical controversy and the author's public positions are outside context; they may frame a question, never supply the work's meaning or settle a reading.
 
 Where death, violence, injury, coercion, suicide or self-sacrifice is material, give the minimum description that supports the claim, with locators, and separate act, order or pressure, stated motive, framing, consequence and judgment. Grief, composure, pride, obedience or silence does not establish acceptance, endorsement, resistance or regret by itself, and disapproval is not inferred from the analyst's own norms. Fear, grief, guilt or numbness the pages depict is described through behavior, speech, thought and framing, without diagnosis.
 
@@ -69,7 +69,7 @@ Depicted combat, flight, training and operations are recorded as the pages prese
 
 Track open questions explicitly: the question, the horizon at which it opened, the competing answers live at that horizon, what evidence would discriminate between them, and later dispositions. Clues are identified prospectively and frozen; a detail recognized as a clue only after a later reveal is retrospective. An analyst who knows the outcome from the novel or the film cannot earn prospective credit for it.
 
-Use source-established names within the disclosure horizon. Where a name, identity or role is withheld, use a stable descriptive handle and record the disclosure point when the name arrives. Record rank, unit and role as the page presents them at each horizon; a promotion, transfer or change of role is a state change with a locator. Keep actor, observer, thinker, speaker, teller and recipient clear. Role labels can explain position but cannot habitually replace known people.
+Use source-established names within the disclosure horizon. Record the printed script, the reading and the Latin form separately with their evidence (handoff contract §15.2). A reading comes from ruby or a listing in the inspected edition, never from an ordinary kanji reading or general knowledge, including for a real person. While a reading is unverified, use the printed script. Where a name, identity or role is withheld, use a stable descriptive handle and record the disclosure point when the name arrives. Record rank, unit and role as the page presents them at each horizon; a promotion, transfer or change of role is a state change with a locator. Keep actor, observer, thinker, speaker, teller and recipient clear. Role labels can explain position but cannot habitually replace known people.
 
 Evidence labels are OBSERVATION, SELF_REPORT, ACCOUNT, NARRATOR_PRESENTATION, INFERENCE, HYPOTHESIS, EVALUATION, OUTSIDE_CONTEXT and UNRESOLVED, with HIGH/MODERATE/LOW/UNRESOLVED confidence. Distinguish thought, spoken account, written record (letter, diary, order, report, photograph) and shown behavior. Another person's account of a motive, of an event they did not witness, or of someone now dead is their belief until supported independently. Deception, mistaken memory and partial report are possible on every channel, including a narrator, a document and a monologue.
 
@@ -83,7 +83,9 @@ For page form, record panel shape, count and order, page turns, spreads, establi
 
 ## Locators, inspection and claim revision
 
-Use `ETZ-JP-V01-W01 / V01 / Ch.<verified label or UNKNOWN> / i0001 / p<visible label or NONE> / panel <n> / balloon <n>`. One-based image occurrence follows the bound EPUB order, including apparatus. Panel numbers follow inspected reading order, with ambiguity stated. Apparatus pages carry the suffix `/ apparatus` after their image occurrence. Crops retain the full-page parent and coordinates.
+Use `ETZ-JP-V01-W01 / V01 / Ch.<verified label or UNKNOWN> / i0001 / p<visible label or NONE> / panel <n> / balloon <n>`. One-based image occurrence follows the bound EPUB order, including apparatus. Panel numbers follow inspected reading order, with ambiguity stated. Apparatus pages carry the suffix `/ apparatus` after their image occurrence. Crops retain the full-page parent and coordinates. Ranges use `i0001–i0004`; a sound effect or other lettering outside a balloon is `lettering <n>`.
+
+Inspect pages at native size and never support a claim from a reduced page; use an enlarged crop for small print or ruby. Give every image one review state: REVIEWED_MATERIAL, NO_MATERIAL_ADDITION, DUPLICATE, EXCLUDED (with the reason) or UNRESOLVED_READABILITY. Unreadable or uninspected detail is listed as a gap and is not inferred.
 
 L1 exact image/panel/balloon supports disputed wording or form; L2 bounded sequence; L3 volume navigation; L4 pattern with representative L1 support and declared checked scope. Pending locators cannot support mature claims. OCR or search is retrieval, not inspection.
 
@@ -99,7 +101,7 @@ A future `readings/ETZ_VNN_DEEP_READING.md` carries `artifact_type: deep_reading
 
 Update source, person/relationship, history/account/page-form and claim records and the current state together with acceptance. A justified "no material change" stays in the reading manifest rather than filler rows.
 
-Apply the handoff contract's §15.6 bounded name-and-reference check across the opening, substantive middle, exit synthesis and each major relationship. Repair genericization, ambiguity and wrong attribution with evidence. Passing repository checks is not semantic acceptance.
+Apply the handoff contract's §15.6 editorial check across the opening, substantive middle, exit synthesis and each major relationship: names and reference, English exposition, brief Japanese quotation followed by an English translation in parentheses, impersonal third-person voice, and the register §15.9 sets for a sequential reading. Record the sample and what was repaired. Repair genericization, ambiguity and wrong attribution with evidence. Passing repository checks is not semantic acceptance.
 
 <a id="current-unit-story-synopsis"></a>
 

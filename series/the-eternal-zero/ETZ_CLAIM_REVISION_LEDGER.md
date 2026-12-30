@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_CLAIM_REVISION_LEDGER
 artifact_type: claim_revision_ledger
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Claim, open-question and forecast history schemas and controls; no literary conclusion"
 source_boundary: "Japanese manga volumes 01-05 metadata verified; no narrative admission or inspection"
@@ -32,9 +32,11 @@ A DEPICTED_HISTORY claim states what the work depicts and through which channel;
 
 Revision: `revision_id | claim_id | date | predecessor | old_formulation | transition | new_formulation | new_horizon | support/counterevidence | reason | affected_claims/artifacts | live_alternative`. Use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN. Earlier formulations and prospective freezes remain intact.
 
-Question: `question_id | opened_horizon | issue | competing_answers_at_opening | diagnostic_requirement | flagged_clues_with_freeze_refs | outside_context_notes_used | affected_claims | disposition/adjudications | closing_horizon_or_OPEN`. Questions about what 0 names, what happened to a person told of only through accounts, and why accounts differ can be expected; none is opened before the first authorized reading. A question closed by a later disclosure keeps its opening answers and their credit; an answer that was never live at the opening horizon, or that an analyst knew from the novel or the film, is not credited as prospective. A question the supplied volumes leave unanswered is recorded as UNRESOLVED_AT_BOUNDARY, not filled from the novel or from history.
+Question: `question_id | opened_horizon | issue | competing_answers_at_opening | diagnostic_requirement | flagged_clues_with_freeze_refs | outside_context_notes_used | affected_claims | disposition/adjudications | closing_horizon_or_OPEN`. The referent of 0 is the first question; every other question is opened from an inspected page. None is opened before the first authorized reading. A question closed by a later disclosure keeps its opening answers and their credit; an answer that was never live at the opening horizon, or that an analyst knew from the novel or the film, is not credited as prospective. A question the supplied volumes leave unanswered is recorded as UNRESOLVED_AT_BOUNDARY, not filled from the novel or from history.
 
 Prediction: `prediction_id | frozen_horizon | forecast | grounding_claims | confidence | falsifier | test_scope | prior_exposure (novel, film, outside descriptions) | freeze_reference`. Independent adjudication records evidence, opportunity, reasoning and SUPPORTED/PARTLY_SUPPORTED/CONTRADICTED/NO_DIAGNOSTIC_OPPORTUNITY/CONFOUNDED/UNRESOLVED. A forecast made by an analyst who already knows the outcome from the novel, the film or outside descriptions is a RETROSPECTIVE_CONSISTENCY_TEST, not prospective success.
+
+Record IDs run `ETZ-C0001` for claims, `ETZ-CR0001` for revisions, `ETZ-Q0001` for questions and `ETZ-PR0001` for predictions.
 
 No literary rows exist.
 
