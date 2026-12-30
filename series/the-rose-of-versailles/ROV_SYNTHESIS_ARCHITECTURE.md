@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ROV-G1
-version: "1.10"
+version: "1.11"
 status: canonical
 authority_scope: "One-lane historical shōjo-manga longitudinal architecture and derived-use contract"
 source_boundary: "Reviewed against accepted Japanese volumes 01-09; the entrypoint records the reading high-water"
@@ -31,11 +31,11 @@ Two boundaries govern every layer. The historical-context boundary: named histor
 
 `series/dear-brother/` is a related project whose source carries the same creator metadata. No evidence, claim, pattern or model crosses between the two roots in either direction. A creator-level comparison would be a separate study under `studies/` that cites both projects' admitted evidence at their own horizons.
 
-This architecture is procedure. Literary findings are in the readings and ledgers, the owner's run is recorded in the source inventory, and independent reviews are in `audits/`. No character model exists.
+This architecture is procedure. Literary findings are in the readings and ledgers, the owner's run is recorded in the source inventory, and independent reviews are in `audits/`. Seven bounded draft models exist under §7; they are derived, have no authority over the readings, and are listed in the entrypoint.
 
 ## 2. Evidence topology and artifact homes
 
-The [source inventory](ROV_SOURCE_INVENTORY.md) owns nine witness aliases in one lane, witness verification, edition questions and source gaps. The nine volumes are prospective primary witnesses after authorized admission. Volumes 01, 02 and 09 and volumes 03–08 form two packaging groups by title form and byte size; edition identity, page dimensions, colophon and resolution are compared across the groups before volume 03 and volume 09 are admitted, volume-break continuity and apparatus are checked on the pages after the entering freeze of each, and a discontinuity is recorded as an EDITION finding. Apparatus (covers, colour inserts, tables of contents, maps, genealogies, character introductions, epigraphs, notes, afterwords, publisher material, previews) stays component-specific; a map, genealogy or historical note is a presentation layer with its own horizon.
+The [source inventory](ROV_SOURCE_INVENTORY.md) owns nine witness aliases in one lane, witness verification, edition questions and source gaps. The nine volumes are admitted primary witnesses. Volumes 01, 02 and 09 and volumes 03–08 form two packaging groups by title form and byte size; edition identity, page dimensions, colophon and resolution are compared across the groups before volume 03 and volume 09 are admitted, volume-break continuity and apparatus are checked on the pages after the entering freeze of each, and a discontinuity is recorded as an EDITION finding. Apparatus (covers, colour inserts, tables of contents, maps, genealogies, character introductions, epigraphs, notes, afterwords, publisher material, previews) stays component-specific; a map, genealogy or historical note is a presentation layer with its own horizon.
 
 The anime, the films, the stage productions, translations, serialization, other editions, outside summaries, reception and general history are excluded. Side stories or later-produced episode chapters, if first inspection finds any inside the supplied volumes, are mapped as separate `/ side` units with their own horizons and placement relative to the main story, and pass a side-story gate before any merged claim: their production horizon and their in-story time are recorded, retrospective recontextualization is labelled, and main-continuity claims at an earlier horizon are not rewritten. If the owner later supplies a separate side-story or episode collection, it enters as a separate lane with new witness rows (for example `ROV-EP-` aliases) and a cross-lane gate that maps units, records divergence and forbids merged claims until both lanes are admitted at the compared horizon. Until then the adaptations are the strongest contamination risk, because they are widely known and can supply scenes, lines, people, costumes and outcomes the manga presents differently or omits.
 
@@ -70,6 +70,8 @@ Future `readings/` holds each volume's full argument. `checkpoints/` holds each 
 
 ## 4. Responsibility matrix
 
+The last column gives the state of each home when it was opened or last reviewed, and not the present extent of its records.
+
 | Dimension | Capture / cumulative home | Mature duty | Initialization |
 |---|---|---|---|
 | Decisions and development | Full causal reading; person states | Named-person interpretation mandatory | initialized |
@@ -96,7 +98,7 @@ Future `readings/` holds each volume's full argument. `checkpoints/` holds each 
 | Recurring motifs and imagery | Linked exact instances and counterexamples | Patterns justified, not assumed | deferred to recurrence |
 | Families, households and factions | Edges and INSTITUTION claims | Specialist only if independent recurring work emerges | deferred to recurrence |
 | Violence, imprisonment, illness and other harm | Material ETHICS claims and framing records | Minimal description; specialist only if independent recurring work emerges | deferred |
-| Side stories and later episode chapters | `/ side` units and side-story gate | Own horizons; no rewriting of earlier main-continuity claims | conditional on first inspection |
+| Side stories and later episode chapters | `/ side` units and side-story gate | Own horizons; no rewriting of earlier main-continuity claims | not needed: volumes 01–09 hold no side story |
 | Historical, political, gender-theory and reception context | CONTEXT claims with external basis | May frame questions; never substitutes for page evidence, assesses accuracy or settles the work's stance | deferred |
 | Reconstruction | Prospective coverage plus §7 | Derived models only when evidence is adequate | NOT_READY |
 | Anime, film, stage, translation, summary claims | Excluded | Not applicable without a separate source lane and assignment | N/A |
@@ -211,6 +213,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.8 | 2026-12-30 | Four studies and eleven monographs accepted ([acceptance record](audits/ROV_MONOGRAPH_ACCEPTANCE.md)); nine claims reworded and details of the records corrected from them; no home added or removed |
 | 1.9 | 2026-12-30 | [Convergence audit](audits/ROV_SPECIALIST_CONVERGENCE.md) and [integrated synthesis](studies/ROV_INTEGRATED_SERIES_SYNTHESIS.md) accepted; one claim reworded, single passages corrected in thirteen documents; no home added or removed |
 | 1.10 | 2026-12-30 | Seven bounded draft models made under §7, each with an evidence map and a validation record, after convergence and synthesis; the Countess de Polignac, Alain, General Jarjayes and Bernard Châtelet are not modelled, having too few occasions on which a rule could fail; §7 names the present state |
+| 1.11 | 2026-12-30 | [Final validation](audits/ROV_FINAL_VALIDATION.md): sentences from before the readings renewed in §§1, 2 and 4, and the last column of §4 explained; no home, duty or gate changed |
 
 ## 9. Execution and retrieval
 

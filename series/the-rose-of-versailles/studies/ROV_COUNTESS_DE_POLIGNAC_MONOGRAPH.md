@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_COUNTESS_DE_POLIGNAC_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "The Countess de Polignac as the nine supplied volumes show her, with Charlotte de Polignac, the Count de Polignac, the Duke de Guiche and her younger brother"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
@@ -129,7 +129,7 @@ Prediction should stop at certain points. The pages do not show her paying for a
 
 ## The rival reading
 
-Much of the rival reading is well founded. The Countess's thoughts are given mainly where they threaten someone or where the reader must be told a fact, such as Rosalie's birth. The drawing often plays her as a villain of comedy or melodrama, with strings, flames and fangs. Her motherly longing grows loud when the story has to part Rosalie from Oscar, and the name of mother that she demands is also a right to dispose of a bride. Charlotte's death does not change what she offers a daughter: the second is meant for the man of whom the first one died. Every unmistakable sign of love falls where the child is not yet recognized, dead, absent or refusing; the child who stands before her gets plans, praise for her dress, and orders.
+Much of the rival reading is well founded. The Countess's thoughts are given mainly where they threaten someone or where the reader must be told a fact, such as Rosalie's birth. The drawing often gives her the marks of a schemer, with strings, flames and fangs. Her motherly longing grows loud when the story has to part Rosalie from Oscar, and the name of mother that she demands is also a right to dispose of a bride. Charlotte's death does not change what she offers a daughter: the second is meant for the man of whom the first one died. Every unmistakable sign of love falls where the child is not yet recognized, dead, absent or refusing; the child who stands before her gets plans, praise for her dress, and orders.
 
 The last point is the strongest, and the answer has to include it. But the dread at V03/i0087, the broken address at V03/i0092, the wail at V03/i0126, the unnoticed tear at V04/i0030 and the cry for a word before there is any bargain do no work for any scheme. The rival explains how she is shown and most of what she does. It fails at what she wants from Rosalie. How the manga distributes sympathy in general belongs to the [study of framing and narration](ROV_FRAMING_AND_NARRATION.md), and how rank bears on who is asked and who inquires to the [study of rank, office and obligation](ROV_RANK_OFFICE_AND_OBLIGATION.md).
 

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_ARCHITECTURE_ROLE_GAP_AUDIT
 artifact_type: architecture_role_gap_audit
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 date: 2026-12-30
 status: canonical
 authority_scope: "State of every duty of the synthesis architecture at sequential completion; decision on specialist studies, monographs and reconstruction models; qualification results; synthesis readiness record; architecture review at sequential completion"
@@ -228,7 +228,7 @@ The states and rules are to be settled by the writers of the models. If the mono
 
 | Item | State |
 |---|---|
-| Basis commit | `937305e3319e3cd30f950b4bc2f488a3b71e016b`, on the working branch `rov-analysis-resume`. The published branch `series/the-rose-of-versailles` stood at `828980025` on 2026-12-30, so that this entry is renewed at publication. The corrections of the three audits come after it |
+| Basis commit | `937305e3319e3cd30f950b4bc2f488a3b71e016b`, on the unpublished working branch. The published branch `series/the-rose-of-versailles` stood at `828980025` on 2026-12-30, so that this entry is renewed at publication. The corrections of the three audits come after it |
 | Entrypoint | [CURRENT_STATE_AND_CORPUS_MAP.md](../CURRENT_STATE_AND_CORPUS_MAP.md) |
 | Source boundary | Volumes 01 to 09 as supplied, ROV-JP-V01-W01 to ROV-JP-V09-W01, last story page V09/i0207; Japanese text and pictures |
 | Coverage | 1,711 story pages read, 63 images accounted for as no story; no side story in the files; no missing page found |

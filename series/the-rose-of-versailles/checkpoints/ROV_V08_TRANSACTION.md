@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V08_TRANSACTION
 artifact_type: transaction_record
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Participants, coverage, contributions, challenges, dispositions, ledger manifest, closing checks, editorial check and exit freeze for volume 08"
 source_boundary: "ROV-JP-V08-W01, i0001-i0199, i0196 opened by the scout only; nothing later admitted"
@@ -58,7 +58,7 @@ Images that the principal opened again while settling:
 | Picture after the end | i0198 is the drawing of Oscar on the stone ledge (i0045) once more, a little smaller, without the words and the figures round her. It adds no scene. Like the cover it is a composition of the edition and no evidence for an event | OBSERVATION, HIGH |
 | Legibility | Balloons and ruby can be read at full-page view; small details of drawing needed a crop. What stayed uncertain is listed under “Open on the pages” | OBSERVATION |
 
-**The stored file numbers.** The images carry the numbers of older scans in their file data. This is evidence of the files and not of print. The series of volume 07 goes on with 193 at i0003 and ends with 200 at i0010, as the list of file names had led one to expect. For i0011–i0111 no number is stored. A new count begins with 006 at i0112 and ends with 089 at i0195, and the few images in it without a number stand in the free places. i0112 is stored with a resolution value of 1200, unlike its neighbours. An unbroken series of stored numbers does not prove that the edition is complete, and the long stretch without numbers proves no gap.
+**The stored file numbers.** The images carry the numbers of older scans in their file data. This is evidence of the files and not of print. The series of volume 07 goes on with 193 at i0003 and ends with 200 at i0010, as the list of file names had led one to expect. For i0011–i0110 no number is stored. A new count begins with 005 at i0111, directly after the blank page, and ends with 089 at i0195; the two images in it without a number, i0182 and i0183, stand in the free places. i0112 is stored with a resolution value of 1200, unlike its neighbours. An unbroken series of stored numbers does not prove that the edition is complete, and the long stretch without numbers proves no gap.
 
 ## Specialist's contribution and dispositions
 

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ROV-G1
-version: "1.5"
+version: "1.6"
 status: canonical
 authority_scope: "Historical shōjo-manga method for one source lane; no narrative findings"
 source_boundary: "Reviewed against accepted Japanese volumes 01-09; the entrypoint records the reading high-water"
@@ -89,7 +89,7 @@ Separate stable disposition candidates, developmental state, temporary condition
 
 ## Shōjo page conventions and rendering registers
 
-Shōjo manga of this period is generally associated with decorative backgrounds, flowers and sparkles, enlarged eyes, full-figure insets, montage pages, borderless panels and interior-monologue captions floating outside balloons. Whether and how these volumes use them is unverified. Where they appear, describe the convention first, then the proposed effect, then a rival account. A floral background is a framing register, not a literal event, and it is not automatically a symbol. Because the title names a rose, roses on the page are especially easy to over-read: a drawn rose is decoration until recurrence or clear dramatic alignment supports a symbolic reading, and that reading is recorded as a pattern with counter-instances.
+Shōjo manga of this period is generally associated with decorative backgrounds, flowers and sparkles, enlarged eyes, full-figure insets, montage pages, borderless panels and interior-monologue captions floating outside balloons. Where these volumes use them is recorded in the readings and in the [study of framing and narration](studies/ROV_FRAMING_AND_NARRATION.md); none is presupposed on a page. Where they appear, describe the convention first, then the proposed effect, then a rival account. A floral background is a framing register, not a literal event, and it is not automatically a symbol. Because the title names a rose, roses on the page are especially easy to over-read: a drawn rose is decoration until recurrence or clear dramatic alignment supports a symbolic reading, and that reading is recorded as a pattern with counter-instances.
 
 Detailed rendering of costume, architecture, interiors and uniforms is a drawing register to describe; it is not evidence of historical accuracy, of the work's stance or of a character's interiority. Tears, pallor, collapse or a darkened ground are rendering choices before they are evidence of a mental or medical state.
 

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_FERSEN_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Character study of Hans Axel von Fersen as portrayed in the nine supplied volumes"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
@@ -173,7 +173,7 @@ Some of his limits lie in his position. He is a foreigner with a borrowed post, 
 
 ## 13. The lover whom the tragedy needs
 
-The case against a full portrait is strong. The narrator calls the first audience 「偉大な歴史的愛の第1幕」 (“the first act of a great historic love”) (V02/i0011) before either has done anything to deserve it. Fersen himself speaks of destiny. He comes when Antoinette has just said that she is alone (V09/i0016–i0017). He goes, or stays indoors, when her story requires that she face the crowd or death without him. He is given no politics, few tastes, a home of four pages and one page for his later years. When he has served, a caption binds the two by death and calls it fate (V09/i0206 c8).
+The case against a full portrait is strong. The narrator calls the first audience 「偉大な歴史的愛の第1幕」 (“the first act of a great historic love”) (V02/i0011) before either of them has noticed anything of the kind. Fersen himself speaks of destiny. He comes when Antoinette has just said that she is alone (V09/i0016–i0017). He goes, or stays indoors, when her story requires that she face the crowd or death without him. He is given no politics, few tastes, a home of four pages and one page for his later years. When he has served, a caption binds the two by death and calls it fate (V09/i0206 c8).
 
 As an explanation of when he is on the page this is better than the one proposed here, and the balcony, for which no page gives a reason, is its best case. It fails at what he does. The tragedy of the Queen does not need him to kneel for a servant, to give his name to a crowd for that servant’s sake, or to be bound to Oscar by a friendship that he honours after her death. Oscar’s story may need these things. But then what joins the two stories is a character: a man who takes the fault on himself, offers his life easily, and tells people what he has already decided. Nor is he admired to the end. His home pays, his servant pleads, his error is recorded, and his last years are told without indulgence.
 
@@ -181,7 +181,7 @@ That rival is the strongest account of his place in the story. A second one conc
 
 ## 14. What changes, and what is only told late
 
-He begins as a man who takes marriage, rank and obedience as given, and in volume 03 he gives up the first. In volume 04 he puts her company above caution. After 1793, by the narrator’s word, warmth itself goes. The man whom society had found 「人間味にあふれた」 (“full of human warmth”) (V02/i0012 p2–p3) ends cold. The caption gives hatred as the cause and shows no step of the way, so that this change is certain as a statement and empty as a portrait.
+He begins as a man who takes marriage, rank and obedience as given, and in volume 03 he gives up the first. In volume 04 he puts her company above caution. After 1793, by the narrator’s word, warmth itself goes. The man whom society had found 「人間味にあふれた」 (“full of human warmth”) (V02/i0012 p2–p3) ends cold. The caption gives hatred as the cause and shows no step of the way, so that the change is certain as a statement, and how it came about is not shown.
 
 Other things are only disclosed late. His brother and his gift for planning are new to the reader in volumes 08 and 09 and need not be new in him. The old servant had been beside him since volume 01, and only what they are to each other is told late. His readiness to die does not change from volume 02 to volume 09. Over the embrace of volume 04 it is said that this soul will not cease to seek 「愛する人の生きた姿」 (“the living form of the one it loves”) (V04/i0023 p3). On his last page he follows 「アントワネットの 面影[おもかげ]だけ」 (“only the image of Antoinette”) (V09/i0206 c3).
 

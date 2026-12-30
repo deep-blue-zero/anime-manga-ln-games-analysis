@@ -18,7 +18,7 @@ continuity: "manga ベルサイユのばら, main work in nine volumes; no adapt
 edition: "Japanese digital edition of フェアベル (Fairbell Comics), one numbered publisher edition (ROV-ED-01)"
 packaging_group: "volumes 01, 02 and 09 at 710x1024; volumes 03 to 08 at 1065x1536"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; occasions used from V01/i0061 to V08/i0146"
 spoiler_boundary: "V09/i0207"
 basis_commit: 9604e3fe30a4cb8d72fd5a94d9e99073b43bfea0
 model_version: "1.1"
@@ -98,7 +98,7 @@ The person ledgers of volumes 01 to 08 hold 33 expression samples of which Andr�
 | For | Oscar rages at having to choose between du Barry and the Dauphine | before S1 | ROV-E-0021; reading 01 §10 | V01/i0119 | Smiles, “calm down”, takes the long view | LIGHT |
 | For | A duke has shot a child; she lunges | before S1 | ROV-O-0058; ROV-E-0048; reading 02 §12 | V02/i0083 p7 | Holds her; not even the King can touch that house | STRONG |
 | For | She is furious over the play at the Trianon | S1 | ROV-E-0168; reading 04 §8 | V04/i0033 p2 | 「お…お…おちつけオスカル」 (“C-c-calm down, Oscar”); nothing to prevent | LIGHT |
-| For | She raises a whip over the captured Bernard Châtelet | S1 | ROV-E-0199; ROV-E-0192; ROV-C0090 (last ROV-RV-0327); reading 05 §7 | V05/i0036 p1–i0037 p3 | Holds the arm, then has the whip; appeals to the rule of an officer, not to his own injury | STRONG |
+| For | She raises a whip over the captured Bernard Châtelet | S1 | ROV-E-0199; ROV-E-0192; ROV-S-0153; reading 05 §7 | V05/i0036 p1–i0037 p3 | Holds the arm, then has the whip; appeals to the rule of an officer, not to his own injury | STRONG |
 | Against | The tavern: he chuckles, tells her to stop, and fights | S1 | ROV-E-0136; ROV-E-0137; ROV-O-0153; reading 03 §34 | V03/i0199 p5–i0205 p1 | In drink the brake is weak; he shares the fight. Also R07; the kiss of the same night R04, R06 | STRONG |
 | Against | She shakes him and begs him to speak | before S1 | ROV-S-0052; ROV-O-0071; ROV-O-0090; ROV-K-0044; reading 02 §19 | V02/i0130 p4–i0131 p6 | No counsel; words of love without a balloon, whether spoken UNRESOLVED; then a fencing lesson | MEDIUM |
 | Against | The men refuse her: he shields himself at the edge of the brawl and afterwards asks about punishment | S2 | reading 05 §§23, 24 | V05/i0127 p1; i0129 p1–p3 | 「あらら……」 (“Oh dear ……”), one arm over his head, the other hand held out; he neither holds her nor fights. The harsher of the two when she is the one wronged. Also R07 | MEDIUM |
@@ -189,7 +189,7 @@ Every supporting case concerns the right eye. Alain does not promise aloud (V06/
 
 | No. | Statement of the model, in short | Records | Locators | Contrary or limiting |
 |---|---|---|---|---|
-| L01 | He gives, and puts the price low | ROV-S-0144; ROV-O-0178; ROV-S-0161 | V04/i0110 p3 (taken up after the test, P15); V04/i0191 p1; V05/i0083 p3; V06/i0110 p2; V08/i0031 p2 | He begs at V05/i0083 p3 and asks at V08/i0052 p4; くれてやる may be plain male speech |
+| L01 | He gives, and puts the price low | ROV-S-0144; ROV-O-0178; ROV-S-0161 | V04/i0110 p3 (taken up after the test, P15); V04/i0191 p1; V05/i0083 p3; V06/i0110 p2; V08/i0031 p2 | He begs at V05/i0083 p3 and asks at V08/i0052 p4; くれてやる (“give away”) may be plain male speech |
 | L02 | He watches and brings news | ROV-E-0021; ROV-E-0136 | V01/i0141; V01/i0155; V03/i0083–i0084; V03/i0196; V05/i0073 p5 | It is also his post |
 | L03 | His good humor is older than his pain | ROV-O-0009; ROV-O-0200; ROV-O-0253 | V01/i0061; V01/i0088; V05/i0039 p3; V07/i0082 p6 | The love may be older than the first pages (V05/i0083 p1) |
 | L04 | The vow of volume 02 is the ground of later acts | ROV-S-0032; ROV-K-0022; ROV-Q-0016; ROV-C0128 (last ROV-RV-0163) | V02/i0024–i0025; V02/i0030 p4–i0031 p1; V06/i0105 | That he keeps it in volume 07 is INFERENCE, MODERATE to HIGH; love names the same acts |

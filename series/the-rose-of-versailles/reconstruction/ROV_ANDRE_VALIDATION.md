@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANDRE_VALIDATION
 artifact_type: character_test_adjudication
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: draft_noncurrent
 do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
@@ -18,7 +18,7 @@ continuity: "manga ベルサイユのばら, main work in nine volumes; no adapt
 edition: "Japanese digital edition of フェアベル (Fairbell Comics), one numbered publisher edition (ROV-ED-01)"
 packaging_group: "volumes 01, 02 and 09 at 710x1024; volumes 03 to 08 at 1065x1536"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; test occasions from V02/i0104 to V08/i0083"
 spoiler_boundary: "V09/i0207"
 basis_commit: 9604e3fe30a4cb8d72fd5a94d9e99073b43bfea0
 model_version: "1.0"
@@ -275,3 +275,5 @@ Entered on 2026-12-30 by a third reader, who neither wrote nor tested the model.
 | R08, the refusal of a rival’s gift | PASS_WITH_BOUND | INSUFFICIENT_EVIDENCE for a rule | one occasion; the model gives it as OBSERVED and no more |
 
 An audit compares a rule with its occasions. It is no test, promotes no rule and gives no grade of readiness.
+
+**Entry at the final validation, 2026-12-30.** A further reader, who had neither written, tested nor accepted the model, went through this audit rule by rule and confirmed it. The header now gives the period of the test occasions. Predictions, outcomes and judgements are unchanged.

@@ -18,7 +18,7 @@ continuity: "manga ベルサイユのばら, main work in nine volumes; no adapt
 edition: "Japanese digital edition of フェアベル (Fairbell Comics), one numbered publisher edition (ROV-ED-01)"
 packaging_group: "volumes 01, 02 and 09 at 710x1024; volumes 03 to 08 at 1065x1536"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; states modeled from V03/i0145 to V08/i0146, with earlier pages from V01/i0061 on as background"
 spoiler_boundary: "V09/i0207"
 basis_commit: 9604e3fe30a4cb8d72fd5a94d9e99073b43bfea0
 model_version: "1.1"
@@ -47,7 +47,7 @@ The most consequential uncertainty is why he is silent. No page has him say. Sha
 
 **What it rests on.** It is written from the [monograph on André](../studies/ROV_ANDRE_MONOGRAPH.md), the study of [Oscar and André](../studies/ROV_OSCAR_AND_ANDRE.md), the accepted readings of volumes 01 to 09 and the ledgers of persons, claims and page form. These record direct inspection of the pages. No page image was opened for version 1.0; for version 1.1 thirteen pages were, and at its acceptance review eight, four of them for the second time; the evidence map lists them. That he is qualified for a full study is recorded in the [person and relationship ledger](../ROV_PERSON_RELATIONSHIP_LEDGER.md#qualification-of-people-for-full-studies). Occasions, record numbers and contrary cases stand in the [evidence map](ROV_ANDRE_EVIDENCE_MAP.md); the tests stand in the [validation record](ROV_ANDRE_VALIDATION.md). Locators here give volume, image and panel.
 
-**Reserved occasions.** In version 1.0 some occasions were kept out of the rules that they were to test. Where a rule seems to leave out a well-known scene, the validation record will usually have it. Version 1.1 has taken several of them up after their outcomes were known, and heading 13 names them. The writer knew these scenes when the rules were written, so that the tests are retrospective and prove less than a blind test would.
+**Reserved occasions.** In version 1.0 some occasions were kept out of the rules that they were to test. Where a rule seems to leave out a conspicuous scene, the validation record will usually have it. Version 1.1 has taken several of them up after their outcomes were known, and heading 13 names them. The writer knew these scenes when the rules were written, so that the tests are retrospective and prove less than a blind test would.
 
 **Access to his mind.** The page gives André an unusual amount of text without a balloon: thoughts, prayers and lines that may be murmured. They are what the work presents as his inner words, not a direct view of a mind, and they stand close to scenes of distress. His calm hours are seen from outside. That the volumes print his longing often and his reasons seldom is itself a limit.
 
@@ -328,7 +328,7 @@ Each entry describes André’s side. What the other feels is stated only where 
 
 **To Major Girodelle.** The one man to whom he is openly violent for a courtesy. He envies him the right to ask for her hand. He does not learn on any page that Girodelle has given her up for his sake.
 
-**To Hans Axel von Fersen.** The jealousy of volumes 03 to 05 is told to others or to himself. In Fersen’s presence he is polite and even relieved when he comes to the rescue (V03/i0065). When Fersen draws a mob away from him he is close to senseless, and no thanks are shown (V06/i0129). How he would meet him later is open.
+**To Hans Axel von Fersen.** The jealousy of volumes 03 to 05 is told to others or to himself. In Fersen’s presence he is polite and even relieved when he comes to the rescue (V03/i0065). When Fersen draws a crowd away from him he is close to senseless, and no thanks are shown (V06/i0129). How he would meet him later is open.
 
 **To Rosalie.** Gentle and confiding once. He comforts her and in the same breath measures her sorrow against his own (V03/i0145). He tells her what he does not tell Oscar.
 
@@ -342,7 +342,7 @@ Each entry describes André’s side. What the other feels is stated only where 
 
 **Duty.** As a private he is competent in what he has practiced, and with guns he had to learn (V06/i0015 p5). He belongs to the unit through Oscar. How he would act under another officer is not shown.
 
-**Conflict.** R07 for insults, R03 for hers, R01 when weapons are out. He is brave without display. Against men who hold power over him he uses the servant’s language and his hands at the same time.
+**Conflict.** R07 for insults, R03 for hers, R01 when weapons are out. He goes in without display. Against men who hold power over him he uses the servant’s language and his hands at the same time.
 
 **Danger.** R01 and R02. Humor may survive in it. His reckoning is short, one sentence and then the act.
 
@@ -435,6 +435,8 @@ Each entry describes André’s side. What the other feels is stated only where 
 | Sections 3 to 6; R04, R07 | the hope of volume 03 is told to Rosalie and not only thought; “it’s nothing” counted; persons named at their first mention; two loose words | V03/i0146 p2; V05/i0088; V06/i0109; V05/i0193 |
 | Sections 2, 11 | links to the qualification and to the claims | ledgers |
 
+**Final validation, 2026-12-30.** A further reader, who had neither written, tested nor accepted the model, compared its rules with the evidence map, the ledgers, the page notes and pages, and confirmed the audit in the [validation record](ROV_ANDRE_VALIDATION.md). Single words were changed: the crowd of volume 06 is no longer called a mob, one word of praise is gone, a scene is called conspicuous and no longer well known, and the last paragraph says which text it means. The header gives the period modeled. In the evidence map the whip under R03 now cites ROV-S-0153, and one Japanese word has its English beside it. No rule, count, grade or outcome changed.
+
 **Occasions used up.** The pages of P03, P04, P10 and P13 now stand in the rule that they tested, that of P15 in section 3, that of N01 in section 8 and that of N02 in section 3. Those of P01 and P06 serve R07, which they did not test. None of them can test the wording that it has shaped.
 
 **Known risks of this version.** R07 has more limiting occasions than supporting ones, and its bound to her absence was drawn from the same pages that limit it. R06 judges two wrongs and no more. R02 has two answers to one kind of order. R03 rests on two strong cases, neither later than the whip of volume 05, and the refusal in R08 on one. The motive of his silence stays open, and a user who needs it must abstain.
@@ -443,4 +445,4 @@ Each entry describes André’s side. What the other feels is stated only where 
 
 **Editorial check at the acceptance review.** Sampled: all sections, and all eight rules. R07 was traced from the second state through its occasions, forecast and exceptions to P13, P14 and the shot in P01, with three pages open; R03 was traced by the states in which its cases lie. The note on くれてやる (“give away”) says what each rendering would change and what holds either way.
 
-**Revision.** The statements shared with the monograph follow its corrected text, version 1.2. Until it is accepted the model should not be used as authority on André. A later version replaces this one as a new version that names it as superseded.
+**Revision.** The statements shared with the monograph follow its corrected text, version 1.2. Until this model is accepted, it should not be used as authority on André. A later version replaces this one as a new version that names it as superseded.

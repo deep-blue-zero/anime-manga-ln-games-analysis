@@ -75,7 +75,7 @@ The gravest uncertainty concerns the morning of 6 October 1789. People who have 
 
 ## 3. Stable Dispositions
 
-**He puts his life in the scale lightly.** From volume 03 to volume 09 he goes to a war, into a mob, to a palace whose Queen is hated, and to a city in which he is a hunted man. In words he offers his life to Antoinette, to Louis and to God (V04/i0023; V09/i0050 p5; V09/i0055 p5). The occasions differ enough for the disposition to be HIGH. The offers and the deeds are not the same thing. He says that he has come to die with Antoinette (V09/i0019 p2), and he does not die with her.
+**He puts his life in the scale lightly.** From volume 03 to volume 09 he goes to a war, into a hostile crowd, to a palace whose Queen is hated, and to a city in which he is a hunted man. In words he offers his life to Antoinette, to Louis and to God (V04/i0023; V09/i0050 p5; V09/i0055 p5). The occasions differ enough for the disposition to be HIGH. The offers and the deeds are not the same thing. He says that he has come to die with Antoinette (V09/i0019 p2), and he does not die with her.
 
 **He serves.** Around the word “love” he keeps the humble form of a subject: he reports to her, attends her, asks for her hand as her knight. When the coach had left Bondy without him he thought 「彼女に 仕えるためにのみ わたしは生きた」 (“Only to serve her have I lived”) (V09/i0073 c3). That service explains both his going and his coming is an inference (MODERATE).
 
@@ -252,7 +252,7 @@ The volumes give written speech. How Fersen sounds is unknown.
 
 *The reverse direction.* Antoinette wants him near and fears for him. She scolds him both times that he comes back into danger, once calling him a fool, sends him a ring that he reads as a summons (whether she meant it as one is open), and at the last drives him out with 「いって!! フェルゼン」 (“Go!! Fersen”) (V09/i0132 p3). Her scolding does not move him; her “Go!!”, after the King has spoken and with steps in the corridor, does.
 
-**To Oscar.** She is the friend whom he tells what he is not shown to tell others, most often because she asks: the broken engagement, the vow not to marry, the flight from his own passion. Twice he asks her to protect Antoinette in his place (V03/i0164 p2; V04/i0123 p2). He treats her as an officer and an equal, and for a long time he does not see that she loves him. When he does see it he ends the meetings and keeps the friendship. He rides into a mob for her, and to her father he calls her the best friend of his life (V09/i0115 c1). *The reverse direction.* She loves him, hides it, advises him and shields him; she vouched for him at night without a reproach (V05/i0163).
+**To Oscar.** She is the friend whom he tells what he is not shown to tell others, most often because she asks: the broken engagement, the vow not to marry, the flight from his own passion. Twice he asks her to protect Antoinette in his place (V03/i0164 p2; V04/i0123 p2). He treats her as an officer and an equal, and for a long time he does not see that she loves him. When he does see it he ends the meetings and keeps the friendship. He rides into a hostile crowd for her, and to her father he calls her the best friend of his life (V09/i0115 c1). *The reverse direction.* She loves him, hides it, advises him and shields him; she vouched for him at night without a reproach (V05/i0163).
 
 **To Louis.** Reverence and a silence. He offers him his life, kneels, obeys and weeps. He is not shown to know that Louis knows of his love. *The reverse direction.* Louis likes him, thanks him and twice sends him out of danger; that he acts from care is MODERATE to HIGH at Bondy.
 
@@ -282,7 +282,7 @@ The volumes give written speech. How Fersen sounds is unknown.
 
 **Half a year in Austria.** In June 1791 Fersen heard at Arlon that everything was lost (V09/i0097). He did not follow her to Paris. For about half a year Antoinette had no word of him, since his letters were lost on the way (V09/i0108 c1–c3), and what she then heard was that he was urging the Emperor of Austria to act (V09/i0109 p1). He may have judged that one hunted man could do nothing and an army could; he may have felt bound by Louis’s dismissal; the pages give no ground. That he came in the end, with warrants out for him, agrees with R02. That he came last and not first does not, and the rule has been narrowed by it.
 
-**The lover whom the tragedy needs.** On this view he has no policy. He is there when the Queen must be loved and gone when she must be alone. As an account of when he appears it is better than this model. It does less well with what he does for others: he shouts his name to a mob for a servant’s sake and honours a dead friend who had taken the other side. The model is a description of conduct and can be true beside it.
+**The lover whom the tragedy needs.** On this view he has no policy. He is there when the Queen must be loved and gone when she must be alone. As an account of when he appears it is better than this model. It does less well with what he does for others: he shouts his name to a crowd for a servant’s sake and honours a dead friend who had taken the other side. The model is a description of conduct and can be true beside it.
 
 **Flight from what he cannot bear.** He says himself that he is running away (V03/i0163 p4). For America the reading is accepted in part. After the vow he goes back each time to the worst place, and there it explains little.
 
@@ -346,6 +346,8 @@ A forecast is also refused when the year is not given, because the same news wou
 - *Wording:* his thought and his words at Bondy, what he asks at the last parting, the servant who stands in the way, the kisses, and his advice to Antoinette under the gap on politics.
 
 The verdict on each rule is in the [validation record](ROV_FERSEN_VALIDATION.md).
+
+**Final validation, 2026-12-30.** A further reader, who had neither written, tested nor accepted the model, compared its rules with the evidence map, the ledgers, the page notes and pages, and confirmed the audit in the [validation record](ROV_FERSEN_VALIDATION.md). Only the word for the crowd of volume 06 was changed, in three places. No rule, count, grade or outcome changed.
 
 **What the tests cannot show.** The author had read the notes on all nine volumes and knew the story in outline, and had chosen the occasions knowing how they end. Six of the seven supported predictions rest on occasions that the monograph had already used. That none of the twelve failed therefore says little. A better test of R05 needs an occasion on which its rival expects another charge, and a test of R01 has to follow the occasion to its end.
 

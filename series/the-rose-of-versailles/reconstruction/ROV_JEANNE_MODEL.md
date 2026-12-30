@@ -49,6 +49,8 @@ The most consequential uncertainty concerns what she feels. She weeps in earnest
 
 **What it rests on.** Twenty-four whole pages were opened for this model, none of them enlarged. Twelve were opened for version 1.0: V01/i0182; V02/i0087 and i0181; V03/i0011, i0015, i0097, i0118 and i0155; V04/i0040, i0044, i0046 and i0052. Twelve more were opened for version 1.1: V01/i0083 and i0084; V02/i0089 and i0133; V03/i0055, i0057, i0192 and i0194; V04/i0047, i0051, i0060 and i0075. For everything else the model relies on the project's accepted readings and ledgers of volumes 01 to 04 and 09 and on the [monograph on Jeanne](../studies/ROV_JEANNE_MONOGRAPH.md), where her aims and the literary argument are treated at length. The occasions with their record IDs stand in the [evidence map](ROV_JEANNE_EVIDENCE_MAP.md), the tests in the [validation record](ROV_JEANNE_VALIDATION.md).
 
+**Grades.** HIGH, MODERATE, LOW and OPEN are grades of confidence. D0 means a situation that the pages show, D1 a near variant, D2 a new situation in the same world, D3 a transfer to another setting. CANDIDATE_POLICY marks a rule that recurs and has not been tested on unseen evidence, OBSERVED what stands for its own occasion only.
+
 **Access to her mind.** The pages print thoughts of hers without a speaker's balloon or in thought form, among them the vow of the back street (V01/i0058), the fright after her largest lie (V02/i0182), the envy of her sister (V03/i0018) and the order to herself in court (V04/i0046). These are strong evidence of what the work gives her to think at that moment. They are not reports about her whole character.
 
 **Coverage is limited.** About twenty scenes carry the evidence, nearly all of them scenes of deception, danger or conflict. All five rules rest on few occasions, some of which belong to one visit or one court hearing. The thirteen headings are kept because each has some evidence, but heading 10 leaves out ordinary life after volume 01, for which there is next to none.
@@ -281,7 +283,7 @@ The third row is a tendency and no rule: わたし and あたし both stand amon
 
 **Humor.** She laughs at people who have believed her, and at partners. The laugh comes after the deed and usually out of the dupe's hearing (V03/i0011, i0015, i0161). Playfulness without a victim is shown in the back street and hardly afterwards.
 
-**Intimacy.** The model abstains. Marriage is mentioned in one phrase with a fortune (V02/i0053), and she wards off a lover's hand (V01/i0187). That does not amount to a pattern.
+**Intimacy.** The model abstains. Marriage is mentioned in one talk with a fortune (V02/i0053 p5 to V02/i0054 p2), and she wards off a lover's hand (V01/i0187). That does not amount to a pattern.
 
 ## 11. Counterevidence and Competing Interpretations
 
@@ -346,5 +348,7 @@ The third row is a tendency and no rule: わたし and あたし both stand amon
 **Exposure.** The writer of version 1.0 had read the accepted readings, ledgers and monograph, which cover every occasion used in the tests. The writer of version 1.1, a further session, had read the monograph, the records of the scenes concerned and all the outcomes before changing a rule. Both knew the work in outline. Every test is therefore a RETROSPECTIVE_CONSISTENCY_TEST. The favorable results show that the rules fit occasions on which they were not built. They promote no rule, and they do not show that the rules forecast unseen conduct.
 
 **Acceptance, 2026-12-30.** A reviewer who had neither written nor tested the model accepted version 1.1 as a bounded draft. Its status stays `draft_noncurrent`, and no rule rises. The review corrected some wording without a new version number. R01 now begins at her ball. R02 and R03 name the states in which their occasions lie, where version 1.1 had said all three. The scene after Elisabeth's gift (R05) no longer says that La Motte is told. Heading 12 no longer refuses forecasts that R04 and R05 make. The [fidelity audit](ROV_JEANNE_VALIDATION.md#fidelity-audit-rule-by-rule) stands in the validation record.
+
+**Final validation, 2026-12-30.** A further reader, who had neither written, tested nor accepted the model, compared its rules with the evidence map, the ledgers, the page notes and pages, and confirmed the audit in the [validation record](ROV_JEANNE_VALIDATION.md). The locator of the talk of marriage in section 10 was corrected, and a paragraph that explains the grades was added in section 2. No rule, count, grade or outcome changed.
 
 **Prior versions.** Version 1.0, 2026-12-30: first draft, with the rules R01 to R05 written from occasions that the [evidence map](ROV_JEANNE_EVIDENCE_MAP.md) names. It was tested, never accepted, and is superseded by version 1.1.

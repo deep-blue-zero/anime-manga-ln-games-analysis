@@ -17,7 +17,7 @@ subject_key: ROV-P0002
 analysis_subject_id: null
 continuity: "Manga ベルサイユのばら (The Rose of Versailles), Japanese edition"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; occasions used from V01/i0087 to V08/i0191"
 spoiler_boundary: "V09/i0207"
 basis_commit: 9604e3fe30a4cb8d72fd5a94d9e99073b43bfea0
 authority_scope: "Occasions, records and locators behind version 1.1 of the model of Oscar; no new evidence and no new claim"
@@ -30,7 +30,7 @@ This map belongs to the [model](ROV_OSCAR_MODEL.md). Under the number of each ru
 
 **How to read it.** A locator gives volume, image and panel. Records are numbered in the [person and relationship ledger](../ROV_PERSON_RELATIONSHIP_LEDGER.md) and the [claim ledger](../ROV_CLAIM_REVISION_LEDGER.md), with their volume files. SP is speech, TH a printed thought or words without a balloon, DR drawn conduct, NA narration. S marks a supporting occasion, L one that limits the rule, A one that opposes it. One event is counted once under a rule, also when it fills several pages or records. One event may stand under two rules, where different things in it are used. Numbers are kept from version 1.0. Three rows have a new number because their weight was wrong: R01-L3 was R01-S1, R03-L3 was R03-S5, and R07-L1 was R07-A5. R06-S13 was added at the acceptance review of version 1.1.
 
-**Lane.** The occasions were read from the accepted readings and ledgers. Eighteen pages were opened to check wording, speaker and conduct: V02/i0137, V05/i0129, V07/i0087, V07/i0122 and V08/i0141 for version 1.0, and V03/i0045, V04/i0013, V06/i0027, i0067, i0092, i0100 and i0129, V07/i0150, i0151, i0153 and i0158, V08/i0012 and i0095 for version 1.1. All of them bore the record out. Eight more were opened at the acceptance review: V01/i0118 and i0120, V02/i0103, V07/i0154 to i0156, V08/i0097 and i0163. They led to changes in R01-L3, R06-S13, R07-S6 and R09-A3 and in the row on the night before the march. All nine volumes belong to one edition as supplied; volumes 01 and 02 have the smaller page images. No occasion comes from an adaptation or from a plate outside the story.
+**Lane.** The occasions were read from the accepted readings and ledgers. Eighteen pages were opened to check wording, speaker and conduct: V02/i0137, V05/i0129, V07/i0087, V07/i0122 and V08/i0141 for version 1.0, and V03/i0045, V04/i0013, V06/i0027, i0067, i0092, i0100 and i0129, V07/i0150, i0151, i0153 and i0158, V08/i0012 and i0095 for version 1.1. All of them bore the record out. Eight more were opened at the acceptance review: V01/i0118 and i0120, V02/i0103, V07/i0154 to i0156, V08/i0097 and i0163. They led to changes in R01-L3, R06-S13, R07-S6 and R09-A3 and in the row on the night before the march. All nine volumes belong to one edition as supplied; volumes 01, 02 and 09 have the smaller page images. No occasion comes from an adaptation or from a plate outside the story.
 
 **Set aside.** In version 1.0 the occasions of the predictions were not listed under the rule that they test: V06/i0024 to i0025 (R01); V07/i0142 to i0145 (R02); V06/i0092 to i0095 (R03); V03/i0159 to i0160 (R04); V07/i0051 to i0052 and V03/i0135 to i0136 (R05); V04/i0176 and V08/i0081 to i0084 (R06); V06/i0121 to i0130 and V07/i0003 to i0009 (R07); V04/i0109 to i0110 (R08); V07/i0151 to i0158 (R09); V06/i0015 to i0018 (R10). Some ledger rows named below cover such an occasion together with others, among them ROV-K-0205, ROV-S-0205, ROV-S-0227 and ROV-S-0262. A judge should go to the page and not to the row.
 
@@ -107,7 +107,7 @@ This map belongs to the [model](ROV_OSCAR_MODEL.md). Under the number of each ru
 
 | No. | Occasion | Locator | What is given | Records | Weight |
 |---|---|---|---|---|---|
-| R05-S1 | First day in the barracks | V05/i0125 to i0129 | DR: table, brawl; SP: 「それではなんの解決にもならない!!」 (“That would solve nothing!!”) | ROV-S-0177; ROV-O-0211 | supporting, strong; page opened (i0129) |
+| R05-S1 | First day in the barracks | V05/i0125 to i0129 | DR: table, brawl; SP: 「処分!?全員をか!?」 (“Punish them!? All of them!?”); then without a balloon, most probably to André: 「それではなんの解決にもならない!!」 (“That would solve nothing!!”) | ROV-S-0177; ROV-O-0211 | supporting, strong; page opened (i0129) |
 | R05-S2 | The mutiny | V05/i0138 to i0154 | SP: forbids noise, asks for demands, no penalties; DR: duel | ROV-S-0179; ROV-O-0212 | supporting, strong |
 | R05-S3 | Seized in the mess | V05/i0165 to i0175 | SP: denies before all that anything happened, refuses a penalty; DR: breaks down out of their sight | ROV-S-0181; ROV-C0098 | supporting, strong |
 | R05-S4 | The sold swords | V06/i0007 to i0011 | SP: accusation, then the rule repeated and no penalty | ROV-S-0202; ROV-C0108 | supporting |
@@ -150,11 +150,11 @@ This map belongs to the [model](ROV_OSCAR_MODEL.md). Under the number of each ru
 
 | No. | Occasion | Locator | What is given | Records | Weight |
 |---|---|---|---|---|---|
-| R07-S1 | A servant accused before the King | V02/i0024 to i0025 | SP: 「アンドレの責任は主人であるわたくしの責任……」 (“André's responsibility is mine, who am his master ……”) | ROV-O-0041 | supporting, strong |
-| R07-S2 | After the audience | V03/i0113 to i0115 | TH, DR: did not understand, could not protect | ROV-S-0093 | supporting, strong; nobody hears it |
+| R07-S1 | A servant accused before the King | V02/i0024 to i0025 | SP: 「アンドレの責任は主人であるわたくしの責任……」 (“André's responsibility is mine, who am his master ……”) | ROV-O-0041 | background, not counted; she answers for him, says that he is not guilty (i0024 p3) and blames herself for nothing; page opened (i0025) |
+| R07-S2 | After the audience | V03/i0113 to i0115 | TH, DR: did not understand, could not protect | ROV-S-0093 | supporting, strong; without a balloon and in boxes, at the end with sobs; André has just spoken to her (i0114 p3); pages opened (i0114, i0115) |
 | R07-S3 | André's eye | V04/i0190 to i0191 | SP: asks his pardon | ROV-S-0135; ROV-C0085 | supporting, strong |
 | R07-S4 | The blows | V06/i0029 | SP: 「すまなかった…」 (“I am sorry …”) | ROV-S-0205 | supporting |
-| R07-S5 | Her imprisoned men | V07/i0161 to i0162 | SP: 「わたしは無力だ……」 (“I am powerless ……”) | ROV-S-0262 | supporting |
+| R07-S5 | Her imprisoned men | V07/i0161 to i0162 | TH: 「わたしは無力だ……」 (“I am powerless ……”) | ROV-S-0262 | supporting; words without a balloon, André beside her; page opened (i0162) |
 | R07-S6 | Drink, and tears before the ranks | V08/i0025; i0163 | SP: ashamed; 「す…すまない…… みんな…」 (“S … sorry …… everyone …”) | ROV-O-0279; ROV-S-0293 | background, not counted; nobody in her care is harmed, and the tears are for André; page opened (i0163) |
 | R07-A1 | Rosalie and the revenge | V03/i0046 to i0047 | SP: refuses her the act for which she had trained her | ROV-S-0069; ROV-C0043 | adverse; own share not named then |
 | R07-A2 | André as a false thief | V04/i0166 to i0168; i0183 to i0185 | SP: overrules him; DR: rides on | ROV-S-0134 | adverse while the plan runs |
@@ -163,7 +163,7 @@ This map belongs to the [model](ROV_OSCAR_MODEL.md). Under the number of each ru
 | R07-L1 | “Responsibility” for a crowd | V07/i0179 to i0181 | SP: takes it over people not asked | ROV-S-0263; ROV-O-0269 | limiting; words before the harm |
 | R07-A6 | Carrying André out | V08/i0141 | TH: 「なぜ わたしは 女だ!?」 (“Why am I a woman!?”) | ROV-S-0292; ROV-O-0297 | adverse as to the cause; page opened |
 | R07-A7 | He cannot see | V08/i0144 | SP: reproaches him with silence | ROV-O-0296 | adverse for the first moment |
-| R07-L2 | The drive to Paris | V06/i0125 p2; i0129 p4 | SP by Fersen: it was mad to come in such a coach; SP: 「わたしの不注意だ」 (“It was my carelessness”) | ROV-S-0227 | after the test (P09); as the rule has it for the blame, limiting for “beyond her share”, since the fault is real in part; page opened (i0129) |
+| R07-L2 | The drive to Paris | V06/i0125 p2; i0129 p4 | SP by Fersen: it was mad to come in such a coach; words without a balloon, her face against André's hair: 「わたしの不注意だ」 (“It was my carelessness”) | ROV-S-0227 | after the test (P09); as the rule has it for the blame, limiting for “beyond her share”, since the fault is real in part; page opened (i0129) |
 
 **Contexts seen.** Household, court, barracks, battle. **Not seen.** A death caused by a plain mistake of command; a harm for which someone formally accuses her.
 
@@ -205,7 +205,7 @@ Her denial of the prisoner (V05/i0069 to i0071), which also costs her a promotio
 |---|---|---|---|---|---|
 | R10-S1 | At the door | V05/i0088 | SP: asks; “dazzled” is enough | ROV-S-0158 | supporting |
 | R10-S2 | The missed gun and the dagger | V05/i0197 to i0201 | DR, SP: tests him, is glad to have worried for nothing | ROV-S-0184; ROV-O-0213; ROV-K-0143; ROV-C0103 | supporting, strong |
-| R10-S3 | In the crush | V06/i0129 p3 | SP: 「だいじょうぶか 足もとが見えるか!?」 (“Are you all right? Can you see where you are treading!?”) | ROV-K-0169 | supporting; no time for more |
+| R10-S3 | In the crush | V06/i0129 p3 | words beside her balloon: 「だいじょうぶか 足もとが見えるか!?」 (“Are you all right? Can you see where you are treading!?”) | ROV-K-0169 | supporting, weak; no time for more, and he has just been beaten, so that his silence has another cause; page opened |
 | R10-S4 | The distant look, twice | V08/i0028 to i0029; i0055 | SP: remarks on it, does not wait | ROV-K-0208; ROV-C0151 | supporting, strong |
 | R10-S5 | His hearing | V07/i0099 | SP: remarks on it, does not ask why | ROV-K-0175 | supporting |
 | R10-L1 | The groping hand | V08/i0142 to i0144 | SP: asks since when and why he did not say it | ROV-K-0222; ROV-O-0296 | limiting; end of the interval |

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_OSCAR_AND_ANDRE
 artifact_type: specialist_study
 generation: ROV-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "The relationship between Oscar and André, read in both directions: station and service, the acts of force, what each keeps from the other, how each protects the other, and the words in which each says love; V02/i0025 to V08/i0193, with comparisons to V09/i0207"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
@@ -174,7 +174,7 @@ The turn in André comes over a broken glass, when he finds that her life is not
 
 ## Sources, claims and grades
 
-The study rests on the accepted readings of volumes [01](../readings/ROV_V01_DEEP_READING.md), [02](../readings/ROV_V02_DEEP_READING.md), [03](../readings/ROV_V03_DEEP_READING.md), [04](../readings/ROV_V04_DEEP_READING.md), [05](../readings/ROV_V05_DEEP_READING.md), [06](../readings/ROV_V06_DEEP_READING.md), [07](../readings/ROV_V07_DEEP_READING.md), [08](../readings/ROV_V08_DEEP_READING.md) and [09](../readings/ROV_V09_DEEP_READING.md), on the [checkpoint after volume 09](../checkpoints/ROV_V09_SEMANTIC_CHECKPOINT.md), and on the [claim ledger](../ROV_CLAIM_REVISION_LEDGER.md) in its last revisions. Latin forms of names are PROJECT_FORM. Grades that stand in the text beside a sentence are those of the readings and ledgers, except where the findings below name another; those of a likeness between pages of different volumes are this study’s own where no reading gives one.
+The study rests on the accepted readings of volumes [01](../readings/ROV_V01_DEEP_READING.md), [02](../readings/ROV_V02_DEEP_READING.md), [03](../readings/ROV_V03_DEEP_READING.md), [04](../readings/ROV_V04_DEEP_READING.md), [05](../readings/ROV_V05_DEEP_READING.md), [06](../readings/ROV_V06_DEEP_READING.md), [07](../readings/ROV_V07_DEEP_READING.md), [08](../readings/ROV_V08_DEEP_READING.md) and [09](../readings/ROV_V09_DEEP_READING.md), on the [checkpoint after volume 09](../checkpoints/ROV_V09_SEMANTIC_CHECKPOINT.md), and on the [claim ledger](../ROV_CLAIM_REVISION_LEDGER.md) in its last revisions. Latin forms of names are PROJECT_FORM. Grades that stand in the text beside a sentence are those of the readings and ledgers, except where the findings below name another; those of a likeness between pages of different volumes are this study’s own where no reading gives one. OBSERVATION means that the page shows or prints a thing, INFERENCE that it is concluded, and HIGH, MODERATE and LOW say how well it is supported. References name volume, image and panel (p) or caption (c).
 
 Forty-nine pages were opened again for it, by its author or in its reviews. These comparisons were seen from both sides by one pair of eyes: V02/i0027 with V06/i0122; V02/i0031 with V06/i0105; V03/i0208 and V05/i0080 with V06/i0085; V05/i0037 with V08/i0150; V05/i0080 with V07/i0161; V05/i0080 and i0084 with V08/i0095; V05/i0084 with V06/i0099; V05/i0088 with V06/i0109 and V08/i0081; V05/i0119 with V08/i0020 and i0054; V07/i0153 with V07/i0157; V08/i0057 with V08/i0089. Also opened were V04/i0131, i0190; V05/i0067, i0085, i0086, i0109; V06/i0053, i0108, i0110; V07/i0163, i0166, i0171; V08/i0012, i0052, i0053, i0092, i0094, i0096, i0097, i0103, i0116, i0126, i0141, i0162, i0193; V09/i0152. All other pages, and with them the comparisons of the souls (V06/i0135, V08/i0161), of the two oaths (V05/i0086, V07/i0170) and of the possessives, are used as the readings give them.
 

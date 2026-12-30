@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SOURCE_COMPLETION_AND_LONGITUDINAL_RECONCILIATION
 artifact_type: longitudinal_reconciliation_audit
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 date: 2026-12-30
 status: canonical
 authority_scope: "Account of every supplied image, edition findings and joins, closure of narrative admission at the supplied boundary, and the agreement of the ledgers with the accepted readings and the last checkpoint at each record's own horizon"
@@ -84,7 +84,7 @@ Several breaks leave time out. An interval between volumes is no gap in the witn
 ## 5. What the files cannot show
 
 - No page is known to be missing. A leaf that was absent from the publisher's own files and left no trace in numbering, scan count or story could not be seen from here.
-- The relation of the files to a printed edition, and the date of the edition, are unverified. The November 2023 of the advertisement (V01/i0195) dates the packaging at most.
+- The relation of the files to a printed edition, and the date of the edition, are unverified. The November 2023 of the advertisement (V01/i0195) dates the present state of volumes 01, 02 and 09 at most; the packages carry modification dates of 2013 and 2014.
 - Some lettering is drawn too small to be read as drawn at the smaller page size, above all the articles of the Declaration (V09/i0012), the words on the rings (V09/i0110–i0111, i0158, i0175) and the shouts of the last crowd (V09/i0206). The readings say so at each place.
 - Television, stage and film versions, side stories, other editions, translations and interviews were not supplied and are not admitted.
 

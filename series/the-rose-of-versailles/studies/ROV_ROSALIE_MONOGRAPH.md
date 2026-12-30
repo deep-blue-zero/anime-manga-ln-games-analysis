@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_ROSALIE_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 date: 2026-12-30
 status: canonical
 authority_scope: "Rosalie as portrayed in volumes 01 to 09, with La Molière, the woman who brought her up; the lives of the people around her have their own studies"
@@ -168,6 +168,6 @@ So wide a claim must say what would refute it. It would fail if she gave way to 
 
 ## Sources and records
 
-The study rests on the accepted readings of [volume 01](../readings/ROV_V01_DEEP_READING.md), [volume 02](../readings/ROV_V02_DEEP_READING.md), [volume 03](../readings/ROV_V03_DEEP_READING.md), [volume 04](../readings/ROV_V04_DEEP_READING.md), [volume 05](../readings/ROV_V05_DEEP_READING.md), [volume 06](../readings/ROV_V06_DEEP_READING.md), [volume 07](../readings/ROV_V07_DEEP_READING.md), [volume 08](../readings/ROV_V08_DEEP_READING.md) and [volume 09](../readings/ROV_V09_DEEP_READING.md), on the [checkpoint of volume 09](../checkpoints/ROV_V09_SEMANTIC_CHECKPOINT.md), and on the [person ledger](../ROV_PERSON_RELATIONSHIP_LEDGER.md) with the qualification rows ROV-QL-0004 for Rosalie and ROV-QL-0026 for La Molière (ROV-P0018). Twenty-two pages were opened again for it: V01/i0101, i0172; V02/i0145; V03/i0034, i0036, i0088, i0090, i0129, i0146, i0154; V04/i0071, i0079, i0081, i0085, i0162; V05/i0097, i0112; V09/i0166, i0177, i0192, i0194, i0195. Others were opened in the two reviews.
+The study rests on the accepted readings of [volume 01](../readings/ROV_V01_DEEP_READING.md), [volume 02](../readings/ROV_V02_DEEP_READING.md), [volume 03](../readings/ROV_V03_DEEP_READING.md), [volume 04](../readings/ROV_V04_DEEP_READING.md), [volume 05](../readings/ROV_V05_DEEP_READING.md), [volume 06](../readings/ROV_V06_DEEP_READING.md), [volume 07](../readings/ROV_V07_DEEP_READING.md), [volume 08](../readings/ROV_V08_DEEP_READING.md) and [volume 09](../readings/ROV_V09_DEEP_READING.md), on the [checkpoint of volume 09](../checkpoints/ROV_V09_SEMANTIC_CHECKPOINT.md), and on the [person ledger](../ROV_PERSON_RELATIONSHIP_LEDGER.md) with the qualification rows ROV-QL-0004 for Rosalie, since followed by ROV-QL-0084, and ROV-QL-0026 for La Molière (ROV-P0018). Twenty-two pages were opened again for it: V01/i0101, i0172; V02/i0145; V03/i0034, i0036, i0088, i0090, i0129, i0146, i0154; V04/i0071, i0079, i0081, i0085, i0162; V05/i0097, i0112; V09/i0166, i0177, i0192, i0194, i0195. Others were opened in the two reviews.
 
 Seven claims of the [claim ledger](../ROV_CLAIM_REVISION_LEDGER.md) have their home here, none of them worded anew: ROV-C0033, ROV-C0042, ROV-C0044 (by its last revision ROV-RV-0262), ROV-C0052, ROV-C0064, ROV-C0078 and ROV-C0095. ROV-C0058, on the one woman whom she calls mother in earnest, is used from ROV-RV-0312 and has its home in [the study of role and presentation](ROV_ROLE_AND_PRESENTATION.md). Open questions that bear on her are ROV-Q-0027, ROV-Q-0034, ROV-Q-0036 and ROV-Q-0037. Two inferences are new here and have no claim row: the likeness between La Molière's taking of the child and the service in the prison, and the sentence on blood that is admitted for comfort and refused for command.

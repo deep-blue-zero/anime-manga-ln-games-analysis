@@ -17,7 +17,7 @@ do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 subject: "Rosalie (ロザリー), project person ROV-P0016"
 analysis_subject_id: null
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; occasions used from V01/i0056 to V09/i0195"
 basis_commit: 6499a3afeb460f2f5524083aa91d8752f6c7330e
 model_version: "1.1"
 ---

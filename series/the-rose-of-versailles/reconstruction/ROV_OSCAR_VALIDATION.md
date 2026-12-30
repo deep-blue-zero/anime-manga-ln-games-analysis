@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_OSCAR_VALIDATION
 artifact_type: character_test_adjudication
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 model_version: "1.0"
 date: 2026-12-30
 status: draft_noncurrent
@@ -17,7 +17,7 @@ subject_key: ROV-P0002
 analysis_subject_id: null
 continuity: "Manga ベルサイユのばら (The Rose of Versailles), Japanese edition"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; test occasions from V03/i0135 to V08/i0084"
 spoiler_boundary: "V09/i0207"
 basis_commit: 9604e3fe30a4cb8d72fd5a94d9e99073b43bfea0
 test_class: RETROSPECTIVE_CONSISTENCY_TEST
@@ -259,3 +259,26 @@ Entered on 2026-12-30 by a third reader, who neither wrote nor tested the model.
 | R10 | PASS | unchanged |
 
 An audit of this kind compares a rule with its occasions. It is no test and promotes no rule.
+
+## Entries at the final validation
+
+Entered on 2026-12-30 by a further reader, who had neither written, tested nor accepted the model. Nothing above this heading was changed except the header, which now gives the period of the test occasions. Predictions and outcomes stay bound to version 1.0.
+
+**The page of P09.** V06/i0129 was opened. The words that decide the test stand without a balloon, with her eyes shut and her face against André's hair. Whether she says them aloud is not marked. The prediction asks for what she says to him or thinks of him, so that SUPPORTED stands.
+
+**Audit of version 1.1.** The rules were compared, in the wording corrected at this validation, with the evidence map, the ledgers, the page notes and ten pages.
+
+| Rule | Version 1.1 | Bound |
+|---|---|---|
+| R01 | PASS_WITH_BOUND | the obedience is better attested than the humble objection; LOW after V07/i0120 |
+| R02 | PASS_WITH_BOUND | one refused order on one day, and one change of sides |
+| R03 | PASS_WITH_BOUND | the missed first word only for want that is new to her |
+| R04 | PASS_WITH_BOUND | the first two states; weaker from volume 07 on |
+| R05 | PASS_WITH_BOUND | soldiers of the French Guards; the missing penalty is surer than the sharp first move |
+| R06 | PASS_WITH_BOUND | that something is held back, neither why nor that it stays hidden |
+| R07 | PASS_WITH_BOUND | four supporting occasions against six that oppose it in some part; none in the last state |
+| R08 | PASS_WITH_BOUND | pride predicts nearly the same |
+| R09 | PASS_WITH_BOUND | danger from strangers, soldiers and crowds; the bound was drawn from the scene that broke the rule and is untested |
+| R10 | PASS_WITH_BOUND | André's sight alone, up to 13 July 1789 |
+
+This audit is no test either and promotes no rule.

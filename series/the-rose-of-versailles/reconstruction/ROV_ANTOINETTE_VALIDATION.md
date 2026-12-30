@@ -4,9 +4,9 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANTOINETTE_VALIDATION
 artifact_type: character_test_adjudication
 generation: ROV-G1
-version: "1.2"
+version: "1.3"
 status: draft_noncurrent
-authority_scope: "Predictions frozen from the reconstruction model of Marie Antoinette, and later their outcomes; no authority over events, readings or claims"
+authority_scope: "Predictions frozen from the reconstruction model of Marie Antoinette, later their outcomes, and a fidelity audit of version 1.1; no authority over events, readings or claims"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
 spoiler_boundary: "V09/i0207"
 canonical_home: series/the-rose-of-versailles/reconstruction/ROV_ANTOINETTE_VALIDATION.md
@@ -18,7 +18,7 @@ subject: "Marie Antoinette (マリー・アントワネット) as portrayed; per
 analysis_subject_id: null
 state: "Antoinette@V01/i0140; Antoinette@V03/i0103; Antoinette@V04/i0118; Antoinette@V09/i0045; Antoinette@V09/i0190"
 continuity: "ベルサイユのばら, the main series in the nine supplied Japanese volumes; no side story, no adaptation"
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; test occasions from V01/i0070 to V09/i0192"
 edition_and_packaging_group: "フェアベルコミックス (Fairbell Comics) digital edition; volumes 01, 02 and 09 in the smaller packaging group, volumes 03 to 08 in the larger one"
 basis_commit: 9604e3fe30a4cb8d72fd5a94d9e99073b43bfea0
 model_version: "1.0"
@@ -34,7 +34,7 @@ last_updated: 2026-12-30
 
 ## 1. State of this record
 
-This record began as a freeze of fifteen predictions and three negative controls, derived from the rules of the [model](ROV_ANTOINETTE_MODEL.md), version 1.0. The outcomes were entered afterwards by a tester who wrote neither the model nor this register. They stand under each prediction as a marked paragraph and are collected in section 6. The wording of sections 2 to 5 has not been changed. The outcomes were entered before the file was first committed, so that no commit holds the freeze alone; since every test is retrospective, this takes nothing from what the tests can show. What section 2 says of the model and the map holds for version 1.0; version 1.1 of the model names the outcomes where they bound a rule.
+This record began as a freeze of fifteen predictions and three negative controls, derived from the rules of the [model](ROV_ANTOINETTE_MODEL.md), version 1.0. The outcomes were entered afterwards by a tester who wrote neither the model nor this register. They stand under each prediction as a marked paragraph and are collected in section 6. Section 7 holds a fidelity audit of version 1.1 of the model. The wording of sections 2 to 5 has not been changed. The outcomes were entered before the file was first committed, so that no commit holds the freeze alone; since every test is retrospective, this takes nothing from what the tests can show. What section 2 says of the model and the map holds for version 1.0; version 1.1 of the model names the outcomes where they bound a rule.
 
 ## 2. Exposure and what these tests can show
 
@@ -292,10 +292,27 @@ Every outcome is that of a RETROSPECTIVE_CONSISTENCY_TEST and promotes no rule.
 
 **Consequence under rule 6 of section 5.** The threshold for lowering a whole rule is not reached. P12 (b) counts against that half of R05 which says that she plays a danger down to the children.
 
-## 7. Revision history
+## 7. Fidelity audit, rule by rule
+
+The tester audited version 1.0 and gave the six rules PASS_WITH_BOUND, but found the evidence insufficient for the comforting untruth in R05, which version 1.1 has withdrawn as an expectation. The reader of the final validation, who neither wrote, tested nor accepted the model, audited version 1.1 on 2026-12-30 against the evidence map, the page notes, the ledgers and seven pages (V02/i0159, V05/i0133, V05/i0183, V09/i0089, V09/i0161, V09/i0167 and V09/i0174). An audit compares a rule with its evidence. It is no test and promotes nothing.
+
+| Rule | Version 1.1 | Bound |
+|---|---|---|
+| R01, slighted in her standing | PASS_WITH_BOUND | carried for the Dauphine and the captive Queen; the Queen in pleasure and love has no supporting occasion for this half; three of the supports come from the one quarrel with Madame du Barry |
+| R01, something base believed of her | INSUFFICIENT_EVIDENCE for a rule | one affair; the model gives it as OBSERVED and no more |
+| R02 | PASS_WITH_BOUND | carried for a person who is present and whose want she can see; for the widow by two occasions, against one on which she falls silent (V09/i0161); not carried for an unknown poor person |
+| R03 | PASS_WITH_BOUND | carried for the Queen in pleasure and love, less firmly for the Dauphine; OPEN for the captivity |
+| R03, the exception | INSUFFICIENT_EVIDENCE for a rule | the case of volume 04 stands alone; the model gives it as OBSERVED |
+| R04 | PASS_WITH_BOUND | only two of the five supports are decisions with something of her own at stake, the word to Madame du Barry and the escape given up in 1793; not carried between two persons whom she loves |
+| R05, stepping in | PASS_WITH_BOUND | carried by three acts, all of them in captivity; untested |
+| R05, the comforting untruth | INSUFFICIENT_EVIDENCE for a rule | seen once and contradicted once; the model gives it as OBSERVED |
+| R06 | PASS_WITH_BOUND | carried by four occasions, three of them in one state and two in one affair; no new acquaintance made in captivity is among them |
+
+## 8. Revision history
 
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-30 | Freeze of fifteen predictions and three negative controls; no outcome |
 | 1.1 | 2026-12-30 | Outcomes of the predictions and controls entered by a tester; predictions unchanged; the model tested is version 1.0 |
 | 1.2 | 2026-12-30 | Header only: the commit now named holds the character study as corrected after its second reading. The freeze was written from the state before those seven corrections, and none of them touches a prediction. Predictions and outcomes are unchanged. After these outcomes the model was revised to version 1.1, to which the links of this record now lead; its heading 13 says what the outcomes changed. Version 1.0 was not published. At acceptance the last sentence of section 1 was added |
+| 1.3 | 2026-12-30 | Fidelity audit of version 1.1 of the model added as section 7, and named in section 1 and in the header; the history is now section 8. The header gives the period of the test occasions. Predictions and outcomes are unchanged |

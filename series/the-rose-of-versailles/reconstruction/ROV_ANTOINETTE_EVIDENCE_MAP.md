@@ -18,7 +18,7 @@ subject: "Marie Antoinette (マリー・アントワネット) as portrayed; per
 analysis_subject_id: null
 state: "Antoinette@V01/i0140; Antoinette@V03/i0103; Antoinette@V04/i0118; Antoinette@V09/i0045; Antoinette@V09/i0190"
 continuity: "ベルサイユのばら, the main series in the nine supplied Japanese volumes; no side story, no adaptation"
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; evidence cited from V01/i0013 to V09/i0204"
 edition_and_packaging_group: "フェアベルコミックス (Fairbell Comics) digital edition; volumes 01, 02 and 09 in the smaller packaging group, volumes 03 to 08 in the larger one"
 basis_commit: 9604e3fe30a4cb8d72fd5a94d9e99073b43bfea0
 model_version: "1.1"

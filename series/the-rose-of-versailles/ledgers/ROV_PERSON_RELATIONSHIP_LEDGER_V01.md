@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_PERSON_RELATIONSHIP_LEDGER_V01
 artifact_type: character_relationship_ledger_partition
 generation: ROV-G1
-version: "1.8"
+version: "1.9"
 status: canonical
 authority_scope: "Records written with volume 01: people, their positions, states, knowledge, whereabouts, presentation, relationships, address and samples"
 source_boundary: "Japanese volume 01; a cell continued later names its own horizon"
@@ -147,7 +147,7 @@ This file holds the rows written with volume 01; a cell continued later names it
 | ROV-PR-0005 | ROV-P0001 | V01/i0043-i0044 | 14 | Austrian dress removed to the last thread; French gown, crown, fan | Dauphine by handover | — | 皇女 for the last time (i0045); then 王太子妃殿下 (i0047) | — | two questions, no refusal | imposed | dialogue; wordless page | i0043-i0047 |
 | ROV-PR-0006 | ROV-P0002 Oscar | V01/i0119 | Not stated | Uniform or shirt at home | Heir of the house | このオスカル (“this Oscar”) in anger | Nurse: お嬢さま (“young lady”), corrected under the General's glare to オスカルさま (“Lady Oscar”); お嬢さま returns when the nurse is angry | Household knows; the form of address is enforced | None on this page | Imposed by the father | Speech and look | i0118–i0119 |
 | ROV-PR-0007 | ROV-P0002 Oscar | V01/i0176 | Not stated | Plumed bicorne, epaulettes, on horseback | Officer of the Guards in Paris | Commands to the crowd, ending in くそっ (“damn it”) | Women of the crowd: きれいなおにいちゃん (“a pretty lad”), 近衛兵のおにいさん (“young man of the Guards”) | Taken for a young man; not corrected | Repeats 「おにい……!?」 (“lad …!?”), nettled; reason not stated | Assigned office; reading as male made by the crowd | Speech, drawing | i0175–i0176 |
-| ROV-PR-0008 | ROV-P0017 Jeanne | V01/i0180 | Not stated | Black gown with pearls (i0103); hair piled up, overskirted gown (i0179) | Lady of a noble house by training | あたし and わたし in thought | Servant: ジャンヌさま (“Lady Jeanne”); Marquise: “distant relation” | Accepted as of Valois blood raised in a castle | 「貴婦人になりすます」 (“to pass myself off as a lady”), SELF_REPORT in thought | Chosen and laboured for | Thought, dress | i0103–i0104, i0179–i0180 |
+| ROV-PR-0008 | ROV-P0017 Jeanne | V01/i0180 | Not stated | Black gown with pearls (i0103); hair piled up, overskirted gown (i0179) | Lady of a noble house by training | わたし in thought (i0104, i0180) | Servant: ジャンヌさま (“Lady Jeanne”); Marquise: “distant relation” | Accepted as of Valois blood raised in a castle | 「貴婦人になりすます」 (“to pass myself off as a lady”), SELF_REPORT in thought | Chosen and laboured for | Thought, dress | i0103–i0104, i0179–i0180 |
 | ROV-PR-0009 | ROV-P0001 Marie Antoinette | V01/i0193 | 18 by her birth date | Mask; gown with rose clusters | Guest without rank at the Opéra | 「わたくしは…」 (“I am …”), broken off | お嬢さん (“mademoiselle”) from the unmasked man | Not recognized as Dauphine; unmasked without leave | Rejoices in forgetting her rank | Chosen disguise | Speech, drawing | i0188–i0193 |
 | ROV-PR-0010 | ROV-P0002 Oscar | V01/i0004 (apparatus, printed before the story) | Not stated | Not recorded | 「軍人として育てられた男装の麗人」 (“a beauty in men's dress, raised as a soldier”): the edition’s wording | None | Used by nobody in the story to V01/i0193 | None | None | The edition says only that she was raised so | apparatus (character introductions) | i0004; ROV-D-0007; compare ROV-PR-0004, ROV-PR-0007 |
 

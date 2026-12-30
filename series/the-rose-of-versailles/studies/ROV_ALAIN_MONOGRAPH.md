@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_ALAIN_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "The portrait of Alain de Soissons from V05/i0123 to V08/i0194, with his sister Diane, their mother, his former commander and the man whom Diane was to marry; home of ROV-C0124"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
@@ -33,7 +33,7 @@ The answer proposed here has two parts. Alain fights people who can do harm from
 
 ## What he brings with him
 
-The mutiny against Oscar looks at first like a matter of men and a woman. 「おれたちが女の命令なんざきけるかってことよ!!」 (“As if we could take orders from a woman!!”), says Alain on her first day (V05/i0124 p4), and soon the squads level their guns at her and demand that she go (V05/i0141–i0142). He is their voice. A brigadier, he tells her, should behave like one, as adjutant to some general, 「司令官室[しれいかんしつ]でふんぞりかえってりゃあいいんだ!!」 (“and just loll about in the commander’s office!!”) (V05/i0143 p2).
+The mutiny against Oscar looks at first like a matter of men and a woman. 「おれたちが女の命令なんざきけるかってことよ!!」 (“As if we could take orders from a woman!!”), says Alain on her first day (V05/i0124 p5), and soon the squads level their guns at her and demand that she go (V05/i0141–i0142). He is their voice. A brigadier, he tells her, should behave like one, as adjutant to some general, 「司令官室[しれいかんしつ]でふんぞりかえってりゃあいいんだ!!」 (“and just loll about in the commander’s office!!”) (V05/i0143 p2).
 
 The same room comes back a little later. Oscar has cancelled every penalty before their duel (V05/i0144 p5), has narrowly beaten him, and has bound his arm. By his bed she asks whether the wound hurts, and he shouts, 「いつかきさまを刺し殺してやるぞ!!」 (“Some day I’ll run you through!!”) (V05/i0155 p5). To be run through by him, she says, would be no disgrace; and how did he lose his rank? 「女の知ったことか！」 (“What’s that to a woman!”), he says, and tells her in the same breath that he struck his last commander in the face and broke his jaw. When she wonders that he was not shot for it, the rest comes out as well. The man had something to hide: 「面会にきたおれの妹に手をだそうとしやがったんだよ!!」 (“He tried to lay hands on my little sister, who’d come to visit me!!”), 「司令官室へむりやりひっぱりこんでな!!」 (“Dragged her into the commander’s office by force!!”) (V05/i0156 p2–p5). No line joins the two pages, and that the echo is meant is LOW to MODERATE. Read together they show what a commander’s office is for this man, a room in which rank can do as it likes.
 
@@ -166,6 +166,6 @@ The first part of the opening answer has come out narrower than it was put. He d
 
 ## Sources and records
 
-Sources are the accepted readings of volumes [05](../readings/ROV_V05_DEEP_READING.md), [06](../readings/ROV_V06_DEEP_READING.md), [07](../readings/ROV_V07_DEEP_READING.md) and [08](../readings/ROV_V08_DEEP_READING.md), the [checkpoint of volume 09](../checkpoints/ROV_V09_SEMANTIC_CHECKPOINT.md), and the rows on these people in the ledgers of [persons and relationships](../ledgers/ROV_PERSON_RELATIONSHIP_LEDGER_V08.md) and of [claims](../ledgers/ROV_CLAIM_REVISION_LEDGER_V09.md). Fourteen pages were opened again for the draft, fifteen for the independent review, nine for the repairs after it and twelve for the acceptance.
+Sources are the accepted readings of volumes [05](../readings/ROV_V05_DEEP_READING.md), [06](../readings/ROV_V06_DEEP_READING.md), [07](../readings/ROV_V07_DEEP_READING.md) and [08](../readings/ROV_V08_DEEP_READING.md), the [checkpoint of volume 09](../checkpoints/ROV_V09_SEMANTIC_CHECKPOINT.md), and the rows on these people in the ledgers of [persons and relationships](../ledgers/ROV_PERSON_RELATIONSHIP_LEDGER_V08.md) and of [claims](../ledgers/ROV_CLAIM_REVISION_LEDGER_V09.md). Fourteen pages were opened again for the draft, fifteen for the independent review, nine for the repairs after it and twelve for the acceptance. A reference such as V05/i0144 p3 names volume, image and panel. INFERENCE marks what is concluded from the pages, and HIGH, MODERATE and LOW say how well it is supported. PROJECT_FORM marks a spelling chosen by the project.
 
 ROV-C0124, on Alain’s respect and devotion to Oscar, has its home here, with the grades of its last revision, ROV-RV-0320, which narrows the older words “for her own sake” for the reason given above. ROV-C0105, on a quarrel older than Oscar’s command, is used from ROV-RV-0251; its home is the study of [rank, office and obligation](ROV_RANK_OFFICE_AND_OBLIGATION.md), which also treats the soldiers as a group. What Oscar does for the twelve in June follows ROV-C0098 in its revision ROV-RV-0212. The kiss stays open as ROV-Q-0064. People: Alain (ROV-P0087), Diane (ROV-P0089), the former commander (ROV-P0094), the bridegroom (ROV-P0109), the mother (ROV-P0110).

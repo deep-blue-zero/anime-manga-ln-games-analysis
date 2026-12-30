@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_ROSALIE_VALIDATION
 artifact_type: character_test_adjudication
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 date: 2026-12-30
 status: draft_noncurrent
-authority_scope: "Frozen predictions for version 1.0 of the model of Rosalie; no grade and no literary evidence"
+authority_scope: "Frozen predictions for version 1.0 of the model of Rosalie and their outcomes as retrospective consistency tests; no promotion of a rule, no grade and no literary evidence"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
 spoiler_boundary: "V09/i0207"
 canonical_home: series/the-rose-of-versailles/reconstruction/ROV_ROSALIE_VALIDATION.md
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 subject: "Rosalie (ロザリー), project person ROV-P0016"
 analysis_subject_id: null
-temporal_boundary: "V09/i0207"
+temporal_boundary: "V09/i0207; test occasions from V01/i0102 to V09/i0181"
 basis_commit: 6499a3afeb460f2f5524083aa91d8752f6c7330e
 model_version: "1.0"
 test_class: RETROSPECTIVE_CONSISTENCY_TEST
@@ -258,7 +258,8 @@ The tester audited version 1.0 and gave each of the four rules PASS_WITH_BOUND. 
 
 ## History
 
-- **Version 1.0, 2026-12-30.** Freeze of P01 to P11. No outcome has been entered.
+- **Version 1.0, 2026-12-30.** Freeze of P01 to P11. At the freeze no outcome had been entered.
 - **Outcomes, 2026-12-30.** Outcomes of P01 to P11, the check of the abstentions and the section on results were added by the tester. They concern version 1.0 of the model. The predictions were not altered.
 - **After the outcomes, 2026-12-30.** The author added the paragraph on contact between the model and the test pages, and this entry. Predictions, outcomes, judgements and the table of results are unchanged. The model has gone on to version 1.1, whose wording none of these tests concerns; what was changed, and why, stands in section 13 of the [model](ROV_ROSALIE_MODEL.md). V03/i0065 and V05/i0014 are now evidence for R04 and cannot test it again.
 - **Acceptance review, 2026-12-30.** The reviewer added the fidelity audit and this entry. In five places in the outcomes a translation was set directly beside its Japanese. Predictions, outcomes, judgements and the table of results are unchanged. Two test pages, V04/i0043 and V09/i0181, were opened once more and agree with the outcomes of P02 and P09.
+- **Final validation, 2026-12-30.** A further reader, who had neither written, tested nor accepted the model, went through the fidelity audit rule by rule and confirmed it. The header now gives the period of the test occasions and says that the record holds outcomes, and the first entry of this list speaks of the time of the freeze. Predictions, outcomes and judgements are unchanged.

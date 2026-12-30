@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ROV-G1
-version: "1.13"
+version: "1.14"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Japanese volumes 01-09 bound; volumes 01-09 admitted and inspected in full"
@@ -93,10 +93,10 @@ Each alias is bound in the private evidence plane to one immutable package diges
 | ROV-JP-V02-W01 | 194 | 710×1024 | ADMITTED 2026-12-28 | Every image, i0001–i0194 |
 | ROV-JP-V03-W01 | 211 | 1065×1536 | ADMITTED 2026-12-28 | Every image, i0001–i0211 |
 | ROV-JP-V04-W01 | 199 | 1065×1536 | ADMITTED 2026-12-28 | Every image, i0001–i0199 |
-| ROV-JP-V05-W01 | 205 | 1065×1536 | ADMITTED 2026-12-29 | Every image, i0001–i0205 |
+| ROV-JP-V05-W01 | 205 | 1065×1536 | ADMITTED 2026-12-28 | Every image, i0001–i0205 |
 | ROV-JP-V06-W01 | 165 | 1065×1536 | ADMITTED 2026-12-29 | Every image, i0001–i0165 |
 | ROV-JP-V07-W01 | 193 | 1065×1536 | ADMITTED 2026-12-29 | Every image, i0001–i0193 |
-| ROV-JP-V08-W01 | 199 | 1065×1536 | ADMITTED 2026-12-30 | Every image, i0001–i0199 |
+| ROV-JP-V08-W01 | 199 | 1065×1536 | ADMITTED 2026-12-29 | Every image, i0001–i0199 |
 | ROV-JP-V09-W01 | 210 | 710×1024 | ADMITTED 2026-12-30 | Every image, i0001–i0210 |
 
 EDITION finding `ROV-ED-01` (2026-12-28, HIGH): all nine colophons carry the same series imprint フェアベルコミックス (“Fairbell Comics”), the same title lettering, author credit 池田理代子 and publisher 株式会社フェアベル, and number the volumes 第1巻 (“Volume 1”) to 第9巻 (“Volume 9”). The colophons of volumes 03–08 add a named publisher and an address; those of volumes 01, 02 and 09 omit both. No colophon prints a date, an original publication history or a relation to another edition. The two packaging groups are therefore two digital preparations of one numbered publisher edition, at different page resolution. Continuity of story across the breaks, and the reason for volume 06's length, are checked only as each volume is admitted.
@@ -114,12 +114,12 @@ STILL_IMAGE and Japanese TEXT capability: the 710×1024 group was probed at faci
 | i0001 | COVER | Colour |
 | i0002–i0003 | TITLE_SPREAD | Colour; printed French title “Les Roses de Versailles I” |
 | i0004 | CHARACTER_INTRODUCTIONS | Colour; four entries whose claims reach beyond volume 01 |
-| i0005–i0193 | Main story | 189 page images. No contents list, chapter number, chapter title or instalment title page is printed anywhere in the volume, so section names in the reading are the project's own |
+| i0005–i0193 | Main story | 189 page images. No contents list, chapter number, chapter title or instalment title page is printed anywhere in the volume, so section names in the reading are the project's own. Many pages print a page number at the lower outer corner; those read agree with the image numbers, 82 at the lower right of i0082 and 193 at the lower left of i0193, so that even images are right-hand pages (HIGH) |
 | i0194 | PREVIEW | Volume 02; excluded from volume 01 claims, content held in the volume 02 entering freeze |
 | i0195–i0197 | ADVERTISEMENT, BACKLIST, ADVERTISEMENT | i0195 dates a bookshop opening to November 2023, the only date in the end matter. i0196 lists ベルサイユのばら (“The Rose of Versailles”) as complete in nine volumes and lists side-story collections separately. i0197 shows another work and is excluded |
 | i0198 | COLOPHON | As in `ROV-ED-01` |
 
-EDITION finding `ROV-ED-02` (2026-12-28, HIGH): the publisher's own backlist (i0196) counts the main work as nine volumes and sells the side stories apart. That supports treating volumes 01–09 as this publisher's complete main series. It does not show that volume 09 holds no side story; its own pages decide that. The advertisement date suggests a packaging date near November 2023 for this file (INFERENCE, MODERATE) and dates neither the edition nor the work.
+EDITION finding `ROV-ED-02` (2026-12-28, HIGH): the publisher's own backlist (i0196) counts the main work as nine volumes and sells the side stories apart. That supports treating volumes 01–09 as this publisher's complete main series. It does not show that volume 09 holds no side story; its own pages decide that. The packages themselves carry older modification dates: 25 April 2013 in volumes 01, 02 and 09, 8 to 14 May 2013 in volumes 03, 04 and 06, and 7 May 2014 in volumes 05, 07 and 08. The advertisement stands in volumes 01, 02 and 09 only. These three files therefore seem to have been given new end matter near November 2023 without a new date (INFERENCE, MODERATE). None of these dates is a date of the edition or of the work.
 
 ## Volume map: V02
 
@@ -218,7 +218,7 @@ The story does not run straight on from V06/i0162: V07/i0003 opens at another pl
 | i0198 | OTHER | The drawing of i0045 once more, a little smaller, without words; no evidence for an event |
 | i0199 | COLOPHON | As in `ROV-ED-01` |
 
-The story does not run straight on from V07/i0190: V08/i0003 opens elsewhere and later, among the freed men who come home, without overlap, and nothing on its first pages presupposes a scene that is missing. Even images are right-hand pages from i0050 on (HIGH, seven drawings across the fold: i0050–i0051, i0076–i0077, i0106–i0107, i0112–i0113, i0154–i0155, i0176–i0177, i0182–i0183), the blank page counted; for i0003–i0049 this follows from the unbroken numbering (INFERENCE, HIGH). The plates and the blank page most probably mark the bounds of older instalments (INFERENCE, MODERATE to HIGH); nothing is repeated or skipped at them. The stored scan numbers of volume 07 go on with 193 at i0003 and end with 200 at i0010; none is stored for i0011–i0111, and a new count runs from 006 at i0112 to 089 at i0195. This is evidence of the files, not of print, and does not show that the edition is complete. The [transaction record](checkpoints/ROV_V08_TRANSACTION.md) has the details. The break to volume 09 is tested on that volume's own pages.
+The story does not run straight on from V07/i0190: V08/i0003 opens elsewhere and later, among the freed men who come home, without overlap, and nothing on its first pages presupposes a scene that is missing. Even images are right-hand pages from i0050 on (HIGH, seven drawings across the fold: i0050–i0051, i0076–i0077, i0106–i0107, i0112–i0113, i0154–i0155, i0176–i0177, i0182–i0183), the blank page counted; for i0003–i0049 this follows from the unbroken numbering (INFERENCE, HIGH). The plates and the blank page most probably mark the bounds of older instalments (INFERENCE, MODERATE to HIGH); nothing is repeated or skipped at them. The stored scan numbers of volume 07 go on with 193 at i0003 and end with 200 at i0010; none is stored for i0011–i0110, and a new count runs from 005 at i0111, directly after the blank page, to 089 at i0195. This is evidence of the files, not of print, and does not show that the edition is complete. The [transaction record](checkpoints/ROV_V08_TRANSACTION.md) has the details. The break to volume 09 is tested on that volume's own pages.
 
 ## Volume map: V09
 
@@ -254,5 +254,6 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | ROV-SRC-E12 | 2026-12-30 | V08 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V08_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V08_TRANSACTION.md) |
 | ROV-SRC-E13 | 2026-12-29 | V09 INSPECTION_ROUTE_VERIFIED, confirmed before admission | Second file-level comparison of the packaging groups (`ROV-ED-05`); no page viewed |
 | ROV-SRC-E14 | 2026-12-30 | V09 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V09_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V09_TRANSACTION.md) |
+| ROV-SRC-E15 | 2026-12-30 | No change of state. Statements corrected: the first image of the new scan count in volume 08, the days of admission of volumes 05 and 08, the dates of the packages, the printed page numbers of volume 01 | [Final validation](audits/ROV_FINAL_VALIDATION.md) |
 
 Private receipts hold the digests, access paths and full image maps.

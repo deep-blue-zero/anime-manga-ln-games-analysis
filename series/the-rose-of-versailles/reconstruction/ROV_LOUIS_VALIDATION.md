@@ -4,11 +4,11 @@ series: the-rose-of-versailles
 artifact_id: ROV_LOUIS_VALIDATION
 artifact_type: character_test_adjudication
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 model_version: "1.0"
 date: 2026-12-30
 status: draft_noncurrent
-authority_scope: "Frozen predictions for ROV_LOUIS_MODEL version 1.0 and their outcomes as retrospective consistency tests; no promotion of a rule and no capability grade"
+authority_scope: "Frozen predictions for ROV_LOUIS_MODEL version 1.0 and their outcomes as retrospective consistency tests, with a fidelity audit of version 1.1; no promotion of a rule and no capability grade"
 subject: "Louis XVI (ルイ16世), ROV-P0006"
 analysis_subject_id: null
 state: "Louis@V04/i0038; Louis@V05/i0186; Louis@V07/i0118; Louis@V09/i0156"
@@ -30,7 +30,7 @@ do_not_use_as_literary_evidence: true
 
 ## 1. State of this record
 
-This record began as a freeze. It holds fourteen predictions and three negative controls for the [model of Louis](ROV_LOUIS_MODEL.md), version 1.0. The outcomes were entered afterwards by a tester who had not written the model. They stand under each prediction as a marked paragraph and are collected under heading 6. The wording of the predictions has not been changed. Where this record speaks of the model or the evidence map, version 1.0 is meant. Version 1.1 of both was written after these outcomes and is not tested here.
+This record began as a freeze. It holds fourteen predictions and three negative controls for the [model of Louis](ROV_LOUIS_MODEL.md), version 1.0. The outcomes were entered afterwards by a tester who had not written the model. They stand under each prediction as a marked paragraph and are collected under heading 6. The wording of the predictions has not been changed. Where this record speaks of the model or the evidence map, version 1.0 is meant. Version 1.1 of both was written after these outcomes and is not tested here; heading 7 audits its rules.
 
 ## 2. Kind of test and exposure
 
@@ -157,3 +157,19 @@ Every outcome is that of a RETROSPECTIVE_CONSISTENCY_TEST and promotes no rule.
 | 1.0 | 2026-12-30 | Freeze of fourteen predictions and three negative controls for model version 1.0; no outcomes |
 | 1.1 | 2026-12-30 | Outcomes of fourteen predictions and three negative controls entered by a tester; predictions unchanged |
 | 1.1, at acceptance | 2026-12-30 | Two sentences added under heading 1 on the version meant; predictions, outcomes and controls unchanged |
+| 1.2 | 2026-12-30 | Fidelity audit of version 1.1 of the model added as heading 7, and named under heading 1 and in the header; predictions, outcomes and controls unchanged |
+
+## 7. Fidelity audit, rule by rule
+
+The tester audited version 1.0 and gave each of the five rules PASS_WITH_BOUND, R05 on condition that it be narrowed. The reader of the final validation, who neither wrote, tested nor accepted the model, audited version 1.1 on 2026-12-30 against the evidence map, the page notes, the ledgers and six pages (V02/i0159, V05/i0183, V06/i0039, V09/i0070, V09/i0089 and V09/i0126). An audit compares a rule with its evidence. It is no test and promotes nothing.
+
+| Rule | Version 1.1 | Bound |
+|---|---|---|
+| R01 | PASS_WITH_BOUND | carried toward Antoinette for love and hurt, and toward Fersen for what Louis knows; that he tells a third person is LOW; the public charge stands beside the rule only as an analogy; his answer on the scaffold (V09/i0154) speaks against any wider form |
+| R02 | PASS_WITH_BOUND | carried from the council on the debts to the spring of 1791, and at Varennes; which of the three responses comes is LOW to MODERATE; that the side which asks gets no answer is seen once; the banishment of the judges goes against the rule and is known by caption only; no forecast on the sanction of the constitution |
+| R03 | PASS_WITH_BOUND | carried before her confession by two shown occasions, only one of which has the whole course from objection to consent; untested |
+| R04, for Fersen | PASS_WITH_BOUND | carried by two scenes in which nobody argues, with a third in which a further reason is at work; that a named bond holds him is untested |
+| R04, for anybody else | INSUFFICIENT_EVIDENCE for a rule | all three refusals concern Fersen; the model grades this use LOW |
+| R05 | PASS_WITH_BOUND | carried for small matters that nobody disputes and that are his to settle; the last condition was drawn from the page that broke the rule, and the narrowed form is untested |
+
+At Varennes Antoinette asks for time and Louis for rest (V09/i0089 p4–p5). The model and the evidence map now say so. The outcome of P11 calls the rest her wish; it stays as it was entered, and its label does not depend on this.

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_BERNARD_CHATELET_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Bernard Châtelet, also as the Black Knight, in the nine supplied volumes; with his mother and his noble father, who are known through him; home of ROV-C0086 and ROV-C0096"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
@@ -29,7 +29,7 @@ The strongest rival says that there is no such man to be weighed: Bernard is the
 
 ## 2. Who he is, and how far he can be known
 
-The volumes print his name as ベルナール・シャトレ; “Bernard Châtelet” is this project’s rendering (PROJECT_FORM). He is a dark-haired man who introduces himself as a newspaper reporter in Paris (V02/i0149 p4). He is treated as fiction, and nothing outside the nine volumes is used here. Robespierre and Saint-Just, who bear historical names, appear only as his friend and as the relative whom he hides.
+The volumes print his name as ベルナール・シャトレ; “Bernard Châtelet” is this project’s rendering (PROJECT_FORM). He is a dark-haired man who introduces himself as a newspaper reporter in Paris (V02/i0149 p4). He is treated as fiction, and nothing outside the nine volumes is used here. Robespierre and Saint-Just, who bear historical names, appear only as his friend and as the relative whom he hides. A reference such as V02/i0149 p4 names volume, image and panel, and c marks a caption. INFERENCE marks what is concluded from the pages, and HIGH, MODERATE and LOW say how well it is supported.
 
 He is seen from an accident in volume 02 (V02/i0143) to the hour after the death of André Grandier in volume 08 (V08/i0148 p5). Volumes 01 and 06 do not contain him. In the second half of volume 04 a robber who calls himself 黒い騎士 (“the Black Knight”) breaks into nobles’ houses (V04/i0111). A reader of that volume learns that he has black curls, takes mainly jewels and guns, and is bold; who he is the volume does not say. Volume 05 tells it at his bedside. Rosalie, who has shot him, knows in the Black Knight the man who was kind to her when the woman who had brought her up died (V05/i0041 p1), and Oscar supplies the name: 「ベルナール・シャトレとかいったな いつか酒場であった」 (“Bernard Châtelet, was it not? We met once in a tavern”) (V05/i0041 p3). He had been reporter and robber together, and the deeds of volume 04 are used here as his.
 
@@ -57,7 +57,7 @@ Then men threw open the door and took the house away. He begins to say why, and 
 
 These two people are known through him alone. The mother, who is not named, died when he was about five; in a wounded sleep he sees her in white among flowers and calls 「ママン！」 (“Maman!”) (V05/i0040 p1). Of the father there are his rank, his family, his power, the gift and its withdrawal. Whether he lives and what he felt cannot be said, and no trait of Bernard’s can be traced to him.
 
-What tells most about Bernard is how carefully he reports. He was five, 「たしか」 (“I believe”). Whether his mother was happy all the same in her own way, 「それはわからない」 (“That I do not know”) (V05/i0094 p3). The man who tells Oscar what all nobles are admits that he cannot tell what one woman felt in one noble’s house.
+What tells most about Bernard is how carefully he reports. He was five, 「たしか」 (“I believe”) (V05/i0095 p1). Whether his mother was happy all the same in her own way, 「それはわからない」 (“That I do not know”) (V05/i0094 p3). The man who tells Oscar what all nobles are admits that he cannot tell what one woman felt in one noble’s house.
 
 At the river this care gives way. He turns his face into the pillow, and what he says, in tears, is no longer a report: 「つめたい！つめたい つめたい!!」 (“Cold! Cold, cold!!”) (V05/i0096 p2–p3). Danger in the present he meets otherwise. As a prisoner he takes death for certain and wants to be handed over at once (V05/i0048 p4; V05/i0066 p2; V05/i0089 p3), and the one fear that he is shown to think is that 「なにもかもむだになってしまう」 (“everything will have been for nothing”) (V05/i0025 p6). Open fear belongs to the child in the river, and Rosalie alone sees it; before Oscar danger comes out as noise (INFERENCE, MODERATE). What Oscar does see in tears is his account of Robespierre’s childhood (V05/i0045).
 
@@ -79,11 +79,11 @@ He overlooks whom he is talking to. Oscar smiles and says that if something is t
 
 If nearness always bound him, three people would have fared better.
 
-As the Black Knight, with Oscar behind him, he drives his horse into the grounds of her own house and lays hold of Rosalie as a hostage (V04/i0185 p4–i0187 p2). The old nurse bites his arm and tells him to take her instead. He kicks her over: 「デブは足手まといになるだけだ」 (“A fat one would only be a drag on me”) (V04/i0187 p5). She is a commoner, a servant, and brave.
+As the Black Knight, with Oscar behind him, he drives his horse into the grounds of her own house and lays hold of Rosalie as a hostage (V04/i0185 p4–i0187 p2). The old nurse bites his arm and tells him to take her instead. He kicks her over: 「デブは足手まといになるだけだ」 (“A fat one would only be a drag on me”) (V04/i0187 p5). She is a commoner and a servant, and has just offered herself in Rosalie’s place.
 
 He carries off Rosalie, who has fainted. She is locked up in the Palais-Royal, and a scrap of her dress is used to draw Oscar there (V05/i0010; V05/i0017 p3). When she shoots him he gasps that she of all people should shoot (V05/i0033 p4), and on waking he says 「お…おまえ……」 (“Y … you ……”) to her in the same way. He may have known all along that he was holding the girl from the grave (MODERATE). It is she who begs his pardon, for hurting someone to whom she owes ご恩 (“kindness received”) (V05/i0041 p1). Of her captivity neither says a word at his bedside then, nor when he asks her to marry him. He comes near it once, in a threat to make her his hostage 「もういちど」 (“once more”) (V05/i0072 p4).
 
-When he saw that he had been trapped he swung a whip across André’s face (V04/i0183 p3–p5); whether he meant to punish the man who had used his name or only to get away is not shown. Oscar, holding a pistol to his side, tells him what he has done: 「きさまはアンドレの片目をつぶした」 (“You destroyed one of André’s eyes”) (V05/i0021 p1). He looks at her, a drop on his face, and is silent; no word of his about the eye is recorded. In fairness, André later took off the bandage against the doctor’s order to go after Oscar (V05/i0016); nobody is shown to tell Bernard.
+When he saw that he had been trapped he swung a whip across André’s face (V04/i0183 p3–p5); whether he meant to punish the man who had used his name or only to get away is not shown. Oscar, holding a pistol to his side, tells him what he has done: 「きさまはアンドレの片目をつぶした」 (“You destroyed one of André’s eyes”) (V05/i0021 p1). He looks at her, a drop on his face, and is silent; no word of his about the eye is recorded. André later took off the bandage against the doctor’s order to go after Oscar (V05/i0016); nobody is shown to tell Bernard.
 
 Yet it was André who kept the same injury from him. When Oscar raised a whip over the thief to do the same to him, André seized her wrist: 「個人的なうらみはわすれろ」 (“Forget the personal grudge”) (V05/i0036 p1–i0037 p3). He carried the man home on his arm (V05/i0039 p3) and held him down in bed so that the wound should close, and got for it 「さわるなっ!! どうせ死刑だ ほっといてくれ」 (“Don’t touch me!! It’s death for me anyway, leave me alone”) (V05/i0048 p4). Whether Bernard knows who held the whip back is not shown. When André lies dead, Bernard stands before him with his tall black hat in both hands and says: 「市民[シトワイヤン]…… アンドレ・グランディエ……」 (“Citizen …… André Grandier ……”) (V08/i0148 p3). From him it is a high honour, though André is not heard to call himself so in that volume. If he thinks of the eye, or of anything that he owes this man, the page does not say so.
 
