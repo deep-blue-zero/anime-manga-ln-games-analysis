@@ -33,6 +33,7 @@ All these contexts belong to one model family. No person who reads Japanese has 
 |---|---|---|---|
 | [Study of Hiroshi Nohara and Kawaguchi](#study-of-hiroshi-nohara-and-kawaguchi) | Not accepted: 3 blocking, 13 material, 11 minor items | Accepted after twelve listed changes, all entered | 14, 14 |
 | [Analysis of Japanese expression and page form](#analysis-of-japanese-expression-and-page-form) | To be revised: 1 blocking, 15 material, 17 minor items | Accepted after fourteen listed changes, all entered | 14, 14 |
+| [Portrait of Hiroshi Nohara](#portrait-of-hiroshi-nohara) | SELF-CONTAINMENT PASS; FIDELITY FAIL: 2 blocking, 14 material, 18 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after ten listed changes, all entered | 13, 12 |
 | [Portrait of Kawaguchi](#portrait-of-kawaguchi) | SELF-CONTAINMENT PASS; FIDELITY FAIL: 1 blocking, 14 material, 7 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after five listed changes, all entered | 14, 14 |
 | [Portrait of Shisugi Haruka](#portrait-of-shisugi-haruka) | SELF-CONTAINMENT PASS with three gaps; FIDELITY FAIL: 2 blocking, 14 material, 11 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after fifteen listed changes, all entered | 14, 14 |
 
@@ -47,6 +48,12 @@ All these contexts belong to one model family. No person who reads Japanese has 
 [Document](../studies/HNL_JAPANESE_EXPRESSION_AND_PAGE_FORM_ANALYSIS.md). The first version concluded that Hiroshi lacks an occasion more than a voice. Its own scenes and the twenty chapters of misjudgement contradict this, since he speaks to the person again in sixteen of them, and the conclusion was withdrawn; the reason of his silence is now called unresolved. The spoken approval of 45, the cry of 133, the plain words of 69 and the whole of 131 had been left out and are now part of the argument. Several remarks on Japanese were corrected (よかったな, だろ, 実は, the trailing が, 帰っていただける), and no drawn sign is given a fixed meaning any longer. Of the thirty-three items thirty-one were adopted and two qualified.
 
 **Not covered.** The second half of the thesis, that he does not say what others have done to him, was not counted. The remarks on Japanese were checked by a second reader of the same kind and by no person. The type inside two balloons and the owner of two balloons in 69 rest on one look at the page.
+
+## Portrait of Hiroshi Nohara
+
+[Document](../studies/HNL_HIROSHI_NOHARA_MONOGRAPH.md). The first version opened with a gift that is none: on the roof in 28 he proposes to swap the shrimp, and it is refused. It then made one habit of food given for somebody's sake and a misjudgement passed over. The two meet in three chapters only (21, 28, 61). The thesis now keeps the silence about people as a tendency, nineteen of twenty chapters, and the purpose kept back as a hypothesis from five; no page connects his silence with food. The statement that he never appeals to a rule again was corrected by 132. The table of principles was counted anew from the ledgers: 43 general, 23 for a kind of dish or situation, 7 for one meal, 73 in all. Thirteen shortened or displaced quotations were restored or explained. Of the thirty-four items thirty were adopted and four qualified.
+
+**Not covered.** The sorting of the twenty misjudgements was tested on the pages of six chapters. The sorting of business aims outside V14 and his conduct at work after chapter 90 rest on one reader. The minor items were not compared with pages again.
 
 ## Portrait of Kawaguchi
 
