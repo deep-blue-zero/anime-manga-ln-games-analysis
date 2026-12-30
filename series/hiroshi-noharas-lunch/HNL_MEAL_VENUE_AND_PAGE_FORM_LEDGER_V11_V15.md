@@ -533,7 +533,7 @@ Witness for every bare locator: HNL-JP-V15-W01. Japanese forms are EXACT_VERIFIE
 | Form records | 40 | No new row |
 | Patterns | 10 with a number | Five patterns are continued in the [table below](#v15-continuation-of-the-cumulative-tables) |
 | Volumes entered | 5 of 5 | V11 to V15 |
-| Next free IDs | HNL-M-0136, HNL-SP-0074, HNL-V-0031, HNL-F-0041, HNL-FP-0011, HNL-MR-017, HNL-MH-029 | none used beyond V15 |
+| Next free IDs | HNL-M-0136, HNL-SP-0074, HNL-V-0031, HNL-F-0041, HNL-FP-0011, HNL-MR-017, HNL-MH-030 | none used beyond V15 |
 
 ### V15 meals
 
@@ -565,7 +565,7 @@ Coded by the [fields above](#record-schemas).
 | HNL-M-0134; 134 | OCCASION: a trip to Nagoya (i0125 P1–P2) | UNSTATED (i0126 P1); STATED_GROUND: a favourite of some years (i0125 P2–P5) | Price of the dish NOT_SHOWN. 12:32: GROUND for staying (i0136 P2); the head's order ends it (i0137 P4) | For the dish NONE_NAMED; for coffee to take his ease (i0136 P3): MISSED (i0138 P2), MOOD | Alone. ABSENT | NONE | NO_CASE. NORM: none aloud | EMPTY_DRAWN, STATED (i0136 P1) | THOUGHT_ONLY | SPOILED_FOR_HIM, weak: called back before the coffee, the meal eaten (i0137 P3–i0138 P4) |
 | HNL-M-0135; 135 | OCCASION: Kawaguchi's contract (i0140 P1–P2, i0141 P5) | DISPLAY: smell and sign, after three shops fall away (i0143 P4–i0145 P7); DISPLAY: the board (i0146 P1), for Kawaguchi his order (P4) | 800 yen: no ground stated; 1,200 yen: not mentioned (i0146 P1). A queue: LIMIT (i0144 P5) | To celebrate (i0141 P5): MET (i0153 P5–P6), MOOD | With Kawaguchi, whom he treats. ABSENT | NONE printed; every thought is Kawaguchi's | TOLD: what the treat is for (i0141 P5), not why the same dish (i0146 P4). NORM: none | NOT_SHOWN | NONE | INTACT, plain |
 
-**Who begins a lunch.** By the rule of [section 7.2 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#72-who-begins-a-lunch) another person begins it in one chapter of V15, 127. The ruling was written before the notes of the specialist and the reviewers were opened. The occasions of 130, 134 and 135 are no persons, the video of 128 addresses an audience, and in 129 Hiroshi has asked for a stop before the driver offers company. V11 to V15 have none, two, three, three and one: nine in forty-five chapters, and with the sixteen of V01 to V10 twenty-five in all. Without 127 it would be eight, with 128 ten. The semantic checkpoint after V15 applies the threshold.
+**Who begins a lunch.** By the rule of [section 7.2 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#72-who-begins-a-lunch) another person begins it in one chapter of V15, 127. The ruling was written before the notes of the specialist and the reviewers were opened. The occasions of 130, 134 and 135 are no persons, the video of 128 addresses an audience, and in 129 Hiroshi has asked for a stop before the driver offers company. V11 to V15 have none, two, three, three and one: nine in forty-five chapters, and with the sixteen of V01 to V10 twenty-five in all. Without 127 it would be eight, with 128 ten. The semantic checkpoint after V15 has applied the threshold; the result is open (see the totals below).
 
 ### V15 stated principles
 
@@ -643,7 +643,7 @@ The rows HNL-MA-005 and HNL-MA-006 are unchanged.
 | Administrative ID | State after V15 |
 |---|---|
 | HNL-MA-001 | V01–V15 INSPECTED |
-| HNL-MA-002 | CONFIRMED FOR V01 TO V15 as to format and premise; in ch. 54 the lunch told is not Hiroshi's. Whether the stated rules guide him is answered by HNL-C0001 in the wording of HNL-R0093 and by the code-of-conduct study, if the semantic checkpoint orders one |
+| HNL-MA-002 | CONFIRMED FOR V01 TO V15 as to format and premise; in ch. 54 the lunch told is not Hiroshi's. Whether the stated rules guide him is answered by HNL-C0001 in the wording of HNL-R0093 and by the chapter on the code in the portrait of Hiroshi; the semantic checkpoint after V15 orders no separate study |
 | HNL-MA-003 | CLASSIFIED FOR V07 TO V15: six colour pages of a cover gallery in each, no story (HNL-SRC-04) |
 | HNL-MA-004 | VERIFIED FOR V01 TO V15 |
 
@@ -651,9 +651,13 @@ The rows HNL-MA-005 and HNL-MA-006 are unchanged.
 |---|---|---|
 | HNL-M-0013 | "will take the seafood bowl next time (i0070 P6); not mentioned in later chapters" | mentioned and carried out in 130, recalled in 135 (i0056 P3–P6, i0059 P4, i0143 P5–P6, i0146 P5) |
 | HNL-SP-0023 | without a later occasion | first later occasion 135; the wording in force is that of the first ledger, "a guest does not order something dearer than his senior host" |
+| HNL-SP-0060 in 99 (V11 rows) | RESTATED in 99, in the word of 67 | APPLIED_UNSTATED. V11 i0149 P2 says why this bowl looks good and states no rule; only the word ひと手間 ("a little extra trouble") returns from V08 i0068 P2. The wording of HNL-C0001 is not affected |
+
+**Totals closed by the semantic checkpoint after V15.** Another person begins the lunch in 25 of 135 chapters, nine of them in V11 to V15 (101, 107, 110, 112, 115, 118, 121, 122, 127). By the threshold fixed after V10 this leaves open whether the increase of V06 to V10 lasted, and the question is closed as not answerable. 114 is not counted: Hiroshi thinks of lunch by himself and then recalls a recommendation (V13 i0089 P3, i0090 P3–P5). Another person settles the restaurant in 2, 13 and 17 chapters of the three blocks of five volumes. This describes how the chapters are built and is no claim about Hiroshi. The purposes of V11 to V13, coded by one analyst from the records, are in [section 7.2](checkpoints/HNL_SEMANTIC_CHECKPOINT_V15.md#72-purposes-and-outcomes). Those who cook or serve hear praise beyond a formula in 27 of 135 chapters. The settled answers to the volume questions of V11 to V15 follow the principal in 44 of 45 chapters and count as no independent confirmation ([section 8.2](checkpoints/HNL_SEMANTIC_CHECKPOINT_V15.md#82-specialists-and-principals)).
 
 ### V15 history
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | HNL-MH-028 | 2026-12-30 | V15 entered | Nine meals, nine comparison rows, one principle, no new venue and one new venue state, no form, 21 lines in the continuation table, four administrative states and two corrections to earlier rows, in the [V15 checkpoint](checkpoints/HNL_V15_CHECKPOINT.md). After the closure review the comparison row of 131 and the paragraph on sayings without a row were completed (`V15/C-76`, `V15/C-80`) |
+| HNL-MH-029 | 2026-12-30 | Semantic checkpoint after V15 | One correction (HNL-SP-0060 in 99), HNL-MA-002 brought up to date, totals closed at chapter 135. No other row changes |

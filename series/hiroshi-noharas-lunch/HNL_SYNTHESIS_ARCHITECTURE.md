@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: HNL-G1
-version: "1.5"
+version: "1.6"
 status: canonical
-authority_scope: "One-lane episodic food-manga longitudinal architecture and derived-use contract, amended after the first-volume review and the semantic checkpoints after V05 and V10"
+authority_scope: "One-lane episodic food-manga longitudinal architecture and derived-use contract, amended after the first-volume review and the semantic checkpoints after V05, V10 and V15"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_SYNTHESIS_ARCHITECTURE.md
 supersedes: []
@@ -35,7 +35,7 @@ The parent work is a boundary, not a second lane. This repository holds no ク�
 
 Day-one homes: method, architecture, source inventory, [person/relationship ledger](HNL_PERSON_RELATIONSHIP_LEDGER.md), [meal, venue and page-form ledger](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md), [claim ledger](HNL_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](HNL_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, expression and qualification schemas. The meal/venue/page-form ledger exists because every V01 chapter carries a choice, a venue, a dish, assertions about taste and food-centred page devices. Its centre is one meal row and one comparison row per chapter; principles, venues, forms and patterns have separate rows only where they reach beyond a single meal. Neither ledger replaces full prose. From V02 onward each volume's records form their own block. Each ledger is held in files of five volumes. A new file opens in the transaction of the semantic checkpoint before its first volume and begins with the schemas and the state in force; the earlier file then closes, and a later correction to one of its rows is entered in the new file under the row's ID. Cumulative tables name chapters, so that they can be cut at the end of any volume.
 
-Future `readings/` holds each volume's full argument. `checkpoints/` holds each volume's transaction record and the V05, V10 and V15 semantic checkpoints; `studies/` holds earned character, relationship, code-of-conduct and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
+Future `readings/` holds each volume's full argument. `checkpoints/` holds each volume's transaction record and the V05, V10 and V15 semantic checkpoints; `studies/` holds earned character, relationship and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
 
 ## 3. Sixteen-duty contract
 
@@ -74,7 +74,7 @@ Future `readings/` holds each volume's full argument. `checkpoints/` holds each 
 | Japanese speech, monologue and register | Source-verified expression samples | Written-expression interpretation; monologue tested against conduct; no performed voice | initialized |
 | Episode structure and page form | Page-form and lettering records plus full prose | Edition-qualified formal account mandatory | initialized |
 | Running gags and motifs | Cumulative pattern table with rule, chapters, counterexamples and doubtful chapters | Patterns justified, not assumed | initialized at V01 |
-| Eating, alcohol, health, money, gender norms and workplace ethics | Material CONTEXT/ETHICS claims | Specialist only if independent recurring work emerges; no advice or diagnosis | deferred; standards framed by gender occur in V01 chapters 1, 2, 5 and 7, so a question opens if V02 repeats them |
+| Eating, alcohol, health, money, gender norms and workplace ethics | Material CONTEXT/ETHICS claims | Specialist only if independent recurring work emerges; no advice or diagnosis | no specialist; standards framed by gender were followed under HNL-Q0013, which is closed, and receive one paragraph in the integrated synthesis |
 | Parent-work intertext | Claim ledger INTERTEXT claims | Account of references that the pages mark; comparison only under a new lane | deferred to the first marked reference in a chapter |
 | Reconstruction | Prospective coverage plus §7 | Derived models only when evidence is adequate | NOT_READY |
 | Parent work, adaptations, translations, outside restaurant data | Excluded | Not applicable without a separate source and assignment | N/A |
@@ -104,7 +104,7 @@ A reduced configuration is not pre-approved for any unit type, including chapter
 
 ## 5. Substantive studies
 
-Assess individual portraits at the qualification gate below. The title character is the evident subject on the title's evidence alone; that is a reason to assess that character first, not a qualification. A directed relationship study needs independent evidence for each side, consequential change and an explanatory question. The stated code may earn its own study if principles recur and conduct tests them across volumes. A small case may remain a bounded section. The semantic checkpoint after V10 names one relationship study, Hiroshi and Kawaguchi (`studies/HNL_HIROSHI_KAWAGUCHI_RELATIONSHIP_STUDY.md`), to be written after V15. A venue study is not planned.
+Assess individual portraits at the qualification gate below. The title character is the evident subject on the title's evidence alone; that is a reason to assess that character first, not a qualification. A directed relationship study needs independent evidence for each side, consequential change and an explanatory question. The stated code may earn its own study if principles recur and conduct tests them across volumes. A small case may remain a bounded section. The semantic checkpoint after V10 names one relationship study, Hiroshi and Kawaguchi (`studies/HNL_HIROSHI_KAWAGUCHI_RELATIONSHIP_STUDY.md`), to be written after V15. Its question, restated by the semantic checkpoint after V15, is what each of the two keeps back from the other and whether it matters later. The [semantic checkpoint after V15](checkpoints/HNL_SEMANTIC_CHECKPOINT_V15.md#12-role-gaps-and-readiness-of-the-later-products) adds one analysis of Japanese expression and page form (`studies/HNL_JAPANESE_EXPRESSION_AND_PAGE_FORM_ANALYSIS.md`) and gives the question, the decisive chapters, the rival and the limits of every later product. The stated code earns no study of its own, because V11 to V15 brought no independently coded return of a stated rule; it is a chapter of the portrait of Hiroshi. Working life, the choice of lunch and the venues are sections of the integrated synthesis. A venue study is not planned.
 
 The mature corpus must account for character and choice, directed relationships, ordinary working life, any stated code against conduct, Japanese expression and monologue, depicted food and venues, and episodic page form. The food, venue and page-form responsibilities are mandatory because the supplied comic is the only evidence of the meals; they do not require isolated documents if substantial integrated sections explain them. A role-gap review records the carrying sections and a reason when separate specialists are unnecessary.
 
@@ -126,10 +126,10 @@ Production order: source binding and authorized OPEN run → volume 01 reading w
 | Admission | Exact witness and ordered map, adequate image/Japanese route, owner scope and OPEN state |
 | Unit completion | Full causal and counterreading prose, page coverage, required updates and exit freeze |
 | First-volume architecture review | Episodic format, chapter grammar, monologue weight and the lunch premise checked against volume 01; stated-principle, venue and price/time homes confirmed, narrowed or retired with a recorded reason. PASSED WITH AMENDMENTS, 2026-12-28 ([review](audits/HNL_V01_ARCHITECTURE_REVIEW.md)) |
-| Semantic checkpoints after V05, V10 and V15 | An independent context recomputes claims, confidence and pattern counts over all volumes read, checks specialist rotation, assesses recurring people for qualification, judges ledger size and repeats the policy's review questions; recorded as `checkpoints/HNL_SEMANTIC_CHECKPOINT_VNN.md`. V05: PASSED WITH AMENDMENTS, 2026-12-28 ([record](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md)). V10: PASSED WITH AMENDMENTS, 2026-12-29 ([record](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md)) |
+| Semantic checkpoints after V05, V10 and V15 | An independent context recomputes claims, confidence and pattern counts over all volumes read, checks specialist rotation, assesses recurring people for qualification, judges ledger size and repeats the policy's review questions; recorded as `checkpoints/HNL_SEMANTIC_CHECKPOINT_VNN.md`. V05: PASSED WITH AMENDMENTS, 2026-12-28 ([record](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md)). V10: PASSED WITH AMENDMENTS, 2026-12-29 ([record](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md)). V15: PASSED WITH AMENDMENTS, 2026-12-30 ([record](checkpoints/HNL_SEMANTIC_CHECKPOINT_V15.md)) |
 | Sequential completion | Actual authorized coverage; volume 15 as the latest supplied volume is not a series-completion claim |
 | Parent-work boundary | No parent-work fact in any accepted record; intertext limited to what the pages show; any comparison only under an admitted parent-work lane and owner-defined scope |
-| Code-of-conduct reconciliation | Stated principles reread against all checked conduct and exceptions at their own horizons; patterns supported, contested or abandoned explicitly; written as one bounded study after V15 on what returns when rules do not, or as a chapter of the portrait of Hiroshi if V11 to V15 add no independently coded return |
+| Code-of-conduct reconciliation | Stated principles reread against all checked conduct and exceptions at their own horizons; patterns supported, contested or abandoned explicitly; written as a chapter of the portrait of Hiroshi on what returns when rules do not, since V11 to V15 added no independently coded return ([decision](checkpoints/HNL_SEMANTIC_CHECKPOINT_V15.md#6-principles-against-conduct)) |
 | Longitudinal reconciliation | Person, knowledge, edges, expression, meal/venue/page-form patterns and claims align to one horizon |
 | Specialist readiness | Role-gap and evidence audit; working-life context and channel limits stated |
 | Specialist convergence | Conflicting person/relationship/code/formal claims compared; absent specialists explained |
@@ -140,7 +140,7 @@ Production order: source binding and authorized OPEN run → volume 01 reading w
 
 ## 7. Reconstruction pathway and evaluation
 
-The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY; no subject or model exists.
+The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY: three untested, noncurrent drafts exist, as the entrypoint states.
 
 Capture per subject and state: volume/witness/chapter horizon, situation and stakes (including time, money and company), interlocutor, speech, behavior, monologue, report, observer role and inference, locator, reading and claim route, Japanese status, counterevidence and limits. Comic rendering is an observation channel, not direct mind access, and monologue is self-presentation to be tested against conduct. Ordinary working contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps.
 
@@ -156,7 +156,7 @@ Generated dialogue, scenes and predictions remain synthetic outputs, never sourc
 
 ## 8. Lifecycle and preserved history
 
-EVOLVING since the first-volume architecture review. Review next at the V15 semantic checkpoint, at source-earned structural boundaries, on any new source or edition, at sequential completion, before specialists and synthesis, and before release.
+EVOLVING since the first-volume architecture review. The semantic checkpoint after V15 has reviewed it. Review next at source-earned structural boundaries, on any new source or edition, at sequential completion, before specialists and synthesis, and before release.
 
 Role-gap results use SATISFIED/PARTIALLY_SATISFIED/MISSING/MISROUTED/TOO_THIN/NOT_APPLICABLE with exact home, evidence, impact and repair owner. Extend only for independent recurring evidence or retrieval need; backfill material gaps, not cosmetic symmetry.
 
@@ -170,10 +170,11 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.3 | 2026-12-28 | Semantic checkpoint after V05 passed. Ledgers held in files of five volumes; depicted-food record and three comparison columns retired; comparison fields for named aims, beliefs about people and words to other people; second specialist rotation with one coding question; no routine forecasts; entering state may link to the tables at the end of V05. Method moves to 1.3 with it |
 | 1.4 | 2026-12-29 | Semantic checkpoint after V10 passed. Third specialist rotation; one first-stage question for the reviewer; no forecasts; volume blocks last in the ledgers for V11 to V15; V15 and three chapters withheld from the author of a model; one relationship study and one bounded code-of-conduct study named, venue study dropped. Method moves to 1.4 with it |
 | 1.5 | 2026-12-30 | V14 closed. Chapter 122 added to the scenes withheld from the author of a model, by the rule of section 8.6 of the semantic checkpoint after V10; no other rule changes, and the method stays at 1.4 |
+| 1.6 | 2026-12-30 | Semantic checkpoint after V15 passed. Study of the code of conduct replaced by a chapter of the portrait of Hiroshi; one analysis of Japanese expression and page form named; question of the study of Hiroshi and Kawaguchi restated; readiness of every later product recorded; ledgers closed except for corrections, qualification records and errata. The method stays at 1.4 |
 
 ## 9. Execution and retrieval
 
-Source and edition mapping uses BOUNDED_STANDARD. Readings and interpretive state use SUBSTANTIVE_ANALYSIS. Architecture, checkpoints, monographs, relationship, code-of-conduct and formal studies and models use DEEP_SYNTHESIS. Final propagation-sensitive convergence or adversarial review may use PREMIUM_QUALITY_FIRST with a stated rationale.
+Source and edition mapping uses BOUNDED_STANDARD. Readings and interpretive state use SUBSTANTIVE_ANALYSIS. Architecture, checkpoints, monographs, relationship and formal studies and models use DEEP_SYNTHESIS. Final propagation-sensitive convergence or adversarial review may use PREMIUM_QUALITY_FIRST with a stated rationale.
 
 A local executor with verified STILL_IMAGE and Japanese TEXT access owns readings and cumulative state. Fresh grounded synthesis is preferred for major retrospective work, and the local integrator verifies source completion and preserves full arguments. Housekeeping, discovery and evaluator agents keep their separate authority. The bootstrap used metadata access only.
 

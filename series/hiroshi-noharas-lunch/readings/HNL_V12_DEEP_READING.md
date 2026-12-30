@@ -20,6 +20,8 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 # Style of Hiroshi Nohara's Lunch V12 — An answer about work
 
+**Erratum, 2026-12-30.** The account of chapter 100, with sections 4 and 13, gives moderate strength to the inference that Hiroshi means himself by the words of his song. The same song is sung again in chapter 112, where the driver takes it for a taste that they share (V13 i0061 P2–P3). A favourite song is therefore a stronger rival than the reading allows, and the inference is of low to moderate strength. The corrected row is HNL-PC-0019 in the [person ledger](../HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md#v15-correction-of-an-earlier-row), and the text below is unchanged.
+
 **Status.** This is the principal analyst's reading after reconciliation. The [V12 checkpoint](../checkpoints/HNL_V12_CHECKPOINT.md) records who inspected what, every disposition and the open obligations.
 
 **What review changed.** The opening section rests on the same two chapters as in the draft, but now carries what limits them: the students' last thought (`V12/C-41`), the chef's praise to Hiroshi's face (`V12/C-01`, `V12/C-43`), and a call that leaves him little choice (`V12/C-02`). Section 10 says openly that 108 goes against HNL-C0017, which receives a limit (`V12/C-07`, `V12/C-55`). 107 is discussed under HNL-C0003 (`V12/C-03`, `V12/C-47`). Section 12 no longer counts forecasts and reports separately what the last pages do to the food, to what followed from it and to his mood (`V12/S3-13`). The closure review corrected section 8 on what he answers under suspicion (`V12/C-70`, `V12/C-71`) and section 10 on his waking in 108 (`V12/C-73`).

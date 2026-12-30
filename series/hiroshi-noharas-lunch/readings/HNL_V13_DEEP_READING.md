@@ -20,6 +20,8 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 # Style of Hiroshi Nohara's Lunch V13 — A mistake admitted aloud
 
+**Erratum, 2026-12-30.** The account of chapter 112 leaves out that the two men sing the song of chapter 100 together in the cab and that Ōgata welcomes a shared liking for 演歌 ("enka", i0061 P2–P3). This stands directly before Hiroshi's thought that the driver has opened up (i0061 P4), as a second ground beside the talk about family. The row is HNL-E-0138 in the [person ledger](../HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md#v15-state), and the text below is unchanged.
+
 **Status.** This is the principal analyst's reading after reconciliation. The [V13 checkpoint](../checkpoints/HNL_V13_CHECKPOINT.md) records who inspected what, every disposition and the open obligations.
 
 **What review changed.** The opening section keeps its subject, one panel of 112, and now says why one panel names the volume (`V13/C-01`). It separates the two corrections that Hiroshi receives there (`V13/C-05`), reports the praise that he gives Mao, who had not waited for an answer (`V13/C-03`, `V13/C-41`, `V13/C-70`, `V13/C-71`), names the older sentences that come nearest (`V13/C-04`) and limits one explanation to 117 (`V13/C-02`, `V13/C-40`). Section 6 no longer presents the ways in which his fear ends as new (`V13/C-08`). In section 7 two chapters, and not five, show a yes that leaves something out (`V13/C-11`, `V13/C-43`). Section 8 and chapter 113 give the reason that Akushion himself names first (`V13/C-12`), and section 12 says who owes the money for the failed challenge (`V13/C-45`).
