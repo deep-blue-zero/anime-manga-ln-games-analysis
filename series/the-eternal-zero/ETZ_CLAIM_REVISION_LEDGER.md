@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_CLAIM_REVISION_LEDGER
 artifact_type: claim_revision_ledger
 generation: ETZ-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Claim, open-question and forecast history schemas and controls; no literary conclusion"
 source_boundary: "Japanese manga volumes 01-05 metadata verified; no narrative admission or inspection"
@@ -18,9 +18,9 @@ do_not_use_as_current_authority: false
 
 | Control | Current value |
 |---|---|
-| Claims / questions / predictions | 0 / 0 / 0 |
+| Claims / questions / predictions | 0 / 1 / 3 |
 | Admitted source horizon | NONE |
-| Referent of 0 | OPEN_QUESTION; to be opened as the first question record at the first authorized reading |
+| Referent of 0 | OPEN_QUESTION; opened as ETZ-Q0001 before the first page |
 | Historical accuracy claims | OUT_OF_SCOPE |
 | Novel, film, reception, adaptation or summary claims | OUT_OF_SCOPE |
 
@@ -38,7 +38,23 @@ Prediction: `prediction_id | frozen_horizon | forecast | grounding_claims | conf
 
 Record IDs run `ETZ-C0001` for claims, `ETZ-CR0001` for revisions, `ETZ-Q0001` for questions and `ETZ-PR0001` for predictions.
 
-No literary rows exist.
+## Questions
+
+| question_id | opened_horizon | issue | competing answers at opening | diagnostic requirement | affected claims | disposition | closing horizon |
+|---|---|---|---|---|---|---|---|
+| ETZ-Q0001 | Before V01 i0001 | What 0 names in the work, and what is called eternal (永遠) | An aircraft; a person or nickname; a number, rank, count or date; a state; several of these; nothing the pages explain | Wording or a clear image-and-text link on an inspected page | none | none | OPEN |
+
+## Predictions
+
+The full wording, confidence, falsifier and exposure limits are in the [volume 01 entering freeze](checkpoints/ETZ_V01_ENTERING_FREEZE.md#forecasts).
+
+| prediction_id | frozen_horizon | forecast | prospective credit available | adjudication |
+|---|---|---|---|---|
+| ETZ-PR0001 | Before V01 i0001 | An account of the past is told to a named listener, and the return from it is marked by a visible device | Device only | pending |
+| ETZ-PR0002 | Before V01 i0001 | Volume 01 holds both undrawn and drawn accounts of the past | Limited | pending |
+| ETZ-PR0003 | Before V01 i0001 | The referent of 0 is not stated in the first chapter | None | pending |
+
+No claim or revision rows exist.
 
 ## Safeguards
 
