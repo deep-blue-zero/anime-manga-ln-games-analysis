@@ -1,6 +1,6 @@
 # Interactive
 
-[atlas.html](atlas.html) is the self-contained Interactive Ethical Atlas v5, generated from the [published dataset](../data/README.md). Download it and open the downloaded HTML file directly in a modern browser. No network fetch or local server is required; viewing its source on GitHub does not execute it. The same file is also [hosted on GitHub Pages](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/).
+**[Open the hosted Interactive Ethical Atlas](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/)** on GitHub Pages, or download [atlas.html](atlas.html) and open the file directly in a modern browser for offline use. Both are the self-contained Interactive Ethical Atlas v5 generated from the [published dataset](../data/README.md). No network fetch or local server is required for the downloaded copy; viewing its source on GitHub does not execute it.
 
 The map opens with the historical figures as reference points. The buttons add or remove the historical figures, the factions and all characters. The menus add one series or one subject, and each addition can be removed again. Only subjects on the map can be compared, and choosing a neighbor adds it. Automatic labels name every subject while at most 25 are shown. Plot labels leave out a trailing scope; the tooltip, panel and radar show the full name.
 

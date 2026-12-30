@@ -11,6 +11,8 @@ do_not_use_as_current_authority: false
 
 # PACTRIH Ethical Topology
 
+**[Open the hosted Interactive Ethical Atlas](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/)** on GitHub Pages. Explore the published profiles in your browser without downloading a file.
+
 ## What is PACTRIH?
 
 PACTRIH is a framework for comparing how fictional characters, groups and historical figures make ethical choices. A character’s profile can cover a single season or a particular stretch of a novel. Each letter names one of seven dimensions.
@@ -29,7 +31,7 @@ Each axis is an estimate from **0 to 10**, in steps of 0.5. Whole numbers are th
 
 For example, two organizers might devote years to protecting a neighborhood. One invites volunteers and accepts refusals. The other uses personal debts to pressure neighbors into helping. Both show a sustained commitment to the community (**T**), yet they differ in how they respect others’ choices (**A**) and use people to get things done (**I**).
 
-Read the [full definitions](methodology/SCORING_PROTOCOL.md#constructs) or [compare profiles in the atlas](#current-release-and-retained-baseline).
+Read the [full definitions](methodology/SCORING_PROTOCOL.md#constructs) or [compare profiles in the hosted atlas](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/).
 
 This study root holds the PACTRIH ethical-topology framework, canonical machine-readable data, a reproducible interactive atlas, validation tooling, and audit material. The [release manifest](audits/release_manifest.json) gives the current version and counts. All 100 inherited records remain verbatim; every later row is a scoped character assessment.
 
