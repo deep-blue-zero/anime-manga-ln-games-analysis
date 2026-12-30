@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ROV-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "Historical shōjo-manga method for one source lane; no narrative findings"
-source_boundary: "Reviewed against accepted Japanese volumes 01-06; the entrypoint records the reading high-water"
+source_boundary: "Reviewed against accepted Japanese volumes 01-09; the entrypoint records the reading high-water"
 canonical_home: series/the-rose-of-versailles/ROV_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -31,7 +31,7 @@ The [architecture](ROV_SYNTHESIS_ARCHITECTURE.md) defines where findings accumul
 
 The title is ベルサイユのばら. ベルサイユ is the katakana rendering of Versailles, a real place; ばら is "rose", written in hiragana. The title names a place and a flower; it does not establish who or what the rose is (a person, an epithet, a flower, an emblem, several of these or something else), whether the story stays at Versailles, or which period it covers. Those are open questions for the pages to answer.
 
-The setting was expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. Volume 01 confirms a French court setting from 1770, dated historical narration, and a gender role assigned to Oscar by her father. No revolution is shown to V06/i0162, though the narration names one ahead of the story (V02/i0059, V03/i0167, V06/i0146) and calls a revolt of nobles its prelude (V06/i0146), so that part stays an expectation. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) records what follows for the homes. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
+The setting was expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. Volume 01 confirms a French court setting from 1770, dated historical narration, and a gender role assigned to Oscar by her father. The narration names a revolution ahead of the story (V02/i0059, V03/i0167, V06/i0146) and calls a revolt of nobles its prelude (V06/i0146). To V08/i0195 it calls no event of the story one, though the legend of a map names the time so (V08/i0070); from V09/i0010 on it does. That part of the expectation is thus borne out by the pages, and by them alone. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) records what follows for the homes. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
 
 ## Historical-context boundary
 
@@ -109,7 +109,7 @@ L1 exact image/panel/balloon or caption supports disputed wording or form; L2 bo
 
 Raw pages, derivatives and private access data stay in the evidence plane. Git carries safe aliases, actual coverage and exclusions, limits and brief quotations only.
 
-Each major thesis records support, inferential warrant, strongest counterreading and falsifier. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes. A new formulation states the whole claim as it now stands, names its persons, and can be read without the older rows. A finding from one scene enters as evidence, or as a revision, under a live claim where one can hold it; a new claim is opened only where none can. A claim that a wider or stronger one takes over is merged into it by a revision that names the claim which carries it on. The carrying claim takes over what is still to be tested, each part with its own grade, state and rival, because later volumes test that claim alone.
+Each major thesis records support, inferential warrant, strongest counterreading and falsifier. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes. A new formulation states the whole claim as it now stands, names its persons, and can be read without the older rows. Whoever words a claim anew sets the old wording and the new one side by side and names each limit that is left out, with the reason. A finding from one scene enters as evidence, or as a revision, under a live claim where one can hold it; a new claim is opened only where none can. A claim that a wider or stronger one takes over is merged into it by a revision that names the claim which carries it on. The carrying claim takes over what is still to be tested, each part with its own grade, state and rival, because later volumes test that claim alone.
 
 ## Complete volume and acceptance
 

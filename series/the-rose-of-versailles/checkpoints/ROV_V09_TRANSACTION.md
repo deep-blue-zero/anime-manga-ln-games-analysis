@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V09_TRANSACTION
 artifact_type: transaction_record
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Participants, coverage, contributions, challenges, dispositions, ledger manifest, closing checks, editorial check and exit freeze for volume 09"
 source_boundary: "ROV-JP-V09-W01, i0001-i0210; no later volume is supplied"
@@ -693,7 +693,7 @@ By script each of these pages is cited in the accepted reading of its volume.
 | ROV-C0158, new: in danger Antoinette takes her bearing from her rank, and her hands act for her children | SUPPORTED | 8: i0028, i0030, i0043, i0058, i0085, i0088–i0089, i0094 | 8 | none | none |
 | ROV-C0159, new: Louis knows of Antoinette’s love, sends Fersen out of danger and is silent where the matter lies near | SUPPORTED | 9: i0050, i0058–i0059, i0069–i0070, i0126–i0129 | 9 | V05/i0183–i0186 | none |
 | ROV-C0160, new: the flight fails by several links, and no page names one author | SUPPORTED | 13: i0051–i0052, i0067, i0074, i0079–i0081, i0083, i0085, i0087–i0088, i0090, i0096 | 13 | none | none |
-| ROV-C0161, new: four others tell Louis Charles what he is to be, and nobody asks him | SUPPORTED | 7: i0140, i0147–i0148, i0157–i0159, i0163 | 7 | none | none |
+| ROV-C0161, new: others tell Louis Charles four times what he is to be, and nobody asks him | SUPPORTED | 7: i0140, i0147–i0148, i0157–i0159, i0163 | 7 | none | none |
 | ROV-C0162, new: the two rescues are refused on grounds that are not Fersen | SUPPORTED | 9: i0126–i0128, i0131, i0155–i0156, i0173–i0174, i0203 | 9 | none | none |
 | ROV-C0163, new: Antoinette speaks of herself under several names, most often one before each hearer, and takes none back | SUPPORTED | 9: i0131, i0173–i0175, i0181, i0183, i0201–i0203 | 9 | none | none |
 | ROV-C0164, new: the captions close with two frames, two joined by death and three born | SUPPORTED | 3: i0203, i0206–i0207 | 3 | V01/i0005–i0006 | none |

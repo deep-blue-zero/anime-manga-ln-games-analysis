@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ROV-G1
-version: "1.5"
+version: "1.6"
 status: canonical
 authority_scope: "One-lane historical shōjo-manga longitudinal architecture and derived-use contract"
-source_boundary: "Reviewed against accepted Japanese volumes 01-06; the entrypoint records the reading high-water"
+source_boundary: "Reviewed against accepted Japanese volumes 01-09; the entrypoint records the reading high-water"
 canonical_home: series/the-rose-of-versailles/ROV_SYNTHESIS_ARCHITECTURE.md
 supersedes: []
 superseded_by: []
@@ -25,7 +25,7 @@ ROV-G1 is the single project at `series/the-rose-of-versailles/`, routed by [the
 
 The source is the Japanese edition of ベルサイユのばら volumes 1–9, creator metadata 池田理代子, publisher metadata フェアベル, in two packaging groups. The [entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records which volumes have been read and accepted. The intended corpus explains character decisions and development, directed relationships, who knows what and when, rank, title and court office, gender role and presentation, who survives and who dies and by whose account, the history, people and events the pages depict, how the narration presents history, the accounts, rumours and documents through which events reach characters and readers, how the work frames the court, the monarchy, the revolution, class and gender roles, ordinary and family life alongside court and public crisis, Japanese court, military and period register with French names in katakana, and shōjo page form, without importing the anime, the films, the stage productions, separately published side stories, general historical knowledge, reception or outside summaries.
 
-The design began from outside knowledge only: the French royal court before and during the Revolution, real and fictional people together, historical narration captions and a central concern with gender role. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) tested the homes that serve those expectations. Volume 01 confirms the court setting, dated historical narration and an assigned gender role; no revolution is shown to V06/i0162, though the narration names one ahead of the story (V02/i0059, V03/i0167, V06/i0146) and calls a revolt of nobles its prelude (V06/i0146). The presentation and chronology homes are confirmed. The position, historical-narration and account homes are kept with revised vocabularies. The action home is limited to armed force, crowds under control, beatings, arrests and deaths.
+The design began from outside knowledge only: the French royal court before and during the Revolution, real and fictional people together, historical narration captions and a central concern with gender role. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) tested the homes that serve those expectations. Volume 01 confirms the court setting, dated historical narration and an assigned gender role; the narration names a revolution ahead of the story (V02/i0059, V03/i0167, V06/i0146) and calls a revolt of nobles its prelude (V06/i0146); to V08/i0195 it calls no event of the story a revolution, and from V09/i0010 on it does. The presentation and chronology homes are confirmed. The position, historical-narration and account homes are kept with revised vocabularies. The action home is limited to armed force, crowds under control, beatings, arrests and deaths.
 
 Two boundaries govern every layer. The historical-context boundary: named history on the page is page evidence of what the work depicts, never checked or corrected against the historical record; historical accuracy is out of scope; general historical knowledge is OUTSIDE_CONTEXT and frames questions only; a real person named on the page is analyzed only as the work's portrayal. The neutrality boundary: the corpus describes how the work frames the monarchy, aristocracy, the people, revolution, violence and gender roles, by which channel and with rival readings, and takes no side on them, on any real person's moral standing or on the work's politics.
 
@@ -206,6 +206,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.3 | 2026-12-28 | Ledger records divided by volume at the close of volume 02, when the person ledger passed 150 KB; no record changed |
 | 1.4 | 2026-12-28 | Review at the edition check and semantic checkpoint after volume 03: INITIAL to EVOLVING; reviewer coverage extended to contestable claims, back-references and page sides; corrections made after the confirmation are read by a context outside the principal; four closing checks in the method; no home added or removed, no study opened |
 | 1.5 | 2026-12-29 | Review at the semantic checkpoint after volume 06: homes confirmed, none added or removed, no study opened; the reviewer opens nine tenths of the story pages before the verdict and all of them before acceptance, and both pages of a comparison across volumes; corrections of the last reading listed; §7 says where the thirteen headings and the decision rules of a model will stand |
+| 1.6 | 2026-12-30 | Review at the semantic checkpoint after volume 09, the last supplied volume: homes confirmed, none added or removed; the sentence on the revolution renewed; no study opened, since role gaps are reviewed first; the checkpoint names the studies of §5 that the evidence supports |
 
 ## 9. Execution and retrieval
 

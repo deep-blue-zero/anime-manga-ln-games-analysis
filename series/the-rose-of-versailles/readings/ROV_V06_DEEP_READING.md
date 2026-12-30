@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V06_DEEP_READING
 artifact_type: deep_reading
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Integrated reading of volume 06 at the volume 06 boundary"
 source_boundary: "ROV-JP-V06-W01; story evidence i0002-i0162, other images inspected as apparatus; volumes 01 to 05 as accepted; nothing later admitted"
@@ -406,7 +406,7 @@ On the night of the suit she had asked what her youth had been for, and had thou
 
 Girodelle names what is enough for him. 「彼が不幸になればあなたもまた不幸になる……」 (“If he becomes unhappy, you too become unhappy ……”) (i0135 p3), 「それだけで十分です……」 (“That alone is enough ……”), he will accept it (p4). “That” is the chain of unhappiness which she had laid before him, and it holds whether she calls the feeling love or not. Then he adds himself to the chain, for 「わたしもまた……」 (“I too ……”): if she becomes unhappy he will be the most unhappy human being in this world (p5). He has taken over her sentence almost word for word, and by using it he shows what sort of sentence it is. 「ただひとつの愛の証[あかし]です……身を……ひきましょう……」 (“it is the only proof of love I have …… I will …… withdraw ……”) (i0136 p2). Fersen had used the same verb of Antoinette when he left for the war: 「身をひき数千マイルの距離をおくこと以外にわたしにはあの方にしてあげられることが…ない！」 (“Except to withdraw and put thousands of miles between us, there is … nothing that I can do for her!”) (V03/i0164 p1). Nobody in the garden makes the comparison. Girodelle says nothing of rank, of her father’s leave, or of a servant. He had held her hand against her will, had kissed her unasked, and had offered his rival a tame place beside his wife; now he kisses the hand and lets it go. The woman whom he had wished to bring to a warm hearth he sets in parting among the gods, laurelled, with grapes at her hands, 「オリンポスの神殿に」 (“in the temple of Olympus”) (p4), while the Oscar who looks at him stands there in uniform. One may find that he makes a fine exit from a cause already lost. That he loses something is plain from the long walk under a black sky (i0137 p1). André had asked whether the love of a man without rank was good for nothing (i0061 p5). It has just decided the suit against a man with rank, name and permission, and André does not know it.
 
-Oscar stays behind with a leaf in her fingers, and then between her lips. 「人間にはそんな愛もあったのだとは…」 (“That among human beings there was such love, too …”) (i0137 p2), and 「人間であればこそ……」「そんな愛も……」 (“Precisely because one is human …… such love, too ……”) (i0137 p3). “Such love, too” had been André’s phrase over the novel, for a love that only death unites (i0087 p3). André had come to her with a powder, and Girodelle goes away. The page repeats the words and draws no comparison.
+His sentence returns to her, shortened and without a balloon, 「身をひくことが ただひとつの 愛の証……」 (“To withdraw is the only proof of love ……”) (i0137 p1). Oscar stays behind with a leaf in her fingers, and then between her lips. 「人間にはそんな愛もあったのだとは…」 (“That among human beings there was such love, too …”) (i0137 p2), and 「人間であればこそ……」「そんな愛も……」 (“Precisely because one is human …… such love, too ……”) (i0137 p3). “Such love, too” had been André’s phrase over the novel, for a love that only death unites (i0087 p3). André had come to her with a powder, and Girodelle goes away. The page repeats the words and draws no comparison.
 
 ## 31. “Father, I thank you”: Oscar asks what she would have been (i0138–i0142)
 

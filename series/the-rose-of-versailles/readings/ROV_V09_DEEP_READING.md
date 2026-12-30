@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V09_DEEP_READING
 artifact_type: deep_reading
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Integrated reading of volume 09 at the volume 09 boundary"
 source_boundary: "ROV-JP-V09-W01; story evidence i0002-i0207, other images inspected as apparatus; volumes 01 to 08 as accepted; nothing later admitted"
@@ -494,7 +494,7 @@ The last sentences have ever fewer hearers. After the crowd comes one who is not
 
 ## 47. Forgetting, a hero, a massacre, and three births (i0204–i0207)
 
-「1793年 10月16日 午後零時[ごごれいじ]15分」 (“16 October 1793, a quarter past twelve”): gnarled trees, a burst of light, a roar (i0204 c1). Then the narrator says how things went on. 「…そうして人々[ひとびと]は じきにこのひとりの 哀[かな]しい女性[じょせい]の 死[し]を忘[わす]れ…」 (“… And so people soon forgot the death of this one sad woman …”) (i0205 c1). A leaf earlier Antoinette had begged Fersen not to forget her. In volume 01 the narrator had written that she might have been spared becoming a queen of tragedy if only she had never forgotten that day in Paris and the people’s love (V01/i0179), and at the end the people forget her. He does not call her Queen, one leaf after she has claimed the word. “Sad” speaks for pity, and pity here sees one woman where the scaffold had an office. His statement does not hold of all, since Rosalie has a ribbon and Fersen a vow.
+「1793年 10月16日 午後零時[ごごれいじ]15分」 (“16 October 1793, a quarter past twelve”): gnarled trees, a burst of light, a roar (i0204 c1). Then the narrator says how things went on. 「…そうして人々[ひとびと]は じきにこのひとりの 哀[かな]しい女性[じょせい]の 死[し]を忘[わす]れ…」 (“… And so people soon forgot the death of this one sad woman …”) (i0205 c1). A leaf earlier Antoinette had begged Fersen not to forget her. In volume 01 the narrator had written that she might have been spared becoming a queen of tragedy if only she had never forgotten that day in Paris and the people’s love (V01/i0179), and at the end people forget her death. The word here is 人々 (“people” in general) and not 民衆 (“the people”), whose love she was to remember, so that a reversal is suggested and not said. He does not call her Queen, one leaf after she has claimed the word. “Sad” speaks for pity, and pity here sees one woman where the scaffold had an office. His statement does not hold of all, since Rosalie has a ribbon and Fersen a vow.
 
 By 1794 the guillotine in that square 「2600人の血[ち]を すったのちに」 (“after it had sucked up the blood of 2,600 people”), 「ロベスピエール サン・ジュスト らをふくむ」 (“Robespierre and Saint-Just among them”) (c2). The verb makes a creature of the machine. The two whose rise the volumes had followed die in a subordinate clause, without day or face. That may be coldness, or it may only be that their end had been told before, over the portrait of Saint-Just (V07/i0185). Then France 「ひとりの英雄[えいゆう] ナポレオン・ ボナパルトの 出現[しゅつげん]を 待[ま]つことに なるであろう…」 (“was to wait for the appearance of one hero, Napoleon Bonaparte …”) (c3). He is drawn with a crown of leaves and ermine, and looks gravely aside; his eyes had once frightened Oscar (V07/i0100). Whether the sentence means hope or irony neither text nor drawing decides, and to whose good it all turned out is nowhere said.
 
@@ -633,7 +633,7 @@ Two written words for a rose occur. Rosalie, in a farewell that is most naturall
 | Earlier claim | What volume 09 does to it |
 |---|---|
 | Fersen resolves to return without a call that any page shows (ROV-C0153) | Strengthened. He comes unannounced to a wood, most probably in the grounds of Versailles, and names a ground of his own, to die with her, where volume 08 had only somebody else’s words for it (i0017–i0019). In 1792 the case is another, for a ring brings him (i0110–i0111) |
-| The narration names several grounds of Antoinette’s ruin and joins none (ROV-C0067) | Strengthened. Two more stand in captions, her resistance to history and the flight, and nothing joins them to the older ones (i0043; i0105). “Fate” is said of a union and not of the ruin (i0206) |
+| The narration names several grounds of Antoinette’s ruin and joins none (ROV-C0067) | Strengthened. Two more stand in captions, her resistance to history and the flight, and nothing joins them to the older ones (i0043; i0105). “Fate” is said of the prison at which she arrives (i0165 c2) and of the union that it brings about by death (i0206 c8), and never as a ground of her ruin |
 | What lay beneath the life of pleasure (ROV-C0041) | Strengthened. She judges that life aloud as, so it seems to her, without meaning, and names neither boredom nor the marriage as its ground (i0046). In 1793 she corrects one half of the old ground: what she had called no love had been love too (i0152) |
 | The narration takes the side of the days of 1789 (ROV-C0146) | Revised. It puts a reservation beside three of the gains that it lists, blames killings by the crown’s general, by La Fayette’s guard and by the people, is nearest to the poor, and says in no sentence to whose good it all turned out (i0010–i0012; i0047; i0100–i0101; i0106; i0140; i0205) |
 | The street reads events against Antoinette (ROV-C0088) | Revised. It cheers her once, turns on Louis again, now for a flight of his own, and on her son, and rejects one charge for the sake of all women; no voice clears her of the others (i0038; i0090–i0094; i0184) |
