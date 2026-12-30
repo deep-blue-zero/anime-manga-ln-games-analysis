@@ -68,7 +68,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
-| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 15 |
+| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 16 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 49 |
@@ -255,6 +255,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Choko's mother](characters/index/maebashi-witches.md#choco-mother) | Maebashi Witches anime | `maebashi-witches:choco-mother@anime` | チョコの母 |
 | [Chomusuke](characters/index/konosuba.md#chomusuke) | Original light-novel continuity, scoped current monograph | `konosuba:chomusuke@original-light-novel` | クロ; ちょむすけ |
 | [Chris / Eris](characters/index/konosuba.md#chris-eris) | Original light-novel continuity, bounded expanded cohort | `konosuba:chris-eris@original-light-novel` | — |
+| [Chue](characters/index/the-apothecary-diaries.md#chue) | Japanese light novels | `the-apothecary-diaries:chue@japanese-light-novels` | Chue; 麻雀; 雀; チュエ |
 | [Cian](characters/index/harmony.md#kian) | Original Japanese novel continuity | `harmony:kian@original-novel` | Kian |
 | [Cielo](characters/index/konosuba.md#cielo) | Fantastic Days novelization, bounded character study | `konosuba:cielo@fantastic-days-novelization` | シエロ |
 | [Claire](characters/index/konosuba.md#claire) | Original light-novel continuity, bounded character study | `konosuba:claire@original-light-novel` | クレア |
