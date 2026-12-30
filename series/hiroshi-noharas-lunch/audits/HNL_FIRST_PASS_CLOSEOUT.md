@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_FIRST_PASS_CLOSEOUT
 artifact_type: closeout_record
 generation: HNL-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "What the first pass V01 to V15 read, made and accepted, at which commits, with which limits and debts, and how it is frozen; no literary finding of its own, no grade, and no claim that anything has been published"
 run_id: HNL-RUN-20261228-V01-V15
@@ -24,7 +24,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Result.** The first pass over the fifteen supplied volumes is complete and frozen at commit `af4bb69e1cf61984ae132a98a33674604b608174`. All 2,484 images have been read. Each of the 135 chapters has an accepted reading. Three portraits, one study of a relationship, one analysis of expression and page form and one synthesis are accepted. Three character models were written from part of the volumes and tested on the rest; none of them foretells conduct better than an ordinary expectation, so that no model is ready for use. The pass has been examined only by contexts of the model family that made it. A context is here one separate run of a language model with its own instructions and its own material. A blind second reading, a check of the Japanese by a person and the repository audit are outstanding.
 
-**An independent crew does not open this record before its own blind reading is frozen.** It receives the text of the [neutral baseline](HNL_BLIND_CREW_BASELINE.md), what that page names, and nothing else of this project.
+**An independent crew does not open this record before its own blind reading is frozen.** It receives the text of the [neutral baseline](HNL_BLIND_CREW_BASELINE.md), what that page lists for the handover, and nothing else of this project.
 
 ## 1. Identity and authority
 
@@ -33,6 +33,10 @@ The run is HNL-RUN-20261228-V01-V15, opened on the owner's instruction of 2026-1
 The frozen commit is `af4bb69e1cf61984ae132a98a33674604b608174`. A record cannot name the commit that contains it. This closeout, the [manifest](HNL_EVIDENCE_MANIFEST.md), the [handoff](HNL_SECOND_CREW_HANDOFF.md) and the [neutral baseline](HNL_BLIND_CREW_BASELINE.md) were therefore committed after it, in the next commit of project work, together with the entries in the [entrypoint](../CURRENT_STATE_AND_CORPUS_MAP.md) and the [source inventory](../HNL_SOURCE_INVENTORY.md) that name them. That commit changes no reading, checkpoint, ledger, portrait, study, synthesis or model.
 
 **Correction after the freeze.** On 2026-12-30 one control value in the [people ledger for V11 to V15](../HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md#v15-records) was corrected. It still called the three models untested, although their test had been recorded in this closeout, the acceptance record, the architecture and the entrypoint. No finding, count, verdict or readiness changes. The correction is HNL-PH-024 of that ledger, and the [manifest](HNL_EVIDENCE_MANIFEST.md) gives the new digest beside the frozen one.
+
+**Correction of the handover.** Version 1.0 of the [neutral baseline](HNL_BLIND_CREW_BASELINE.md) told the owner to hand over the whole of `governance/` and `tools/` beside the project files, and allowed the present `AGENTS.md` and `governance/` to be added without the corpus index. That broke the rule of the same page, which closes indexes, registers and assessments to the crew: a hundred files would have gone along, among them the corpus index, nine reports and decisions, a policy with grades of characters of other series and a register of completed projects. None of those outside the project folder names this work. The defect was found in the review of pull request 1277. Version 1.1 lists sixteen files with their digests and has the finished folder compared with that list before the handover. The first crew had handed nothing over by the older version, and nothing in its records shows a second crew. On the same day the [entrypoint](../CURRENT_STATE_AND_CORPUS_MAP.md) received an evaluation hold, which the closing of the run does not release. No reading, ledger, test result or readiness changes.
+
+Sections 2, 12 and 13 describe the state before the push. The owner has since pushed the branch and opened pull request 1277.
 
 This record states what was done and accepted within the project. It does not declare the analysis published, audited or final, open another reading, or grade a model.
 
@@ -46,7 +50,7 @@ Narrative admission ended with V15 i0154, the last page of chapter 135. V15 is t
 | Synthesis: studies, portraits, synthesis, test of the models | Complete on 2026-12-30 ([acceptance record](HNL_ACCEPTANCE_RECORD.md)) |
 | Integration into `main` | Not begun; the owner pushes the branch |
 
-The run stays `active` in the entrypoint, because the publication belongs to it and `main` does not yet record it.
+The run stays `active` in the entrypoint, because the publication belongs to it and `main` does not yet record it. When it is closed, its `evaluation_readiness` is set to `PENDING_AUDIT`, and the evaluation hold of the entrypoint stays until debt F9 is settled.
 
 ## 3. Sources and scope
 
@@ -207,6 +211,7 @@ Method 1.4 and architecture 1.7 are in force. A volume added later needs its own
 | F6 | A second coding of the twenty misjudgements, of the general rules offered to juniors, and of the working day after chapter 90 | Second crew | With F3 |
 | F7 | A new version of the models with chapters that nobody has seen | Whoever is authorized to read a later volume; the forecasts come before it is opened | At a new volume |
 | F8 | Reassessment of the thirteen people without a portrait | The next author who has new evidence | At a new volume |
+| F9 | Release of the evaluation hold in the entrypoint | Whoever records the final acceptance | When the blind second reading and its comparison with the first (F3) are accepted as the independent audit, its material corrections are made, and the final products and the character evidence that depends on them are accepted and integrated into `main` |
 
 None of these debts is a known false statement left standing.
 

@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SECOND_CREW_HANDOFF
 artifact_type: handoff
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "For the owner, and for the second crew after its blind freeze: order of reading, freeze and comparison, what may be opened when, what is in dispute, and what the first crew owes; no new finding"
 run_id: HNL-RUN-20261228-V01-V15
@@ -32,7 +32,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Entrypoint.** [Current state and corpus map](../CURRENT_STATE_AND_CORPUS_MAP.md), after the freeze.
 
-**Next authorized action.** None follows from this page. The owner pushes the branch, appoints the crew and hands over the neutral material. The packages themselves are not handed over, because the navigation lists inside them print the titles of all chapters. The page images have been taken out and digested by script; all 2,484 are the images that the first crew read.
+**Next authorized action.** None follows from this page. The branch has been pushed, and pull request 1277 is open. After its merge the owner appoints the crew and hands over the neutral material, once it has passed the check that the [baseline](HNL_BLIND_CREW_BASELINE.md#what-the-crew-starts-from) prescribes. By 2026-12-30 the first crew had handed nothing over, and nothing in its records shows a second crew. The packages themselves are not handed over, because the navigation lists inside them print the titles of all chapters. The page images have been taken out and digested by script; all 2,484 are the images that the first crew read.
 
 ```yaml
 handoff_id: HNL-HANDOFF-20261230-FIRST-PASS
@@ -53,7 +53,7 @@ base_snapshot:
   repository: deep-blue-zero/anime-manga-ln-games-analysis
   branch: series/hiroshi-noharas-lunch
   commit: "af4bb69e1cf61984ae132a98a33674604b608174"
-  neutral_commits_for_blind_reading: [46a4b7f57ae57a523501b84ac891701468eaf4ef, "f2a379cfbf1c4e2fa566104a7ddf5e7d168c4f38 (source inventory only)"]
+  neutral_material_for_blind_reading: "The sixteen files listed with commit, path and SHA-256 in HNL_BLIND_CREW_BASELINE.md, version 1.1, and nothing else of the repository"
   source_inventory_reference: HNL_SOURCE_INVENTORY.md
   source_inventory_revision_or_hash: "Version and digest at the frozen commit: HNL_EVIDENCE_MANIFEST.md"
   governing_method: "HNL_ANALYTICAL_METHOD.md, version 1.4"
@@ -81,7 +81,7 @@ receiver:
 
 | Stage | The crew has | It does not have |
 |---|---|---|
-| 1. Preparation | The text of the neutral baseline, the folder unpacked from the two neutral commits, the page images with the list of their digests, the assignment, the general rules of the repository within the limits set by the baseline | Everything else of this project |
+| 1. Preparation | The text of the neutral baseline, the folder with the sixteen files on its list, the page images with the list of their digests, the assignment; the folder and the images have passed the check of the baseline immediately before the handover | Everything else of this project |
 | 2. Blind reading | The volumes in order, the story pages of all fifteen before any apparatus, and its own records. If it wants to test models of its own, it decides before V01 which volumes and chapters stay closed to their authors, by number and not by content | The same |
 | 3. First freeze | Its readings, its list of qualified people and its general findings, in one commit whose identifier and date it reports to the owner | The same |
 | 4. Second freeze, if the crew means to write portraits, studies or a synthesis of its own | These products, committed in the same way | The same. The stage may be left out, but once stage 5 has begun it cannot be made up for |
@@ -104,7 +104,7 @@ A second crew writes down before V01 what it knows of that work, of this one and
 | Input | Path | State | Limit |
 |---|---|---|---|
 | Frozen products | [Manifest](HNL_EVIDENCE_MANIFEST.md) | Every file with version, bytes, Git blob and SHA-256 at the frozen commit | Later changes are drift and are looked at first |
-| Neutral material | [Baseline](HNL_BLIND_CREW_BASELINE.md) | Two commits; the first is on `main`, the second reaches the remote with the owner's push. Checked for neutrality by a reader who had taken no part | The crew receives an unpacked folder and no history. Both crews start from the same method and questions, so that a common question is no independent finding |
+| Neutral material | [Baseline](HNL_BLIND_CREW_BASELINE.md) | Sixteen listed files from two commits; the first is on `main`, the second on the pushed branch of the series. The project files were checked for neutrality by a reader who had taken no part. Version 1.0 of the page also handed over the whole of `governance/` and `tools/`, against its own rule, and allowed the present `AGENTS.md` and `governance/` to be added; version 1.1 corrects this. The first crew handed nothing over by the older one | The crew receives a folder and no history. Both crews start from the same method and questions, so that a common question is no independent finding |
 | Witnesses | [Source inventory](../HNL_SOURCE_INVENTORY.md) | Bound to private digests; order of the spine, chapter and page maps for all volumes | Supplied by the owner only |
 | Pages read | [Closeout, sections 3 and 4](HNL_FIRST_PASS_CLOSEOUT.md#3-sources-and-scope) | 2,484 images by the principal; 1,559 of the 2,160 story pages by a second reader as well | [601 with one reader](HNL_FIRST_PASS_CLOSEOUT.md#annex-story-pages-with-one-reader) |
 | Notes, reviews, material of the test | Private evidence | One copy | To be secured by the owner |
@@ -204,6 +204,8 @@ The transitions stand as revision rows in the three claim ledgers ([V01 to V05](
 | H6 | Would a reader's own knowledge of a person have done better in the situations of the test? | The situations without their outcomes, from the private material of the test, on request to the owner. The [validation records](../reconstruction/HNL_HIROSHI_VALIDATION.md) print the outcomes and stay closed until then | The answers come from somebody who has not read 56, 78, 81, 122 and 127 to 135, and are frozen before the results are read. If the crew has no such reader, the question is left out |
 
 **Not to be claimed before that:** that two crews agree; that a model foretells conduct; that he hides something on purpose or is more reserved than other people; how the work ends.
+
+**The evaluation hold.** The [entrypoint](../CURRENT_STATE_AND_CORPUS_MAP.md) asks the agents that grade reconstructions and ethical evidence to wait (`character_evaluation`, `state: HOLD`). The hold stays when the first pass is published and its run is closed. It is cleared only in the transaction that records the final acceptance: the blind second reading and its comparison with the first are accepted as the independent audit, its material corrections are made, and the final products and the character evidence that depends on them are accepted and integrated into `main`.
 
 **Needs a new authorization:** V16 or any later volume, any adaptation or translation, any comparison with the parent work.
 

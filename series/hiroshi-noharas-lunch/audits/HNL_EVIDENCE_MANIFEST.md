@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_EVIDENCE_MANIFEST
 artifact_type: evidence_manifest
 generation: HNL-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Identity of every project document at the frozen commit of the first pass; no source file, no finding, no verdict"
 run_id: HNL-RUN-20261228-V01-V15
@@ -37,7 +37,7 @@ git ls-tree -r <commit> -- series/hiroshi-noharas-lunch
 git cat-file blob <blob> | sha256sum
 ```
 
-**What has changed since.** Apart from the entrypoint and the source inventory, which received the entries just named, one document differs from its row below. On 2026-12-30 the [people ledger for V11 to V15](../HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md) was corrected in one control value, which still called the three models untested, and received a history row for it (HNL-PH-024). Its state after the correction: 171,039 bytes, Git blob `34a097256ff59e6167d69764b953f46ad6bfa47e`, SHA-256 `fdc2713cc021360de3fffca960ff5c2dacd4407cb201c0822b7b8debae5b57f5`. The rows below stay as they were at the frozen commit.
+**What has changed since.** Apart from the entrypoint and the source inventory, one document differs from its row below. The inventory received the entries just named; the entrypoint received them and, on 2026-12-30, an evaluation hold. On 2026-12-30 the [people ledger for V11 to V15](../HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md) was corrected in one control value, which still called the three models untested, and received a history row for it (HNL-PH-024). Its state after the correction: 171,039 bytes, Git blob `34a097256ff59e6167d69764b953f46ad6bfa47e`, SHA-256 `fdc2713cc021360de3fffca960ff5c2dacd4407cb201c0822b7b8debae5b57f5`. The rows below stay as they were at the frozen commit. The neutral baseline, the handoff and the closeout, which are later than that commit and therefore have no row, were corrected on the same day; the [closeout](HNL_FIRST_PASS_CLOSEOUT.md#1-identity-and-authority) says why. No row and no digest here came from the older handover instructions.
 
 | Group | Files | Bytes |
 |---|---:|---:|
