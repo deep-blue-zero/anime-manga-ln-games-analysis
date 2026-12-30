@@ -215,7 +215,7 @@ Two keys are new, each for a person who speaks in a second chapter.
 | HNL-P0012 | not named; calls Hiroshi 野原係長 ("Subsection Chief Nohara") and herself あたし ("I") | i0139 P3, i0153 P1, P5 | Light hair with thin plaits and office dress: INFERENCE MODERATE to HIGH. In 92 a light-haired woman listens to Kawaguchi (i0036 P6): probably the same woman, by plait, hair and waistcoat, seen from behind: INFERENCE MODERATE |
 | HNL-P0002 | 妻 ("my wife") to strangers, みさえ (Misae) in thought; she calls him あなた ("dear") | i0094 P6, i0104 P4–P6, i0112 P2 | Speech and the telephone's display: HIGH |
 
-**Name evidence.** The kana reading is taken from the page alone, from its ruby or from a name printed in kana. PROJECT_TRANSLITERATION means a romanization by this project and not an official localization; no official Latin form was looked up. No reading is left unverified.
+**Name evidence.** The kana reading is taken from the page alone, from its ruby or from a name printed in kana. PROJECT_TRANSLITERATION means a romanization by this project and not an official localization; no official Latin form was looked up. No reading is left unverified; the ruby of i0064 P1 has been read by the principal alone.
 
 | Key | Source name | Kana reading and locator | Latin form and basis |
 |---|---|---|---|

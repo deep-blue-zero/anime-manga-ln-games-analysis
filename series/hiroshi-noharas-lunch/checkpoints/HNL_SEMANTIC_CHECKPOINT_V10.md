@@ -22,6 +22,8 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Semantic checkpoint after V10
 
+**Erratum, 2026-12-30.** The plan for the third specialist rotation speaks of "the three pages of V10 that one reader alone has seen at full size". At the end of V10 there were thirty-three such pages; i0012, i0049 and i0096 are the three that were chosen for comparison. The text below is unchanged.
+
 This record reviews the first ten volumes of 野原ひろし 昼メシの流儀 ("Hiroshi Nohara: The Way of Lunch") as one body of evidence, ninety chapters in all. The [synthesis architecture](../HNL_SYNTHESIS_ARCHITECTURE.md#6-reconciliation-and-completion-gates) requires it before V11. It starts from the [semantic checkpoint after V05](HNL_SEMANTIC_CHECKPOINT_V05.md), whose results for chapters 1 to 45 are taken over unless a reason to reopen them is given.
 
 **Verdict: PASSED WITH AMENDMENTS.** V11 can be admitted once the changes of [section 9](#9-changes-to-be-made) have been entered. No page has to be read again. Five claims are tested from V11 on, all of them with new or completed wording, and twenty are closed to routine testing. Three questions stay open. The qualification of the fourteen recorded people does not change. The three ledgers for V06 to V10 close, and new files open for V11 to V15. V15 is withheld from the later author of a reconstruction model. Where this record differs from the frozen [V11 entering state](HNL_V11_ENTERING_STATE.md), this record prevails.

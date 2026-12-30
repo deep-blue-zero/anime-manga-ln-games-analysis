@@ -24,6 +24,8 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Erratum, 2026-12-30.** [Section 12.1](#121-readiness) says that Kawaguchi is present in 38 chapters, six of them by drawing alone. It is seven, since chapter 49 does not name him either; the others are 9, 17, 21, 31, 36 and 44. The total stands, and the text below is unchanged.
 
+**Erratum, 2026-12-30.** [Section 9](#9-source-completion-audit) says that the volume checkpoints name the pages seen by the principal alone from V03 on. The lists are complete only from V05 on. V03 names those of one chapter and V04 twenty-three of its fifty-seven. The closeout report gives the full list for V01 to V15.
+
 This record reviews all fifteen supplied volumes of 野原ひろし 昼メシの流儀 ("Hiroshi Nohara: The Way of Lunch") as one body of evidence, 135 chapters in all. The [synthesis architecture](../HNL_SYNTHESIS_ARCHITECTURE.md#6-reconciliation-and-completion-gates) requires it at the end of the sequential reading. It starts from the [semantic checkpoint after V10](HNL_SEMANTIC_CHECKPOINT_V10.md) and from the [exit state of V15](HNL_V15_CHECKPOINT.md#11-exit-state-of-the-sequential-reading). Accepted counts are taken over unless a later volume or a contradiction gives a reason to reopen them.
 
 **Verdict: PASSED WITH AMENDMENTS.** The first-pass closeout can begin once the changes of [section 13](#13-changes-to-be-made) have been entered. No page has to be read again.
