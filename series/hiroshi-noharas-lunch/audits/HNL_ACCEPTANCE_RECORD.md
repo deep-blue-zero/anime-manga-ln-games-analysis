@@ -36,6 +36,7 @@ All these contexts belong to one model family. No person who reads Japanese has 
 | [Portrait of Hiroshi Nohara](#portrait-of-hiroshi-nohara) | SELF-CONTAINMENT PASS; FIDELITY FAIL: 2 blocking, 14 material, 18 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after ten listed changes, all entered | 13, 12 |
 | [Portrait of Kawaguchi](#portrait-of-kawaguchi) | SELF-CONTAINMENT PASS; FIDELITY FAIL: 1 blocking, 14 material, 7 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after five listed changes, all entered | 14, 14 |
 | [Portrait of Shisugi Haruka](#portrait-of-shisugi-haruka) | SELF-CONTAINMENT PASS with three gaps; FIDELITY FAIL: 2 blocking, 14 material, 11 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after fifteen listed changes, all entered | 14, 14 |
+| [Integrated synthesis](#integrated-synthesis) | SELF-CONTAINMENT PASS; ARGUMENT and FIDELITY not yet passed: 1 blocking, 24 material, 17 minor items | SELF-CONTAINMENT, ARGUMENT and FIDELITY accepted after twenty-five listed changes, all entered | 12, 14 |
 
 ## Study of Hiroshi Nohara and Kawaguchi
 
@@ -86,3 +87,9 @@ For Haruka one situation is confounded and one answer of the routine unresolved.
 A reviewer who had taken no part recounted every table and checked forty-nine of the sixty-two verdicts; none had to change. Of twenty-one items eighteen were adopted and three in part, and four more from a second look were settled.
 
 **Not covered.** The situations were chosen by a reader who knew the outcomes. Authors, judges and reviewer belong to one model family. The test asks what a person does at a given moment and not whether a model describes motives rightly.
+
+## Integrated synthesis
+
+[Document](../studies/HNL_INTEGRATED_SERIES_SYNTHESIS.md). The first version explained the silence about misjudged people by Hiroshi alone and left out the best evidence for the rival, that people pass over small mistakes: in seven of the twenty chapters the other person knew, and in seven more the belief was unflattering, so that tact is enough. The thesis was rebuilt on what this leaves. It rests on the few chapters in which a word would have helped somebody (28, 68, 75, 84, less clearly 101), on the things he keeps back that are no mistakes, on the contrast between dishes and people, and on what comes back and what does not. It is a tendency (MODERATE) with named exceptions. What the rival does not explain is why the pages keep the mistake in view. The table of unfinished matters was compared with the ledgers and is now called a selection. Of the forty-two items thirty-four were adopted and eight qualified, none rejected. The sections on choice, dishes and places, working life, home and marriage, and comedy fulfil the duties that have no document of their own.
+
+**Not covered.** Purposes, outcomes, last pages, companions and principles were compared with the ledgers and the checkpoint and not sorted anew from the pages. Of the 135 chapter readings the reviewer read those on which the argument leans; statements about 52 others rest on ledger rows and on the accepted products. "Nothing" in the table of unfinished matters means that no later mention has been found. Dishes and places, home and marriage had no independent reader. No person has checked the Japanese.

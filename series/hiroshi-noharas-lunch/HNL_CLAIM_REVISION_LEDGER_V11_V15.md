@@ -355,7 +355,7 @@ Witness for bare locators in this section: HNL-JP-V15-W01. Locators of other vol
 | Forecasts | 43, closed |
 | Volumes entered | 5 of 5 |
 | Intertext claims accepted | 0 |
-| Next free IDs | HNL-C0026, HNL-R0103, HNL-Q0019, HNL-CH-030 |
+| Next free IDs | HNL-C0026, HNL-R0103, HNL-Q0019, HNL-CH-031 |
 
 ### V15 tests
 
@@ -487,3 +487,4 @@ No claim is changed by a study or a portrait. What each of them adds to the stat
 | HNL-CH-027 | 2026-12-30 | Portrait of Kawaguchi accepted. No claim, count or falsifier changes. HNL-C0007 is closed; its number of unnamed appearances is corrected in the person record | [Portrait](studies/HNL_KAWAGUCHI_MONOGRAPH.md), [person record](HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md#qualification-records-of-the-closeout) |
 | HNL-CH-028 | 2026-12-30 | Portrait of Hiroshi Nohara accepted; it contains the study of his stated way, so that no separate study of conduct is owed. No claim, count or falsifier changes. HNL-C0001, HNL-C0003 and HNL-C0015 are used at their final standing, the last as a hypothesis | [Portrait, sections 4, 5 and 6](studies/HNL_HIROSHI_NOHARA_MONOGRAPH.md) |
 | HNL-CH-029 | 2026-12-30 | The five accepted products compared with one another and with the semantic checkpoint after V15. No central statement contradicts another. Thirteen places in the products are corrected (versions 1.1), two in the checkpoint by erratum, and one knowledge row by HNL-PC-0020. No claim, count or falsifier changes | [Acceptance record](audits/HNL_ACCEPTANCE_RECORD.md#comparison-of-the-products) |
+| HNL-CH-030 | 2026-12-30 | Integrated synthesis accepted. It answers HNL-Q0015: promises, plans, business and misunderstandings are mostly not taken up again; what returns is nearly always a man, a shop, a dish or a price, and of a shared lunch each side keeps a part. It gives HNL-Q0013 its paragraph. No question is handed on any more. No claim, count or falsifier changes | [Synthesis, sections 7 and 8](studies/HNL_INTEGRATED_SERIES_SYNTHESIS.md) |
