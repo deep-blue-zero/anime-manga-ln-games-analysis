@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Cross-crew findings and dated corrections
 artifact_id: AFS_CROSS_CREW_FINDINGS
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight admitted Japanese books ending at AFS-JP-TWILIGHT-W01"
 basis_commit: "e90c64366bb1539f45783dfef0eea8d9f3e43c45"
 canonical_home: series/agents-of-the-four-seasons/audits/AFS_CROSS_CREW_FINDINGS.md
 created: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -36,7 +36,7 @@ This is the correction overlay to the immutable readings. Source locators use th
 | Dawn, reading and checkpoint | X10–X11 govern “What she saw,” “New Year,” the first subsequent welcome and both images. X22 and X32 qualify separate claims about living patients and borrowed speech. |
 | Autumn I, reading and checkpoint | X15 and X28 distinguish the different listeners to news of Tsukihi and the witnesses to selection. Preserve the historical qualification of late tests. |
 | Autumn II, reading and checkpoint | X02 repairs the same false asset address in two documents. X09 limits T16, X13 supplements E022 (“Seventeen names”), X30 and X35 distinguish mediated or conditional access. |
-| Twilight, reading and checkpoint | X12 supersedes the comparative clause of F60. X15 preserves T02’s missing acquisition event. X17–X18 specify event-time and the scope of the opening formula. X31 and X36 distinguish origins, testimony and later choices. |
+| Twilight, reading and checkpoint | X12 supersedes the comparative clause of F60. X15 preserves T02’s missing acquisition event. X17–X18 specify event-time and the scope of the opening formula. X31 and X36 distinguish origins, testimony and later choices. X43 separates the information in T22 from the allegation about Kaya’s treatment. |
 | First crew’s [readiness errata](AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | Earlier corrections remain applicable. X02 and X20 add affected locations. None reopens the eight-book admission boundary. |
 | Independent blind studies | X29–X31 and X35 correct the independent witness where the other reading or the original Japanese is more precise. The sealed historical documents remain retrievable at their original revision. |
 
@@ -120,9 +120,9 @@ Remove credit for the lineage limb. The proposed Autumn identification for Jude 
 
 Dawn reading, “What she saw,” and formal study §9, i-201. Independent DAWN I008, C051 and C067. **Overclaim · high severity · revise.**
 
-The report credits a search and transport by emergency personnel (DAWN:s021:p0065–0067). Hair and a hand in the illustration support physical contact, and Kaya recalls the weight of supporting him (s023:p0056–0057, s031:p0011–0015). No source identifies the first finder.
+**Correction of 2026-12-30.** Eisen finds Yuzuru unconscious and gives him first aid. On learning that the emergency crew will take time to arrive, Eisen carries Yuzuru down the mountain on his back. The narration gives this sequence retrospectively as Eisen returns home exhausted (DAWN:s023:p0202–0208). The earlier report has already told the reader that a search took place and that emergency personnel took Yuzuru to hospital (s021:p0065–0067). Reiko later tells Kaya why she could hardly have made the descent with Yuzuru on her back. The passage credits Eisen with accomplishing it (s033:p0268–0269).
 
-The current image row and this overlay preserve contact and leave discovery open. Test would require an actual approach, named finder or witness to first discovery.
+The plate at s021:I008 links the crying Kaya and the injured Yuzuru across its divided composition. At the hospital Kaya sees his blood beneath her nails (s023:p0056–0057). Later she remembers how heavy his unconscious body felt when she supported him (s031:p0011–0015). The timing of that contact and the handover to the emergency crew are left unstaged. The original X10 in version 1.0 wrongly left the finder unidentified. The [chronology study, §9](../studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md#9-the-placed-illustrations) now follows the order in which the book discloses each person's part.
 
 ### X11 · Recognition before the illustrated reply
 
@@ -187,6 +187,8 @@ Integrated study §6.1, C063 and C251. **Productive disagreement · moderate sev
 A visit or an outing is compatible with the formula that the Archer does not seek an ordinary life. Kaguya’s own desire to see his mother and to sustain a parent–child relationship with Eken genuinely strains the ideal (SUM2:s010:p0002–0006, TWILIGHT:s009:p0018–0022, s033:p0583–0592, s034:p0001).
 
 Keep both interpretations. The current synthesis distinguishes a felt desire from a kindness initiated by someone else.
+
+**December 30, the visit in C251.** Kaguya remembers a mother who had never taken a trip alone and wonders whether she could board a plane by herself. She tells him she heard about his kidnapping. Her presence and her words settle why she came. The scene leaves open whether anyone traveled with her (TWILIGHT:s033:p0886–0907). The [bonds ledger](../AFS_BONDS_AND_DISCLOSURE_LEDGER.md), [qualification register, entry 49](../characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#49-kaguyas-mother) and [U042](AFS_UNRESOLVED_FINDING_REGISTER.md#afs-u042) now distinguish those questions. The existing portrait already did so.
 
 ### X19 · Which call Hinagiku knows about
 
@@ -340,6 +342,8 @@ The first attempted model lost eligibility when apparently independent occasions
 
 Admit the bounded model and qualify the original deferral in both places in the qualification register. The reserve at AUT1:s036:p0271–0349 tested none of the four. The model did not anticipate displaced responsibility. The governor of R4 is Chloe’s personal intervention as Winter. Only the later appeal explicitly requires the power itself.
 
+**December 30, adverse evidence for R2–R4.** Evan’s continued provision for Chloe and Louise coexists with his dispatch of men against Jude’s party and willingness to lose the captives. Keeping the Yamato party at the road gives his men time. His public claim to be concerned for the captives must be read alongside his private reasoning (AUT2:s027:p0045–0048, p0455, p0652–0656). The [amended model](../characters/AFS_EVAN_BELL_RECONSTRUCTION_MODEL.md#13-validation-and-revision-history) distinguishes Evan’s private motive from what he says to Chloe and to his soldiers. Chloe asks about Louise. Evan reminds her of his earlier gift and presents the exclusion of Yamato as protective. His later instruction to prioritize the survival of the two captive Autumn Agents is addressed to his soldiers (p0390–0405, p0454–0456). The reserved April 7 audience still had zero opportunities to test the four rules.
+
 ### X38 · What Seiran’s mother wanted for him
 
 First-crew grouped family assessment and the second crew’s frozen C088 deferral. **Omission · high severity · strengthen.**
@@ -387,6 +391,8 @@ New Nagumo portrait and independent C259. **Omission · moderate severity · str
 After Yuzuru objects and Kaya apologizes fearfully, Nagumo abandons polite address and shouts at the guardian he takes to be the aggressor (TWILIGHT:s018:p0375–0390, p0405–0411). In s033:p0140–0148 Itechō reports alleged gambling and suspected drug dependence. Rōsei separately alleges use that day.
 
 Introduce the direct contrast in address and name the reporters of the distinct allegations. Neither allegation establishes a clinical history or expands the behavior beyond this encounter.
+
+**December 30, who told Nagumo the story.** The report at TWILIGHT:s033:p0118 concerns who supplied Kaya’s whereabouts. The narration identifies Taiga as the person who obtained information about her and repeatedly lent Nagumo money (p0120–0121). The later allegation that Yuzuru mistreated Kaya and that the Shiranui guardians neglected her is attributed differently. The clause at p0129 ends in 「らしい」 (“apparently”) and omits the speaker of the lie. Nagumo’s belief in the living gods helps explain why the story could move him (p0129–0131). The [Twilight checkpoint’s T22](../checkpoints/AFS_TWILIGHT_CHECKPOINT.md#forecast-outcomes) concerns the source of information. Its verdict cannot identify the person who voiced the allegation. The [portrait](../characters/AFS_NAGUMO_MONOGRAPH.md), bonds ledger and [U065](AFS_UNRESOLVED_FINDING_REGISTER.md#afs-u065) now preserve that distinction.
 
 ### X44 · The previous guardian’s decision
 
