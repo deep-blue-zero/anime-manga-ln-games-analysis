@@ -1,0 +1,159 @@
+name: Publish GitHub Pages
+
+on:
+  workflow_run:
+    workflows:
+      - Repository audit
+    types:
+      - completed
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions: {}
+
+# Audits that housekeeping dispatches for other commits also complete under
+# main's name. Their skipped runs get their own group, so they can never
+# displace a deployment that is waiting its turn.
+concurrency:
+  group: pages-${{ (github.event_name == 'workflow_dispatch' || github.event.workflow_run.event == 'push') && 'production' || github.run_id }}
+  cancel-in-progress: false
+
+env:
+  SOURCE_SHA: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
+
+jobs:
+  build:
+    name: Validate and stage the accepted release
+    if: >-
+      github.repository == 'deep-blue-zero/anime-manga-ln-games-analysis' &&
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && github.actor == github.repository_owner) ||
+      (github.event_name == 'workflow_run' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository))
+    permissions:
+      contents: read
+      statuses: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      checksums: ${{ steps.stage.outputs.checksums }}
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Acquire the exact commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "${SOURCE_SHA}" =~ ^[0-9a-f]{40}$ ]]
+          git init --quiet .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --quiet --no-tags --depth=1 origin "${SOURCE_SHA}"
+          git checkout --quiet --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "${SOURCE_SHA}"
+
+      - name: Require a successful audit of this commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          state="$(gh api "repos/${GITHUB_REPOSITORY}/commits/${SOURCE_SHA}/status" \
+            --jq '.statuses[] | select(.context == "Repository integration audit") | .state')"
+          if [[ "${state}" != "success" ]]; then
+            echo "FAIL: ${SOURCE_SHA} has no successful Repository integration audit (found: ${state:-none})" >&2
+            exit 1
+          fi
+
+      - name: Validate the PACTRIH release without changing it
+        shell: bash
+        run: |
+          set -euo pipefail
+          python studies/pactrih-ethical-topology/scripts/build_atlas.py
+          python studies/pactrih-ethical-topology/scripts/validate_scores.py
+          python -m unittest discover -s studies/pactrih-ethical-topology/scripts/tests -p 'test_*.py'
+          test -z "$(git status --porcelain --untracked-files=all)"
+
+      - name: Stage only the allowlisted files
+        id: stage
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/stage_pages_site.py --commit "${SOURCE_SHA}" --output "${RUNNER_TEMP}/site" | tee "${RUNNER_TEMP}/SHA256SUMS"
+          {
+            echo "checksums<<END_OF_CHECKSUMS"
+            cat "${RUNNER_TEMP}/SHA256SUMS"
+            echo "END_OF_CHECKSUMS"
+          } >> "${GITHUB_OUTPUT}"
+
+      - name: Upload the staged directory
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Confirm the commit is still the head of main
+        id: current
+        shell: bash
+        run: |
+          set -euo pipefail
+          head="$(git ls-remote --exit-code "https://github.com/${GITHUB_REPOSITORY}.git" refs/heads/main | cut -f1)"
+          if [[ "${head}" != "${SOURCE_SHA}" ]]; then
+            echo "::notice::Superseded: main is now ${head}. Its own audit triggers the next deployment."
+            exit 0
+          fi
+          echo "current=true" >> "${GITHUB_OUTPUT}"
+
+      - name: Deploy the uploaded artifact
+        id: deployment
+        if: steps.current.outputs.current == 'true'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  verify:
+    name: Compare the public site with the staged files
+    needs:
+      - build
+      - deploy
+    if: needs.deploy.outputs.page_url != ''
+    permissions: {}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Fetch every published page anonymously
+        shell: bash
+        env:
+          CHECKSUMS: ${{ needs.build.outputs.checksums }}
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
+        run: |
+          set -euo pipefail
+          printf '%s\n' "${CHECKSUMS}" > SHA256SUMS
+          # The query string avoids cached copies of the previous deployment.
+          for attempt in {1..10}; do
+            while read -r _ path; do
+              curl --fail --silent --show-error --location --create-dirs --output "${path}" \
+                "${PAGE_URL%/}/${path%index.html}?commit=${SOURCE_SHA}" || true
+            done < SHA256SUMS
+            if sha256sum --check --strict SHA256SUMS; then
+              exit 0
+            fi
+            echo "Attempt ${attempt}: the public site does not match yet"
+            sleep "${RETRY_SECONDS:-30}"
+          done
+          echo "FAIL: the public site differs from the files staged from ${SOURCE_SHA}" >&2
+          exit 1

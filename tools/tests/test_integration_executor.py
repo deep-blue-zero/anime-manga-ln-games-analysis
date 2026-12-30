@@ -35,7 +35,7 @@ class ExecutorTests(unittest.TestCase):
                 worker.graph.push.assert_not_called()
                 self.assertEqual(worker.api.writes, [])
 
-    def test_completed_receipt_records_the_verified_integration(self):
+    def test_completed_receipt_records_the_integration_and_its_pending_audit(self):
         """A completed receipt names the merged PR, audited head and integration commit."""
         with tempfile.TemporaryDirectory() as directory:
             worker = self.worker()
@@ -46,12 +46,12 @@ class ExecutorTests(unittest.TestCase):
             self.assertEqual(receipt['candidates'], 'open-prs')
             row = receipt['branches'][-1]
             self.assertEqual((row['outcome'], row['pr'], row['final_source_sha'], row['integration_sha']),
-                             ('merged_verified', 8, S, M))
+                             ('merged_audit_pending', 8, S, M))
 
-    def test_post_merge_failure_stops_the_run_and_keeps_the_integration_sha(self):
-        """A failed main audit reports integrated-but-unverified and stops further merges."""
+    def test_unexpected_merge_tree_stops_the_run_and_keeps_the_integration_sha(self):
+        """A merge whose tree is not the audited one is integrated-but-unverified and stops further merges."""
         worker = self.worker()
-        worker.api.post_failure = True
+        worker.graph.tree.side_effect = lambda sha: 'e' * 40 if sha == S else 'f' * 40
         with self.assertRaises(Halt):
             worker.run('series/a')
         self.assertEqual(worker.rows[-1]['integration_sha'], M)
@@ -63,7 +63,7 @@ class ExecutorTests(unittest.TestCase):
         worker.api.pr['head']['ref'] = 'agent/validator-fix'
         worker.graph.paths.return_value = {'tools/validate_repository.py', 'governance/policies/BRANCH_LIFECYCLE.md'}
         worker.run('agent/validator-fix')
-        self.assertEqual(worker.rows[-1]['outcome'], 'merged_verified')
+        self.assertEqual(worker.rows[-1]['outcome'], 'merged_audit_pending')
         self.assertEqual(worker.api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
 
     def test_guardrail_pr_is_left_for_the_owner(self):
@@ -116,7 +116,7 @@ class ExecutorTests(unittest.TestCase):
         worker.run('series/a')
         self.assertEqual(observed, ['push', 'create_pr', 'merge'])
         self.assertEqual(worker.rows[-1]['reconciled_sha'], G)
-        self.assertEqual(worker.rows[-1]['outcome'], 'merged_verified')
+        self.assertEqual(worker.rows[-1]['outcome'], 'merged_audit_pending')
 
     def test_new_hold_before_reconciliation_prevents_source_push(self):
         """A hold arriving after preparation is enforced before source publication."""
@@ -194,12 +194,14 @@ class ExecutorTests(unittest.TestCase):
         pages = worker.api.pages
         worker.api.pages = lambda path: [foreign, worker.api.pr] if path == 'pulls?state=open&base=main' else pages(path)
         worker.run('series/a')
-        self.assertEqual(worker.rows[-1]['outcome'], 'merged_verified')
+        self.assertEqual(worker.rows[-1]['outcome'], 'merged_audit_pending')
 
     def test_guardrail_paths_are_owner_merged_on_every_branch(self):
-        """Workflows, the merge gate, the CI agent's rules, owner authorization records, provenance and legal files stay owner-merged."""
+        """Workflows, the merge gate, the CI agent's rules, Pages publication, owner authorization records, provenance and legal files stay owner-merged."""
         for path in ('.github/workflows/a.yml', '.github/CODEOWNERS', 'tools/nightly_integration.py',
                      'governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md', 'crosswalk/a.json',
+                     'governance/policies/PAGES_PUBLICATION.md', 'tools/stage_pages_site.py',
+                     'governance/repository-controls/pages-publication.json',
                      'provenance/a.md', 'AGENTS.md', 'LICENSE.md', 'THIRD_PARTY_NOTICES.md',
                      'governance/repository-controls/project-initiation-gate.json',
                      'governance/repository-controls/reconstruction-capability-policy.json',
@@ -245,7 +247,7 @@ class ExecutorTests(unittest.TestCase):
 
     def test_reconstruction_outputs_wait_for_the_owner_until_calibration_is_accepted(self):
         """Reconstruction PRs are owner-merged in any phase but ROUTINE, read from main's policy."""
-        for phase, outcome in (('CALIBRATION', 'blocked'), (None, 'blocked'), ('ROUTINE', 'merged_verified')):
+        for phase, outcome in (('CALIBRATION', 'blocked'), (None, 'blocked'), ('ROUTINE', 'merged_audit_pending')):
             with self.subTest(phase=phase):
                 worker = self.worker()
                 worker.api.pr['head']['ref'] = 'character-reconstruction'
