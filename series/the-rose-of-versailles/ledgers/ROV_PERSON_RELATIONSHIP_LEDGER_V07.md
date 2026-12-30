@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_PERSON_RELATIONSHIP_LEDGER_V07
 artifact_type: character_relationship_ledger_partition
 generation: ROV-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Records written with volume 07: people, their positions, states, knowledge, whereabouts, presentation, relationships, address and samples"
 source_boundary: "Japanese volumes 01-07; a cell continued later names its own horizon"
@@ -49,7 +49,7 @@ This file holds the rows written with volume 07; a cell continued later names it
 | ROV-PO-0095 | ROV-P0002 Oscar | V07/i0134 | 23 June 1789 by page order | arrested as a “rebel”; her commission withdrawn until the King decides on her punishment | General Bouillé | ROV-PO-0085 | LOSS_OF_POSITION | by his word alone; she keeps uniform, orders and badges, and holds that nothing is decided (i0150 p1); against a plain loss stands i0143 p5, where her name is cried or thought with the rank after the paper has been taken | i0123 p1; i0134 p2; i0150 p1; ROV-X-0081 |
 | ROV-PO-0096 | ROV-P0002 Oscar | V07/i0159 | the night most probably of 29 to 30 June 1789 | not punished; to present herself at court and fetch her commission | her father, of a notice from the Queen | ROV-PO-0095 | RECOGNITION | that she has fetched it is not shown to i0190; Bernard still calls her 准将 (“Brigadier”) (i0181 p2) | i0158 p7–i0159 p2; ROV-A-0116; ROV-X-0087 |
 | ROV-PO-0097 | ROV-P0048 Bernard Châtelet | V07/i0181 | the night most probably of 29 to 30 June 1789 | runs a newspaper of his own that prints all of Robespierre’s speeches; speaker whom the townspeople follow | himself; Oscar | ROV-PO-0093 | STANDING_DISCLOSED | REVEALED_NOT_NEW for the newspaper (V03/i0205); 「彼の演説は ぜんぶ おれの新聞に のせているぞ」 (“I print all his speeches in my newspaper”); guns and thefts are not mentioned | i0179 p5; i0181 p4; ROV-Q-0033; ROV-RV-0209 |
-| ROV-PO-0098 | ROV-P0070 Saint-Just | V07/i0185 | the night most probably of 29 to 30 June 1789 | runaway, author of a banned book, wanted man, hidden by a distant relative | Bernard; his own word; narration | none recorded; at V04/i0057 p2 a law student and later Robespierre’s right hand, by the narration | STANDING_DISCLOSED | the narration adds what he will be, feared for icy beauty and revolutionary activity and dead on the scaffold at 26 (ROV-HN-0073) | i0184 p1, p5; i0185 p1–p4 |
+| ROV-PO-0098 | ROV-P0070 Saint-Just | V07/i0185 | the night most probably of 29 to 30 June 1789 | runaway, author of a banned book, wanted man, hidden by a distant relative | Bernard; his own word; narration | none recorded; at V04/i0057 p2 a law student and later Robespierre’s right hand, by the narration | STANDING_DISCLOSED | the narration adds what he will be, feared for icy beauty and revolutionary activity and dead on the scaffold at 26 (ROV-HN-0073); V07: REVEALED_NOT_NEW: he had been all this before Bernard says it; what the narration adds lies ahead of the story | i0184 p1, p5; i0185 p1–p4 |
 
 ### State records
 

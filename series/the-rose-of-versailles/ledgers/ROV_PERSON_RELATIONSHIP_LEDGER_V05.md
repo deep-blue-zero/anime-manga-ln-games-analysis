@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_PERSON_RELATIONSHIP_LEDGER_V05
 artifact_type: character_relationship_ledger_partition
 generation: ROV-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "Records written with volume 05: people, their positions, states, knowledge, whereabouts, presentation, relationships, address and samples"
 source_boundary: "Japanese volumes 01-05; a cell continued later names its own horizon"
@@ -227,7 +227,7 @@ This file holds the rows written with volume 05; a cell continued later names it
 | ROV-AD-0036 | ROV-P0003 Fersen | ROV-P0002 Oscar | おまえ (“you”), then きみ (“you”) | speech | pronoun | familiar, then respectful | おまえ while he accuses himself; きみ where he thanks her for having met her, 「きみにあえたことをしあわせに思っている！」 (“I count it happiness to have met you!”) | V05/i0062 | from おまえ at i0058–i0062 p2 to きみ in one sentence at i0062 p4 | i0058 p3; i0062 p2, p4 |
 | ROV-AD-0037 | ROV-P0002 Oscar | ROV-P0048 Bernard Châtelet | きさま, おまえ, おまえさん, then きみ (all “you”) | speech | pronoun | hostile, plain, condescending, civil | as she turns the prisoner into a buyer | V05/i0091 | changes as the standing changes that she gives him | i0021 p1; i0034 p1; i0090 p3; i0091 p2 |
 | ROV-AD-0038 | ROV-P0087 Alain de Soissons | ROV-P0002 Oscar | 隊長さんよ (“well now, Commander”), あんた, きさま, おまえさん, おまえ (all “you”), 隊長 (“Commander”) on duty | speech | title and pronoun | mocking, hostile, mock-courteous, regular | from きさま on waking (i0155 p5) to おまえ after he has told his story (i0157 p2); the plain title when he reports a prisoner and protests (i0163) | V05/i0197 | none recorded | i0124 p4; i0155 p5; i0157 p2; i0163 p1, p3; i0169 p1; i0196 p4 |
-| ROV-AD-0039 | ROV-P0003 Fersen | ROV-P0001 Marie Antoinette | 陛下 (“Your Majesty”); アントワネットさま (“Lady Antoinette”) | speech | title, then name | humble | the title when she complains of the birth that made her Queen; then the name, from haste, or because danger has thrown off the title | V05/i0160 | none recorded | i0159 p1; i0160 p1 |
+| ROV-AD-0039 | ROV-P0003 Fersen | ROV-P0001 Marie Antoinette | 陛下 (“Your Majesty”); アントワネットさま (“Lady Antoinette”) | speech | title, then name | humble | the title when she complains of the birth that made her Queen; then the name, from haste, or because danger has thrown off the title | V05/i0160 | prior ROV-AD-0028: there too the name comes in place of the title within one talk (V03/i0101–i0104) | i0159 p1; i0160 p1 |
 | ROV-AD-0040 | ROV-P0002 Oscar | ROV-P0016 Rosalie | 妹 (“younger sister”); シャトレ夫人 (“Madame Châtelet”); わたしの春風 (“my spring breeze”) | speech; “Madame Châtelet” said or thought as the coach leaves; thought for the last | kinship, title, metaphor | warm | a sister without the “as” of V03/i0131; a wife’s title before the wedding | V05/i0118 | from “as a younger sister” (V03/i0131) | i0116 p4; i0117 p3; i0118 p1 |
 
 ### Ordinary and expression sample records

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ROV-G1
-version: "1.6"
+version: "1.7"
 status: canonical
 authority_scope: "One-lane historical shōjo-manga longitudinal architecture and derived-use contract"
 source_boundary: "Reviewed against accepted Japanese volumes 01-09; the entrypoint records the reading high-water"
@@ -207,6 +207,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.4 | 2026-12-28 | Review at the edition check and semantic checkpoint after volume 03: INITIAL to EVOLVING; reviewer coverage extended to contestable claims, back-references and page sides; corrections made after the confirmation are read by a context outside the principal; four closing checks in the method; no home added or removed, no study opened |
 | 1.5 | 2026-12-29 | Review at the semantic checkpoint after volume 06: homes confirmed, none added or removed, no study opened; the reviewer opens nine tenths of the story pages before the verdict and all of them before acceptance, and both pages of a comparison across volumes; corrections of the last reading listed; §7 says where the thirteen headings and the decision rules of a model will stand |
 | 1.6 | 2026-12-30 | Review at the semantic checkpoint after volume 09, the last supplied volume: homes confirmed, none added or removed; the sentence on the revolution renewed; no study opened, since role gaps are reviewed first; the checkpoint names the studies of §5 that the evidence supports |
+| 1.7 | 2026-12-30 | Review at sequential completion ([role-gap audit](audits/ROV_ARCHITECTURE_ROLE_GAP_AUDIT.md)): homes confirmed; four studies opened, on role and presentation, on framing and narration with page form, on Oscar and André with knowledge and withholding, and on rank, office and obligation; the models stand after convergence and synthesis and before the final validation |
 
 ## 9. Execution and retrieval
 

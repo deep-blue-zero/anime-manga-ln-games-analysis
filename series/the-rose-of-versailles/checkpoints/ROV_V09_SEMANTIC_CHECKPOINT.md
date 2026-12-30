@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V09_SEMANTIC_CHECKPOINT
 artifact_type: semantic_checkpoint
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 date: 2026-12-30
 status: canonical
 authority_scope: "Cross-volume account, person and relationship coverage, claim and question dispositions, contamination test, consistency audit and architecture review at the end of volume 09, the last supplied volume"
@@ -230,7 +230,7 @@ The table carries the one of the second checkpoint to the end and repeats an old
 
 **Louis.** *Ages:* eighteen (V01/i0174), nineteen (V02/i0046), thirty-eight at his death (V09/i0156). *Knowledge:* that his wife loves Fersen (V05/i0183), of which he never says a word where it would lie near (ROV-C0159). *Presentation:* four rows; mostly a figure of comedy in volumes 01 to 08, with serious scenes already at his accession (V02/i0046), at Antoinette's confession (V05/i0183–i0186) and by the bed of Louis Joseph (V07/i0055). In volume 09 the two manners alternate up to V09/i0071, and from V09/i0126 to his death the joke is gone. *Life:* dies on 21 January 1793 (V09/i0156). *Contradicting case:* the man who asks his wife and his courtiers what to do decides four times in volume 09. *Largest gap:* what he thinks of the crisis itself.
 
-**Rosalie.** *Age:* twelve when she stood at the coach window (V06/i0094); otherwise not printed. *Position:* a poor child of Paris, a guest in the house of Jarjayes, from which she sees the Queen and is greeted by her (V03/i0040), then in the Countess's rooms and in a neighbour's house, wife of Bernard Châtelet, unasked servant of the imprisoned Queen (V09/i0166). *Knowledge:* she knows that Oscar is dead and does not tell the Queen (V09/i0194). That she and Jeanne have one father she is not shown to know. *Life:* last seen V09/i0195. *Contradicting case:* she had once believed that the poor starve because of the Queen's luxury (V03/i0036), and of this she says nothing when she serves her. *Largest gaps:* her marriage, which is seen from outside only, and her judgement on the Revolution.
+**Rosalie.** *Age:* twelve when she stood at the coach window (V06/i0094); otherwise not printed. *Position:* a poor child of Paris, a guest in the house of Jarjayes, from which she sees the Queen and is greeted by her (V03/i0040), then in the Countess's rooms and in a neighbour's house, wife of Bernard Châtelet, unasked servant of the imprisoned Queen (V09/i0166). *Knowledge:* she knows that Oscar is dead and does not tell the Queen (V09/i0194). That the Countess's memory bears out the family story, by which she and Jeanne have one father (V01/i0057; V03/i0153), she is not shown to learn. *Life:* last seen V09/i0195. *Contradicting case:* she had once believed that the poor starve because of the Queen's luxury (V03/i0036), and of this she says nothing when she serves her. *Largest gaps:* her marriage, which is seen from outside only, and her judgement on the Revolution.
 
 **Jeanne** and **the Countess de Polignac** are closed as at the second checkpoint: Jeanne most probably by her death (V04/i0099–i0102, INFERENCE, HIGH), the Countess by the end of the favour (V04/i0173–i0174). In volume 09 two accusers use Jeanne's name against Antoinette (V09/i0179, i0182), and the Countess stands in a list of those who leave the country (V09/i0014 p4–i0015). Neither adds anything to what they were.
 
@@ -556,7 +556,7 @@ The nine volumes answer 26 questions, close 11 with a plain “no” or by an en
 | ROV-Q-0031 | ANSWERED | Oscar learns of the love and not of the first kiss |
 | ROV-Q-0032 | ANSWERED | What happens when the money falls due (V04/i0036) |
 | ROV-Q-0033 | UNRESOLVED | Who makes the bills against Antoinette; no maker is shown |
-| ROV-Q-0034 | UNRESOLVED | That Rosalie and Jeanne have one father is told to nobody |
+| ROV-Q-0034 | UNRESOLVED | What the Countess remembers, that the Baron is Rosalie's father too, is told to nobody |
 | ROV-Q-0035 | UNRESOLVED | Who let Jeanne out of the Salpêtrière |
 | ROV-Q-0036 | UNRESOLVED | Whether Jeanne's last words reach Rosalie; from Oscar no longer possible |
 | ROV-Q-0037 | UNRESOLVED in one half | Oscar never learns the threat; whether the Countess kept her promise is not shown |

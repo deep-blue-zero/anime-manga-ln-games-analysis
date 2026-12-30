@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER_V08
 artifact_type: historical_context_and_visual_form_ledger_partition
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Records written with volume 08: depicted history, chronology, narration, accounts, actions, framing, disclosure, page form and patterns"
 source_boundary: "Japanese volumes 01-08; a cell continued later names its own horizon"
@@ -131,7 +131,7 @@ This file holds the rows written with volume 08; a cell continued later names it
 | ID | What is disclosed | To whom | Channel | First locator | Earlier details (prospective / retrospective) | Revealed not new? | Related records |
 |---|---|---|---|---|---|---|---|
 | ROV-D-0034 | that Fersen is alive and at home | the reader | caption and drawing | V08/i0035 | retrospective: the pitchfork behind him (V06/i0129) | no; it is new | ROV-V-0095; ROV-HN-0075; ROV-Q-0057 |
-| ROV-D-0035 | that Oscar coughs blood | the reader and Oscar at once | drawing; one word, 「血[ち]…!?」 (“Blood …!?”) | V08/i0026–i0027 | retrospective: her bad colour (V07/i0071; i0007 p2); prospective: a stain on André’s shirt (i0031 p5; i0086) | the fact is new; that others had remarked on her colour is not | ROV-K-0205; ROV-Q-0068; ROV-C0151 |
+| ROV-D-0035 | that Oscar coughs blood | the reader and Oscar at once | drawing; one word, 「血[ち]…!?」 (“Blood …!?”) | V08/i0026–i0027 | retrospective: her bad colour (V07/i0071; i0007 p2); taken up afterwards: a stain on André’s shirt (i0031 p5; i0086) | the fact is new; that others had remarked on her colour is not | ROV-K-0205; ROV-Q-0068; ROV-C0151 |
 | ROV-D-0036 | that the painter has recognized in Oscar the boy of 1773 | Oscar, her mother, André, the maids and the reader; the General is not seen there | the unveiled portrait and his words | V08/i0076–i0079 | retrospective: his story told as to a stranger, and her 「……そんな日もあった…」 (“…… There was such a day, too …”) (V07/i0031–i0032) | that she was the boy is not new to her or the reader; that he knows is | ROV-K-0213; ROV-A-0125; ROV-K-0177 |
 | ROV-D-0037 | that Antoinette, speaking for “us”, counts the release of the guardsmen among its concessions | the reader; not Oscar | the Queen’s words at court, without a balloon | V08/i0040 | retrospective: her account to Oscar (i0011 p3) | it changes how i0011 is read | ROV-A-0119; ROV-A-0120; ROV-RV-0213 |
 | ROV-D-0038 | that the song over the parade in volume 04 was André’s | the reader | verses beside the dying man, after Alain has heard him sing | V08/i0146 c1 | retrospective: V04/i0014–i0015, whose lines V08/i0146 c1–c3 repeats word for word; that the song there was already his INFERENCE, MODERATE to HIGH | REVEALED_NOT_NEW | ROV-M-0038; ROV-M-0013 |
