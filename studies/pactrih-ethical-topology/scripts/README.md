@@ -1,5 +1,7 @@
 # Scripts
 
+[Open the hosted Interactive Ethical Atlas](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/) to view the deployed reading copy from audited main; the scripts below reproduce the canonical local file.
+
 [build_atlas.py](build_atlas.py) generates the standalone v5 atlas and projection metadata from the [CSV and inherited successor history](../data/README.md), the maintained [HTML template](atlas_template.html), the [series index](../data/series_index.json), and the pinned [v3 reference](../data/atlas_reference.json). Without `--write` it checks byte-for-byte reproducibility. It never changes scores or acceptance pins. [validate_scores.py](validate_scores.py) independently checks the release and the preserved import lineage. Python 3.10+ and Node.js on PATH are required; no third-party Python package is needed. Run from the repository root:
 
 ```sh
