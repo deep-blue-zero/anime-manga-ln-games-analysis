@@ -19,10 +19,10 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Tranche | Person | Dates | Inherited row | Stage | Sources read | Claims | Audit findings | What the evidence could support |
 | ---: | --- | --- | --- | --- | ---: | ---: | --- | --- |
 | 1 | [Socrates](subjects/socrates/05_MONOGRAPH.md) | c.470-399 BCE | No | Closed | 64 | 80 | 34, none rejected; all answered | Portraits as portraits. The man on two questions only; no full profile |
-| 1 | [John Stuart Mill](subjects/john-stuart-mill/01_SOURCE_BASIS.md) | 1806-1873 | No | Audited | 41 | 92 | 24, one rejection; being answered | — |
-| 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/01_SOURCE_BASIS.md) | 1908-1973 | Yes | Researched | 52 | 70 | — | — |
+| 1 | [John Stuart Mill](subjects/john-stuart-mill/05_MONOGRAPH.md) | 1806-1873 | No | Closed | 50 | 105 | 24, one rejection; all answered | Agent-level work outside office; years in office cannot be judged; thought separately |
+| 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/01_SOURCE_BASIS.md) | 1908-1973 | Yes | Audited | 52 | 99 | 33, none rejected; being answered | — |
 | 2 | Abraham Lincoln | 1809-1865 | Yes | Planned | — | — | — | — |
-| 2 | Deng Xiaoping | 1904-1997 | Yes | Planned | — | — | — | — |
+| 2 | [Deng Xiaoping](subjects/deng-xiaoping/01_SOURCE_BASIS.md) | 1904-1997 | Yes | Planned | — | — | — | — |
 | 2 | Margaret Thatcher | 1925-2013 | Yes | Planned | — | — | — | — |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Planned | — | — | — | — |
 | 3 | Fidel Castro | 1926-2016 | Yes | Planned | — | — | — | — |
@@ -51,8 +51,8 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Socrates | `hist:socrates@aristophanes-clouds` | Representation | Portrait only |
 | Socrates | `hist:socrates@aristotle-reports` | Representation | Too thin |
 | Socrates | `hist:socrates@recoverable-person` | Agent | Partly supported |
-| John Stuart Mill | `hist:john-stuart-mill@liberty-utilitarianism-representative-government` | Thought | Proposed |
-| John Stuart Mill | `hist:john-stuart-mill@public-life-1823-1873` | Agent | Proposed |
+| John Stuart Mill | `hist:john-stuart-mill@liberty-utilitarianism-representative-government` | Thought | Thought only |
+| John Stuart Mill | `hist:john-stuart-mill@public-life-1823-1873` | Agent | Supported with limits |
 | Lyndon B. Johnson | `hist:lyndon-b-johnson@public-career-1937-1969` | Agent | Proposed |
 | Lyndon B. Johnson | `hist:lyndon-b-johnson@presidency-1963-1969` | Phase | Proposed |
 | Abraham Lincoln | `hist:abraham-lincoln@public-life-1832-1865` | Agent | Proposed |

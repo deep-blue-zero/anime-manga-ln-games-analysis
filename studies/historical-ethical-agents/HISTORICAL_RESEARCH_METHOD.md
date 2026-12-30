@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-RESEARCH
 artifact_type: analytical_method
 scope: SOURCE_CRITICAL_HISTORICAL_RESEARCH
 generation: HEA-V1
-version: "1.2"
+version: "1.3"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -56,7 +56,8 @@ Each source used in a dossier has an ID (`<PREFIX>-S01`) and records, where it c
 4. attribution disputes and editorial intervention;
 5. interests: self-presentation, hostility, patronage, official function, legal exposure, piety, ideology;
 6. the exact edition, translation and translator inspected, with a stable URL, DOI or bibliographic reference;
-7. the access grade and witness family (below).
+7. the access grade and witness family (below); and
+8. how far it was searched: read whole, read in named parts, or searched for named words.
 
 ### 2.2 Source classes
 
@@ -108,7 +109,7 @@ State which of these a source supports. Moving to a later row needs further evid
 
 For each consequential decision, record five things.
 
-**Agency.** One of `DIRECT` (did it), `ORDERED`, `APPROVED`, `DELEGATED` (set the end and left the means), `TOLERATED` (knew, could have acted, did not), `INSTITUTIONAL` (done by a body the person led, with no located personal act), `REPORTED` (attributed by a witness and not otherwise confirmed).
+**Agency.** One of `DIRECT` (did it), `ORDERED`, `APPROVED`, `DELEGATED` (set the end and left the means), `TOLERATED` (knew, could have acted, did not), `DRAFTED` (wrote what another authority decided and issued), `INSTITUTIONAL` (done by a body the person led, with no located personal act), `REPORTED` (attributed by a witness and not otherwise confirmed).
 
 **Knowledge.** What the person demonstrably knew at the time, and how that is known. Hindsight goes in a separate sentence.
 
@@ -164,6 +165,8 @@ A material claim gets a stable ID in the subject's evidence ledger. The ledger i
 | `bears_on` | Questions from the seven constructs the claim may inform, as `{axis, how}`. It says why the claim is relevant, never how high |
 | `audit` | `PENDING`, `CONFIRMED`, `CORRECTED`, `DISPUTED` or `NOT_AUDITED` |
 | `revision` | Earlier wording and the reason for change. Empty at first |
+
+Certainty grades the statement as worded. "Mill told the Lords that Indians were not ripe" can be `ESTABLISHED` while "Indians were not ripe" is not a finding at all. Word the statement so that a reader cannot take the first for the second.
 
 `ESTABLISHED` needs two independent witness families, or one source whose nature makes the point certain, such as a statute for its own text. `agency` codes the act that the statement names. "Mill told the committee that..." is a `DIRECT` utterance, even where the policy he defended was the Company's. Who made the policy goes in `limits`. A claim that asserts both is split.
 
@@ -227,3 +230,4 @@ Substantial prose follows [Section 15 of the handoff contract](../../governance/
 | 1.0 | First version | — | — |
 | 1.1 | Parties added to Section 2.4; portrait claims defined in Section 8 | The Socrates research and audit showed that "established" could mean "the text says so" or "it happened", and that friendly witnesses from one circle could pass as independent | Socrates, corrected at synthesis |
 | 1.2 | Closing check added to Section 9; agency of defended policies and the form of negative claims settled in Section 8 | The Socrates synthesis added 14 claims that no one had audited; the Mill audit found that one agency field was carrying two facts; the closing check of Socrates found negative statements wider than the search behind them | All |
+| 1.3 | `DRAFTED` agency; search extent in source records; wording rule for utterances | Mill drafted despatches that others issued; the audit could not tell how far long volumes had been searched | From tranche 2. Pilot dossiers keep their records and note the difference |
