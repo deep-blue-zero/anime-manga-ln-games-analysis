@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_HIROSHI_KAWAGUCHI_RELATIONSHIP_STUDY
 artifact_type: relationship_study
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "The bond between Hiroshi Nohara and Kawaguchi in both directions: what each keeps back from the other, whether it matters in a later chapter, and what access to Kawaguchi's thoughts changes"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01, chapters 1 to 135"
@@ -165,7 +165,7 @@ What each has taken from the other came mostly by the way. Hiroshi has learned t
 
 ## 7. The opened mind and the closed one
 
-Kawaguchi's first printed thought is 「絶対言わないなこれは…」 ("He's never going to say it, by the look of this...", V08 i0092 P3), when Hiroshi in 69 promises to give an unpleasant superior a piece of his mind and will not say when. From then on some chapters let the reader into Kawaguchi's head: the unspoken retort of 76, his appetite for a smile in 90, his pride in new words in 95, his mistaken guess in 110, and almost the whole of 135.
+Kawaguchi's first printed thought is 「絶対言わないなこれは…」 ("He's never going to say it, by the look of this...", V08 i0092 P3), when Hiroshi in 69 promises to give an unpleasant superior a piece of his mind and will not say when. From then on some chapters let the reader into Kawaguchi's head: the unspoken retort of 76, his appetite for a smile in 90, his pride in new words in 95, and almost the whole of 135.
 
 The strongest rival builds on this and on the last volume. Kawaguchi is a cheerful junior who orders the dearer bowl in 13 and angles for a free lunch in 135. Had the thoughts of 135 been left out, a reader would have seen on his side a compliment, a "yes" to an order and a joke about a salute. Had the thoughts of 13 been printed, he might have proved as calculating and as fond then as he is now. That he is now allowed to think in print shows no change in him. Moreover, three of the four links that are followed here stand in the last volume, which also takes up other old chapters and prints notes that name them. Before it there is one link, from 72 to 78, and between 78 and 130 nothing that the two have kept from each other returns in fifty-one chapters. What comes back may therefore tell more about how the last volume was made than about what Hiroshi remembers.
 
@@ -189,7 +189,7 @@ Of all that was kept back, only one grievance is shown to outlive its chapter. T
 
 ## 9. Limits, evidence and images
 
-**Limits.** Kawaguchi's thoughts are printed only from 69 on and only in some chapters; what he withheld before that is unknown and not claimed to be nothing. How he learned that he alone had ordered the dear bowl is not shown between 130 and 135. Whether he meant to leave the firm in 84, what he said to the client in Nagoya, and whether Hiroshi's condition in 135 springs from the old grievance cannot be settled. That Hiroshi's memory in 134 leaves out his own part is one case; what it leaves out in 130 would have done him credit. That Hiroshi speaks the reproof and withholds the hurt is argued for this junior only. In 31, 47, 110 and elsewhere Kawaguchi is on occasion identified by face, tie and form of address alone; 99 and 107 name him. The sum of about 4,700 yen for 90 assumes that every sandwich costs the 550 yen printed for one kind.
+**Limits.** Kawaguchi's thoughts are printed only from 69 on and only in some chapters; what he withheld before that is unknown and not claimed to be nothing. How he learned that he alone had ordered the dear bowl is not shown between 130 and 135. Whether he meant to leave the firm in 84, what he said to the client in Nagoya, and whether Hiroshi's condition in 135 springs from the old grievance cannot be settled. That Hiroshi's memory in 134 leaves out his own part is one case; what it leaves out in 130 would have done him credit. That Hiroshi speaks the reproof and withholds the hurt is argued for this junior only. Seven chapters (9, 17, 21, 31, 36, 44 and 49) do not name Kawaguchi, who is recognised there by face, tie and form of address alone; so is the man at the end of 110. The sum of about 4,700 yen for 90 assumes that every sandwich costs the 550 yen printed for one kind.
 
 **What would change the result.** A page showing that Kawaguchi had been told of the grievance before he guessed at it would weaken section 2. A later chapter in which one of them mentions 84 would overturn the statement that it is never taken up. Several later lunches in which Hiroshi says that he feels slighted would refute section 5.
 

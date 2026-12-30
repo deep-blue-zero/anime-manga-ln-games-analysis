@@ -26,6 +26,8 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Erratum, 2026-12-30.** [Section 9](#9-source-completion-audit) says that the volume checkpoints name the pages seen by the principal alone from V03 on. The lists are complete only from V05 on. V03 names those of one chapter and V04 twenty-three of its fifty-seven. The closeout report gives the full list for V01 to V15.
 
+**Erratum, 2026-12-30.** Two statements are wider than the pages. [Section 10](#10-parent-work-boundary) speaks of "the loan on the house"; the caption names only a loan with thirty-two years to run and not its purpose (V14 i0154 P5). [Section 7](#7-meals-page-form-and-expression) says that the dish receives its half page in every chapter from 55 to 135; in 75 the condiments receive it, and in 102 it is doubtful. The text below is unchanged.
+
 This record reviews all fifteen supplied volumes of 野原ひろし 昼メシの流儀 ("Hiroshi Nohara: The Way of Lunch") as one body of evidence, 135 chapters in all. The [synthesis architecture](../HNL_SYNTHESIS_ARCHITECTURE.md#6-reconciliation-and-completion-gates) requires it at the end of the sequential reading. It starts from the [semantic checkpoint after V10](HNL_SEMANTIC_CHECKPOINT_V10.md) and from the [exit state of V15](HNL_V15_CHECKPOINT.md#11-exit-state-of-the-sequential-reading). Accepted counts are taken over unless a later volume or a contradiction gives a reason to reopen them.
 
 **Verdict: PASSED WITH AMENDMENTS.** The first-pass closeout can begin once the changes of [section 13](#13-changes-to-be-made) have been entered. No page has to be read again.

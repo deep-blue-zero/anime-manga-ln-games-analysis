@@ -602,7 +602,7 @@ Witness for every bare locator: HNL-JP-V15-W01. Arguments are in the [V15 deep r
 | Directed edges / Japanese or ordinary samples | 171 / 158 |
 | Qualification | 3 QUALIFIED_PENDING, 13 DEFERRED_EVIDENCE; one record appended in V15 at a named trigger, outcome unchanged. The semantic checkpoint after V15 has entered the [final records of all sixteen](#final-qualification-records-after-v15) |
 | Reconstruction | NOT_READY; three untested, noncurrent drafts, no test judged |
-| Next free IDs | HNL-P0017, HNL-E-0139, HNL-K-0110, HNL-D-0172, HNL-X-0159, HNL-PH-024, HNL-PC-0020 |
+| Next free IDs | HNL-P0017, HNL-E-0139, HNL-K-0110, HNL-D-0172, HNL-X-0159, HNL-PH-024, HNL-PC-0021 |
 
 ### V15 identity and forms of address
 
@@ -722,6 +722,7 @@ HNL-PC-0017 concerns a row of the [table above](#directed-bonds-in-force-at-the-
 | HNL-PC-0017 | Row Hiroshi → Kawaguchi of the directed bonds in force at the end of V10 | "meant approval in 32, 72 and 78 and as encouragement on the evening of 90, otherwise in thought (20, 37, 45, 84, 90)" → approval is spoken in part in 20 and 45 also: in 20 he tells him to keep on as he is, in 45 that he can talk about food. What he thinks beyond that stays unsaid. In 107 he tells him that a phrase of his is right, and in 135 he approves aloud three times | V03 i0036 P4; V05 i0144 P2; V12 i0137 P7; i0140 P2, i0141 P3, i0153 P5 | none |
 | HNL-PC-0018 | Identity row of HNL-P0001 in force at the end of V10, its fifth qualification record, and the row Hiroshi → Kawaguchi of the directed bonds | "a deal lost for which he takes the blame (78)", "he takes a junior's blame (V09 i0102 P4)" and "takes his blame (78)" → he takes over the apology and goes to be scolded (78). No page has him take the blame in words. That he had himself made Kawaguchi too confident he thinks and does not say | V09 i0102 P2–P4, i0104 P5 | none |
 | HNL-PC-0019 | HNL-E-0114 | "that the song answers the loss is INFERENCE MODERATE" → INFERENCE LOW to MODERATE; the same song returns in cheerful company in 112 | V12 i0020 P2; V13 i0061 P2–P3 | none |
+| HNL-PC-0020 | HNL-K-0084 | "thought or murmur HIGH" → speech to himself, HIGH: a balloon with a tail in the type of speech, beside a thought of Hiroshi's in the other type | V13 i0022 P5–P6 | none |
 
 ### V15 history
 
