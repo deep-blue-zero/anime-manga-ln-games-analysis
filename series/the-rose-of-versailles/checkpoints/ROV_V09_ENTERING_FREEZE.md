@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V09_ENTERING_FREEZE
 artifact_type: entering_freeze
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Entering exposure, knowledge, questions and expectations for volume 09"
 source_boundary: "Volume 08 closed; volume 09 story pages unopened"
@@ -20,7 +20,7 @@ Frozen 2026-12-30 for unit V09, witness ROV-JP-V09-W01, before its story pages w
 
 ## What volume 08 changed
 
-- **Deaths.** André is shot in the square of the Tuileries on 13 July 1789 and dies near it, and Oscar is shot before the Bastille on 14 July and dies in a street close by (V08/i0139–i0146; V08/i0180–i0193). No balloon and no caption says of either that he or she is dead. Alain and Bernard know of André’s death, and Rosalie speaks to him as to a dead man. Alain and Rosalie know of Oscar’s. Nobody of the house of Jarjayes, of the court or in Sweden is shown to hear of either, nor is Girodelle. François Armand and Jean are hit on 13 July, and nobody says whether they live; both are UNCONFIRMED (V08/i0136–i0137). The Marquis de Launay is dead by a caption and a drawing (V08/i0195).
+- **Deaths.** André is shot in the square of the Tuileries on 13 July 1789 and dies there or close by, and Oscar is shot before the Bastille on 14 July and dies in a street close by (V08/i0139–i0146; V08/i0180–i0193). No balloon and no caption says of either that he or she is dead. Alain and Bernard know of André’s death, and Rosalie speaks to him as to a dead man. Alain and Rosalie know of Oscar’s. Nobody of the house of Jarjayes, of the court or in Sweden is shown to hear of either, nor is Girodelle. François Armand and Jean are hit on 13 July, and nobody says whether they live; both are UNCONFIRMED (V08/i0136–i0137). The Marquis de Launay is dead by a caption and a drawing (V08/i0195).
 - **Its argument.** From the night of 12 July to her death Oscar says in her own word what she is and to whom she belongs, where birth, a father, an office or the crown had said it before: the wife of André Grandier, no countess any more, one of the people, and at the end husband and wife (V08/i0089; V08/i0121; V08/i0123; V08/i0188). Such a word changes what follows where somebody hears it who can answer. Much of what weighs most is said too late, or where nobody can hear it. The single words are HIGH. That this is the point of the volume is INFERENCE, MODERATE, and for the people around her it holds in part only.
 - **Its best rivals.** Love is to be preferred for her plea that he go nowhere, for the horse, for the night, and for nearly everything from the announced wedding to the call to a dead man. The chronicle of a narrator who counts famous days explains best how the volume comes from the dismissal of a minister to a fortress. As an account of the pictures, the building up of a heroine is often better than either. Four limits belong to the argument: much of what is chosen is a person and no principle, “Choose!” is no even question, no authority takes up any of the new names, and on 14 July she gives no ground until the fortress has fallen.
 - **What would decide.** What others do with her words. If the house, the court or Fersen take up “wife” and “husband”, if the two are laid in one place, or if somebody asks what Oscar was after she had given up her title, the volume has set down words that count. If they are dropped with her death, and she is spoken of as the general’s daughter or as a soldier only, love or the chronicle has carried these pages.
