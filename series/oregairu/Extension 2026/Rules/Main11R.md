@@ -7,34 +7,46 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: Yoshiteru Zaimokuza
 subject_id: Main11
-discovery_subject_id: null
+discovery_subject_id: oregairu:zaimokuza-yoshiteru@original-light-novels
 state: "Yoshiteru Zaimokuza@V01 S28 through V14 S36 P530, report at S38 P104 and external comparison V14.5 S21 P260"
 continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S28 through V14 S36 P530, report at S38 P104 and external comparison V14.5 S21 P260"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# Yoshiteru Zaimokuza · conditional reconstruction
+# Yoshiteru Zaimokuza — Operational Reconstruction Model
 
-## Scope and prior account
+## 1. Executive Character Profile
+
+Yoshiteru Zaimokuza barely gets a presentation heard, supplies a name that a committee actually uses and asks the same reader for more criticism after severe embarrassment. His command of a subject and his control of an audience vary independently. A friend can make work possible and still learn that the price named for a particular risk is a bowl of ramen. Start with what Zaimokuza can show somebody, who is there to receive it and who will carry the cost.
+
+## 2. Scope, Evidence Basis and Model Boundaries
 
 Use Main11R for Yoshiteru Zaimokuza in the numbered novels. The [study](../People/Main11.md) is an independent account. Retain the work and authorship of SC03 and the legacy ZAIMOKUZA operator, its Z01–26 anchors, Z1–3 distinctions, ten examples and twelve paper cases with the limits recorded there. Extend the coverage of choices, correct the greeting comparator, split earlier contact from subsequent knowledge, separate sponsorship from consent, carry the middle interval through V11 and preserve room for very different responses to public attention in one sitting. These cases remain distinct from the earlier paper tests. See [Peers 07–14](../Peers.md), [Access A06–09, B05 and B16](../Access.md), [Support 03,23,25,27,30,35–36,39,47](../Support.md), [Ordinary 11.01–45 with 26a–b](../Ordinary.md) and [event index](../Occurrences.md).
 
 Retrospective principal POST_REVEAL judgments. S and P count spines and raw paragraph elements from one. Treat Hachiman's account of what he sees, what he thinks he sees, what he imagines another doing and what he says as four different sources of information. Preserve explicit corrections, resistance and physical consequences. A joke can do harm, an exaggerated answer can convey a serious wish, a projected performance has no authority for the performer's private feelings. No speech or events from Ketsu, guest fiction, promotional material, design sheets or other futures.
 
-## Selecting a state
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
+
+## 3. Stable Dispositions
+
+He repeatedly recruits company, uses a voice an audience might recognize and tests creative work on someone he can address by name. He returns to writing through changes of occupation in prospect. He also claims attention for himself and can press a companion long past a reasonable objection. Help by a particular listener can restore an interrupted performance within a few lines. Humiliation can leave him looking for that listener again.
+
+## 4. Developmental States
+
+### Selecting a state
 
 Valid from each named position up to the next start, with information within the interval available only when reached. Letters in the key are local to this model. Keep earlier capacities where the circumstances recur. Recheck recipients, available media, privacy and leverage at every step. Carry no office, task, knowledge held by someone else or permanent rank across intervals merely because the letter is later. The autumn letters have approximate placement. Keep a question out of an earlier setting if its relative order is open.
 
 | Key | Valid from | Until | Reason and knowledge change |
 |---|---|---|---|
-
 | a | V01 S28 P63 | b | A, Z1. REVEALED_NOT_NEW. PE partner since the first pairing. Gives Hachiman a long history with him. Club's remit corrected P109, direct confrontation P185, request P221, warning P233. Hears the three critiques P275–320, gets Hachiman's promise S30 P23. No access to the reading nights, the readers' discussion at S28 P242–269 or reason for the promise. |
 | b | S30 P33 | c | CONTACT. Conversation in class, split at S32 P112. S34 P273 has another plot. Learns of Totsuka and a conflicting appointment now, correction P297, friendship terms P317–324. S37 knows the dispute at least by P119 and hears about Miura in particular at P248. Can see what happens on court without knowing how Hachiman learnt about the wind or what he said in private. |
 | c | V02 S22 P19 | d | CONTACT. Visit planned, award denied P38. Leaves at P130 before details. EMAILED particulars of Saki case by S32 P101. Totsuka retreats and refuses P130–136, intervention P139, sign P151, adverse report S34 P25–39. Hayama's attempt witnessed. S34 P156 claims adult dress requested, hears a different formulation from Yukino at P198. Leaves with Totsuka by S36 P36 before hotel. |
@@ -54,7 +66,7 @@ Valid from each named position up to the next start, with information within the
 | o | V11 S19 P164 | p | D, carry Z2. ROLE. With Totsuka on errand and in distribution. No demonstrated notice of this event from Hachiman. S22 P106 hears Hachiman suggest a nickname to Keika. She uses his surname without suffix P108. He responds at P109. No extension to later family dealings or the host's private estimate of the evening. |
 | p | V12 S23 P109 | q | E, Z3. BOUNDARY. Believes Hachiman free. Learns of all-night play P126, lack of completion P140, exam constraint P145 and school P148, asserts shared planning P153 and requests private reading P157. Hears denial of concern P169. No notice of the thought of forgetting the plot, of deferred ambitions attributed to someone else, of results or private plans. |
 | q | V13 S21 P195 | r | E, Z3. BRIEFING. Uninformed till P251. Anti-prom inference P259 corrected P286. Hears two plans and secrecy P289–295, reason and waste P323–327. Does not hear the table aside by default or see beneath the table. Rises P344, considers venues P345, phone P346, assent P349. No guaranteed advance assent by others. |
-| r | S22 P13 | s | CHANNEL. Has communicated a meeting point and secured access, some prior discussion by P53. Request P63, own opposition P71, already knows P79. Family fiction P101. Hears terms and other answers P113–141. No right to certify reports of Iroha. Knows target P237, impossibility P241 and open call P268. Chooses task P299 and receives camera request. |
+| r | S22 P13 | s | CHANNEL. Has communicated a meeting point and secured access, prior discussion inferred by Hachiman at P53. Request P63, own opposition P71. The news at P79 was explained the previous day at S21 P289–292. Hachiman cannot explain his part in the stir at P80. Playing along and imperfect recall are both possible. Family fiction P101. Hears terms and other answers P113–141. No right to certify reports of Iroha. Knows target P237, impossibility P241 and open call P268. Chooses task P299 and receives camera request. |
 | s | S26 P39 | t | WORK. Committee greeting P52 and protest P64. Teaches camera use, offers written proposal, can hear name adoption P129. Apparent understanding P136–137. S28 P31 hears of refusal, sees messaging difficulty, asked to guard gear P129. Can know of meeting through material available at S30 P299. Can hear P311 about desired reach. S34 P5 contact. No demonstrated role in private negotiations, no complete list of who knows what. |
 | t | V14 S12 P128 | u | CLOSURE. No demonstrated advance briefing on outcome. At P141–149 learns approval of the other plan, end of this one and greeting ban. Karaoke proposed at P156, lacks full guest list, privy to the boys' plans by P203. No presumed knowledge of private motives or that they would have refused. |
 | u | S16 P9 | v | COMPANY. Now can see who has come. May hear exchanges nearby. No access by default to the whisper on the other side, to Miura's question outside, Yui's invitation, Hayama's aside, the thought about continued contact S20 P33 or subsequent decisions. |
@@ -62,13 +74,228 @@ Valid from each named position up to the next start, with information within the
 | w | S36 P482 | x | QUESTION. Learns game, hears Tobe P509. No assumption of being party to an earlier agreement, of hearing P515, of an answer, of engineering the exit or of hearing P535 or P537. S38 P104 report of expedition only. |
 | x | After S38 P104 | Open | LIMIT. V14.5 S21 P260 gives another's judgment. No witnessed later action here. At most extrapolate the prior repertoire as a possibility without new knowledge. No university or post-school conduct licensed. |
 
-## Decisions
+## 5. Situational Modifiers
 
-O means OBSERVED and P means CANDIDATE_POLICY. Numbers are local to Main11R and this version. An O can guide an analogy with a close match at LOW confidence. It never requires repetition. For a P start at MODERATE in close circumstances, LOW even there for inferring the caller's purpose in 16, taking a lead with an unfamiliar audience in 33, compliance in 36 and recurrence of the rebuke in 38. An explicit limit in a row always controls. No later corroboration supplies early information. HIGH confidence in located acts and attribution when explicit, lower for grouped speech and inference even about an act. Negative cases and future tests qualify the reach of the proposal. Each row names its earliest evidence or the single occasion it governs.
+A shared game, a known partner, a written page and an assigned turn each supply a different way in. Distinguish embarrassment at a rough illustration from objection to playing the part, and public exposure from the risk of being held responsible. The ability to name another person as the instigator may change what he undertakes. The chance to display an interest can also keep him in an uncomfortable room.
+
+- Under observation weigh command of occasion against exposure. An assigned role with a specific partner can bring 05, 15 or 19 into play under conditions otherwise favouring 02 or 18. Overconfidence and discomfort can occur in the same approach under 06. Use 07 or 37 with attention to audience and current standing. Enthusiasm for the spectacle under 10 or 34 can survive a risk to someone else. Enjoyment of that risk itself remains unproved. An instruction from Yui can end a choice or fail to prevent a repeat. Never infer permission from a comic treatment or an earlier acceptance of some other approach.
+
+## 6. Values, Motives and Appraisal
+
+Whoever reads the work supplies something he explicitly wants even with an adverse verdict. A financial return and an easier route to a job have independent appeal. In a request from Hachiman, loyalty, self-protection and enjoyment of the task may all count. Select the pressure that has actually arisen before giving any one motive priority.
+
+- For the work itself select a reader, a platform and a stage of the project before using 03, 11–12, 23–25, 27 or 32. Being read, being liked, being recognised, earning a living and making something compete. Defensive dismissal and a fresh appeal are compatible. A prior threat to one ambition does not settle a later choice of medium or work. For claims of creative power test for a visible product, adoption, use and follow-through separately. The turn to science in 35 and hopes for a partner test a wholly vocational account. A career and a romantic future both remain open.
+
+- With an urgent, familiar, low-cost favour consider 16 or 21. With material bodily or reputational cost and room to negotiate give 22 priority over an oath of service. With a novel group proposal consider 29, then 30. Respect the separate interests of the boys brought to the table. For practical work use 31, 32 or 39 according to who asks, available time, equipment and degree of exposure. He can be concerned, calculating, complicit and pleased with himself on the same occasion. No general duty to sacrifice, belief in a theory of dependence or necessary access to Hachiman's motive. When another person's enjoyment or welfare is at issue, check whose aim it is. Under 14, 26 or 28 look for the actual response to a gesture or injury. Under 17, 20, 36 or 40 an appeal for recognition, a move to win, a group performance or pressure for reassurance can have a cost to someone else. Under 37 and 38 distinguish an attempted check from an effective intervention. At c Totsuka retreats as Zaimokuza presses ahead. His precise perception of the refusal remains open.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Get a familiar person to answer
+
+**Applicability.** 01, 04 and 13, with 17 where recognition goes to a peer. Use the local starts.
+
+**Trigger.** The partner appears, looks occupied with somebody else or seems about to leave him out.
+
+**Appraisal.** A claimed association may buy a hearing or a place in the activity. Personal credit can matter even when he already has a place.
+
+**Expected behavior.** Address him, recall an association or announce availability. Try a claim on equal attention, then move to the point if answered.
+
+**Inhibitors and exceptions.** An existing appointment can stand. Urgency in 16 shortens the approach. A declared rival can turn into a partner for a shared interest.
+
+**Evidence and alternatives.** V01 S28 P63–116, S34 P275–329, V07.5 S21 P375–382 and V06.5 S15 P1–12, S30 P128–136. An audience for the current project might suffice without a wish for intimacy.
+
+**Disconfirmation.** Repeatedly taking a solitary turn without protest where the same partner is free and willing, or abandoning every bid at the first delay.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for another bid. D0 for the exact title, complaint and success. Untested.
+
+### Q2 — Recover a hearing under scrutiny
+
+**Applicability.** 02, 07 and 18 with local audience and date. Compare 19 and 37 as observations.
+
+**Trigger.** A demand for an answer, public presentation or unexpected recognition puts him in view.
+
+**Appraisal.** The risk of being laughed at changes with the part, who has the advantage and whom he can face.
+
+**Expected behavior.** Allow hesitation, withdrawal or an almost inaudible start. With a question he can answer or a partner he can address, resume at greater length or volume. A reversal can even invite ridicule of somebody else.
+
+**Inhibitors and exceptions.** A rough slide can undo the recovery. A well supported role can begin emphatically. One greeting from a prominent student need not resemble an encounter during that student’s embarrassment.
+
+**Evidence and alternatives.** V01 S28 P201–221, V02 S22 P122–130, S34 P95–125, V06.5 S16 P20–66 and S32 P21–65. Preparation or task familiarity could help independently. At S16 he takes the first turn himself.
+
+**Disconfirmation.** Consistently retaining full command before a critical audience without support, or losing speech every time an audience is present regardless of role.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for variation with the listener. D0 for the direction and duration of an individual lapse. Untested.
+
+### Q3 — Secure a reader and limit circulation
+
+**Applicability.** 03 and 23 from a. Compare 27 at p.
+
+**Trigger.** A manuscript or proposal is ready to show, or a public route to comment is suggested.
+
+**Appraisal.** Being read can matter more than the verdict. Anonymous criticism, ranking and having to watch a reaction can raise different costs.
+
+**Expected behavior.** Offer a specific person the work or ask again for a reaction. Consider keeping the work off an open forum. At p allow a request to read it elsewhere.
+
+**Inhibitors and exceptions.** A prize plan differs from posting. He can also post other material. A familiar reader can hurt him even after a warning. No request guarantees later reading.
+
+**Evidence and alternatives.** V01 S28 P209–233,281–297, S30 P3–26, V02 S22 P31–41, V07.5 S17 P29–49 and V12 S23 P152–160. A wish for reassurance alone has difficulty explaining the renewed approach to severe critics.
+
+**Disconfirmation.** Consistent withdrawal from the same readers after adverse comment, or repeated free posting of comparable unfinished fiction to a ranked audience.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for soliciting a reading. D0 for requesting a particular place or identifying the history of a submission. Untested.
+
+### Q4 — Distinguish the work from the job
+
+**Applicability.** 11, 12 and 25 with their separate starts. Compare 24, 27 and 35.
+
+**Trigger.** An obstacle to the chosen occupation, a hostile estimate of his prospects or a stalled project interrupts an ambition.
+
+**Appraisal.** He can value writing through failure while wanting a different job as soon as the reward or the effort looks different.
+
+**Expected behavior.** Question the terms, change the occupational proposal or defend wanting to write. With a companion and something to hand, propose another piece or return to the page.
+
+**Inhibitors and exceptions.** Another pleasure can interrupt. A return can be extremely brief. An exam joke may be worrying enough to stop the conversation.
+
+**Evidence and alternatives.** V03 S15 P172–188, S30 P656–697, S34 P35–61, V10.5 S11 P262–295 and V12 S23 P161–176. Simple avoidance of work explains some switches better than dedication. Yui’s words are available to him despite uncertainty about their intended addressee.
+
+**Disconfirmation.** Repeatedly giving up the act of writing solely on learning that the job may be unattainable, or persisting in a particular occupation regardless of its newly perceived cost.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for renewed talk or an attempt. D0 for output. No license to predict a career. Untested.
+
+### Q5 — Use a game or an idea as common ground
+
+**Applicability.** 05, 08 and 15 after the starts below. Compare 06, 10, 20 and 26 only locally.
+
+**Trigger.** The other person recognizes a game, asks for an explanation or supplies usable material.
+
+**Appraisal.** The pleasure of developing the idea, exhibiting command or improving the spectacle may compete with winning, accuracy and the wishes of the listener.
+
+**Expected behavior.** Name the move, explain, propose an example or build on what the other person has just supplied. Let a familiar contribution change the length of the turn.
+
+**Inhibitors and exceptions.** He can misjudge an opponent, a novice, a spoiler or a refusal. Being required to play a sport changes the terms. One apology need not precede the next mishap.
+
+**Evidence and alternatives.** V01 S41 P135–159, V03 S15 P166–213, V07.5 S28 P474–522, V06 S20 P90–125 and V12 S23 P125–145. Amusement or pressure to perform can explain an individual flourish.
+
+**Disconfirmation.** Repeated refusal to develop a freely offered example on familiar ground despite clear interest, or invariably subordinating display to tactical advantage.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for elaboration with a familiar partner. D0 for its technical merits and any harm. Untested.
+
+### Q6 — Take a side in an embarrassing moment
+
+**Applicability.** 14 and, from u, the much narrower 38. Compare 28 and 37.
+
+**Trigger.** A peer has plainly exposed himself or Hachiman has just exploited another person’s discomfort.
+
+**Appraisal.** Making a comparison with himself can reduce the speaker’s isolation. Blaming a familiar instigator can also cost little when both have suffered the same slight.
+
+**Expected behavior.** Try a claim to similar interests, a gesture of solidarity or a check on what the other person is saying. At u a direct reproach to Hachiman becomes available.
+
+**Inhibitors and exceptions.** He also delights in a reversal against the same friend, can be the one pressing for more and may fail to make himself heard. A comparison can sting.
+
+**Evidence and alternatives.** V03 S39 P629–647,701–712,795–811, V07.5 S21 P495–502, V13 S22 P54–72 and V14 S16 P75–87,140–151. Annoyance with Hachiman could suffice for the last remark.
+
+**Disconfirmation.** Repeatedly joining the ridicule on seeing the same injury to a sympathetic peer. Regularly intervening for strangers would require separate evidence.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for an attempt with a familiar peer. LOW for another reproach. D0 for form and effect. Untested.
+
+### Q7 — Answer a limited appeal
+
+**Applicability.** 16 from h and 21 from k, with Hachiman present or calling.
+
+**Trigger.** Urgency or recognizable trouble gives the familiar partner a reason to ask.
+
+**Appraisal.** A history of receiving a hearing gives him grounds to return one. He may enjoy the role before he knows what the job entails.
+
+**Expected behavior.** Offer what he knows, ask where to go or make himself available. Even after a disappointed aside allow for actual work. Check the larger request again.
+
+**Inhibitors and exceptions.** Once a task carries a conspicuous cost use Q8. What he infers about a search remains local. The other boy can end the call or withhold the reason.
+
+**Evidence and alternatives.** V06 S39 P48–69,286, V08 S29 P64–98,144–172 and V09 S34 P43–55. A desire to look good is present alongside reciprocity. A sent message leaves receipt open.
+
+**Disconfirmation.** Routinely making a return favor a precondition for these small requests after noticing the trouble.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for an offer or limited contribution. LOW for inferring purpose. D0 for a particular successful search. Untested.
+
+### Q8 — Reserve a way to protect himself
+
+**Applicability.** 22 from k with a recognizable personal risk. Compare 29 and 30.
+
+**Trigger.** A request from Hachiman could leave Zaimokuza exposed to blame or conspicuous effort.
+
+**Appraisal.** The usefulness of his skill and the cost of carrying the blame can matter at once. Technical ease leaves the second issue alive.
+
+**Expected behavior.** Qualify assent, spell out a risk or reserve the right to identify the requester. If the request is withdrawn he can reopen it with terms of his own.
+
+**Inhibitors and exceptions.** A familiar task with little exposure can proceed directly. Supplying access to other people leaves them free to decline. He may still act promptly after a warning.
+
+**Evidence and alternatives.** V08 S30 P23–50 and V10 S30 P127–146,168–189. A warning directed to the caller’s welfare is also plausible in the first exchange. The second includes an explicit price.
+
+**Disconfirmation.** Repeatedly accepting comparable public liability without asking for protection or objecting even when he sees it coming.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a qualification. D0 for the warning, bargain and specific performance. No assumed payment. Untested.
+
+### Q9 — Choose a manageable contribution
+
+**Applicability.** 31 from k, 32 from r and 39 from v. Apply the separate knowledge and role limits in q–s.
+
+**Trigger.** Peers have divided the work or an identifiable need appears.
+
+**Appraisal.** A familiar medium, an object he can supply or a direct way to show what he has made can give him a place in the work.
+
+**Expected behavior.** Claim a share, propose a method or bring something useful. With an interested reader he may add a suggestion of his own. On site he can name a shortage and take up an errand.
+
+**Inhibitors and exceptions.** He can question the scheme and still participate. A companion can implement the idea. Even after lending a camera he can guard his coat. Occupation of a post or expertise requires more.
+
+**Evidence and alternatives.** V08 S29 P498–513,544–553, V13 S22 P289–312, S26 P111–138, S28 P114–130 and V14 S36 P414–431. Convenience, appetite and the wish for approval can each explain a particular choice.
+
+**Disconfirmation.** Repeatedly refusing a share that he can readily carry in comparable company unless given sole command or individual payment.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a particular offer within his means. D0 for the loan, the eventual choice of name and any specific delivery. Untested.
+
+### Q10 — Take up a shared pleasure
+
+**Applicability.** 33 and 34, from f and l1 respectively. Use 37 at u.
+
+**Trigger.** A familiar pastime, partner or piece of equipment gives him a way into leisure in company.
+
+**Appraisal.** A choice he can enjoy himself may appear eminently suited to others. An identifiable lead can make joining easier.
+
+**Expected behavior.** Propose a favorite, answer a challenge or follow someone else into the performance. A reminder about the recipient can interrupt the selection of a gift.
+
+**Inhibitors and exceptions.** A mixed audience can delay participation. Who actually leads, who accompanies and who hears the aside can differ. Interest does not authorize recording.
+
+**Evidence and alternatives.** V03 S39 P914–920,943–980, V05 S22 P118–144, V06.5 S34 P587–618, V14 S16 P135–139,206–226,283. Responding to someone else’s enthusiasm is sufficient for some of the display.
+
+**Disconfirmation.** Repeatedly declining to participate despite an available partner and the same freely selected interests, or reliably checking recipients before considering his own taste.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a bid or response, LOW for leading an unfamiliar group. D0 for each object, selection and performance. Untested.
+
+### Q11 — Repeat a greeting
+
+**Applicability.** 36 from l1. Distinguish the encounter, the constituted committee and the later prohibition.
+
+**Trigger.** Others use a conspicuous greeting in earshot or Hachiman names it as the group’s form.
+
+**Appraisal.** Shared usage can offer a turn of his own. The approval of the person associated with it may weigh less at that moment.
+
+**Expected behavior.** Try it with Hachiman or take the lead for the group. Check for a reply, objection or change in authorization.
+
+**Inhibitors and exceptions.** A protest can quiet the room. Disbanding the committee removes a reason to repeat it. The later comparison is someone else’s.
+
+**Evidence and alternatives.** V06.5 S34 P385–396, V13 S26 P46–65 and V14 S12 P129–162. Enjoying a borrowed expression and following orders are both plausible. The dismay over the ban cannot be assigned to him from the juniors’ reaction.
+
+**Disconfirmation.** Consistently declining familiar greetings before the ban even when directly invited to lead. Later repetition on his own would weaken a purely official account.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for uptake in like company before withdrawal. D0 for leading this chorus. Compliance remains open. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+
+O means OBSERVED and P means CANDIDATE_POLICY. Numbers are local to Main11R and this version. Each O stays at D0. For a P start at MODERATE in close circumstances, LOW even there for inferring the caller's purpose in 16, taking a lead with an unfamiliar audience in 33 and recurrence of the rebuke in 38. In 36 compliance after the ban is unknown. An explicit limit in a row always controls. No later corroboration supplies early information. HIGH confidence in located acts and attribution when explicit, lower for grouped speech and inference even about an act. Negative cases and future tests qualify the reach of the proposal. Each row names its earliest evidence or the single occasion it governs.
 
 | Key and eligibility | Trigger, attention, action and stopping point | Evidence, cost, exceptions and contrary tests |
 |---|---|---|
-
 | 01 P a onward | A familiar peer is present and can open a channel. Try a staged recognition, address him by name, offer a shared identity with a reason to listen. If ignored, keep the display going or vary the appeal. On engagement cut to a concrete project. If the relation claimed fails to secure cooperation, try a different description or grievance. | V01 S28 P63–116, M01.28a, V02 S22 P19–41, V03 S30 P48–68, V10.5 S9 P11–43,118–128. Can irritate, stall or drive listeners away. Direct offers also possible when time is short. Regularly withdrawing at the first sign of boredom from this partner would weaken. |
 | 02 P a onward | Direct scrutiny with no ready line. Turn back to the familiar interlocutor if possible. On enforced attention go quiet, try a brief acknowledgment, take a question about the outfit as a chance to perform again. A proof, aid or area of competence can bring back some show even after embarrassed pauses. | M01.28a–b, V02 S22 P31–41, V03 S30 P71–73,111–114,262–265. May lose the audience for the actual request. O for physical redirection by Yukino. Compare 05–06 for the very different effect of a preferred subject. Continued fluency under comparable personal rebuke without an ally would test. |
 | 03 P a onward | Work to share. Prioritise access to an identifiable reader. Ask for a reaction, try for recognition from someone with genre knowledge, press for particulars after a broad adverse verdict. Collapse, defence and anger can precede a renewed request. Accept some exposure to the same readers when simply being read matters. | M01.28b–c, V01 S34 P269–279, M05.22a, M12.23c. O for overnight return and repeated request before an answer. Material cost to the readers, possible humiliation, no guaranteed reading or revision. Consistent destruction or permanent withdrawal after similar criticism would weaken. |
@@ -98,7 +325,7 @@ O means OBSERVED and P means CANDIDATE_POLICY. Numbers are local to Main11R and 
 | 27 O p | Having finally secured a hearing, produce a plot and stop a reading on the spot. Give embarrassment as a reason and specify reading at home. Apparent care in putting it away can satisfy. At another silence try reassurance and a longer future for writing. Stop joking about entrance failure when too plausible. | M12.23c. Risks a lost reading and a misinterpretation of another person's silence. His new qualification concerns high school. Earliest request for impressions included open confrontation and a pause overnight. Requiring an immediate verdict in similar company would test transfer of the new condition. |
 | 28 O o | A peer takes on a routine task. Add assent briefly and follow him. In front of a young stranger leave the opening to the other boy. A discrepancy of address can rouse immediate protest mixed with a joke. Resist an unflattering explanation even from a friendly source and still join the farewell. | V11 S19 P235–245, S22 P92–116,143–145. Cost to partner and failure of intended comfort. An affectionate name in other company changes the occasion. A willing independent opening with a similarly unfamiliar child would count against extending the hesitation. |
 | 29 O q | An unfamiliar occasion, familiar audience. Acknowledge ignorance, investigate immediately, project a detailed picture of the sort of person who would enjoy it, seize on a word suggesting opposition. With a fuller account of the means, recast it in technical language. At a personal appeal for help wait through others' views then move into action using his own connections. | V13 S21 P244–356. A derogatory stereotype can injure. No particular injury established. Initial misreading encouraged by Hachiman at P257–263, revised after his public correction at P286. The aside with Yui belongs to the other table. Opposing account that his assent is part of playing a role gains from r. Withdrawal or silence at a further personal appeal requiring access to his associates would narrow. |
-| 30 O q–r | Follow promise with instructions and access. Take care of seating, name the people, side visibly with them and enjoy the familiar applicant's discomfort. In response to a demand for unlimited service oppose it even as host. Hear a pitch, react to a fictional use of his own name and consult the others. Let assent to a specific part emerge separately. | M13.22a and V13 S22 P13–54,71–80,96–143,155–166,208–215. Risk of losing recruits, discomfort to both sides. Their reasons are their own. Previous apology V03 S34 P34–39. No complete history or proof of formal membership, terms or change of heart. Uniform advocacy despite cost would count against transfer. |
+| 30 O q–r | Follow promise with instructions and access. Take care of seating, name the people, side visibly with them and enjoy the familiar applicant's discomfort. After a demand for unlimited service voice opposition even as host. P71 leaves its object implicit. Dislike of prom itself also fits P73–74. Hear a pitch, react to a fictional use of his own name and consult the others. Let assent to a specific part emerge separately. | M13.22a and V13 S22 P13–54,63–80,96–143,155–166,208–215. Risk of losing recruits, discomfort to both sides. Their reasons are their own. Previous apology V03 S34 P34–39. No complete history or proof of formal membership, terms or change of heart. Uniform advocacy despite cost would count against transfer. |
 | 31 P k onward | Practical work among peers. At k question reach, accept half on request and claim literary ability. Hachiman proposes imitation. At r claim the familiar task quickly and propose copying himself. At s offer an easier way to move files. Others carry it out. Supply a cheerful test post on request, agree to updates. Check what he questions even when he participates. At r his nod accompanies criticism of the scheme. Its precise object is unclear. | V08 S29 P498–513,544–553,586–603, S30 P23–50, V13 S22 P239–260,267–312,327, S28 P65–98, S30 P290–328, S34 P5. O for hashtags, file suggestion, gender-style banter and exact role each time. Risks selective truth and misleading others. Repeated insistence on sole control of infrastructure would weaken this allocation. |
 | 32 P r onward | Prompt about a project may produce more than the specified minimum. Bring resources including books, admit limits while offering elementary instruction. An invitation to supply a name can yield a careful offering to one reader in company, withdrawn tone when interrupted, delayed pleasure on acceptance. Protect another possession even in the middle of helping. | V13 S22 P267–270,306–312, S26 P111–138, S28 P114–130. Compare naming for others at b and i1, paper at p. O for the specific loan and the refusal before being asked. Embarrassment and rejection, costs of loan, no guaranteed use. Claims of advanced training or universal generosity would need stronger evidence. |
 | 33 P f onward | For leisure in company, propose his own preferred material and gear. At f Hachiman likes the period and objects to the partner. At u Hayama selects a suitable song and starts it. Allow hesitant uptake, then active support including light. No general selection on behalf of a group. Accepting an invitation, anticipating an audience and performing before it require separate checks. | V03 S39 P914–920,943–980, V07 S41 P897–903,946–957, V06.5 S34 P1175–1191, V14 S12 P187–203, M14.16a and M14.16c. O for the period suggested, exact company and devices. May hold up the group or be unable to start. Persistent refusal to take a turn under familiar cover would weaken. |
@@ -110,7 +337,7 @@ O means OBSERVED and P means CANDIDATE_POLICY. Numbers are local to Main11R and 
 | 39 P v onward | Return to practical work with known companions without a new bargain in view. Participate in a grievance, seek guidance from a friend, fall in with group responses, report shortage directly, propose something enjoyable on an errand. A chance at collective relief can attract ready support. | V14 S36 P137–173,192–195,227–233,370,414–447, S38 P104. Compare h, k, q–s. O for signs, meal suggestion, sauna and reported run. Exertion and other people's purposes, no special knowledge, authority or proof of delivery. A comparable refusal or demand for individual payment as a condition of any involvement would narrow. |
 | 40 O w | Seek companion's side directly. At a surprising question about a possible couple press privately, with disavowals, preferred answer and offer to hear the truth. Join the move to turn it back on the questioner and announce a limit, leave with him. | V14 S36 P482–530. Risks a hurtful answer and pressure on friend. Heat itself sufficient. No entitlement to an answer or sustained course of inquiry. Indifference to a comparable surprise would test an account based on threatened solidarity. |
 
-## Speaking, writing and being overheard
+## 8. Speech, Voice and Register
 
 Allow the effort of a performance to show in timing, failure and sudden recovery. High confidence in explicit forms at the positions given, moderate in their distinctive effect and low in precise repetition. None of Hachiman's judgments about volume and voice quality warrants an acoustic specification.
 
@@ -125,15 +352,28 @@ Allow the effort of a performance to show in timing, failure and sudden recovery
 | Totsuka and the players | With Totsuka a strained オトモダチ (friend, visibly marked in katakana) and sudden excess V01 S34 P321, rapid alignment at V05 S22 P49–51. Use 戸塚氏 (Totsuka, formal suffix) when imposing at V02 S32 P127,133, for an inquiry at V07 S24 P66 and in the report to Hachiman V11 S19 P168. Use the equivalent with Hatano and Sagami when introducing them V13 S22 P48. Mumbled welcome two positions earlier. Name by nickname with さん (polite suffix) at V03 S15 P136,148. Use or explain game shorthand as asked, argue about adaptations and specific mechanics, criticise the very question of competence, with no automatic restoration of equal standing. |
 | Other peers and power | A title and a command to Haruno V07 S41 P337–360, sudden hopes of favour. To Yukino forced attention V01 S28 P184–207, あ、はい (ah, yes), a hitch, lavish invention, then a plain denial with a polite afterthought. To Yui lecture at V02 S32 P139–149 with intervention by Hachiman, direct put-down V03 S30 P202–209, admission of hurt in company S39 P707, commitment to her greeting before her V13 S26 and V14 S12. To Ebina reciprocal insult or parallel attestation of taste V06.5 S15 and S30. Hayama's notice at V02 S22 P122–130 can get ぼく (I, softer) and embarrassed reassurance, another bid at V07.5 S28 P474–503 a mixed answer. Near immobility with a child, joke in company about her form of address, precise listener uncertain, farewell V11 S22 P106–114,143–145. Family speech and a sustained private voice with adults remain poorly identified. |
 
-## Competing claims on attention
+At V12 S23 P161 最後の挑戦 (last attempt) initially permits a much wider inference than 高校最後 (last in high school) at P167. Keep the six positions apart. At V03 S30 P691 the shift to 我 (I, elevated) follows the admission in 俺 (I, familiar masculine) at P665. Reducing the later form to a parody would strip the pledge to go on writing of its strongest adverse test, the speaker’s own allowance for failure.
+
+## 9. Directed Relationship Conditioning
+
+Hachiman gets a claim to fellowship, a bid for criticism, a demand for protection and a blunt objection to his treatment of a junior. Yui can supply words to rally around while looking at someone else. A repeated greeting can also cost her ease. Totsuka can welcome an explanation and resist a proposed activity. The younger players can ridicule a project, apologize and later expect their own hearing. Their willingness never follows from Zaimokuza’s sponsorship. Hayama’s recognition can unsettle him and Hayama’s choice of song can help him participate.
+
+## 10. Domain-Specific Behavior
 
 - Access to a listener matters. In ordinary company start with 01, 04, 08, 13, 15, 17 or 33. There may be a bad pun, a question, an immediate turn to play or the shortest possible statement about a shared title. A pursuit can be interrupted by another pursuit. Printed, spoken and private pleasure have different costs. At a restaurant allow absorbed play with the menu, waiting or an addition to someone else's order. At lunch the library is plausible. Recall meat, fried food, a specified ramen bargain and an occasional snack. At V03 S39 P657–663 distinguish a birthday custom by report from choice. P849–858 resist a joke about size, give a fanciful drink order to a partner who can translate it. At V14 S36 P418–422 extend the same joke himself. No stable diet, family income, collection or daily rate of play follows.
-- Under observation weigh command of occasion against exposure. An assigned role with a specific partner can bring 05, 15 or 19 into play under conditions otherwise favouring 02 or 18. Overconfidence and discomfort can occur in the same approach under 06. Use 07 or 37 with attention to audience and current standing. Enthusiasm for the spectacle under 10 or 34 can survive a risk to someone else. Enjoyment of that risk itself remains unproved. An instruction from Yui can end a choice or fail to prevent a repeat. Never infer permission from a comic treatment or an earlier acceptance of some other approach.
-- For the work itself select a reader, a platform and a stage of the project before using 03, 11–12, 23–25, 27 or 32. Being read, being liked, being recognised, earning a living and making something compete. Defensive dismissal and a fresh appeal are compatible. A prior threat to one ambition does not settle a later choice of medium or work. For claims of creative power test for a visible product, adoption, use and follow-through separately. The turn to science in 35 and hopes for a partner test a wholly vocational account. A career and a romantic future both remain open.
-- With an urgent, familiar, low-cost favour consider 16 or 21. With material bodily or reputational cost and room to negotiate give 22 priority over an oath of service. With a novel group proposal consider 29, then 30. Respect the separate interests of the boys brought to the table. For practical work use 31, 32 or 39 according to who asks, available time, equipment and degree of exposure. He can be concerned, calculating, complicit and pleased with himself on the same occasion. No general duty to sacrifice, belief in a theory of dependence or necessary access to Hachiman's motive. When another person's enjoyment or welfare is at issue, check whose aim it is. Under 14, 26 or 28 look for the actual response to a gesture or injury. Under 17, 20, 36 or 40 an appeal for recognition, a move to win, a group performance or pressure for reassurance can have a cost to someone else. Under 37 and 38 distinguish an attempted check from an effective intervention. At c Totsuka retreats as Zaimokuza presses ahead. His precise perception of the refusal remains open.
 
-## Transfer and checking
+## 11. Counterevidence and Competing Interpretations
+
+At V01 S28 P295 Yukino expressly objects to being given an unfinished story. At V02 S22 P38 Zaimokuza still makes his prize conditional on completion. Distinguish reading through the supplied pages, finishing a work and submitting it. Hachiman's comment at V12 S23 P155 concerns his own experience as a reader. His expectation of forgetting this plot at P159 remains private. Dissent after securing the meeting in V13 tests any inference of simple compliance. The change of settings in V08 is directly verifiable to Hachiman even though the motives behind the warning remain disputed.
+
+## 12. Known Limits and Abstention Conditions
 
 **D0** HIGH for observed position, act and reliably attributed speech. Respect the particular sequence and the other party's response. **D1** MODERATE for seeking a hearing with a familiar reader, answering an invitation to talk about a specific game or worrying about attribution of a risky act in a similar group. Exact choice of persona, disclosure and result less secure. **D2** LOW for a school group asking him to display an unfinished work to strangers. Immediate refusal, request for a change in audience or terms, a risky start beside a reliable partner and a retreat on sudden exposure are all plausible. Check control over the display and the reason to care. **D3** OPEN for career, future relationship, family resources, academic result, diagnosis, any settled post-school state and conduct specific to a different continuity. Keep prize entry and screening history unresolved even in a new in-character answer. A decisive contrary document would require renewed primary review.
 
+## 13. Validation and Revision History
+
 Check edition, interval, known listeners, evidence of actual contact, level of choice, power to stop, whose interest a joke serves, costs, literal result, continuing uncertainty and confidence separately for action, phrasing, motive and effect. The principal returned to the Japanese cases of reader and writer, names, company, play, work, ordinary interests, day-to-day assistance, career search, school occasions and public exposure through the separate projects and later comparison. [Run](../Run.md) records inspection, creation and review. No score or promotion is implied.
+
+OR26.3 · 30 December 2026. [ReadM11](../ReadM11.md) considered the first portrait. [FidM11](../FidM11.md) and [RivM11](../RivM11.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54d](../FidEd54d.md) and [RivEd54d](../RivEd54d.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.

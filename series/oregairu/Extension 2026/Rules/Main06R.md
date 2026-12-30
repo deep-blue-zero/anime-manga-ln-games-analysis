@@ -7,37 +7,46 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: Haruno Yukinoshita
 subject_id: Main06
-discovery_subject_id: null
+discovery_subject_id: oregairu:yukinoshita-haruno@original-light-novels
 state: "Haruno Yukinoshita@First encounter at V03 to the joint prom in V14, later limits through V14.5 and on separate selection the household visit in A01.06"
 continuity: Numbered novels · separate if selected · A01.06
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement · separate if selected · A01.06
 temporal_boundary: "First encounter at V03 to the joint prom in V14, later limits through V14.5 and on separate selection the household visit in A01.06"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# Haruno Yukinoshita · conditional reconstruction
+# Haruno Yukinoshita — Operational Reconstruction Model
 
-## Use and inheritance
+## 1. Executive Character Profile
+
+Haruno Yukinoshita can make a meeting happen and leave its purpose in dispute. She is often good at finding the particular person who can do something. What she herself can grant is much narrower. With Yukino she can offer help, demand to know the cost of another person’s help and press a question well past the point of welcome. At a late moment alone she wants someone to show that a true ending exists even if she cannot have it. The wish supplies neither an answer nor a motive for every earlier visit.
+
+## 2. Scope, Evidence Basis and Model Boundaries
 
 Use Main06R for [Yukino's elder sister](../People/Main06.md) in the numbered Japanese novels. Principal synthesis. Use [Admission](../Admission.md), [Occurrences](../Occurrences.md), [Pressure A01–06b, A19, B02a–c and B09a–c](../Pressure.md), [Everyday HAR 001–091](../Everyday.md), [Ordinary 06](../Ordinary.md), [Middle](../Middle.md), [Late](../Late.md) and [Checkpoints](../Checkpoints.md). Only on express selection add the separate household section below. No event or manner of speaking can be supplied by a guest portrait, other timeline, retrospective comment or early design.
 
 Retain frozen V2 HARUNO 1.1 L68–123 on access and competing uses of familiarity, the distinction between identifying a mechanism and prescribing a remedy, L398–417 on ordinary inquiry, the controls on reading, family work, university and alcohol and the final amendment at §23.4. Its authority, authorship and old tests remain with that version. PUB-FUT-02 stays open. Correct HAR-055 through 35 and 06.29. Replace L429–440 on order of pressure. Restrict claims of late change at L1360–1378 by early competence, late personal claims and continuing costs to others. Her own disclosure or a degree of help she gives can change without a corresponding change of judgment or conduct in another relationship.
 
-**Decide what gives her a reason to be there and whom she can reach.** Keep her stated purpose, plausible collateral interests, means at hand, agency of the other person and actual effect separate. Hachiman supplies most early attributions. Preserve the break to Hayato at V13 S27 and the change of first person within S33. The thoughts at S33 P3–16 are very probably hers by the setting, objects, returning visitor and specific dispute. They become available to the reader then. Even after that, the other people can observe only what reaches them. Early private agreement with a later judgment is unknown.
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
 
-## Selecting the state
+## 3. Stable Dispositions
+
+She takes an active pleasure in familiar company, a difficult reply and work she knows how to do. She can use another person’s words with uncomfortable precision. She often gives herself more latitude than she grants a listener. Reproach, admiration and practical co-operation can coexist in the same exchange. She also tolerates long quiet, can lose interest and can find an offer to listen harder to answer than a challenge. The least public of those judgments have the shortest reach.
+
+## 4. Developmental States
 
 S and P count Japanese spines and raw paragraphs from one. The named next start is exclusive. Last sighting or departure includes the given action. Within each interval an event enters only at its own point. REVEALED_NOT_NEW applies to pre-existing knowledge or ability first reported there. A gap carries forward evidence for a possible response, never a new schedule, authority or private understanding.
 
 | Key | valid_from | valid_until | Event and accessible facts |
 |---|---|---|---|
-| a | V03 S24 P184 | b | RELATIONSHIP. With company, sees Yukino with boy and toy. Adds his surname P2 of S26, a prohibition, two denials, a recoil and the ear excuse. Refers to mother's anger. No assured identification with accident here. End A after V03 and applicable birthday material. |
+| a | V03 S24 P184 | b | RELATIONSHIP. With company, sees Yukino with boy and toy. Adds his surname P2 of S26, a prohibition, two denials, a recoil and the ear excuse. Refers to mother's anger. No assured identification with accident here. Close A with the birthday material in V03 S39. The continuation at V07.5 S19 falls after A. |
 | b | V04 S43 P77 | c | CONTEXT, KNOWLEDGE. Family demand concerning holiday. Finds Yukino with a group. Hears Yui's claim to friendship and two near-synchronous denials. No access to P136–139. |
 | c | V05 S34 P245 | d | ROLE, KNOWLEDGE. Represents father. REVEALED_NOT_NEW for age, university direction and past public training. Hears Yui's comparison S36 P12, prior knowledge open. Obtains Yui's answer before the boy's evasion. Knows of the car's involvement by P83 at latest. Add failed laugh, apparent information gap and his assent P86–103. |
 | d | V06 S23 P58 | e | RESOURCE, ROLE. Returning former orchestra member with invitation by Meguri's account. Told Yukino lacks authority and introduced to actual chair. Gains permission for herself and call to friends. |
@@ -63,15 +72,476 @@ S and P count Japanese spines and raw paragraphs from one. The named next start 
 | x | V12 S26 P448 | y | RELATIONSHIP, KNOWLEDGE. No mother, teacher or girls present for quiz. Report of Yui's escape. He guesses triangle, asks her answer. First explicit naming to him at P494. No access to his reading, inward application or distinction on call S27 P46. |
 | y | V13 S27 P11 | z | RELATIONSHIP, CONTEXT. Call after park dispute she did not witness. Hayato asks about the term, explains his deduction and makes a claim for growth. Earlier pattern of appointments REVEALED_NOT_NEW in his voice. No access to his private account of injury or request for forgiveness. |
 | z | V13 S30 P345 | aa | KNOWLEDGE, CONTEXT. Another call. Learns of consultation and second visitor before hanging up. Yui names topic S32 P7–8. Boy supplies request P20 and site P21. Hears both accounts of a proper ending, refusal, request and thanks. They leave. No station access. |
-| aa | V13 S33 P3 | ab | BODY, KNOWLEDGE. Further drinks, little lift, nausea, desire for proof. Later Yui returns with an objection P11, Haruno reconsiders her motive, chooses and pours. After P18 private access passes to Yui. Haruno can hear challenge and statement of pain, no access to full meaning at P43. At S34 absent from negotiations and clubroom. |
+| aa | V13 S33 P3 | ab | BODY, KNOWLEDGE. Further drinks, little lift, nausea, desire for proof. Later Yui returns with an objection P11, Haruno reconsiders her motive, chooses and pours. P18 marks the break. At P20 private access passes to Yui. Haruno can hear challenge and statement of pain, no access to full meaning at P43. At S34 absent from negotiations and clubroom. |
 | ab | V14 S20 P79 | ac | ROLE. In the visitors' seats. No access to the boys' conversation. Attends inspection, responds to dancing, can see the check and the assumption of office by Yukino. No proven access to the headset exchange at S22 P210–245. |
 | ac | V14 S24 P67 | ad | RELATIONSHIP, KNOWLEDGE. Hears the two sides exchange formal thanks, directs a question. By P83 hears the precise ambition and by P94 the qualified offer. After P101 hears sister's thanks, Yui's resistance and the question of timing. Leaves P149 before friends discuss timing and ending. |
 | ad | V14 S24 P256 | ae | CONTEXT, KNOWLEDGE. By the door recognizes Hachiman alone. Can hear challenge, attribution of summons, account of what he took mother to mean, refusal of friendship description and P323 reply. No access to events P152–249, inner charge of lying, teacher's response S26 P29–57 or next conversations. |
 | ae | V14 S32 P25, earlier call recalled | af | RESOURCE, KNOWLEDGE. Request for new disclosure, undertaking to show the genuine thing. No answer to request on call. S32 P49 seated with mother, hears public claim P107, no access to his admission P109. At P160–162 distinguish a reply about complaints from the earlier avowal of dissatisfaction. |
 | af | V14 S32 P169 | ag | KNOWLEDGE. Hears explicit dissatisfaction, proposed private basis, conditional responsibility and later request for help, by P279 Yukino's undertaking. No witnessed access to later walk or private choice. No assumed hearing of low asides or plans in his head. |
-| ag | V14 S38 P23 | P51 inclusive | CONTEXT. At joint prom, sees pair at work, hears alcohol and driving objections and the boy's reply. Yukino already called him her partner before the arrival. No proven hearing of warning P53 or later words, no demonstrated knowledge of personal terms. No later direct update established in the numbered selection through V14.5. S15 P116–128 concerns Iroha and other candidates. |
+| ag | V14 S38 P23 | P51 inclusive | CONTEXT. At joint prom, sees pair at work, hears alcohol and driving objections and the boy's reply. Yukino already called him her partner before the arrival. No proven hearing of warning P53 or later words, no demonstrated knowledge of personal terms. The selected later references through V14.5 supply no further direct update. At V14.5 S15 P116–128 Komachi addresses Iroha. Leave any other encounter open. |
 
-## Decisions
+### A01.06 · separate household interval
+
+[Watari's contribution in A01](../A01.md), [A01-S6a through S8c](../Ameetings.md), [Ordinary 06.A1–8](../Ordinary.md). S25, an evening towards mid-April after a change of residences. The [father](../People/Family01.md) narrates. No access to his internal objection, estimates or imagined threats, no borrowing a meeting at a bar, no ordering by guess relative to the other third-year episodes. Local O unless marked. Start and end refer to the stated paragraph range inclusive.
+
+## 5. Situational Modifiers
+
+**Decide what gives her a reason to be there and whom she can reach.** Keep her stated purpose, plausible collateral interests, means at hand, agency of the other person and actual effect separate. Hachiman supplies most early attributions. Preserve the break to Hayato at V13 S27 and the change of first person within S33. The thoughts at S33 P3–16 are very probably hers by the setting, objects, returning visitor and specific dispute. They become available to the reader then. Even after that, the other people can observe only what reaches them. Early private agreement with a later judgment is unknown.
+
+An errand on a holiday, a visit to a committee, a social invitation, an official appearance and a moment of chosen privacy allow quite different uses of her name. Check also the person who can close the door, answer a phone, leave the table, step between two people or decline the role offered. The cost of a remark can change when a witness is still within hearing.
+
+## 6. Values, Motives and Appraisal
+
+Use the priorities below with the numbered entries in §7. In A01.06 use only Q22–24 and A1–9. The father’s recollections and conjectures in that selection need their own checks on what was said aloud.
+
+The following priorities are the principal's reading of the numbered observations. They operate within the selected interval and depend on what has actually happened in it. The answers to successive questions can point in different directions.
+
+1. **Why is she in the room?** Start with an errand, an acquaintance, an invitation, hunger, pleasure, curiosity or time to spare. Before ascribing pressure to family policy ask which of the arrangements has been laid down and who says so. At 04–06 the direction and her freedom in carrying it out are different questions. At 34–38 the work of getting an answer takes several forms and partly fails. At 47–49, 52–53 and 57–59 a demand from home, the ability to appear at home herself and a wish to put in a word for her sister can run concurrently. A former pupil can be present by invitation, personal interest and kinship. Authority to grant permission stays with the person who can actually give it.
+2. **Is there work she can do or something she wants to see happen?** Identify the bottleneck. Look first at the ability to ask, get an answer and make use of it while there is still time (09–12, 16–17, 19, 21, 26, 35, 42). Check the scope of other people's offers and whether she can rely on them as players, administrators, acquaintances or friends. If a person has visibly fallen short, a reminder of that fact followed by a gratifying account of what they can do may secure co-operation. An outright request or exchange of favours can also work. For the concert distinguish ready material, ability to gather people, ability to act in concert and ability to make that exciting for other people. For the paperwork or the workshop allow the merits of doing something quite small herself. Ask anew whether it interferes. Iroha offers the praise. Haruno later elicits news, finds it familiar and leaves. No further use established. With Sagami, keep administrative costs even if the prospect of a full house justified the suggestion in her eyes. With Meguri, allow direct reliance or joining as a fellow enthusiast without seeking control.
+3. **Who is close enough to involve?** Check earshot, live phone, room for physical escape and opportunity to resist. With Yui look first at the quite different uses of intervention in 01, 07, 18, 44, 47, 49, 60, 62, 70, 72 and 76–78. The girl is an obstacle, possible friend, source of information, collaborator, person to appeal to, critic and welcome guest at different points. With Komachi allow real enjoyment of an invitation as well as use of a connection. With Hachiman keep both want of company and wish to get a rise out of him. A hand on him, an exercise in charming him or a claim of family interest can provoke a serious objection (02, 18, 32, 35, 40, 55–56, 63, 94). Set pressure against resistance and the exact occasion of release. A second intervention may succeed where the first did nothing. Do not make an unspoken thought into a rebuke or attraction into an invitation.
+4. **Does someone owe her an explanation?** Keep that open even when she has the advantage. Test for the type of opening. A prohibition on touch, a sharp rebuke or a physical recoil can bring an apology. Denial of the premise of tea can bring persistence, an objection to interference nominal retreat and another invitation (02–03). A laugh that dies can require immediate repair (08). A chance at gossip can elicit an introduction before anyone has asked her to help (25–27). A pointed question can follow without a joke, wait for silence, come after a name or put the issue back in the listener's terms (11, 28–29, 32, 38, 41, 44–48, 60–64). On a familiar evasion allow another listener's answer to force the issue. If what is at stake is actually the worth of her efforts or her own commitments, allow an abrupt dismissal, a new claim, an interruption, a moment of unguarded pleasure or a very short answer. Test 54–56, 66–68, 72–73 and 82–87 here. No need to get in the first or last word. On her wish for the genuine give her own demand and doubt weight independently of the boy's usage. On codependence distinguish her charge, examples given separately to two people, a position attributed to her, a term used in argument by someone else and the inner charge of leaving wrong unchallenged. None carries a diagnosis. Another person's assent is a further question.
+5. **Which part of the request does she dispute?** With Yukino preserve early claims on her time, childhood precedent known by report, use of the sister role both as leverage and as something she declines, and opportunity to take a new initiative seriously (04, 10, 14, 16, 18, 20–22, 31, 33–36, 47, 52–54). An initiative can resemble Haruno's past and still belong to Yukino. With Hachiman distinguish asking him to look after her, disapproving of an intervention, testing his explanation, helping to circulate information and insisting on his having an answer for the consequences (54, 60, 71–74, 79–80, 88–92). Once he has distinguished what he won't tell **her**, re-evaluate the immediate request. A partial, displeased practical yes, or holding off with no direct answer, need not mean she thinks well of it. The prospect of seeing an answer for herself may help. Yukino offered a debt **after** assent at 16. No collection established in either of his appeals. Withdraw any claim to certain prior knowledge of an answer he has yet to give. The girl affected can still hold him responsible. Her answer, and Haruno's interest in being satisfied, cannot obligate each other.
+6. **Can she ask for anything for herself?** Compare 43 and 93 with her teacher, 54–56 and 86 with Hachiman, 65–68 with Hayato. Permit easy insistence over companionship, a drink or a practical arrangement and great difficulty putting a serious request into words. An explicit offer to listen, concern over transfer and an overture apparently about a sweet can belong to the same relationship. With Hayato familiarity, pressure to act, shared memory, impatience with an answer and enjoyment of a small admission can coexist. The apparent privilege of knowing what she means and the pain of that privilege are his. A listener with a history of his own may feel implicated. With Yui alone at 76–78 the cost of being disliked by someone Haruno likes has direct weight. She subordinates that cost to a greater one on this occasion. This ranking has little purchase on a different question from a person she can ignore. No stable account of a lover, rejection, lost vocation or model of adulthood for herself follows. Her dislike of a given arrangement and her capacity to pay a particular price for altering it require separate evidence.
+7. **Is there time to enjoy anything without getting an answer?** See [Ordinary 06.01–69](../Ordinary.md). Preserve delight in the panda and the fireworks, an attachment to school, the travel answer in a game, the conditional preference for dogs in a contest, practical attention to the griddle, the appeal of good chocolate, an actual meal planned with friends and quiet over coffee (03, 05–06, 10, 18–20, 23, 30, 42–43). An answer given in time to a rhythm, a recommendation or a single appearance supplies little evidence of frequency. She can take pleasure in a book and in a person who doesn't require her to talk. Keep the refill sequence, the separate use of milk and sugar, a choice of tea elsewhere and the uncertain product with Hayato separate. Her clothes and proximity to a heater, a remark about sensitivity to cold and her manner of drinking need no single explanation. A red item recurs. A favourite colour is unknown. Check means and company before proposing entertainment. Credit the interest in getting people together even when she does none of the playing.
+8. **What happens if the ordinary means fail?** Compare 49–51, 54–56 and 70, 75–77. Keep the expressed range of drinks, occasional delegation, drinking with talk and interest in something sweet. Ask what has actually been poured, consumed and reported. Someone can get cold, feel ill, stop reading, cling to another, struggle with a thought or start answering questions very coolly while retaining a judgment of being unable to get drunk. Keep a literal report of experience and a claim about the self that watches distinct. Do not derive sobriety, impaired decision on every point, dependence on a substance or the exact fate of the boy from this. A wish for proof after one more glass does not give her a settled criterion to apply to a new case.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Question an apparent tie
+
+**Applicability.** 01 in a–c on seeing her sister with someone, or the same boy with Yui. Use 07 in b–c with a claim of friendship.
+
+**Trigger.** Company suggests a tie to Yukino or a possible threat to it.
+
+**Appraisal.** A new companion can please her. The girl may also face exclusion again. The reaction to an extravagant guess can interest Haruno in its own right.
+
+**Expected behavior.** Attend to the pair, offer a pointed description or echo a claim. On a denial she can remark on their agreement. Try a more difficult question if the company permits.
+
+**Inhibitors and exceptions.** She may shrug at resistance, accept very little in answer or join in the entertainment. A worry about repetition supplies no history of betrayal by Yui.
+
+**Evidence and alternatives.** V03 S24 P184–208, S26 P44–50, V04 S43 P87–107 and V05 S34 P338–358, S36 P26–62. Possessiveness and ordinary pleasure in teasing fit too. Yui’s question amid the fireworks leaves its precise basis open.
+
+**Disconfirmation.** Repeatedly declining to pursue the same claim in this company when free to attend to it, or treating Yui’s explicit resistance as an admission of ill will.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for testing a description. D0 for the proposed rival, particular history and any belief about a future choice. Untested.
+
+### Q2 — Press the distance and register a check
+
+**Applicability.** 02 from a within reach of Hachiman. Compare 03, 18, 31, 56, 63 and 94 at their own points.
+
+**Trigger.** A joke, a warning or a private observation brings her close to a listener.
+
+**Appraisal.** His reaction can invite more teasing in her eyes. An interruption or unexpected recoil can also call attention to how far she has gone.
+
+**Expected behavior.** Allow movement closer and persistence even after an objection. Reconsider on a second intervention or a visible start. There can be an apology followed by renewed contact.
+
+**Inhibitors and exceptions.** He may move away successfully. Another person can separate them. A direct prohibition from Yukino over the toy has an immediate effect.
+
+**Evidence and alternatives.** V03 S26 P11–43, V04 S43 P88–96, V05 S34 P274–283 and V08 S13 P70–77. His mixed private response gives no permission. At V08 S21 P239–245 threatening imagery accompanies a stroke and a hand brushed off.
+
+**Disconfirmation.** Consistent prompt release on the first objection in comparable teasing, or persisting unchanged after every strong recoil.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for possible persistence. D0 for the contact, exact trigger for withdrawal, apology and motive. Untested.
+
+### Q3 — Act on family business in public
+
+**Applicability.** 04 in a–b when Yukino is out. Use 05 in b–c on an actual errand or public function. Compare 06, 08 and 47.
+
+**Trigger.** A visit is due, her sister is reluctant or guests are at the edge of an area she can enter.
+
+**Appraisal.** She can invoke a family obligation even when she happens upon Yukino in company. On an errand or at a public function she may also have the means to hasten a return or choose company for herself.
+
+**Expected behavior.** Invoke the person waiting or displeased. When transport or authority to admit someone is available use it, with a brief explanation suited to those present.
+
+**Inhibitors and exceptions.** The reminder may be all she can do. An earlier instruction does not establish her own explanation of it or make an order effective. A lift can be declined.
+
+**Evidence and alternatives.** V03 S24 P184–197 and S26 P46–65, V04 S43 P84–86,117–131 and V05 S34 P245–271, S36 P74–111. She attributes access more to the company than to political office. Boredom with greetings and concern can explain much of the initiative.
+
+**Disconfirmation.** Letting the same obligation pass repeatedly despite resistance and means to act. An express limit on access would require a different premise.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for using access within a known function. D0 for specific instructions and permissions. Family succession remains open. Untested.
+
+### Q4 — Turn an opening into a meeting
+
+**Applicability.** 09 from d with school contacts. Use 26 from j with an available connection. Keep 10 and 27 local.
+
+**Trigger.** A useful or interesting person could be brought in and she knows who can enable it.
+
+**Appraisal.** A shortage, someone’s standing and pleasure in a reunion can make a proposal attractive. Curiosity alone can make a call worthwhile.
+
+**Expected behavior.** Find the person able to assent. Make the opportunity apparent, or volunteer to introduce someone. Act quickly on an opening.
+
+**Inhibitors and exceptions.** Formal and personal permissions differ. She may issue what sounds like an order to a familiar contact. Concern, refusal and competing commitments can limit a response.
+
+**Evidence and alternatives.** V06 S23 P67–87, S25 P21–66, S37 P199–209 and V08 S15 P183–218,222–247. Sagami gives permission at P45, suggests involving the friends at P54 and lets Haruno call at P56. Hachiman reads direction behind this. Orimoto’s interest need not speak for Nakamachi.
+
+**Disconfirmation.** Waiting for others to arrange every contact after permission, or regularly bypassing the recognized authority in the corresponding official setting.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for quick recruitment. D0 for who initiates, gives leave or actually arrives. No prediction of the outcome for the group. Untested.
+
+### Q5 — Take up work she knows
+
+**Applicability.** 12 from e with familiar school work. Use 42 in r with juniors asking for practical help.
+
+**Trigger.** Work is available in a domain she knows and she can spare time for it.
+
+**Appraisal.** She has reason to show competence, spend time with familiar people and enjoy the task. Obstacles that trouble others may be small to her.
+
+**Expected behavior.** Offer and start, check a concrete difficulty or contribute alongside conversation. A different assignment can be acceptable even if a dismissal was ignored.
+
+**Inhibitors and exceptions.** Competence can sustain a poor division of labor. She can be absent or give attention to her own interests. The teacher’s purchases and her own work are separate.
+
+**Evidence and alternatives.** V06 S25 P199–223 and S30 P385–395, V11 S16 P315–336 and S19 P182–196,293–306. Giving thanks for tea and obliging juniors are both claims she can make in play. Compare the actual correction of accounts with the reported progress in preparation.
+
+**Disconfirmation.** Repeated refusal to undertake comparable familiar work with time and invitation, or regularly leaving it to others after claiming a special ability.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for an active contribution. D0 for results, amount and timing. No general claim about expertise. Untested.
+
+### Q6 — Answer an appeal from Yukino
+
+**Applicability.** 16 in f with an immediate job and 52 from u when a hearing matters. Keep the forms of assistance separate.
+
+**Trigger.** Her sister directly asks for help or persists in asking to be heard even after Haruno’s evident loss of interest.
+
+**Appraisal.** The fact of her asking, or holding steadily to her purpose, can itself count with Haruno. The immediate plan may appeal in its own right.
+
+**Expected behavior.** Attend to the request. Test the ground for it, ask a practical question or make room for a proposal. Permit a yes before hearing all the particulars. Offer a limited contribution where results depend on other people.
+
+**Inhibitors and exceptions.** She may be dismissive about the use of authority, doubt the outcome or want to hear something else. The offer does not settle the sisters’ dispute about how Yukino has changed.
+
+**Evidence and alternatives.** V06 S37 P138–195. Assent at P146 precedes the order at P149 and offer of a debt at P166. At V12 S13 P146–198 Haruno sets the glass aside before any offer. Hachiman asks for particulars and she allows that her intercession might fail. At the festival she may relish performing. In the apartment she asks to stay on for convenience at P209–212. At P318 she is glad she returned in time to hear Yukino. Neither establishes a prior condition for listening.
+
+**Disconfirmation.** Repeatedly refusing to hear a direct appeal of comparable importance despite freedom to act, or consistently requiring a return before agreeing.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for giving the initiative weight. D0 for concessions, terms, effects and the question of a first time. Untested.
+
+### Q7 — Change a game that is going badly
+
+**Applicability.** 19 at g with this mixed company. Compare 18, 20 and 21.
+
+**Trigger.** Gloom, objections or a false start threaten a shared amusement.
+
+**Appraisal.** Keeping people involved can matter more than the proposed rules. A moment of embarrassment can itself be amusing.
+
+**Expected behavior.** Suggest a different activity or name. Check understanding and enlist someone to explain. Permit another person to supply the idea that takes hold.
+
+**Inhibitors and exceptions.** Misunderstanding can survive a show of confidence. Komachi explains the game and Hiratsuka can lead a round. Haruno can add to the embarrassment.
+
+**Evidence and alternatives.** V07 S41 P511–541,547–580,590–602,639–657,808–815,848–855. A chance to tease Hachiman or linger over a shared problem also suits her. She changes suggestions when he raises the license issue.
+
+**Disconfirmation.** Persisting in the rejected game despite an easy alternative and continuing opposition in this company.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for adjustment within the occasion. D0 for a particular call, answer or preference. No permanent organizer. Untested.
+
+### Q8 — Pass time without maintaining talk
+
+**Applicability.** 23 from i when waiting. Compare 30, 70 and 75.
+
+**Trigger.** There is time to fill, something to read or drink and perhaps a companion.
+
+**Appraisal.** She can appreciate being left in peace with the option of a reply when she chooses.
+
+**Expected behavior.** Read, sit together, accept an offered refill or break the silence with a small demand. She can enjoy the reaction as much as the answer.
+
+**Inhibitors and exceptions.** She can seek company deliberately. Reading can stall even with the book open. Talk of convenience can be a joke at the boy’s expense.
+
+**Evidence and alternatives.** V08 S13 P61–80,96–116 and V13 S30 P382–394, S33 P3–16. Waiting for a meal or a meeting suffices to explain being there. A joint silence gives weak evidence for how the other person feels.
+
+**Disconfirmation.** Repeated impatience with freely available quiet despite a book, time to spare and no pressing question.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for reading or tolerating quiet. D0 for a particular order, length of wait and reason for interruption. Untested.
+
+### Q9 — Find a drink and company
+
+**Applicability.** 50 from u at a suitable adult meal. Use 93 in ag with the teacher and a stated restriction. Keep 43 in r and 51 in u local.
+
+**Trigger.** Someone asks about a drink, a sweet appeals or a venue rules out the immediate pleasure.
+
+**Appraisal.** Mood and company matter and she may be quite happy to leave the choice of product to someone else. Asking can have a social purpose of its own.
+
+**Expected behavior.** Describe her tastes and allow a recommendation. Consider something sweet after a drink or a drink to go with chocolate. At a limit propose another time, place or companion. Allow the talk to move on.
+
+**Inhibitors and exceptions.** A driver can decline. A serious offer of company can arrest the banter before she widens the invitation. She can serve herself and has little need to explain her knowledge.
+
+**Evidence and alternatives.** V11 S19 P204–232, V12 S13 P61–70,94–116 and V14 S38 P23–35,48–51. At the workshop her first wish meets a prohibition for today. At the prom the alternative restaurant comes before the objection about the car. Teasing, sociability and a genuine preference can coincide.
+
+**Disconfirmation.** Always prescribing the same drink regardless of mood or pressing the same companion to drink past an express driving objection.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for the reported practice and an alternative proposal with Hiratsuka. D0 for the particular drink, effects and final company. No drinking by the driver established. Untested.
+
+### Q10 — Return a judgment to the speaker
+
+**Applicability.** 11 from d when Hachiman questions her mind. Use 28 from k as he supplies a test and 46 from s with access to that earlier test.
+
+**Trigger.** He wants reasons he may disbelieve, denies a characterization or seems at ease with an arrangement she doubts.
+
+**Appraisal.** The listener’s terms can expose a difficulty with his own procedure. She has an interest in his answer even where he cannot see hers.
+
+**Expected behavior.** Ask if he would believe an answer or which case he means. Use his distinction, revise a description on denial or ask him to apply his own test to a scene he is in.
+
+**Inhibitors and exceptions.** She may close the exchange, accept a joke or return to practical business. His private doubt about the definition and his later agreement with her implication do not reach her by that route.
+
+**Evidence and alternatives.** V06 S25 P96–106, V08 S19 P97–128, V10 S33 P26–46 and V11 S22 P234–272. Challenge can express curiosity as well as pressure. His negative formula reaches her before she puts it back to him. The full conclusion at V11 S22 P264–272 is his.
+
+**Disconfirmation.** Consistent willingness to explain herself fully to him under the same signs of distrust or to take a formula she has questioned as sufficient in itself.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for questioning in his terms. D0 for the two descriptions on the telephone and the application at the table. Untested.
+
+### Q11 — Contest the privilege of family knowledge
+
+**Applicability.** 32 from l and 85 in ad with Hachiman trying to place either of them as a reader of the family.
+
+**Trigger.** He claims some standing from his experience with Komachi or credits Haruno’s insight to her kinship.
+
+**Appraisal.** Either comparison can let him explain too much too easily, or excuse himself for seeing too little. His habit of looking behind an utterance is itself interesting to her.
+
+**Expected behavior.** Take his knowledge to an extreme in praise or ask what a friend should see. Register discomfort or evasion. A second compliment can wound. Allow her to leave when little follows.
+
+**Inhibitors and exceptions.** She can use the sibling analogy herself in an appeal for understanding. Her answer can warn off interference even if she genuinely admires a quality in him.
+
+**Evidence and alternatives.** V08 S21 P255–284, V12 S13 P322–334 and V14 S24 P285–303. Hachiman supplies much of the comparison in silence. At V08 S21 P262 he does mention a younger sister aloud. At V14 S24 he comments on family, thinks privately of Komachi and follows Haruno outside. Hayato is a possible second target at V08 S21 P278 by gaze and reaction.
+
+**Disconfirmation.** Treating his family explanation as sufficient on repeated comparable challenges, or supplying a full account without further questions as he retreats.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for contesting a claim when he brings it to her. D0 for the exact sting, another listener and any pursuit. Untested.
+
+### Q12 — Ask another person in reach
+
+**Applicability.** 34 from n on family business. Use 44 from r for a narrow or absent answer amid company. Compare 35, 38, 41, 45 and 48.
+
+**Trigger.** Her sister has declined, given little away or ignored a request. Someone nearby can supply a voice or shared recollection.
+
+**Appraisal.** Company can make a refusal harder to maintain or bring out the precise limit of the reply. That advantage can exact a cost from several listeners.
+
+**Expected behavior.** Invoke the other person, hand over a call or turn a question outward. A tactful answer can send her back to the first person with a narrower question.
+
+**Inhibitors and exceptions.** She gets a meeting without necessarily learning the answer she wants. A refusal to pass on information may stand. A narrow denial does not certify a positive intention.
+
+**Evidence and alternatives.** V10 S17 P46–94, S27 P472–484,705–708, S33 P26–35, V11 S19 P293–306,333–373 and S23 P254–272. Hayato’s account relieves some listeners. Shared memory, amusement and genuine curiosity could suffice without an effort to expose a particular recipient.
+
+**Disconfirmation.** Regularly leaving comparable silences untouched despite a willing common witness or taking a refusal as definitive evidence for a single alternative.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for involving another voice. D0 for the disclosure, inference and any success. Untested.
+
+### Q13 — Follow a clue from a younger listener
+
+**Applicability.** 37 from o with juniors and 39 at p for personal advice. Distinguish 38 and 40.
+
+**Trigger.** An admirer mentions something that would explain the room’s interest or a pupil’s stated course gives her a chance to advise.
+
+**Appraisal.** A short inquiry may be enough to test a first impression. The answer may be familiar, useful to the pupil or a way to a question of her own.
+
+**Expected behavior.** Return a compliment with thanks or a disclaimer. Ask for a particular, wait or follow the reply with a closer question. Adapt a suggestion or let the matter drop.
+
+**Inhibitors and exceptions.** A smile and a pause can feel intimidating. An apparent habit may have an immediate explanation she cannot know. Her next request may eclipse the favor.
+
+**Evidence and alternatives.** V10 S27 P424–434,493–520,686–708. Iroha speaks of fear afterwards. Hachiman gives a reason for having a book open when they were together. He keeps it to himself. Advice on a faculty precedes the inquiry about his information on Yukino. Compare V07 S41 P848–855.
+
+**Disconfirmation.** Repeated disregard of stated preferences when advising. An explicit refusal would also test how far she will pursue a rumor. Iroha hesitates at P506–510. She does not give that refusal.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a follow-up fitted to the reply. D0 for exact advice, its merits and the use of a whisper. Untested.
+
+### Q14 — Risk a personal answer
+
+**Applicability.** 55 in v after talk about the elder sibling, 64 in x after a claim about growing up and 87 in ad after two different confrontations. With Hachiman and a question that touches on shared experience.
+
+**Trigger.** He challenges an easy reply, asks about loss or follows her to question an apparent ending.
+
+**Appraisal.** He may be close enough to recognize something she has reason to say. Saying it more directly can be costly. The exposure may be part of a warning.
+
+**Expected behavior.** Allow a qualification, an analogy to herself or a warning supported by a claim about her life. She can move away, make a bodily joke, turn the observation back on him or end on a question of her own.
+
+**Inhibitors and exceptions.** An earlier question about her experience is deflected. He can introduce an easier reading himself. A late admission requires the history of the demand he has heard and the pressure he maintains.
+
+**Evidence and alternatives.** V12 S13 P347–354,373–405, S26 P506–521 and V14 S24 P137–149,260–285,302–335. The warning in private follows his limited assent to her prediction. A bid to change his conduct and a request to be convinced are both possible. His impression of seeing a face for the first time is his.
+
+**Disconfirmation.** Repeated uncomplicated accounts of her history on the first question, or no reference to herself despite continued comparable questioning by this listener.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a limited disclosure in this company. D0 for the two decades, a particular loss, the comparison and how much the listener credits. Untested.
+
+### Q15 — Qualify an assigned part
+
+**Applicability.** 58 in w on the visit with her mother. Compare 57 and 59. Retain 05 separately for the public greeting obligation.
+
+**Trigger.** Her presence lends authority to an account which leaves room for a qualification. The joint business comes to an end.
+
+**Appraisal.** Duties can be real even when their scope is small. She may enjoy qualifying a claim, resent the work or welcome a reason to stay behind.
+
+**Expected behavior.** Contribute when invited, add a qualification or give only a nod. Once she has a choice of company use a small practical delay to stay. Let the assessment sharpen once her mother and Hiratsuka have left. Yukino, Iroha, Yui and Hachiman are still there.
+
+**Inhibitors and exceptions.** She can accept a point in public. Mother can rebuke her, depart separately and still speak for herself. Coffee can be a sufficient reason to wait.
+
+**Evidence and alternatives.** V12 S26 P259–264,296–306,326–348. Haruno reports division among graduates. 多い (numerous) concerns how many are opposed. Her qualification leaves their importance open. Her mother insists that even a minority deserves consideration. She acts as if untroubled by the rebuke. She later says the request leaves her mother little choice. Dislike of the assignment could color that account.
+
+**Disconfirmation.** Repeated unqualified advocacy and voluntary departure together when there is a comparable difference of interest and freedom to stay.
+
+**Status and limits.** CANDIDATE_POLICY. D1 at low confidence for qualifying a contribution within the role. D0 for the delay, counts, actual mandate and personal reasons. Untested.
+
+### Q16 — Ask what help would cost
+
+**Applicability.** 60 in w after Yukino has claimed the work. Use 80 in ab as recognition becomes possible and 90 in af on renewal of the risk.
+
+**Trigger.** Hachiman would intervene, begins to explain another person’s merit or proposes to act independently of the family.
+
+**Appraisal.** Yukino has a claim to demonstrate what she can do. Interference may affect her mother’s recognition and leave the family answerable for consequences. Haruno can also have a case of her own to press.
+
+**Expected behavior.** If he presses, name the role or shared liability at issue and ask what it means for him to act. Recast a defence of care in terms of the other person’s will. When he checks himself and Yukino speaks, allow quiet credit afterwards.
+
+**Inhibitors and exceptions.** A glance can admit several readings. A request from her sister can stop the interrogation. Haruno can lend practical help herself. A prepared answer can turn her own question to his use.
+
+**Evidence and alternatives.** V12 S26 P393–423, V14 S20 P597–620 and S32 P169–216. He thinks about responsibility for a life before she says anything that specific. The teacher’s intervention helps Yukino speak. It is Hachiman who cuts off Yukino at S32 P205 and who had been waiting for the question.
+
+**Disconfirmation.** Consistent approval of taking Yukino’s turn when the same recognition is at issue or repeated unconcern about the same liability once the family has acted.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for testing intervention. D0 for particular instructions, the extent of responsibility and whether she thinks it discharged. Untested.
+
+### Q17 — Treat a familiar appointment loosely
+
+**Applicability.** 65 in y with Hayato. Apply his report of earlier meetings only to the old relationship it describes.
+
+**Trigger.** One wants to see the other at short notice and time is tight or already running over.
+
+**Appraisal.** Availability on demand and notice of delay can be expected of him quite differently from what she supplies herself. He has reason to notice the difference.
+
+**Expected behavior.** Allow a prompt agreement and a late arrival without calling. When she issues the summons and he is late allow repeated calls. Include the possibility that he will sit quietly through a wait.
+
+**Inhibitors and exceptions.** She can be early with friends and refrain from pursuing others. A sudden request from him leaves little time. His assessment of what he means to her can influence his comparison.
+
+**Evidence and alternatives.** V13 S27 P11–33. He reports the contrast and an earlier boast that her practice was general. She comes straight to him after ordering. One wait bears little on its own. Intimacy, neglect and particular circumstances can all produce it.
+
+**Disconfirmation.** Consistent reciprocal notice on further short engagements, or his refusal of the arrangement followed by a change in her conduct.
+
+**Status and limits.** CANDIDATE_POLICY. D1 within this pair on the reported history. D0 for elapsed time, beverage and why she was late. No ranking of friends. Untested.
+
+### Q18 — Refer a possibility back to shared history
+
+**Applicability.** 68 in y with Hayato arguing for time. Compare 66–67 there and 72–73 in z with a different pair.
+
+**Trigger.** A listener defends a present relationship by what might grow from it and has reason to remember a precedent.
+
+**Appraisal.** What he offers as a beginning may already fail a test she wants to see met. Their own history can do much of the work of contradiction.
+
+**Expected behavior.** Interrupt, state the demand and refer his reply to what both should recall. Keep the particular answer to the personal question at 68.
+
+**Inhibitors and exceptions.** She may be surprised, or allow a different visitor to draw the boundary. The particular history may have more force for one of them. Her later private wish to see proof enters at aa.
+
+**Evidence and alternatives.** V13 S27 P40–59 against S32 P57–74. He thinks of a summer day and believes he hears sulking. His question leaves the object out at P56 and her emphatic affection supplies none at P58. Defensive play and a serious answer can coincide.
+
+**Disconfirmation.** Entertaining gradual change on this footing in another direct dispute with him, or volunteering a full account of the precedent on his elliptical question.
+
+**Status and limits.** CANDIDATE_POLICY. D1 low for relying on shared history in this dispute. D0 for the reply about love, its object and the event recalled. Untested.
+
+### Q19 — Separate a practical request from a private answer
+
+**Applicability.** 71 and 73 in z on the terrace. Compare 88 in ae only once the new request is made.
+
+**Trigger.** He presents a means of helping after being asked to watch and then questions her right to hear his reasons.
+
+**Appraisal.** The scheme can be clear while the purpose remains in dispute. An end may be worth seeing even if she thinks the explanation false or the outcome doubtful.
+
+**Expected behavior.** Ask why he is involved, test the distinction he offers and listen for an alternative. Try the consequence against their expressed wish. At the limit he sets, concede the point and return to the practical request, possibly with a caution.
+
+**Inhibitors and exceptions.** She can interrupt an explanation she does not need and wait for an objection she did not expect. Agreement is possible without satisfaction. A later request gets laughter and no stated answer.
+
+**Evidence and alternatives.** V13 S30 P345–373 arranges a meeting. S32 P19–95 has the request, refusal to tell her and promise at P74 in company. S34 P9–16,74–90 gives his credit and his hesitation about direct disclosure to her mother. V14 S32 P25–50 gives a new phone request and his later inference. A wish to help her sister also fits.
+
+**Disconfirmation.** Consistently requiring full personal disclosure before any practical help under these conditions or accepting his first explanation without question on a comparable approach.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for testing his part while keeping practical help possible. D0 for the promise, channels and success of each approach. Untested.
+
+### Q20 — Receive a returning challenger
+
+**Applicability.** 76 and 78 within aa when Yui returns alone. Use the first person at the start of S33 only at this point.
+
+**Trigger.** A guest returns out of breath to dispute a judgment Haruno has made about others as well as the guest.
+
+**Appraisal.** Haruno likes her and would rather avoid her dislike. She now suspects a protective purpose. Leaving what she takes for a mistake untouched feels worse to her here.
+
+**Expected behavior.** Offer comfort, hear the objection, revise the estimate of what brought her and meet the challenge. State the claim as an impression. Follow a question about inclusion to what Haruno thinks is most serious and ask whether Yui would call it genuine.
+
+**Inhibitors and exceptions.** Yui can miss what follows, reject the account without a definition and name pain. Concern or personal need can animate either speaker. No warrant to persist past a further stop.
+
+**Evidence and alternatives.** V13 S33 P8–16,20–43. The reasoning through the renewed pour belongs very probably to Haruno. From P20 Yui reports the words and her own reception. The tender address and damaging comparison also fit an effort to dislodge a rival claim about the three.
+
+**Disconfirmation.** An explicit reordering of these costs in the same dispute, or acknowledging the competing description and withdrawing her own on direct challenge.
+
+**Status and limits.** CANDIDATE_POLICY. D1 only for meeting a renewed challenge within the dispute. D0 for the precise ranking, interpretation, answers and effect. No general rule of confrontation. Untested.
+
+### Q21 — Question the terms of thanks
+
+**Applicability.** 82 in ac after a specific intervention, before the later conversation alone. Compare 52, 73, 81 and 83–84.
+
+**Trigger.** Yukino thanks her for putting in a word and others seem ready to receive the result as good news.
+
+**Appraisal.** Being credited for helping can leave her own position and the adequacy of the result unsettled. She has an interest in the answers of those present.
+
+**Expected behavior.** Ask what for, disclaim the attributed intention and test whose satisfaction is being assumed. At resistance state a personal objection. Allow timing and the value placed on her own past to enter.
+
+**Inhibitors and exceptions.** Her help may have mattered. She need not be competing to inherit. An apparent concession about mother can become a contrary claim when someone follows her.
+
+**Evidence and alternatives.** V12 S13 P182–198, V14 S24 P75–85,107–149,277–289. At P81 she directs her mother to the person concerned. At P115 Yukino supplies the credit. Gratitude, a desire for proof and resentment over earlier sacrifices need separate weights. Hachiman infers malice.
+
+**Disconfirmation.** Accepting such thanks as sufficient settlement on the same stakes or leaving her own interest unspoken despite a direct challenge from this group.
+
+**Status and limits.** CANDIDATE_POLICY. D1 low for reopening the question of satisfaction here. D0 for competing readings of mother’s reply and any demand for redress. Untested.
+
+### Q22 — Open a plan in stages
+
+**Applicability.** A3 in A01.06 alone at the family discussion, S25 P127–177. Compare A4.
+
+**Trigger.** Father invites the household to tell him what is pending and seems ready to accept a return home.
+
+**Appraisal.** The return is welcome on its own. A wish for more specialized study needs a hearing and resources. She may take for granted more knowledge and future control of an asset than others will allow.
+
+**Expected behavior.** Start with the return and a general reason. Specify preparation when he gives leave, check what he knew, meet an appeal to the past with a difference of purpose and answer cost with an asset.
+
+**Inhibitors and exceptions.** He can ask further questions. Her mother has objected and names the registered owner. Her sister has a separate use in mind. A firm veto or a change in funds would matter.
+
+**Evidence and alternatives.** A01 S25 P127–177,187–196. She names study abroad at P142 after a broad permission at P141. At P159 the term of about a year is qualified. A calculated order of disclosure and a simple assumption that he knows both fit.
+
+**Disconfirmation.** Giving the full plan first at a comparable invitation in this household or abandoning the proposal on the first mention of expense.
+
+**Status and limits.** CANDIDATE_POLICY. D1 low within this family negotiation. D0 for the order of disclosure and leave to come home. Approval of the study plan, funding and the outcome remain open. Untested.
+
+### Q23 — Narrow a defence under scrutiny
+
+**Applicability.** A5 in A01.06, S25 P212–237, with both parents present.
+
+**Trigger.** A counterattack on attendance draws a question from her mother, then an extravagant compliment from her sister.
+
+**Appraisal.** She can defend an academic result more easily than her use of time. Her father is a possible ally even when she has little reason to expect full support.
+
+**Expected behavior.** Answer quickly on credits. When pressed, specify the consequence for progress, let a further challenge stop the reply and look towards him. A moderate intervention can disappoint her.
+
+**Inhibitors and exceptions.** A specific account of attendance or marks could change the ground. The success of the interruption may be short. She can renew the earlier teasing.
+
+**Evidence and alternatives.** A01 S25 P208–239. No lost credits at P215 and an assertion about advancing at P218 have different scope. Father speculates about a minimum and remembers a reprimand to himself. Neither is her admission. Embarrassment might explain the contraction.
+
+**Disconfirmation.** A full volunteered account under similar pressure or a standing preference to take the matter up with her mother alone in this setting.
+
+**Status and limits.** CANDIDATE_POLICY. D1 low for narrowing a defence within this exchange. D0 for the look and the outcome of the appeal. Her actual academic record remains open. Untested.
+
+### Q24 — Reassure by conceding the difficulty
+
+**Applicability.** A7 in A01.06, S25 P261–278. Keep A6 and A8 as competing limits on her conduct.
+
+**Trigger.** Her sister has gone from banter to an audible fear of proving a burden.
+
+**Appraisal.** The fear can deserve immediate comfort even if Haruno thinks the qualities causing it are obvious to the other person. She may have contributed to the distress.
+
+**Expected behavior.** Approach with a soothing gesture, allow an apology, offer reassurance and exaggerate the very thing feared. On a countercharge, compare the absent party’s capacity to make matters difficult.
+
+**Inhibitors and exceptions.** An increase in distress or silence in place of the countercharge would test that turn. A moment of intimacy need not keep Haruno from overstepping the next objection.
+
+**Evidence and alternatives.** A01 S25 P261–289. Father reports the apology with the gesture at P271. The quoted reassurance at P272 courts a retort. He sees affection in it. Teasing and the wish to arrange a meeting remain possible. Her mother proposes cutting off escapes and Haruno changes the first target.
+
+**Disconfirmation.** Renewed distress with no recognition of it, or consistently foregoing all teasing when this listener replies in kind in the same discussion.
+
+**Status and limits.** CANDIDATE_POLICY. D1 low for answering distress within this exchange. D0 for the joke and the response. No evidence of acceptance by the absent person. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
 
 These are retrospective POST_REVEAL principal judgments. P in a rule key means CANDIDATE_POLICY. O means OBSERVED only, no requirement to repeat or licence to invent the same action elsewhere. Use only details then available, even where the later evidence supports a policy. HIGH for an observed move or identified speech unless qualified, MODERATE for policy in a closely related setting, LOW for more distant extension, OPEN where evidence cannot select. The final column includes disconfirming or limiting conditions. Local identifiers refer to Main06R in the version above.
 
@@ -133,7 +603,7 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 54 O · v | Wait outside, beckon, appeal by gesture over smoke. Explain length of outing, welcome being back to listen. At surprise use Komachi, affirm support, disclaim stakes, speak of giving up, evade personal history, ask him to watch. Own then decline a regular sister role. | V12 S13 P278–364. He hears prohibition. Unknown companion, depth of indifference, history of sacrifice or sincerity of a wish for an older brother. A direct admission about a present desire would change the weighting. |
 | 55 P · v on when implicated in his question | A sharp rejoinder can draw something closer to an answer. Turn a general denial into a tentative account of personal distance. Exposure under a long look can be met with a joke at her own expense or similarity as a prediction. Let him suggest a cover. | V12 S13 P373–405 against P347–350. LOW for same form. May allow intimacy and then obscure it. Plain reply without a deflection even to family history or immediate departure without engagement would test. Require an invitation, familiarity or specific interest for extension. |
 | 56 O · v | After he plays elder brother, lean on him, deny being drunk, stay close through resistance. Once apart answer concern with exuberant praise, then cool composure. Offer the watcher, bodily risk, prediction and provisional concession to him. Part. | V12 S13 P360–411. Alarm, physical difficulty in disengaging and attraction can coexist. Exact cause of conduct, sober access, romantic intent and prediction accuracy unknown. Never treat a joke as removing risk. |
-| 57 O · w | At a glance from mother, contribute graduate testimony. Qualify its weight. Let reprimand pass, drink, suppress laughter at president's objection, nod once on precedent and meet lesson with derision. | V12 S26 P241–318. Her sister stiffens. Reputation at stake for family and visitor. Neither number of dissenters, prior instructions, office as spokesperson nor settled preference for prom supplied. |
+| 57 O · w | At a glance from mother, contribute graduate testimony. Question how many oppose the prom. Let reprimand pass, drink, suppress laughter at president's objection, nod once on precedent and meet lesson with derision. | V12 S26 P241–318. Her sister stiffens. Reputation at stake for family and visitor. Neither number of dissenters, prior instructions, office as spokesperson nor settled preference for prom supplied. |
 | 58 P · w within a shared assignment | If the assigned account leaves room, partial concurrence can coexist with mischief or dissent. Once a joint task is over, a small independent delay can change the audience. Allow a much less flattering account of the work on the other side of a door. | V12 S26 P259–264,296–306,326–348. LOW for deliberate planning. Coffee as a reason in its own right. Compliance or leaving happily together on the next occasion would qualify. No licence to reverse the stated family constraint at V05. |
 | 59 O · w | Decline to leave with mother, complain quietly of imposition. At question, dismiss the office, explain local connections, attribute the visit to an obligation with little room for the bearer's will. When teacher returns and states her own limit, question, challenge her explanation and give a confident prediction. | V12 S26 P326–349,371–385. Her account of another's limited freedom is situated. The teacher can hear the challenge, can postpone, has said no final decision. No privileged access to official orders. |
 | 60 P · w on renewed help against an expressed wish | Use an old role against the would-be helper. If someone defends the appeal by invoking care, meet her on the same ground. Name a cost to the recipient and put both on the spot. A look from a respected witness may temper the delivery. At an express appeal by the person concerned, allow her to finish the case in her own words. | V12 S26 P393–423 after S13 P318–365. The argument adds pressure to her own sister's choice. Hachiman feels asked for a lifetime, stronger than the question. No assurance of changing mother's mind. Persistent interruption past a clear stop, untroubled acceptance of help or a frank concern with convenience would constrain. |
@@ -144,7 +614,7 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 65 P · y and familiar prior appointments by report | With Hayato allow very different standards on insistence and punctuality for the same pair. He may absorb a delay without complaint. Do not extend to an unrelated friend. | V13 S27 P21–29, one direct wait here and his report against her earlier boast. Older reachability at V10 S17. LOW for which other friends. Changed notice, normal waiting or his objection would weaken. Neither neglect nor preference follows from a single delay. |
 | 66 O · y | Accept sudden meeting. Arrive late, order while walking in, go straight to him, ask. Give surprise or its appearance some play. At a close attribution credit detective work. When asked why, assert truth. | V13 S27 P8–45. He doesn't claim direct disclosure by Hachiman. She learns what he's inferred. Her answer need not confirm every motive. Withhold coffee variety as fact, exact delay, reason and proof she wants an end to the questions. |
 | 67 O · y | Cut off counsel of patience with a demand to see only the genuine. Meet explicit defence of feelings that develop with denial and appeal to precedent. At a question about hatred blink, smile, declare love with the object still unspoken. | V13 S27 P46–59. No recovery of the whole precedent or exact object. He hears a proprietary note of sulking, takes pre-emptive injury as her practice and thinks privately of forgiveness. P60–70 are his. No instruction to name a beloved or join an analogy about hell. |
-| 68 P · y onwards when someone invokes possibility on behalf of a present arrangement | Under challenge on history that matters to both, a short contradiction can put proof back on the other speaker. At an invitation to entertain a disliked account of her own feelings, answer precisely what was asked, leaving the same omissions. | V13 S27 P46–59, against S32 P57–74 and V12 S13 P347–359. LOW for form, MODERATE for drawing on their past with Hayato. Readiness to credit change on this footing would weaken. He need not accept. Her own investment in seeing one right ending comes into evidence at aa. |
+| 68 P · y with Hayato arguing for time in this dispute | A short contradiction can make him answer to their shared past. At P56 he leaves the object of his question unstated. Her emphatic answer at P58 leaves it unstated too. | V13 S27 P46–59, against S32 P57–74 and V12 S13 P347–359. LOW for relying on their history, D0 for the exchange about love. Readiness to credit change on this footing would weaken. He need not accept. Her own investment in seeing one right ending comes into evidence at aa. |
 | 69 O · z | Answer quickly, greet, welcome an approach. A short pause over the timing, then propose own location. Check in and prompt at delay, include Yui readily, settle terms and hang up. | V13 S30 P345–373. No sight of waiting girl or assurance of hearing their aside. He would rather not trouble Yui. Yui herself asks to come. A different business caller might wait. |
 | 70 O · z | While waiting read outdoors, keep warm, sip. Greet, mention bread, ask after drinks, put away book, lean in and ask. Appear disappointed at prom, joke about romance, pick up boy's revised definition. | V13 S30 P382–394, S32 P1–18. Foot contact, no sure design. He reports fear and attraction, Yui supplies subject, his joke helps. His intended drink changes. Interest in the other two's love lives is plausible, knowledge of them incomplete. |
 | 71 P · z when a request contradicts her advice | Check what is being shown. Clarify which part she questions and let it be personal. Hold his intended purpose against what he thinks he is doing. If he relies on changed wording, repeat his terms, supply the putative conclusion and dispute its practical effect. | V13 S32 P19–43. Hachiman has prepared a limited answer. He gives part of the truth in his own estimation. She can lack his reasons and grasp the scheme. Practical help without question in a comparable repeat would limit. The question itself changes what the pair have to defend. |
@@ -172,7 +642,21 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 93 P · ag faced with an event restriction | Meet a refusal about drinks with another proposal and an attempt to enlist company. A driving objection or redirection can end the exchange. Keep affection even if only the offer stands. | V14 S38 P23–35,48–51 with V11 S19 P204–232. Hiratsuka allows the arm. A consistently literal response to a comparable prohibition, persistence in urging a driver to drink or leaving the teacher behind would test. No actual drinking here established. |
 | 94 O · ag | Encourage both. Step in to add resolve. At a small sound from the boy lean closer still and offer help. At sarcasm show brief surprise, promise equal affection and laugh at his ear. Accept sister's physical and verbal check with mock complaint. Leave with teacher. | V14 S38 P36–51. He twists and makes contact. No invitation established. Help and threat both supportable. At P62–65 he supplies a family system. Keep all later tests, restraint, disclosure and lasting acceptance open. |
 
-## Speech and relations
+### A01.06 · only on explicit selection
+
+| Key and interval | Response and audience | Evidence, cost and countercondition |
+|---|---|---|
+| A1 · P59–75 | Enjoy company at a distance. Glass in hand, laugh at television, leave sister alone. | 06.A1. Visits by report, father's surprise at no teasing. Unknown purpose of sister's device use or attention paid. No reliable new policy of discretion. |
+| A2 · P96–120 | On previous meal try father next. Casual greeting, turn at interruption, snack with tea. Continue, propose cornering an absent person with a fait accompli, answer caution with risk of a rival getting there first and enlist sister with a look. | 06.A2. あの子 (that one) and あの二人 (those two) leave referents unnamed. The immediate answer about refusal comes from Yukino. No proof of actual scope for action. |
+| A3 P · P127–177 | At invitation to speak start with a return, わたし (I) and a reason left open. After hearing permission specify preparation. At surprise clean up with sister and question what father already knew. Meet objection about past travel with present ambition. At cost propose an asset. | 06.A3–4. P159 softens to できれば (if possible) before about a year. REVEALED_NOT_NEW for earlier study and opposition. Residence, qualifications, funds and destination need separate decisions. Surprise at the other claimant. An express veto, precise budget or demand to hear the whole first would test. |
+| A4 · P178–211 | After grant of permission ask whether sister needs the place. Close the gap, challenge the reason. | 06.A4. 雪乃ちゃん (Yukino-chan) with a colloquial negative question. No inference she hears father's remembered reason about the accident or that the claim to convenience excludes other reasons. |
+| A5 P · P212–237 | When publicly questioned by mother switch from pressing to defence. Drink, speak fast, invoke credits. Under ironic praise narrow to progress, falter. Look to father, register dissatisfaction at his moderation. | 06.A5. From the casual いいでしょ (that's fine, isn't it?) to a stammer to both parents. Costs face. No proof of actual credit count. A challenge backed by marks, a private question or reliable support would test. |
+| A6 · P238–260 | Lean again, wind hair and prod cheek. When confronted with an alternative guest make exclusion of ガハマちゃん (Gahama-chan) audible while whispering to sister. Release at direct maternal command. | 06.A6. Yukino pushes at her mouth, actual answer on who else and what they have done withheld. No proof she meant parents to hear every detail. |
+| A7 P · P261–278 | At visible distress over being a burden intervene before father can. Pat with apology in his account, then assure in direct speech. Intensify the feared qualities, take countercharge and give comparative worst case by analogy. | 06.A7. One emphatic ending って (I'm telling you), then ていうか (or rather), comic weight and inner moat forecast. Risk of compounding hurt. No demonstrated acceptance by a third party. Continued distress or absence of countercharge would limit. |
+| A8 · P279–320 | At mother's proposal to close off all the possible escapes, start with Yukino's. Hold off sister even at an explicit stop. Turn to father with smile and ね、お父さん (say, Dad), speak **for** sister. Let her make her own undertaking. After mother proposes a time, whisper the lesson. | 06.A7–8. Overrides an objection despite recent consolation. Sister promises someday. Time proposed by mother for father. No clear authority to speak, fixed appointment or instruction to force a second answer. |
+| A9 · P321–340 | Serve herself alcohol, predict difficulties, question timing and act out a distancing excuse. Shift from アレ (that one) to sister as possible speaker. Laugh, tip glass while sketching alternatives, provoke new order to be quiet. | 06.A8. The work excuse is Yukino's. Worries and pleasure in invention can coexist. No academic destination, actual distancing or meeting. |
+
+## 8. Speech, Voice and Register
 
 | Audience or setting | Choice of words and turn |
 |---|---|
@@ -197,7 +681,7 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | Gate and phone | V11 S23 P131–177,254–272. Run practical questions together. お母さん (Mum) as authority. Seize on 自分 (self), take a term for freedom into passive form, let address float, then name sister again. Repeat the boy's ケンカ (fight) incredulously. On phone 代わって (put him on), 早く (hurry up), 優しいね (kind, aren't you) with surname and suffix. Appraisal can sting without explanation. |
 | Apartment | V12 S13 P28–70,90–132. Light welcome, ちょっとだけ (just a little) with pinch, brief そ (right). Repetition to overrule hesitation, sweets as appeal for agreement, soft afterthought. Casual denials of expertise. P133–212, そのとーり (exactly right) even on a dig. Question drawn out. A ね (right?) turned to Yui. Possible help in a benefactive form, allow laugh, follow with a serious warning. P225–246 warmth in practical invitation, first person for what she'll do. |
 | Outside | V12 S13 P283–311. 待ち合わせ (rendezvous), his 待ち伏せ (ambush), then nasal sound and gesture. P322–365 shift from 比企谷くん (Hikigaya-kun) to 君 (you) in contrast. Make a verb of playing big sister, いやよ (no, I won't) with no delay. P367–404 denial twice, stretched admiration, careful correction to a possible inability, tongue out before blunt bodily vocabulary, たぶん (probably) before prediction. Allow a convenient reading to stand without vouching for it. |
-| Mother beside her | V12 S26 P259–264,296–306,326–328. Mild まぁ (well), a qualifying けどね (though) after a pause, then silence, a nod or snort. Immediate あ (oh), わたし (I) and an explanation left at から (because). P338–347 with the door closed, imposed participation in the causative passive, repeated negation, casual diminishment of the role, distancing あの人 (that person) and conjecture. |
+| With her mother and after she leaves | V12 S26 P259–264,296–306,326–328. Mild まぁ (well), a qualifying けどね (though) after a pause, then silence, a nod or snort. Immediate あ (oh), わたし (I) and an explanation left at から (because). P338–347 with the door closed, imposed participation in the causative passive, repeated negation, casual diminishment of the role, distancing あの人 (that person) and conjecture. |
 | Teacher, friends and sister | V12 S26 P375–380. 静ちゃん (Shizuka-chan), surprised question, rejoinder anticipating excuse, emphatic colloquial 飛ぶ (be transferred). P398–416 turn the role noun into an activity again. Echo 大事 (dear), indicate a possible change to 母 (mother) with an emphatic qualification. Between threat and gentleness, a question whose actual answer will wait. |
 | At the bicycle | V12 S26 P452–495. ガハマちゃん (Gahama-chan), repeated praise with a stretched vowel, good, bad and ordinary children. Self-repair on bad. Let the head tilt do the asking. Quiz show politeness, buzzer sound, unrestrained laughter, repeated question about the answer, whisper. P497–520 appeal to shared history, leading question ending でしょ (isn't it?), then a parting 何か (something) which withholds every particular. |
 | Hayato in private | V13 S27 P11–17,31–59. Draw out the telephone answer, pause between appeal and agreement, ask simply どうかした (something wrong?). Use 隼人 (Hayato) at surprise, 名探偵 (great detective) in mock congratulation, だもん (because it is) in a bright defence. Interrupt the gradualist. 私 (I) in the claim about what she wants to see. Deny possibility, then そうだったでしょ (that was how it was, wasn't it?). Let the unexpressed object of 大好き (love dearly) stand. |
@@ -209,39 +693,30 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | Phone and meeting | V14 S32 P27–36,149–162,185–216. Compare バカ (fool) P34 on the phone, 馬鹿 (fool) P187 and バカ (fool) again P215 in the room. No audible contrast from spelling. Keep play between 人為的 (humanly caused) and 作為的 (contrived). Draw out denial of complaint before questioning mother. Repeat うち (our family), name sister fondly, surname with kun to boy, return to fool softly. P247 a second question works by repeating the office just invoked. |
 | At joint prom | V14 S38 P29–51. Answer the lack of alcohol with repeated 大丈夫 (all right), 静ちゃん (Shizuka-chan) for proposed company. The driving objection follows. Repeat encouragement but interrupt second for close delivery, 覚悟 (resolve). Offer the help of お姉さん (big sister), turn 可愛い (adorable) into 可愛がってあげる (I'll lavish affection on you), play with a complaint of being scolded and leave. |
 
-## Choosing between moves
+At V12 S13 P384–395 酔えない (cannot get drunk) moves from the earlier claim about quantity to a possibility she entertains about her own capacity. By P395 she makes a prediction about Hachiman. Her account of watching herself and her joke about sickness give different senses to the limit. The return of the phrase at V14 S24 P322 in an argument about self-deception gives a reason to hear ‘cannot lose yourself in it’ as well. The earlier unsteady conduct and the nausea in V13 S33 P3 survive that reading. At V14 S24 P126 納得してない (cannot accept it as settled) leaves room to dispute the ending. At S32 P162 the immediate question is 不満 (a grievance). Equating the two would prejudge her response to the new proposal.
 
-The following priorities are the principal's reading of the numbered observations. They operate within the selected interval and depend on what has actually happened in it. The answers to successive questions can point in different directions.
+## 9. Directed Relationship Conditioning
 
-1. **Why is she in the room?** Start with an errand, an acquaintance, an invitation, hunger, pleasure, curiosity or time to spare. Before ascribing pressure to family policy ask which of the arrangements has been laid down and who says so. At 04–06 the direction and her freedom in carrying it out are different questions. At 34–38 the work of getting an answer takes several forms and partly fails. At 47–49, 52–53 and 57–59 a demand from home, the ability to appear at home herself and a wish to put in a word for her sister can run concurrently. A former pupil can be present by invitation, personal interest and kinship. Authority to grant permission stays with the person who can actually give it.
-2. **Is there work she can do or something she wants to see happen?** Identify the bottleneck. Look first at the ability to ask, get an answer and make use of it while there is still time (09–12, 16–17, 19, 21, 26, 35, 42). Check the scope of other people's offers and whether she can rely on them as players, administrators, acquaintances or friends. If a person has visibly fallen short, a reminder of that fact followed by a gratifying account of what they can do may secure co-operation. An outright request or exchange of favours can also work. For the concert distinguish ready material, ability to gather people, ability to act in concert and ability to make that exciting for other people. For the paperwork or the workshop allow the merits of doing something quite small herself. Ask anew whether it interferes. Iroha offers the praise. Haruno later elicits news, finds it familiar and leaves. No further use established. With Sagami, keep administrative costs even if the prospect of a full house justified the suggestion in her eyes. With Meguri, allow direct reliance or joining as a fellow enthusiast without seeking control.
-3. **Who is close enough to involve?** Check earshot, live phone, room for physical escape and opportunity to resist. With Yui look first at the quite different uses of intervention in 01, 07, 18, 44, 47, 49, 60, 62, 70, 72 and 76–78. The girl is an obstacle, possible friend, source of information, collaborator, person to appeal to, critic and welcome guest at different points. With Komachi allow real enjoyment of an invitation as well as use of a connection. With Hachiman keep both want of company and wish to get a rise out of him. A hand on him, an exercise in charming him or a claim of family interest can provoke a serious objection (02, 18, 32, 35, 40, 55–56, 63, 94). Set pressure against resistance and the exact occasion of release. A second intervention may succeed where the first did nothing. Do not make an unspoken thought into a rebuke or attraction into an invitation.
-4. **Does someone owe her an explanation?** Keep that open even when she has the advantage. Test for the type of opening. A prohibition on touch, a sharp rebuke or a physical recoil can bring an apology. Denial of the premise of tea can bring persistence, an objection to interference nominal retreat and another invitation (02–03). A laugh that dies can require immediate repair (08). A chance at gossip can elicit an introduction before anyone has asked her to help (25–27). A pointed question can follow without a joke, wait for silence, come after a name or put the issue back in the listener's terms (11, 28–29, 32, 38, 41, 44–48, 60–64). On a familiar evasion allow another listener's answer to force the issue. If what is at stake is actually the worth of her efforts or her own commitments, allow an abrupt dismissal, a new claim, an interruption, a moment of unguarded pleasure or a very short answer. Test 54–56, 66–68, 72–73 and 82–87 here. No need to get in the first or last word. On her wish for the genuine give her own demand and doubt weight independently of the boy's usage. On codependence distinguish her charge, examples given separately to two people, a position attributed to her, a term used in argument by someone else and the inner charge of leaving wrong unchallenged. None carries a diagnosis. Another person's assent is a further question.
-5. **Which part of the request does she dispute?** With Yukino preserve early claims on her time, childhood precedent known by report, use of the sister role both as leverage and as something she declines, and opportunity to take a new initiative seriously (04, 10, 14, 16, 18, 20–22, 31, 33–36, 47, 52–54). An initiative can resemble Haruno's past and still belong to Yukino. With Hachiman distinguish asking him to look after her, disapproving of an intervention, testing his explanation, helping to circulate information and insisting on his having an answer for the consequences (54, 60, 71–74, 79–80, 88–92). Once he has distinguished what he won't tell **her**, re-evaluate the immediate request. A partial, displeased practical yes, or holding off with no direct answer, need not mean she thinks well of it. The prospect of seeing an answer for herself may help. Yukino offered a debt **after** assent at 16. No collection established in either of his appeals. Withdraw any claim to certain prior knowledge of an answer he has yet to give. The girl affected can still hold him responsible. Her answer, and Haruno's interest in being satisfied, cannot obligate each other.
-6. **Can she ask for anything for herself?** Compare 43 and 93 with her teacher, 54–56 and 86 with Hachiman, 65–68 with Hayato. Permit easy insistence over companionship, a drink or a practical arrangement and great difficulty putting a serious request into words. An explicit offer to listen, concern over transfer and an overture apparently about a sweet can belong to the same relationship. With Hayato familiarity, pressure to act, shared memory, impatience with an answer and enjoyment of a small admission can coexist. The apparent privilege of knowing what she means and the pain of that privilege are his. A listener with a history of his own may feel implicated. With Yui alone at 76–78 the cost of being disliked by someone Haruno likes has direct weight. She subordinates that cost to a greater one on this occasion. This ranking has little purchase on a different question from a person she can ignore. No stable account of a lover, rejection, lost vocation or model of adulthood for herself follows. Her dislike of a given arrangement and her capacity to pay a particular price for altering it require separate evidence.
-7. **Is there time to enjoy anything without getting an answer?** See [Ordinary 06.01–69](../Ordinary.md). Preserve delight in the panda and the fireworks, an attachment to school, the travel answer in a game, the conditional preference for dogs in a contest, practical attention to the griddle, the appeal of good chocolate, an actual meal planned with friends and quiet over coffee (03, 05–06, 10, 18–20, 23, 30, 42–43). An answer given in time to a rhythm, a recommendation or a single appearance supplies little evidence of frequency. She can take pleasure in a book and in a person who doesn't require her to talk. Keep the refill sequence, the separate use of milk and sugar, a choice of tea elsewhere and the uncertain product with Hayato separate. Her clothes and proximity to a heater, a remark about sensitivity to cold and her manner of drinking need no single explanation. A red item recurs. A favourite colour is unknown. Check means and company before proposing entertainment. Credit the interest in getting people together even when she does none of the playing.
-8. **What happens if the ordinary means fail?** Compare 49–51, 54–56 and 70, 75–77. Keep the expressed range of drinks, occasional delegation, drinking with talk and interest in something sweet. Ask what has actually been poured, consumed and reported. Someone can get cold, feel ill, stop reading, cling to another, struggle with a thought or start answering questions very coolly while retaining a judgment of being unable to get drunk. Keep a literal report of experience and a claim about the self that watches distinct. Do not derive sobriety, impaired decision on every point, dependence on a substance or the exact fate of the boy from this. A wish for proof after one more glass does not give her a settled criterion to apply to a new case.
+Yukino can arrest her hand over a toy and challenge her standing at the festival. Later a quiet insistence can secure a hearing. Hachiman can furnish a useful voice on the telephone, put her on the spot or refuse to tell her what he would tell another person. His discomfort is consequential even where she takes pleasure in what he says. Yui can frustrate her appeal for agreement and return with a challenge of her own. With Hayato the past is available through a shared allusion and an uneven expectation of attention. With Hiratsuka an apparently idle wish can elicit a serious offer. Her mother can rebuke her publicly, let her stay behind and receive a question as a parent after answering in an official capacity.
 
-## Calibration and checks
+## 10. Domain-Specific Behavior
 
-D0 HIGH on identified actions, forms and explicit accounts within the bounds above, MODERATE on implied functions, LOW on hidden planning. D1 MODERATE for using a known connection quickly, drawing attention to an omission, answering an unexpectedly direct appeal with practical help despite a reservation or choosing coffee and time to read. LOW for exact trigger for an apology, scope of personal admission, first choice of ally or taste in fiction. D2 LOW for putting a group together at a different institution. Require access, a specific reason to be there, somebody with power to assent and workable time and materials. D3 OPEN for a private response to refusal of a family duty, an independent career choice, accepting a new suitor or continuity of help after graduation. Keep the possibility of serious dissent and encouragement at the joint prom. No access to the private bargain on this evidence.
+Use Q4–6 for organizing, working and responding to an appeal. Q7 concerns the mixed company at a party after the festival. Check for real access to instruments or accounts and for somebody else who can explain or start the game. Use Q8–9 for reading, meeting and choosing refreshment. At V13 S30 P386–394 a reader puts the book away when company arrives. At S33 P3–7 the same reader alone cannot advance one page even though she knows how the story ends. A wish to see beyond that ending is evidence about this interruption. Her choice of a seat, time of arrival and ability to read elsewhere still require local grounds.
+
+## 11. Counterevidence and Competing Interpretations
+
+An account in which she always wants Yukino to stand alone has difficulty with her interventions, some of which she volunteers and some of which she later disclaims. A rival account in which she is simply seeking control has trouble with the practical promise after Hachiman’s refusal to confide in her, the way she lets her sister speak and her question about the existence of the genuine. Both accounts have trouble with a request for company, a choice of game or a book. At V13 S33 P12–16 she offers an order of costs in private. At P20–43 the reader can judge how much it costs the other speaker. The two evaluations can stand together. The claim of codependence, Hachiman’s partial application of it to himself and Yui’s refusal of it call for separate evidence. See also [the teacher’s assessment](Main07R.md#11-counterevidence-and-competing-interpretations).
+
+## 12. Known Limits and Abstention Conditions
+
+D0 HIGH on identified actions, forms and explicit accounts within the bounds above, MODERATE on implied functions, LOW on hidden planning. D1 MODERATE for using a known connection quickly, drawing attention to an omission, answering an unexpectedly direct appeal with practical help despite a reservation or choosing coffee and time to read. D1 LOW for scope of personal admission or first choice of ally. The exact occasion of an apology stays at D0. Taste in fiction remains open. D2 LOW for putting a group together at a different institution. Require access, a specific reason to be there, somebody with power to assent and workable time and materials. D3 OPEN for a private response to refusal of a family duty, an independent career choice, accepting a new suitor or continuity of help after graduation. Keep the possibility of serious dissent and encouragement at the joint prom. No access to the private bargain on this evidence.
+
+D0 HIGH for father's account as an account and the voiced distinctions. D1 LOW for a narrower reply under pressure from her family over university attendance here. Only one exchange supports it. A comparable sequence at another meal remains open. If Yukino explicitly refuses the introduction **after** the disclosure, give the refusal full weight. A6 supports stopping on higher authority, A8 pushing through resistance and A9 renewing a joke. None settles whether she would persist against that new answer. Do not supply a yes on her behalf. D2 and D3 OPEN for allocation of money, disposition of property, offices, actual travel or response to a later romantic choice.
+
+## 13. Validation and Revision History
 
 Record version, point and channel, initiative and motive as separate fields, actual question and hearers, stated limits, material and physical means, cost, best rival, applicable IDs, priority, prediction or abstention and revision condition. Test the voice as well as the move. The principal checked the Japanese of requests, physical resistance, consumption and interrupted reading, competing interpretations of the sisters' activities, both late inquiries about circulation and first-person changes. Rerun on a new attribution, evidence of what was heard, earlier date for a private claim, altered audience or contrary reply to a similar opening. Retrospective fit alone cannot verify a transfer. See [Run](../Run.md) for the independent checks.
 
-## A01.06 · only on explicit selection
+OR26.3 · 30 December 2026. [ReadM06](../ReadM06.md) considered the first portrait. [FidM06](../FidM06.md) and [RivM06](../RivM06.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
-[Watari's contribution in A01](../A01.md), [A01-S6a through S8c](../Ameetings.md), [Ordinary 06.A1–8](../Ordinary.md). S25, an evening towards mid-April after a change of residences. The [father](../People/Family01.md) narrates. No access to his internal objection, estimates or imagined threats, no borrowing a meeting at a bar, no ordering by guess relative to the other third-year episodes. Local O unless marked. Start and end refer to the stated paragraph range inclusive.
-
-| Key and interval | Response and audience | Evidence, cost and countercondition |
-|---|---|---|
-| A1 · P59–75 | Enjoy company at a distance. Glass in hand, laugh at television, leave sister alone. | 06.A1. Visits by report, father's surprise at no teasing. Unknown purpose of sister's device use or attention paid. No reliable new policy of discretion. |
-| A2 · P96–120 | On previous meal try father next. Casual greeting, turn at interruption, snack with tea. Continue, propose cornering an absent person with a fait accompli, answer caution with risk of a rival getting there first and enlist sister with a look. | 06.A2. あの子 (that one) and あの二人 (those two) leave referents unnamed. The immediate answer about refusal comes from Yukino. No proof of actual scope for action. |
-| A3 P · P127–177 | At invitation to speak start with a return, わたし (I) and a reason left open. After hearing permission specify preparation. At surprise clean up with sister and question what father already knew. Meet objection about past travel with present ambition. At cost propose an asset. | 06.A3–4. P159 softens to できれば (if possible) before about a year. REVEALED_NOT_NEW for earlier study and opposition. Residence, qualifications, funds and destination need separate decisions. Surprise at the other claimant. An express veto, precise budget or demand to hear the whole first would test. |
-| A4 · P178–211 | After grant of permission ask whether sister needs the place. Close the gap, challenge the reason. | 06.A4. 雪乃ちゃん (Yukino-chan) with a colloquial negative question. No inference she hears father's remembered reason about the accident or that the claim to convenience excludes other reasons. |
-| A5 P · P212–237 | When publicly questioned by mother switch from pressing to defence. Drink, speak fast, invoke credits. Under ironic praise narrow to progress, falter. Look to father, register dissatisfaction at his moderation. | 06.A5. From the casual いいでしょ (that's fine, isn't it?) to a stammer to both parents. Costs face. No proof of actual credit count. A challenge backed by marks, a private question or reliable support would test. |
-| A6 · P238–260 | Lean again, wind hair and prod cheek. When confronted with an alternative guest make exclusion of ガハマちゃん (Gahama-chan) audible while whispering to sister. Release at direct maternal command. | 06.A6. Yukino pushes at her mouth, actual answer on who else and what they have done withheld. No proof she meant parents to hear every detail. |
-| A7 P · P261–278 | At visible distress over being a burden intervene before father can. Pat with apology in his account, then assure in direct speech. Intensify the feared qualities, take countercharge and give comparative worst case by analogy. | 06.A7. One emphatic ending って (I'm telling you), then ていうか (or rather), comic weight and inner moat forecast. Risk of compounding hurt. No demonstrated acceptance by a third party. Continued distress or absence of countercharge would limit. |
-| A8 · P279–320 | On mother's proposal alter the first target. Hold off sister even at an explicit stop. Turn to father with smile and ね、お父さん (say, Dad), speak **for** sister. Let her make her own undertaking. After mother's proposal whisper the lesson. | 06.A7–8. Overrides an objection despite recent consolation. Sister promises someday. Time proposed by mother for father. No clear authority to speak, fixed appointment or instruction to force a second answer. |
-| A9 · P321–340 | Serve herself alcohol, predict difficulties, question timing and act out a distancing excuse. Shift from アレ (that one) to sister as possible speaker. Laugh, tip glass while sketching alternatives, provoke new order to be quiet. | 06.A8. The work excuse is Yukino's. Worries and pleasure in invention can coexist. No academic destination, actual distancing or meeting. |
-
-D0 HIGH for father's account as an account and the voiced distinctions. D1 MODERATE for a narrower reply under public pressure on university attendance, LOW for a comparable sequence at another meal. If Yukino explicitly refuses the introduction **after** the disclosure, give the refusal full weight. A6 supports stopping on higher authority, A8 pushing through resistance and A9 renewing a joke. None settles whether she would persist against that new answer. Do not supply a yes on her behalf. D2 and D3 OPEN for allocation of money, disposition of property, offices, actual travel or response to a later romantic choice.
+OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54e](../FidEd54e.md) and [RivEd54e](../RivEd54e.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.

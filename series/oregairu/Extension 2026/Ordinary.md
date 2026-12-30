@@ -28,7 +28,7 @@ Use [HAY 001–114](Everyday.md) with [EL26-50–53, 56–57](Choices.md), [MC26
 | Observation and occasion | Choice and opportunity | Reading and ceiling |
 |---|---|---|
 | 08.01 · early · M01.24a P30–63, M03.12a P57–104 | DS, A. A proposal conflicts with practice. Hayama hesitates, passes and finds a later time. On another free day he proposes a variation and offers to teach. | Social accommodation can also secure his own recreation. Preserve scheduling and an offer, with U on a special passion for the game or instructional success. |
-| 08.02 · early · M02.34a P49–120, V04 S30 P11–37 | DB, S. Yui interrupts reading. The later trip finds him with a tablet and, by his account, a study aid. DS, A for trying Yui's plan with Saki after proposing another boy. | Both quiet reading and attention to a request are possible. Neither technical hobby nor favorite genre. His further try after the cool first response ends in a rebuff and an embarrassed joke. |
+| 08.02 · early · M02.34a P44–120, V04 S30 P11–37 | DB, S. Hachiman interrupts his reading in the clubroom. Yui had called him there. The later trip finds him with a tablet and, by his account, a study aid. DS, A for trying Yui's plan with Saki after proposing another boy. | Both quiet reading and attention to a request are possible. Neither technical hobby nor favorite genre. His further try after the cool first response ends in a rebuff and an embarrassed joke. |
 | 08.03 · early · M04.18a P263–276, M04.30a P57–103 | DS and DB, A for limited help to children with discretion requested. Under pressure from boys at night he withholds, yields an initial and stops them. S for the way he manages disclosure. | Encouragement has a practical limit. The second exchange offers a real chance for fuller disclosure. It does not identify a beloved, nor does an initial certify the premise of the question. |
 | 08.04 · festival interval · V06 S23 P30–41, S26 P198, S28 P6,57–91, S30 P137–154 | DB and DS. Hum and silence with Hachiman, S. Recurrent offers of labor around existing work, A. E for his expressed liking for the collective maxim. OS for a tired appearance. | Helping and a quiet interval can coexist. A logistical offer to reach Haruno is his. The phone call to Yui belongs to Hachiman. No decision about fatigue from a smile alone. |
 | 08.05 · sports through pre-graduation · M065.20a P62–88, M105.21f P19–38, M11.19a P247–273, M12.20c P79–114 | DB. At two machines with Hachiman, hesitation and black coffee, then much later a direct selection of black. S then R. In the intervening interview Hachiman buys and throws the can. At the workshop Hayama offers a pause with two cans, checks sweetness and drinks. A for offering, U on his own sweetener here. | Moderate support for a black option in comparable school circumstances. Hachiman has the explicitly black drink at the workshop. Similar motion is weaker evidence about Hayama’s can. A break from pressure is Hachiman’s suggested reason. No favorite brand or aversion to sweets. Compare 08.08. |
@@ -437,7 +437,7 @@ Follow [Home01–14](Home.md) and Main33R. A through V03, B through the sports f
 | 18.08 · M09.19b P160–191 | DS for volunteering to inquire and a polite question to a nearby officer. DB for moving without waiting for a game to resolve the choice. | S for this limited duty. No evidence of standing to decide the task, motive for picking this officer, or an invitation to take over other children's work. |
 | 18.09 · M09.22c P104–151 | DB for cutting marked folded paper, taking another sheet, stopping at Hachiman's imitation, then sustained work together even around a visit for tools. DS for delayed retort, challenge and answer. | S for continuing the job. U for selection of task, design, enjoyment of scissors or hearing a whispered aside. He observes a more intricate construction than he expected. P55–66 gives an alternative job for children. Being apart need have no personal cause. |
 | 18.10 · M09.22c P152–164 | DB for smile, turn away, look, rising and heading out. DS for a beginning blocked by his suggestion about the tree. | A for immediate response. U for what she intended to say or did next, including work at the tree. Retain HEN-072 for the observer. |
-| 18.11 · M09.33e P444–468 | OS for work being passed on to her, DB for sustained production, a shaken head, a glance, a smile and cutting cardboard together. DS for claiming capacity and opposing intervention. | I for accumulation by his account, E for wanting to manage this alone when challenged. A shake of the head accompanies a repeated refusal. R for continuing alongside this particular helper after friction. U for whether all could be done in time without him. |
+| 18.11 · M09.33e P444–468 | OS for work being passed on to her, DB for sustained production, a shaken head, a glance, a smile and cutting cardboard together. DS for claiming capacity and opposing intervention. | I for accumulation by his account, E for refusing this uninvited intervention, twice, with a shake of the head. INF for a possible wish for sole charge. Defending her competence would also explain her words. R for continuing alongside Hachiman after friction, cf. M09.22c P118–152. He initiates both times. U for selecting him over another helper. U for whether all could be done in time without him. |
 | 18.12 · M09.33e P469–495 | DB for stopping, working, nodding, pasting and pulling cardboard. DS for requiring her name, checking standing, allowing a part, rejecting a nickname and pressing for a decision on the play. | E for address within this pair, S for participation and inquiry. No stated preference for title, type of part or billing. At V09 S33 P146–175 the choice to involve children in a play is the organizers'. His intention to find more help leaves actual delivery open. |
 | 18.13 · M09.34b | DB for wig, coins, mirror, coat and hat, taking a step, drawing breath, a spoken line, lighting a candle in company and bowing hand in hand. OS for lead role and response to applause. | I for demands of the role, A for the joint bow. The quoted purchase question belongs to the part. U for a lasting stage ambition, clothes, hair, means or private relationships. |
 | 18.14 · M09.34c, M145.9a P74–77, V12 S12 P102–104,162 and V13 S26 P496 | OS for her place among the children around Hayato and company, DB for smile. NI and DS for the memories and comparisons of others. | S for presence. U for the talk, any cake or drink taken, preference for these older people or a later social outcome. No new action proved by the other references. |
@@ -836,7 +836,7 @@ Use [Visitors A18, B23 and B30](Visitors.md), [Company](Company.md) and [encount
 
 | Observation and occasion | Choice and opportunity | Reading and ceiling |
 |---|---|---|
-| 25.01 · M09.19e P12–25 | DB likely secretary wears glasses, braids and prescribed uniform, checks both faces. DS reports prior email and suggests practice. | S for intervention if same person. U for dress preference, usual channel or intimacy with either listener or recipient. |
+| 25.01 · M09.19e P12–25 | DB likely secretary wears glasses, braids and prescribed uniform, checks both faces. DS reports prior email and suggests club activity. NI Hachiman supplies the link to soccer. | S for intervention if same person. U for dress preference, usual channel or intimacy with either listener or recipient. |
 | 25.02 · M09.33c P110–113,166–174 | DB gets up, takes over writing. DS small sound. DB Hachiman later writes himself. | S for work at the board. U for rank of handwriting, annoyance, formal assignment or enjoying it. |
 | 25.03 · S33 P158–191,522–534, M09.34d and S34 P62–71,82–90,109–116 | DS one of two suggestions, probably play. DB nod by all. RB Iroha credits script effort. NI her story choice makes separate readers for stage roles unnecessary. | S for suggesting and A for contribution in circumstances. U for love of theatre, authorship of a line, voluntary workload or hearing praise. |
 | 25.04 · M10.27f V10 S27 P338–357 | DB glasses and plaits, nods to directions on chairs and tea. | A for acknowledgment. U for preferred work, preparation of a particular drink or unexplained delay. |
@@ -2041,7 +2041,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.438 · S13 P9,42–61 | DB at ease at entrance, skeptical look, pushed onward. DS asks in lift. | R visit, I entry this time. U number and route. |
 | 03.439 · P94–124 | DS women who can drink are cool. DB watches and sighs. | E admiration, U own use or preference. |
 | 03.440 · P198–221 | DS likes tidying, asks to help. DB volunteers by hand. | E liking, A friend. U competence. |
-| 03.441 · P229–246 | DB taps thigh, declines purchase. DS accepts after invitation. | A stay, S store. U who sleeps where. |
+| 03.441 · P229–246 | DB pats Yukino's thigh, declines purchase. DS accepts after invitation. | A stay, S store. U who sleeps where. |
 | 03.442 · P250–269 | DS confident about tidying. DB farewell both hands. | S reassurance. U household skill. |
 | 03.443 · S14 P3–9 | NI private confirmation of liking, poor skill, one item at a time, own room less spare. | E recovery from disorder. U chore schedule and results. |
 | 03.444 · P10–18 | DB strokes panda and opens familiar package. NI memory of family souvenir of same kind. | E cute space, S curiosity. U frequency of family visits. |
@@ -2271,7 +2271,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.H9 · P412–427 | DB carries bag, waves and steps back. DS concern. | S contribution of food. U priority. |
 | 03.H10 · P430–440 | DB nods in support of work and reluctantly in withdrawal. | S offer. U future call. |
 | 03.H11 · P442–458 | DB returns again, smiles and waves to close. Likely DS offers transport of things, later collection if delayed. | R visits within occasion. U new errand done. |
-| 03.H12 · P493–520 | DB searches bag, cheek stiffens before verdicts. DS bought today. OS hard edge. | S purchased option. U price or judgment of taste. |
+| 03.H12 · P493–520 | DB searches bag, cheek stiffens before verdicts. DS today's snacks bought. OS hard edge. | S purchased option. U exact buyer, purchase time, price or judgment of taste. |
 
 ## Main02 · Yukino Yukinoshita · numbered novels
 
@@ -2288,7 +2288,7 @@ Use with [YUK 001–070](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 02.07 · S19 P30–59,68, S21 P315 | DS order for vegetable drink with strawberry yogurt, DB straw and prompt drinking. NI nonpayment repeated by boy. | S. U regular purchase, motive, reimbursement later. |
 | 02.08 · S19 P120–145, S21 P84–108 | DB kitchen equipment, apron ties, preheating, cutters, measurement and sifting. | A. Technical ability and particular recipe. U favorite food. |
 | 02.09 · S21 P1–28,113–124 | DS undertaking to taste. DB shares batch, hands cup, makes tea, labors over instruction. | A and visible cost. U desired drink or teaching hobby. |
-| 02.10 · S21 P292–312, S24 P111–126 | DS no appetite now, likes eating alone, clubroom, later appointment and missed lunch so far. | E stated in refusal. U general frequency. NI reason for lack of appetite. |
+| 02.10 · S21 P292–312, S24 P111–126 | DS no appetite now, likes eating alone, clubroom, later complaint of a missed meeting. | E stated in refusal. U general frequency and terms of appointment. NI reason for lack of appetite. |
 | 02.11 · S26 P13–35 | DB waits by classroom and responds to sound. DS familiar with Hachiman laughing at books. | A for waiting plausible. U his usual choice of reading as known to her. |
 | 02.12 · S28 P28–37 | DS little ramen experience when invited. | U liking, repertoire or attendance. |
 | 02.13 · S28 P237–240,255–274 | DS rare all-nighter, unfamiliar fiction, little expectation of liking it. DB dozing, yawning, stretching, recalls boy's reading. | A for assignment. U genre aversion or actual later use of recommendation. |
@@ -2501,7 +2501,7 @@ Use with [YUK 001–070](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 02.220 · P99–113 | DS just a little, DB takes bite, glares, DS shares work with boy. | A. U appetite, choice between snacks. |
 | 02.221 · P121–140 | DB goes close to fence and points, DS night lighting by report, admires atmosphere. | E local judgment. U own ideal. |
 | 02.222 · S38 P116–130, S39 | DB presses chest, closes lips tightly, averts eyes, walks quickly. NI separation of figures in grove. | S. U physiology, precise instant of illustration. |
-| 02.223 · S9 P302–321 | OS talk on other side, two steaming vessels, sweets, quilted cozy. | U who prepared what or deliberate exclusion. |
+| 02.223 · V08 S9 P302–321 | OS talk on other side, two steaming vessels, sweets, quilted cozy. | U who prepared what or deliberate exclusion. |
 | 02.224 · P335–347, S13 P94–97,119–120 | DB traces rim, drinks slowly, sets down quietly. NI comparison of reading gestures to sister. DB Haruno also strokes rim. | S. U imitation, cause, actual liquid temperature. |
 | 02.225 · S9 P360–382, S10 P8 | DB skirt grip, slight shoulder tremor, swallow, leaves knock unanswered, stillness at inquiry. | S. U sentence or symptom. |
 | 02.226 · S12 P14–31,96–105,135–157 | DS election notice, threshold, custom, vote. DB twice hand at chin. | S knowledge. U source or advance interest in standing. |
@@ -2512,7 +2512,7 @@ Use with [YUK 001–070](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 02.231 · P149–176, S17 | DB smile fades, fingers locked, breath then unsteady voice, raised face, lip bite. NI face juxtaposed with boy and bamboo. | S. U private memory of girl. |
 | 02.232 · S21 P192–228,245–252 | DB arrives with friend in school clothes, stares past outgoing visitor, brushes arm away at throat, adjusts bag and leaves. | S. U experience of contact or earlier meeting arrangements. |
 | 02.233 · S24 P6–16 | OS collecting key daily, using at lunch. DB open boxes at table with friend. | R collection within report, U attendance duration or food preparation. |
-| 02.234 · P37–40,78–96 | DB attention to hands, looks up to smile, later lip bite, trembling, packs small lunch box seemingly still quite full. | S. U cause, remaining contents, meal resumed. |
+| 02.234 · P37–40,78–96 | DB attention to hands, looks up to smile, later lip bite, trembling in cold, packs small lunch box seemingly still quite full. | S. U contribution of distress, remaining contents, meal resumed. |
 | 02.235 · S30 P250–264 | DB usual seat, straight back, silence, no reading described, lowers gaze on echo. OS faint tea scent. | S. U brewer, wait duration. |
 | 02.236 · P277–284 | DB lip bite, small hoarse question, narrowed eyes, deliberate pace to friend. | S. U sorrow or physical condition. |
 | 02.237 · P323–339,354,370–371 | DB page by page inspection then quick look at list, long sigh, points to creased paper, later murmurs over list. | S. U crease cause, phone check, account use or independent calculation. |
@@ -3057,7 +3057,7 @@ Use with [YUK 001–070](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 02.776 · P74–75 | DB loose oversized T-shirt, black leather biker jacket, distressed jeans, high-cut short boots. NI usual neat, feminine impression. | S three similarly dressed. U coordination, purchase, preference. |
 | 02.777 · P110–117 | DB weak smile, hand gently to forehead, head down. DS first visit, fatigue. DB deep sigh. | S. R fatigue in crowd V06.5 S34 P413–418. U degree of pleasure. |
 | 02.778 · V14.5 S13 P119–142 | DB receives drink. DS tired thanks to Tobe. | S. U choice or payment. |
-| 02.779 · P157–161,178–180 | DS agreement, repetition, indirect reproach. DB little smile. | S teasing at two boys' expense. |
+| 02.779 · P157–161,178–180 | DS agreement, repetition, indirect reproach. DB little smile. | S teasing at Tobe's expense and a reproach probably aimed at Hachiman, possibly Hayama. See Main02R 1886. |
 | 02.780 · P205–215 | DS asks whether he attends festivals, inference about scale. | S after claim. U recognition of names. |
 | 02.781 · P225–232 | DS jazz concert, recollection of concert on family cruise. Uncertainty about how to enjoy live performances. | S. U seat, number, taste, calendar and names of companions. |
 | 02.782 · P233–242 | DS criticism in echo of Komachi. DB unsmiling. NI possibly taken aback. | S. U degree of aversion. |
@@ -3164,7 +3164,7 @@ Use with [YUK 001–070](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 02.I2 · B242–244 | DB looks to stock, nods, holds tray at chest. DS grade and heat. | S. U special provision. |
 | 02.I3 · B244–245 | DB mutual smile at unrestricted order. | S. U annoyance. |
 | 02.I4 · B245–247 | DB reads with friend, takes out laptop, starts typing. DS objects to closeness, stays beside her. | S work. I initial hug received. U general desire for proximity. |
-| 02.I5 · B248–249 | DB moves computer out of reach, passes it along, glares, later nods with friend, sighs. | S. DS study preferred advice. |
+| 02.I5 · B248–249 | DB takes computer, passes it along, later nods with friend, sighs. OS glare probably Hachiman's. | S. DS study preferred advice. |
 | 02.I6 · B250–252 | DB silent gaze with friend, looks to others, door. DS invites. | S welcome after president's call. |
 | 02.I7 · B254–258 | DB eyes down, listens, later hand to temple and sigh. | S. NI possible sympathy. |
 | 02.I8 · B260–262 | DB still head, brushes hair off shoulder, smiles, lowers eyes, later direct look and smile. | S. NI triumph and theater. |

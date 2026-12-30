@@ -7,6 +7,7 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: Council secretary under Iroha
 subject_id: Main25
 discovery_subject_id: null
@@ -16,18 +17,32 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V09 Christmas preparations through joint-prom work and optional A04.07"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# Council secretary under Iroha · conditional reconstruction
+# Council secretary under Iroha — Operational Reconstruction Model
 
-## Use
+## 1. Executive Character Profile
+
+The student council secretary in Iroha's first year as president can interrupt a senior, put names to a vague description and make sure the person sent to find the boys has help. In the numbered novels, from Christmas preparations through the joint prom, a quiet approach can lead to a decisive intervention. Familiarity with the deputy is clearer than either a formal relationship or the extent of their private life.
+
+## 2. Scope, Evidence Basis and Model Boundaries
 
 Main25R. A new model for [the secretary](../People/Main25.md), confined to intervention in shared work, with narrow evidence of outside company. [MainQual](../MainQual.md), [Ordinary 25.01–15](../Ordinary.md), [Company Q7–10](../Company.md), [occurrence register](../Occurrences.md) and [Admission](../Admission.md). A first-year pupil serving alongside a first-year president and a second-year deputy. A small doubt about someone's identity can matter more than how often they seem to meet. Separate what a witness thinks she saw, the direction of an actual question, the gap this officer can fill and whether anyone has accepted her help. Even a small, hesitant initiative can have consequences for a senior. No direct account of her thoughts.
 
-## Selecting the state
+The optional A04.07 observations are in §12 only. A change in appearance and apparent intimacy in that account has no role in identifying an uncertain speaker in the numbered novels. Hachiman supplies much of the early view. Iroha reports the search from the chair.
+
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
+
+## 3. Stable Dispositions
+
+The secretary can recognize a small part of the work still needing someone to do it. A sound at the board, a prompt on time and an intervention about names all precede action. Under conspicuous pressure from her own president a quiet reaction can remain a comment. These opportunities come with an office. The continued attention to one colleague has somewhat wider support.
+
+## 4. Developmental States
+
+### Selecting the state
 
 S and P count Japanese spines and raw paragraphs from one. The named next start is exclusive. Last sighting or departure includes the given action. Within each interval an event enters only at its own point. REVEALED_NOT_NEW applies to pre-existing knowledge or ability first reported there. A gap carries forward evidence for a possible response, never a new schedule, authority or private understanding. Only the separately selected concluding section can add supplementary evidence.
 
@@ -35,7 +50,7 @@ The tags identify the reason to change the selection at the start of a row. Evid
 
 | Key | valid_from | valid_until | Event and accessible facts |
 |---|---|---|---|
-| a | V09 S19 P16 | b | C. POSSIBLE ONLY. A message sent, practice conjectured, offer by Hachiman. Identity uncertain. No received answer established. Skip a for strict office identification. |
+| a | V09 S19 P16 | b | C. POSSIBLE ONLY. A message sent, club activity suggested, offer by Hachiman. Identity uncertain. No received answer established. Skip a for strict office identification. |
 | b | S33 P112 | c | BOARD. REVEALED_NOT_NEW for office probable here, explicit by P169. Task taken over. Song and play proposed P167–169. All officers nod P187 before suggestion of two parts P191. No privileged knowledge of the idea's origin. |
 | c | S34 P68 | d | SCRIPT. REVEALED_NOT_NEW for earlier effort on Iroha's testimony. No hearing of the credit established. Iroha chooses from Yukino's books, rendering the proposed separation of speaking and acting unnecessary (S33 P522–534, S34 P82–90,109–116). |
 | d | V10 S27 P341 | e | D. INSTRUCTION. Chairs and tea. No assumption she hears boys' conversation over partitions. |
@@ -49,14 +64,68 @@ The tags identify the reason to change the selection at the start of a row. Evid
 | l | S31 P82 | m | QUESTIONING. Returns with three. Question on council involvement P91. Within reach of replies P94–113. No general receipt of whispers or president's inference. |
 | m | S36 P164 | last sight in group P167 | AFTER CHOICE. Joint preparation, no automatic knowledge of choice, no assignment of deputy's shift to her. |
 
-## Decisions
+## 5. Situational Modifiers
+
+At the meeting board the immediate task is clear. A schedule approaching its next commitment changes the cost of silence. In the search she waits for the president to recognize her. Once the deputy agrees to go, a gap in knowledge becomes a reason to go along. Back in the room her presence at the table has a different effect on the three boys.
+
+## 6. Values, Motives and Appraisal
+
+### Choosing between claims
+
+- Use 01 only conditionally, 02 even without it. In a shared job separate taking over a discrete action from offering a suggestion. At b the move to the board is hers. For the choice of play even a strong attribution supplies just one proposal. Use 04 only by report. Preserve the timing of the president's credit. No demonstrated tendency to seize a conspicuous part or ongoing right to control a job once shared.
+- If a senior's conversation is delaying a move, 09 is stronger than an inference of silence from manner. Proximity, timing and a shared destination allow the truncated request. Where information is missing, try 10. She can ask for attention herself before she offers the information. Preserve the order of the questions and her opportunity to speak. A familiar corrective reminder can expose a friend. Avoid granting her the friend's private reason for pretending to remember. If somebody else can do the task but may lack a way to recognise the people concerned, 11 can supplement 10. Use the actual relationship. Do not give a stranger the same address, imply the task requires two people or convert the practical benefit into her entire motive.
+- At l take 12 seriously alongside 07. She can be bothered and still be part of what is bothering people. No decision to defy the chair or power to release a student follows from the whispered comment. No assent follows from continued presence. A direct request for help from a boy trying to leave would create a conflict about which there is little evidence. At m model appearance, even if the earlier table were left out altogether.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Making a small opening for a practical intervention
+
+**Applicability.** From b in the council's work, with the timing instance at h and identification at j. The uncertainties at a and g do not establish the pattern.
+
+**Trigger.** There is a useful task in view, a due move or an unanswered question she can help resolve.
+
+**Appraisal.** A contribution can move the work forward at the price of interrupting a senior or exposing a peer's ignorance. An office routine is sufficient at the board.
+
+**Expected behavior.** She may make a quiet bid, act directly on a visible task or wait for recognition and supply a fact. Leave the senior free to resume or decide. The information may still be mishandled.
+
+**Inhibitors and exceptions.** A mere assignment need draw only a nod. Without evidence of a gap in the task do not assume a further intervention. A refusal by the present holder would require a new decision.
+
+**Evidence and alternatives.** 02–05 and 09–10. V09 S33 P112,166–172 gives the board back to Hachiman in practice. V14 S14 P28–35 and S31 P57–74 show two interruptions with different audiences. Duty could explain them. Her own terse reaction at S31 P92 goes no further.
+
+**Disconfirmation.** Missing several equally visible opportunities despite knowing the time or the names and having room to speak would weaken the expectation. Insisting on control once the senior resumed would change its limit.
+
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for a small intervention by j. D0 for the precise correction, reminder and transfer of writing. D2 LOW for a correction that puts a friend’s standing at risk before outsiders. Untested.
+
+### Q2 — Offering help to the deputy
+
+**Applicability.** From f with the deputy under a load and at k once the search is his. The earlier outing supplies context only.
+
+**Trigger.** She is near enough to see the strain or knows that he may lack the means to recognize two pupils.
+
+**Appraisal.** Help can answer a practical need while allowing company. Closeness is already apparent at e and f. At V14 S31 P76–78 the familiar form of address surprises Iroha.
+
+**Expected behavior.** Allow encouragement or an offer to take part, with a concrete reason when one is available. Acceptance can lead to action together. It can also remove two officers from the room.
+
+**Inhibitors and exceptions.** An explicit wish to work alone or no known gap would reduce the case for joining. A cheerful conversation on its own calls for no rescue.
+
+**Evidence and alternatives.** 07, 10–12. V11 S16 P6 reports repetition. S19 P143 shows conversation during work. V14 S31 P62–82 shows help that could follow from her knowledge alone. V10.5 S15 P231–240 supports time together without fixing why. Encouragement and joining an errand are different kinds of help.
+
+**Disconfirmation.** Repeatedly leaving a visibly stalled deputy to cope alone when she has both the information and the opportunity would weaken transfer. Comparable offers to every officer would favor role over attachment.
+
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE with this colleague, LOW with another. Plain personal address and accompanying him on an errand have a single direct instance. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+
+### Decisions
 
 These are retrospective POST_REVEAL principal judgments. P in a rule key means CANDIDATE_POLICY. O means OBSERVED only, no requirement to repeat or licence to invent the same action elsewhere. Use only details then available, even where the later evidence supports a policy. HIGH for an observed move or identified speech unless qualified, MODERATE for policy in a closely related setting, LOW for more distant extension, OPEN where evidence cannot select. The final column includes disconfirming or limiting conditions. Local identifiers refer to Main25R in the version above.
 
 | Rule and eligibility | Trigger, attention, move and stopping point | Basis, cost, contrary case or change to test |
 |---|---|---|
-| 01 O a only | IF the same officer, answer the older boy's inquiry about news with the limit of what has already been tried, check the two listeners, offer practice as a possibility. | 25.01. MODERATE identity at best. Cost of volunteering an uncertain explanation. Hachiman acts. No reply from president, confirmed reason, preference for email or demonstrated earlier friendship. |
-| 02 P b onward | A visitor is doing routine work in view of the officers. With an evident task she can perform, a minimal sound and physical move may be enough to take it over. | 25.02. The helper can and does write again. Poor handwriting his reading. A refusal of the substitution or a more senior holder who actively wants the task would test. |
+| 01 O a only | IF the same officer, answer the older boy's inquiry about news with the limit of what has already been tried, check the two listeners, suggest club activity. At P20 部活 (club activities) allows practice. Hachiman supplies the link to soccer at P21. | 25.01. MODERATE identity at best. Cost of volunteering an uncertain explanation. Hachiman acts. No reply from president, confirmed reason, preference for email or demonstrated earlier friendship. |
+| 02 P b onward | A visitor is doing routine work in view of the officers. With an evident task she can perform, a minimal sound and physical move may be enough to take it over. | 25.02. The helper can and does write again. At V09 S33 P112 he calls his own lettering listless. Its effect on her is his guess. A refusal of the substitution or a more senior holder who actively wants the task would test. |
 | 03 O b | On a turn towards the officers, offer one possibility for the children. Retain the paired attribution. Join group agreement after details, before the two-part suggestion. | 25.03. MODERATE for theatre by order and other speaker's manner. The deputy's objection to song and Hachiman's move to the board also matter. No ownership of programme. |
 | 04 O c | On script work allow a contribution worth specific acknowledgment by the president. Use only as evidence of capacity and actual effort by report. | 25.03. No occasion to claim credit in the cited conversation, no evidence of a particular line, hours or share of supervision. |
 | 05 O d | Specific group assignment by president. An immediate firm nod can take the place of speech even with a less certain helper alongside. | 25.04. No proof of volunteering, stock obedience or knowledge of every term. Another girl answers the question. |
@@ -69,7 +138,9 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 12 O l | Help make escape difficult while the three are being questioned. Allow a very quiet response to a display of pressure, with no required personal challenge to the chair. | 25.13–14. Contributes to an uncomfortable position. Her own reaction audible. The other officer physically steps in. No repeated policy of restraint or protection. |
 | 13 O m | At the call for collective help allow a glum appearance with other officers. | 25.15. Risk of further work. No testimony that she had a choice, no enrolment on a particular day, no view on reward or motive. |
 
-## Speech and relations
+## 8. Speech, Voice and Register
+
+### Speech and relations
 
 | Audience or setting | Choice of words and turn |
 |---|---|
@@ -80,18 +151,25 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | President in company | V14 S31 P63–70. Raised hand and あの (excuse me), a very small voice even when called on, the two boys with くん (familiar suffix), じゃないかな (couldn't it be) and then いろはちゃん (Iroha-chan, familiar) with the class reminder trailing off on けど (though). No evidence the attempted repair is meant as ridicule. P92 怖い (scary) quietly enough to be remarkable when heard, no particular addressee. |
 | Deputy | P76 私も (me too) before 一緒に行くよ (I'll come along), 牧人くん (Makito-kun, familiar), negative expectation with でしょ (right?). The plain form to this older boy surprises Iroha P78. No secure date when the usage began. Earlier politeness at 25.01 could also have been for two listeners. No secure parallel text sample. |
 
-## Choosing between claims
+At V14 S31 P70 the words 同じクラス (in the same class) omit a full statement of who shares it. The boys' names have just puzzled Iroha and the secretary addresses her familiarly. A reminder about Iroha's own classmates best explains the look and attempted recovery. A wider shared class remains possible. The secretary's own placement cannot be settled by this turn.
 
-- Use 01 only conditionally, 02 even without it. In a shared job separate taking over a discrete action from offering a suggestion. At b the move to the board is hers. For the choice of play even a strong attribution supplies just one proposal. Use 04 only by report. Preserve the timing of the president's credit. No demonstrated tendency to seize a conspicuous part or ongoing right to control a job once shared.
-- If a senior's conversation is delaying a move, 09 is stronger than an inference of silence from manner. Proximity, timing and a shared destination allow the truncated request. Where she already has somebody's attention and information is missing, try 10. Preserve the order of the questions and her opportunity to speak. A familiar corrective reminder can expose a friend. Avoid granting her the friend's private reason for pretending to remember. If somebody else can do the task but may lack a way to recognise the people concerned, 11 can supplement 10. Use the actual relationship. Do not give a stranger the same address, imply the task requires two people or convert the practical benefit into her entire motive.
-- At l take 12 seriously alongside 07. She can be bothered and still be part of what is bothering people. No decision to defy the chair or power to release a student follows from the whispered comment. No assent follows from continued presence. A direct request for help from a boy trying to leave would create a conflict about which there is little evidence. At m model appearance, even if the earlier table were left out altogether.
-- The plaits, glasses, single earlier description of uniform, café, worktop, movement between rooms and quiet turns have high local value and very little wider predictive reach. The combined evidence favours a personal attachment to the deputy over merely working within reach of one another. Without 06 there would be less to decide it. Even with 06 the outing's purpose, priority between friends and the place of romance remain open. No established personal name, educational ambitions, family, private tastes, favourite medium of communication, sustained colloquial style or specimen of independent writing. Her capacity to help with a script deserves protection against both erasure and transfer to a different task.
+## 9. Directed Relationship Conditioning
+
+She takes over from Hachiman without a spoken judgment of his writing. Yukino acknowledges the reminder to move. The secretary can supply Iroha with recognition and still leave her embarrassed, then help her conduct an uncomfortable inquiry. With the deputy the shift to a personal form of address is observed by a surprised peer. That fixes when the reader hears it. There is no equivalent evidence for when the two adopted it.
+
+## 10. Domain-Specific Behavior
+
+- The uniform at a belongs to a girl only tentatively identified. The plaits and glasses recur. Clothing, café, worktop, movement between rooms and quiet turns tell most about their immediate circumstances. The combined evidence favours a personal attachment to the deputy over merely working within reach of one another. Without 06 there would be less to decide it. Even with 06 the outing's purpose, priority between friends and the place of romance remain open. No established personal name, educational ambitions, family, private tastes, favourite medium of communication, sustained colloquial style or specimen of independent writing. Her capacity to help with a script deserves protection against both erasure and transfer to a different task.
+
+## 11. Counterevidence and Competing Interpretations
+
+Office alone could require the board work, the prompt and much of the search. Repeated encouragement and the café sighting allow more personal interest. An outing establishes less than an agreement to date. At V14 S31 P84–103 a startled comment accompanies the part she plays in keeping the three boys there. The evidence cannot support an expectation that she will protect a distressed person against her president.
+
+## 12. Known Limits and Abstention Conditions
 
 **D0** HIGH on action at board, interruption, names offered, joining the errand and position at the table. MODERATE on the play, welcome and intended force of the class reminder. LOW on a wish to leave work for pleasure. **D1** MODERATE for a timing prompt or quiet identification of a task within this company. **D2** LOW for a correction that costs a friend standing in front of outsiders. Ask whether a schedule must be met, the friend has heard and an unembarrassing alternative exists. Leave intensity unresolved. **D3** OPEN for direct opposition by a senior, command of a staff, private declaration, a plea by the student restrained or conflict at home.
 
-Return subject, version, period and lane, confidence of identification, audience, relative seniority, form of address actually available, pressure, timing, gap, bid, uptake, alternative, exception and confidence. The principal returned to the named and uncertain interventions, assignments, changes in company, class reminder and adverse conduct in the supplied Japanese. See [Run](../Run.md) for subsequent review.
-
-## Explicit supplement only · A04.07
+### Explicit supplement only · A04.07
 
 [A04](../A04.md), [Ordinary 25.A1–2](../Ordinary.md), [A04-S13a, S14d](../Ameetings.md). S32 narrated by Hachiman. After the prom, new club, reaching the latter part of April (P3–11,295–302). Next school year by chronology. P433–439 gives examination constraints elsewhere. Do not infer either officer's precise grade from this exchange. Two O only. Identification confirmed locally. No backward assignment of hairstyle, objection or register.
 
@@ -101,3 +179,11 @@ Return subject, version, period and lane, confidence of identification, audience
 | A2 P460–467 | Apparently a witness to the exchanges at the door. Start at the comparison, then 気を付けます (I'll be careful), polite to the president in company. | 25.A2. Public exposure. Other officer's denial does not dictate her reply. Hachiman hears apology. No explicit confession, general rule of deference or demonstration of follow-through P495. |
 
 D0 HIGH on words and appearance, MODERATE on extent of attention and acceptance of reproof. D1 LOW on the relative formality of another reply in similar company. D2–3 OPEN on a direct challenge by one to the other's account, a private invitation without this embarrassment or a persistent work failure.
+
+## 13. Validation and Revision History
+
+Return subject, version, period and lane, confidence of identification, audience, relative seniority, form of address actually available, pressure, timing, gap, bid, uptake, alternative, exception and confidence. The principal returned to the named and uncertain interventions, assignments, changes in company, class reminder and adverse conduct in the supplied Japanese. See [Run](../Run.md) for subsequent review.
+
+OR26.3 · 30 December 2026. [ReadM24](../ReadM24.md) considered the first portrait. [FidM24](../FidM24.md) and [RivM24](../RivM24.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54b](../FidEd54b.md) and [RivEd54b](../RivEd54b.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.

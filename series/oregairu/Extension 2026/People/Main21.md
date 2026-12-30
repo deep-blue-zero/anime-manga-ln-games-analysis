@@ -15,7 +15,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V02 request through V12 results with later standing by report and separate A02.06 if selected"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -86,7 +86,7 @@ There has to be a second knock before anybody answers. The visitor opens the doo
 
 Glances at Komachi delay the explanation. He makes little of the problem at first. It concerns the choice of a club. He can't tell how demanding the clubs are going to be even from trying them. Everybody says how easy it is with them. He looks at Hachiman and gives the reason why it matters. Saki is going to preparatory school and there is Keika to look after. He'd like some flexibility. Here he is in high school now. Surely he ought to be doing things at home too? Another glance at Komachi. Hachiman hears an advertisement for himself (B255–258).
 
-The two Hikigayas have an instant diagnosis of the overambitious new starter. Taishi goes very red and gets out an objection in pieces. He has played before. It occurs to Hachiman to ask what. Up comes the boy's face. ソフトテニスっす！ (Soft tennis!). He got as far as prefectural competition. Another glance towards Komachi brings applause. He is quite unable to follow the grounds for the ensuing summary elimination of tennis. Hachiman, intent on protecting Totsuka from the new recruit, is eventually brought to the point of suggesting that Taishi consult him. A quiet raised hand. Is the tennis club very busy? The question brings a report of Totsuka's practice at lunch, a further lament from Hachiman and a long discussion of what people really mean by saying they are busy (B258–263).
+The two Hikigayas have an instant diagnosis of the overambitious new starter. Taishi goes very red and gets out an objection in pieces. He has played before. It occurs to Hachiman to ask what. Up comes the boy's face. ソフトテニスっす！ (Soft tennis!). He got as far as prefectural competition. Another glance towards Komachi brings applause. He is quite unable to follow the grounds for the ensuing summary elimination of tennis. Hachiman, intent on protecting Totsuka from the new recruit, eventually concedes that consulting Totsuka is an option. 戸塚に (with Totsuka) identifies the person to consult. Taishi has the problem, but Hachiman's expressed reluctance makes it quite possible that he himself would have to make the approach. No one gets that assignment in so many words. Taishi quietly raises his hand. Is the tennis club very busy? The question brings a report of Totsuka's practice at lunch, a further lament from Hachiman and a long discussion of what people really mean by saying they are busy (B258–263).
 
 For a precious moment Hachiman can see himself and Taishi standing together in the face of an uncertain answer to an invitation. Even Taishi is looking oddly at him a little later. Another club comes up. Taishi has reservations about the kind of seniority under discussion. He asks Komachi about her membership of the Service Club, still using her surname. At her answer, the presidency, he is cut off in mid-attempt by Hachiman, who gets up, makes a sign towards the corridor and gets him out (B264–270).
 

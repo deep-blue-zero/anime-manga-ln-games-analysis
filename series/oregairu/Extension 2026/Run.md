@@ -35,8 +35,8 @@ macrp_run:
   publication_branch: series/oregairu
   previous_pull_request: 1114
   pull_request: 1248
-  last_audited_head: 42df0cf6833963422f58bdb3c046b3ec3f64624e
-  last_verified_checkpoint: 42df0cf6833963422f58bdb3c046b3ec3f64624e
+  last_audited_head: b2f78e1afc4c358ad5721c6348d50802c6a2a915
+  last_verified_checkpoint: b2f78e1afc4c358ad5721c6348d50802c6a2a915
 ```
 
 ## Mandate, holds and eligibility
@@ -1062,3 +1062,710 @@ The separate assignments for review of OR26.2 concern the complete portrait and 
 [Production](Production.md) joins the qualification decisions to 41 portraits, 34 models and their review status. Applying the 77 backward changes in [Drafts](Drafts.md), 5,720 individual replacement operations, reproduced all 150 registered versions exactly against the supplied review copies. The two first Yukino drafts remain separately identified at T25ai–aj. No prospective content opened. The 32 earlier models still require presentation work before acceptance. The assignment of discovery IDs under T25at applies to new versions from here on. It leaves earlier reviewed bytes intact.
 
 The detached preparation for publication advanced from the T24 head through main at `f3dfd5d3a34ed80058a90ddc6e59477a4d5bc7e5`, retaining all series bytes. All 21 common reports matched. Joining the other 108 independent records with their history gave `c1b287bd4f5546b394ed715e1770c8c76dff8b16`. The next local check joins the additional analytical papers to those records. All drafts still await semantic acceptance. No change to the remote PR, older ledger incident or owner authority.
+
+### T25av · Review copy of the first 41 studies, 30 December
+
+In the detached publication checkout, the 103 additional papers and updated Run passed the routing preflight on 17,833 INDEX paths. The local commit `0fa02f7b85d47a2d1a9ec6507c2d2eb528fce639`, tree `7e3aec205bc034e6594e783da580cec08a83f1f2`, preserves 212 changed files under Extension 2026 since T24. These include 108 previously committed reports. Run at this cut ends with T25au. The publication preparation retained all historical files at the T24 values including the original ledger under the separate incident. All 27 earlier registered review bodies, two earlier prefixes and the 129 detached returns matched their respective preservation checks. Verification also covered the 27 reading records against the completed reading transaction. No later material is implied by the text of a review.
+
+The proposed changes against main at `4ae2f0bc4f078f12ea97d791821e7619490442fa` occupy 260 paths with 17,740,407 bytes in the submitted versions. The SHA-256 of the sorted records of SHA-256, space, full relative path and LF is `bdeabb3020a59566e7b2fdf197aaa6fafd6db82dd684d4af63a367bf60744f8d`. All 2,264 local links checked in those files, including 136 links to individual sections, resolved. The check uses the operational portion of the map above its retained first-read section. Payload, path, hold and authority checks passed locally. The extension contains 330 files in all. None of the underlying books, extraction files, sealed cases or working utilities are part of the submission.
+
+Main then advanced through #1270 and #1269 to `af22f885cffde9e457f541bd262582bb80ef82b1`. The changes were outside this series and its discovery and governance files. The detached preservation checkout advanced to `bb7927c967eeb067ec527abe617e116a254942de` and the review candidate to `80eed817c75bd2a2253a8b66a3c6c1ce33aedebd` with tree `8a50743b88034b8130aac2f62295cba9cfe33c22`. The latter retains the identical series tree `4e5e513e404621a0a0765f15f82f42d7949b4ac7`, with 260 changed paths against this second base, all within the series. Author, committer, whitespace and scope checks passed. The new routing preflight passed on 17,834 INDEX paths. Nine notices concerned earlier assessments in six other series. No action on them here. This is a local validation only. Exact revision review, publication and provider checks for the new work remain open. The draft PR was still at T24 on read-back.
+
+For Main01 the principal returned to all 2,087 lines of the operational predecessor, the 1,107 lines of study 02 and the 1,009 lines of its narrator ledger, including the eight challenges in the study and the seven questions in the ledger. The present R selection tests their claims against the already admitted witnesses. It distinguishes the first-person essay, the separate questionnaire, spoken and imagined answers, private corrections, listeners' conduct and judgments made from other viewpoints. The short Japanese search inventory locates possible counterexamples and wording. Only inspected returns will count. At V01 S9 and S15 the relevant text is in the images. Two images in a combined return were unavailable for inspection there. Individual returns of S9 and S11 succeeded. The direct return to S16 P238–251 confirms MA26-04. V10.5 S13 P167–196 supports the earlier proposal of separate films followed by Iroha's change of activity. V14 S10 P248–253 limits the strength training and the audience for the full list of pastimes. The work remains separate from this publication cut.
+
+### T25aw · First applications for Main01
+
+RivM02 returned SHA-256 `291f66355d53985d76701dec13f7a5c0981d67b14bfcb5c0c58e88f8d59a57b8`. ReadM02 remains held with that report pending the remaining source review. No judgment drawn from these returns. The third independent assignment on the revised Yui pair began in the new RivM03b context under the packet already identified. FidM02 and FidM03b continue separately. These are later reviews and have no bearing on the contents of the detached publication cut at T25av.
+
+The principal has tested the first eight entries of the narrator ledger in context. The opening voice, the single unfinished bid in the clubroom, both first encounters with classmates previously unknown to him, the reported accident, the missed speech, the two protective assurances and the essays needed the whole chain through V01 S44. The scope for the rest of the main comparison remains selective. The working account now distinguishes 72 successive positions, 152 applications and 38 observations of ordinary activities within this first chain. These numbers describe construction, not independent tests. At S37 P13–32 a salaried career has an explicit second place and the claimed attraction of security despite a comic third choice. The immediate sequel about his father supports interest. No adult outcome follows. At S41 P139 the fist he missed even enters the narration. S32 P233 and S41 P233 are available in full to the reader and expressly inaudible to Hachiman at both following paragraphs.
+
+**Linked occurrence of [Ledgers 57](Ledgers.md).** The same minor compression of participants and direction in HEN-006 at L286 occurs in the Volume 1 reading §4.7 L368. Compare [LEN26](LEN26.md) L275. At V01 S34 P54–64 Saika starts back with Yui. Hachiman contemplates asking whether he may go along too. Saika could have been an intended listener but Yui calls to Hachiman, both look back and the replacement question concerns her errand. At P250 he audibly asks if he is included in the training arrangements. P283–287 and P315–329 reverse the direction of initiative twice. Retain the claim in §4.7 L373 that company and solitude both matter. Do not convert P61 into an audible invitation or stipulate a single addressee. High confidence for number of participants and sequence. The principal confirmed the Japanese independently of the earlier ledger review. Preserve this distinction in Main01 a041, a046–a048 and in applications for Yui, Yukino and Saika. Only Yui and Saika are present with him in the first exchange. One additional occurrence of the T24 finding, no additional causal count.
+
+No change to the review head or frozen corpus. Main01 remains an unfinished local working paper.
+
+### T25ax · Independent reviews of Yukino preserved before comparison
+
+All three reports from T25aj matched the original detached bodies and the committed copies with their data headers. The detached local checkpoint `9702f1916ab760939c64d1d69c1686c6e6132ea9` retains all 5,165 lines. The routing preflight passed on 17,710 INDEX paths with nine notices on other series. The check of authors and committers from the main parent passed. This record is separate from the publication cut in T25av. Gate25 began an exact revision review of that earlier cut against its recorded parent. A second exact revision review still requires a fresh context.
+
+| Record | Submitted SHA-256 | Preserved SHA-256 with data header |
+|---|---|---|
+| [ReadM02](ReadM02.md) | `3f050abce1124cc746a5507de5497fb8dd2feb9e36604d540d51d1f0e2353f56` | `1ab681c4c2b1e411a274d9a29e6e0e75520ca2c984dd7ab4b3484bf70a9207ce` |
+| [FidM02](FidM02.md) | `3e33aca3b3681a6fb7207e3f6c157860311c8af9c114c55c36186c64555e8ca9` | `3a36fb3f48f8aaa8b3aff18d8b2d9de4300d78ede1c378c8f59de9907f843acc` |
+| [RivM02](RivM02.md) | `291f66355d53985d76701dec13f7a5c0981d67b14bfcb5c0c58e88f8d59a57b8` | `085a66992ec6e6f74728f71c5c74c8ad47ae7f973b2ebf95b9c2ea50c2d21060` |
+
+The initial returns report both Japanese reviewers examined both papers in full, including all 16 KQ candidates and 2,175 decisions. Their reported numbered coverage is 51,713 raw and 50,742 nonempty for FidM02, 51,663 and 50,694 respectively for RivM02. Each also reports 352 and 346 in A01, 540 and 533 in A04, all 48 separate scan pages and 268 numbered image uses of 259 members. These quantities overlap and await reconciliation. The final nine judgments of ReadM02 support a reading of the portrait alone. The reader flags the separation of witnesses and the brief changes of register around prior references. These are preliminary observations from the reports, not an acceptance decision. The attribution at I14 and the confidence claim in KQ2 require particular attention, as do the speech channels of 174 and 417 and the graphic reading at M3324. No assessment cases opened.
+
+The private Main01 work has reached the close of the second early chain, adding 61 positions, 141 applications and 34 ordinary observations. It tests HEN-009 through HEN-014. The offer of a solution to Hayama, Yui's previous contact with Komachi and the disclosure to Hachiman retain E02a–b. S30 P65–82 and S32 P179–195 distinguish a request to be treated, an advance and an apology drink. At S32 P130–147 and P179–188 Saika's complaint about the failure to help is well grounded. Compare the quite different reply to another uncomfortable inspection at S30 P113–115. Relative ease with Saika needs both this limit and the remembered precedent brought to bear on an apparent approach at S20 P29–45.
+
+**D22 · minor · one distinction in three locations.** The Volume 2 reading §3.2 L239 and §4.6 L523 and the narrator ledger HEN-013 L302 compress the boy's minimization into a statement that the club has had little effect on him. Preserve the explicit interior channel of L237. At V02 S14 P37–42 Hiratsuka asks about influence. The very short audible reply does not express a judgment of degree. What Hachiman describes privately is limited emotional investment on the ground of having done very little there. He remembers Saika. Influence and investment could well be connected. The question he has just heard makes the paraphrase understandable. It overstates what he has actually assessed, especially if used to make him deny the club's effects to a listener. Preserve L525–533 on underestimation, without treating the girls' search for him alone as evidence of his own feelings. Compare V01 S28 P187, V02 S14 P159–167, S28 P55, S38 P271–277, S40 P55–57. High confidence on wording and channel, moderate on degree of attachment. Principal check against the source including ruby and the baseline reading, SHA-256 `108ee631553d30df306e0f7833229bdfdd08211743afdef5346116b2cb5f7c4a`. Apply to the main narrator and voice accounts, Main01 b002, the teacher's access and Hachiman's judgment of the club. Await independent comparison. This later qualification has no effect on the T24 counts or any earlier forecast.
+
+### T25ay · Reconciliation through the election and change of editorial guidance
+
+The separate primary review of the T25av submission began against the same two pinned commits as Gate25. Gate25 returned a recommendation for continued review only. The two reports on that exact comparison still need preservation together. A new Japanese fidelity report on the revised Main03 pair is also in hand. The comparison on those two papers still awaits its independent counterpart. No release decision follows.
+
+The principal reproduced the numbered positions claimed in the two Japanese returns on Main02. Both sets contain every one of the assigned 51,331 raw paragraph positions, 50,364 nonempty. The additional sets contain 382 and 332 respectively, 378 and 330 nonempty. They overlap in 134, all nonempty. The union of positions read by these two reviewers is therefore 51,911 raw, 50,938 nonempty. The gain over the common assignment is 574 nonempty positions. This is not the gain over earlier work on other subjects. Both also examined all 352 positions in A01 S25 and 540 in A04 S32, 346 and 533 nonempty respectively, and B240–287 of A02 directly. All 314 and 100 report numbers resolve. Work through A56 and B33 preserves the assignment of initiative in the two festivals, the difference between a general question and a choice of meat, the threat to both groups at the sports meeting, the contrast between granting discretion and authorizing a particular method in Kyoto and the part played by earlier canvassing in Yukino's reading of a list she has only now seen. Other questions including 174, 417, 554, 1647 and I14 have received specific principal checks. The original review copies remain unchanged. The revised work is still in preparation.
+
+Main reached `f8ed4ef0926d2ee54dc87e4599e259388ddff32a` via #1271 and #1273. The former, merged at `26de75bae899bc077c20b898ab57239d0b7b08c8`, changes the handoff contract to 1.8, blob `63388f17f0191a0cd3d26db962648cf370a6330d`. No change to the Oregairu tree upstream. The private preservation checkout advanced to `a6cb3461addf43e1c447017d8ac9bffeaa6d1585` with identical series files. The public remote branch was still at T24 on inspection. Apply §§15.6, 15.8 and 15.10 of the amended contract to new work and work still awaiting first acceptance. Where a defensible translation would change the inference, give an immediate idiomatic rendering, identify what bears on the question, weigh the alternative and retain what survives both. Include one such passage when present in each applicable editorial sample. This adds a question to the existing review. It grants no authority over established, signed or locked texts. Earlier bounded reviews retain their own scope. The next exact publication review needs the new parent and a check under the new guidance.
+
+### T25az · Publication of the first studies for continued review, 30 December
+
+The principal preserved three separate pairs of reports. The local routing preflights passed on 17,712, 17,714 and 17,716 INDEX paths respectively. The nine notices belonged to six other series. The author and committer checks passed. The body hashes below exclude the added document header. Commit order is preservation order, independent of arrival. As throughout, the analytical returns retain responsibility for their own observations. The principal owns the decisions.
+
+| Review and scope | Body SHA-256 | Local preservation |
+|---|---|---|
+| [Gate25](Gate25.md) · T25av | `7007a226e2010cf2b312005d2886b32bd35adec83c3fea64690979d81e9a8716` | `13e311ce724920a849c122c349e22c25b7fcc649` |
+| [Primary25](Primary25.md) · T25av | `9ee530eeb8560f59ba4ed23bbf4b57cfee506372644cee99246784055339703b` | `13e311ce724920a849c122c349e22c25b7fcc649` |
+| [FidM03b](FidM03b.md) · revised Yui pair | `8a081ce31a6fdbb569abfe5926082082f9a39dd954bc1de6d9ac4e7c9d716ba5` | `873791f46bec7cad1e5af6bd0d40f843de6f0d5c` |
+| [RivM03b](RivM03b.md) · revised Yui pair | `1b83c6c288a499814be8f2be33371106374d6fa61a9b1bf777eed49e9c44996a` | `873791f46bec7cad1e5af6bd0d40f843de6f0d5c` |
+| [Gate25b](Gate25b.md) · new parent and handoff | `d2b3cd75c4995f8c7822d9af2030ec2b5df5a8ead587f38e0772f9e0c462a69a` | `968d93927a6ae0616a3dfcb09f40d606e94ef14c` |
+| [Primary25b](Primary25b.md) · new parent and handoff | `25ab722e407ad6c3c1948fa13f443d25ea05b03b857427ded829a02ad4817520` | `968d93927a6ae0616a3dfcb09f40d606e94ef14c` |
+
+Gate25 and Primary25 accepted continued review at `80eed817c75bd2a2253a8b66a3c6c1ce33aedebd` against `af22f885cffde9e457f541bd262582bb80ef82b1`. When main changed, the same two independent reviewers examined `b2f78e1afc4c358ad5721c6348d50802c6a2a915` against `f8ed4ef0926d2ee54dc87e4599e259388ddff32a` and separately accepted **that exact checkpoint for continued review only**. These are two reviewers, each with a supplement applying handoff 1.8. Gate examined analytical and Git evidence. Primary used original Japanese passages and page images in addition. The supplementary checks retain earlier exposure. Only the returns inspected on their own terms count as direct inspection. The two new source reports on Yui remain for reconciliation, as do the outstanding portions of the Yukino comparison. None of the six reports was part of the object it examines.
+
+The new tree `9dea4536a6e3ddf92614cbafd7f4cc38c03fc851` retains the exact series tree and 260-path manifest at T25av. Author, committer, scope, whitespace and INDEX routing checks passed. The latter covered 17,834 paths with the same nine unrelated notices. The earlier material in the series tree and the local exception at T25ay remain separate. Remote heads matched before the push. The fast-forward on the existing branch from T24 to `b2f78e1afc4c358ad5721c6348d50802c6a2a915` was confirmed by Git and by [draft PR #1248](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1248). The sole open PR from that branch showed the correct base and 260 changed paths. The coordinator updated the reading order and verified it against the provider response. No novels, extraction files, tests, proof package or utilities submitted. No authority, release or merge action.
+
+**Pending at first acceptance.** The two judgments specifically allow a draft with outstanding work. The approved scope remains [Production](Production.md). Preserve all 150 individual inputs then reproducible under [Drafts](Drafts.md), the original versions of the next two papers on Yukino and every affected later version. Gate25 independently recovered the 150 registered files by 77 reversals comprising 5,720 replacements. The authenticated first-stage prefix of FidM03 does not establish one for RivM03. The original 203,853-byte stage of the latter remains unverified after intervening corrections. The final report and its account of work are separate evidence. Nothing in the later returns repairs that missing authentication.
+
+- Retain the positive checks on D04.1, D14.1, D21, the look prompting the recruitment suggestion in V14.5, the departure before a reply to Iroha, the earlier reservation at the workshop, the A02.05 observer, the B265 defense and the mook venue. Neither English variant of the V14 S40 declaration determines durability. Model presentation, the literary evidence marker, local names, discovery identities, self-containment and agency remain subject to the reviews required for the actual revisions. The 32 earlier models need the change under T25v.
+- Carry forward Main02 M636 and 698–702 and the changes of speaker in the short entries. At V06 S30 P88–93 Yui answers Yukino before Hachiman makes his own request. He closes the door on the reply to him. Read the abbreviated statement in Primary25 with that qualification. Preserve the three separate directions in Main03R L436, both approaches at L438, the implied beneficiary at L2691 and Yui's initiative at Main03 L1304–1306. Keep the later receipt of funds distinct.
+- Address Main04 L978 and L2020–2024, Main05 L1039, Main18 L96, Ordinary 18.11, Main21 L89 and Ketsu L82 as issues of translation, address, agency or degree of certainty. Check the father’s reasoning at Family02 L54–58 and analytical voice at the eight lines identified in Gate25b. Preserve represented first-person language. Review affected decisions again where substantive. Date Remits L30 and give Production and Corrigenda direct routes from the operational map.
+- The high union in CO48 results from overlapping selections. It neither justifies a search for the remaining positions nor establishes a new sequential reading. Keep the test at MACRP §4.2 on the combined design as each additional character or dispute is considered. Look at counterexamples and the different occasions for action, with no completion target for numbered text. No broad T or F intervention.
+
+**Recovery.** For Gate25 finding 3 the principal located all six original comparison sets and validated each recorded index digest in this record. The pre-revision ledger was recovered from the principal's earlier text of Main03's ordinary rows and the unaltered surrounding material at the reviewed commit. [Versions](Versions.md) supplies both the complete indexes and instructions to recover the changed texts from that commit. Separate read-back recovered 62 entries, 55 distinct file versions, with 15 changed versions in 618 replacements. Both the 676,097-byte ledger and the earlier 534,136-byte prefix matched L946. The register at this point has SHA-256 `ccb15d426e6c8368132d9a62580118827598551df68b082e02cc171ad29ed4e2`. This is the scope of recovery for Ketsu L167, together with the named editions still available in the earlier record. No guarantee about arbitrary intermediate drafts follows.
+
+### T25ba · Repository audit and return to the published studies, 30 December
+
+[Repository audit 52690999398](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52690999398) passed at `b2f78e1afc4c358ad5721c6348d50802c6a2a915`. The integrity job completed at 06:04:09 UTC and the report job at 06:04:14. The integration status on that commit was SUCCESS. The coordinator verified the 260 paths, exact PR head, main parent, updated reading order and link to this result. Publication remains a draft for the owner. No acceptance of a rule, response score or amendment to the original V2 records follows.
+
+**Work after that check.** The principal reviewed the original Japanese and recorded the new [decisions](Judgments.md) after the independent returns at T25az. See [Production](Production.md) and [Corrigenda](Corrigenda.md) from the top of the operational map. Remits L30 now dates the earlier admission obstacle. Its date does not dispose of the separate local incident. At A02.06 the principal used B262 and B284–285 with S25 P247–258,515–533. For the father's account, the attempt to reach A03 S34 P132 located no such paragraph. The correct text is S30 P128–152. Iroha's assessment in the other collection belongs to A04 S32 P108–135. The other returns include V12 S25 P31–43, V09 S22 P112–129,144–153 and S33 P444–495 with S34 P81–91, K03 S12 P334–342 and S23 P42–63. The reserve about the smiles in Main05R I15 controls even before presentation revision.
+
+Seven portraits have a third version, with discovery IDs where assigned. [Drafts](Drafts.md) now includes their additional 33 replacements. Replaying 84 reversals with 5,753 replacements verified all 157 registered texts. Together with the separately registered first pair for Yukino, all 159 versions for the 75 individual files matched their actual working copies, 12,315,329 bytes in total. The new SHA-256 values for Drafts, Judgments and Ordinary are `2c35c5eb2175486d2c5f5cbcaa2eb7ecfc8c2adfba9630a035ded3e8e7fd2a5a`, `29a2f12e9ac61396dd2f831a422e05af3b1694a87a9a42af01860236162dfbac` and `f0ac745683f85c08fffaefe21eadadc4517b123e8b204d40a7a44b5a25ae4369`. The qualified Ketsu comparison has SHA-256 `046bd76ccbd3ca868e1b11ec0c906f23769b2d249097e28f53eb96acb48f828c`. The earlier Git versions remain retrievable at T25az, which is the starting object for [Versions](Versions.md).
+
+The pending revisions for Main02 include the V11 S13 repeated **answers** to different prompts, the difference between the reservation expressed at S16 P353 and Hachiman's extension of it, and the status of the handle at S19 P12. The ensuing estimate of ingredients belongs to the observer. The principal checked the actual glyph and reading. A comparison of small graphics located a useful match for S16 00011. Direct inspection of that image and V07 S34 00024 with the corresponding chapter title favors Hayama. For Main03 the principal renewed the checks at V09 S27 P242–252, S28 P85–93, S33 P348–364 and P495–513. These questions remain in the respective revision work. The work on the initial Hachiman papers is separate. No testing material consulted.
+
+### T25bb · What a witness hears, 30 December
+
+The principal has read the two returns on Yukino through FidM02 L2051 and RivM02 L1181 in comparison with the first drafts. The earlier independent records have also been read through the home visit in V14, S18 and the continuation of the station conversation in S19. Decisions 1–1499 and their narrative and linguistic evidence have received a first disposition. Further individual points have separate provisional decisions, including KQ2, 1647 and I14. A fresh identity check reproduced both submitted files, the three committed reports and the 920-line addition to Ordinary. The principal's working corrections remain separate from them.
+
+The direct returns distinguish the printed stop in V12 S26 P421 from the scope of P418. Hachiman alone is named as the person whose help Yukino declines. Both friends figure grammatically in the sentence about imposition. They very likely supply the objects of the preceding admission of dependence too. Yui's report at V13 S26 P418–420 is strong evidence of what she understood, including a refusal that extends to herself. Neither that report nor the later shift in his conviction at V14 S10 P363 can establish the full extent of an earlier decision. Another check recovered the words and reading aids of V01 S12 P66–68 at V13 S34 P199–201. The early question of whether to knock and who is to sit is still different.
+
+The unnamed last voice of V13 is especially sensitive to a change of horizon. S35 P3–18, the key and the comparison with an imitation support a Yukino reading. Hachiman closes the door and records its coldness. V14 S10 P20,188,267–272 considerably strengthens his claim, while S15 P35 strengthens hers. The verb there permits a murmur with the quality of prayer. A second inaudible statement cannot be assumed. At S19 P54 the force of an admission of wrongdoing bears on the manner of the exchange and supplies neither participant's actual words. The principal verified the readings at both places and the images i-0083 and i-0143. The next comparison begins at the graduation. The 13-section rule remains applicable to all 32 earlier models due for presentation review. No prospective content consulted.
+
+### T25bc · The offer and the answer, 30 December
+
+The comparison of the first 1,963 numbered decisions for Yukino now reaches the original ending. The principal has read FidM02 through L2653 and RivM02 through L1454, with an earlier interval on the three supplemental items still to finish. The original documents and the first decision records remain separate. The state order visits the retrospective festival before returning to the original ending. It does not attribute the festival to the first publication. Hachiman's doubt at V14 S41 P66 is hard to square with his confident account at V14.5 S13 P91 and his presence during the exchange about rice. Yukino's question at P67 of the earlier publication is about the visitor's business. She need not share his doubt.
+
+The principal rechecked S39 i-0501 against S5, S25, S33 and the flanking speech and action. The lady above the startled boy is very probably Hiratsuka. The invitation and the grip are textual. On the terrace the declaration at S40 P140 has a stop before his surname. Its force rests on delivery and what Yukino has already asked of him. The glance at his reaction survives beside the failure to wait for words. His response to himself repeats a degree of difficulty as a degree of endearment. Neither a comparative ranking of her qualities nor a change from indifference can be extracted from it.
+
+The return to V10 S19 P9–21 repaired a recurrent problem of order. She has already faltered when her mother adds the birthday appeal. The appeal does not cause the first interruption. V14 S41 P36 leaves open who might refuse a different invitation, P37 supplies the first person and P46 stops at the loss of an objection. The last consultation offers a seat and time to talk. It supplies no ruling on the question asked. The next comparison continues with the remaining numbered supplement and the separately admitted contributions. All models remain untested. No prospective content consulted.
+
+### T25bd · Whose intention and whose decision, 30 December
+
+The principal has finished comparing the complete first Yukino portrait and model to the three records preserved at `9702f1916ab760939c64d1d69c1686c6e6132ea9`. See [the individual dispositions](Judgments.md) M02. The principal accepts the reader's bounded sufficiency judgment and both source judgments within their stated limits. The latter do not certify the historical work, register, links or the principal's process. Their independent additions are counted at T25ay. The authority and content of the historical comparisons remain the principal's responsibility. Returning to V08 S24 P45–55, S30 P269–286,370–408 and S33 P4–6 was particularly useful. Willingness to serve has stronger authority than a positive desire for the office. The occasion on which the stated reason for standing disappears precedes the actual vote. At V14 S32 P371 the alternatives to stopping the girl physically are available to Hachiman in his own thoughts. His action and her subsequent insistence on getting him to finish present different questions.
+
+[Main02](People/Main02.md) and [Main02R](Rules/Main02R.md) now have working versions OR26.2. SHA-256 `c36ba13ac61959966ef7d02366019b672c05c8e47ca20bf3994ae079e5c1237e` and `f47c9115ad01802f0d4d99b5cafc503ad3c47a2329705f2f3fafdbd2b89304c8`. The changes affect 546 and 392 original lines. The model retains 1,202 state keys and 2,175 decision identifiers. Fifteen entries formerly marked P now remain observations alone. The resulting P and O numbers are 1,578 and 474 in the numbered novels, 30 and 3 in A01, 31 and 16 in A02, 34 and 9 in A04. None is a count of independent repetitions. The sixteen KQ policies have eight parts apiece. The 13 numbered headings, local references from the two contents lists, table structure and the sequence of all 899 entries in the corresponding [ordinary register](Ordinary.md) were checked. Four ordinary rows changed. The registration in [Drafts](Drafts.md) now recovers all 161 versions of the 75 papers with 86 reversals and 7,373 replacement operations. The recovered earlier pair reproduced both review copies exactly.
+
+ReadM02b has only the new portrait. The independent source assignments FidM02b and RivM02b have separate packets with SHA-256 `5b48ce4b2fc61b66553005d026507002fe58c9051180a7c4bee71d4fc8971e46` and `924f9929ad1e0512b858febb85069b75e06aba569fbbf552703dca7e88c54949`. Each requires its own source record in advance of comparison, independent selection and further checks, the complete new submissions, the 16 policies, 226 changed individual decisions or observations and 46 changed states. The common numbered windows are 11,144 raw positions of which 11,074 are nonempty, over 196 spine positions. They include returns for the publication review as well as the principal's specific checks of the first Yukino submissions. Add 30 graphic references, A01 S25, A04 S32 and B240–287 of A02. No new coverage credited for assignments or from automatic comparison. These reviews remain open.
+
+Main advanced to `e2ca40580f12c08b2e0da95c99e2e9d2c9e70519` via #1272 in another series. The private preservation checkout incorporated it at `a95e67bdd30948662479abb0e7ba1eab680f827c` after a clean-state check and with no change to the series. The public branch still had `b2f78e1afc4c358ad5721c6348d50802c6a2a915` on inspection. Next compare the two Japanese reports on the second Yui submissions and carry forward the still open publication points there and for Komachi. No sealed content consulted. No change of authority.
+
+### T25be · The offer to hear her, 30 December
+
+The principal has examined [FidM03b](FidM03b.md) and [RivM03b](RivM03b.md) after preservation at `873791f46bec7cad1e5af6bd0d40f843de6f0d5c`. The portrait received its separate [reading](ReadM03b.md) at T25au. See [Judgments](Judgments.md) M03b for the decisions including the earlier publication points. A and B disclose prior familiarity and review effects. Both identify the two full files, order, supporting and adverse evidence and further checks. The principal reproduced B's 62,205-byte initial digest on the original return. A records closing the initial reading before opening the drafts without that additional check here.
+
+The numbered windows recovered from the receipts yield 32,152 raw positions with 31,806 nonempty for A and 28,631 with 28,375 nonempty for B. Intersection 27,153 with 26,923 nonempty. Union 33,630 with 33,258 nonempty over 252 spine positions. Each includes the assigned 13,704 with 13,601 nonempty. A's independent additions of 297 and B's 300 share seven nonempty positions. Together those selections add 590 positions, 584 nonempty, outside the assigned windows. The further checks after seeing the papers added 18,151 with 17,914 nonempty for A and 14,627 with 14,474 nonempty for B within their own examinations. These are not increments to the wider audit. Additional witnesses per reviewer were 880 with 865 nonempty in A03 and A04 and 48 book pages in A02, as specified in [Drafts](Drafts.md) M03b. Each saw the same fifteen graphic references. A also returned to V11 S24–25 over the decisive claim at 763. B's reservation about those illustrations is valid for B. The principal independently inspected both and S8. With A428 the inquiry into the private initiative is resolved. Keep the graphic limits in both reports and the variation of batch size on A's returns at A751. No extra reading beyond those returns inferred.
+
+The portrait and rule text now have version OR26.3. SHA-256 `1de6476dae476dc1554211598bb8fef2c2b49ae49c1f75386eaa4c652becbc33` and `48806af96511da6fa8a5ca49ecdf033bdc7aacac6227fee26fdbbd4a9ab64d0e`. They change 24 and 47 earlier lines. Two ordinary observations changed. The 653 states, 1,194 local decisions, 656 ordinary keys and both tables of contents retained their reference structure. The twelve YQ policies still have eight parts each. The numbers 1,036 P and 158 O are unchanged. In YQ8 distinguish the approach to the room at V14 S41 P87 from the offer of a hearing at P114. Between the two Yui raises the question herself. She can have something to ask without a prior undertaking by Yukino to listen. The later analogy about recruitment survives Yui's disclaimer of information. The discomfort of hearing that comparison belongs in the estimate of its prospects. A wish to include another person can make the answer harder to give. See also M432 on who restores the chance to speak.
+
+The earlier copies are retrievable by 39 and 75 replacements respectively. Fresh recovery across all 75 files matched all 163 versions through 88 reversals with 7,487 operations. No response trials or change of authority. The detached checkout preserved the second Yukino reader at `dce0b613987752bc92f27d49845521b1115beb27` with preflight on 17,719 paths and successful author check. The other two Yukino returns remain separate. Current production and unresolved work are recorded in [Production](Production.md).
+
+### T25bf · Local keys and assigned names, 30 December
+
+The principal checked the discovery table against the working headers. Four portraits of the thirteen already written with an original-novel designation carried that designation. Nine still had null, as did Main03R. Supply the assigned identifiers in those headers and replace the corresponding statement in the scope of Main03R. No change to a judgment, subject, earlier evidence boundary or test. Preserve the earlier texts and the correspondence recorded at T25at. Leave unassigned names unassigned. Main01 will have its own header. For the other models the presentation change at T25v still applies. Verify the additional assignments in those headers at the same time.
+
+The detached preservation checkout advanced from the last reader commit to `93071394575ed5c92d2acbafac36c8a99e8caacd` incorporating `c5174f3ec8a9e00e6c2d9d1eece95210a9414045`. There is no change in the upstream series tree or governing files. The public branch observed was still at T25az. No review decision on the new working versions.
+
+| Updated draft or register | SHA-256 |
+|---|---|
+| People/Main03 | `1d8ddb4cc62305d3314f92037e5f0aff094788fcfbddbcf424e15ef922a2eee0` |
+| People/Main06 | `ed19e2a7bff68a87f8587b9ee3e4e34d12afaf1b41bf7537f1a09addc015d4e0` |
+| People/Main07 | `6d2ff3c978d488bf2c11b3c1b9c3f866043daa2cecd330ad112320fd9750ce5b` |
+| People/Main08 | `be405c69696ec5a9192f3470824fe61d30e6126218d4db8296e24e0aabe41d8f` |
+| People/Main09 | `6a3fabb402a1c553fb9e82e577e3a7af64e5fb43e6e23ee196593c644153a2bf` |
+| People/Main10 | `06dfd1e3d8c46e8fa2b613439c8dfd7b8302c566f198370c4dc15c38d321b350` |
+| People/Main11 | `f47b43ff9bdf14a6c225f3f7d06c1ca3109a5e160ad02c54ae2652d48f871273` |
+| People/Main12 | `eff892b6e2e7d00f5d275fdfa566adcae588dc3c0b7cbe63a70f341001b21920` |
+| People/Main13 | `ecc5e36ffeb0451d86289b0bf362f421cd41e3cad2e8f75f98e104ed2197db02` |
+| Rules/Main03R | `e6bf86d235e82b38e26e81c233f4cd338e544538467274e5aacbec207917ca3a` |
+| Drafts | `ccf94aeb8a8e7d8006b5aa7bb7412016d7c8a2713245a3c142d980d332da17dd` |
+| Production | `f1883038ed5ca10a50f957be55656b7160eb02b7953b7f0c2a8424659d9be040` |
+
+### T25bg · How long a pupil gets to answer, 30 December
+
+[ReadM02b](ReadM02b.md) identifies Main02 OR26.2 and the discovery subject. SHA-256 of the original receipt `ad23de838c33a50c701d3bf7b2a7cb49c0f03305c1f87369578a0faecd566453`. After preservation at `dce0b613987752bc92f27d49845521b1115beb27` the principal read all 92 lines including the reading notes and returned to the scenes in the portrait. All nine questions answerable, with the conditions in the report. At L280–286 a correct calculation and a gross misjudgment of the other player's willingness are compatible. L1536 against L2016 shows the difference between winning the chance to answer and leaving a junior the time to try. At L3012–3022 the spare microphone, exact cues, proposed test and limit at opening support the reader's conditional example. The particular intervention and any authorization of delay are not demonstrated. No new example for a score. At L3836–3838 the rendering of the avowal earns its weight by the earlier requests and the form of address. L4538 checks an expectation that candor will bring an audible reply.
+
+Accept the judgment on self-containment within the stated scope. The repetitions of *Half a step* at L3362 and L3754 at different heading levels give useful structural comparison but complicate retrieval. No incoming fragment to that heading appeared in either paper. Distinguish the later subsection in the next revision. Preserve the warning to identify the speaker locally, particularly at the delivery at L4508. The reader had the portrait alone and reports recognizing the work. No independent source claim or judgment on the model belongs to this return. The primary and adversarial reviews are separate.
+
+The principal's first recovery check after T25bf retrieved all 173 versions of the 75 papers in the register by 98 reversals and 7,508 replacements, 17,570,034 bytes verified. The nine portrait bodies compared exactly. All thirteen applicable portrait identifiers matched the correspondence. No change of authority.
+
+### T25bh · What assent covers, 30 December
+
+At handoff 1.8 and the standalone model standard recorded at T25v and T25ay, the principal revised the ten operational papers in the table below. The eight numbered subjects are Main26–29, 33 and 35–37. Family01 and Family02 each stay inside a single Watari account. All ten had already received separate portrait, fidelity and adversarial reviews at their initial versions. Q numbers are local to a model and state how the retained decisions work together. There are 21 conditional accounts. No increase in the number of independent occurrences or approved applications. No ordinary evidence added from examples. Versions 1 and 2 remain recoverable. See [Judgments](Judgments.md) for the qualification of the likely speaker in Main26R i. No new decision about the outcome of either prom.
+
+The principal read the ten earlier models, checked the questions below against the Japanese and selected both supporting and adverse passages inside the earlier admitted sets. For the paired tasks, distinguish giving an instruction from consent to an exception. On the mat, compare who asks for members with who later hopes to gain from a ruling. For the two pairs of boys, follow the distribution of a joke and the risk of putting one boy's words in another's mouth. For the three parents, determine whether a concession authorizes later expenditure or participation. The check closes at the end of each recorded exchange or its immediate contrary case. No new search for a witness. This is integration and verification of recorded evidence. It is not an addition to the original sequential coverage.
+
+Principal direct TEXT for this return alone, separate from the earlier samples. One position per witness, spine and raw paragraph even where the two studies in a pair use it or it was reopened. Numbered 855 positions, 853 nonempty. Contributions 354, 351 nonempty. No subtraction of earlier exposure. No new graphic inspection. Counts are positional, independent of the altered paragraph boundaries or reused events in another work.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A01 | 25/72-96, 25/120-151, 25/173-193, 25/236-276, 25/289-316 | 147 | 145 |
+| A03 | 30/37-42, 30/72-88, 30/134-190, 30/205-226, 30/259-262, 30/277-315, 30/337-398 | 207 | 206 |
+| V01 | 32/116-129 | 14 | 14 |
+| V02 | 24/175-189, 24/191-204 | 29 | 29 |
+| V03 | 12/59-66, 19/13-54, 30/319-332, 30/396-417, 30/617-635 | 105 | 105 |
+| V06 | 16/3-18, 40/28-33 | 22 | 22 |
+| V06.5 | 30/166-176, 32/124-138 | 26 | 26 |
+| V07 | 10/18-57, 24/86-109, 36/142-159, 38/9-21 | 95 | 94 |
+| V07.5 | 26/255-282, 28/12-23, 28/52-59, 28/246-251, 28/370-380, 28/543-558, 28/560-570, 28/722-728, 30/72-100, 30/102-126, 30/146-165, 30/179-190 | 185 | 185 |
+| V08 | 22/14-32 | 19 | 19 |
+| V09 | 12/97-110, 17/13-41 | 43 | 43 |
+| V10 | 20/49-65, 20/90-126, 24/18-39, 24/82-93 | 88 | 87 |
+| V12 | 23/244-256 | 13 | 13 |
+| V13 | 22/110-143, 22/201-210, 22/274-280, 22/288-306, 26/66-112, 30/290-318 | 146 | 146 |
+| V14 | 12/204-218, 16/138-154, 31/92-106, 32/18-33 | 63 | 63 |
+| V14.5 | 23/45-51 | 7 | 7 |
+
+Within the comparison to the previous texts, all decision table rows and identifiers survive. The single changed state row is documented separately. The principal checked ordered section names, eight fields for every Q, historical review targets, navigation paths to local files and reversibility. Fresh independent verification of the changed material and all response trials are pending. See [Drafts](Drafts.md) and [Production](Production.md). No current authority.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Family01R | `00623cffddf22677e8f3ae127223d2dc0d14b9de80bc983a9b3d9bbe0eea1ba4` |
+| Rules/Family02R | `c3a12c36f34b80fd8a6dcb7fc0b39b00f84e1ef7c7520690efd1a668e32e03ba` |
+| Rules/Main26R | `b01e47a73af835cd0a3a7b6a2b000f66704ac11161da1e08ff8b2524d952cebc` |
+| Rules/Main27R | `954b0f814ce92cb1bf309be2c68a6f7c404a039bcffe6341571cbc0132dcb738` |
+| Rules/Main28R | `9807ab46013c354967754456a60385fe8812535e795983c6e67df04c98f995ba` |
+| Rules/Main29R | `959adaf628ff4d8489a5e6fd03e78f166974e36252fbf70b7f69189f7dd16d30` |
+| Rules/Main33R | `02158bea02421562ca1fb0eb55380e4ae2cf20e6079814d59d7dc9949e93a9de` |
+| Rules/Main35R | `b5ac5ea8c0f919d2c6ab58572445ebfe277b2b3cde74e3396d145dba84f008d6` |
+| Rules/Main36R | `eecbd1a68642616daf05ef2027e60b82800aa71d452a19bfc2972d13610eb31d` |
+| Rules/Main37R | `b3fb79d245149a0b2245bf30e0d341fe4aa5be46def7f61dca0fa4af9e28d01b` |
+| Drafts | `3642cb5c55c5d46916a7b133e0e420faa84f9f54c75c92135f579c4533fa4ecf` |
+| Production | `10d63211fb14fd7cf7ea82404156de79fcb6e0457b216a5fbfb7ad8d84b2dee8` |
+| Judgments | `b97d4dfa4ea98376e30d09f33597ff8ee6f0cdf709d9ac586a38f066a11750e8` |
+
+### T25bi · Attention and the next move, 30 December
+
+At the same standard as T25bh the principal revised Main18–25 to OR26.3. Across 34 Q entries, 31 candidates and three observations, each relationship and time limit is local. All earlier decision tables remain, including the separate optional observations. See [Judgments](Judgments.md) for the three observations and [Production](Production.md) for the earlier readings. Model version 2 and the first submissions remain recoverable. The full recovery immediately before this group returned 183 exact versions in the register of 75 papers, 17,781,196 bytes, by 108 reversals comprising 7,624 replacements.
+
+The principal read the eight previous models. Targeted verification within their recorded evidence asked which invitation a child answered, who broke a silence, who can repeat a disclosure, when a collaborator was entitled to object or extend a promise, whether two pupils used the same name after correction, which provision cost a guest a refusal and which officer volunteered for a job already assigned. Compare at the next correction, changed audience, contrary action or definite interruption. End at the limits of the exchanges below. No separate deficiency search or expansion of admission.
+
+Principal direct inspection during this revision. TEXT by one-based witness, spine and raw paragraph, overlapping readings counted once within this return, including any places already inspected at earlier stages. Numbered 2,606 raw, 2,580 nonempty. Contributions 127 raw, 126 nonempty. The V13 output that broke off at S30 P234 was completed by an overlapping display of P234–273. XML reading and spelling checks at V09 S18 P319–320 and V11 S19 P80,87 are within the totals. PAGE_IMAGE separately, 19 book images at A02.06 B254–263,269–271,280–285. No OCR as proof. A03.07 and A04.07 use the text intervals shown. No supposition that an anthology episode happened to the same person in an unselected story.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A03 | 30/78-91, 30/138-152, 30/164-172, 30/194-202, 30/212-217, 30/227-249, 30/360-362 | 79 | 78 |
+| A04 | 32/291-318, 32/452-471 | 48 | 48 |
+| V02 | 30/87-99, 30/135-163, 30/337-351, 38/202-242, 38/264-269 | 104 | 104 |
+| V04 | 18/282-305, 24/179-218, 24/227-268, 24/286-298, 24/439-448, 36/25-57, 36/76-86, 36/88-129, 36/136-143, 40/195-203, 40/233-253, 40/266-291 | 279 | 275 |
+| V05 | 16/117-152, 16/172-205, 16/222-253, 36/219-229 | 113 | 113 |
+| V08 | 15/80-102, 15/131-178, 21/166-225, 29/208-226, 29/277-304, 29/382-396, 29/508-533, 29/554-567 | 233 | 231 |
+| V09 | 15/69-82, 15/165-176, 15/221-251, 18/94-125, 18/151-177, 18/180-201, 18/220-239, 18/267-305, 18/315-326, 18/348-355, 19/10-26, 19/126-139, 19/158-185, 19/188-216, 19/225-250, 20/26-47, 22/1-33, 22/46-56, 22/78-101, 22/109-124, 22/147-162, 28/168-190, 33/86-118, 33/166-175, 33/185-193, 33/237-254, 33/257-299, 33/314-325, 33/393-441, 33/444-495, 34/66-78, 34/101-108, 34/116-126, 34/139-152 | 748 | 743 |
+| V10 | 27/337-355 | 19 | 19 |
+| V10.5 | 15/228-242 | 15 | 15 |
+| V11 | 12/186-207, 16/3-11, 16/148-158, 16/238-258, 19/58-92, 19/103-149, 19/317-332, 22/59-91, 22/94-112, 22/127-154, 23/12-21, 23/206-240 | 286 | 284 |
+| V12 | 12/152-165, 15/75-76, 17/10-29, 17/58-77, 17/87-98, 17/101-126, 17/137-162, 17/164-173, 17/177-184, 17/192-196, 17/210-227, 17/237-251, 23/237-258 | 198 | 195 |
+| V13 | 30/144-287, 34/166-177 | 156 | 154 |
+| V14 | 14/24-36, 16/345-399, 16/443-488, 16/500-510, 18/58-125, 18/175-203, 20/379-395, 24/19-34, 30/12-23, 31/54-113, 36/160-170, 36/221-321 | 439 | 431 |
+| V14.5 | 21/151-156, 21/476-485 | 16 | 16 |
+
+Each changed model was checked against the prior version for local table retention, ordered headings, eight labels under every substantial entry, first review references, navigation and the exact reverse operation. The word in Main20R 03 describing the jobs as lacking definition is the original English adjective. A local draft check that looked for a missing value was narrowed for this phrase after inspection. No change to repository validation. No independent sign-off on these revisions yet.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main18R | `555f1bd7a91509bae0d6f3ab5df746d22e343675c6b1253a559c1037c3e065b8` |
+| Rules/Main19R | `d709d109022897a6bf355311699300ee7e49f350fe3b2b7e3998baabf086a9d3` |
+| Rules/Main20R | `864ea52568ada9937aa541ff1b3bff6addcf3ae0e6afcd42536870d0e3f79669` |
+| Rules/Main21R | `d5c562db9bca36aae00e1cc7382469c22a5b1098ccb30beb1d028d3466909720` |
+| Rules/Main22R | `ff72775e862ce77a81e9df5985535ced174087e5b2a648cf83586c722cf0024d` |
+| Rules/Main23R | `dfa7d797f43aa088f22bc569f94ede943a5eebfa383911e36b78d443af8eb755` |
+| Rules/Main24R | `01acabd6f83cd955ddc75c566f411dd6d33009d06226b681e4be8ae159eb618a` |
+| Rules/Main25R | `0a1fed60a6428de283ca943dc743765a9c49683c54659d547d7fececff13e787` |
+| Drafts | `8aa5e560f0bc3284cee48076dbdebc035786aedd87d24d996701435e19acb4b4` |
+| Production | `189405c619f3be57f2bb4500f056bed799782558f4cce09df9e9a90ce38662d2` |
+| Judgments | `21dd477d6aef2489e1fab45a1e0b98b48e52c442da4f69a6272eb0fd191ebf61` |
+
+### T25bj · How much an answer concedes, 30 December
+
+At the same standard as T25bh the principal revised Main13–17 to OR26.3 with 28 candidate Q entries and one observation. Original decision IDs remain local to the corresponding model. Q5 in Main14R is an observation. Q6 and Q7 in Main17R require the separate A01.06 selection. See [Judgments](Judgments.md) for a compressed sequence in the Tobe draft and the scope of both clarifications. The recovery after T25bi verified 191 versions of the 75 papers in the register, 18,032,840 bytes, by 116 reversals and 7,727 operations.
+
+The principal read the preceding five models and checked selected Japanese for a difference between acceptance of a turn and undertaking a job, between a momentary reaction and a decision, between giving and receiving a request, and between an appeal to the officeholder and an appeal to the family. Check before and after the next response, intervention, qualification or interruption at the passages below. Keep witnesses and reported decisions separate. No new search for a deficiency or extension of admission.
+
+TEXT direct by the principal in this revision, overlaps counted once within this return. 2,340 numbered positions, 2,333 nonempty. A01.06 adds 125, all nonempty. V14 S20 P613–619 and S24 P65–68, V10 S24 P175–185, V11 S16 P183–194 and S19 P116–126 complete partial displays with overlaps where needed. Two empty requests at V06 S17 were excluded. The recruitment passages are at S16. PAGE_IMAGE separately A02.06 B279–287 in full from the admitted historical scan. Only the appointed contribution applies in each case. This is a return to material inspected in other stages. No claim of additional distinct volume coverage.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A01 | 25/52-81, 25/127-149, 25/208-230, 25/276-324 | 125 | 125 |
+| V02 | 9/34-44, 32/35-60, 38/110-132, 38/222-240, 38/260-278 | 98 | 97 |
+| V05 | 14/20-25, 16/1-15, 16/54-78, 16/89-110, 34/133-158 | 94 | 94 |
+| V06 | 14/125-166, 16/2-35, 16/68-99, 18/143-170, 21/136-164, 23/1-12, 26/417-428, 30/184-205, 30/228-240, 32/265-276, 37/15-38, 39/84-101, 39/157-178, 40/51-62 | 312 | 310 |
+| V06.5 | 16/337-357, 16/419-446, 18/1-7, 20/132-180, 22/144-154, 23/102-133, 23/151-176, 23/247-300, 23/392-412, 25/18-37, 27/201-233, 27/305-339, 29/1-5, 30/112-124, 30/182-196, 32/216-225 | 380 | 379 |
+| V07 | 16/63-84, 17/130-180, 33/112-120, 38/18-29, 38/62-105 | 138 | 136 |
+| V08 | 29/224-245, 29/405-445, 29/479-485, 29/562-577, 29/590-602, 33/76-110 | 134 | 134 |
+| V09 | 18/316-336, 30/39-57, 30/176-193, 32/267-278 | 70 | 70 |
+| V10 | 17/232-257, 19/3-39, 24/143-185, 27/370-408 | 145 | 145 |
+| V11 | 12/1-20, 16/183-213, 19/47-58, 19/100-137, 22/123-144, 22/330-360, 23/135-145 | 165 | 165 |
+| V12 | 17/57-76, 17/111-122, 17/142-181, 23/248-277, 25/187-213, 26/258-278, 26/300-333 | 184 | 183 |
+| V13 | 21/285-299, 21/321-340, 26/411-432, 26/449-464, 34/73-96, 34/110-161 | 149 | 149 |
+| V14 | 20/189-210, 20/321-347, 20/580-596, 20/605-619, 24/65-97, 32/65-96, 32/107-157, 32/235-260, 32/275-286, 36/192-213, 36/487-536, 38/51-70, 41/35-48 | 341 | 341 |
+| V14.5 | 13/398-417, 15/2-34, 15/45-68, 15/71-98, 15/119-143 | 130 | 130 |
+
+The two independent reviews of the preceding group Main26 and above with the two family models arrived as [FidEd54a](FidEd54a.md) and [RivEd54a](RivEd54a.md). SHA-256 before wrapping `63546221c55c4a207b98e16466e5e6f89da15a45a9f8f616714304c1acfbcace` and `e3f06e3c46134f8a01ec24369771a953c6aee174b1cec2414019b3bdfdf5829d`. Local preservation `076591fd75ab1f226bd11607b911856877fdd773` after the current index and routing checks over 17,721 paths, nine unrelated notices, author and committer checks passed. These papers await disposition. They were still unopened for interpretation during the five revisions here.
+
+The principal checked the ordered sections, eight fields per Q entry, historical review references, earlier decisions and paths. No response validation or change of authority.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main13R | `efa9f3e95a119b2f5e68cc84559665c258b777667643a5b8c290fefce259f22f` |
+| Rules/Main14R | `6a5a4ac419da284a96adf3e77aa9599c933226b67b0d904ccbe8a92d702c2e55` |
+| Rules/Main15R | `f8b671421d72dc6676ce20bea4df88cecd61601d81c8ca20ba9a1a140b2c2046` |
+| Rules/Main16R | `2d30f7327bdd8862f19019cf0a5dda81b2aecff1d1e8964de2da5f40965d8e20` |
+| Rules/Main17R | `4d8f3eb77df5ec9240346122c799d58ee4c32e2c8884847bb3b0c723088b6100` |
+| Drafts | `cf46715f16344ec245f69060c63e13a34b94a2fc0e701eaa2f3f7f6598905d67` |
+| Production | `33a1f133d655221e8f95e4e6a5b4bfef47778d1952020f8e625ae18eb233aaed` |
+| Judgments | `92cf50305fb6be00a6c6da65e91824476abf4ce2d407e38b9a20ee0aa85d59f8` |
+
+### T25bk · Returning the initiative to the right person, 30 December
+
+After the local preservation recorded in T25bj, the principal read the full 201 and 214 lines of [FidEd54a](FidEd54a.md) and [RivEd54a](RivEd54a.md). All ten model hashes in each receipt match T25bh. Each has its own source record before the drafts. Independent selections following the common 1,209 positions added 500 and 490 positions respectively before comparison. Later returns to the same subjects include the rest of two anthology contributions in the first report. These returns are checks of the admitted readings. They supply no second chronology or independent performance test.
+
+The principal recomputed the reported final reading ranges and checked coverage of the initial windows, excluding keyword hits as such. TEXT by one-based spine and raw paragraph. Fid 3,487 raw and 3,452 nonempty. Riv 3,184 and 3,160. Their union gives 2,983 and 2,959 in numbered books plus 750 and 736 in the two contributions. The total is 3,733 raw and 3,695 nonempty across sixteen books, without subtracting overlap with prior work. The post-preservation check by the principal, 211 raw and 209 nonempty, used the following intervals and the Home Mat entries and dispositions. Four nonempty paragraphs fall outside the pair’s union, V07 S24 P84–85 and V09 S12 P125–126. Including the principal’s check gives 3,737 and 3,699 here.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A03 | 30/316-360 | 45 | 45 |
+| V03 | 19/33-53, 30/236-246, 30/264-274 | 43 | 43 |
+| V07 | 24/84-97 | 14 | 14 |
+| V07.5 | 28/560-577, 28/720-728, 30/72-100, 30/188-200 | 69 | 67 |
+| V09 | 12/125-137 | 13 | 13 |
+| V14 | 12/121-132, 12/203-217 | 27 | 27 |
+
+[Judgments](Judgments.md) records one sequence correction in the new account of the household and the other clarifications. Eight fourth versions and two unchanged third versions. No Q rule promoted, no response result inferred, no historical record replaced. The immediately preceding verification recovered 196 versions of 75 registered papers totaling 18,228,142 bytes by 121 reversals and 7,808 operations.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Family02R | `7e6da8182acadae4a6c358f838507b051c31a8ee8263bac708bc6e22784376f0` |
+| Rules/Main26R | `900df82e4c3fdd90b1b1083b69633f3aa4fcdad4366acb4b4d2c4ede99648a71` |
+| Rules/Main27R | `e7e2b5ca7cdbfdde910f42b6e231a88320237a6d0ac0586821de06f42a73857e` |
+| Rules/Main28R | `4958fe14f4a243d0a04ee72ad2407518a38449094d80fe5ec7ab3dcfbb0a217e` |
+| Rules/Main29R | `5a9de10b4355b621252f99511b13706c9463b1e37c29e1678b43eef8fde4174d` |
+| Rules/Main33R | `ba00dd3793741239bbb6a5949a9da892b377aa5994e62cc3130c46a059ed66bc` |
+| Rules/Main35R | `113faee842ea378ae2a38dc2c41284eef1b12b37bd21e5d250305e60b96b8f6a` |
+| Rules/Main37R | `82d29d53f13ebfab9a5f12f21fc55cc505adcbcf036c76add4845b23917558d3` |
+| Drafts | `3a604c5e05735d774ee6f8085fcc7adfcdf6b6007c78058436928714b7ae508b` |
+| Production | `839b7f48511b992a1f0701c4c60e0202180ba407070652b3790b43da273b6327` |
+| Judgments | `ae7334b3830d3e16e3a3953ba4ad31d966ecc16d91dd20be7f5b7198dd9f1ff5` |
+
+### T25bl · The limits of a reply, 30 December
+
+The principal revised the five operational models for Main08–12 using the standard at T25bh. The 44 Q entries are candidate policies. The decisions they draw on retain their own numbering and limitations. No forecast from an earlier version has been scored on these rules. Main12R reaches OR26.4 following the correction at M12c. The other four reach OR26.3. The preceding check recovered all 204 versions of 75 papers, 18,400,996 bytes by 129 reversals and 7,837 operations.
+
+After reading the earlier models, the principal returned to Japanese passages where changing the order of two actions, the strength of a reply, the person who could know a fact or the ownership of a conclusion could change the result. Examples in [Judgments](Judgments.md) include a correction in the graduation scene, the timing of a photograph, the distinction between commissioning help and recording a favorable response and the limit on a final attempt. These are targeted checks within the same admissions.
+
+TEXT direct by the principal. All eighteen numbered books represented. 3,662 positions, 3,638 nonempty within this return, overlapping earlier readings. The ranges include successful redisplays where a display was incomplete. The window at V11 S9 P28–39 is counted on the successful return only. No additional PAGE_IMAGE coverage.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| V01 | 24/36-66, 26/19-31, 28/201-233, 30/3-26, 34/79-88, 34/114-131, 34/316-323, 37/79-95, 37/210-226, 41/22-45, 41/96-112 | 212 | 210 |
+| V02 | 22/2-12, 24/266-275, 24/296-322, 30/324-357, 32/9-26, 32/125-141, 32/177-191 | 132 | 130 |
+| V03 | 15/35-55, 15/172-195, 15/260-269, 30/650-697, 34/35-61, 39/701-712 | 142 | 140 |
+| V04 | 30/69-106, 34/21-37, 34/47-63, 34/229-240, 36/17-24, 38/17-25 | 101 | 100 |
+| V05 | 20/99-114, 22/40-52, 22/118-144 | 56 | 56 |
+| V06 | 14/125-147, 18/17-49, 23/39-41, 26/302-321, 28/47-61, 32/124-165, 37/77-97, 39/48-69, 39/245-267 | 202 | 200 |
+| V06.5 | 16/20-66, 22/228-244, 25/50-65, 30/203-219, 32/40-49, 34/385-396, 34/587-617, 34/1131-1150 | 170 | 170 |
+| V07 | 21/102-112, 21/174-191, 21/214-222, 24/64-86, 24/100-117, 33/273-304, 33/318-345, 36/178-235, 38/74-92, 38/98-109, 40/64-92, 41/792-812, 41/828-840 | 291 | 288 |
+| V07.5 | 17/29-49, 21/375-382, 21/491-503, 23/9-21, 28/443-455, 28/626-672 | 115 | 115 |
+| V08 | 19/365-408, 21/181-209, 21/344-359, 29/73-124, 29/441-466, 30/23-50 | 195 | 193 |
+| V09 | 12/105-142, 19/41-75, 19/332-419, 30/66-86, 30/94-111, 32/304-335, 34/23-36 | 246 | 246 |
+| V10 | 17/163-174, 20/74-85, 22/102-139, 22/392-419, 22/447-479, 24/207-218, 24/237-259, 24/292-304, 27/151-179, 27/210-215, 30/111-119, 30/127-146, 30/247-268, 30/293-324, 30/372-389, 31/4-49, 31/100-120 | 374 | 374 |
+| V10.5 | 11/262-295, 19/365-390, 19/406-416, 21/19-37 | 90 | 88 |
+| V11 | 9/28-39, 9/49-72, 10/38-57, 10/129-154, 16/106-120, 19/258-282, 22/3-22, 22/93-119 | 169 | 169 |
+| V12 | 20/38-62, 20/89-105, 23/65-103, 23/125-176, 23/280-300 | 154 | 154 |
+| V13 | 21/301-340, 22/52-81, 22/289-312, 26/46-67, 26/108-138, 26/397-431, 26/486-545, 27/3-70, 28/113-130, 28/137-173, 30/1-86 | 451 | 448 |
+| V14 | 12/88-116, 12/140-162, 16/58-96, 16/98-113, 16/138-152, 16/168-202, 16/204-232, 16/276-287, 20/24-70, 20/73-141, 20/165-199, 20/207-225, 20/251-268, 20/313-346, 20/380-388, 36/174-185, 36/201-205, 36/228-234, 36/353-370, 36/414-431, 36/456-464, 36/504-541, 38/8-11 | 540 | 535 |
+| V14.5 | 19/14-35 | 22 | 22 |
+
+The separate fidelity paper on Main18–25, [FidEd54b](FidEd54b.md), arrived at SHA-256 `ff206c2b45c2732c9923e32995cf248bd59002d0d5ab62a50163f2852c2a32c9` before wrapping and was preserved locally at `7341b108dd9214bf23295c3778caf3b5079de93c`. Index and routing checks passed over 17,722 paths with nine unrelated notices. Author and committer checks passed. No reading of its conclusions for the present drafts. Both independent judgments on these five models and on the revised Main12 portrait are still required.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main08R | `87232f6bd3641d323b0676069b5cae06dcd235c1e8ce86fbfaa31069c7730508` |
+| Rules/Main09R | `0fd136ea67c6401ac0ba3922bcfa2a43c1bd891132f547e2d88aa744b34be907` |
+| Rules/Main10R | `ea5be199dccf8663508e24d2d12d80f7f40171d67843204460802ac092a59917` |
+| Rules/Main11R | `1af4b13390417b0c62b2fb8a50c44227227a312b3d6912b18d466993f0617676` |
+| Rules/Main12R | `4abc703f3256fdfba655c275a936c3c4c81019fbe1fdc16e6e68a7b8405e8b2a` |
+| Drafts | `04b414215f6366f3436667c31bb775d8d86265750eb5d185cc7c0b87430ff124` |
+| Production | `138fd81139b750995a03bbbba183f5b1d4ed24496fa32a3a2395c1a0464ee0a0` |
+| Judgments | `39103b54cfda007322d2d9fccd9355db33832cc8b569ff9c18dd4fa21c691654` |
+
+### T25bm · Who can give an answer, 30 December
+
+After the common revision at T25bl all 209 versions of 75 papers were recovered, 18,641,990 bytes across 134 reversals and 7,910 operations. The principal then read the earlier Haruno and Hiratsuka models and returned to the Japanese for the critical distinctions in [Judgments](Judgments.md). Both papers reach OR26.3. Of 39 Q entries, 15 belong to the teacher. Of Haruno’s 24, three belong solely to A01 S25 on separate selection. These are untested candidates. Earlier observations, local applications, exclusions and preserved authorship remain in force within their respective versions.
+
+The verification compares obligations and permissions, the order of an appeal and an offer, responses to being checked by another person, the first and second bids for circulation, ordinary games and refreshments, and the limits of a private account of the same exchange. Close each check at the end of that transaction or its identified counterexample. No extension to a new witness or timeline.
+
+Principal direct TEXT on this return, 4,131 positions, 4,103 nonempty, including 239 in A01. Sixteen numbered volumes represented. Counts overlap earlier readings. Redisplays complete interrupted windows including V06.5 S16, V09 S24 and V12 S13 and S26. At V08 S12 P369 the principal also checked XML and the second of two displayed glyph images, OEBPS/Images/cid-13803.png, SHA-256 `07ae97132c1d417b0ecb12b9e091625b6566cf6dc4829aebfc3d165f2b0b658f`. The first glyph was incidental. Neither is a new page of prose.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A01 | 25/96-120, 25/127-340 | 239 | 239 |
+| V01 | 10/2-35, 12/1-36, 12/84-112, 14/108-116, 14/147-185, 16/8-23, 16/54-72, 17/65-79, 44/70-93 | 221 | 220 |
+| V02 | 14/22-51, 28/103-114, 32/35-61, 40/42-61 | 89 | 89 |
+| V03 | 14/64-99, 14/116-137, 24/184-208, 26/1-66, 39/30-49, 39/872-887 | 185 | 183 |
+| V04 | 18/135-151, 24/389-403, 24/414-448, 43/12-33, 43/84-131 | 137 | 137 |
+| V05 | 24/98-112, 24/128-141, 24/186-205, 26/10-55, 34/245-283, 34/338-358, 36/26-62, 36/74-111 | 230 | 223 |
+| V06 | 14/81-100, 23/67-87, 25/21-66, 25/96-106, 25/199-223, 26/206-222, 28/13-25, 30/185-198, 30/331-369, 30/381-395, 37/132-209, 40/111-128 | 317 | 313 |
+| V06.5 | 16/306-332, 16/355-398, 27/111-129, 27/228-248, 34/510-515, 34/530-542, 34/561-590 | 160 | 160 |
+| V07 | 27/51-94, 29/1-16, 29/37-60, 29/70-93, 41/511-618, 41/639-657, 41/808-815, 41/848-855 | 251 | 248 |
+| V07.5 | 21/296-310, 21/332-352, 21/519-542 | 60 | 59 |
+| V08 | 12/279-319, 12/336-375, 13/61-80, 13/96-116, 15/183-247, 19/93-128, 21/239-284, 22/78-129 | 321 | 319 |
+| V09 | 24/101-144, 26/43-89, 26/97-127 | 122 | 122 |
+| V10 | 17/46-94, 27/22-30, 27/42-56, 27/424-451, 27/459-484, 27/493-520, 27/686-708, 33/23-46 | 202 | 202 |
+| V11 | 12/76-125, 16/315-336, 19/182-232, 19/293-306, 19/333-373, 19/406-442, 22/234-272, 23/131-175, 23/254-272 | 318 | 316 |
+| V12 | 13/61-70, 13/94-116, 13/146-198, 13/318-354, 13/369-409, 26/259-264, 26/277-284, 26/296-306, 26/317-364, 26/393-423, 26/450-521, 27/27-52 | 366 | 366 |
+| V13 | 10/66-104, 12/1-25, 12/68-96, 12/109-136, 12/215-223, 27/11-59, 30/345-373, 30/382-394, 32/15-95, 33/3-43, 34/9-16, 34/52-61, 34/71-96, 34/139-157 | 406 | 402 |
+| V14 | 20/597-620, 24/75-85, 24/107-151, 24/260-336, 24/353-418, 26/27-96, 32/25-50, 32/149-224, 32/239-253, 38/23-51, 40/29-96 | 507 | 505 |
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main06R | `ede472cb8d0b20cf0e78f1cd6bcba119b51dcbf6904853ac62d1df0c1c9ebd6b` |
+| Rules/Main07R | `69faa9dc7cd0c32ac173c317d62843ebc8cb4e48f6243433d2d8d2f988ad9bf0` |
+| Drafts | `a75655b9b80fbb2b3128cfaec20998d44ad97ac353501480f3cbf0a4983bcc9a` |
+| Production | `a9f30328959c91d17f74cdccbec8f8d311e59b571d3bad00c865a28c006e32bd` |
+| Judgments | `10f78c65cf0f7f88616c7baf54a2e05cca1e40680f34bb46d65df570104c5210` |
+
+### T25bn · Separate invitations and the two departures, 30 December
+
+The principal read and compared all 243 and 407 lines of [FidEd54b](FidEd54b.md) and [RivEd54b](RivEd54b.md) after their respective preservation in local commits `7341b108dd9214bf23295c3778caf3b5079de93c` and `6b062979408facf612b504a09b33d6ef37846b53`. Preflight at each index passed on 17,722 and 17,723 paths respectively with nine unrelated notices each. Author checks passed. Saved review bodies match `ff206c2b45c2732c9923e32995cf248bd59002d0d5ab62a50163f2852c2a32c9` and `683057f98112335760296238d7c43c577a659c3408bd417d53760d9704c55e5a` respectively. Each assignment and all eight OR26.3 candidate identities in each receipt match the registered set. Neither participant saw the other's work. The reports describe prior familiarity, indirect histories, unassigned volumes and the boundaries of their source checks.
+
+The principal reconstituted each final coverage set and its overlap with the initial 2,733 positions. F added 500 raw and 489 nonempty before seeing models. R added 494 and 493, including 311 search matches individually inspected. Each made further returns after comparison. The final TEXT counts for F are 5,586 raw and 5,510 nonempty, for R 5,837 and 5,769. Their union across fourteen books gives 5,911 and 5,827 in numbered evidence and 340 and 334 in A03 and A04, total 6,251 and 6,161. PAGE_IMAGE for A02.06 separately. Each viewed B240–242 and B251–287, 40 different images in all. The different stages of inspection are recorded in the returns.
+
+The principal checked the disputed positions, the previously unassigned references identified by R at L263, selected parallel passages in all eight portraits, the affected decisions and ordinary rows and the earlier explanation of the secretary's suggestion. Principal TEXT returns below, 650 raw and 641 nonempty. Of these, V01, V03, V06.5 and V07 add 48 positions, all nonempty, outside the review pair's union, for 6,299 and 6,209 within this comparison. No unexamined search match counted. No new principal image claim. See T25bi.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| V01 | 17/7-8, 28/99-103 | 7 | 7 |
+| V03 | 39/651-656 | 6 | 6 |
+| V04 | 18/295-305, 24/261-273, 36/120-126, 40/188-223, 40/233-251, 40/266-294 | 115 | 113 |
+| V05 | 16/1-11 | 11 | 11 |
+| V06.5 | 25/2-7, 34/238-243 | 12 | 12 |
+| V07 | 16/106-128 | 23 | 23 |
+| V08 | 21/157-167, 21/179-223, 29/290-306, 29/454-483, 29/554-568 | 118 | 116 |
+| V09 | 18/266-281, 18/348-353, 19/10-25, 19/39-47, 19/173-185, 28/145-155, 33/108-115 | 79 | 78 |
+| V10 | 27/337-345 | 9 | 9 |
+| V11 | 16/221-230, 19/80-90, 22/115-154 | 61 | 61 |
+| V12 | 17/58-76, 17/90-98, 17/136-162, 17/164-172, 17/239-251 | 77 | 77 |
+| V13 | 30/220-237, 30/274-286 | 31 | 31 |
+| V14 | 16/468-481, 16/500-509, 18/180-203, 30/13-22, 31/56-84, 31/90-103 | 101 | 97 |
+
+The eight fourth versions retain all Q identifiers. See [Judgments](Judgments.md) Ed54b for dispositions. The supporting drafts had one phrase changed apiece. To recover [Ordinary](Ordinary.md) at entry, on L839 replace ‘DS reports prior email and suggests club activity. NI Hachiman supplies the link to soccer.’ with ‘DS reports prior email and suggests practice.’ for SHA-256 `ad21ca62b729d2c030535042a7117236d277bb3a8e45cb1dc64575bcc6cbd7b2`. In [Company](Company.md) L46 replace `then suggests club activity. At P21 Hachiman supplies the link to soccer. See [the correction to 25.01](Judgments.md).` with ‘then suggests practice.’ for `fdb3486cdfb2487692479d31b8fe63af13ccc0a32f7a65281df08f2a0cbf3426`. Earlier Git material and independent returns stand. The recovery check immediately before these changes reproduced 211 versions of 75 papers, 18,871,007 bytes, by 136 reversals and 7,942 operations.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main18R | `725d1f742a05379516be1f80be5f2b7c17ca6150ce9d34836c1af3318706c563` |
+| Rules/Main19R | `7a75b29149f2b8967439008cc77e81c18eba56e1cf79617c176638c4758cff89` |
+| Rules/Main20R | `17b8e215a1da19d706a0e52c2abb7948f2d1f67a3bc6e227dcec7a025435a66f` |
+| Rules/Main21R | `8ba68b3c3673412c9e04ee6c49a9f472e5793e172acda184ef90ee949e0f8cad` |
+| Rules/Main22R | `5032d9d3eccffcdacafe96ab0b89c7ae52c1255fe0c745b1442e7d0c32aa50f2` |
+| Rules/Main23R | `1a75389d7cfd8b10b051e7b0f94c4aff5fb4e8b8c65d32b28ed1218196c7eef0` |
+| Rules/Main24R | `18178d527153966ec0ddb090ae585054739d53a5904eb8424fc80be7d4685d6f` |
+| Rules/Main25R | `ec646a79abb19a1b5b989fe303173e84320fb4d893005ded646c9134dba7dde1` |
+| Drafts | `0855b922b1cc7bf25f6e688656298019a814141ed5cd493432bb4eea8b20952c` |
+| Production | `16ed7df6ed3f91d133ec3d61083d3b0ef119faa4dee1dd9b5b15d3517e3874ed` |
+| Judgments | `82eb6927a4c19ccf52fe5b8929d9223189d4fc1fa649e02c68fb2bb3ae406cc7` |
+| Ordinary | `cdad58432a77c3d887b2e653f754a877f2b3d4923bcccf3df5d9444a1dd6eac8` |
+| Company | `f3acab2ba17cadfc67f301b0ff2193caa04994b3e8278fd0483c3473728488f8` |
+
+### T25bo · What a visitor can ask of Komachi, 30 December
+
+The principal recovered all 219 versions of the 75 papers after T25bn, 19,126,341 bytes by 144 reversals and 8,016 operations. The principal also recovered the two supporting files by the stated substitutions. In a separate return begun before that adjustment and completed after it, the principal read all of Main05R OR26.2, checked the numbered and two distinct supplementary sets below and revised the presentation for use. The new OR26.3 submission maps 230 numbered and 24 supplementary candidate decisions to 162 Q entries. Q1–138 use numbered evidence subject to each cutoff. Q139–152 belong solely to A02.06, Q153–162 to A04.07. Preserve all 60 other observations as observations. No exercise or respondent results. See [Judgments](Judgments.md).
+
+The principal checked the actual sequence of a request, another person’s initiative or resistance, access to the answer, the timing of explanations and changes in language under pressure. Each check stops with the relevant decision, strongest local objection or comparison needed to distinguish the choices. The same scenes serve more than one purpose. The additional readings remain inside the existing R and bounded T work. This is a return to particular decisions under the existing admission boundary. No new reading units.
+
+Principal direct TEXT for this comparison has 7,916 distinct positions, 7,851 nonempty. Of these 7,487 and 7,425 are in the eighteen numbered books and 429 and 426 in A04 S32. Repeated views complete interrupted passages and clarify paragraph references after changes of volume or section. The ranges below include every explicit S/P reference in the evidence fields of these Q entries. This scope does not claim a new check of every reference to earlier work elsewhere in the document. Counts overlap prior work. PAGE_IMAGE has 48 scan pages at A02.06 B240–287 in order and the list in V09 S11, OEBPS/Images/i-0018-0019_01.jpg, SHA-256 `e0cabf6a2c04c73d234c90562c3dee59a7500fabf0fc7a58f5536d37e15b8da3`. The latter checks the presentation of a request only. The A02 return uses the [same local scan](A02scan.md) checked directly page by page.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A04 | 32/3-22, 32/45-77, 32/104-178, 32/200-241, 32/243-301, 32/321-427, 32/437-458, 32/469-539 | 429 | 426 |
+| V01 | 32/2-20, 32/36-62, 32/89-104 | 62 | 62 |
+| V02 | 26/19-28, 28/6-26, 28/48-69, 30/82-141, 30/202-220, 30/263-277, 38/190-202, 38/235-271, 38/306-326 | 218 | 214 |
+| V03 | 10/13-34, 12/1-25, 19/18-54, 21/15-37, 21/57-73, 22/85-105, 22/174-196, 39/298-335, 39/386-403, 39/428-442, 39/525-542, 39/611-617, 39/630-646, 39/651-680, 39/893-906, 39/938-967, 39/985-991 | 362 | 360 |
+| V04 | 11/4-18, 11/41-86, 14/42-80, 14/103-111, 14/139-153, 16/6-21, 20/64-78, 20/95-114, 24/77-99, 34/88-130, 34/184-210, 34/235-254, 43/118-125 | 296 | 295 |
+| V05 | 10/2-49, 10/62-86, 10/101-110, 12/3-12, 12/39-49, 16/120-139, 16/161-180, 16/197-216, 16/237-245, 28/21-85, 28/108-196, 30/46-85, 30/104-124, 34/69-85 | 405 | 403 |
+| V06 | 34/15-67 | 53 | 53 |
+| V06.5 | 18/197-241, 18/251-303, 18/332-381, 34/205-271, 34/276-379, 34/457-490, 34/496-514, 34/527-592, 34/609-648, 34/710-777, 34/838-866, 34/885-898, 34/936-951, 34/976-997, 34/1004-1069, 34/1072-1090, 34/1099-1126, 34/1140-1243 | 844 | 836 |
+| V07 | 20/72-115, 41/144-181, 41/190-267, 41/273-304, 41/329-345, 41/438-445, 41/485-495, 41/511-597, 41/618-645, 41/665-674, 41/695-753, 41/848-882, 41/999-1007 | 456 | 453 |
+| V07.5 | 12/10-55, 12/289-323, 14/51-80, 14/86-110, 14/121-174, 14/225-257, 16/1-15, 16/41-62, 21/8-40, 21/100-118, 21/168-211, 21/289-339, 21/407-410, 21/516-545, 23/1-32, 31/18-27 | 483 | 473 |
+| V08 | 9/44-122, 9/129-161, 19/65-94, 27/57-167, 29/1-14, 29/23-45, 29/130-143, 29/175-305, 29/317-398, 29/437-620, 30/8-24, 30/346-380, 30/408-429, 33/162-179 | 793 | 786 |
+| V09 | 12/3-31, 15/300-321, 17/1-59, 19/286-294, 19/381-392, 28/14-49, 30/197-207, 34/23-55 | 211 | 207 |
+| V10 | 10/11-103, 10/124-155, 12/1-48, 12/63-114, 12/126-166, 12/173-198, 12/232-297, 15/3-113, 15/125-139, 20/3-5, 27/233-313 | 568 | 564 |
+| V10.5 | 22/3-109 | 107 | 105 |
+| V11 | 9/41-48, 9/231-237, 15/33-71, 23/307-396, 26/3-19 | 161 | 161 |
+| V12 | 15/9-56, 17/187-376, 19/1-31, 23/186-279 | 363 | 359 |
+| V13 | 19/29-96, 19/100-184, 30/92-132 | 194 | 192 |
+| V14 | 10/22-181, 27/3-102, 36/546-547, 37/13-145, 41/39-126 | 483 | 481 |
+| V14.5 | 9/22-87, 10/21-95, 11/40-47, 11/64-68, 13/1-28, 13/51-123, 13/135-187, 13/223-240, 13/243-275, 13/307-314, 13/325-417, 15/1-178, 19/39-48, 21/1-36, 21/44-94, 21/126-404, 21/407-506, 21/526-612, 23/248-271, 25/1-70, 25/74-206 | 1428 | 1421 |
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main05R | `254226e4ce2cb58b73a719fb52d5252cf938b31dd0d3b36f50e63863c5b34e48` |
+| Drafts | `2959cbb49c128a1df7fc1a60dc2b6d20c8f6e12189a99473f54054262724b791` |
+| Production | `9f37a4b35ae72dd33de32ac5bae0f06ec65ec6460f9182579a3f357e72d2b253` |
+| Judgments | `550a7d12ae47d9c6b6ab627a5234ebe172dcb3be36c1830f54ef91ef26a51158` |
+
+### T25bp · Limits of a second occasion, 30 December
+
+The principal read [FidEd54c](FidEd54c.md) and [RivEd54c](RivEd54c.md) in full, 252 and 284 lines, after their preservation in local commits `8766ab2ce91f1c16f6bc8347d61e2133bfb498cf` and `018295bbb6617ceb3e79591fcd0802ecb4041725`. Review body SHA-256 values `87fee6ad1c783ec352526f2934e0b81878c2885038fb3d936307e843e816577f` and `bdd499c60710c7bd0866c0aa6fe1d81ab6d58c0f141f74ad3f6f73869a7eac11`. The former commit also preserves [FidM02b](FidM02b.md). [RivM02b](RivM02b.md) follows at `3e67ee0e5153f52de846cb835bdcdd4aef8f90d8`. Preflight passed on 17,725, 17,726 and 17,727 index paths with nine unrelated notices each. The author checks passed. This transaction concerns only the Ed54c returns. The principal matched both assignments and all five OR26.3 identities and replayed each receipt of inspected text, including the original 2,465 positions. Before comparison F added 444 positions, 433 nonempty, and R 427 and 419. The reports preserve the additional returns after comparison.
+
+F inspected 10,144 positions, 10,045 nonempty, and R 8,341 and 8,269. TEXT union across thirteen numbered books and A01 gives 10,074 and 9,975 numbered and 352 and 346 supplementary, hence 10,426 and 10,321 in all. For A02.06 PAGE_IMAGE both read B240–242,253,257,270,279–287. F additionally read B276–278. The union is 18 images. The review pairs for M13,15,16,17 supply earlier independent evidence for the particular unassigned windows identified in [Judgments](Judgments.md). Keep the newer reports' exclusions. The principal returned to the challenged windows, the earlier reviews and supporting rows, including the V04 S38 P132–133 ruby in XML. No further image count. The 1,096 positions below include 1,090 nonempty. Of these 338 and 334 lie outside this pair’s union. The combined check gives 10,764 and 10,655, counting a position once and excluding discovery hits alone.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A01 | 25/276-301, 25/306-339 | 60 | 60 |
+| V02 | 9/34-44, 11/1-5, 38/117-121 | 21 | 21 |
+| V03 | 26/44-66, 26/93-100 | 31 | 31 |
+| V04 | 30/60-103, 32/9-22, 36/90-109, 38/116-137, 40/162-190, 40/266-289, 40/318-329, 43/114-124 | 176 | 174 |
+| V05 | 16/201-208, 34/300-329 | 38 | 38 |
+| V06 | 14/117-154, 30/403-410, 32/71-87, 37/61-71, 40/103-111 | 83 | 83 |
+| V06.5 | 20/23-45, 20/161-178, 23/151-214, 23/293-315, 23/380-411, 25/75-83, 25/96-103, 25/113-118, 27/280-314, 27/325-339, 30/154-163, 30/167-176, 30/181-194 | 267 | 265 |
+| V07 | 17/242-256, 24/96-108 | 28 | 28 |
+| V07.5 | 12/262-271, 12/299-304, 21/158-163, 24/21-42, 26/193-199 | 51 | 49 |
+| V08 | 21/234-250 | 17 | 17 |
+| V09 | 18/330-336 | 7 | 7 |
+| V10 | 27/370-389 | 20 | 20 |
+| V10.5 | 17/78-91 | 14 | 14 |
+| V11 | 19/47-58 | 12 | 12 |
+| V12 | 17/32-40, 17/124-128, 23/202-212, 23/312-319, 26/341-349 | 42 | 42 |
+| V13 | 21/222-233 | 12 | 12 |
+| V14 | 10/194-199, 20/170-184, 20/578-589, 20/603-616, 24/65-97, 24/116-122, 24/284-295, 32/193-202, 32/213-222, 32/240-260, 36/483-532, 38/53-69 | 207 | 207 |
+| V14.5 | 10/49-58 | 10 | 10 |
+
+The previous complete recovery reproduced all 220 versions of 75 papers, 19,611,110 bytes from 145 reversals and 8,037 operations. The new versions retain all local identifiers and untested status. No direct source is embedded in the recovery record beyond the papers’ brief analytical readings.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main13R | `cdb2d04bb2d327dc76816ce4d0c593ab1f07f66e8a987ea6d4b828c107272469` |
+| Rules/Main14R | `90203c398e7178da81125aa5ed62429d8d420f30a7aafbed0e01d099e4e38016` |
+| Rules/Main15R | `0aba0352dc5b5eab8277855d19509a736fc2bc07854272d47432044944137761` |
+| Rules/Main16R | `71c66ba0d671fa81dab97f994b3963ef5196445fc6d18573b90544960c97addf` |
+| Rules/Main17R | `1182dd7e899e0bd7db3a64e870ebf861a64da9f2579e86b97018c972959885b4` |
+| Drafts | `da1104648601f9a40d82708512c08005d99d4cd3421d1660191cb1badf3a1222` |
+| Production | `9282e977bd35417ad8755305d9d509d86fd1a53035d102696597b187e6cc6b9e` |
+| Judgments | `ce2e1e8684d298cdc92f67faaca0da4170a9d93ff9b97a026aeb31d73e15bcb4` |
+
+### T25bq · What the question asks her listener to do, 30 December
+
+After T25bp the principal verified all 225 versions of 75 papers by 150 reversals and 8,116 operations, 19,811,305 bytes. The principal read Main04R OR26.2 and returned to the Japanese at the proposed decisions, including adverse comparisons, actions interrupted or mistakenly attributed, access to another person's response, direct and imitated speech, institutional limits and ordinary costs. This review remains inside the existing R and bounded T work. No new admission, sequence of reading units, response test, exercise result or change to a historical forecast. The upstream check at 11:29 UTC found main still at `c5174f3ec8a9e00e6c2d9d1eece95210a9414045` and the dedicated remote still at `b2f78e1afc4c358ad5721c6348d50802c6a2a915`.
+
+[Main04R](Rules/Main04R.md) OR26.3 retains 608 decisions, 527 candidates and 81 observations. Q1–367 give applications from the numbered books with the festival at Q301–317 outside frozen A–E. Q368–386 use only A02.06. Q387–414 use only A04.07. Of the 414 entries 49 are observations alone. Where an observation limits a candidate, it remains at D0. See [Judgments](Judgments.md). These are principal dispositions before independent checking.
+
+The principal's TEXT below comprises 11,472 distinct positions, 11,366 nonempty. The ten numbered witnesses contribute 10,933 and 10,833 respectively. A04 S32 contributes 539 and 533. All explicit S/P references in the Q evidence fields fall within this return. The figures include supporting and disconfirming windows, count overlapping views once and overlap earlier returns. They do not assert a fresh check of every historical cross-reference elsewhere. PAGE_IMAGE includes all 48 images B240–287 in the [A02 scan](A02scan.md) and five distinct numbered assets used for evidence below. The V10 glyph appears in three contexts, S20 P184, S27 P337 and S30 P384. XML and ruby distinguish the contexts. Five other V10 images displayed alongside it carry no independent claim. Hashes identify source assets only.
+
+- V10 S20 images/00013.jpeg `c5507a7dceaf6af2b4a070056da86a4c1451bc0fdbd31fb7bb094e6d27481dba`
+- V11 S18 images/00013.jpeg `dcead142417c09cef692349cd1422daf22cdfb92ae9615e1582a250d12aa3579`
+- V13 S15 item/image/i-0093_01.jpg `4929062dd24b8c42af6d118400af2d89f33e55084ecdb2c4624dcaa730eb11e9`
+- V14 S21 item/image/i-0237_01.jpg `fc2432a9559fee98b1948cb103f4659c0be27ea3a6785a36cd03e5daa546fb78`
+- V14.5 S17 OEBPS/Images/image00196.jpeg `75154619865467a96140ee067120abb8f3bb5b628f8ccfca98d2d886e31e9681`
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| A04 | 32/1-539 | 539 | 533 |
+| V07.5 | 28/625-671 | 47 | 47 |
+| V08 | 10/23-36, 12/37-48, 12/59-88, 12/104-133, 12/147-166, 12/184-189, 12/239-252, 16/67-75, 16/79-104, 16/116-152, 16/162-169, 18/9-21, 18/29-50, 21/5-51, 30/63-130, 30/144-244, 30/318-357, 33/4-83 | 577 | 575 |
+| V09 | 12/296-306, 14/1-63, 14/77-158, 15/10-48, 15/52-78, 15/111-126, 15/130-295, 18/65-84, 18/96-121, 18/133-204, 18/242-264, 18/343-363, 19/38-69, 19/101-118, 19/125-193, 19/220-226, 20/19-47, 22/1-26, 22/55-71, 22/133-148, 22/168-175, 27/199-208, 27/239-252, 28/104-144, 28/203-210, 28/230-249, 28/273-284, 28/296-373, 28/398-411, 28/438-463, 30/9-58, 30/94-121, 30/162-189, 32/9-16, 32/243-285, 32/298-342, 32/346-418, 33/3-206, 33/237-365, 33/444-455, 33/495-553, 34/1-21, 34/54-83, 34/104-132, 34/145-184 | 1810 | 1796 |
+| V10 | 20/179-248, 20/267-332, 20/347-446, 22/147-176, 22/197-251, 22/256-338, 22/413-462, 27/23-32, 27/317-357, 27/416-435, 27/447-451, 27/488-531, 27/653-668, 30/73-105, 30/367-394, 31/52-60, 31/86-123 | 698 | 696 |
+| V10.5 | 9/11-47, 9/83-96, 9/128-196, 9/238-262, 11/1-12, 11/40-47, 11/61-73, 11/90-99, 11/115-127, 11/141-177, 11/194-275, 13/42-96, 13/102-197, 13/206-239, 15/1-81, 15/87-204, 15/208-315, 15/319-384, 17/35-205, 19/4-30, 19/39-94, 19/98-305, 19/311-355, 19/362-422, 21/1-128, 21/154-159, 21/282-286, 21/297-329, 21/340-408 | 1687 | 1671 |
+| V11 | 9/141-324, 10/3-35, 10/38-87, 10/119-160, 12/3-43, 12/58-106, 12/110-146, 12/155-215, 13/82-85, 13/118-248, 15/1-16, 16/3-135, 16/145-218, 16/222-363, 17/3-4, 17/35-57, 19/1-12, 19/27-34, 19/138-145, 19/246-251, 19/260-275, 19/301-308, 19/319-349, 22/18-55, 22/276-295 | 1169 | 1159 |
+| V12 | 20/319-381, 22/1-69, 22/80-149, 22/151-238, 23/304-481, 25/1-121, 25/152-183, 25/256-321, 26/3-50, 26/212-438, 27/14-32 | 981 | 969 |
+| V13 | 13/26-439, 14/3-26, 16/1-28, 17/8-103, 19/1-10, 19/55-61, 21/64-79, 22/113-171, 26/94-111, 26/179-206, 26/360-387, 26/409-409, 28/62-74, 30/266-273, 30/289-307, 32/32-51, 34/151-189, 34/211-236, 34/266-266 | 855 | 846 |
+| V14 | 12/119-126, 12/160-170, 12/207-219, 12/222-251, 14/1-44, 16/27-35, 20/120-209, 20/271-491, 20/506-596, 20/628-703, 22/1-46, 22/145-181, 22/205-245, 24/1-45, 24/56-106, 24/148-153, 24/183-211, 31/1-148, 32/15-36, 32/199-214, 32/253-286, 36/130-138, 36/157-386, 36/400-456, 36/549-606, 37/1-145, 38/8-20, 38/91-120, 40/119-145, 41/1-22, 41/55-125 | 1730 | 1709 |
+| V14.5 | 11/38-47, 13/25-48, 13/57-104, 13/110-207, 13/221-234, 13/243-274, 13/286-417, 15/1-26, 15/38-178, 16/1-123, 18/1-22, 21/180-506, 21/526-638, 23/131-166, 23/237-271, 25/1-73, 25/82-206 | 1379 | 1365 |
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main04R | `f60c1dceca67dad3e3db72d423a9c4bcbe20475de0ec39f951f152fdfc93fb60` |
+| Drafts | `20f199dee4a81f9d8da0ea0e3541e5d305a3922d056a031c18b969fc5b4e104e` |
+| Production | `056e4f857b4767deb9423ba27063b4a81ebbd28301703b65430becdc7796c2ce` |
+| Judgments | `eba956f3b175540e13482ef66858a2209e0a26237a9d94230f25e673d42fb787` |
+
+### T25br · Train seats and taxi companions, 30 December
+
+The principal read both [FidEd54d](FidEd54d.md) and [RivEd54d](RivEd54d.md), 441 and 287 lines including their inspection receipts. They were preserved at local `c0fac1f9ac2a67c05054b0c4bd10a29f4e551580` with [FidEd54e](FidEd54e.md). The two Ed54d bodies match `9d0c9fbdd0e736043703245e6f01d11b5656e9b2d7be87de1adbac2ad193f05a` and `7930760ac7e897dd2fde752445b689d07ee6ed7b017074e07cd6c50a1f92eb96` respectively. Preflight passed on 17,730 index paths with nine unrelated notices. The author check passed. For both readers the assignment digest, five model identities and fourth portrait of Ebina match the designated versions. The reviews are independent of one another. Each saw the assignment before the Japanese and recorded an initial reading before seeing any draft. Both report familiarity and limits.
+
+The principal replayed the three sets within each receipt and the unions. Both cover the same 3,662 assigned positions, 3,638 with text. F adds 498 and 488 independently before comparison and 7,280 and 7,187 afterward, total 11,440 and 11,313. R adds 453 and 449 independently, then 5,170 and 5,124, total 9,285 and 9,211. Use 453 from R L55–68 and L226. The reference to 500 at L228 does not agree with the ranges. It has no effect on the verified union of 11,958 and 11,819 across eighteen numbered books. Uninspected search hits do not count.
+
+The principal checked the disputed positions and adjacent turns in Japanese, selected passages in the four earlier portraits, the Ebina portrait in full, earlier versions of the taxi passage and related claims in the other papers. The six XML checks on V07 S33 P102,115–116,118,120,128 overlap the TEXT returns below. Of 1,240 raw and 1,233 nonempty positions, 42 and 41 are additional to the pair's union, for 12,000 and 11,860 distinct in this comparison. No new admission or sequence and no image count.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| V01 | 28/281-304 | 24 | 24 |
+| V02 | 22/31-41, 34/33-66, 34/80-120 | 86 | 84 |
+| V06 | 18/43-52, 21/149-164 | 26 | 26 |
+| V07 | 21/90-115, 23/235-247, 23/264-279, 33/94-143, 33/301-345, 36/45-76, 38/72-100, 40/46-78 | 244 | 241 |
+| V08 | 19/365-395, 21/191-245, 21/300-355, 22/17-36, 29/101-125 | 187 | 187 |
+| V09 | 19/35-75, 19/312-337 | 67 | 67 |
+| V10 | 22/91-112, 27/138-166, 30/125-146, 30/178-190, 30/209-216, 30/293-349, 30/369-397 | 180 | 180 |
+| V11 | 9/47-72, 10/132-143, 22/92-119 | 66 | 66 |
+| V12 | 23/150-175, 23/280-301 | 48 | 47 |
+| V13 | 21/284-297, 21/302-314, 21/322-343, 22/44-55, 22/61-84, 26/384-399, 26/409-431, 28/139-173, 30/1-15 | 174 | 174 |
+| V14 | 12/94-113, 12/145-162, 16/163-203, 20/54-64, 20/87-113, 36/350-370 | 138 | 137 |
+
+The [judgments](Judgments.md) trace the passenger error to a change after the first review. Both fourth versions for Ebina move to fifth versions. Main08R–11R move to fourth versions. All local identifiers remain available. In [Ordinary](Ordinary.md) L31 replace `M02.34a P44–120, V04 S30 P11–37 | DB, S. Hachiman interrupts his reading in the clubroom. Yui had called him there.` with `M02.34a P49–120, V04 S30 P11–37 | DB, S. Yui interrupts reading.` to recover the preceding draft, SHA-256 `cdad58432a77c3d887b2e653f754a877f2b3d4923bcccf3df5d9444a1dd6eac8`. The prior recovery check verified 226 versions of 75 papers, 20,753,290 bytes, by 151 reversals and 8,135 operations. The independent texts remain as submitted.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main12 | `2ebe3cec6522708fcef1e475f2020b9db2baaa83ee1681c2400dcc6666cb3321` |
+| Rules/Main08R | `150b46236620973341656b30c84b5f2e421842f6e5381c5ef7981bb8463bd1c8` |
+| Rules/Main09R | `36f9f0a32f5e908691a7bd757856bad16cbb1ea6ff7a82f13afa851421c69ce6` |
+| Rules/Main10R | `5cc14117aa4931b5540c811ae2a379350d445626366fe187fd9725087758fb6e` |
+| Rules/Main11R | `54c9c8e0d5c73572cd8658d140d454cf42566f910e7c49521d5d5c0d982bc999` |
+| Rules/Main12R | `03aa6e447e67d4249b629bf8eb35512936a77f38600fcc3f4af500177568fef2` |
+| Drafts | `479c51cbcc27d08dbed7154b6d3e5d7adcaac1dcddc188a5adb3a5632ae37381` |
+| Production | `aea710257092de271a6056f685963c2863b9864c74c57062b8df548aff5498a1` |
+| Judgments | `36d191de27f4054333b26fd56c98ea967e307f7c4a9a291c3e9d36c002ac45a7` |
+| Ordinary | `41bee0ef051881da766c2c25183bb448b83f180652791f44ea1b3ef022b92ef5` |
+
+### T25bs · Who stays to hear the answer, 30 December
+
+The principal read [FidEd54e](FidEd54e.md) and [RivEd54e](RivEd54e.md), 305 and 297 lines including the receipts. The first is preserved at local `c0fac1f9ac2a67c05054b0c4bd10a29f4e551580` with the two Ed54d reports. The second reached `1e0d1b0b7d229caff0cddb47992a625a50932ba3` after a preflight on 17,731 paths with nine unrelated notices and a successful author check. The review bodies match `6d84ba756b1aee701f108a53a6155efa87482fdf549ec4cf17053aa51069c1c2` and `b019bf4caf415723501daf0ed54ea76e87fc773271d6e920c515bdab09833a93`. The two packets and both third versions match their recorded digests. The separate contexts each completed a direct record before opening either paper. Both saw the assignment. Neither excludes prior familiarity with the work.
+
+The principal checked the three sets per reader and their union. Both covered the 4,131 positions of T25bm, 4,103 nonempty. F added 498 and 488 independently, then 2,738 and 2,714 on comparison, for 7,367 and 7,305. R added 470 and 462 independently, then 1,654 and 1,649, for 6,255 and 6,214. The 478 search hits in R supply no extra coverage. Both checked the embedded writing at V08 S12 P369 directly. The union is 7,815 and 7,749 across sixteen numbered books and A01 S25. In A01 alone the common assignment was 239, F reached 270 and R 245, union 270, all nonempty. Do not import this episode into the teacher's model.
+
+The principal returned to 179 positions in the four books below before an automatic approval check prevented a further display. These 179 are all in the pair’s union. The proposed repeat at V07 S41 P547–568, V10 S27 P493–520, V12 S13 P193–214,315–335 and S26 P253–269,323–350 and V14 S24 P289–303 receives no additional credit. All 153 positions are in the earlier principal inspection record and in the pair's direct coverage. The decisions in [Judgments](Judgments.md) use those existing readings, including T25bm, the new independent evidence and the relevant passages of the portraits. No fresh visual, XML or sequence credit.
+
+| Witness | S/P, inclusive | Raw | Nonempty |
+|---|---|---|---|
+| V03 | 24/183-200, 26/48-65 | 36 | 36 |
+| V06 | 37/139-170, 37/190-218 | 61 | 61 |
+| V07 | 41/511-541, 41/918-944 | 58 | 58 |
+| V08 | 21/257-280 | 24 | 24 |
+
+Both OR26.4 versions keep the 39 Q entries and their untested status. The V10.5 publication scene and V14.5 references were outside this review assignment. See [FidM07](FidM07.md) L80–84,267–281,367 and [RivM07](RivM07.md) 18,20,55,94 for the earlier checks on the heater, permission, final review, temporary use and subsequent thanks. [FidM06](FidM06.md) 19 and [RivM06](RivM06.md) 142 leave later absence open. No inference from silence across the whole of V14.5. The preceding recovery check reproduced 232 versions of 75 papers, 21,023,893 bytes by 157 reversals with 8,229 operations. The two independent assessments remain intact.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main06R | `95e272d54d6b8d4841bcced283918a51a40d48cd6865a498aec65da5c2409ed3` |
+| Rules/Main07R | `64cf7f1a3ad93d2dff2d9e3c494f47ee3535e563c202263b6fe6566b015d45de` |
+| Drafts | `681b17ca8c7cd8172699a9d11b617062119fbc549a34e3c237ecf596e28ed0cb` |
+| Production | `23c1e617752aba7ccb495c5f65431d7846fae17a3054e2e0cb1277ed41945a05` |
+| Judgments | `e418c440f71b103ab84a1e1472b985a46d56e1f54effe8c01a17cb5e75bea1c5` |
+
+### T25bt · Whose points, whose position, 30 December
+
+The principal read the two detached assessments of Main05R OR26.3, [FidEd54f](FidEd54f.md) and [RivEd54f](RivEd54f.md), 451 and 424 lines including inspection receipts. R was preserved at local `29b3e38af6ee03e0a0a7a232b4ec4d86bbcb6995` and F at `2bf0443e26d75a9d1aebc86605b7cb7bbd0840e8`. The preflights passed on 17,732 and 17,733 index paths respectively, each with nine unrelated notices. Both author checks passed. F's body matches `3a438c917f97288b26a21b4a887f4efca81d22e02a6858576df9671f685ebd9c`, R's `4175895ae836ce95ad2fe610ed43e6dbc65d7cb16281744b1dcbfe9bc83468bf`. Assignment hashes, original witnesses and candidate identity checked. Each reader made a source record before seeing the candidate. Each had the detached assignment and reports limits to unfamiliarity. No other review, earlier submission, portrait or evaluation was part of either comparison.
+
+Both readers addressed Q1–162 individually. F has 106 PASS and 53 PASS_WITH_BOUND. R has 125 and 34 respectively. Each called for three returns. The union is Q4,24,39,125. Additional concerns about the supporting material, ranking of alternatives, register and supplementary scope are adjudicated with them in [Judgments](Judgments.md). There is no vote on an inference. Each label concerns documentary support for this version, never response success.
+
+**Inspection.** The principal reproduced the assigned set of 7,916 positions, 7,851 nonempty, and both sets of independent and subsequent additional positions. F adds 495 and 473 independently, 4,025 and 3,969 afterward for 12,436 and 12,293. R adds 496 and 486 independently, then 325 and 309 in 5,016 and 4,961 revisited or additional positions, for 8,737 and 8,646. The 451 search hits do not count separately. Their union is 12,578 and 12,424. The eighteen numbered books contribute 12,099 and 11,948 and A04 S32 contributes 479 and 476. Each inspected the V09 S11 list and A02.06 B240–287 directly before comparison. These are the 49 separate images of T25bo, counted once in the union. Repeats and overlapping XML checks add nothing.
+
+**Basis for the present decisions.** The principal used prior direct Japanese inspection, including the full Q evidence return at T25bo, both new Japanese readings as reported independently, identified passages of the earlier reports, [portrait](People/Main05.md) and [ordinary ledger](Ordinary.md). No new principal display or new coverage claimed. The account below lists the positions checked against existing inspection records for the revisions and controls. All 808 occur in both the principal's prior windows and the reviewers’ combined windows. Of these 713 are within T25bo and 95 in earlier or other principal readings. No text count for the two A02 visual checks on service and the appearance of agreement.
+
+| Witness | Existing positions used for comparison, S/P |
+|---|---|
+| V02 | 28/67-74, 30/100-137, 38/235-271, 38/311-319 |
+| V03 | 39/318-335, 39/810-811 |
+| V07.5 | 21/106-113, 14/161-174 |
+| V04 | 18/203-247, 32/9-23 |
+| V05 | 30/60-85 |
+| V06 | 34/15-57 |
+| V07 | 20/80-83, 41/585 |
+| V06.5 | 16/250-251, 34/217-218, 34/615-621, 34/1154-1165 |
+| V08 | 27/57-157 |
+| V09 | 20/23-25 |
+| V10 | 10/53, 10/58, 10/66, 10/81, 12/145-166, 12/258-268, 12/288 |
+| V11 | 23/22-37 |
+| V12 | 17/274-300, 17/312-324, 17/352-358, 19/4-5, 19/22 |
+| V14 | 20/176-182, 27/62-95, 37/98-145, 41/39-82 |
+| V14.5 | 10/74-77, 10/82-83, 13/80-89, 21/63-76, 21/535-536, 21/609-610, 23/248-271, 25/32-70, 25/168-179 |
+| A04 | 32/214-239, 32/247-276, 32/288-298 |
+
+The revised version keeps 153 states, 162 Q entries and 314 numbered and supplementary decisions. The 254 candidate decisions now lead back to their applicable Q entries. Four have two links, giving 258 in all. The other 60 are observations. Q102 retains its identifier with a narrower heading. The preceding recovery reproduced all 234 versions of 75 papers, 21,254,687 bytes, 159 reversals and 8,283 operations. Earlier authorship, exposure, results and caveats remain at their own dates. No change in standing.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main05R | `2cdeb4fc84fbe5d0ad77793519b3f8b46dc6a058727751da0a8258f19872096f` |
+| Drafts | `51f9fcc9ca00f5c49240c6ed0643b596cdc8d8900bd3ac964296c2d9165297b0` |
+| Production | `3e4aa27f4cad8c0ab60383aab3bc57772c1e0c0160160a45bd618df2d297a2f5` |
+| Judgments | `bdb122412e7fa3c3fd6a557a82b8ac14f1847727e7cc429b80ec4e63bedc937e` |
+
+### T25bu · A question with time to answer, 30 December
+
+After separate preservation on the local review line the principal read the two complete reports on the second Yukino submissions, [FidM02b](FidM02b.md) at `8766ab2ce91f1c16f6bc8347d61e2133bfb498cf` and [RivM02b](RivM02b.md) at `3e67ee0e5153f52de846cb835bdcdd4aef8f90d8`. The author and preflight checks passed at both commits, 17,725 and 17,727 index paths and nine unrelated notices apiece. The bodies of the reports match `a894fa2b28f4b233291e645a7373d77a527ff41acd22c2f33c7f6359885fd018` and `a4b12196cdfa44c2a4f7e97f1e0cb556df6c67f2aa39c76ad5d0bc012fb3e6d0`, 1,055 and 1,002 lines with receipts. Assignment and candidate hashes at T25bd checked. Each reader made an independent first record before opening either working paper, then read both complete papers and made further returns to the evidence. Neither saw the other's work, the prior versions, the historical authorities or any sealed evaluation. They report recognition and limits to independence of expectation. The separate literary reading stands at T25bg.
+
+Both addressed all sixteen proposed policies, the 226 changed decisions and the 46 changed states among 48 rows in the supplied ranges. Both give limits on unchanged material. For the 226 F reports 175 PASS and 51 PASS_WITH_BOUND. For the sixteen substantial policies F reports sixteen PASS_WITH_BOUND, R fourteen PASS and two PASS_WITH_BOUND, KQ2 and KQ16. These judgments concern evidence. No trial has been scored. On a fresh comparison of the first and second model files by key the principal confirmed the 46 and 226, including exactly fifteen changes from possible application to observation, 1822, 2009, 2029–2032, 2045, 2047, 2052, Y27, I07, I27, I36, H39 and H43. None moved in the opposite direction. These are the principal's historical checks.
+
+**Numbered reading.** The principal reproduced the following counts of raw positions and positions with text from the two sets of ranges. Additional selections before either draft are distinct from later returns. The latter column counts new positions only. Both readers covered all eighteen books in this selection. F and R have 107 positions, 103 nonempty, in common in their independent additions and 27,324 and 27,093 over their full selections.
+
+| Record | Assigned | Independent | Further | Total |
+|---|---|---|---|---|
+| F | 11,144 / 11,074 | 300 / 291 | 18,119 / 17,915 | 29,563 / 29,280 |
+| R | 11,144 / 11,074 | 300 / 287 | 19,740 / 19,505 | 31,184 / 30,866 |
+| Union | 11,144 / 11,074 | 493 / 475 | 21,786 / 21,504 | 33,423 / 33,053 |
+
+The union subtracts both independently selected sets before counting further additions. Keep R's incidental V10.5 S15 P34–44 separate from the actual citation S13 P34–44. Both were inspected. Both readers also read A01 S25 and A04 S32, 892 positions and 879 with text in all. Each inspected the same 30 numbered graphics and the 48 book images B240–287 of A02.06 directly. Image counts add no text positions. The principal's earlier visual receipts cover those uses and the 24 additional spines listed here for clarity on the reviewers' reservations. V01 S40, V02 S15, V06.5 S31, V07 S12,19,26,39, V09 S11,31,35, V10 S8,16, V11 S11,14,18,25, V12 S28, V14 S28, V14.5 S5,8,14,17,20,24. No new image count. Use the earlier direct comparisons for the second page of the V11 exchange as detailed in [Judgments](Judgments.md). No extension of either reader's graphic remit.
+
+**Present disposition.** The principal compared the new reports with the two submitted papers, earlier judgments and selected passages of [Ordinary](Ordinary.md). The following 1,953 positions for the revisions and controls were checked against prior direct Japanese inspection records. All are in the principal's prior reading and at least one of the new reviewers' readings. F has 1,913, R 1,942 and both have 1,902. Of these 1,919 are numbered and 34 supplementary. The joined paragraph comparison and span counts at M2820 and the lexical control on 1699 added no coverage. There was no new principal display of primary content. The direct display restriction recorded in this phase remains open.
+
+| Witness | Prior positions, S/P |
+|---|---|
+| V01 | 12/65-73, 16/18, 16/101, 16/218-224, 28/95-111 |
+| V02 | 14/193-203, 24/228-231, 30/324-355, 32/54-68 |
+| V03 | 30/651-653, 39/635, 39/643-644 |
+| V04 | 18/192, 40/272-291 |
+| V06 | 18/197-215, 25/116-129, 26/100-147, 26/157-172, 26/264-270, 26/399-426, 30/105-132, 30/298-320, 30/363-395, 37/45-132, 37/181-236 |
+| V06.5 | 9/33-68, 10/156, 23/372, 23/379-383, 27/192-218, 34/765-768 |
+| V07 | 11/10-16, 14/144-159, 16/1-55, 38/120-125, 41/319-327 |
+| V07.5 | 12/74-86, 14/10-11, 16/30-42, 19/30-33, 21/1-5, 21/176-212, 23/19-25, 28/217, 30/201-203 |
+| V08 | 12/205-210, 15/16-22, 30/287-291 |
+| V09 | 24/52-54, 24/70, 28/226-256, 32/35-37, 32/131-147, 33/32-51, 33/91, 34/168 |
+| V10 | 20/291-302, 22/3, 30/454-475, 31/46-48 |
+| V10.5 | 9/245-262, 11/63-79, 11/123-142, 15/291-315, 19/195-216 |
+| V11 | 22/352-359, 23/131-144, 23/249-259, 26/67-99, 28/79-87, 31/106-124 |
+| V12 | 12/254-255, 12/329-335, 12/361, 13/217-223, 20/323-380, 22/4-55, 23/282-295, 23/420-437, 23/468-476, 25/125-131, 26/296, 26/418-421, 29/21-22 |
+| V13 | 13/272-285, 13/334-340, 26/418-429, 32/30-48, 32/60-111, 34/191-202, 34/245-272, 35/3-18 |
+| V14 | 10/265-272, 15/11-56, 20/476-485, 20/677, 24/65-95, 27/60-84, 31/47-78, 32/279-286, 32/340-345, 32/349-396, 32/401-416, 32/439-459, 36/353-367, 40/45-50, 41/95-120 |
+| V14.5 | 13/99-107, 13/155-187, 13/330-337, 21/26-33, 23/38-45, 23/73-134, 25/99-167, 25/190-205 |
+| A01 | 25/97-100 |
+| A04 | 32/198-216, 32/493-503 |
+
+The [portrait](People/Main02.md) and [model](Rules/Main02R.md) advance to OR26.3, 58 and 41 body lines edited. Five state descriptions, fifteen individual decisions and five of the substantial policies change. Keep all keys and all P and O assignments, the eleven inclusive state endings and the distinctions among reported behavior, possible application and tested performance. The two reports address OR26.2. For 02.779 at L3060 of Ordinary replace `S teasing at Tobe's expense and a reproach probably aimed at Hachiman, possibly Hayama. See Main02R 1886.` with `S teasing at two boys' expense.` to recover the preceding copy, SHA-256 `41bee0ef051881da766c2c25183bb448b83f180652791f44ea1b3ef022b92ef5`. Its 899 M02 identifiers stand. Prior recovery verified 235 versions of 75 papers, 21,757,157 bytes, by 160 reversals and 8,603 operations. No new source, change to a release, promotion or opening of sealed material.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main02 | `d6f6c4ff1e5364d5c6637e7b00628b890e2f19b1c6ac1b240e554c8be61756f0` |
+| Rules/Main02R | `d5ebce128abf1eaa347a909e656c44be5b5c7602a1da6f72bbece4e70ec2276d` |
+| Drafts | `b673c1d07aaee7034753f9b94cc9a20cc0bf8543508acca82f9d42f7658abb1b` |
+| Production | `05c3a82df85043bd232f6a4e2d4d7847c06066890122110bc2586a34b05e88ec` |
+| Judgments | `8e445c3c29edcf047c8552b1357e80d7734283b3dacbbca371cd6e35cdfacdc7` |
+| Ordinary | `ca4fa051ee33ffa0d8293477c7e9e14fbba517d174fc2bdfc2e502b99313b5b7` |
+
+### T25bv · The additional readings and their overlap, 30 December
+
+The principal checked all 237 recorded versions of the 75 papers after T25bu. The reverse comparisons reproduce 23,720,005 bytes by 162 reversals and 8,752 operations. The review copies of Main02 and Main02R retain all 27 and 94 internal links, with unique destinations after revision. All keys in the first column of each decision resolve. Both papers remain candidates only.
+
+[CO56](CO56.md), SHA-256 `e4a19f4ca87402d1b2baef7c8214d5d6ff2667efa6d90cd9e61f917c370e2c56`, adds 15 principal groups and 20 Japanese inspection reports to [CO48](CO48.md). These include the first and second Japanese pairs for Yukino, the second pair for Yui, the two publication checks by the same reader and the twelve returns for Ed54a through f. A separate reconstruction from the earlier records, counting sets of paragraph positions, reproduced all 35 rows, the gains by volume and the remaining positions exactly against the [admitted editions](Admission.md). The 18 additional text positions concern the comparison in V02. The new union contains 64,020 raw positions, 62,776 nonempty on 339 spines, with 731 and 598 outside. An opportunity to inspect a passage and a successful interpretation of it remain very different claims. The five state changes at T25bu are i017, d027, j020, n011 and t143. The five substantial entries are KQ2, KQ4, KQ11, KQ14 and KQ16.
+
+No new commission or primary admission. The receipts for the optional supplementary readings, Ketsu and T retain their own units. Local review work continues against the earlier draft and its retained revisions. No evidence from an unanswered or refused request for access. The further review of Main04 and exact acceptance of the next publication head remain open. The sealed material remains closed.
+
+### T25bw · Reading the register by version, 30 December
+
+[Production](Production.md) now distinguishes the 81 original reports in 27 groups from later assessments. The rows in the first table point back to the original trio even for Yui. The second table pairs the versions the later reviewers saw with the versions now available. The principal verified all 41 rows, the working copies of all 75 papers against their registered numbers and the thirteen numbered sections in all 34 models. The statement of progress is at T25bv. SHA-256 `e778ac3641dd76bd433b2a9e1b03e5eec3a7eb1026f63e79ddfac239c67477bb`. [Corrigenda](Corrigenda.md) extends the index to D22 and the further occurrence of Ledgers 57 in T25aw–ax. SHA-256 `966eb6a4d44846398409dc61a448069c0965b0a137c0429c9bf6a4e54e899e8c`. The latter findings keep their own status. In particular a prior Japanese reading covering a teacher's conduct does not establish that the reader tested the old claim about her pupil's private answer. No change to the count at T24.
+
+[FidEd54g](FidEd54g.md) has since returned and been preserved locally at `7b314d4b1319d1e60ef4bfe495e299743719e55c`, body SHA-256 `1e17f0b04112f4495b392a111742d406ef3195a835b39954f4811f767fc333d9`. The index preflight passed on 17,734 paths with nine notices outside the series. The author check passed. This report and any later return on the third model of Iroha are outside CO56. Automatic review prevented display of Japanese for the corresponding second reader, who stopped after structural and identity checks without opening the draft. The principal's later request for repeat inspection of part of Ed54e was also refused. Prior inspections cover those positions. No refused display is treated as a reading and no new interpretation dependent on that access may pass on the strength of a file check. The additional Iroha comparison remains open.
+
+The upstream inspection found main at `c5174f3ec8a9e00e6c2d9d1eece95210a9414045`, no change to the series there since the publication base and the draft PR still on `b2f78e1afc4c358ad5721c6348d50802c6a2a915`. The earlier GitHub audit remains successful on that revision. It does not cover subsequent local work. The principal counted 17 revised portraits, all 34 revised models and eight revised supporting records in the extension relative to that head before this update. The historical freeze and the release route remain unchanged.
+
+### T25bx · Recovering the links in earlier versions, 30 December
+
+The first local preflight on the T25bw proposal rejected five distinct destinations in [Drafts](Drafts.md). The fourteen uses are parts of the JSON instructions for restoring the text of nine models. They resolve from the directory containing those models. They would not resolve as links from Drafts. The principal verified them in their original locations and the corresponding case in [Versions](Versions.md). The correction uses the JSON escape for a closing square bracket before the opening parenthesis in those fourteen strings. Parsing the nine lines gives identical instructions before and after the change. To recover the T25bu register replace each of the fourteen six-character strings `\u005d` immediately preceding an opening parenthesis in L1088–1092,1108,1112,1171–1172 with a closing square bracket. SHA-256 of the corrected register `91744b182d5054fcaeacf5249e6c3274c81dfe41142e70979895a26988a214bb`. The submitted studies and reviews do not change.
+
+The principal recovered all 237 versions of 75 papers, 23,720,005 bytes, through 162 reversals with 8,752 operations and checked them against the original working copies. The single live V2 change since the previous draft is the link update on the operational map at L24. The 27 records of the completed reading remain identical. All three evaluation holds remain. The 129 prior review files also present on the separate preservation line matched exactly. Twenty-five more are available for review. The two added registers are Versions and [CO56](CO56.md). No change in the remit of the outstanding Japanese assignments or in the standing of any paper.

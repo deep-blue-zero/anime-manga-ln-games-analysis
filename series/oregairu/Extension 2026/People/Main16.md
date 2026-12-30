@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V06 S14 through V14 S20 at graduation, later references through V14.5 S11"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -95,7 +95,7 @@ After the class trip she returns to the club with a younger girl in tow. The ele
 
 She confirms to Yukino that the rules have nothing to say about withdrawal. There is no stipulation either that only second-years may be president. Hachiman's idea of a supporting speech so bad as to lose the vote for Iroha has Meguri looking between him and Yui. It is Yukino who objects outright. When Yukino retracts a suggestion about how little would have to come out about the vote and bows to Meguri, she gets a smile and a shake of the head. A little later あの、比企谷くん？ (um, Hikigaya-kun?) is enough to make Hachiman hear how angry he sounds. Meguri accepts a postponement and takes Iroha out when Yukino wants the teacher's attention (S12 P122–159,166–219,230–253).
 
-Haruno guesses that Meguri asked Yukino to be president. Hachiman knows of no such approach. His expectation of Meguri's relief when he hears of Yukino's possible candidacy gives a good idea of what he thinks of the fit. The teacher has yet to pass the news on. Nor do we hear Meguri's reception of the report Yukino leaves the club to make. Her actual wishes become clear when the election is over and the room is passing to Iroha (S15 P27–43, S22 P117–127, S30 P392–418).
+Haruno guesses that Meguri asked Yukino to be president. Hachiman knows of no such approach. His expectation of Meguri's relief when he hears of Yukino's possible candidacy gives a good idea of what he thinks of the fit. The teacher has yet to pass the news on. Meguri's response to the report Yukino leaves the club to make goes unrecorded. Her actual wishes become clear when the election is over and the room is passing to Iroha (S15 P27–43, S22 P117–127, S30 P392–418).
 
 Meguri tries to wave to Hachiman with both hands full. He steadies the box and carries it for her. She laughs about having accumulated more things than she thought. Already the room looks different. She had imagined a council with Yukino as president, Yui as vice president and a job for Hachiman in general affairs. When he protests she laughs. The part she would have played in this arrangement was that of a visitor after graduation. They could have talked about the festivals. She touches the door and pulls herself together. She has Iroha to train. Hachiman bows in acknowledgment of a job done. Her thanks and the same acknowledgment reach him as he leaves (S33 P69–116).
 

@@ -9,13 +9,13 @@ superseded_by: []
 do_not_use_as_current_authority: true
 subject: Saki Kawasaki
 subject_id: Main13
-discovery_subject_id: null
+discovery_subject_id: oregairu:kawasaki-saki@original-light-novels
 continuity: Numbered novels · separate if selected · A02.06
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement · separate if selected · A02.06
 temporal_boundary: "V02 roof through V14 joint preparations with V14.5 boundaries and separate A02.06 if selected"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.3
+study_version: OR26.4
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---

@@ -14,7 +14,7 @@ continuity: Watari supplementary witness · A03.07
 source_boundary: A supplement only as identified · A03.07
 temporal_boundary: "A03.07 alone · consecutive working evenings in the spring of Yui’s third year through the railway platform"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -55,7 +55,7 @@ A compliment on her intelligence supported by how often she used to catch cold. 
 
 His wife has a picture of the tart to show them. All three on the sofa now, with her in the middle. He finds a great deal to commend. The levelling of the cream cheese, the disposition of the fruit, the gloss. A suspicion that the one he ate was an altogether more daring composition. Yui's trembling finger indicates which she made. With remarkable presence of mind he manages to commend that one too, especially for its taste. Did Mama make the other one to show how it should be done? The evasive agreement, the turn to one side with hand in hair, the impenetrable smile and the hand to another arrangement of hair convince him he has been on the wrong track again (P115–132).
 
-Far too little colour for his wife, on reflection. Rather like work put out by a designer who hasn't the talent for simplicity. He can read both conceit and embarrassment in it. This time he knows what to do. Praise a junior for everything you can think of. Let modesty do the rest. Kindness and a serious nature are what he finds to praise out loud. Yui even has something to add on the subject of obstinacy. He has nearly got there. Who made it? She turns away again. 友達 (a friend). His wife has the disquieting suggestion that this might still be so. A moment's hesitation and the witness has fled to the kitchen (P133–152).
+Yui's father now finds the tart far too short of colour for his wife's work. It reminds him of designs submitted by people without the talent for simplicity. He can read both conceit and embarrassment in it. The department head has a way of dealing with a junior who submits work of this sort. He praises everything he can think of in the expectation that modesty will elicit an admission. Kindness and a serious nature are what he finds to praise out loud. Yui even has something to add on the subject of obstinacy. He has nearly got there. Who made it? She turns away again. 友達 (a friend). His wife has the disquieting suggestion that this might still be so. A moment's hesitation and the witness has fled to the kitchen (P133–152).
 
 He is quite good at getting a person to talk and quite capable of losing the thread in his eagerness for an answer. He can see the shift of attention, the check and the effort of concealment. He can also see the style of a particular sort of young man in a pastry which only moments before might have been his wife's. The skill in reading evidence does not extend to a reliable identification of its author. See [the two witnesses to preparation](../A03.md) and [his wife's study](Main23.md). The interest of the comparison with V14 S18 persists without a certified match for either the photograph or the recipe.
 

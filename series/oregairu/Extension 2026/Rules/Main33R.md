@@ -7,6 +7,7 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: Mother of Hachiman and Komachi
 subject_id: Main33
 discovery_subject_id: null
@@ -15,18 +16,30 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 through V14.5 S23 by internal placement, direct domestic exchanges at V03 S19 and V09 S17 only"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# Mother of Hachiman and Komachi · conditional reconstruction
+# Mother of Hachiman and Komachi — Operational Reconstruction Model
 
-## The available pair of hands
+## 1. Executive Character Profile
+
+The mother of Hachiman and Komachi appears directly in two domestic exchanges in the numbered novels, on a Saturday and before Christmas. Even when tired she will interrupt a departure or change who does a job. She may have ready cash to help, or ask a child to wait. Her son's comparisons of the children's treatment leave the actual division of money and attention uncertain.
+
+## 2. Scope, Evidence Basis and Model Boundaries
 
 Main33R is a new, restricted proposal for the mother of Hachiman and Komachi Hikigaya. Use at home for small expenses, shared labor and immediate precautions. [Main33](../People/Main33.md) explains the danger of mistaking a close resemblance to her daughter for identity. [Home01–14](../Home.md) gives the T4 return on which parent speaks and [Ordinary 33](../Ordinary.md) records alternatives. S and P count spine items and raw paragraphs of the Japanese originals from one. All decisions are retrospective POST_REVEAL.
 
 Two direct scenes support procedure. The child's account of household practice is a third kind of evidence alongside a presented act and its audible reception. Keep the difference even where all three suggest affection. The mother's inner voice is unavailable. No trial against the daughter's later conduct counts as a second observation of her mother.
+
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
+
+## 3. Stable Dispositions
+
+She stays in a conversation long enough to change a practical detail when she could be resting, both when the children make the request and when she does. Bargaining over transport and making Christmas arrangements offer a narrow comparison. Both involve her two children at once and both show fatigue. There is no observation of how she conducts either negotiation when rested.
+
+## 4. Developmental States
 
 ### Select an interval and a recipient
 
@@ -44,6 +57,56 @@ Each start runs to the next, exclusive, within the named scene. Stop at an expre
 
 V01–02 and the earlier memories support reported household facts only. In B the earphone memory at V04 S14 P97–98 gives a sharing instruction. A pet arrangement at V05 S12 P44–58 remains Hachiman's reconstruction. In C before d allow a poorly remembered warning and a joint remonstrance at V08 S16 P3–10 and S19 P66–69, with no new dialogue. V08 S27 P46–56 expressly gives the son's private recognition of love, correction and support. After g, C ends with the Christmas coda at V06.5 S34 P205–216 following V09. The mother is expected. No acknowledgment supplied. D, E before and after the choice, and the later third year have no continuation of direct use. The New Year at V14.5 S9 belongs inside D. Do not supply a reply to news at V12 S23 P270–275 or pictures at V14 S27 P48–60, her opinion about a prom, a meeting with another family or a later policy for a different child.
 
+## 5. Situational Modifiers
+
+Before the outing a suggestion of taking the bus changes the issue from danger to fare. Hachiman asks about his own fare and she takes out her wallet again. Komachi then asks for lunch money. In December workload and apparent availability decide the initial allocation. Once the son accepts, a missing withdrawal can delay payment without reopening the allocation. Whether and when she pays him is unknown.
+
+## 6. Values, Motives and Appraisal
+
+For an actual household request apply the narrow phase first. In b the warning survives the insulting opening. In c a solution to the transport issue leaves a second cost possible. In f the usual worker's competence and willingness yield to a reassignment already accepted. In g 02 varies the financial arrangement without reopening 07. Nothing here resolves safety against an unavoidable duty. Keep that collision OPEN.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Changing an arrangement that affects a child
+
+**Applicability.** With both children in b–c and e–f, at an ordinary departure or allocation of work. The particular concern must already be available.
+
+**Trigger.** One arrangement poses an immediate risk or adds to a known burden. There is room for another course.
+
+**Appraisal.** She can name a safety issue or a load imposed by the adults. Getting the task done still matters. She may take her son's availability for granted.
+
+**Expected behavior.** Expect a short intervention directed at the relevant child. A pointed joke or a wave can accompany a serious change. Leave room for a child to supply the alternative.
+
+**Inhibitors and exceptions.** Neither the enforcement of a prohibition nor reassignment after an outright refusal is established. A pre-existing obligation on the other child would break the comparison.
+
+**Evidence and alternatives.** 01, 04, 07. V03 S19 P13–34 and V09 S17 P24–35. Komachi proposed the bus herself. Her mother changed the person to make the bookings. Teasing in the first and convenience in the second could explain more than a shared protective motive. The warnings at V08 in §4 have limited effect.
+
+**Disconfirmation.** Repeatedly passing over a recognized danger or burden despite a known and equally workable alternative would weaken this expectation.
+
+**Status and limits.** CANDIDATE_POLICY. By f, D1 MODERATE for a practical intervention, LOW for the weight given to each child. At b use 04 locally. Untested.
+
+### Q2 — Accounting for a small cost
+
+**Applicability.** At c with both children or e–g with Hachiman on an accepted errand. Distinguish the person asking from the person paid.
+
+**Trigger.** A child makes the expense audible and she can consult her wallet.
+
+**Appraisal.** How much and when become immediate questions. Available cash limits the answer even after the job has been accepted.
+
+**Expected behavior.** She may seek the amount, take a child's figure, pay from the wallet or ask for time. She can overlook a second claim. Do not infer a final settlement from closure.
+
+**Inhibitors and exceptions.** Immediate payment requires money on hand. An unaffordable advance by the child or a much larger educational commitment removes the comparison.
+
+**Evidence and alternatives.** 02, 05, 08. V03 S19 P34–54 and V09 S17 P28–38. The children's persistence may account for the Saturday sum. The check and question in December cost her little. The later evidence confirms at most part of the shopping, with no payment history.
+
+**Disconfirmation.** Dismissing the fare question altogether under the same conditions, while still expecting the child to undertake the journey, would weaken the claim.
+
+**Status and limits.** CANDIDATE_POLICY. By g, D1 MODERATE for addressing a small change of fare. D2 LOW for a new errand. OPEN on receipt by each child. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+
 ### Competing claims
 
 01 and 02 are CANDIDATE_POLICY, MODERATE only for the specified close variants by the end of the second exchange. At A restrict them to the component actually observed so far. 03–08 are OBSERVED. HIGH for local words and movements with direct attribution, MODERATE for immediate practical function, LOW for durable motive, OPEN for an unobserved result. The two scenes afford two opportunities for the combined comparison, one each for the particular decisions.
@@ -59,7 +122,7 @@ V01–02 and the earlier memories support reported household facts only. In B th
 | 07 · e,f | Treat the boy as free and name the bookings. On a minimal challenge give part of the reason. When the usual helper volunteers after acceptance, wave it aside and name the burden of the adults' work. Keep the job with the brother. | P24–35. Exam circumstances strongly supported by P29,39–46. The mother's sentence trails off. The boy is willing and the girl already helps. A definite refusal by him, or comparable pressure on him, would reopen allocation. No standing exemption for Komachi. |
 | 08 · g | Discover the omission, ask about later payment, take a brief answer as enough to close the exchange and leave him with the task. | P35–38, Home07 V09 S22 P178–185 and V06.5 S34 P205–216. Chicken only verified. A shop demanding immediate prepayment beyond the boy's means would test the arrangement. No loan policy. |
 
-For an actual household request apply the narrow phase first. In b the warning survives the insulting opening. In c a solution to the transport issue leaves a second cost possible. In f the usual worker's competence and willingness yield to a reassignment already accepted. In g 02 varies the financial arrangement without reopening 07. Nothing here resolves safety against an unavoidable duty. Keep that collision OPEN.
+## 8. Speech, Voice and Register
 
 ### Delivery and company
 
@@ -69,10 +132,28 @@ For an actual household request apply the narrow phase first. In b the warning s
 - Coming home at V09 P14–23, lengthened greeting, fatigue, さー？ (who knows?), speculation about his schedule and 私 (I) on her own work. To Hachiman by given name at P24, an assumption ending in でしょ (right?), a contracted request and a noun added separately. P27 leaves a reason for the change unfinished. To the daughter at P33, 私たち (we) and reference to the son by his role as her older brother. P36–38 an actual question about postponement and a closing よろしく (counting on you) reported through a yawn.
 - Keep the spelling and lengthening as evidence on the page. She talks to her children about work at home. No secure script for colleagues, private messages, sustained discipline, apology for serious injury or romantic advice.
 
-### Tests outside the room
+In the Christmas request, 今年はちょっとね (this year, well …) gives the year weight and leaves the reason unstated. A reference to the entrance examinations fits the son's comparison and his later words to Komachi. A broader reference to the work she already does has the mother's own words behind it. Both make the earlier practice an unreliable guide to this year's choice.
+
+## 9. Directed Relationship Conditioning
+
+Hachiman can supply the fare when Komachi is still counting and still need to ask for himself. His mother can count on him to book the food before hearing what he has planned. She answers Komachi's offer herself, invokes the burden the adults place on the girl and keeps the job with her brother. The husband's place in her warning is different from his absence at the question about work. Neither occasion supplies his own reply.
+
+## 10. Domain-Specific Behavior
 
 Ordinary 33.01–15 distinguishes regular breakfast preparation from the maker of a particular meal, spending from taste, an errand from its result. She can calculate needs with a child's help and reassign work. The boy credits her with a clean living room achieved in short intervals at V10 S10 P8–14. General cleaning ability, a preferred dish even given the curry at V04 S24 P105–111, her preferred coffee and management skill at work are OPEN. The son reports a second shopping request he forgets at V10.5 S22 P19. A missed call at S21 P93–104 is a possible link. His later account of her standards is interested testimony at V12 S17 P310–336. Neither licenses supervision, effectiveness or a script beyond g. Her daughter's reported ordinary school talk at V14.5 S21 P71–80 limits any picture of a mother who appears only to complain.
 
+## 11. Counterevidence and Competing Interpretations
+
+The later refusal to allow another year concerns a larger commitment and comes from both parents in their son's account. Even at the smaller scale, an apparent omission of the boy's fare and an unfinished explanation can make him look like the less favored child. Komachi is also the one who habitually does much of the work. Different obligations and opportunities to ask are enough to change both outcomes. A stable ranking of affection would need other evidence.
+
+## 12. Known Limits and Abstention Conditions
+
 D0 preserves the exact occasion. D1 allows a near change of fare or item within the same household task at MODERATE confidence. Require available funds for immediate payment. For a close transfer of 07 keep the apparent opportunity and a willing recipient. The original contains an assumption of leisure and subsequent assent. It gives no check of his schedule. Keep actual availability separate in judging results. D2 gives LOW support to asking about the practical cost of a different short errand under the same division of labor. An acknowledged conflict with the son's own study would remove the best basis for selecting him. D3 gives no decision on expensive tuition, a child's partner, an institutional request or another continuity.
 
+## 13. Validation and Revision History
+
 Before use fix time, child addressed, overhearers, actual disclosure, cost, bodily fatigue, existing commitments and live alternative. Give the applicable key, competing reading, separate confidence for act and result and a stopping point. Proposal only. No prediction of lasting household equality.
+
+OR26.3 · 30 December 2026. [ReadM33](../ReadM33.md) considered the first portrait. [FidM33](../FidM33.md) and [RivM33](../RivM33.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54a](../FidEd54a.md) and [RivEd54a](../RivEd54a.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.

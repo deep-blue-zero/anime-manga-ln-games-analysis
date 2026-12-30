@@ -9,12 +9,12 @@ superseded_by: []
 do_not_use_as_current_authority: true
 subject: Hayato Hayama
 subject_id: Main08
-discovery_subject_id: null
+discovery_subject_id: oregairu:hayama-hayato@original-light-novels
 continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S24 to V14.5 S19 in story order"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.3
+study_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---

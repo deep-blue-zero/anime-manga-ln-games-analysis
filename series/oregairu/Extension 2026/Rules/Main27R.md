@@ -7,6 +7,7 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: Younger Sagami
 subject_id: Main27
 discovery_subject_id: null
@@ -15,16 +16,28 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V03 S30 to S34, V13 S22 through V14 S36, with intervening references and a later comparison in V14.5 S21"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# Younger Sagami · conditional reconstruction
+# Younger Sagami — Operational Reconstruction Model
 
-## How far to commit
+## 1. Executive Character Profile
+
+Sagami, Minami's younger brother in the numbered novels, goes from explaining a card game to helping put up a website during his first year. An uncertain instruction can draw a careful question. If Hachiman instead asks him to think like his sister, a visible objection can cut the conversation short. Sagami's own use of the comparison leaves his feelings about Minami at home largely unknown.
+
+## 2. Scope, Evidence Basis and Model Boundaries
 
 New Main27R is for Sagami, first year, games club at Sōbu, younger brother of Minami. Family membership does not make his sister's history his evidence. Use [The younger Sagami](../People/Main27.md), [Pairs 09–17](../Pairs.md), [Ordinary 27.01–14](../Ordinary.md) and [Occurrences](../Occurrences.md). Principal POST_REVEAL reconstruction. S and P are Japanese spine items and raw paragraphs, counting from one. Only the numbered continuity. No third-person characterization by Hachiman or Iroha grants access to their thoughts or Sagami's.
+
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
+
+## 3. Stable Dispositions
+
+The boy who explains the rules is quite prepared to ask what a local rule means. He can be equally precise about an uncertainty while doing unwelcome work. His treatment of a forfeit puts an important limit on that care. A need to settle what he must do gives little assurance that he will do the same for the people affected by his play.
+
+## 4. Developmental States
 
 ### Date the question
 
@@ -32,7 +45,7 @@ Each start holds until immediately before the next, subject to the indicated sto
 
 | State | Start | Reason for change and limits |
 |---|---|---|
-| a | V03 S30 P236 | CONTACT. Approach before the question at P240. Hatano is party to a quarrel. What he told Sagami is uncertain. Visitors, their request, newcomer to cards and local question. Hachiman's commentary on the deal is internal. |
+| a | V03 S30 P236 | CONTACT. At P240 Hachiman asks for a word. At P266 he asks which boy was involved. Hatano is party to a quarrel. What he told Sagami is uncertain. Visitors, their request, newcomer to cards and local question. Hachiman's commentary on the deal is internal. |
 | b | S30 P401 | OPPORTUNITY. Loss, new forfeit at P410, protest and second game. Only after Hachiman passes has his forecast been tested. P529–531 gives the next two outcomes. |
 | c | S30 P560 | PRESSURE. Zaimokuza values enjoyment. Hatano speaks and Sagami comes in. Recrimination, changing hands and a counterclaim. Use the player's response, never Hachiman's account of the juniors' private ambitions. |
 | d | S32 P1 | REVERSAL. Zaimokuza's mistake, Yui's pass and a chance for Sagami. Yukino's verdict precedes the joker. S34 supplies the counter and result. Stop at P70. No update at V06 S18 P176, V07.5 S28 P190, V10.5 S21 P80 or V12 S12 P62–70. |
@@ -40,10 +53,62 @@ Each start holds until immediately before the next, subject to the indicated sto
 | f | S22 P140 | TASK. Hachiman names Iroha, Yui uses her given name at P142, the boys react at P143 and repeat the name at P144–145. Discussion of reputation and the attempt to elicit ideas. P236–247 makes the wish for discovery by certain parents audible. P262 shows an explanation in progress. Do not grant the full calculations at P261,265. P298–305 assigns work. |
 | g | S26 P38 | SCOPE. Research, greeting, newly simple job and proposal. Yui's directions. Report of Hayama's refusal at S28 P31. No hearing of negotiations or access to Orimoto's reply from merely seeing Yui send a message. |
 | h | S30 P290 | KNOWLEDGE. Test. A request to go live. Hatano questions reach and Hachiman states an intention to leak at P311. No hearing of the subsequent call or S32 P20. Tentative celebration proposal at P322. |
-| i | V14 S12 P121 | ROLE. Clearance reported, end of task, ban on greeting, offer of karaoke. Hachiman withholds guests. P208 asks about ending an obligation. The answer permits delay. |
+| i | V14 S12 P121 | ROLE. Approach in the corridor. The pair appear at P130. Clearance reported, end of task, ban on greeting, offer of karaoke. Hachiman withholds guests. Sagami probably asks about ending an obligation at P208. The answer permits delay. |
 | j | S16 P5 | AUDIENCE. Two unfamiliar girls. Ebina addresses the boys. New arrivals, a familiar way in and sibling comparison. His transfer of a light later gives him no knowledge of a private conversation. |
 | k | S31 P82, with prior day by report | PRESSURE. Original event over. Another plea and the page still available. Iroha has questions. Her earlier discovery and thoughts remain private. S32 P19–31 confirms the plea and supplies Hachiman's strategy to readers. Neither his message to Kaihin nor his actual choice in S32 P290–461 follows for Sagami. |
 | l | S36 P132 | CONTEXT. After the choice. Actual assembly of help, followed by practical work at P227. Close at P460. No private bargain, question at the baths or settled relationship for him from the later material. V14.5 S21 P260 is a comparison. |
+
+## 5. Situational Modifiers
+
+A chance to win, a task with an end in sight and a presidential inquiry each change who can ask the next question. Make the forfeit active only when announced. Keep the prospect of more work in view during the design meeting and the possibility of delay only after Hachiman's spoken answer. In the karaoke room separate the initial discomfort from the moment when a familiar subject becomes available.
+
+## 6. Values, Motives and Appraisal
+
+### Which demand matters
+
+Decide first whether he is explaining an agreed practice, exploiting a competitive advantage, trying to carry out an assignment or being questioned by an official. In a it is quite possible for the explainer to ask first when a new local term appears. In b the practical presumption of assent wins over that concern. In g the warning to his partner and the inquiry of a senior answer different problems at different times. No ranking follows. The cost of further work can matter even when a task deserves attention. In i the social plan and finishing the job can coexist. In k use 12 for the pressure of the room. No simultaneous task requiring 13 is shown. In e and f a comparison imposed on him may interrupt the work of coming up with an answer. In g he is the one invoking his sister, so 14 does not apply. At j he is free to dislike a taunt and still join in a shared pleasure. An unresolved issue of duty to another club or a direct request from Minami is outside the evidence.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Asking which version of the task is meant
+
+**Applicability.** At a, then e, g and i, with a senior who can specify a convention, time, design or deadline. At a use the local question only.
+
+**Trigger.** An actionable instruction leaves an identifiable detail in doubt.
+
+**Appraisal.** A short answer could reduce uncertainty or wasted effort. He can accept some work before all the details are settled.
+
+**Expected behavior.** Expect a tentative question or request for a concrete example. He may get only another abstraction or a permission to wait.
+
+**Inhibitors and exceptions.** No question is needed where the condition is clear. His own advantage in play can leave another person's understanding unchecked. At k the official controls the question.
+
+**Evidence and alternatives.** 13 with 01, 06, 08, 10. V03 S30 P325–330, V13 S26 P106–111. S22 P116 and V14 S12 P207–209 are less certain attributions. A wish to contain the workload fits the website but less readily the local rules. V03 S30 P404–417 checks a general concern with clarity.
+
+**Disconfirmation.** Repeatedly acting on a similarly ambiguous brief while its author was ready to answer would weaken the inference. Clear assignment of both uncertain questions to Hatano would reduce its breadth.
+
+**Status and limits.** CANDIDATE_POLICY. By g, D1 MODERATE for asking about a missing detail. D2 LOW as a possibility only. No forecast of comprehension. Untested.
+
+### Q2 — Reacting to a comparison made for him
+
+**Applicability.** With Hachiman at e–f and again at j, after the family connection is explicit. Keep the first two turns in one meeting.
+
+**Trigger.** A senior identifies him through Minami, asks for her tastes or points out a resemblance.
+
+**Appraisal.** Being made an example appears costly. Annoyance at the manner of the question could be sufficient.
+
+**Expected behavior.** Expect a visible objection or withdrawal before an extended argument. He may remain involved in the larger activity.
+
+**Inhibitors and exceptions.** Do not apply when he brings up his sister himself. A neutral inquiry or her presence would change the conditions.
+
+**Evidence and alternatives.** 14 with 06, 08 and 11. V13 S22 P125–133,205–207 and V14 S16 P145–151. Hachiman meant to provoke him on the latter occasion. At V13 S26 P85–90 the boy himself used her presumed pleasure to assess the plan.
+
+**Disconfirmation.** Ready engagement with the same comparison in a similar tone would weaken the expectation. The same response to unrelated teasing would favor provocation alone.
+
+**Status and limits.** CANDIDATE_POLICY. By j, D1 MODERATE for resistance with this senior. LOW for a particular expression. D3 OPEN for Minami's own request. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
 
 ### Conditional behavior
 
@@ -66,9 +131,7 @@ O is OBSERVED. P is CANDIDATE_POLICY, 13 and 14 only. HIGH confidence on the por
 | 13 P a,e,g,i | When a term or an instruction leaves a specific practical uncertainty, ask the responsible senior for clarification. Name the missing detail, often tentatively. Do not demand a complete answer before any cooperation. | Pair09 S30 P325–330, Pair13 S22 P113–119, Pair14 S26 P106–111, V14 S12 P207–218 are different occasions. Allow only the local question at a. In f retain the possible web inquiry under 07, with less confidence that he owns it or that it resolves an instruction. Attach MODERATE confidence to close repetitions by g. In b he acts before any general agreement to a forfeit. Repeatedly pressing ahead under a comparable unresolved task or missing an obvious ambiguity would weaken 13. |
 | 14 P e,f,j | Hachiman invokes his sister in identifying him, seeking his input about her likely tastes or making an explicit comparison. Averted engagement or visible irritation can come before an argument. Withhold exact form. | Pair13 V13 S22 P127–133,205–207 and Pair17 V14 S16 P145–151. Two occasions with Hachiman, first two turns in one meeting. MODERATE locally by j. Sagami raises her unprompted at S22 P125 and S26 P89. A nonprovocative comparison accepted readily, or equal irritation at unrelated taunts, would favor the taunt over the kinship. |
 
-### Which demand matters
-
-Decide first whether he is explaining an agreed practice, exploiting a competitive advantage, trying to carry out an assignment or being questioned by an official. In a it is quite possible for the explainer to ask first when a new local term appears. In b the practical presumption of assent wins over that concern. In g the warning to his partner and the inquiry of a senior answer different problems at different times. No ranking follows. The cost of further work can matter even when a task deserves attention. In i the social plan and finishing the job can coexist. In k use 12 for the pressure of the room. No simultaneous task requiring 13 is shown. In e and f a comparison imposed on him may interrupt the work of coming up with an answer. In g he is the one invoking his sister, so 14 does not apply. At j he is free to dislike a taunt and still join in a shared pleasure. An unresolved issue of duty to another club or a direct request from Minami is outside the evidence.
+## 8. Speech, Voice and Register
 
 ### Interlocutors and delivery
 
@@ -77,8 +140,29 @@ Decide first whether he is explaining an agreed practice, exploiting a competiti
 - To Zaimokuza, a nasal and roundabout interruption as Hachiman hears it at V03 S30 P565–566. 剣豪さん (Mr. Swordsman) before colloquial reductions and an insinuating negative question at P597,610. Courtesy can sharpen a slight. The accusation of fakery at P630 is Hatano's. The extension to 先輩たち (you seniors) at S34 P66 has a different audience.
 - A self-limited offer with 俺 (I) and っす (contracted polite ending) to Hachiman in V13 S22 P119. Bitterness broken into pieces when explaining about his sister at P124–125. Short rejection at P206. More careful questions with Yui at S26 P108–110 and S28 P85–87. No stock politeness for all female recipients.
 - Third person and a conjecture hanging in the air at V14 S12 P174. A question about taking the page down at P208–209 likely his from the turn of the screen. Ebina gets rapid nods, shared formulae, then probably a fast list at S16 P60–85. Avoid line assignment at S31 P93–142 even when a familiar ending tempts it.
+
+At V13 S22 P119 俺はいいっすよ (I'm willing, for my part) could sound dismissive in isolation. The limitation to his own position, the others' surprise, the reason for intervening and his subsequent work favor acceptance. He has yet to hear the scope of the work. Even this reading cannot commit his partner.
+
+## 9. Directed Relationship Conditioning
+
+Hatano can share the joke and the effort and still receive a warning about making more work. Zaimokuza is the older opponent he needles and the intermediary he later helps. With Yui he asks what the design should look like. With Hachiman he can contribute, object to a family comparison and still approach the question of closing the page. With Ebina and Hayama a shared interest can support a turn in an unfamiliar gathering. The account of Minami reaches these exchanges through her brother or his seniors. It gives no direct response from her.
+
+## 10. Domain-Specific Behavior
+
 - Ordinary 27 permits setting out a game, using an opening, reading, investigating, sharing equipment and joining music. It does not fix a professional ambition, genre ranking, hosting habit, domestic relations, romantic preference or private written voice. His later school life is open.
+
+## 11. Counterevidence and Competing Interpretations
+
+Conscientiousness would explain the questions and the time he spends on a difficult proposal. The same actions can save work or limit exposure. The cost of the card game to others and his explicit advice to Hatano favor keeping that possibility open. Nor does disliking a taunt establish a general aversion to resemblance. Hachiman deliberately tries to bring out the look he thinks the siblings share.
+
+## 12. Known Limits and Abstention Conditions
 
 D0 stays with the exchange. D1 gives MODERATE support to asking Yui for a more specific example of the desired effect in g. If she brings one, there is no demonstrated need to ask. D2 permits a similarly qualified question about a timetable on another senior's project as a LOW confidence possibility. INSUFFICIENT_EVIDENCE for a forecast. Audience and incentive have changed. D3 gives no forecast of the response to his sister asking for help after graduation, private romance, a new club hierarchy or any other continuity.
 
+## 13. Validation and Revision History
+
 Check the date, whether this is his decision, the term in doubt, audience, personal stake, sequence of looks and words, access to the proposition, opportunity to act and contrary case. Mark movement, attribution, motive and transfer separately.
+
+OR26.3 · 30 December 2026. [ReadM26](../ReadM26.md) considered the first portrait. [FidM26](../FidM26.md) and [RivM26](../RivM26.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54a](../FidEd54a.md) and [RivEd54a](../RivEd54a.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.

@@ -7,6 +7,7 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: Makito, council vice president under Iroha
 subject_id: Main24
 discovery_subject_id: null
@@ -16,18 +17,32 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V09 Christmas preparations through joint-prom work with a later V14.5 report and optional A04.07"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# Makito, council vice president under Iroha · conditional reconstruction
+# Makito, council vice president under Iroha — Operational Reconstruction Model
 
-## Use
+## 1. Executive Character Profile
+
+Makito is the older pupil serving as Iroha's deputy. In the numbered novels, from the Christmas project through the work for two proms, he can advise against reopening an agreement and later get to his feet to question the other school. The change comes after a decision and some practical alternatives. It gives less assurance about what he would do if he still thought a direct order wrong.
+
+## 2. Scope, Evidence Basis and Model Boundaries
 
 Main24R, a new institutional model for [Makito](../People/Main24.md). [MainQual](../MainQual.md), [Ordinary 24.01–21](../Ordinary.md), [Company Q7–10](../Company.md), [occurrence register](../Occurrences.md) and [Admission](../Admission.md). The vice president is a second year serving a first year. Separate representative duty, a decision still open to discussion, an assigned task and an attempt to get out of a task. There are at least two people who might want to get away. The visibility of a shortage can make it easier for him to say what he needs. No access to his own sustained narrative. Hachiman, then briefly Iroha, have considerable investments in their accounts of the deputy's working conditions.
 
-## Selecting the state
+The secretary supplies his name during the search. That is the reader's point of access in this account. Earlier knowledge within the council remains possible. Use the two observations in §12 from A04.07 only by separate selection.
+
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
+
+## 3. Stable Dispositions
+
+Makito repeatedly makes a shortage intelligible to someone who can help. He can do so as the member holding an inadequate calculation, as the deputy directing setup and as one of the boys carrying boxes. Pressure is often visible even while the work continues. These occasions chiefly show the demands of the office. They leave open how readily he would seek responsibility elsewhere.
+
+## 4. Developmental States
+
+### Selecting the state
 
 S and P count Japanese spines and raw paragraphs from one. The named next start is exclusive. Last sighting or departure includes the given action. Within each interval an event enters only at its own point. REVEALED_NOT_NEW applies to pre-existing knowledge or ability first reported there. A gap carries forward evidence for a possible response, never a new schedule, authority or private understanding. Only the separately selected concluding section can add supplementary evidence.
 
@@ -49,7 +64,96 @@ The tags identify the reason to change the selection at the start of a row. Evid
 | l | S36 P164 | last shift report P233 | AFTER CHOICE. Appears with president for joint preparations and available on shifts. No receipt of terms between principals, no assumption present at budget discussion. |
 | m | V14.5 S21 P479 | end of report P483 | THIRD YEAR. Separate evidence about president's intention, no new action by him. |
 
-## Decisions
+## 5. Situational Modifiers
+
+Before the president decides, the cost of reversing course is still a reason to advise against it. Once an alternative has content, a question can be directed to the other school. Delegation at e gives him control of setup only. On the search, the secretary's answer changes what he can undertake before she offers to go with him. Authority over a meeting does not by itself establish the right to prevent someone leaving.
+
+## 6. Values, Motives and Appraisal
+
+### Choosing between claims
+
+- In a meeting try 02 and 05 when there is an actual decision. A question about representation can matter more than who is quickest to do a job. Reopening agreement has a cost, particularly where the boy had a chance to speak before. With a workable alternative and a decision against his advice let 06 change his conduct. Evidence too thin to carry that change through an order he still believes wrong. He does not know other people's reasoning by virtue of having the minutes.
+- With time short and the task clear, try 07–09 and 12, with 08 governing the response to actual aid. Allow distress to appear **during** work. A complaint from his end of a call need not be a refusal. A vague task, contrary obligations or a child waiting for instructions favour inquiry first, 03–04. At j also allow a quick acceptance after admitting a difficulty. Look for a clue now available, an escape from the current load and the point at which the companion actually offers. No private arrangement needed. When another's freedom to leave conflicts with carrying out a task, the one direct observation is 15. Respect its consequence, with no generic prediction from either the kind voice or the guard position.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Giving advice before acting on a contrary decision
+
+**Applicability.** During b–d with Iroha and the other officers. A separate public question can arise only after the decision and formulation of an alternative.
+
+**Trigger.** There is uncertainty over who should represent the school or a proposed reversal may expose the council to criticism.
+
+**Appraisal.** He can recognize the president's responsibility and articulate the cost of an objection after earlier acquiescence. A workable option changes what remains to be discussed.
+
+**Expected behavior.** Expect a qualified proposal or personal view when asked. Once overruled he may test a practical detail and support the chosen line. A pointed question can fail to break a circular discussion.
+
+**Inhibitors and exceptions.** No policy of public opposition at a. Without a clear decision or a workable alternative leave the later challenge open. Do not assume assent to another speaker's rebuke.
+
+**Evidence and alternatives.** 01–02, 05–06. V09 S15 P238–248, S18 P180–201, S33 P88–107,166–172,185–193,262–279. Concern with appearances fits the early caution. The prior nod precedes the two-part plan. The question on the floor has a different object. Following an instruction could explain cooperation without a change of view.
+
+**Disconfirmation.** Unilateral obstruction under an equally explicit decision or repeated refusal to offer advice when asked and aware of the problem would weaken this reading.
+
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for cautious advice, LOW for repeating the public challenge. Only the local sequence supports the change. Untested.
+
+### Q2 — Letting others see what is missing
+
+**Applicability.** In b when people, directions or money are missing, again at j when asked to find particular boys. Require a person or group he can consult.
+
+**Trigger.** He can name a practical gap that prevents the next step.
+
+**Appraisal.** A helper may know more than he does. He risks pushing the work onto someone else or revealing a limit to his superior in office.
+
+**Expected behavior.** Expect a question, an exhibit of the difficulty or an admission of what he cannot tell. He can accept help and may still undertake the job himself once he has a lead.
+
+**Inhibitors and exceptions.** A rebuff can redirect his attention to the president. A settled plan and a shared cue favor execution. Missing recognition alone need not cancel the errand.
+
+**Evidence and alternatives.** 03–04, 07 and 14. V09 S19 P10–25,173–185, S22 P49–52. Hachiman volunteered in the first case. V14 S31 P56–78 gives a search Makito accepted before his companion volunteered. Avoiding effort fits some first appeals but poorly predicts his own departure.
+
+**Disconfirmation.** Consistent silent improvisation when he can name the same obstacle to a familiar available helper would count against inquiry. Repeated refusal after receiving a sufficient lead would weaken the return to work.
+
+**Status and limits.** CANDIDATE_POLICY. By j D1 MODERATE for expressing a gap. The president’s absence alone permits the inquiry in 03. D2 LOW for an urgent dispute when the president is away. OPEN on authority to settle a dispute. Untested.
+
+### Q3 — Taking a share and acknowledging help
+
+**Applicability.** From d with a defined task and an available partner, especially setup in e, carrying in g and the errand in j.
+
+**Trigger.** The group knows what to do. Another person is taking some of the load or offering a skill.
+
+**Appraisal.** Coordinating the immediate effort takes priority. He can name the shortage and signal that someone else's time matters.
+
+**Expected behavior.** Allow a short cue or thanks, often with the reason or extent of the need. He can direct and take a physical share in the same task.
+
+**Inhibitors and exceptions.** Do not use delegated authority outside the assignment. The secretary's offer has different terms from help with a heavy load. Without a plan return to Q2.
+
+**Evidence and alternatives.** 07–08, 12 and 14. V09 S34 P104–107, V10 S27 P338–355, V11 S16 P148–158, V14 S31 P75–78. Conventional courtesy could explain the words. Carrying alongside the helpers supports participation. The phone call in 11 leaves implementation of each instruction uncertain.
+
+**Disconfirmation.** Letting other pupils do all the carrying in another comparable setup he could join, or repeatedly failing to acknowledge help after an expressed shortage, would weaken the respective expectations.
+
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for participation and acknowledgment, LOW for recruiting someone new. Equipment and timing remain local. Untested.
+
+### Q4 — Continuing work in visible difficulty
+
+**Applicability.** During g–l with actual commitments, under a deadline or when called in for another task. Require evidence of availability.
+
+**Trigger.** The amount of work or shortage of time is conspicuous. Another demand may arrive before the first is complete.
+
+**Appraisal.** The task continues to make a claim on him. Duty, pressure of office and the opportunity to exchange one job for another can all matter.
+
+**Expected behavior.** Allow an unhappy face or complaint alongside actual work. The chance to leave his seat can produce a very different appearance.
+
+**Inhibitors and exceptions.** A definite refusal, conflicting commitments or no request at all defeats the inference. Exclude the president's intention at m from evidence of his acceptance.
+
+**Evidence and alternatives.** 11, 13–16. V11 S12 P187–206, S16 P6,150–154, V13 S34 P172, V14 S31 P56–78 and S36 P164–167,227–233. Iroha may be reading eagerness into the errand. Borrowing officers for shifts says little about willingness. At V14.5 S21 P479 she plans to spare him.
+
+**Disconfirmation.** Abandoning comparable work at the first sign of difficulty despite time and a known assignment would weaken the estimate. Readily volunteering in the absence of pressure would give a different account of motive.
+
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for work alongside strain. LOW for the reason. D0 only for intervening physically at k. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+
+### Decisions
 
 These are retrospective POST_REVEAL principal judgments. P in a rule key means CANDIDATE_POLICY. O means OBSERVED only, no requirement to repeat or licence to invent the same action elsewhere. Use only details then available, even where the later evidence supports a policy. HIGH for an observed move or identified speech unless qualified, MODERATE for policy in a closely related setting, LOW for more distant extension, OPEN where evidence cannot select. The final column includes disconfirming or limiting conditions. Local identifiers refer to Main24R in the version above.
 
@@ -72,7 +176,9 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 15 O k | Return with the boys, take up a flanking position. Even after recoiling from Iroha's manner, prevent one boy leaving. Use placation with physical intervention. | 24.19. Cost to that boy and potential for escalation. Interrogation continues. Reaction to direct physical resistance, actual danger or intervention by staff OPEN. No generic power or willingness to detain, no assumption of inward approval. |
 | 16 P l | When appearing with Iroha for another job allow a visible lack of enthusiasm alongside practical availability, conditional on other commitments. | 24.20, 24.13 and 17. MODERATE for work in spite of strain. Loss of free time. Clear refusal, actual orders or freely negotiated reward would change interpretation. With no call for help at m allow no resulting decision from 24.21. |
 
-## Speech and relations
+## 8. Speech, Voice and Register
+
+### Speech and relations
 
 | Audience or setting | Choice of words and turn |
 |---|---|
@@ -84,18 +190,27 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | Work under pressure | V13 S34 P172. 時間がない (there's no time), repeated without established addressee. V14 S31 P59–62 to Iroha, あの人かな (maybe that person), hesitation and ちょっと変わった感じ (seems a little unusual), then さすがに (really, at that point) with an open ending in けど (though). Plain speech even while marking the limit. |
 | Two officers and a writer | S31 P75–77. For the president わかった (got it), plain commitment to go and look, for the secretary clipped ありがと (thanks), 助かるよ (that helps, you see). No matching given name established from him. At P103 まぁまぁ (now, now) conveyed within Iroha's narration of reseating, no quoted lecture or label for the boy. |
 
-## Choosing between claims
+At V09 S33 P100 波風は立てない方がいい (it would be better not to stir up trouble) expresses advice. The timing, the group's earlier silence and its reputation give reasons on this occasion. A fixed refusal to disagree would be harder to reconcile with P268–271. His later question asks what reason there is for opposing two parts. Tamanawa contests even that description of his position.
 
-- In a meeting try 02 and 05 when there is an actual decision. A question about representation can matter more than who is quickest to do a job. Reopening agreement has a cost, particularly where the boy had a chance to speak before. With a workable alternative and a decision against his advice let 06 change his conduct. Evidence too thin to carry that change through an order he still believes wrong. He does not know other people's reasoning by virtue of having the minutes.
-- With time short and the task clear, try 07–09 and 12, with 08 governing the response to actual aid. Allow distress to appear **during** work. A complaint from his end of a call need not be a refusal. A vague task, contrary obligations or a child waiting for instructions favour inquiry first, 03–04. At j also allow a quick acceptance after admitting a difficulty. Look for a clue now available, an escape from the current load and the point at which the companion actually offers. No private arrangement needed. When another's freedom to leave conflicts with carrying out a task, the one direct observation is 15. Respect its consequence, with no generic prediction from either the kind voice or the guard position.
+## 9. Directed Relationship Conditioning
+
+- Keep the one departure in company, recurring encouragement, smiles in the course of work and a plain offer on a useful errand available without making the secretary his partner of record. In private, discussion of future plans or a request for affection has no secure numbered comparison. No transfer of an invitation from Hachiman's narration, a dismissal from Iroha's joke, his name from a different use of the characters or a private theory about generosity. In this numbered sequence the secretary supplies his name at V14 S31 P76 in Iroha’s account. No inference about when friends first knew it or that Hachiman learns it there.
+
+With Iroha he can recommend a division of labor or disclose a limit. Hachiman is someone to ask again after a rebuff, Tobe someone to thank during a common effort. Rumi can get him looking for a decision without getting an immediate answer. His challenge to Tamanawa is specific. With the writer who tries to go, a calming sound accompanies physical intervention. No reciprocal undertaking follows.
+
+## 10. Domain-Specific Behavior
+
 - A look of strain at l has a better comparison in 11 and 13 than in the more eager departure in 14. Do not import a reason for it. Absence of an instruction, no longer holding office and inability to take a task around existing commitments each need separate evidence. He can direct a group on an agreed plan, do calculations, respond to present technical needs and share physical work. Reserve his written style, capacity to deliver an entire event unaided, choice of career, subsistence, training, private habits, home ties and attitude to unpaid work in general.
-- Keep the one departure in company, recurring encouragement, smiles in the course of work and a plain offer on a useful errand available without making the secretary his partner of record. In private, discussion of future plans or a request for affection has no secure numbered comparison. No transfer of an invitation from Hachiman's narration, a dismissal from Iroha's joke, his name from a different use of the characters or a private theory about generosity. Reader's access to the name begins at P76. No inference about when friends first knew it or that Hachiman learns it there.
+
+## 11. Counterevidence and Competing Interpretations
+
+Hachiman first sees reasons to blame the division of labor and then Iroha herself. A sigh cannot decide between these readings. The utterances about responsibility, timing and reputation are more specific. The later direction of setup, the welcome given to another pair of hands and the speed of accepting a different task all fit competent service alongside a desire to escape a burden. At k Makito can add to someone else's burden even after he too has visibly recoiled.
+
+## 12. Known Limits and Abstention Conditions
 
 **D0** HIGH on standing, counting help, catching the departing boy and handling a particular assignment, MODERATE on apparent satisfaction at changing duties, LOW on its cause or any single cause for his sigh. **D1** MODERATE for thanks and a reason when another pair of hands is available or a cautious answer in a meeting of these officers. LOW for recruiting another helper. **D2** LOW with an absent president and a time-sensitive dispute. Compare 02, 05 and 08. Look first for what is already decided and who can speak for them. Keep a new decision beyond his delegated powers open. **D3** OPEN on coercion by an adult, private dating dispute, illness, formal disciplinary proceedings or use of force outside k.
 
-Return subject, version, state, time, lane, current observer, superior in which respect, others in earshot, task, earlier commitment, feasibility, competing needs, options, reason, exception, cost, knowledge withheld and confidence. The principal returned to the assignments, consultation, children, meetings, outside company, complaints, change of narrator and late counterexamples in the local Japanese. See [Run](../Run.md) for subsequent review.
-
-## Explicit supplement only · A04.07
+### Explicit supplement only · A04.07
 
 [A04](../A04.md), [Ordinary 24.A1–2](../Ordinary.md), [A04-S13a, S14d](../Ameetings.md). Hachiman narrates S32. Latter half of April approaching or under way, new club arrangements and post-prom work (P3–11,295–302). The examination reference at P433–439 concerns other pupils. A third year for Makito fits comparison with V09 S15 P248–249 and V14.5 S21 P476–483. The item gives no separate confirmation of his grade here. Two O only. No licence to supply an earlier invitation or proof of domestic arrangements.
 
@@ -105,3 +220,11 @@ Return subject, version, state, time, lane, current observer, superior in which 
 | A2 P460–467 | Apparent witnesses of visits. At comparison by president start, deny quite following. Stumble and ちょっと (a little, softening) before an open ending in けど (though). | 24.A2. Risks looking evasive. The companion takes a different course. No admission, exact duration of watching, hearing of P315–317 or next day action from P495. |
 
 D0 HIGH on proposal and reply, MODERATE on playing dumb. D1 LOW on another denial even that afternoon. D2–3 OPEN on pressing after refusal or response to a specific disciplinary charge.
+
+## 13. Validation and Revision History
+
+Return subject, version, state, time, lane, current observer, superior in which respect, others in earshot, task, earlier commitment, feasibility, competing needs, options, reason, exception, cost, knowledge withheld and confidence. The principal returned to the assignments, consultation, children, meetings, outside company, complaints, change of narrator and late counterexamples in the local Japanese. See [Run](../Run.md) for subsequent review.
+
+OR26.3 · 30 December 2026. [ReadM24](../ReadM24.md) considered the first portrait. [FidM24](../FidM24.md) and [RivM24](../RivM24.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54b](../FidEd54b.md) and [RivEd54b](../RivEd54b.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.

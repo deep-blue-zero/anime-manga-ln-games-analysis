@@ -7,6 +7,7 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: The visiting judo graduate
 subject_id: Main36
 discovery_subject_id: null
@@ -15,16 +16,30 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V07.5 Side B, S26 P178 through S30 P232, before the summer break and V04"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.2
+model_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# The visiting judo graduate · conditional reconstruction
+# The visiting judo graduate — Operational Reconstruction Model
 
-## What can be carried from practice to the final
+## 1. Executive Character Profile
+
+The former member who visits Sōbu High's judo club in the numbered novels, before the summer break, can concede the pleasure of a game while treating the harder life ahead as a reason for training now. Hachiman makes that very argument a public question about the visitor's own life. The graduate loses his answer and wins the bout. What brought him back to the school remains unresolved.
+
+## 2. Scope, Evidence Basis and Model Boundaries
 
 Main36R is a new, narrow proposal for the unnamed former member of the Sōbu High judo club in V07.5 Side B. The pupil who calls him senior does so deliberately. Identify the graduate by the club, the captain's report and his return. Keep the adviser and the two first years distinct. [Main36](../People/Main36.md), [Ordinary 36](../Ordinary.md), [Home, Mat01–17](../Home.md) and [Middle, M07.5f](../Middle.md) supply the review trail. The principal returned to S26, S28 and S30 for the earlier history, the differences between the two lessons, the challenges on the mat and what the last remarks can establish. Retrospective POST_REVEAL. S counts Japanese spine items and P raw paragraphs from one.
+
+The point of view is the boy's. At S30 P119–126 even the distinction between hearing and seeming to hear serves his stated aim. Recover the graduate's own claims from his speech, actions from the match and reputation from the consultation. None gives direct interior access.
+
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
+
+## 3. Stable Dispositions
+
+Hardship beyond school figures both in the lecture at practice and in the conversation beside the competition. The claim survives a change from control of the room to the position of a guest. It depends more visibly on being allowed to advise someone younger. Its repetition over this short period gives no account of his conduct as a junior.
+
+## 4. Developmental States
 
 ### Which use of seniority is possible
 
@@ -41,6 +56,38 @@ B before V04 only. The intervals are the stated passages, ends inclusive. Update
 | g | S30 P101 | P165 | EXPOSURE. Questions about his university and use of time, looks toward spectators and loss of words in the exchange, then renewed physical resistance. Do not supply a count of listeners. The later report of a counterthrow at P181 dates to this bout. |
 | h | S30 P181 | P231 | REPORT. An undertaking exacted after the contest, Yui's memory of the glare, news after a few days and Hachiman's reflections. No direct new encounter with the graduate. No access for him to this discussion. |
 
+## 5. Situational Modifiers
+
+Public invitation after hesitation leaves him room to enter. A disputed result makes the official's decision urgent. Mid-bout questions bring the onlookers into play even if they cannot hear the questions. Once Hachiman pulls at his sleeve, the graduate has a physical opening as well as an accusation to answer. The departure and the news at h close observation.
+
+## 6. Values, Motives and Appraisal
+
+First distinguish an opportunity to teach from an invitation to demonstrate, then an opportunity to compete from the need to answer an allegation. Use 02 for the training room only. 03 and 04 have different audiences. A question of procedure in f takes priority over another lesson. Once made the object of the lesson, the speaker in g tries to stop the questioning. 06 does not prevent 07. Immediate resistance to an opponent can coexist with a loss of social confidence. Protection of standing, competitive interest, pedagogical belief, concern for the club and resentment all have local grounds. No order among them survives a different witness, an official order or a welfare emergency.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Pressing the use of time at school
+
+**Applicability.** In b with members training, then d with a boy explaining the competition and identifying Shiroyama. Use only where a senior has room to comment on a junior's preparation.
+
+**Trigger.** The activity suggests a gap between what the pupils are doing and what he says lies ahead.
+
+**Appraisal.** The older man's own account makes preparation urgent. That account also allows a visitor to exercise authority over the club.
+
+**Expected behavior.** A warning about future demands is likely. He may allow the game its place and still urge work. He risks losing the audience for practical advice by treating a question as an invitation to lecture.
+
+**Inhibitors and exceptions.** A challenge to his own use of time or a procedural dispute closes the teaching opportunity. Do not infer an order to run from a disagreement away from training.
+
+**Evidence and alternatives.** 01–03, 05–06. At S28 P53–58 he justified learning by experience. At S28 P547–554 he allowed play but included study as another demand. At S30 P102–126 the same comparison silenced him. A familiar way of asserting seniority fits both speeches without proving a public duty.
+
+**Disconfirmation.** An equally open chance to advise the same organizer in which he welcomed play alone as sufficient preparation would count against the warning.
+
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for the warning, LOW for the concession. D2 LOW for study alone. No estimate of athletic progress. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+
 ### Decision limits
 
 01 is CANDIDATE_POLICY. Confidence HIGH for the two acts of instruction and MODERATE for a further closely similar appeal to preparation. The direct case in b must stand on its own. 02–07 are OBSERVED only. The witness is a participant looking for a way to damage the senior's standing. Strong evidence for action can coexist with LOW support for the private explanation. Keep no register or response outside a stated opportunity.
@@ -55,7 +102,7 @@ B before V04 only. The intervals are the stated passages, ends inclusive. Update
 | 06 · g | During the renewed contest a younger opponent applies the lesson to the senior in public. Stop, rebuff, tighten the hold at the collar and look around. Answer the next comparison briefly, press forward, then lose words as Hachiman suggests why the graduate has come back. | Mat07 S30 P101–140. The order matters. The gaze, bitten lip and slackened arm are stronger evidence of disturbance than of university failure. A question in private with no contest in progress might remove two pressures at once. No certain admission or account of earlier defeat. |
 | 07 · g,h | When directly accused of flight, look startled. With the pull on the sleeve return force. Speak briefly, counter the attack and win. Later, on the opponent's account, require distance from the club. | Mat07–08 S30 P146–165,175–198. The sleeve movement competes with an explanation by provocation alone. Despite Yukino’s reading of a deliberate loss at P203,208 the opponent gives evidence of trying to win at P142–157,204–205,210. Yui remembers a threatening look. Shiroyama calls the result. The opponent is the likely speaker of the pained ending. No certain intention to injure or commitment by the senior himself to stay away. Compare the effect of an unaccompanied taunt before inferring a response in a different dispute. |
 
-First distinguish an opportunity to teach from an invitation to demonstrate, then an opportunity to compete from the need to answer an allegation. Use 02 for the training room only. 03 and 04 have different audiences. A question of procedure in f takes priority over another lesson. Once made the object of the lesson, the speaker in g tries to stop the questioning. 06 does not prevent 07. Immediate resistance to an opponent can coexist with a loss of social confidence. Protection of standing, competitive interest, pedagogical belief, concern for the club and resentment all have local grounds. No order among them survives a different witness, an official order or a welfare emergency.
+## 8. Speech, Voice and Register
 
 ### What changes in the language
 
@@ -64,10 +111,26 @@ First distinguish an opportunity to teach from an invitation to demonstrate, the
 - **Referee.** おい (hey), the appeal to what anyone can see and the renewed claim to 一本 (full point) at S30 P83–85. Addressed to the younger official. At P90–91 the gaze moves to Hachiman. The boy supplies the maxim this time.
 - **Opponent.** At P106,114,158 the repeated うるせぇ (shut up) changes from cutting off a question to a terse reply to a comparison and finally to the preface to an acknowledgment. The last delivery has a note of calm in the boy's account. 全部 (all of it) leaves its referent open. This is one exchange. No standing refrain, direct transcript of the post-match reproach, private speech, writing, deference to his own elders, teasing or intimacy is available for reproduction. No performed recording underlies the account.
 
-### Work, ability and distance
+At S30 P158 the phrase そんなの全部わかってんだよ (I know all that) can concede his opponent's account or dismiss an explanation he considers needless. The breadth of “all” gives the first reading force. The dismissive opening and absence of any named failure leave the second viable. He claims understanding. An admission of flight would go further.
+
+## 9. Directed Relationship Conditioning
+
+With the members he can impose a routine and invoke his own seniors. Concern about indulgence is directed to Hachiman about Shiroyama. It does not document an exchange of confidences with the captain. The same boy can receive advice beside the mat and be ordered to stop talking on it. The younger referee can draw a protest and still secure a restart. For the graduate's dealings with his own seniors the account ends at recollection.
+
+## 10. Domain-Specific Behavior
 
 Ordinary 36.01–06 keeps the visiting role and history by report separate from the powerful build, clock check, formal place, fan, quick change and two successful physical actions. The last is called a win, the first disputed. Athletic advantage against a schoolboy gives no measure of success among university athletes. No demonstrated coaching qualification, taste for running, diet, academic routine, preferred company or personal romance. Abuse has a cost to the boys even if the graduate takes his own instruction seriously.
 
+## 11. Counterevidence and Competing Interpretations
+
+Hachiman has good reason to represent the lesson as hypocrisy. His own attempt to throw after being thrown lends limited support to the point about learning through the body at S30 P154. Neither that recognition nor the graduate's victory establishes the value of the severity reported by the members. Trouble at university, commitment to the club and pleasure in authority could each bring him back.
+
+## 12. Known Limits and Abstention Conditions
+
 D0 requires the actual role and turn. D1 permits a further remark on balancing play and practice to the same organizer before the invitation, with MODERATE support for the warning, LOW for a repeated concession or gesture. D2 gives LOW support for urging preparation when another club member asks about study in this period. He explicitly includes study at S28 P553 but no observed answer concerns an individual's academic problem. D3 permits no decision about a later invitation to return or a contest against his own seniors. Hachiman's speculation at S30 P222–231 explicitly keeps alternatives open.
 
+## 13. Validation and Revision History
+
 Fix time, knowledge of the event, seniority in each direction, audience, physical engagement and whether the speaker is giving advice or having to answer for it. Test a rival account before selecting a move. Give separate confidence for speech, intent, contact and aftermath.
+
+OR26.3 · 30 December 2026. [ReadM35](../ReadM35.md) considered the first portrait. [FidM35](../FidM35.md) and [RivM35](../RivM35.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.

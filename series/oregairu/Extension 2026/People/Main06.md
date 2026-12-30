@@ -9,13 +9,13 @@ superseded_by: []
 do_not_use_as_current_authority: true
 subject: Haruno Yukinoshita
 subject_id: Main06
-discovery_subject_id: null
+discovery_subject_id: oregairu:yukinoshita-haruno@original-light-novels
 continuity: Numbered novels · separate if selected · A01.06
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement · separate if selected · A01.06
 temporal_boundary: "First encounter at V03 to the joint prom in V14, later limits through V14.5 and on separate selection the household visit in A01.06"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---

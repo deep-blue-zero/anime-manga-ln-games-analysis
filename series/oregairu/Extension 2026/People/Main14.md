@@ -9,12 +9,12 @@ superseded_by: []
 do_not_use_as_current_authority: true
 subject: Minami Sagami
 subject_id: Main14
-discovery_subject_id: null
+discovery_subject_id: oregairu:sagami-minami@original-light-novels
 continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V05 S34 through the V06.5 sports festival before Kyoto, with later checks to V14 S10"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -65,7 +65,7 @@ Looking for her, Hachiman remembers skipping school as a boy and wanting someone
 
 On the roof Minami asks if the close has already begun. She asks who is buying time and grips the fence at the names of Miura and Yukino. Let Yukino do it. They could have counted again. Hachiman could take just the results. She slams down the paper. In a few increasingly sharp turns she offers three ways of separating the audience's need from her own presence. It is Hachiman who understands the club undertaking as requiring that presence. He means her to experience the failure as well (S39 P133–179).
 
-Hayama arrives with two friends of hers and describes tracing a sighting. Minami looks away, takes comfort in the hands of friends and says she cannot face everyone. She stalls again in self-reproach. Hachiman takes it up, forces his account of her motives past her objection and makes his priority in finding her into proof that nobody looked in earnest. It proves no such thing. Her anger gives way to what he reads as despair. When Hayama seizes him by the collar and drives him against a wall, all three girls intervene. Minami puts her hand to Hayama's back. The call to stop and leave together probably comes from her. He lets go. She leaves surrounded by friends. A person subject to considerable coercion has helped stop an act of force against her tormentor. We cannot give her a private reason for doing it (S39 P180–269).
+Hayama arrives with two friends of hers and describes tracing a sighting. Minami looks away, takes comfort in the hands of friends and says she cannot face everyone. She stalls again in self-reproach. Hachiman takes it up, forces his account of her motives past her objection and makes his priority in finding her into proof that nobody looked in earnest. It proves no such thing. Her anger gives way to what he reads as despair. When Hayama seizes him by the collar and drives him against a wall, all three girls intervene. Minami puts her hand to Hayama's back. The call to stop and leave together probably comes from her. He lets go. She leaves surrounded by friends. A person subject to considerable coercion has helped stop an act of force against her tormentor. Her own reason for intervening goes unreported (S39 P180–269).
 
 She stumbles, misses an award announcement and needs cues. Her tears draw encouragement. The distinction between tears of frustration and tears of being moved is Hachiman's. Friends fault him. After the ceremony Meguri prompts her and Yukino reminds her who the chair is. Minami acknowledges the trouble caused, expresses relief and thanks the committee. A separate little bow goes to Yukino. Passing Hachiman she looks straight ahead, the talk in her group briefly interrupted (S40 P2–49). The first festival already gives us an apology, a practical distinction among recipients and an ability to speak again after failure.
 

@@ -10,14 +10,14 @@ do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 subject: Yui Yuigahama
 subject_id: Main03
-discovery_subject_id: null
+discovery_subject_id: oregairu:yuigahama-yui@original-light-novels
 state: "Yui Yuigahama@The numbered novels from V01 through V14.5 with three separately selected Watari accounts in A02, A03 and A04"
 continuity: Numbered novels · separate if selected · A02.06, A03.07, A04.07
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement · separate if selected · A02.06, A03.07, A04.07
 temporal_boundary: "The numbered novels from V01 through V14.5 with three separately selected Watari accounts in A02, A03 and A04"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT, PAGE_IMAGE, ILLUSTRATION]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -32,7 +32,7 @@ She acquires more experience of what it costs to leave the answer to somebody el
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
-Main03R applies to the Yui of [Main03](../People/Main03.md). [MainQual](../MainQual.md) identifies the subject, [Admission](../Admission.md) the Japanese editions, [Occurrences](../Occurrences.md) the events that recur across witnesses. The local key is Main03. No assigned external discovery number is assumed. The principal checked the cited exchanges and their counterexamples in Japanese, including surrounding narration, selected illustrations, graphic characters and relevant ruby. The A02 evidence is visual. Prior synthesis, chronology and inspection records remain distinct from direct inspection. Use [Everyday YUI 001–060](../Everyday.md) and [Ordinary 03](../Ordinary.md) for individual choices and opportunities. [Middle](../Middle.md), [Late](../Late.md), [Checkpoints](../Checkpoints.md), [Room](../Room.md), [School](../School.md) and [Home](../Home.md) supply additional controls. These are targeted returns within the main audit. They cannot measure prevalence.
+Main03R applies to the Yui of [Main03](../People/Main03.md). [MainQual](../MainQual.md) identifies the subject, [Admission](../Admission.md) the Japanese editions, [Occurrences](../Occurrences.md) the events that recur across witnesses. The local key is Main03. The discovery identifier in the header is for the numbered novels. Its correspondence to Main03 is recorded in [Run](../Run.md). The three companion texts retain separate conditions of use. The principal checked the cited exchanges and their counterexamples in Japanese, including surrounding narration, selected illustrations, graphic characters and relevant ruby. The A02 evidence is visual. Prior synthesis, chronology and inspection records remain distinct from direct inspection. Use [Everyday YUI 001–060](../Everyday.md) and [Ordinary 03](../Ordinary.md) for individual choices and opportunities. [Middle](../Middle.md), [Late](../Late.md), [Checkpoints](../Checkpoints.md), [Room](../Room.md), [School](../School.md) and [Home](../Home.md) supply additional controls. These are targeted returns within the main audit. They cannot measure prevalence.
 
 Hachiman often translates a look, invents a possible answer, infers a limitation or experiences a wish of his own. His perception can determine what he does next without establishing Yui's intention. Her own closely attributed interior accounts give another view at V12 S14 and S29, V13 S20, S25 and S33 from P20, V14 S11, portions of S19, S30 and S37. The account does not become speech through a change of viewpoint. At V14.5 S25 P47 the first person is Iroha. A father observing Yui at home has different access again. Separate typographic form from any uninspected performance. No audio.
 
@@ -199,8 +199,8 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | bkp | P387 | bkq | CONTEXT. Reception and confirmation P456. Earlier instruction to Yukino by report P404. No assumed access to that, to P562–570 or to his plan in thought. |
 | bkq | P579 | bkr | RELATIONSHIP. Approaches before final, P593 qualification unexplained, P604 first loss, P626–641 identifies manager, P668–671 sees loss of player. |
 | bkr | P676 | bks | RESOURCE. Default dilemma, P683–690 resists replacement, P702 hears Yukino's account of tactic, P710–719 fallback accepted and clothes supplied. |
-| bks | S30 P4 | bkt | KNOWLEDGE. Victory and embrace, P74 at apparent slip claim. P160–165 loss. Night pain private. Promise known by P179, exact terms and means of learning U. |
-| bkt | P169 | bk | REVEALED_NOT_NEW. Days later. P172–195 phone, injury and update. P198 possible cause from Yukino, P203–218 intent tested and denied. P222–232 private. Still before V04. |
+| bks | S30 P4 | bkt | KNOWLEDGE. Victory and embrace, P74 at apparent slip claim. P160–165 loss. The undertaking after defeat is first reported at P181–182. U what she learned on the day. |
+| bkt | P169 | bk | REVEALED_NOT_NEW. Days later. P172–195 phone, injury and update. P179 she refers to a promise. P181–185 his recollection of terms and night pain. U when or how she heard, in what terms. P198 possible cause from Yukino, P203–218 intent tested and denied. P222–232 private. Still before V04. |
 
 ### States · V04 · Camp and intervention
 
@@ -281,7 +281,7 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | du | P57 | dv | RELATIONSHIP. Tea attempt, further assurance limited to health, P65 two people, P66 interrupted, P70 tea by host. No refusal in perpetuity. |
 | dv | P77 | dw | RELATIONSHIP. P81 hand, P85 future singular undertaking and thanks, P88 asks time, P90 own hand, P91–93 left with her. No new commitment to boy, operational date or private mechanism. P407 resumed class work. |
 | dw | S32 P134 | dx | CONTEXT. First performance. Reception assigned by Hina to Hachiman earlier at P122–128. Hina insists on inclusion of Saki. P150 boy's head shake. P232–248 direct check in a busy corridor, gets reason. P252–256 reversed attention exchange. |
-| dx | P264 | dy | KNOWLEDGE. Queue visible P260. P264 comments on difficulty, sees intervention, judges improvement, P285–293 supplies retrospective account of quiet meal and viewing. Latter available to Yui since dv after S30 P93, unavailable to him until now. |
+| dx | P264 | dy | KNOWLEDGE. Queue visible P260. P264 comments on difficulty, sees intervention, judges improvement, P285–293 supplies retrospective account of meal and viewing, conversation unresolved. Latter available to Yui since dv after S30 P93, unavailable to him until now. |
 | dy | P295 | dz | RELATIONSHIP. P296 wait for Yukino on probability, P299–305 correction about others, strong implied application to him, P310 minimal reply, P311–313 smile, breath and averted eyes. No evidence of successful decoding of his feelings. |
 | dz | P314 | ea | RESOURCE. He asks about bag, lunch unpacked, shared. P345 payment offer. P354 new proposal with venue. P376 conditional alternative, P379–383 date sought, deferred. No meeting fixed or access to S33 sibling exchange. |
 | ea | S37 P13 | eb | ROLE. Day two backstage support. P41–47 initial inquiry and phone, P61–72 renewed inquiry and barrier, P77–104 first extension. No automatic hearing during absence. S34 P34 earlier location a guess. |
@@ -344,7 +344,7 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | fv | P331 | fw | RELATIONSHIP. Renewed reserve, P337–339 direct request. S29 P1–5 contested gloss. No express assent shown. |
 | fw | S30 P2 | fx | CONTEXT. Festival, P13 some speech heard. P26–34 group call and embrace. P43–49 recalls goal, P69–83 deficit and calculation. |
 | fx | P98 | fy | ROLE. In armour, P112–126 adjustment, P132–139 reason for style, P143–154 arithmetic and expectation. P159 on red side. P167–176 Miura and Ebina's work reported by narrator, boys including Tobe replace them. U exact recruitment. |
-| fy | P196 | fz | CONTEXT. Pursuit, P219–229 win and handover. P234–240 Miura heard, S32 P21–25 Ebina introduces captains. Later service cannot supply consent at fv. Specific act witnessed by subsequent disclosure. P157–165 earlier result announcement, exact place Yui heard U. |
+| fy | P196 | fz | CONTEXT. Pursuit, P219–229 win and handover. P234–240 Miura heard, S32 P21–25 Ebina introduces captains. Later service cannot supply consent at fv. Specific act witnessed by subsequent disclosure. S32 P157–165 recalls Sagami's earlier announcement at the closing ceremony. How Yui learned the result U. |
 | fz | S32 P143 | ga | KNOWLEDGE. Days later tea and phone. P149–169 shared knowledge of loss and infraction. P171–180 learns extent of Yukino's watching, P184–205 client's pleasure and next year. No access to his forecast or ensuing corridor exchange. |
 
 ### States · V07.5 · Autumn consultations and wedding work
@@ -355,7 +355,7 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | gb | S17 P2 | gc | ROLE. Autumn turn as announcer, P20–27 comment and likely writer, P29–49 new inquiry, his answer. Intent behind spelling private. |
 | gc | S24 P2 | gd | RESOURCE. After cultural festival. P15–18 sales distinction. P22–35 hears study discussion, P37 second question, P40–47 writes and hears reactions. No result. |
 | gd | S31 P2 | ge | CONTEXT. Cold wind, autumn comparison. P4–11 applause and inbox, P19–25 brother teased, P29–50 theories of cat, P52 another writer. No knowledge of trip outcomes required. |
-| ge | V07.5 S12 P59 | gf | CONTEXT. Side A autumn before Kyoto. Breakfast unavailable. P66–89 magazine, teacher's difficulty. P93–113 job, submission and later proof deadline. |
+| ge | V07.5 S12 P59 | gf | CONTEXT. Side A autumn before Kyoto. No access to Hachiman's family breakfast at P10–26,50–55. P66–89 magazine, teacher's difficulty. P93–113 job, submission and later proof deadline. |
 | gf | P127 | gg | ROLE. Left out of design discussion, P144–155 called in, P159–178 limits and poll, P188–208 assignments and trial, P217–221 handwriting. |
 | gg | P232 | gh | RESOURCE. Collects papers, P239 scope, P248–269 reviews, P278–286 need of experience, P293–317 Komachi joins and proposes. |
 | gh | P323 | gi | CONTEXT. New day. P343–379 dish presented and release offered, P387–393 taste. S14 P1–25 comment and contrasting dish. P43–53 teacher's entry. |
@@ -433,9 +433,9 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | im | S27 P68 | in | ROLE. Knock and seat. P92–108 request, event crisis and child reported. P115–120 conditional, withdrawal. No earlier private deliberation. |
 | in | P121 | io | RELATIONSHIP. Stop, P130–138 share asserted, P140–154 unfairness and return, silence. |
 | io | P160 | ip | KNOWLEDGE. Conditions of talking disputed. P182–186 Hachiman acknowledges a fantasy and stalls. P200–204 hears wish. No P187–199 inner rationale. |
-| ip | P209 | iq | CONTEXT. Unsuccessful reach, P214–220 Yukino gets up, heads to door and leaves, P223–238 insistence and hand release, P242–252 Iroha passed then redirected by boy. |
+| ip | P209 | iq | CONTEXT. Unsuccessful reach, P214–220 Yukino gets up, heads to door and leaves, P223–238 insistence and hand release, P242–252 Yui goes past Iroha and waits ahead. Iroha directs Hachiman upstairs. Hachiman calls to Yui and Yui doubles back. |
 | iq | P258 | ir | RELATIONSHIP. Fourth floor P265–275 question without full answer, P277–282 admission and refusal of stasis, P291–294 reciprocal support, P298–303 acceptance then offer. Definition open. |
-| ir | S28 P3 | is | CONTEXT. Separate after little talk. P49–58 eyes meet, P81–96 greeting then seat moved twice, backs off after explicit request. |
+| ir | S28 P3 | is | CONTEXT. Separate after little talk. P49–58 eyes meet, P81–96 Yui greets, moves her chair closer to Yukino, follows when Yukino moves away, then backs off at Yukino's explicit request. |
 | is | P102 | it | KNOWLEDGE. Event outline, P105–144 bag, drinks, recognition, seating. P145–207 meeting, P208–255 debrief, P261–281 staff room. |
 | it | P292 | iu | RESOURCE. Passes offered. P312–331 persuasion fails. P344–355 gift rationale and assent. P366–372 extra slot from Yukino's pass. Compare V04 S21, where each tells the other of having one. Yui's current entitlement U. No assured knowledge of pretext. |
 | iu | P377 | iv | ROLE. Saturday at station P383–436 earlier plans and divided support. P414 rebuke for bringing others without leave, P422 warning on burdens. No general prohibition or promise. |
@@ -639,7 +639,7 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | pl | P215 | P247 inclusive | RELATIONSHIP. P216 waits, P217 terms, P218 promise, P220 asks him, P233 tomorrow, P240 takes blanket. U his projected absence. |
 | pm | S23 P3 | P38 inclusive | CONTEXT. P7 tap, P20 home too, P28 farewell, P31 joins, P37 skewers. P75 prediction elsewhere. |
 | pn | P259 | P272 inclusive | KNOWLEDGE. P260 Yui calls out, P263 Komachi embraces, result reported P264, P265 congratulates, P267 relay, P270 offers, P272 conversation. |
-| po | P282 | P300 inclusive | RELATIONSHIP. P291 watches, P293 challenged, P295 expects information and proposes clubroom. P319 elsewhere, Iroha reports route via Yui. U wording or P323–413 lunch, including P349–351 caution and P370–409 sibling comparison. |
+| po | P282 | P319 inclusive | RELATIONSHIP. P291 watches, P293 challenged, P295 expects information and mentions plan for clubroom. P300 he leaves. P304–319 outside Yui's view, Iroha reports referral. U wording of any reply by Yui or access to P323–413 lunch, including P349–351 caution and P370–409 sibling comparison. |
 | pp | P427 | pq | ROLE. Already at council. P428 greeting amid two conjectures, P434 personnel need, P457 doubts, P460 concession, P470 catalogue. U who contacted first. |
 | pq | S25 P15 | pr | KNOWLEDGE. Announcement known, P24 LINE, P29 Yui's nod and his cat café inference, P37 adverse example, P41 Papa. U exact messages. |
 | pr | P51 | P76 inclusive | ROLE. P56 reference, P72 gym, P74 help assigned, P76 runs. U exchanges after departure P77–116. |
@@ -684,7 +684,7 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | qz | P257 | ra | KNOWLEDGE. P263 apparent assent, P265 protest, P273 checks, P277 insists, P280 reluctantly agrees, P289 explains. |
 | ra | P292 | P356 inclusive | RELATIONSHIP. P295 concealment specified, P308 personal question, P318 sleeve, P325 his wish, P327 overt request, P328 grip, P331 and P337 responses, P341 tap interpreted by him, P346 uncertainty, P351 notice. |
 | rb | S22 P3 | rc | CONTEXT. Next day P5 chair, P7 approach, P15 phone, P19 doubt, P37 tentative identification, P45 thanks. |
-| rc | P54 | rd | ROLE. P61 correction, P66 intervenes, P73 resistance, P94 comment, P111 fatigue, P119 first commitment, P127 possible recognition, P135 second commitment, P131 reply. |
+| rc | P54 | rd | ROLE. P61 correction, P66 intervenes, P73 resistance, P94 comment, P111 fatigue, P119 first commitment, P127 possible recognition, P131 reply, P135 second commitment. |
 | rd | P140 | re | RELATIONSHIP. P142 confidence, P152 wry smile, P160 nod, P163 enthusiasm, P165 assessment. |
 | re | P171 | rf | DISPOSITION. P177 applause, P183 stalls, P190 fireworks, P196 fire, P199 basis, P210 Halloween. |
 | rf | P217 | rg | RESOURCE. P225 limits, P227 scale, P237–239 his strategy and school levels, P251 connection, P258 objection, P260 reformulation with misleading aim intact. |
@@ -861,7 +861,7 @@ The lowercase keys and uppercase optional prefixes are local to Main03R. Numbers
 | cp7 | P412 | cp8 | RESOURCE. P414–415 delivery, P419 concern, P420 waves, P422 recognizes cue, P425 exit. |
 | cp8 | P430 | cp9 | ROLE. P432 returns, P434 nods, P436 refusal, P439 possible later work, P440 reluctant exit. |
 | cp9 | P442 | P458 departure inclusive | RELATIONSHIP. P442 no knock, P444 both back, P445 key, P446 belongings, P448 possible message, P452–454 reassurance and response, P456 conditional collection, P457 waves. U hearing of later discussion. |
-| cp10 | P493 | P538 end of exchange | CONTEXT. Next day. P503–504 bought, P507–510 return, P511 reaction, P514 tone, P519 compares Komachi's reactions, P520 continued eating, P525 praise, P531 approach, P533 excludes hearing, P537–538 only Iroha smiles at end. |
+| cp10 | P493 | P538 end of exchange | CONTEXT. Next day. P503–504 bought, P507–510 return, P511 reaction, P514 tone, P519 compares Komachi's reactions, P520 continued eating, P525 praise, P531 approach, P533 excludes hearing, P537–538 his wry smile and Iroha's quiet amusement distinguished. U Yui's expression. |
 
 ## 5. Situational Modifiers
 
@@ -889,7 +889,7 @@ These are retrospective POST_REVEAL judgments. YQ1–YQ12 give the substantial p
 
 ### YQ1 — Checking what a first answer meant
 
-**Applicability.** With classmates and close companions after an answer or a volunteered observation she actually heard. At a only a check on evasion. Compare c, l and w before relying on a narrower personal question. At uy distinguish testing a promise from identifying a referent. At vk a junior speaks to her directly.
+**Applicability.** With classmates and close companions after an answer or a volunteered observation she actually heard. At a only a check on evasion. In c a general answer can suffice. Compare d, l and w for the narrower personal question. In ux she tests the assurance. Only in uy does she ask about preparation and identify a referent by asking. At vk a junior speaks to her directly.
 
 **Trigger.** An answer or remark with a personal bearing admits a worse or a more welcome reading, or fails to identify the person meant.
 
@@ -899,11 +899,11 @@ These are retrospective POST_REVEAL judgments. YQ1–YQ12 give the substantial p
 
 **Inhibitors and exceptions.** Stop short of a follow-up when an interruption is accepted, the response becomes too costly or she can obtain a practical advantage by letting the first answer stand. Averted eyes alone do not settle this. A lost turn (212), silence followed by a different question (477) and inquiry about an absent friend through someone else (172) provide different opportunities.
 
-**Evidence and alternatives.** At a Yukino asks whether he knew. Yui challenges his averted eyes (03). At e she assigns a social meaning to a qualification and moves on (17). Stronger cases narrow from boys to Hachiman, the day to the girl and unwanted mail to Yui's messages (15, 29, 52). In V11 S9 P267–319 Iroha asks about younger girls and Yukino proposes distinctions. Yui reacts to a birth month and asks why he knows (704–705). Compare 1073 at V14 S29 P78–97 with 1090 at S37 P103–114. After Iroha denies a possible common interest Yui asks why she spoke. Teasing, a wish for reassurance, self-defense and genuine difficulty can each explain a check. Yui readily accepts secrecy at S18 P225–232.
+**Evidence and alternatives.** In a Yukino asks whether he knew. Yui challenges his averted eyes (03). At e she assigns a social meaning to a qualification and moves on (17). Stronger cases narrow from boys to Hachiman, the day to the girl and unwanted mail to Yui's messages (15, 29, 52). In V11 S9 P267–319 Iroha asks about younger girls and Yukino proposes distinctions. Yui reacts to a birth month and asks why he knows (704–705). Compare 1072 at V14 S29 P78 and 1073 at P79–97 with 1090 at S37 P103–114. After Iroha denies a possible common interest Yui asks why she spoke. Teasing, a wish for reassurance, self-defense and genuine difficulty can each explain a check. Yui readily accepts secrecy at S18 P225–232.
 
 **Disconfirmation.** Several explicit openings with the same listeners, real ambiguity and no attempt to specify or return to it would weaken renewal. Accurate judgments without checking would weaken the explanation by uncertainty.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for a narrower question after recurrence. LOW for her intended answer. D2 LOW with a less familiar pupil given personal stakes, standing and a real opening for a reply. At V13 S26 P86–103 she turns to the next recipient after a dismissive qualification. D3 OPEN without the opening. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for a narrower question after recurrence. LOW for her intended answer. D2 LOW for a factual check with a less familiar pupil given standing and an actual opening. At V02 S30 P167–170 a boy seeking help gets a request for a time. Personal stakes and a second question to a junior occur together with the familiar Iroha. At V13 S26 P86–103 Yui turns to Hachiman about the next recipient after Sagami's dismissive qualification. She does not press Sagami to explain. D3 OPEN for a personal challenge to a less familiar pupil or a check without an opening. Untested.
 
 ### YQ2 — Recovering an invitation after hesitation
 
@@ -921,7 +921,7 @@ These are retrospective POST_REVEAL judgments. YQ1–YQ12 give the substantial p
 
 **Disconfirmation.** Comparable refusals with an attractive, feasible alternative known to her and repeated immediate withdrawal would weaken this. Continued pressure without an alternative would favor simple insistence.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE on renewal after recurrence with familiar companions, LOW on agreement and wording. D2 LOW with unfamiliar company given a feasible benefit for the other person and grounds for reapproach. Otherwise D3 OPEN. No transfer of an invitation as a promise. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE on renewal after recurrence with familiar companions, LOW on agreement and wording. D2 LOW with unfamiliar company given a feasible benefit for the other person and a new reason to ask and an actual chance to do so. Evidence here is stronger for a first invitation. Otherwise D3 OPEN. No transfer of an invitation as a promise. Untested.
 
 ### YQ3 — Offering work by naming who can take it
 
@@ -957,7 +957,7 @@ These are retrospective POST_REVEAL judgments. YQ1–YQ12 give the substantial p
 
 **Disconfirmation.** Repeated satisfaction with the same openly acknowledged harm even in an unhurried private exchange would weaken objection. Refusing assistance after every disagreement would weaken the second part.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE after recurrence on a challenge in close company with a turn available. LOW on timing, success and combination with assistance. D2 LOW at most for public blame before unfamiliar adults given standing to speak and credible means of sharing the consequence. V13 S33 P28–43 and V06 S37 P105–116 supply only partial analogies. Otherwise D3 OPEN. No general ethic attributed. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE after recurrence on a challenge in close company with a turn available. LOW on timing, success and combination with assistance. D2 LOW at most for a possible objection to a proposal of public blame before unfamiliar adults given standing to speak and credible means of sharing the consequence. V13 S33 P28–43 and V06 S37 P105–116 supply only partial analogies. D3 OPEN for taking the blame or a fixed public sequence. No general ethic attributed. Untested.
 
 ### YQ5 — Reaching for friendship under threat of exclusion
 
@@ -991,7 +991,7 @@ These are retrospective POST_REVEAL judgments. YQ1–YQ12 give the substantial p
 
 **Evidence and alternatives.** Compare inquiry before evasion at 29 with direct objections at 86–87 and 105. At 786–793 she risks a refusal to preserve the group. At 824–827 she replaces a photograph, imagines asking and offering encouragement, predicts denial and resolves never to ask. Concern for Yukino's privacy is possible. Fear of learning the boy's feelings is explicit. Her friend's plans are her surmise (V12 S14 P22–52).
 
-At 212 and 1068, V05 S36 P209–223 and V14 S29 P1–8 show another speaker intervening. At 895–898 in V12 S29 P3–24 her success in hiding may hasten the answer. Yui has reasons to wish both that he would go and that he had stayed. At V13 S20 P23–26 she names lying. S25 P3–25 supplies one performance of sleep, a history of feigning ignorance and opposed wishes (932–934). S26 P11–35 supplies no second performance. Her admission at S33 P22 extends to genuine incomprehension too. At V14 S19 P32–33 she acknowledges past avoidance in the act of looking directly at her friend. At 976 in V14 S11 P13–23 she considers delay and replies. At 1094 in S38 P111–129 she postpones a question amid pressing work. Its content is unknown. Simple embarrassment or lack of words remains adequate in many earlier cases.
+At 212 and 1068, V05 S36 P209–223 and V14 S29 P1–8 show another speaker intervening. At 895–898 in V12 S29 P3–24 her success in hiding may hasten the answer. Yui has reasons to wish both that he would go and that he had stayed. At V13 S20 P23–26 she names lying. S25 P3–25 supplies one performance of sleep, a history of feigning ignorance and opposed wishes (932–934). S26 P11–35 supplies no second performance. Her admission at S33 P22 extends to genuine incomprehension too. At V14 S19 P32–33 she acknowledges past avoidance in the act of looking directly at her friend. At 976 in V14 S11 P13–23 she considers delay and replies. At 1094 in S38 P111–129 he hears her call and she postpones the rest amid pressing work. Even the form of the intended speech is unknown. Simple embarrassment or lack of words remains adequate in many earlier cases.
 
 **Disconfirmation.** Comparable occasions freely initiated and completed even with a serious cost to continued company would weaken delay as the preferred response. A record of interruptions alone would eliminate deliberate deferral as an inference there.
 
@@ -999,11 +999,11 @@ At 212 and 1068, V05 S36 P209–223 and V14 S29 P1–8 show another speaker inte
 
 ### YQ7 — Asking for an answer that may change the group
 
-**Applicability.** States `in` through `iq` for naming a collective cost. States `ny` through `of` for the aquarium proposal. States ss–sx for the evening exchange with Yukino. Then tb–td on the swings the next afternoon, ut–uu for a considered answer on closure and uw–uy for pressing Hachiman to communicate with Yukino.
+**Applicability.** States `in` through `iq` for naming a collective cost. States `ny` through `of` for the aquarium proposal. States ss–sx for the evening exchange with Yukino. Then tb–td on the swings the next afternoon, ut–uu for a considered answer on closure and uw–uy for pressing Hachiman to speak. Yukino is the likely intended listener, unnamed at S29 P74.
 
 **Trigger.** One or both companions seem prepared to act on a decision without giving everyone affected a chance to answer. Alternatively she has proposals of her own to put to both.
 
-**Appraisal.** She can object to the distribution of the right to decide even while pressing her own proposal. Her judgment of how much truth the relation can bear changes within a single evening.
+**Appraisal.** She can object to the distribution of the right to decide even while pressing her own proposal. Within one evening she asks to hear something she expects may hurt. How far her estimate of the friendship has changed remains open.
 
 **Expected behavior.** Expect direct pressure in ordinary speech. She may say they have all contributed to the problem, articulate several wishes together, ask for one other person's account and offer a corresponding one. At ut she may interrupt his first answer and ask for thought. At uw she can promise to try to understand. Her extension of that effort to Yukino is a conjecture.
 
@@ -1021,13 +1021,13 @@ At 994–998 S10 P325–409 follows that evening in story time. The reciprocal u
 
 **Applicability.** From uz with Hachiman after his answer, with Yukino as developments become known to Yui. At E stop at vy. Select vz–wh separately for participation in the reconstituted club.
 
-**Trigger.** An ordinary departure, shared task or offer of a hearing gives a next occasion without reversing the pair's choice.
+**Trigger.** An ordinary departure, shared task or chance to approach her friends gives a next occasion without reversing the pair's choice.
 
 **Appraisal.** The pleasure of belonging and the cost of seeing the others together can persist side by side. She may want particular company without an available means of securing the relationship she hoped for.
 
-**Expected behavior.** Expect some voluntary contact to survive, even in an ordinary farewell. Yui may work alongside both friends, lend a shoulder to Yukino and claim another hearing when invited to speak. At wc a questioning glance can draw immediate advice that goes beyond the issue put to her. At wd she may volunteer a hopeful forecast and retreat from it under questioning.
+**Expected behavior.** Expect some voluntary contact to survive, even in an ordinary farewell. Yui may work alongside both friends, lend a shoulder to Yukino and initiate a consultation. At vw Yukino permits entry. At vx Yui opens the matter and gets a nod before giving details and asking for advice. At vy the offer of a seat and a hearing prompts her to say the conversation could last beyond today. At wc a questioning glance can draw immediate advice that goes beyond the issue put to her. At wd she may suggest that somebody will join, disclaim knowledge of a particular recruit when pressed and renew the possibility by analogy with her own entry.
 
-**Inhibitors and exceptions.** Allow private tears, inability to say what she intended, discomfort at a reminder, a question begun and left or reliance on encouragement from younger friends. At V14 S37 P137–143 a judgment that something is wrong can accompany acceptance of warmth. Its precise object stays open. A practical job alone cannot establish emotional readiness.
+**Inhibitors and exceptions.** Allow private tears, inability to say what she intended, discomfort at a reminder, a call for attention with what follows deferred or reliance on encouragement from younger friends. At V14 S37 P137–143 a judgment that something is wrong can accompany acceptance of warmth. Its precise object stays open. A practical job alone cannot establish emotional readiness.
 
 **Evidence and alternatives.** 1074–1084, 1087–1094, 1114–1118, 1119–1135. The visitor's request at V14 S41 P106–119 and the unguarded laugh at P118 argue against a reading solely by duty. V14 S30 P3–24 and S37 P7–14, 75–76 argue against effortless adjustment. V14.5 S25 P29–36 supplies a prompt, P49–64 an independent conjecture and a poorly received analogy. P74 opens another afternoon. Yui is present to hear a change of inclination credited to Iroha at P175–178. Her purpose in returning and actual publication remain separate questions. Continuing pursuit alone would leave some of the attention to future members unexplained.
 
@@ -1137,7 +1137,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 12 O · c | Shaken by the second rebuke. Express admiration, acknowledge the hurt after a denial, single out the impression of real talk, compare self, apologize and ask whether the example can be followed. | S21 P47–84,99–139. Can promise and still fail to reproduce. No standing welcome for humiliation, absolute claim about sincerity or automatic licence for frank talk to strangers. |
 | 13 P · d on | Invited to assess someone's work. With a braggart may ridicule and itemize a defect, with a visibly hurt person look for mitigation. Act quickly at threatened disposal, even at some cost. | S21 P152–188, S28 P299–307. P184 grit persists. The elaborate ruse is unknown until P188. Praise can fail. Continuing the attack against visible defeat in a similar bid for approval would weaken. |
 | 14 O · d | Question generalization even after own demonstration. React to antiquated joke and speed of story, catch first-person slip and remark on it, hear denial. | S21 P196–242. The embedded rejection at P231 is another speaker in a performance. No certainty she identifies a real girl or recognizes her own words in that retelling. S28 P102 private. |
-| 15 P · c on | Start from a generality or a question on the edge of an exit. Narrow it to him. Receive a light or damaging answer without disclosing what she means to do with it. | S19 P148–155, S21 P245–263, S32 P214–240. Risk of exposing interest or having him think the matter closed. No answer for him by all boys or vice versa. Repeated direct declaration of purpose first would weaken. |
+| 15 P · c on | In c ask for his view and accept a partly general answer. In d at the door narrow another generality to him. Receive a light or damaging answer without disclosing what she means to do with it. | S19 P148–155, S21 P245–263, S32 P214–240. Risk of exposing interest or having him think the matter closed. No answer for him by all boys or vice versa. Repeated direct declaration of purpose first would weaken. |
 | 16 P · d on | Teased over a real defect. Sharp protest and a physical rejoinder can coexist with renewed conversation. Check available objects, proximity, intensity and risk of actual harm. | S21 P245–255, S32 P215–225, S34 P13–19, S37 P58–60,203–213. Papers nearby, harmless selection his inference. Other contacts hurt. No general authorization of violence or need to use it. Consistent polite deflection with the boy would narrow. |
 | 17 P · e on | Try the room again. Sound out reception despite risk of hearing dislike. Test a softened refusal for possible social meaning. Continue via gratitude, an object, another practical question or an offer. | S21 P288–313, S28 P27–37. Risks serious encroachment. Even her own earlier account at S21 P74 does not guarantee that Yukino uses peer euphemism here. Ready exit upon every quiet refusal would weaken. |
 | 18 O · e | Offer food, lunch and help, using a new name in the same breath. Stop the other person's departure briefly by name, toss a separate token, invoke his help too. | S21 P299–322. Two thanks, no proof which gift if either was the original project or who thinks this a romantic declaration. No permission for nickname heard. |
@@ -1165,7 +1165,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 40 P · r on | Boy volunteers to cover. Ask how. Object to practical absurdities, laugh, credit past determination in the language of dismay. If unable to keep up, can leave abruptly and find a better partner. | S39 P49–65,78–90, S34 P200–227. Disconcerting to boy, exposure to ridicule for both, plan not shared. A habit of promptly accepting his unilateral solutions would weaken. |
 | 41 P · s on | Something important enough to burden a particular friend. Can get a practical first step before giving reasons. Say who alone can be asked, repeat the status and defend it to a skeptic. | S39 P78–103, S34 P212–228. Leverage, intimacy and trust may coexist. S24 P79–85 shows danger in her own case. Willing delegation of equivalent personal stakes to a stranger would weaken. |
 | 42 O · s | Friend permits name of relation. Impulsive embrace, detached with difficulty by Yukino, no immediate renewal shown, confirm object of request and admit whom she couldn't win it for. | S39 P103–114, S41 P1–12,28–30. No blanket permission for touch. The assent is to Yui's request. The truncated word is spoken towards opponents. |
-| 43 P · t on | The crowd overlooks Hachiman's victory. She can cheer him loudly during play and later name the very pity Hachiman resents. A more particular valuation of the boy can fall below his hearing. | S41 P110–139,207–236, S26 P8–9, S32 P231–238. May hurt him and leave consolation inaudible. Easy public affirmation of the personal valuation under like pressure would weaken. |
+| 43 P · t on | Cheer Hachiman loudly when he gets his turn. After the crowd overlooks his victory, name the very pity he resents. A more particular valuation of the boy can fall below his hearing. | S41 P110–139,207–236, S26 P8–9, S32 P231–238. May hurt him and leave consolation inaudible. Easy public affirmation of the personal valuation under like pressure would weaken. |
 | 44 O · t | Intrusion while changing. Allow vehement protest and a real physical consequence for him. Later outing with Yumiko's group compatible with new affiliation. | S41 P242–261, S44 P43–47. Likely speaker, passive on racket. No rule licensing attack, attendance details, hearing of Totsuka's thanks or causal proof of reconciliation. |
 
 ### Decisions · V02 · Contact, study and the cost of pity
@@ -1293,7 +1293,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 375 P · bkq | Approach together near end, cheer for clients too, look puzzled at correction. Respond with disgust to talk of slipperiness after the loss. Identify visitor on inquiry after other names in hearing. | P579–595,604–611,626–642. No warrant for sharing his danger judgment, friendship or prior plan. |
 | 376 P · bkr | Move closer in place after exit. Test arithmetic of default. Protest a girl's entry, intensify through rule objection. | P668–690. Friend falters, keeps intention. No general view of eligibility. |
 | 377 P · bkr, bks | When argument fails narrow request with breaking voice. At agreement act immediately, get kit, report brightly despite exertion. Celebrate success physically. | P694–724, S30 P4–17. U exact changing arrangements or who styles bun. Complaint, no removal. |
-| 378 P · bks, bkt | React to implausible account. On hearing of exemption commend keeping promise, join warning with observation of glare. On request give qualified update. | S30 P65–86,169–198. His injury, terms of pledge, cause of returns distinct. Source of update U. |
+| 378 P · bks, bkt | At bks react to implausible account. At bkt on hearing of exemption commend keeping promise, join warning with observation of glare. On request give qualified update. | S30 P65–86,169–198. His injury, terms of pledge, cause of returns distinct. Source of update U. |
 | 379 P · bkt | Act out why result surprises. When his serious attempt is acknowledged give unflattering assessment. Ask first him, then physically importune friend who seems to understand. | P198–219. No proof of shared intent, complete explanation or understanding at end. |
 
 ### Decisions · V04 · Camp and intervention
@@ -1381,8 +1381,8 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 201 P · cv on | Asked directly about liking, affirm through a stammer. Ground with contrasting qualities, private delight in ordinary appearance, embarrassed self-assessment when list runs away. | P32–40, V01 S21 P63–74 for earlier spontaneous praise after rebuke. May fail to reassure. No ranking of claims on friend or conversion to exclusive attraction. A different recipient could shorten answer. |
 | 202 P · cv on | Warning about a history of envy and rejection. Start, falter, complete denial and meet gaze even across difference in rank. | V05 S36 P41–51 against V02 S40 P92–101. Risk of disbelieved or overbroad promise. Neither absence of jealousy nor license for later exclusion follows. Endorsement of the warning's application to her would weaken. |
 | 203 P · cw | Follow earlier departure cue, check with companion. With transport offered look to him again, leave decision pending. | P66–81. May lose ride, no promised joint destination, no knowledge of summons. Different familiarity with driver may change. |
-| 204 P · cx | Remain unsmiling at assurances of no visible damage. At surprised report, voice inference barely begun. On other's cold response possibly move one step closer. | P83–105. Step HIGHLY PLAUSIBLE by footwear, effect on him explicit, intention open. P91 completion his. No assent by Yui to closing the matter established. No direct evidence of friend's prior knowledge of each identity. Stronger intervention possible if explicitly blamed. |
-| 205 P · cy | Allow substantial silence, bring up knowledge asymmetry with little time left. After his denial start again, look between boy and door as train stops. Follow his exit at her station, two stops before his. | P112–130. May miss chance or impose. He thinks answer known. His private suspicion of calculation competes with lateness and her own explanation. |
+| 204 P · cx | Remain unsmiling at assurances of no visible damage. At surprised report, voice inference barely begun. On other's cold response possibly move one step closer. | P83–105. Footwear makes her the likely actor. At P100 it is as if the movement prompted him. Intent and causation open. P91 completion his. No assent by Yui to closing the matter established. No direct evidence of friend's prior knowledge of each identity. Stronger intervention possible if explicitly blamed. |
+| 205 P · cy | Allow substantial silence, check for unequal knowledge with little time left. After his denial start again, look between boy and door as train stops. Follow his exit at her station, two stops before his. | P112–142. Both deny having heard. May miss chance or impose. He thinks answer known. His private suspicion of calculation competes with lateness and her own explanation. |
 | 206 P · cy | Check cost to him, resist allegation of timing by naming difficulty. Accept limited escort with quiet thanks. | P129–139. Misread haste. No invitation home, admission of design or certainty she wanted to travel farther. Compare 183. |
 | 207 P · cz on | On return question deny own information by head movement. Explain speech delayed by waiting for better preparation, openly include self. Offer household pressure as a possibility, admit fear. | P141–152, V02 S40 P79–94. May excuse silence without getting explanation. No diagnosed cause, full account of earlier delay or proof of innocence. Contradictory testimony from friend could reverse. |
 | 208 O · cz | Search for borrowed word, seize on familiar initials, use them again when threatened. | V05 S36 P153–158. Cost of being scolded. No actual allegation about the household, violence enacted or evidence of comprehensive English weakness. |
@@ -1581,7 +1581,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 406 P · gp | At warning ask what can happen. Reject elementary gloss, question inevitability, spot autobiographical example, show fatigue. | P95–142. No completed second warning, no equivalence established with later Orimoto scene. |
 | 407 O · gp | When attractive friend discounted as adviser acknowledge appearance of little such hardship. Eyes away at comparison with Hachiman. | P157–184. No direct evidence on Hayama's experience or agreement with private narration. |
 | 408 P · gq | At unhelpful answer mutter, work up a tentative virtue. Support turn to friend's tastes, look away in supplying them. Pressed, offer guarded favourable minimum, rescue even that. | S17 P27–35,66–106. Listeners infer rejection and hope respectively. No access to friend's exact estimate. |
-| 409 P · gq | Propose an ally who likes the topic. Question retreat and defend proposal. At colder advice repeated, drop recruitment without insisting on reasons. | P117–135. Protective reasoning private. A hard stop on one measure can leave project live. |
+| 409 P · gq | Propose an ally who likes the topic. Question retreat and defend proposal. At colder advice repeated, drop recruitment without insisting on reasons. | P117–135. P121 doubts cooperation aloud. Protective reasoning at P126–132 private. A hard stop on one measure can leave project live. |
 | 410 P · gr | Let a magazine catch hold. Specify intended beneficiary late. Convert matchmaking opportunity to talk on walk using known interest. Count days, routes and number of helpers. | P176–205. No necessary belief in shrine efficacy or certain attraction. |
 | 411 P · gr–gs | When needed helper already paired, defend two helpers. After colleague's second intervention and his renewed objection, preserve pair and split four. Negotiate with two friends so client has familiar boy present too. | P199–222. Hachiman welcomes revision in thought. Joint tour might have happened anyway, S18 P4–5. |
 | 412 P · gs | Signal shortage to own group. Invite friend's recruit conditionally, flag who else might go. At imminent quarrel step between, stammer and declare formation settled. | P224–259, S21 P82. Actual trip supports membership, open enthusiasm or reconciliation. |
@@ -1602,7 +1602,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 427 P · ha | After collision apologize and check his hurt while still down, touch, ask. At withdrawal and offer in return take hand with thanks, release, hurry him along, seek seat on exit. | S31 P60–64, S32, S33 P1–30. His sister association inaccessible. Saki also pulls at clothes. |
 | 428 P · hb | Tired or waiting, question expense, reject high cost at once. Sharing argument needn't suffice. Ask for concrete loss. At named park engage physically in stages, recognize story. | S33 P42–81, V06 S21 P114–128 at 233. Likes park. Recognition needn't mean superstition. |
 | 429 P · hb | When dating analogy made local, consider self and boy, deny strain. Blush at correction, look at Tobe and Hina, take privacy advantage seriously, put taxi to group. | P82–102. No claim to dating or knowledge of his private purpose. Hachiman makes price case. |
-| 430 P · hb → hc | At split answer wave and go in second car. Tell lively girls' room story with subject present, using given name even across prior friction. | P111–147. Surprise his. The reference is to Saki, who objects. No demonstrated request to retell, no guarantee of next address. |
+| 430 P · hb → hc | At split answer wave and go in second car. Tell lively girls' room story with subject present, using given name even across prior friction. | P111–147. He comments privately on Yumiko crying. Saki objects to the story at P142, earlier to Hina's nickname at P118. No clear surprise at the name Yui uses in reference. No demonstrated request to retell, no guarantee of next address. |
 | 431 P · hc | Move party on as interest fades, slow until abreast of helper at rear. Raise difficulty quietly. Echo for more. Resist discouragement, register warning lightly. | P151–184. No access to withheld justification. No general abandonment. |
 | 432 P · hd | Spot friend in pair, try to slip between, agree to move, give concise update and wave away apology. Praise preparation. Suggest following and shift to recommendation with optional meeting on objection. | P214–249. No need to force a jealousy reading. P313 later external appraisal. Not a clear promise to desist. |
 | 433 P · he | Arrive at door with change already made. Greet, get him moving, press packing though he has finished, hum, lead and delay explanation through objections. | S34 P10–43. Cost to unsuspecting party. Has arranged alternative via teacher notice and café, no general school entitlement or prior consent. |
@@ -1834,7 +1834,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 639 P · kw | Roll closer and lean in, stay despite complaint when not removed. | P501–505. Compare S20 P378 physical removal. No standing permission. |
 | 640 P · kx | Report likely track as probable. At friend's fallback nod, at warning from Hachiman elbow him and object. | S31 P4–23. Secondhand, no endorsement of academic feasibility secured. |
 | 641 O · kx | On hearing endorsement inclusive of difficulty clutch coat and reflect aloud on simplicity. | P24–32. U application. Hachiman's genuine reading stays private. |
-| 642 P · ky | Wait through apology, embrace both and invite again. Yukino twists as she starts to decline. Permit a split after nod once there. | P33–55. Yumiko's own invitation secures Yukino's limited assent. Compare shrine. |
+| 642 P · ky | Wait through apology, embrace both and invite again. Yukino twists as she starts to decline. Hesitate at the venue and follow Yumiko when Yukino nods. | P33–55. Yumiko's own invitation secures Yukino's limited assent. Compare shrine. |
 | 643 P · ky | Return energized by food, take Yukino's arm, accept delay for others and take Yukino away without allowing a say. | P78–86,99. P85 active pressure despite no audible objection. Compare 595,613,639. U later conversation at counter or S33. |
 
 ### Decisions · V10.5 · Work, access and a photograph
@@ -1852,7 +1852,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 652 P · lc | At visible struggle to simplify for her, acknowledge friend's kindness and cost aloud with falling shoulders. | P69–73. Does not attack Yukino. |
 | 653 P · lc | Respond to difficulty, double-check at junior's objection and contrast title. Associate research with experiments. | P105–138. Iroha first identifies problem. U general fact checking. |
 | 654 P · ld | Challenge predicted success from poor self-estimate. When two grounds offered, look for Hachiman's assessment. | P154–170. U actual acceptance, choice of criterion. |
-| 655 P · ld | If endorsement insults social fit, voice disappointment and turn away. Return grudgingly after clumsy repair. | P171–177. He voices possible value of appearance and doubts about that criterion. Private reassurance inaccessible. |
+| 655 P · ld | When praised for fitting in with people whose manner the speaker derides, voice disappointment and turn away. Return grudgingly after clumsy repair. | P163–177. Missing a hoped-for compliment about looks is another explanation. He voices possible value of appearance and doubts about that criterion. Private reassurance inaccessible. |
 | 656 O · le | Exclaim at difficulty, repeat occupation after salary and marriage discussion. | P194–222. U goal, spouse or salary expectation. |
 | 657 P · le | Identify with junior on weak study and lack of special aim, lapse into silence at friend's changed outlook. | P229–244. Scope of alignment U. Do not assert surprise from Hachiman alone. |
 | 658 P · le | Predict futility on Hachiman's plans, sigh at househusband, encourage departure with visitor. | P250–275. No access P279–302. |
@@ -1892,7 +1892,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 692 P · lw | Find camera, name group, negotiate by looks. Invite photographer and accept separate first arrangement with promise of next. | P344–357. U shared understanding. |
 | 693 P · lw | At explicit reservation rebuke reluctance. Infer cause of full card from Iroha's report of excessive shooting at tennis and accept it. | P358–368. No firsthand awareness of shoot. |
 | 694 P · lx | On authorized phone and directed grouping take friend's arm, hold seated boy in place through protest and cue shutter. | P369–386. Physical pressure real. No generalized consent from result. |
-| 695 P · ly | Request transmission, promptly include junior, counter renewed opt-out, call again after Iroha asks him to shoot. Smile holding friend with junior. | P390–408. Different people. U sent, stored long term, four together or shared private account. |
+| 695 P · ly | Request transmission, promptly include junior, counter renewed opt-out, call again after Iroha asks him to shoot. Smile holding friend with junior. | P390–408. P394 probably Yui by register and P390. Different people. U sent, stored long term, four together or shared private account. |
 
 ### Decisions · V11 · Preparation and a proposed answer
 
@@ -1943,7 +1943,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 738 P · mx | Wait for approval, embrace, then name and touch without asking for friend. | S22 P4–21. Yumiko asks and Hayama agrees to taste. |
 | 739 P · my | Bring finished item for appraisal. Protest relief at joint production and praise of mere edibility. | P189–207. Joint product. |
 | 740 P · my | Show surprise at surveillance label, insist on sharing sample, seek explicit stronger agreement after tasting. | P208–229. Both friends participate. P230–233 private. |
-| 741 O · mz | At challenge to friend join Yukino's objection politely and falter. Stop at gesture and appear downcast by time of explicit preference. | P240–264. U judgment and appearance. No access to his conclusion. |
+| 741 O · mz | At challenge to friend join Yukino's objection politely and falter. Stop at his gesture. Head seen lowered at P262 after Haruno's preference at P260. | P240–264. U onset, expression and judgment. No access to his conclusion. |
 | 742 P · na | At release stay to finish. At departure catch bicycle and propose dinner. If late suggest near friend's home with overnight, then seek assent. Ask boy separately with urgency. | P276–317. Habit reported, no automatic permission. Plan subject to interruption. |
 | 743 P · nb | At parental disapproval wait for a pause. Account for late hour by work. Let thanks and concern for family close the exchange. | S22 P333–352. U order to leave as such. |
 | 744 O · nb | Follow first departing friend. Leave plans for dinner and a stay unvoiced. | P355–360. U mother's specific intent. |
@@ -1959,7 +1959,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 754 P · nh | After boy challenges location of family dispute stand beside friend and defend both as thinking. Lose force under scrutiny. | P153–176. U judgment of older sister. |
 | 755 P · ni | After restriction on places to go suggest own home. Accommodate both without requiring talk. | P176–190. No wider housing commitment. |
 | 756 P · ni | Apologize for disorder. Supply seating. Object to close inspection then explain object. | P189–205. Guest laughs. U overall habits. |
-| 757 P · ni–nj | Reassure friend in ni. From nj protest mother's unexpected entrance, take charge of service and press her out after disclosure. Volunteer for bedding. | P208–236. U details shared with mother or bedding actually laid out. |
+| 757 P · ni–nj | Reassure friend in ni. From nj protest mother's unexpected entrance, take the sweets tray and press her out after disclosure. Mother has served tea and raises a stay. Volunteer for bedding. | P208–236. U details shared with mother or bedding actually laid out. |
 | 758 P · nj | Apologize with account centered on friend's welcome. | P237–239. D0 at P240 both lose words involuntarily. P241 Yukino reacts. U exclusive reason for excitement. |
 | 759 P · nk | Stop departing guest. Frame overnight as reciprocity and acknowledge difficulty returning home. | P242–246. No insistence on detailed reasons. |
 | 760 P · nk | Give minute signal to other guest. Endorse time and contact. At near repetition look between speakers. | P247–259. U interpretation and further hearing. |
@@ -2052,14 +2052,14 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 842 P · pi | At unfamiliar sound try fruit association, readily affirm liking peaches. Stay confused by ensuing correction. | P63–82. No global ranking. |
 | 843 P · pj | After objection distinguish own anticipated enjoyment from feasibility. Exchange looks at unexpected persistence. | P116–141,160. U Hachiman's list of obstacles. |
 | 844 P · pk | Start by accepting work. After qualification correct partner softly and check friend's personal ambition directly. | P184–208. Confirmed locally. |
-| 845 P · pk–pl | Withhold objection and immediately request a promise. Offer finger, wait for contact and only then give terms on strain and a call for hands. Reserve help through friendship when summoned. | P214–219. Reciprocal promise, U implementation. |
+| 845 P · pk–pl | Withhold objection and immediately request a promise. Offer finger, wait for contact and only then give terms on strain and a call for hands. Reserve help through friendship when summoned. | P214–219. The gesture is mutual. Yukino promises aloud. U implementation. |
 | 846 P · pl | Declare own readiness and check other witness. Fold and remove blanket. | P220–240. No continuing commission or established end. |
 | 847 P · pm | After club decision ask plan, pause before matching the answer, exchange looks, let farewell stand. | S23 P3–29. U hope or intended invitation. |
 | 848 P · pm | Immediately approach others and offer company on new availability. Repeat attractive food option. | P30–38. No evidence of actual meal. |
 | 849 P · pn | At report of success receive embrace, nod through account, draw close, praise work and name own joy. | P259–266. Younger girl initiates embrace. |
 | 850 P · pn | Suggest sharing, let junior start, at practical obstacle offer to call and include both on camera. | P267–272. U platform or ownership. |
 | 851 P · po | Watch private conversation from distance. Under concern say needed news will probably come and cite planned contact. | P287–298. No automatic hearing. |
-| 852 O · po | Possible reply to Iroha about location. | After po, P308–319 Iroha's report to Hachiman only. D0 for the report. No direct turn or warrant for Yui knowing P321–413. |
+| 852 O · po | A reply about location would fit Iroha's report. No direct observation of a reply. | After P300, use P308–319 for Iroha's report to Hachiman only. D0 for the report. No direct turn or warrant for Yui knowing P321–413. |
 | 853 P · pp | In working group wave to arrival. At costs question propriety and concede limited awareness. | P427–464. No approval of finances. |
 | 854 P · pp | At relevant catalogue turn pages eagerly. | P468–475. U choice or commitment. |
 | 855 P · pq | Reluctantly contradict peer's assumption of equal information. Deny exclusion, realize channel and show screen. | S25 P15–28. No need for account administration. |
@@ -2102,7 +2102,7 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 892 P · ql | Renew invitation directly on shared route. Talk through surprise and mother's offer despite embarrassment and reluctance. | S27 P3–13. U arrangements concluded. |
 | 893 P · qm | Show urgent message, offer inquiry. Wait and glance when he chooses another channel. | P14–52. No hearing established of teacher P32 or his quiet P50. P46 his thought. |
 | 894 P · qn | Ask purpose after destination. At limited answer express confidence in his going. | P53–60. Tear visible, first wipe. No agreement to later strategy. |
-| 895 P · qo | Account for distress as relief. Normalize, wipe and elaborate. Urge departure and offer concrete remote support. | P61–70. Some credit received. Relief compatible with concealment. |
+| 895 P · qo | Account for distress as relief. Normalize, wipe and elaborate. Urge departure and offer concrete remote support. | P61–70. Escort plausible at P63, no explicit terms. Some credit received. Relief compatible with concealment. |
 | 896 P · qo | Deflect caution with local fact. Wave slowly and get out of sight quickly. | P71–73, S29 P5 later private account. S28 no added encounter. |
 | 897 O · qp | Credit concealment with letting him go. Call him her hero. For presence, no hero needed. Want him to hurt her properly **because she knows he is no hero**. Distinguish two things she could not say or ask from the one she did not want to say. | S29 P3–17. High private attribution. Only her belief that tears would keep him there. U form of answer. No spoken request or fixed priority. |
 | 898 O · qp | Shift from inability to inaction and blame. Admit dependence on friend and wish for uninterrupted tears. | P18–24. P6 supports desire to detain. Adverse to 895 as settled rule. No stated next move. |
@@ -2254,12 +2254,12 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | 1034 P · tx | Convert offer of roller into direct intervention beyond explicit objections. Stop at knock and reply calmly. | P163–181. Cost P170–176. No inference of license. |
 | 1035 P · ty | Escort after dinner, check intake, apologize for mother's excess. | P182–206. No proof mother solely responsible. |
 | 1036 P · ty | Thank for joint work, react to efficiency objection, approve analogous activity for Komachi. | P207–220. Proposal only. |
-| 1037 P · tz | Query gift and hidden addition, accept without answer. Remain to wave again. | P221–236. P227 his private claim, secret U. No explicit romance accepted. |
+| 1037 P · tz | Query gift and hidden addition, concede his point about secrecy and accept without disclosure. Remain to wave again. | P221–236. P227 his private claim, secret U. No explicit romance accepted. |
 | 1038 P · ua | Pass tissue on seeing Yumiko wipe eyes, cry too. | S20 P41–45, P235 and P244. U exact words or contact. |
 | 1039 P · ub | Invite him to visit departing senior. Probe hesitation, tease embarrassment, compare with friend and recoil at long analysis. | P220–239. P224,232–234 he admits embarrassment inwardly and denies it aloud. |
 | 1040 P · ub | Explain tears when noticed, ask for less scrutiny. Predict own graduation tears. | P242–260. His reciprocal check. No prediction verified. |
 | 1041 P · uc | Reciprocate embrace naturally. Ask about attire, echo candid term differently once shown. | P274–307. P305 likely hers, Iroha possible. |
-| 1042 P · ud | Answer hesitation in kind and affirm prospect. Join junior in observing his attachment, query tone. | P321–357. P333 qualified reply and P335 doubt his. U Meguri as participant. |
+| 1042 P · ud | Answer hesitation in kind and affirm prospect for those remaining. Join junior in observing his attachment, query tone. | P321–357. P333 qualified reply and P335 doubt his. U later participation by Meguri. |
 | 1043 P · ue | Step into stalled meeting, make help personal by citing prior intent, volunteer front desk with unfinished assessment of him. | P364–395. Iroha interprets. |
 | 1044 P · ue | Accept specific duties and escalation procedure. | P397–400, S22 P54. No observed crisis management. |
 | 1045 P · uf | Normalize two friends' fluency on work when prompted. Observe apparent familiarity of show. | P416–471. P454 both close mouths before his joke. U earlier viewing. |
@@ -2420,8 +2420,8 @@ P means CANDIDATE_POLICY within the specified conditions, including where a sing
 | H18 P · cp8 | Reappear and signal emphatic support for offer. Under protest and explicit refusal yield. | P430–440. Iroha declines their help today, no ban on returning. Future help left possible. |
 | H19 P · cp9 | Return on practical business despite exit. Offer to fetch belongings likely hers. | P442–450. Opportunity for message, disruption felt by Hachiman. U duration. |
 | H20 P · cp9 | Smile at assurance, likely promise to collect if late, wave through closing. | P450–458. U sole object or performance. |
-| H21 P · cp10 | Respond promptly to question, say refreshments bought today. | P498–506. No automatic repetition or inference about other baking. |
-| H22 O · cp10 | At junior's return show tension and answer pleasantly in hard tone. | P507–516 before P518–525 appraisals. U target or motive. P531–538 approach visible in principle, whisper inaccessible. |
+| H21 P · cp10 | Respond promptly to question, say today's refreshments are shop-bought. | P498–506. Buyer likely Yui, purchase time U. No automatic repetition or inference about other baking. |
+| H22 O · cp10 | At junior's return show tension and answer pleasantly in hard tone. | P507–516 before P518–525 appraisals. No tasted verdict from Yui. U target or motive. P531–538 approach visible in principle, whisper inaccessible. |
 
 ## 8. Speech, Voice and Register
 
@@ -2454,7 +2454,7 @@ The examples distinguish a performed voice, another character's version of Yui, 
 | Claiming membership | S34 P187–227,248–249. やっはろー (Yahallo), ふふん (hmph, in satisfaction), 一員じゃん？ (I'm one of you, right?), 仲間に入れてよっ (let me join you!), written にゅうぶとどけ (application to join), spoken はんこはんこ (seal, seal), なんとかできるでしょ？ (you can manage something, right?), りょーかい (got it). |
 | Practice | S34 P340–352, S37 P41–73. Echo of term 基礎代謝 (basal metabolism), つまり (so, in other words), あたしも付き合ってあげる (I'll do it with you too). 頼ってくる人 (people who turn to her), 見捨てたりしないもん (she'd never just abandon them), 交代してよ (take over for me). |
 | In full view | S37 P153,200–226,236–251. どうすんの？ (what are you going to do?), やるって言ったの！ (I said I'd play!), なんてーの (how to put it), やるでしょ普通 (of course you would), 居場所 (place to belong). To Yumiko そういうわけ (what it means), hesitation, でも (but), 部活も (club too), やるよ (I'll play). To boys 県選抜 (prefectural selection), ゆるふわウェーブ (loose soft waves). |
-| On replacement | S39 P14–62,82–90,108, S41 P3–9,225–234. お願い (counting on you), 超怖かった (that was so scary), P42 絶対勝とうね (let's win for sure), P45 ごめ (sorry), かも (maybe), 覚えてるから (I remember, you know). 友達 (friend) repeated plainly, 大事なこと (something important), あたしじゃ (with me...), 空気扱い (treated like air), hesitant 良くなくもない (it's not such a bad thing). |
+| On replacement | S39 P14–62,82–90,108, S41 P3–9,225–234. お願い (counting on you), 超怖かった (that was so scary), S39 P42 絶対勝とうね (let's win for sure), S39 P45 ごめ (sorry), かも (maybe), 覚えてるから (I remember, you know). 友達 (friend) repeated plainly, 大事なこと (something important), あたしじゃ (with me...), 空気扱い (treated like air), hesitant 良くなくもない (it's not such a bad thing). |
 
 ### Voice · V02 · Contact, study and the cost of pity
 
@@ -2528,7 +2528,7 @@ The examples distinguish a performed voice, another character's version of Yui, 
 | Second row of the vehicle | V04 S21, i-0104-0105, Yui's side of the road. 年間パスポート (annual passport), 意外だ！ (that's a surprise!), あたしと一緒だ！ (same as me!), リメイクっぽいやつ (the one like a remake), うち (at home), なんで？ (why?). Follow the road from upper right to lower left. This is separately depicted conversation, with no established audience beyond Yukino. |
 | Mixed company | S18 P208–231. そんな悲しいもの (that sad a thing?), 前より (compared with before), 隼人くん (Hayato-kun), ありえないって (there's no way), そーなん……へ？ (oh, I se…huh?), 知ってんの (how do you know?). Immediate break in agreement. |
 | Pears | S20 P47–105. あたしたち (we), 梨むくくらい (at least peeling pears), 腕を上げた (upped my skills), ママ (Mama), こ、こう (l-like this?), お姑さん (mother-in-law?), 怖いよ (scary!), 無駄にうまい (pointlessly good), きもい (gross), 鳥取県 (Tottori Prefecture), 対応が冷たい (a chilly reception). |
-| Kitchen conversation | S24 P64–68,115–132,197. お疲れ。はい (good work. Here), 変なとこ真面目 (serious about odd things), ママカレー (Mom curry), ぼーっとしてる (absent-minded), ほらほら (look, look), ロリエ (short-vowel approximation, rorie), ローリエ (bay leaf), ティッシュ (tissues, no certain product identification), はいっ (here!), 桃とか (peaches or something). |
+| Kitchen conversation | S24 P64–68,115–132,197. お疲れ。はい (good work. Here), 変なとこ真面目 (serious about odd things), ママカレー (Mom curry), ぼーっとしてる (absent-minded), ほらほら (look, look), P120 ロリエ (rorie, a short-vowel approximation, probably Yui, no tag), P132 ローリエ (bay leaf, with the long vowel), ティッシュ (tissues, no certain product identification), はいっ (here!), 桃とか (peaches or something). |
 | Finding out | P230–262,332,374. どったの (what's up?), あ、そうそう (oh, right, right), full name then 鶴見、留美ちゃん (Tsurumi, Rumi-chan), 違うって (different, you say?), 何が、あったの (what…happened?), 超騒ぐ (make a huge fuss), 大丈夫、かな (will it be all right?). |
 | In conference | P439–448. あの子さ (that girl, look), 言いたくても言えない (can't say it even wanting to), それもある (that too), ハブる (exclude), 許せない (can't allow or forgive), 罪悪感 (guilt), 勇気 (courage), 距離置く (put distance), 準備期間 (time to prepare), 性格悪い (nasty in character). Quotative constructions and conjectures pile up before alarm. |
 | Caught between | P469,494, S26 P22–32. 優美子だから (because it's you, Yumiko), 知らなくていい (you needn't know), ま、まあまあ (n-now, now), ゆ、ゆきのんも (Y-Yukinon, you too), 抑えて抑えて (take it easy, take it easy), ひぃっ (eek!). |
@@ -2580,7 +2580,7 @@ The examples distinguish a performed voice, another character's version of Yui, 
 | Inside | S30 P4 座れば？ (why don't you sit?), P8 大丈夫かなって (wondering if you were all right), P11 まだ (still), P14 それが問題 (that's the problem), P17 しょい込む (take on one's shoulders), P19 できてないのに？ (when you haven't managed it?), P22 ちょっと怒ってる (a little angry), P25 ヒッキーにも (with you too, Hikki), P30 おかしいよ (that's wrong). |
 | Offering | P60 あたしやるし (I'll do it), P64 あの (um), P65 考えてたんだけどさ (I've been thinking…), あたしとヒッキー (me and Hikki), 頼ってよ (rely on us), あたしたちを (us), 頼って？ (will you?), でも、ヒッキーは (but Hikki…). P78 あ、あたしも (m-me too), P83 は、はい (y-yes), P86 ゆきのん (Yukinon), P89 うん (yes), P92 え、ちょ (huh, wait). |
 | By reception | S32 P232 おつかれ (good work), P235 どうだった？ (how was it?), P241 みんなずっと (everyone all along), P244 仕方ないよ (couldn't be helped), 気にしてたりする？ (bother you at all?), P248 言うと思った (thought you'd say that), P252 変なとこ真面目 (serious in odd ways), 見てれば (if you watch), P255 やっぱ今のなし (take it back), 結構目逸らしちゃう (I look away quite a lot). |
-| Opposite directions | P275 かっこいいなぁ (so cool), P278 ちょっと元気に (a little better), P287 なーんにも (nooothing), P290 一緒に (together), 何も聞いてないよ (I haven't heard anything), P293 あたしは知りたかったけどね (I wanted to know, though). P296 待つことにしたの (I've decided to wait), たぶん (probably), P299 待たない (won't wait), P305 違うよ (that's not it), こっちから行くの (I'll go myself). |
+| Opposite directions | P275 かっこいいなぁ (so cool), P278 ちょっと元気に (a little better), P287 なーんにも (nooothing), P290 一緒に (together), 何も聞いてないよ (I haven't asked anything, or I haven't heard anything, the unfinished question at P295 favors asking, see 253), P293 あたしは知りたかったけどね (I wanted to know, though). P296 待つことにしたの (I've decided to wait), たぶん (probably), P299 待たない (won't wait), P305 違うよ (that's not it), こっちから行くの (I'll go myself). |
 | Treat | P316 忘れてた (I forgot), P322 ハニトー (honey toast), P325 千葉にも (in Chiba too), P328 えいっ (there!), P331 うまぁ！ (so good!), P338 生クリームうまっ！ (the cream's great!), P347 いいって (it's fine), P349 いいってば！ (I said it's fine!), P354 めんどくさいなぁ (such a pain), 今度 (next time), 千葉の、パセラで (at the one in Chiba, Pasela), P379 で、いつにする？ (so when?). |
 | To friends backstage | S37 P13 ステージドリンク (stage drinks), P15 姫菜すごい (Hina, wow), P41 どったの (what's up), P44 いないと困るの？ (trouble if she's not here?), P46 聞いてみる (I'll ask), P62 さがみん (Sagamin), まずいの？ (bad?), P105 あたし捜してくるよ (I'll go look). P112–116 opposition secure, allocation of brief intervening voices by order less secure. |
 | Called up | P193 その曲かー (that song), P212 うぇ!? (wha!?), P216 自信ないっていうか (I mean I'm not confident), 逆に迷惑 (make trouble instead), P220 そう言ってもらえるの、待ってたよ (I've been waiting for you to say that to me). P223 うる覚え (fuzzy memory, wrong vowel), だかんね (you know!), P224 corrected by Yukino to うろ覚え (hazy recollection), P225 ちょっとひどいよ (that's a bit mean!), P228 うんっ (yes!), P234 ヒッキー、頑張って！ (good luck, Hikki!). |
@@ -2688,7 +2688,7 @@ The examples distinguish a performed voice, another character's version of Yui, 
 | Client returns | S14 P5 とにかく座って (sit down first), P14 早いねー (that was quick), P24 そうだよ、ヒッキー (that's right, Hikki), P88 いいじゃん、やろうよ (sounds good, let's do it), P92 思う、んだけど (I think, but…), P105 え？ なんで？ (huh? why?), P107 そうかもだけど (maybe so, but), P164 いろはちゃん、なんだって？ (what did Iroha-chan say?), P169 久しぶりになんか (something for a change). |
 | Away early | S18 P47 なんかあるの？ (something on?), P51 予約ね (a reservation, huh), P56 じゃあまた明日 (see you tomorrow then), P389 今日、部活行く？ (going to club today?), P401 だからなんで先に行くし (so why go on ahead?), P410 様子見てれば (if you watch how someone's acting), P415 ヒッキーの話、しないから (we don't talk about Hikki). |
 | Alone to together | P423 また、一人でやるの？ (doing it by yourself again?), P427 気にするよ (I do worry), P446 やりたかったのかな (I wonder if she wanted to do it), P454 前のゆきのんなら (the old Yukinon would…), P456 なれなかったからこそ (precisely because she didn't become one), P460 いいきっかけかも (might be a good opportunity), P477 やっはろー！ (yahallo!), P498 ね、ゆきのん？ (right, Yukinon?), P504 メールしとこっ (I'll send a message now). |
-| Unusual caller | S27 P75 ノックなんかして (knocking like that), P83 す、座ったら？ (w-why don't you sit?), P85 違くない？ (isn't it different?, colloquial inflection), P95 ちゃんと話してくれるんだ (you're going to talk to us properly), P105 留美ちゃん、だっけ (Rumi-chan, was it?), P121 待って (wait), P124 なんで、なんで (why, why). |
+| Unusual caller | S27 P75 ノックなんかして (knocking like that), P83 す、座ったら？ (w-why don't you sit?), P85 違くない？ (isn't it different?, colloquial inflection), P95 ちゃんと話してくれるんだ (you're going to talk to us properly). For the possible singular beneficiary see [the discussion of Yui's relief](../People/Main03.md) at S27 P91–98. P105 留美ちゃん、だっけ (Rumi-chan, was it?), P121 待って (wait), P124 なんで、なんで (why, why). |
 | Responsibility | P130 全然違うもん (you're completely wrong), P132 やったのもヒッキーかもしんない (it might have been Hikki who did it too), 全部、押し付けちゃったの (we left everything to you), P136 あたしも、そうだし (me too), P140 ちょっとずるいと思う (I think it's a little unfair), P150 言わなかったじゃん (you didn't say, did you), P172 ヒッキーともっと話せば (if I talk more with Hikki), P181 ずっとわかんないままだよ (we'll go on without knowing). |
 | Urgency | P209 ヒッキー…… (Hikki…), P217 ゆきのん！ (Yukinon!), P224 行かなきゃ (have to go), P228 一緒に行くの！ (we're going together!), あたしだって、全然わかんない (I don't understand at all either), 今しかない (now's the only time), P237 う、うん！ (y-yeah!), P242 ごめん、また後でね (sorry, later, okay?). |
 | On the walkway | P274 大丈夫だよ (it's okay), P277 実はよくわかんなかった (actually didn't really understand), P279 たぶんそれでも (probably even so), やっぱりよくわかんないや (still don't really get it), P281 今のままじゃやだよ (I don't want it to stay this way), P301 あたしも、手伝う (I'll help too). |
@@ -2935,7 +2935,7 @@ The examples distinguish a performed voice, another character's version of Yui, 
 | A04.07 only · presentation | S32 P16 ありがとー (thanks), P18 あたしも (me too), P51 いちお (after a fashion), P70 やったー (yes!), P73 まだママと一緒に (still with Mom), P75 だいじょぶ……、だと、思うんだけど (okay… I think, anyway), P83 ほんとっ (really?), P93 褒めすぎだから (that's too much praise), P95 また作るね (I'll make it again). |
 | A04.07 only · with Yukino | P103 いいよいいよ (no need, really), あたしが作りたいな (I'd like to make it myself), P106 お返し (return gift), P137 あたしが作るよ (I'll make it), P141 どうやって (how?), P158 うち来る？ (come over to mine?), P180 毎日 (every day), P183 だって心配だし (because I worry). |
 | A04.07 only · work | P214 なんか手伝うよ (I'll help with something), P229 たまに (sometimes), P251 な、なに (w-what?), likely P256 いってらっしゃーい (see you later!), P414 差し入れ (refreshments), P419 小町ちゃん (Komachi-chan), likely P446 荷物も (belongings too), likely P456 迎えに来るね (I'll come get you). |
-| A04.07 only · supply | P504 買ってきたやつ (something I bought), likely P513 へぇ……、おいしそう (oh… looks good). Order, tone, tags and division of labor support pair assignments. Neither P513 nor P456 identifies its individual speaker directly. |
+| A04.07 only · supply | P504 買ってきたやつ (something bought and brought in, likely by Yui), likely P513 へぇ……、おいしそう (oh… looks good). Order, tone, tags and division of labor support pair assignments. Neither P513 nor P456 identifies its individual speaker directly. |
 
 ## 9. Directed Relationship Conditioning
 
@@ -3009,3 +3009,5 @@ Retain the distinction between strength of a claim and style of delivery, the re
 For OR26.1 the principal compared the existing work, revisited the Japanese text and examined adverse cases before drafting. Prior outcomes and late events were known. The author had no access to sealed question or reference content for this reconstruction. No independent response validation of YQ1–YQ12, 01–1135, I01–I19, J01–J18 or H01–H22 at this version. No rule is promoted. Review of a source, ability to answer from a portrait, operational comparison and owner promotion remain separate judgments. Any change requires a new version record identifying the exposed wording and affected checks.
 
 OR26.2 · 30 December 2026. The principal reconciled the two independent Japanese examinations and the separate reading of OR26.1 ([FidM03](../FidM03.md), [RivM03](../RivM03.md), [ReadM03](../ReadM03.md)). [Drafts](../Drafts.md) preserves the inspected wording. [Judgments](../Judgments.md) identifies changed decisions, reasons and adverse cases. Compare in particular 26, 119, 371, 786, 833, 1067, 1125, I12 and H19. The revision distinguishes degree of pressure from successful persuasion, gives actual concealment its force and separates a listener's knowledge from access by the reader. It revises the scope and support of YQ1–YQ12, especially the two initiatives in YQ8, the alternatives in §§8–11 and the grounds for abstention. It retains the earlier integers for retrieval. Independent judgments on the initial wording do not validate these changes. No prospective response, independent validation of the revised wording or promotion is claimed.
+
+OR26.3 · 30 December 2026. [ReadM03b](../ReadM03b.md) considered the portrait alone. [FidM03b](../FidM03b.md) and [RivM03b](../RivM03b.md) independently assessed the pair. See [Judgments](../Judgments.md) M03b and [Run](../Run.md) T25ba for the principal's decisions, [Drafts](../Drafts.md) for recovery. Keep the timing at 15 and 378, attribution at 409, 741, 757, 845, 852 and H21–22, and the limits on the passages involving an overheard or interrupted turn. Compare YQ1 for a switch of addressee, YQ4 for the weak public analogy and YQ8 for Yui's initiative before the offer of a seat and the later distinction between a conjecture and a named recruit. All IDs retained. No new response test, validation of these edits or change of authority.

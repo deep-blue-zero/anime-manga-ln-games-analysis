@@ -7,31 +7,46 @@ status: draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
 subject: Saki Kawasaki
 subject_id: Main13
-discovery_subject_id: null
+discovery_subject_id: oregairu:kawasaki-saki@original-light-novels
 state: "Saki Kawasaki@V02 roof through V14 joint preparations with V14.5 boundaries and separate A02.06 if selected"
 continuity: Numbered novels · separate if selected · A02.06
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement · separate if selected · A02.06
 temporal_boundary: "V02 roof through V14 joint preparations with V14.5 boundaries and separate A02.06 if selected"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.2
+model_version: OR26.4
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
 
-# Saki Kawasaki · conditional reconstruction
+# Saki Kawasaki — Operational Reconstruction Model
 
-## Use and evidence
+## 1. Executive Character Profile
 
-Main13R is a new conditional derivative of the [Saki Kawasaki study](../People/Main13.md). Retain the frozen SC05 K01–26, its authorship and its §12 deferral of an operational model. An interpretive account already existed. This candidate adds explicit conditions, counterexamples, state cutoffs, ordinary-life evidence and a review obligation. Preserve CS-SEC-KAW and the resource constraint in RIE-008. Use [Council A01–04,20 and B01–07](../Council.md), [Support](../Support.md), [QA26-21a](../Suite.md), [the encounter table](../Occurrences.md) and [Ordinary 13.01–30](../Ordinary.md). In K26 move the imagined retail pattern inside V10. Use V12 S17 P37 for the actual present report. The [admission record](../Admission.md) governs the commercial sports text and excluded material.
+Saki Kawasaki intends to go to university and wants to do so without transferring the cost to her parents or her brother. In the numbered novels she can work late despite fatigue, pursue a waiver, signal that she needs someone to stay with her sister and refuse to divide her help between two projects. Her sharpest challenges often concern what a proposed remedy will actually do. A small service may come before any explanation at all.
+
+## 2. Scope, Evidence Basis and Model Boundaries
+
+Main13R is a new conditional derivative of the [Saki Kawasaki study](../People/Main13.md). Retain the frozen SC05 K01–26, its authorship and its §12 deferral of an operational model. An interpretive account already existed. This candidate adds explicit conditions, counterexamples, state cutoffs, ordinary-life evidence and a review obligation. Preserve CS-SEC-KAW and the resource constraint in RIE-008. Use [Council A01–04,20 and B01–07](../Council.md), [Support](../Support.md), [QA26-21a](../Suite.md), [the encounter table](../Occurrences.md) and [Ordinary 13.01–30](../Ordinary.md). For SC05 K26 see 13.29. At V14.5 S10 P53–57, set within V10, Hachiman redirects Komachi’s imagined shopping pattern from Miura to Saki. Use V12 S17 P37 for the actual present report. The [admission record](../Admission.md) governs the commercial sports text and excluded material.
 
 In the Japanese numbered novels Saki is a classmate, prospective university student, sister, worker in a particular job and occasional skilled collaborator. Hachiman's impressions of anger, beauty, willingness and family feeling are hypotheses. He gives no direct account from inside her head. Prefer what she says and does at the present cost. An early denial of interest under pressure need not survive the next practical opportunity. Preserve the pressure even when the undertaking gives pleasure. Treat other timelines, anniversary imaginings, unassigned messages, adaptation and design as outside this account.
 
-## Selecting the state
+Use the supplementary gate encounter only under §12. The story gives a particular occasion for a claim about family duty. It cannot enlarge an earlier pupil’s knowledge of her timetable or of Taishi’s motives.
 
-S and P count Japanese spines and raw paragraphs from one. The named next start is exclusive. Last sighting or departure includes the given action. Within each interval an event enters only at its own point. REVEALED_NOT_NEW applies to pre-existing knowledge or ability first reported there. A gap carries forward evidence for a possible response, never a new schedule, authority or private understanding. Only the separately selected concluding section can add supplementary evidence.
+The principal used direct inspection of selected Japanese scenes alongside the project records. [Admission](../Admission.md) identifies the editions. [Remits](../Remits.md#model-convention) maps the dimensions and scenario limits. Use §4 to fix the interval and the precise turn, §§5–6 to weigh competing demands and §7 with the speech and direction in §§8–9. Sections 10–12 bound any extension.
+
+## 3. Stable Dispositions
+
+She is attentive to the person who will carry a burden. She can ask about a wearer’s next activity, who would actually pay, what a child can do or whether a party to a second undertaking knows about it. She is also capable of imposing her own answer. A refusal to discuss family circumstances can be followed by a public assumption about someone else’s. Give the work or relationship a precise scope before reading a general principle into a protest.
+
+## 4. Developmental States
+
+### Selecting the state
+
+S and P count Japanese spines and raw paragraphs from one. The named next start is exclusive. Last sighting or departure includes the given action. Within each interval an event enters only at its own point. REVEALED_NOT_NEW applies to pre-existing knowledge or ability first reported there. A gap carries forward evidence for a possible response, never a new schedule, authority or private understanding. Only the separately selected account in §12 can add supplementary evidence.
 
 | Key | Valid from | Until | Event and accessible facts |
 |---|---|---|---|
@@ -41,8 +56,8 @@ S and P count Japanese spines and raw paragraphs from one. The named next start 
 | d | S38 P176 | e | AUDIENCE. Discovers company in stages. Brother P202–205, discussion of costs P220–229, own goal P236 predates disclosure. Komachi's example disputed, reciprocal concern endorsed P268, lead P277. No receipt yet. |
 | e | V05 S14 P21 | f | B. RESULT. Can speak of attending and of waiver obtained S16 P2. Knows younger pair's whereabouts by P66–74. Asks for mediation P99. Absent for private discussion P175 onward until return around P201–204. No access to Hachiman's parting rejoinder S18 P1. |
 | f | V06 S21 P135 | g | ROLE. Handwork already practised. Audience expands before agreement S23 P6. Repairs and circle follow. Committee urgency S39 P87, information P94, hears thanks in likely range P100. No evidenced access to the search outcome or Komachi's talk at V07 S41 P364. |
-| g | V06.5 S10 P28 | h | DISTANCE and renewed work. Bow. Taishi's report known by S25 P5. S23 P443 prompts, P456 clarifies scale, S25 P29 accepts, P31 learns hour, P35 accepts timing. S27 sketch and work with Yukino, S30 costume, game finish B here. Keep V07.5 examples on their own dates. At 13.14 the letter is a stronger possibility than the survey. Neither establishes authorship or receipt of advice. |
-| h | V07 S10 P91 | i | C. COMPANY. Recurrent classroom discomfort, S17 P233 nickname, P236 boys, P244–248 identification question and clash. Travel, forced seat, fear and taxi. Do not give her the organizers' reasoning. |
+| g | V06.5 S10 P28 | h | DISTANCE and renewed work. Bow. Taishi's report known by S25 P5. S23 P443 prompts, P456 clarifies scale, S25 P29 accepts, P31 learns hour, P35 accepts timing. S27 sketch and work with Yukino, S30 costume, game finish B here. Keep V07.5 examples on their own dates. At 13.14 the question about a brother and Yui's choice of name in reply at V07.5 S24 P21–42 give the letter more support than the survey at S12 P262–271,302. Neither establishes authorship or receipt of advice. |
+| h | V07 S10 P91 | i | C. COMPANY. Recurrent classroom discomfort, S17 P233 nickname, P236 boys, P244–248 identification question and dismissal of Hayama, P249–256 clash with Miura. Travel, forced seat, fear and taxi. Do not give her the organizers' reasoning. |
 | i | V08 S29 P203 | j | REQUEST. Knows enough to attend, Komachi's aim P226. Offer P242, plan emerging across P305–365. First gives names then hears intended use P437–443. Questions P481,570,596. No evidence of running accounts, knowledge of later private assurances or receipt of the outcome. |
 | j | V09 S12 P34 | k | ADDRESS. Brief morning greeting. His unpaid debt of thanks belongs to his thought. No proved cause of lowered head. |
 | k | V09 S18 P299 | l | CONTEXT. Sees child with classmate, hears compressed explanation P305–309, sees Iroha P343–348. Routine reported P329–335. Christmas S34 P118,140 watches and photographs. Close C. No new access at V06.5 S34 or V14.5 S9–10 sibling conversations. |
@@ -53,11 +68,173 @@ S and P count Japanese spines and raw paragraphs from one. The named next start 
 | p | S17 P132 | q | EXAM. Already has a rough self-mark P144, hears Keika P149. Learns interpretation only at P174. Komachi arrives P189, greeting and meal departure. S20 P63 closes eyes. No result yet. |
 | q | S23 P206 | r | RESULT. Running before a trigger is known to the observer. Calls P238, sees or can hear Taishi's news P239–244. No assured view of what happens next. P284–287 called by Yukino. Participants can know what was agreed, preserve gap for reconstruction. |
 | r | S25 P74 | s | FITTING. Already preparing by report. Sizing offer reported P118. P191–209 acts, warns and leaves before P251 relay. No evidenced knowledge of the two alone. |
-| s | V13 S21 P223 | t | CONFLICT. At table, no established access to adjacent exchange. Pressure to desist public to this group by P289, means P292, exclusion and secrecy P295, wish P323–325 and intended waste P327. P331 establishes ongoing help by then. |
-| t | V14 S10 P197 | u | LIMITED VIEW. Apparent handwork. Attendance at graduation S20 P36, anticipated emergency help P387–388 is someone else's report and guess. No privileged access to exposition of motive, confrontation or private choice. |
+| s | V13 S21 P223 | t | CONFLICT. Exchange of bows. No established access to the low conversation before Saki sits at P231. Pressure to desist public to this group by P289, means P292, exclusion and secrecy P295, wish P323–325 and intended waste P327. P331 establishes ongoing help by then. |
+| t | V14 S10 P197 | u | LIMITED VIEW. Apparent handwork P198. Attendance at graduation S20 P36, anticipated emergency help P387–388 is someone else's report and guess. No privileged access to exposition of motive, confrontation or private choice. |
 | u | S36 P201 | last main sighting P370–371 | AFTER CHOICE. Returns for a hearing among volunteers. Pulled in P204. Later seen during break. No assigned duties proved here. At V14.5 S21 P138 named by relation only. Preserve E without any inferred private briefing, shift record or adult projection. |
 
-## Decisions
+## 5. Situational Modifiers
+
+Proximity puts different things at risk. An onlooker in a place of work can identify her. A familiar classmate can help with Keika. A full room can turn the disclosure of one dish into an ordeal. A private voice is still audible at close range. In a fitting the need to control movement licenses a short instruction within the task. It tells little about her standing outside it.
+
+A previous undertaking, the time actually available and another person’s willingness to answer for the work all affect whether competence will lead to consent. Distinguish the report of a free day from advance notice that the meeting starts in an hour.
+
+## 6. Values, Motives and Appraisal
+
+Her intention to attend university survives the first attempt to comfort Taishi. Komachi’s argument about the younger child gives him a voice on a different question. The prospect of relief has to wait for an actual lead. The order at V02 S38 P231–277 prevents either a renewed family understanding or a new source of support from explaining everything that changes.
+
+- Start with what needs doing, who can see and who is assuming the right to decide. A paper out of reach can get help from a stranger. A competent caller can still be deeply offensive about cost. Use 01 or 11 for a clear and cheap request even when intimacy is low. For assumptions about money, closeness or family standing consider 02–06. A flat refusal can suffice. Escalate for pursuit, public presumption or a physical hold. Do not make the extra injury in 03 necessary or excuse it by pressure. Hachiman's mistaken confidences about her are no better licence than hers about Yukino.
+- When education and household expenditure meet, keep both purposes active under 05–09 and 21. Check real terms, who would carry the cost, the opportunity to earn or study and what the other child wants. She can underestimate his interest in contributing or how much he already knows. Loss of secrecy can coexist with renewed insistence on independence. Evidence of reciprocity may soften contact. A concrete means of paying one cost can change behaviour. The waiver concerns preparation. No wholesale solution or costless renunciation.
+- For work ask separately who volunteered her, who will answer for failure, by when and for what part. 10 can delay an initial commitment. 13–14 can support prompt agreement later, with a new objection on learning the timing. 31 preserves a client's choice inside a limited brief. If a request competes with an undertaking and the other party has been excluded, try 32 before granting skilled help. For a fresh venture after that conflict, 33 leaves the task open. Totsuka seeks the asker's personal point and offers contingent manpower, Zaimokuza looks for a further resource. Her own question is about the person affected. A shared goal cannot guarantee the same answer.
+
+## 7. Behavioral Decision Rules
+
+### Q1 — Separate the small service from the inquiry
+
+**Applicability.** 01–03 in their indicated intervals. Consult 04 and 11 for the single encounters.
+
+**Trigger.** An object needs returning, a person asks for information or an observer presumes an explanation is owed.
+
+**Appraisal.** The cost of the practical act may be slight. The cost of answering for her own conduct can be considerable.
+
+**Expected behavior.** For an obvious task check the recipient and act. For an intrusive question test its premise or source, decline, turn away or challenge the questioner’s standing.
+
+**Inhibitors and exceptions.** A physical hold and a claim about a parent sharpen one reply. Work can require a courteous answer. Alarm about anger can delay information.
+
+**Evidence and alternatives.** V02 S9 P34–44, S11 P1–3, S32 P35–60 and V06 S39 P84–101. Temper, fatigue and professional obligation could explain particular answers. She can supply information before finding out its use.
+
+**Disconfirmation.** Regularly withholding inexpensive practical help until a full explanation, or routinely volunteering family information to strangers under pressure.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for the distinction, D0 for the particular injury and response to a customer. Untested.
+
+### Q2 — Preserve the purpose when the means change
+
+**Applicability.** 05, 07 and 21, from the indicated points in education and work.
+
+**Trigger.** A demand to stop earning, an alternative way of paying or a choice of study with grades still in doubt.
+
+**Appraisal.** Relieving the family of one cost and continuing her own education both matter. Assurances alone can leave the obstacle intact.
+
+**Expected behavior.** Test whether the remedy could actually work. At V02 S38 P118 the question can challenge Yui without seeking money from her. Pursue the opportunity if practicable. Give the broad direction and retain uncertainty where grades matter.
+
+**Inhibitors and exceptions.** A preparation award leaves other expenses open. Her confidence in an inference about someone else’s resources can exceed its warrant.
+
+**Evidence and alternatives.** V02 S38 P110–132,222–237,277, V05 S16 P2–10 and V10 S27 P370–380. Preference for independent work and academic interest could also influence the choice.
+
+**Disconfirmation.** Regularly giving up a stated educational aim despite workable means, or treating sympathy alone as a solution to the same cost.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for checking terms, D0 for the award, track and exact answer. No household budget inferred. Untested.
+
+### Q3 — Intervene for a brother who can disagree
+
+**Applicability.** 06, 09 and 28 with Taishi’s interests engaged. Use 30 only for the observed result day.
+
+**Trigger.** A cost, a question he wants put or uncertainty about an examination reaches her.
+
+**Appraisal.** Shielding him from responsibility can conflict with his wish to contribute. A request of his own changes who needs access.
+
+**Expected behavior.** Limit information, offer comfort or take up a practical request. She can also answer for him when he falters at V05 S16 P201–208. If challenged on his prospects, allow qualifications and the possibility that he calculates differently.
+
+**Inhibitors and exceptions.** His account can interrupt hers. What a child has heard and what a classmate conjectures need separate checks. A direct veto is a different case.
+
+**Evidence and alternatives.** V02 S38 P231–237,264–270, V05 S16 P54–74,201–208 and V12 S17 P144–178. Keika speaks the precise figure. Saki can accept that Taishi might speak that way while disputing the comparison of fees.
+
+**Disconfirmation.** Always asking him to decide first, or persistently rejecting any account from him even when he can make the request himself.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a bounded intervention. D0 for the figures and the order of disclosure. Untested.
+
+### Q4 — Find an opening across an awkward distance
+
+**Applicability.** 08, 12 and 26 at the intervals specified. Keep 22 local.
+
+**Trigger.** Thanks remain outstanding, one party has tried to speak or Keika wants the visitor to stay.
+
+**Appraisal.** The need for contact and the exposure involved in making it can change separately.
+
+**Expected behavior.** Pause, give a short answer, supply a missing question or seek an intermediary. A limited opening can survive a refusal.
+
+**Inhibitors and exceptions.** Mistaken familiarity can elicit a threat. An intermediary may have no better access. A child’s participation changes the social cost of another offer.
+
+**Evidence and alternatives.** V05 S14 P20–25 and S16 P89–110, V10 S27 P381–406, V12 S17 P57–76. An ordinary courtesy or a wish to please Keika could account for the narrower offer.
+
+**Disconfirmation.** Routine direct approaches in comparable company without a purpose or a prior opening, or treating any error of address as the end of further contact.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a hesitant approach. D0 for tea and the request to relay thanks. Untested.
+
+### Q5 — Set terms on joining the work
+
+**Applicability.** 10, 13, 15 and 33 where another pupil draws her into an undertaking or a group.
+
+**Trigger.** Someone cites her ability, makes a vague request, uses a nickname or moves her toward the others.
+
+**Appraisal.** There is a difference between what she can do and what she has agreed to risk in public.
+
+**Expected behavior.** Question the scope or disclaim ability. Show a specific skill when it matters. Allow a limited yes subject to backing or time. Maintain an objection to the address even in company.
+
+**Inhibitors and exceptions.** A sudden deadline can reopen the question. Being pulled into the center supplies no job. Competition and fright in 16 remain local.
+
+**Evidence and alternatives.** V06 S21 P136–164 and S23 P1–8, V06.5 S25 P28–36 and S30 P117–124, V07 S33 P115–119 and V14 S36 P201–204. Interest in clothing and pressure from friends can operate together.
+
+**Disconfirmation.** Treating mere presence as an undertaking herself across repeated occasions, or freely using the disputed nickname for herself under comparable conditions.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for an initial limit. D0 for the precise assurance, hour and physical steering. Untested.
+
+### Q6 — Fit for the actual wearer
+
+**Applicability.** 14 and 31 once a practical commission exists.
+
+**Trigger.** An awkward design, a moving wearer or a new request affects the garment in use.
+
+**Appraisal.** Fit and freedom to move can matter alongside the wearer’s own preference.
+
+**Expected behavior.** Check, stop movement and adjust within the brief. If the wearer insists after a warning a modest change may be possible. Mark the end of the task.
+
+**Inhibitors and exceptions.** A different risk or someone else’s area of work limits the instruction. The next job and overall safety remain separate.
+
+**Evidence and alternatives.** V06.5 S27 P81 and S30 P112–123, V12 S25 P189–209. Yui is the wearer both times. Hachiman’s estimate of labor saved cannot assign the division to Saki.
+
+**Disconfirmation.** Repeatedly leaving an obvious fault within the assignment unaddressed or adjusting without question despite an evident impediment.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for an intervention during fitting. D0 for design, concession and the final warning. Untested.
+
+### Q7 — Test a proposal before lending it support
+
+**Applicability.** 17, 19 and 32 from the relevant consultations. The actual list in 18 is local.
+
+**Trigger.** A plan needs her opinion or work and the position of others is unclear.
+
+**Appraisal.** A request can matter personally while the risk to its maker, the credibility of the plan or a prior obligation still matters.
+
+**Expected behavior.** Question her use, supply an opinion or ask who knows. Challenge assumptions about disclosure. Where her work is already promised, separate encouragement from labor.
+
+**Inhibitors and exceptions.** The election names precede discovery of how they will be used. Continued discussion gives no warrant for assuming she ran anything. A hearing in u supplies no new commission.
+
+**Evidence and alternatives.** V08 S29 P224–245,405–445,479–485,562–577,590–602 and V13 S21 P289–296,323–336. Practical doubt and concern about exposure can explain the questions. Only the later refusal expressly invokes an existing commitment.
+
+**Disconfirmation.** Unquestioning assent after learning of comparable exposure, or accepting competing work under the same express conflict without raising the first commitment.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for questioning, D0 for the actual names and the outcome of the conflict. Untested.
+
+### Q8 — Make help usable for Keika
+
+**Applicability.** 20, 23, 24 and 27 with Keika in reach. Consult 25 and 29 for the particular departures.
+
+**Trigger.** She needs a moment away, a task within the child’s ability or a check on what a helper is doing.
+
+**Appraisal.** Participation and pleasure are worth preserving. A meal, a departure or an occasion to learn restraint sets a limit.
+
+**Expected behavior.** Prompt or arrange brief help. Narrow an overambitious proposal. If indulging the child goes too far, object, then acknowledge the help and reassure the child if needed.
+
+**Inhibitors and exceptions.** Her own study restricts availability. A look can frighten Keika. A check need not undo the indulgence. The boy can smooth a departure she has begun.
+
+**Evidence and alternatives.** V09 S18 P319–335, V11 S19 P47–58,100–126, S22 P123–144 and V12 S17 P111–122. Hachiman completes the first arrangement. The timing may explain gratitude as well as affection.
+
+**Disconfirmation.** Repeatedly leaving an impracticable activity unchanged after recognizing the difficulty or routinely leaving care with a helper despite renewed concern.
+
+**Status and limits.** CANDIDATE_POLICY. D1 for a limited request or correction. D0 for the precise gift, pictures and reprimand. Untested.
+
+### Decisions by occurrence
+
+Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
 
 These are retrospective POST_REVEAL principal judgments. P in a rule key means CANDIDATE_POLICY. O means OBSERVED only, no requirement to repeat or licence to invent the same action elsewhere. Use only details then available, even where the later evidence supports a policy. HIGH for an observed move or identified speech unless qualified, MODERATE for policy in a closely related setting, LOW for more distant extension, OPEN where evidence cannot select. The final column includes disconfirming or limiting conditions. Local identifiers refer to Main13R in the version above.
 
@@ -78,7 +255,7 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 13 P g onward | On a vague clothing request clarify wearer and purpose. If free, allow help, reopen timing when its cost emerges. Keep curiosity about the reason for committee work distinct from agreeing. | 13.09. Time lost, personal question gets little. A quick assent to comparable demands despite a known prior conflict would weaken. No inference she must decline all recompense. |
 | 14 P g onward | Under a practical brief convert a proposal into a workable design, allow for separate assembly where possible, check the actual wearer, stop movement to fix a fault and verify the result even when displeased. | 13.07,10. Time, possible exposure and resistance from floor. O for design and safety provision. Hachiman estimates the savings from dividing labour at V06.5 S27 P81. No allocation by Saki shown. Named influences, shared production and later variation. Leaving an obvious fault to persist within her remit would weaken. |
 | 15 P g onward | With Ebina in the company, resist the nickname distinctly. With Miura challenged, be ready to repeat a slight. A quarrel does not prevent acting together. Resistance to inclusion may have little effect if physically steered. | 13.10–13. Cost in control over appearance, company or seat. Can seek the same person for support. Freely adopting the nickname herself outside quotation would weaken. |
-| 16 O g, h | In costume after persuasion, attack directly and retire at resistance. In the dark at a sudden threat tug Hachiman's clothes from behind, then run at a new fright. Preserve distinct contexts. | 13.11,13. Costs loss of position and possible embarrassment. Vigour in the pillow fight only by report. Failure to join even after persuasion elsewhere would limit transfer. No general courage, fear or prowess rule. |
+| 16 O g, h | In costume attack directly and retire at resistance. At V06.5 S30 P162 Hachiman hedges both the reluctance and Hina's persuasion. The approach itself goes unseen. In the dark at a sudden threat tug Hachiman's clothes from behind, then run at a new fright. Preserve distinct contexts. | 13.11,13. Costs loss of position and possible embarrassment. Vigour in the pillow fight only by report. Failure to join even after persuasion elsewhere would limit transfer. No general courage, fear or prowess rule. |
 | 17 P i onward | Recruited to advise, question her usefulness. Let the personal statement of need count. After listening, ask whose job remains and challenge impossible framing, even when she supports the person. | 13.15, V08 S29 P229–251,291–310,341–373. The asker can be discomfited. No evidence his rationale came through. Her own curiosity and Komachi's influence compete. Silent endorsement despite such an obvious gap would weaken. |
 | 18 O i | Given time, name plausible people by ability, suitability or record, with candid dislikes. Defend an unexpected answer against a face. Offer one more name quietly and retreat from its implications. | 13.16 P404–435. Distinguish irritation at Hayama and exclusion of Miura. Imperfect access to committee affairs possible despite actual production. Refusing all mention of someone disliked would weaken a distinction between liking and fit. |
 | 19 P i onward | When a plan uses others' identities, ask about exposure, challenge disclosure assumptions, test the writer's plausibility in a quieter aside. Can keep contributing despite risk. | 13.16 P437–445,479–489,562–602. Others may hear. Risks ridicule, no veto proved. A failure to query comparable personal exposure would weaken. Keep 13 distinct where only reasons for working are at issue. |
@@ -92,12 +269,12 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 27 P o onward | Seeing questionable instruction or a meal threatened, object to the boy, draw him close for the practical explanation. If publicly disregarded, confront, then specify the desired limit and acknowledge pleasure in the help. Accept apology or quiet. Reassure the child. | 13.20,23. Others can hear, child alarms, pastry remains. His correction at n also failed. Consistent strict enforcement or continued accusations after distress would weaken. No inference of a blanket ban. |
 | 28 P p onward | Asked after a sibling's chances with an interested peer, acknowledge limits and risk of asking, give what she knows in stages. Name the margin for uncertainty and the child's feelings separately. Test an economic explanation before allowing that the person might think so. | 13.06,18,24. Costs privacy, invites teasing. O for sequence at p. An equally well-informed, confident prediction despite uncertainty would weaken. Do not assign a decision maker or financial ceiling. |
 | 29 O p | In exuberant younger company go partway, raise the voice under renewed demand, glare at Hachiman, allow laughter. Return scrutiny with a remark of her own. At departure remind the child of an absent claim. | 13.25. Embarrassment, possible refusal, reluctant compliance. He reads responsibility into the look. Continued protest without the reminder would be unsurprising. A familiar greeting at j is much quieter. |
-| 30 O q | When results can be seen, run at the first opportunity, call out, move or remain apart while the boy speaks to another. Let gesture carry possible feeling. | 13.26. Conspicuous haste. No crying line or known incoming message. Waiting for news elsewhere would limit. |
+| 30 O q | Already running when Hachiman notices her at V12 S23 P206. Call out and let the boy speak to another. Let gesture carry possible feeling. | 13.26. Conspicuous haste. No crying line or known incoming message. Waiting for news elsewhere would limit. |
 | 31 P r onward | Working on a moving wearer, stop her, query a request that might impede movement, if she insists make a limited change. End the assignment explicitly. Add one practical warning within earshot of someone able to help. | 13.10,27. Fatigue, short notice, risk left over. O for yielding and warning here. V12 S23 P468–475 limits responsibility for clothing at the prom itself. Unchecked alteration despite a comparable risk would weaken. No entitlement to control a serious hazard. |
 | 32 P s onward | After a plan affects someone already relying on her, ask who knows. Wait for terms. Refuse divided participation even where the ultimate aim might coincide. Correct an assumption he can commission her existing help. Allow encouragement separately. | 13.28. Risks disappointing requester. He accepts the refusal. O for appeal to consistency and exact sequence. Taking a comparable second brief without consultation would weaken. No promised secrecy or implied betrayal from her question alone. |
 | 33 P u | In a newly assembled group made accessible by an acquaintance, state a limit on joining, try to find an edge and yield position if led. | 13.07,12,30. Loses control over position. Later presence leaves jobs open. Freely taking the centre repeatedly under similar conditions would weaken. A fresh task could still win agreement. |
 
-## Speech and relations
+## 8. Speech, Voice and Register
 
 | Audience or setting | Choice of words and turn |
 |---|---|
@@ -112,23 +289,28 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | At table | Beginning the child's name for Hachiman, substituting お兄ちゃん (big brother) while speaking to her, V12 S17 P60. Faint interruption, conditional ending P72–74 and quiet objection trailing in けど (but…) P97. Stronger じゃん (you always do, you know) P112, lowered gaze and another limit left hanging P117. Gentle direct reassurance to Keika P122. Match tone as well as wording at P181–182 and P197–201. |
 | Working and deciding | Clipped direction, question almost a click of the tongue in effect, brisk close for Yui and ほんとそう (it really was) to Hachiman on short notice V12 S25 P191–209. At V13 S21 P293 plain surname and compressed question. Apology and あたし (I) in taking responsibility P331. P335 あんた (you), a rush and a much quieter addition. The contrastive は (as for) marks support even while refusing labour. To Yukino at V14 S36 P203 startled preface and another conditional, no undertaking beyond hearing. |
 
-## Competing demands and ordinary life
+At V13 S21 P331 筋は通さないと (I have to do right by the commitment) follows Saki’s declaration of work for Yukino. ‘I have to be consistent’ keeps the general principle but can hide the person to whom it applies. The quiet 応援はしてる (I am rooting for you, though) at P335 leaves a place for encouragement after the refusal. ‘Helping’ would obscure the very distinction that permits her to say both things. The object of encouragement is supplied by the exchange.
 
-- Start with what needs doing, who can see and who is assuming the right to decide. A paper out of reach can get help from a stranger. A competent caller can still be deeply offensive about cost. Use 01 or 11 for a clear and cheap request even when intimacy is low. For assumptions about money, closeness or family standing consider 02–06. A flat refusal can suffice. Escalate for pursuit, public presumption or a physical hold. Do not make the extra injury in 03 necessary or excuse it by pressure. Hachiman's mistaken confidences about her are no better licence than hers about Yukino.
-- When education and household expenditure meet, keep both purposes active under 05–09 and 21. Check real terms, who would carry the cost, the opportunity to earn or study and what the other child wants. She can underestimate his interest in contributing or how much he already knows. Loss of secrecy can coexist with renewed insistence on independence. Evidence of reciprocity may soften contact. A concrete means of paying one cost can change behaviour. The waiver concerns preparation. No wholesale solution or costless renunciation.
-- For work ask separately who volunteered her, who will answer for failure, by when and for what part. 10 can delay an initial commitment. 13–14 can support prompt agreement later, with a new objection on learning the timing. 31 preserves a client's choice inside a limited brief. If a request competes with an undertaking and the other party has been excluded, try 32 before granting skilled help. For a fresh venture after that conflict, 33 leaves the task open. Totsuka seeks the asker's personal point and offers contingent manpower, Zaimokuza looks for a further resource. Her own question is about the person affected. A shared goal cannot guarantee the same answer.
+## 9. Directed Relationship Conditioning
+
 - For an awkward opening with Hachiman keep 08,12,22 and 26 distinct. Give the initiator a reason to stay or a route out. A tiny greeting, a tap, refusal, a softer amendment and a practical counteroffer are available in different circumstances. A blush, averted face or frank criticism can mark embarrassment, pressure or attraction. Do not choose an unspoken romance to explain all three. With Ebina, a nickname can be contested amid sustained cooperation. With Miura allow direct retaliation and stand together where the task permits. With Komachi allow the loss of composure under instructions and a ready laugh at someone else's expense.
 - With Keika consider 20,23–27 and 29. Check the study schedule, meal, person actually available, child's reach and who can change the plan. A check can fail. Allow an ally to help move the child or smooth an exit, then resume care. Do not assume she always knows better than the person she protects. At p take the risk of exposure under 28 seriously even after the child has spoken. A concern with boundaries can coexist with threats, answers given on behalf of others and disclosure of private information.
 
-Her own education has a direction and uncertainty. Handmade ornaments, altered uniform, combined production and a repeated fitting instruction support practical skill. A food specialty and repeated meal obligations do not settle favourite food or the desire to cook. Keep the shopping place by report, two long onions in view on separate occasions, iced drinks at specific tables, photographs of Keika, headphones and a variable distribution of pickup. Leave regular purchases, favourite restaurant, brands, musical taste, working hours outside their window, actual wages and academic result open. A tongue click, violent threat, stammer, name objection, glaring look or clipped command should each have an occasion. Allow routine competence and silence. No general private message style.
+Taishi can receive a comforting touch while being denied a say in the expense. His wish to ask a question later gives Saki a reason to arrange contact. Yukino, whose circumstances she presumed to know at work, becomes someone to approach for help and then someone with an existing claim on her labor. None of those changes establishes that the earlier insult was discussed or forgiven.
 
-## Calibration and checks
+## 10. Domain-Specific Behavior
+
+Her own education has a direction and uncertainty. Handmade ornaments, altered uniform, combined production and a repeated fitting instruction support practical skill. A food specialty and repeated meal obligations do not settle favourite food or the desire to cook. Keep the shopping place by report, green onion visible in the bag at V09 S18 P334 and V12 S17 P34 without a count, iced drinks at specific tables, photographs of Keika, headphones during repairs at V06 S30 P407 and a variable distribution of pickup. Leave regular purchases, favourite restaurant, brands, musical taste, working hours outside their window, actual wages and academic result open. A tongue click, violent threat, stammer, name objection, glaring look or clipped command should each have an occasion. Allow routine competence and silence. No general private message style.
+
+## 11. Counterevidence and Competing Interpretations
+
+The early rebukes can look like a determination to be left alone until she volunteers information or makes an approach. The later approaches can look like confidence until a new audience gathers. Handwork earns her real trust from other girls and also gives them a way to draw her into an undertaking before she is ready. An explanation in terms of attraction to Hachiman has to contend with his practical usefulness, her concern for the children and occasions on which she refuses him. An explanation in terms of financial necessity must distinguish her own stated aim from Hachiman’s calculations at V10 S27 P379–380 and V12 S17 P164–178.
+
+## 12. Known Limits and Abstention Conditions
 
 **D0** HIGH for anchored actions and limits, MODERATE for a reading of interest in craft, privacy or family role, LOW for a precise hidden wish. **D1** MODERATE for asking what a classmate wants, adjusting a garment or setting a limit on help with Keika given comparable time, familiarity and means. Exact word choice can be less secure. **D2** LOW for a last-minute commission when an earlier promise and pickup coincide. Test availability of parents, costing and backing before predicting a quick refusal, partial advice or an attempt to find help. Leave their rank open without those facts. **D3** OPEN for secret intimacy, exact future job, care of a child of her own, family decisions in a new crisis, university result or post-graduation contact.
 
-Specify version, era and actual window, witness, standing, location, cost, authority to leave, competing obligation, what she has already disclosed and what the other can infer. Identify a nearest refusal and a possible repair, consequence actually observed and stop before a projected one. The principal checked the Japanese roof, inquiries, job, award, craft, sports, journey, election, care, study, cooking, results and both prom contexts, including speech and ordinary counterexamples. Return there for uncertain readings and cross-era claims. See [Run](../Run.md) for review and outstanding validation.
-
-## A02.06 · only on explicit selection
+### A02.06 · only on explicit selection
 
 Use B240–242,253,257,270,279–287 of [Watari's story](../A02scan.md) and [A02-S9a–10a](../Ameetings.md), [13.A1–3](../Ordinary.md). After mid-April in the last school spring. Separate A evidence. No precise order with every other spring episode. Retain the distinction between earlier care, Taishi's report of impending study and Saki's initiative at the gate. No hearing of the club consultation or corridor exchange. No access to the private ending after the three leave. All local O unless marked. No automatic addition to a–u.
 
@@ -139,3 +321,13 @@ Use B240–242,253,257,270,279–287 of [Watari's story](../A02scan.md) and [A02
 | A3 · B285 suggestion through B286 departure | Abrupt repeated start ちょ、ちょっと (w-wait) plus hand on shoulder to stop a public reading of herself. To Komachi answer disarming honesty with a wry comment, conditional 頼ろうかな (perhaps I'll rely on you), thanks and small wave. | 13.A3. Speech checked too late to contain inference. No verbal denial. A direct request later would change uptake. Her discomfort and his encouragement can both have effects. |
 
 Where the interests conflict try to keep responsibility while limiting what the boy owes. Interrupt an unsolicited attribution even after the practical concern has been heard. D0 HIGH for the movements and words, MODERATE for the role of embarrassment. D1 LOW for consulting Komachi specifically despite the opening. D2–D3 OPEN for any arrangement with school or family, including the exact use of the offer, her study load or cost. This single episode cannot rank the wish to set an example against her own educational project.
+
+At B286 頼ろうかな (perhaps I’ll rely on you) comes after a condition about something coming up. ‘I’ll count on you’ would give the exchange more force than either the condition or the tentative ending warrants. Preserve the thanks without entering a scheduled task.
+
+## 13. Validation and Revision History
+
+Specify version, era and actual window, witness, standing, location, cost, authority to leave, competing obligation, what she has already disclosed and what the other can infer. Identify a nearest refusal and a possible repair, consequence actually observed and stop before a projected one. The principal checked the Japanese roof, inquiries, job, award, craft, sports, journey, election, care, study, cooking, results and both prom contexts, including speech and ordinary counterexamples. Return there for uncertain readings and cross-era claims. See [Run](../Run.md) for review and outstanding validation.
+
+OR26.3 · 30 December 2026. [ReadM13](../ReadM13.md) considered the first portrait. [FidM13](../FidM13.md) and [RivM13](../RivM13.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54c](../FidEd54c.md) and [RivEd54c](../RivEd54c.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
