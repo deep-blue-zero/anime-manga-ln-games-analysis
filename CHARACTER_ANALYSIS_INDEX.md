@@ -67,7 +67,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
-| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 13 |
+| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 15 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 49 |
@@ -400,6 +400,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Grethe Wenzel](characters/index/86-eighty-six.md#grethe-wenzel) | 86 - Eighty-Six original light novels | `86-eighty-six:grethe-wenzel@original-light-novels` | グレーテ・ヴェンツェル |
 | [Gunther](characters/index/ascendance-of-a-bookworm.md#gunther) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gunther@light-novel` | — |
 | [Gustav](characters/index/ascendance-of-a-bookworm.md#gustav) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gustav@light-novel` | — |
+| [Gyoku-ou](characters/index/the-apothecary-diaries.md#gyoku-ou) | Japanese light novels | `the-apothecary-diaries:gyoku-ou@japanese-light-novels` | Gyoku-ou; Gyokuou; 玉鶯; ギョクオウ |
 | [Gyokuyou](characters/index/the-apothecary-diaries.md#gyokuyou) | Japanese light novels | `the-apothecary-diaries:gyokuyou@japanese-light-novels` | Gyokuyou; 玉葉; ギョクヨウ |
 | [Gōzō Amawashi](characters/index/birdie-wing.md#gozo-amawashi) | Birdie Wing television anime | `birdie-wing:gozo-amawashi@television-anime` | 天鷲剛三 |
 | [Hagen](characters/index/konosuba.md#hagen) | Original light-novel continuity, scoped current monograph | `konosuba:hagen@original-light-novel` | ハーゲン |
@@ -974,6 +975,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Replacement transfer angel](characters/index/konosuba.md#replacement-transfer-angel) | Original light-novel continuity, bounded source-specific study | `konosuba:replacement-transfer-angel@original-light-novel` | — |
 | [Rex](characters/index/konosuba.md#rex) | Original light-novel continuity, scoped current monograph | `konosuba:rex@original-light-novel` | レックス |
 | [Reze](characters/index/chainsaw-man.md#reze) | Japanese main manga | `chainsaw-man:reze@japanese-manga` | ボム; レゼ |
+| [Rikuson](characters/index/the-apothecary-diaries.md#rikuson) | Japanese light novels | `the-apothecary-diaries:rikuson@japanese-light-novels` | Rikuson; 陸孫; リクソン |
 | [Rimelda](characters/index/birdie-wing.md#rimelda) | Birdie Wing television anime | `birdie-wing:rimelda@television-anime` | ミス・リメルダ; リメルダ |
 | [Rin Kōyama](characters/index/girl-meets-rock.md#rin-koyama) | Japanese collected manga | `girl-meets-rock:rin-koyama@japanese-manga` | 幸山厘; こうやま りん; Kōyama Rin; Rin Koyama |
 | [Rinko](characters/index/maebashi-witches.md#rinko) | Maebashi Witches anime | `maebashi-witches:rinko@anime` | 三葉凛子; Mitsuba Rinko |

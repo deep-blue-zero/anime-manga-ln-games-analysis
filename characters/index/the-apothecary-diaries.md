@@ -79,9 +79,11 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
 - Analytical coverage:
   - `volume-05`: LIGHT_NOVEL VOLUME: Volume 05: the western journey.; continuity `japanese-light-novels`
   - `volume-06`: LIGHT_NOVEL VOLUME: Volume 06: crisis and rescue.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: his focalized chapters and the expedition.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v05-deep-reading` — V05 deep reading: flight from Pairin, combat, the lion and his tie to Lishu (sections 2.2, 4)](../../series/the-apothecary-diaries/readings/AP_JP_V05_READING.md)
   - [`v06-deep-reading` — V06 deep reading: childhood injury to his sister, fear of hurting women, acting on his own decision, the tower rescue (sections 2, 4-5)](../../series/the-apothecary-diaries/readings/AP_JP_V06_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: first focalization, restraint of his strength, the duck hatchery and his proposal to Lishu (sections 2.2, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
 
 <a id="gaoshun"></a>
 
@@ -116,6 +118,36 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v03-deep-reading` — V03 deep reading: clan cover, purge oversight and doubt about what Maomao was told (section 5 and the movements that name the subject)](../../series/the-apothecary-diaries/readings/AP_JP_V03_READING.md)
   - [`v04-deep-reading` — V04 deep reading: counsel and warning to Jinshi (sections 4-5, where the subject is named)](../../series/the-apothecary-diaries/readings/AP_JP_V04_READING.md)
 
+<a id="gyoku-ou"></a>
+
+### Gyoku-ou
+
+- Entity ID: `the-apothecary-diaries:gyoku-ou`
+- Entity aliases:
+  - Gyoku-ou (en, SPELLING) — Project transliteration, labelled 'transliterated' in the character ledger. Not checked against an English edition and not claimed as official.
+  - Gyokuou (en, SPELLING) — Alternate project transliteration recorded in the character ledger; not claimed as official.
+  - 玉鶯 (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: the project's character ledger (AP-SUB-077), from its ruby.
+  - ギョクオウ (ja-kana, ALTERNATIVE) — Attested ruby reading, per the character ledger (AP-SUB-077).
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `the-apothecary-diaries:gyoku-ou@japanese-light-novels`
+- Series: `the-apothecary-diaries`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: his onstage debut, without his focalization.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: indirect profile, without his focalization.; continuity `japanese-light-novels`
+  - `volume-11`: LIGHT_NOVEL VOLUME: Volume 11: childhood and adult focalization and the end of his arc.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`character-ledger` — Character ledger: AP-SUB-077 and states AP-CS-0129, 0160 and 0166 (V09-V11)](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
+  - [`v09-deep-reading` — V09 deep reading: onstage debut as acting lord, seen through Rikuson (sections 2.3, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: subsidies, populist standing and the relief-credit trap, without his focalization (sections 2.3, 2.5, 3.2)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: his focalization, birth, the war campaign, the killing of Takubatsu and his death (sections 2.3-2.4, 3)](../../series/the-apothecary-diaries/readings/AP_JP_V11_READING.md)
+
 <a id="gyokuyou"></a>
 
 ### Gyokuyou
@@ -137,8 +169,10 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - _None._
 - Analytical coverage:
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: childhood prologue and Empress focalization. Earlier volumes are not claimed here.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: the prologue and final-chapter focalizations.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v08-deep-reading` — V08 deep reading: childhood abuse, the smile as a mask, dread of Gyoku-ou and turn to resistance; first focalization (sections 2.1, 2.3-2.4, 3.1, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: focalized handling of Yaqin and her dispatch in the final chapter (sections 2.1, 2.5)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
 
 <a id="jinshi"></a>
 
@@ -174,6 +208,8 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - `volume-07`: LIGHT_NOVEL VOLUME: Volume 07: proposal and diplomacy.; continuity `japanese-light-novels`
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: the Go contest and self-branding.; continuity `japanese-light-novels`
   - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: the burn aftermath, the voyage decoy and the balcony scene.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: relief and governance in the Western Capital; no focalization of his own.; continuity `japanese-light-novels`
+  - `volume-11`: LIGHT_NOVEL VOLUME: Volume 11: confinement, the war proposal and the acting figurehead role.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-character-ledger` — Character ledger: AP-SUB-002, states AP-CS-0002, 0014 and 0026, directed ties and register rows (V01-V03); V04 state AP-CS-0034 and V04 directed rows naming the subject](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
   - [`v01-claim-ledger` — Claim ledger: AP-C-0003 with later revisions and AP-D-0001 and other claims naming this subject (V01-V04)](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
@@ -187,6 +223,8 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v07-deep-reading` — V07 deep reading: self-restraint, exhaustion, direct proposal and vocative, plain declaration, aid deal (sections 2.4, 5.2, 6.1)](../../series/the-apothecary-diaries/readings/AP_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: strategy against Lakan, self-branding, vocative habit (sections 2.4, 3.1, 4, 5.2, 6.1)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
   - [`v09-deep-reading` — V09 deep reading: wound and plea, decoy scheme, self-erasure and vocative habit (sections 2.2, 2.4, 2.5, 5.2, 6.1-6.2)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: statecraft against the locust threat, yielding relief credit, conduct toward Maomao (sections 2.1, 2.4-2.5, 3, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: focalization under confinement, blocking the war pitch, proxy and truce, address of Maomao (sections 2.2-2.4, 3, 6)](../../series/the-apothecary-diaries/readings/AP_JP_V11_READING.md)
 
 <a id="lakan"></a>
 
@@ -213,6 +251,8 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - `volume-06`: LIGHT_NOVEL VOLUME: Volume 06: bereavement and the unfinished game.; continuity `japanese-light-novels`
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: the Go contest.; continuity `japanese-light-novels`
   - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: one inquiry on Anan.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: brief scenes and reported action.; continuity `japanese-light-novels`
+  - `volume-11`: LIGHT_NOVEL VOLUME: Volume 11: the shogi map, the war council, and the aftermath of the killings.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`character-ledger` — Character ledger: AP-SUB-024, state AP-CS-0015, ties AP-REL-0017 to 0021, 0024 and 0031, register row AP-L-0016; V04 state AP-CS-0042 and V04 directed rows naming the subject](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
   - [`claim-ledger` — Claim ledger: AP-C-0014, AP-C-0015 and AP-D-0011; V04 entries naming the subject](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
@@ -222,6 +262,8 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v06-deep-reading` — V06 deep reading: loss of purpose, Fengxian's unfinished Go game, bereavement, calling her his wife (sections 2.2, 3.1, 4, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V06_READING.md)
   - [`v08-deep-reading` — V08 deep reading: the Go contest: blunder, resumed win, review and repayment by troop moves (sections 2.4, 3.2, 4.6)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
   - [`v09-deep-reading` — V09 deep reading: sensory detection of the tobacco smoker on Anan (sections 2.4, 4)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: the Western Capital banquet and raising a locust-suppression force (sections 2.1, 2.5)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: the shogi map, walking out of the war council, sheltering merchants and clearing Rikuson (sections 2.1-2.4, 4)](../../series/the-apothecary-diaries/readings/AP_JP_V11_READING.md)
 
 <a id="lihaku"></a>
 
@@ -307,9 +349,11 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
 - Analytical coverage:
   - `volume-05`: LIGHT_NOVEL VOLUME: Volume 05: the western journey.; continuity `japanese-light-novels`
   - `volume-06`: LIGHT_NOVEL VOLUME: Volume 06: her last Rear Palace period.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: her hatchery chapters.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v05-deep-reading` — V05 deep reading: paternity dread, the lion attack and her tie to Basen (sections 2.2, 4, 5.3)](../../series/the-apothecary-diaries/readings/AP_JP_V05_READING.md)
   - [`v06-deep-reading` — V06 deep reading: five focalized passages: nicknames, outgrown attachment, book copying, breakdown and Basen (sections 2.2-2.3, 4-5)](../../series/the-apothecary-diaries/readings/AP_JP_V06_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: work at the hatchery and her refusal to be taken west yet (section 2.2)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
 
 <a id="loulan"></a>
 
@@ -410,6 +454,8 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - `volume-07`: LIGHT_NOVEL VOLUME: Volume 07: medical-assistant work and the poisoning affair.; continuity `japanese-light-novels`
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: casework and her relation with Jinshi.; continuity `japanese-light-novels`
   - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: burn care, surgical training and her relation with Jinshi.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: the Western Capital expedition and the locust swarm.; continuity `japanese-light-novels`
+  - `volume-11`: LIGHT_NOVEL VOLUME: Volume 11: the post-swarm relief work and the Western Capital crisis.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-character-ledger` — Character ledger: AP-SUB-001, states AP-CS-0001, 0013 and 0025, directed ties and register rows (V01-V03); V04 state AP-CS-0033 and V04 directed rows naming the subject](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
   - [`v01-claim-ledger` — Claim ledger: AP-C-0002 with later revisions and other claims naming this subject (V01-V04)](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
@@ -423,3 +469,34 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v07-deep-reading` — V07 deep reading: refusal of martyr suicide and staged death, grief, friction with Luomen, restraint (sections 2.4, 4-5)](../../series/the-apothecary-diaries/readings/AP_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: deductions, halting Yao's self-cutting, anger at Jinshi, withheld consent (sections 4-5)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
   - [`v09-deep-reading` — V09 deep reading: burn care, puzzle of Luomen's book, surgical training, rebukes and consolation of Jinshi (sections 2, 4, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: self-audit of her evasiveness, locust countermeasures and breakdown, probing Jinshi's limit (sections 2.3-2.5, 4, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: emergency care of Gyoku-ou's granddaughter, decoding the letters and maps, withheld question and her ties with Jinshi (sections 2.1, 2.4, 4, 5.3)](../../series/the-apothecary-diaries/readings/AP_JP_V11_READING.md)
+
+<a id="rikuson"></a>
+
+### Rikuson
+
+- Entity ID: `the-apothecary-diaries:rikuson`
+- Entity aliases:
+  - Rikuson (en, SPELLING) — Project transliteration, labelled 'transliterated' in the character ledger. Not checked against an English edition and not claimed as official.
+  - 陸孫 (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: the project's character ledger (AP-SUB-058), from its ruby.
+  - リクソン (ja-kana, ALTERNATIVE) — Attested ruby reading, per the character ledger (AP-SUB-058).
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `the-apothecary-diaries:rikuson@japanese-light-novels`
+- Series: `the-apothecary-diaries`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: his first focalized chapter.; continuity `japanese-light-novels`
+  - `volume-10`: LIGHT_NOVEL VOLUME: Volume 10: the expedition and the swarm.; continuity `japanese-light-novels`
+  - `volume-11`: LIGHT_NOVEL VOLUME: Volume 11: the purge backstory, the killing and its aftermath.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`character-ledger` — Character ledger: AP-SUB-058 and states AP-CS-0128, 0147 and 0165 (V09-V11)](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
+  - [`v09-deep-reading` — V09 deep reading: first focalization; rejected rural petitions and his reading of Gyoku-ou (sections 2.3, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: banquet mediation, the harvest bluff, calm in the swarm and his account of his family's death (sections 2.1, 2.5, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: his focalized chapters on the purge, the executioner pact, the killing of Gyoku-ou and the decision to stay (sections 2.4, 3.2, 5)](../../series/the-apothecary-diaries/readings/AP_JP_V11_READING.md)
