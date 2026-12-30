@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Character qualification register"
 artifact_id: AFS_CHARACTER_QUALIFICATION_REGISTER
 artifact_type: character_qualification_audit
 series: agents-of-the-four-seasons
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -165,16 +165,16 @@ A path stands here only when the document exists. Self-containment and fidelity 
 | Historical entry and individual key | Person | Monograph | Self-containment | Fidelity | Model | Acceptance record |
 | --- | --- | --- | --- | --- | --- | --- |
 | 38 (C015) | Kayō chief of the Spring village | [Portrait](AFS_KAYO_SPRING_CHIEF_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C015](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
-| 40 (C096) | Unami | [Portrait](AFS_UNAMI_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C096](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
-| 41 (C116) | Fugeki Reiko | [Portrait](AFS_FUGEKI_REIKO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C116](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
-| 48 (C159) | Noah | [Portrait](AFS_NOAH_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C159](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 40 (C096) | Unami | [Portrait](AFS_UNAMI_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C096](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 41 (C116) | Fugeki Reiko | [Portrait](AFS_FUGEKI_REIKO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C116](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 48 (C159) | Noah | [Portrait](AFS_NOAH_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C159](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
 | 49 (C251) | Kaguya’s mother | [Portrait](AFS_KAGUYA_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C251](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
-| 50 (C264) | Kodachi Keito | [Portrait](AFS_KODACHI_KEITO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C264](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
-| 51 (C259) | Nagumo | [Portrait](AFS_NAGUMO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C259](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 50 (C264) | Kodachi Keito | [Portrait](AFS_KODACHI_KEITO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C264](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 51 (C259) | Nagumo | [Portrait](AFS_NAGUMO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C259](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
 | 52 (C106) | Nagayama Sawa | [Portrait](AFS_NAGAYAMA_SAWA_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C106](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
 | 53 (C261) | The boy from Enishi | [Portrait](AFS_ENISHI_BOY_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C261](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
-| 54 (C056) | The Hazakura mother | [Portrait](AFS_HAZAKURA_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C056](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
-| 54 (C057) | The Hazakura father | [Portrait](AFS_HAZAKURA_FATHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C057](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 54 (C056) | The Hazakura mother | [Portrait](AFS_HAZAKURA_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C056](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 54 (C057) | The Hazakura father | [Portrait](AFS_HAZAKURA_FATHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C057](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
 | 55 (C088) | Seiran’s mother | [Portrait](AFS_SEIRAN_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Supplemental review, C088](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#seirans-mother) |
 | 55 (C089) | Seiran’s father | [Portrait](AFS_SEIRAN_FATHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C089](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
 | 60 (C154) | Daphne | [Portrait](AFS_DAPHNE_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C154](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
@@ -809,7 +809,7 @@ The remembered years give him a voice of his own: he complains that the younger 
 
 **Cross-crew adjudication.** Kaguya’s mother (C251). Phone calls, her stated incapacity during illness and the unannounced visit constrain her son’s interpretation of distance. Current portrait of [Kaguya’s mother](AFS_KAGUYA_MOTHER_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
-Her son remembers her as the one who asked after him, wept, complained of his father, fell ill and stopped calling, and also as the one who impressed on him that a god goes on whoever may die. When she hears of the abduction she travels alone for the first time and tells him how splendid he has become. The contrast between fear and journey is strong, but it is one scene, and its meaning is supplied by him.
+Her son remembers how she asked after him, wept, complained of his father and taught him that a god goes on whoever may die. During her illness she called less often and told him that she lacked the strength for conversation. He stopped phoning to spare her. (TWILIGHT:s014:p0027–0032, s033:p0860–0865.) She tells Kaguya that she came because she heard of his abduction, then tells him what a fine man he has become. His memory of her reluctance to travel explains his surprise. The reunion gives her own reason for coming and leaves open who, if anyone, helped her make the journey. (TWILIGHT:s033:p0886–0911.)
 
 *Passages opened:* TWILIGHT:s014:p0019–0037; TWILIGHT:s014:p0361–0364; TWILIGHT:s033:p0855–0867; TWILIGHT:s033:p0876–0910; TWILIGHT:s022:p0361–0366.
 

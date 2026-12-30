@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Acceptance of the 18 additional character
 artifact_id: AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Acceptance of the 18 additional character portraits
 
-These decisions apply to the portrait files at the basis commit above. Their SHA-256 digests match the reviewed copies. Self-containment asks whether the portrait, read on its own, gives a usable account of the person within its declared scope. Fidelity asks whether its claims, attributions and acknowledged limits hold up against the Japanese text. The [qualification register](../characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) lists all 62 portraits. The [first-pass acceptance record](AFS_PORTRAIT_ACCEPTANCE_RECORD.md) covers the original 44.
+The December 29 decisions and the supplemental decision on Seiran’s mother apply to the portrait files at the basis commit above. Their SHA-256 digests match the reviewed copies. The [seven revised portraits](#the-seven-revised-portraits) have a separate December 30 decision on each current text. Self-containment asks whether the portrait, read on its own, gives a usable account of the person within its declared scope. Fidelity asks whether its claims, attributions and acknowledged limits hold up against the Japanese text. The [qualification register](../characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) lists all 62 portraits. The [first-pass acceptance record](AFS_PORTRAIT_ACCEPTANCE_RECORD.md) covers the original 44.
 
 ## The portfolio reader’s 17 decisions
 
@@ -60,3 +60,19 @@ On December 29 the portfolio reader proposed and drafted this portrait. A separa
 **Source fidelity.** The narrator distinguishes the mother’s wish for Seiran’s health and happiness from the child’s belief that service is owed him. Her repeated objections are reported, and Seiran willingly promises to pursue office. After his visit to the grave, the change in tenderness belongs to him. The passage describes competing nominations and leaves the selection procedure unspecified. (SUM2:s019:p0031–0044, p0052–0053, p0063–0081, p0083–0093.) Verdict recorded at 19:00:14 UTC.
 
 The SHA-256 of the supplemental receipt is `4eb12801c8ebaf48bb4d3bd34b670f22fe838626e181c7705547c08ae20938de`. Both readers assessed the portrait with SHA-256 `76ca15227fb413e22a72c087fad690238716ceee1bc3ea21cbb8bcbe672ffd09`.
+
+## The seven revised portraits
+
+On December 30 an independent reader assessed each revised portrait on its own, then tested its interpretation against the Japanese passages it cites. Five final texts passed both stages with that reader. Noah’s film citation and Nagumo’s account of Kaya’s fear were amended during review. For those two, a fresh reader assessed the final texts for self-containment without consulting the Japanese sources. The source reviewer independently checked both corrections. Each verdict below applies to the exact version 1.1 file identified in the last column.
+
+| Key and portrait | Self-containment | Source fidelity | Evidence checked | Reviewed file SHA-256 |
+| --- | --- | --- | --- | --- |
+| C096 · [Unami](../characters/AFS_UNAMI_MONOGRAPH.md) | PASS | PASS | Unami offers to ask the chief to appoint Raichō to guard a future Summer Agent. Raichō hears the offer as sincere. When threatened, Unami invokes the law and swears to stop. (SUM2:s045:p0437–0445, s047:p0147–0157.) | `5767658b215b144ff7a71a559d10fd2ab3037c999327caf4ae10d9e9f0b58bf4` |
+| C116 · [Fugeki Reiko](../characters/AFS_FUGEKI_REIKO_MONOGRAPH.md) | PASS | PASS | Reiko asks Kaya to spare Yuzuru from punishment and challenges Kaya’s account of what she could have done on the mountain. The fear that Reiko sees her as a tyrant belongs to Kaya. (DAWN:s033:p0247–0273.) | `31a431648291d44c9b16511f313133de04a54ebd7441ec656c01356697fb9f7f` |
+| C159 · [Noah](../characters/AFS_NOAH_MONOGRAPH.md) | PASS | PASS | Noah invites Jude to watch films and later calls to him for help on a broadcast. Jude distinguishes that remembered appeal from a voice he thinks he hears much later. (AUT2:s024:p0132, p0181–0188, p0205–0210, s048:p0008–0019.) | `ab7ea858e3d208b751481a82b9d378d6be7e24e74865bc7fb38f6555e2bb0fdd` |
+| C264 · [Kodachi Keito](../characters/AFS_KODACHI_KEITO_MONOGRAPH.md) | PASS | PASS | Keito offers to answer for his son while pressing Kaguya to hand them over. Teruyuki’s care for him elicits no retraction of the insult to the Amane family. (TWILIGHT:s027:p0171–0193.) | `ad398cafe075a3a0a75101fc516d13edb7af0e7e806af8e7baea7ef8998aabb1` |
+| C259 · [Nagumo](../characters/AFS_NAGUMO_MONOGRAPH.md) | PASS | PASS | Kaya fears his manner of saying her name and his expression. His voice remains gentle. The June account identifies Taiga as his lender and leaves the speaker of the false report unnamed. (TWILIGHT:s018:p0360–0369, s033:p0118–0131.) | `967d4d8cce9f6f29cd1a550fa07ef8bdaec988e497e7185bae7c4ca60ca87395` |
+| C056 · [Hazakura mother](../characters/AFS_HAZAKURA_MOTHER_MONOGRAPH.md) | PASS | PASS | Her objection to what her daughters must hear differs from the family’s later advice to Ayame to give up her petition. The narration gives the advice collectively. (SUM1:s034:p0062–0072, p0159–0164.) | `96962e9faae35cab21555800240b1662d56ef38270d064dd2921ba73d34d7d98` |
+| C057 · [Hazakura father](../characters/AFS_HAZAKURA_FATHER_MONOGRAPH.md) | PASS | PASS | His protest over the condemnation of lifesaving differs from the advice his family gives Ayame. At the wedding Raichō praises the parents, and Renri recalls their objections and eventual support. (SUM1:s034:p0062–0094, p0159–0164 and SUM2:s053:p0664–0672.) | `452f65276bb85023b198d17e81ac87cbfbcda85361ea9998f2be0f40f0ca7f2a` |
+
+The seven-portrait review receipt has SHA-256 `7e3a86ba9ed65e841e168598f4b9fe3bd520dac3b71d99db364305a9b5820129`. The separate standalone review of Noah and Nagumo has SHA-256 `c1971e9ce66fcf83ed8806c2c1ffd153a40c9c26542a6182ab9ec3b7c86ef8ec`. The historical verdicts above remain bound to the files originally reviewed.

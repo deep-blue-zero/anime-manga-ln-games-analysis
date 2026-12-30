@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Current state and corpus map"
 artifact_id: AFS_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: agents-of-the-four-seasons
-version: "3.1"
+version: "3.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -45,7 +45,7 @@ sequential_execution:
   evaluation_readiness: ACCEPTED
 character_evaluation:
   state: HOLD
-  reason: Independent blind sequential reread, comparative audit and final authorship in progress.
+  reason: The blind rereading and comparative audit are complete. Character evaluation awaits acceptance and integration of the follow-up corrections and reconciliation of the affected discovery records on main, followed by the owner’s recorded decision on this hold in the corpus map.
   release_when: Independent audit, material corrections, final analytical products and dependent character evidence are accepted and integrated into main.
 source_admission: ACCEPTED_THROUGH_AFS-JP-TWILIGHT-W01
 run_authorization: OWNER_AUTHORIZED_20261228
