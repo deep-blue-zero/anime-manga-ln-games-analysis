@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ROV-G1
-version: "1.9"
+version: "1.10"
 status: canonical
 authority_scope: "One-lane historical shōjo-manga longitudinal architecture and derived-use contract"
 source_boundary: "Reviewed against accepted Japanese volumes 01-09; the entrypoint records the reading high-water"
@@ -159,7 +159,7 @@ Production order: source binding and authorized OPEN run → volume 01 reading w
 
 ## 7. Reconstruction pathway and evaluation
 
-The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY; no subject or model exists.
+The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY; seven bounded draft models exist, for which the entrypoint gives the paths, and no capability is granted by them.
 
 Capture per subject and state: volume/witness/chapter horizon, depicted date and age, situation and stakes, title, office, rank and obligations, presentation, whereabouts and condition, interlocutor or addressee, speech, written voice, behavior, inner presentation, account given or received, observer role and inference, knowledge state, locator, reading and claim route, Japanese status, counterevidence and limits. Monologue, letter text, narration captions and decorative rendering are observation channels, not direct mind access. A subject known only through others' accounts is modeled, if at all, as those sources' portrayals, with each source's basis and motive. Ordinary contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps.
 
@@ -210,6 +210,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.7 | 2026-12-30 | Review at sequential completion ([role-gap audit](audits/ROV_ARCHITECTURE_ROLE_GAP_AUDIT.md)): homes confirmed; four studies opened, on role and presentation, on framing and narration with page form, on Oscar and André with knowledge and withholding, and on rank, office and obligation; the models stand after convergence and synthesis and before the final validation |
 | 1.8 | 2026-12-30 | Four studies and eleven monographs accepted ([acceptance record](audits/ROV_MONOGRAPH_ACCEPTANCE.md)); nine claims reworded and details of the records corrected from them; no home added or removed |
 | 1.9 | 2026-12-30 | [Convergence audit](audits/ROV_SPECIALIST_CONVERGENCE.md) and [integrated synthesis](studies/ROV_INTEGRATED_SERIES_SYNTHESIS.md) accepted; one claim reworded, single passages corrected in thirteen documents; no home added or removed |
+| 1.10 | 2026-12-30 | Seven bounded draft models made under §7, each with an evidence map and a validation record, after convergence and synthesis; the Countess de Polignac, Alain, General Jarjayes and Bernard Châtelet are not modelled, having too few occasions on which a rule could fail; §7 names the present state |
 
 ## 9. Execution and retrieval
 

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_ROSALIE_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 date: 2026-12-30
 status: canonical
 authority_scope: "Rosalie as portrayed in volumes 01 to 09, with La Molière, the woman who brought her up; the lives of the people around her have their own studies"
@@ -126,7 +126,7 @@ The marriage is settled in a few minutes. Oscar asks her half in jest whether sh
 
 ## The last household: a cell
 
-On 14 July 1789 Rosalie is tending the wounded in the street when Oscar is carried up. She binds the wound and forbids her to talk, and Oscar, who wants to be laid beside André, has to talk against her (V08/i0186–i0188). She begs the dead man not to take Oscar with him (V08/i0189 p2). When Oscar dies, Rosalie's scream runs into the last page of the volume, where a crowd rejoices (V08/i0194 p5–i0195).
+On 14 July 1789 Rosalie is tending the wounded in the street when Oscar is carried up. She says that she will bind the wound now and forbids her to talk, and Oscar, who wants to be laid beside André, has to talk against her (V08/i0186–i0188). She begs the dead man not to take Oscar with him (V08/i0189 p2). When Oscar dies, Rosalie's scream runs into the last page of the volume, where a crowd rejoices (V08/i0194 p5–i0195).
 
 Four years later she stands at the bars of a cell. Nobody has sent her. She had her husband ask the committee for the place, and says 「一生懸命おせわいたします」 (“I will look after you with all my might”) (V09/i0166 p5). In Japanese it is the word with which she had once taken a kitchen job. She is forbidden to call the Queen “Majesty”, and begs pardon for saying “Madame” instead (p3). She brings a hot dish, a new mirror, a warmed blanket, and dresses the white hair (V09/i0169–i0170). During the trial she stands by with a steaming bowl and is alarmed at the white face (V09/i0181 p4–p5).
 
