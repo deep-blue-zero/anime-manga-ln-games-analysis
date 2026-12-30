@@ -33,6 +33,7 @@ All these contexts belong to one model family. No person who reads Japanese has 
 |---|---|---|---|
 | [Study of Hiroshi Nohara and Kawaguchi](#study-of-hiroshi-nohara-and-kawaguchi) | Not accepted: 3 blocking, 13 material, 11 minor items | Accepted after twelve listed changes, all entered | 14, 14 |
 | [Analysis of Japanese expression and page form](#analysis-of-japanese-expression-and-page-form) | To be revised: 1 blocking, 15 material, 17 minor items | Accepted after fourteen listed changes, all entered | 14, 14 |
+| [Portrait of Kawaguchi](#portrait-of-kawaguchi) | SELF-CONTAINMENT PASS; FIDELITY FAIL: 1 blocking, 14 material, 7 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after five listed changes, all entered | 14, 14 |
 | [Portrait of Shisugi Haruka](#portrait-of-shisugi-haruka) | SELF-CONTAINMENT PASS with three gaps; FIDELITY FAIL: 2 blocking, 14 material, 11 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after fifteen listed changes, all entered | 14, 14 |
 
 ## Study of Hiroshi Nohara and Kawaguchi
@@ -46,6 +47,12 @@ All these contexts belong to one model family. No person who reads Japanese has 
 [Document](../studies/HNL_JAPANESE_EXPRESSION_AND_PAGE_FORM_ANALYSIS.md). The first version concluded that Hiroshi lacks an occasion more than a voice. Its own scenes and the twenty chapters of misjudgement contradict this, since he speaks to the person again in sixteen of them, and the conclusion was withdrawn; the reason of his silence is now called unresolved. The spoken approval of 45, the cry of 133, the plain words of 69 and the whole of 131 had been left out and are now part of the argument. Several remarks on Japanese were corrected (よかったな, だろ, 実は, the trailing が, 帰っていただける), and no drawn sign is given a fixed meaning any longer. Of the thirty-three items thirty-one were adopted and two qualified.
 
 **Not covered.** The second half of the thesis, that he does not say what others have done to him, was not counted. The remarks on Japanese were checked by a second reader of the same kind and by no person. The type inside two balloons and the owner of two balloons in 69 rest on one look at the page.
+
+## Portrait of Kawaguchi
+
+[Document](../studies/HNL_KAWAGUCHI_MONOGRAPH.md). The first version held that he says at once what Hiroshi has done and keeps back what he thinks of him, with praise on the second side of the line. In 33, 92 and 95 he praises him to his face without preparation. The line was drawn anew between the single deed, good or bad, and the verdict on the man. One comparison between a spoken question of 13 and a thought of 135 had taken access to his mind for a change in him, and it was removed. The opening scene is told in the order of the page. Of the twenty-two items twenty were adopted and two qualified. The review also settled that seven and not six of his thirty-eight chapters leave him unnamed (9, 17, 21, 31, 36, 44, 49).
+
+**Not covered.** Six quotations rest on pages that only the author opened (V08 i0092 P2; V15 i0069 P1 and P6, i0142 P4, i0143 P1). One search of the reviewer returned two lines from a file on reconstruction that was closed to them; by the reviewer's own statement they were not used.
 
 ## Portrait of Shisugi Haruka
 
