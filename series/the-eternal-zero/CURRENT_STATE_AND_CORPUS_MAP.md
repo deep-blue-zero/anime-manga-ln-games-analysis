@@ -28,6 +28,10 @@ project_initialization:
     - ETZ_CLAIM_REVISION_LEDGER.md
   sequential_analysis_lock: closed
   next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+character_evaluation:
+  state: HOLD
+  reason: 'Two independent Japanese readings of volumes 01-05, their comparison and the final authorship are planned or in progress on branches that this file on main does not show'
+  release_when: 'Both readings are complete and frozen, their differences are reconciled, and the final analytical products and dependent character evidence are accepted and integrated into main; the end of the first reading alone does not release this hold'
 ---
 
 # The Eternal Zero — current state
