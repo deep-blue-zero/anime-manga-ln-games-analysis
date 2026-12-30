@@ -2,16 +2,16 @@
 title: Manga / Anime Medium and Inspection-Lane Routing Policy
 artifact_id: MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY
 artifact_type: medium_inspection_lane_routing_policy
-version: "1.2"
+version: "1.3"
 status: canonical
-scope: corpus-wide routing of source media to reference methods, inspection lanes, lane claim permissions, and series adoption of continuous audiovisual analysis
+scope: corpus-wide routing of source media to reference methods, inspection lanes, lane claim permissions, direct frame storage and retention, and series adoption of continuous audiovisual analysis
 created: 2026-10-24
-last_updated: 2026-12-13
+last_updated: 2026-12-29
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md
-drafted_against_commit: 05c6712afc42bbb14000485d89eb72e68a57c197
+drafted_against_commit: 47e21ad30b2dd60c8405e17db8453f05a71b2b9a
 supersedes: null
 superseded_by: null
 ---
@@ -28,6 +28,7 @@ This policy owns:
 
 - the routing from source medium to corpus-level reference method and default inspection lane;
 - the definition of inspection lanes and the claims each lane may assert;
+- storage, retention and capacity control for extracted video frames (Section 2.3);
 - the owner's current lane assignment, recorded as a dated operational fact;
 - how a series declares a lane split for its method.
 
@@ -85,6 +86,55 @@ Choose delivery fidelity for the assigned claims, retaining verified access to t
 Lower-resolution delivery is acceptable only where the relevant evidence remains adequate. It must not turn a full principal reading into index or OCR review. Small lettering, speaker tails, subtle expressions, signs, maps, silent pages and other material detail require sufficient inspection regardless of their salience to an initial hypothesis. OCR, transcripts and structural indexes assist retrieval; they do not replace the source channel needed for a claim. Record unreadability or uninspected required detail as an evidence gap rather than inferring its content.
 
 Preserve source/derivative identity, page or time locators, reading order, crop boundaries and relevant neighboring context. Record submitted settings and effective resolution or sampling separately when exposed, leaving unknown runtime transformations unknown. Before adopting lower-fidelity delivery as a standing analytical configuration, establish its adequacy through the role-specific calibration of reasoning policy Section 17. Ordinary selection of a faithful crop or clip follows the existing capability and evidence requirements. Changing image resolution, compression or AV sampling is an evidence change, not merely a reasoning-effort change; required channel permissions and source coverage remain unchanged.
+
+### 2.3 Direct frame inspection: storage, retention and capacity control
+
+**Binding rule.** Decode and inspect the evidence required by the analytical method, but do not accumulate uncompressed frame dumps merely to make that inspection possible. This applies to every agent and local or cloud worker generating or handling extracted video frames, including bundle work, continuous-AV verification, game cutscenes, pixel-level diagnostics and deterministic screening. It applies equally to principal, specialist, review and audit passes. It neither changes the required inspection coverage nor authorizes dropping, downsampling or degrading evidence to meet a storage target.
+
+#### Format and retention by purpose
+
+| Purpose | Required storage approach | Evidentiary limit |
+|---|---|---|
+| Overview and navigation | Bounded JPEG contact sheets or other appropriately compressed previews, generated on demand where practical | Never substitute for a required analytical or precision view; record the preview's transform and source mapping |
+| Ordinary direct inspection | Deliver claim-adequate frames in the least costly compatible representation under Section 2.2; prefer lossless storage for retained individual frames | No implied native resolution or exact pixels for a transformed or lossy view |
+| Pixel-critical inspection, precision stills, or reproducible pixel-dependent measurement | Retain lossless PNG by default for active access; verified lossless WebP is preferred when storage savings justify encoding cost and every required reader supports it | Decode and verify exact canonical pixel equality; use another verified lossless format only when fidelity or compatibility requires it |
+| Numerical screening, duplicate detection, frame differences, candidate selection and intermediate calculations | Stream decoded frames through bounded memory or bounded rolling scratch; persist the necessary metrics, candidate locators, settings and verification records, not an exhaustive frame sequence | Computation does not constitute model perception; retain or regenerate the frames needed for actual inspection and audit |
+| Uncompressed RGB (including `.rgb` / RGB24), other raw pixel dumps, or whole-sequence persistent precision caches | Prohibited by default; a bounded exception requires a specific technical necessity, owner approval, explicit byte/frame cap, scope, expiry or checkpoint and capacity plan | Raw buffers may be transient during decoding or calculation; filesystem compression alone does not justify persistent raw retention |
+
+Do not equate lossless container encoding with lossless extraction: preserve all pixel information relevant to the method. For example, encode and decode to the original declared dimensions, bit depth, channel order, layout and color/alpha representation; do not silently quantize, change color conversion, rescale or use a lossy WebP mode. When a format cannot represent the original pixel data, use a suitable verified lossless alternative or seek a bounded exception. Measure representative encode/decode performance and storage before selecting a standing precision format. A byte-identical canonical decoded-pixel round trip is a storage representation change, not permission to change the source sampling or delivery fidelity.
+
+Classify retained products in the existing working manifest or execution record:
+
+- **Source and protected analytical evidence:** admitted source objects, frozen receipts/manifests, claim-bearing or non-reproducible inspected derivatives, and any evidence whose retention the method, handoff or audit requires. Preserve them and their existing identities; keep enough contextual and adverse evidence for independent verification, not just favorable examples.
+- **Reproducible working cache:** temporary frames and other deterministic intermediates explicitly declared disposable before generation, with their source, recipe, locators and regeneration test recorded. Use a bounded cache or evict at safe checkpoints, only within the authorized working scope and after checking that no dependent evidence or active reader requires those bytes. Retain the compact records of what was actually inspected and what was only screened. A successful extraction or the ability to rerun a command does not by itself make existing evidence disposable.
+
+Retain only the material required by the governing method, provenance, reproducibility, verification and audit—not every frame decoded or screened. On-demand reconstruction is acceptable for a reproducible cache only if the admitted source remains accessible and the reconstruction has been verified. Do not silently relabel existing evidence as cache to reclaim space.
+
+#### Capacity preflight and runtime stop
+
+Before any controlled frame-generating batch that writes to a working or evidence storage pool, the responsible principal must record a capacity plan in the existing local execution record or checkpoint and coordinate it with other writers sharing the same storage pool. Include:
+
+- source scope, intended frame count/rate, dimensions, bit depth, pixel format and proposed retention class; a raw upper bound (width × height × bytes per pixel × frames for packed pixels, adjusted for actual layout) and a conservative measured or bounded estimate for compressed output;
+- per affected volume or quota: actual free space and capacity, existing retained data, planned additional permanent and temporary growth (including concurrent workers, duplicate staging, audio/diagnostic derivatives, encoders' working outputs, transfers and session-log growth where measurable), uncertainty allowance, peak additional allocation, and a batch/project budget;
+- the free-space reserve and maximum allowed batch allocation, the measurement/checkpoint cadence, and who owns stop/recovery and authorized cache cleanup.
+
+The default minimum reserve on each affected measurable filesystem or separately enforced working-storage quota is the **greater of 5% of usable capacity and 50 GiB** (1 GiB = 2^30 bytes). A stricter environment or owner limit wins. If this reserve is impracticable for a small or quota-limited workspace, obtain an owner-approved alternative reserve and bounded plan before proceeding; never waive protection for an unknown or unmeasurable storage pool. Free space in one volume cannot compensate for exhaustion of another.
+
+Start a batch only when measured available space minus the conservative projected **peak additional allocation** (including overlapping reservations and a finalization allowance) remains at or above the reserve and the batch fits its approved/recorded budget. Use bounded batches rather than committing to an entire run on an uncertain compression estimate. Recheck actual free space and cumulative allocation before every batch, during long batches at a cadence that bounds possible writes before the next check, and at checkpoints. Reforecast when the source resolution, sampling, retention format, worker count, compression behavior or available capacity changes. Use a coordinated reservation or single writer where competing allocations cannot otherwise be bounded.
+
+When available space or quota for controlled persistent writes is unverifiable, the reserve would be crossed, a budget would be exceeded, or an unexpected write rate makes the next interval unsafe, do not start further extraction. Safely stop or pause existing generation before crossing the reserve (or immediately at the next safe stopping point if already below it), preserving the last verified checkpoint and only the bounded finalization needed for durable state. Record the blocker, affected scope, actual allocation, remaining space and revised forecast. Resume only after capacity and budget compliance are established or an authorized alternative plan is verified. Do not delete protected evidence, lower required inspection coverage, falsely mark work complete or silently switch volumes to bypass this gate.
+
+#### Integrity, model delivery and tooling
+
+Bind each retained or reproducibly regenerated precision frame to its stable source identity/hash, stream and frame occurrence/index, source timestamp or PTS with time base and clock mapping, extraction/transform recipe and software version/settings, canonical decoded-pixel dimensions/format and SHA-256, and stored-object format and byte hash where applicable. Verify the decoded-pixel hash of every newly retained precision frame against the decoded extraction before accepting its stored representation; for replacements or migration, verify every affected frame against its recorded canonical pixel hash, not merely a sample. A pixel hash is not a source occurrence identifier: identical pixels at different timestamps retain distinct occurrence locators even if storage is deduplicated. Preserve earlier manifests and cite a stable frame/occurrence ID or source locator rather than relying on an extension-specific filename alone.
+
+Use one format-aware frame-loading interface for new or revised extraction, inspection and measurement workflows. Preserve read compatibility with existing raw files/manifests and verify their hash semantics; require exact decoded-pixel equivalence across readers before using new representations for precision evidence. Record the format actually used, the inspection deliveries/locators, submitted and effective fidelity when known, and coverage independently of retained-file counts. A decoder, hash match or contact-sheet generation is not direct multimodal inspection. Avoid repeatedly embedding full-resolution files, raw pixel arrays or base64 in agent histories, boards or handoffs. Use bounded faithful image batches, locators and compact receipts where supported; verify the actual delivery route and treat unknown runtime/session-storage behavior as uncertainty rather than assumed zero cost.
+
+Reusable AV tooling (including the AV Evidence Toolkit and project-local equivalents) must implement or be wrapped by the same preflight, budget/stop, retention and format-aware verification controls before unattended bulk retention. Test lossless round trips, legacy raw reads, occurrence/clock preservation, cache eviction boundaries, insufficient space, unexpected growth and interrupted batch recovery before deploying a revised bulk writer. Until the tool supports these controls, the principal must enforce them through a bounded monitored execution route or block bulk generation; tooling absence is not an exception. The governing analytical and provenance records remain in their established homes under topology Section 8; no source media, frame dumps or private paths enter analytical Git.
+
+#### Application to existing runs
+
+At adoption, apply this rule to all new extraction batches and to resumed or expanded runs, including active projects at their next safe checkpoint. Existing retained evidence and readers are not retroactively invalidated. This policy does not authorize deletion, overwrite, recompression, in-place conversion, relocation or migration of existing evidence. Any such remediation requires separate owner authorization, an inventory and dependency review, peak-space plan including old and new copies, a non-destructive migration candidate with complete verification and backward-compatible readers, and an explicit acceptance decision before disposal of originals. Do not perform a bulk conversion merely because the projected eventual size is smaller. Preserve historical hashes, records and all claim locators through the migration.
 
 ## 3. Medium routing
 
@@ -178,6 +228,10 @@ This mapping shows how one mature method would split. It is illustrative and is 
 This policy creates no validator, schema, workflow, or new evidence object. It does not change episode-bundle semantics, video-escalation states, repository roles, or the reasoning policy's provider snapshot. It does not authorize any source acquisition, paid service, or new tool.
 
 ## Changelog
+
+### v1.3 - 2026-12-29 - Direct frame storage and retention
+
+Establishes a corpus-wide lossless precision-frame default, streaming-first numerical screening, bounded cache retention, a per-volume capacity preflight and runtime stop, and stable occurrence and decoded-pixel verification requirements. Applies at the next safe batch boundary without lowering source coverage or authorizing migration of existing evidence. Specifies operational compliance for reusable AV tooling without modifying a frozen toolkit release or granting new source or repository authority.
 
 ### v1.2 - 2026-12-13 - Additional owner-authorized AV candidates
 

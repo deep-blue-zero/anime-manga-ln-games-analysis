@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kangetsu Itechō: A Character Monograph"
 artifact_id: AFS_ITECHO_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_ITECHO_MONOGRAPH.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -173,7 +173,7 @@ Nothing should be predicted for a life without Rōsei. He has excluded it himsel
 
 On some points the books are explicit that something is lacking. There is hardly any private life (SPR2:s031:p0121), there is no day off for ten years (SPR1:s029:p0194), and as far as Rōsei can see there has been no love affair in that time (SUM2:s016:p0257–0258). These are statements by persons who live or work with him, and good evidence.
 
-On others they merely say nothing. That applies to his parents, to any brothers or sisters, to his training, to the age at which he became a guard, to his friends of his own age, and to what he believes, although he can explain belief like a lecturer (AUT1:s025:p0273–0277). How many people he has killed, in what circumstances and with what feelings, is touched by one sentence of the narration and one of his own (SPR2:s030:p0366; SPR2:s036:p0092). He does not come back to the window, and neither does the narration. Whether he knows that Rōsei holds him responsible for having been made a god, whether he suspects that Sakura has loved him since childhood, and what Hinagiku knows of his intentions cannot be answered from the eight books. The reading of his surname, too, is not quite uniform: it is printed as かんげつ (Kangetsu) four times and once as かんづき.
+On others they merely say nothing. That applies to his parents, to any brothers or sisters, to his training, to the age at which he became a guard, to his friends of his own age, and to what he believes, although he can explain belief like a lecturer (AUT1:s025:p0273–0277). How many people he has killed, in what circumstances and with what feelings, is touched by one sentence of the narration and one of his own (SPR2:s030:p0366; SPR2:s036:p0092). He does not come back to the window, and neither does the narration. Whether he knows that Rōsei holds him responsible for having been made a god, whether he suspects that Sakura has loved him since childhood, and what Hinagiku knows of his intentions cannot be answered from the eight books. The explicit glosses on his surname vary. Upper Spring prints かんげつ (Kangetsu) four times and かんづき (Kanzuki) once, at SPR1:s045:p0005. Across the eight editions the former occurs 111 times, the latter once. These figures count glossed occurrences only.
 
 One uncertainty concerns this portrait as a whole. Itechō is seen largely through people who love or admire him, and the admiration is shared by the narration, which calls him an excellent man more often than it shows him failing. The passages in which he is alone with an enemy, or angry on his own account, are few. They have been given weight here for that reason.
 

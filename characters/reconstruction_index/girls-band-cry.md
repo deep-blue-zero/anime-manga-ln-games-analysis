@@ -6,6 +6,53 @@ Recorded assessments of subjects in the `girls-band-cry` namespace of the [Chara
 
 ## Recorded assessments
 
+### Subject `girls-band-cry:hayashi@television-anime`
+
+- Registry file: [`characters/reconstruction_capabilities/girls-band-cry/hayashi@television-anime.jsonl`](../reconstruction_capabilities/girls-band-cry/hayashi@television-anime.jsonl)
+
+<a id="girls-band-cry-hayashi-television-anime-v2-monograph-audit-20261227-01"></a>
+
+#### Assessment `girls-band-cry-hayashi-television-anime-v2-monograph-audit-20261227-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `girls-band-cry:hayashi`
+- Scope: continuity `girls-band-cry-television-anime`
+- Source boundary: The four REVIEWED items curated on Hayashi's discovery row at basis\_commit, all canonical and all from one project: the V2 monograph \(series/girls-band-cry/04 Specialist Synthesis/GBC\_HAYASHI\_CHARACTER\_MONOGRAPH.md\), read in full; the Portrait obligations section of the character reconstruction evidence matrix \(row P12\); and the Self-containment and Fidelity sections of the character model validation audit \(his rows in each table, including the speech-transfer and travel tables\). They cover the Japanese television anime, E01-E13. The audit is the author's own retrospective review of the monograph, so the four are one line of evidence. Its H/M/L grades and pass decisions were read and not adopted. His row M16 in another section of the matrix, the listening decisions and the E05 and E06 readings are not curated on his row; they were read only to check for conflicts. The evaluator inspected no primary source.
+- Temporal boundary: Japanese television anime, E05 to E13. \(1\) E05: he welcomes Momoka back to the live house and hands over tickets \(02:16-02:35, 03:45-03:55\), talks to Nina and Subaru about Diamond Dust and Momoka's departure \(06:41-07:25\), and apologizes to Momoka about the publicity \(19:34-19:49\). \(2\) E06: he advises Nina on turning professional \(07:32-08:26\). \(3\) E11: he already knows of the better festival slot and calls out his encouragement \(03:44-03:51\). \(4\) E13: a flower card in the name of 林 and the staff \(16:40.2, 17:43.7\), which is probably his but shows no conduct. His acquaintance with Momoka and what he has heard about her old band predate E05 and are his knowledge throughout. How the festival news reached him is not shown.
+- Basis commit: `c01325aa6351d9d06ffa52df81a01188ed13aeef`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `7fcf7db9b13b94fe5d04e492a75b32f6e9a67038ff2da53d6ccb5820d34e37f0`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short lines at the live house to Momoka, or to young players such as Nina and Subaru. Use モモちゃん for Momoka and a familiar, joking tone; おっちゃん of himself is attested only toward younger people.
+  - `DIALOGUE` condition: When he passes on news, include a mark of hearsay such as 噂だと. When he gives advice about the business, ease into it with まあ or かな. When he has let someone down, open with an ordinary ごめんね.
+  - `DIALOGUE` condition: モモちゃん is familiarity between people who work in the same scene and not a sign of romance.
+  - `DIALOGUE` condition: Excluded: anger, grief, comfort, polite business talk with an agency, private talk, and any claim about how he sounds.
+  - `CROSS_SCENARIO` condition: A band asks for a larger room after one good night: expect a tease and then an informal question about numbers. Moderate confidence for the question, low for whether they get the room.
+  - `CROSS_SCENARIO` condition: A familiar player objects to a poster: expect quick attention, an ordinary apology and an account of who arranged it, possibly followed by good news that makes matters worse. Moderate confidence for the opening, low for any repair.
+  - `CROSS_SCENARIO` condition: A young player asks whether an act has signed: expect a question back and then what he has heard, with a qualification. Moderate to low confidence.
+  - `CROSS_SCENARIO` condition: Do not predict whether he keeps a confidence when asked to, which of two acts he would book, or what he does when the business is truly in danger.
+  - `CROSS_SCENARIO` bounds: chronology E05 to E13, with the stage declared. Before E11 03:44 he has no shown knowledge of the festival slot. What he knows of the old band's split is hearsay at every stage.; interlocutor A musician who plays at his live house: Momoka as an old acquaintance, Nina and Subaru as newcomers. An unknown player is a separate transfer with lower confidence. No partner, relative or business superior.; settings The live house Serbian Night or its immediate working circle, in the present of the series.; No private setting, and no scene that turns on his books, his ownership or his bargaining power.
+  - `PROFESSIONAL_CONTEXT` condition: Front-of-house work with musicians: greeting, tickets, publicity, booking talk. Moderate confidence.
+  - `PROFESSIONAL_CONTEXT` condition: Advice on how acts are found: agencies once came to live houses, followers and live draw now matter, and early Diamond Dust is his example at about ten thousand followers \(E06 07:32-08:26\). Treat the figure as his recollection. Moderate confidence for content, low for wording.
+  - `PROFESSIONAL_CONTEXT` condition: Include his located error: he offers a sold-out show as consolation to a player whose condition was broken \(E05 19:34-19:49\).
+  - `PROFESSIONAL_CONTEXT` condition: Excluded: negotiation, accounts, managing staff on the page, and any guarantee of a booking.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `author-review-only` (evidence-backed limitation): The audit is a retrospective review by the portrait's author, without an independent reader. Its forecasts for him were never tested against a held-out scene.
+  - `curated-subset-gap` (evidence gap): evidence-gaps at basis\_commit lists seven eligible files that are not curated on his row, none dedicated to him, each with one to four mentions; the matrix and the audit are cited at sections only. The grades rest on the four curated items.
+  - `finances-unknown` (evidence-backed limitation): His books, history, ownership and leverage are unknown. The closing-down joke is not evidence of debt.
+  - `flower-card-link` (evidence-backed limitation): The E13 card names 林 and the staff. That it comes from this man is likely and not certain, and it does not show who paid or whom he would favor.
+  - `hearsay-about-the-split` (evidence-backed limitation): His story of why Momoka left Diamond Dust is marked by him as hearsay and may not be used as fact about her or the band.
+  - `ownership-wording-conflict` (evidence gap): The uncurated E05 reading calls him the owner and gives him the ban on advertising Momoka's past. The project's later listening check assigns that ban to Momoka, and the monograph leaves ownership open. This record follows the monograph.
+  - `publicity-account-unverified` (evidence-backed limitation): That he warned the staff is his own statement \(E05 19:34-19:49\). Neither deliberate betrayal nor a genuine attempt to prevent the notice may be asserted.
+  - `unsampled-life` (evidence gap): Age, given name, past, home, friendships, tastes and conduct under serious pressure are not shown.
+- Evidence at basis commit:
+  - [`girls-band-cry:hayashi@television-anime#v2-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c01325aa6351d9d06ffa52df81a01188ed13aeef/series/girls-band-cry/04%20Specialist%20Synthesis/GBC_HAYASHI_CHARACTER_MONOGRAPH.md)
+  - [`girls-band-cry:hayashi@television-anime#v2-evidence-matrix-portrait-obligations`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c01325aa6351d9d06ffa52df81a01188ed13aeef/series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`girls-band-cry:hayashi@television-anime#v2-model-validation-fidelity`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c01325aa6351d9d06ffa52df81a01188ed13aeef/series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`girls-band-cry:hayashi@television-anime#v2-model-validation-self-containment`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c01325aa6351d9d06ffa52df81a01188ed13aeef/series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+
 ### Subject `girls-band-cry:iseri-nina@television-anime`
 
 - Registry file: [`characters/reconstruction_capabilities/girls-band-cry/iseri-nina@television-anime.jsonl`](../reconstruction_capabilities/girls-band-cry/iseri-nina@television-anime.jsonl)

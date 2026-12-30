@@ -1,5 +1,27 @@
 # PACTRIH Study Changelog
 
+## 2026-12-29 — Interactive Atlas v5 (dataset v38 unchanged)
+
+- Open the map with the eight historical figures only, each labeled. Add factions, all characters, a series or one subject at a time.
+- Group every other subject by series, from the maintenance ledgers and `data/series_index.json`. The grouping is display only.
+- Draw subjects with equal coordinates side by side on an uncrowded map. Lyndon B. Johnson was hidden behind Margaret Thatcher.
+- Keep the PCA axes fixed to the whole dataset, so points do not move when the map changes.
+- Add a color key, place labels around marks and each other, keep the quadrant titles clear of the points, and give phones a taller plot.
+- Hide the tooltip when a click redraws the point under it.
+- No score, description, PCA coordinate, cluster or dataset version changed.
+
+## 2026-12-29 — CSV v38 / Interactive Atlas v4
+
+- Publish Kyoichi Otomo (The Cornered Mouse Dreams of Cheese manga, U01–S01) with P6 A4 C4 T1 R6 I5 H4.
+- Publish Fujinami Kaho (Days with My Stepsister LN, V03–V14) with P8 A6 C6 T5 R7 I2 H2.
+- Publish Yomiuri Shiori (Days with My Stepsister LN, April 2019–October 2022) with P7 A6 C5 T2 R6 I3 H1.
+- Publish Totsuki Sheena (Kimishinu manga, V01–V09) with P9 A8 C7 T5.5 R8 I1 H1.
+- Publish Kusunoki (Three Days of Happiness novel, U02–U15) with P7 A4 C5 T2 R7 I4 H4.
+- Publish Miyagi (Three Days of Happiness novel, U02–U15) with P8 A5.5 C6 T2 R7 I3 H2.
+- Publish Hinami Aoi (Bottom-Tier Character Tomozaki LN, V01–V11) with P6 A4 C7 T3 R6 I7 H5.
+- Publish Cartethyia (Wuthering Waves game, reintegrated, through 3.6) with P8 A7 C8 T8 R7 I3 H3.
+- Refit the PCA and Ward projection over 167 profiles. Among profiles already published, the cluster changes for 62 at k=8, 18 at k=10 and 50 at k=12.
+
 ## 2026-12-28 — CSV v37 / Interactive Atlas v4
 
 - Publish Narasaka Maaya (Days with My Stepsister LN, V01–V18) with P8 A6 C6 T2 R5 I3 H1.
