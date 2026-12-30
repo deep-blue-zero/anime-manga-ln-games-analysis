@@ -25,6 +25,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: LIGHT_NOVEL VOLUME: Ruka passages in the V15 and V17 readings.; continuity `days-with-my-stepsister-japanese-light-novels`
   - `v11-v11`: LIGHT_NOVEL VOLUME 11–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
   - `v13-v18`: LIGHT_NOVEL VOLUME 13–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
@@ -33,6 +34,8 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ledger-people` — Akihiro Ruka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Akihiro Ruka: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Akihiro Ruka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md)
+  - [`reading-v15` — V15 deep reading: Ruka at Lucca Design, the agency dinner and its aftermath](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md)
+  - [`reading-v17` — V17 deep reading: Ruka's exhibition of fear and teaching of Saki](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md)
   - [`voice-study` — Akihiro Ruka: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="asamura-taichi"></a>
@@ -319,6 +322,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: LIGHT_NOVEL VOLUME: Melissa passages in the V11 reading and V07 section 5.6.; continuity `days-with-my-stepsister-japanese-light-novels`
   - `v07-v07`: LIGHT_NOVEL VOLUME 7–7 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
   - `v11-v11`: LIGHT_NOVEL VOLUME 11–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
@@ -327,6 +331,8 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ledger-people` — Melissa Wu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Melissa Wu: voice rows GV-070 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Melissa Wu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md)
+  - [`reading-v11` — V11 deep reading: Melissa on debt and care, the concert and the questions after it](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md)
+  - [`v07-reading-hotel-talk` — V07 deep reading section 5.6: Melissa's talk with Saki about partners, name and holding back](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#56-february-18-by-night-what-melissa-asks-and-what-maaya-hears)
   - [`v07-reading-person` — Melissa Wu: V07 deep reading, person section (§6 Melissa Wu)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#melissa-wu-frank-fair-and-not-simply-free)
   - [`voice-study` — Melissa Wu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 

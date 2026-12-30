@@ -106,6 +106,7 @@ Reviewed analysis subjects in the `attack-on-titan` namespace of the [Character 
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: MANGA VOLUME: Hange passages in the V22, V29 and V31 readings.; continuity `attack-on-titan-manga`
   - `hange-zoe-command-specialist-synthesis`: MANGA VOLUME: Dedicated full-series command specialist synthesis covering Hange's active arc across the Japanese manga V01–V33 in state bands HG0–HG6, with primary-page reinspection of the V33 succession and terminal-sacrifice sequence; the V34 reunion image is treated only as legacy and relational evidence, not a new living state.; continuity `attack-on-titan-manga`
   - `hange-zoe-ledger-and-volume-readings`: MANGA VOLUME: Hange-specific passages in the V19, V21, V27, V28, V32 and V33 readings and in the everyday-life ledger. Selected volumes, not continuous coverage.; continuity `attack-on-titan-manga`
   - `hange-zoe-prospective-holdout`: MANGA VOLUME: Frozen V01–V19 Hange predictions and their prospective holdout adjudication against V20–V34 events: scored PARTIAL entries at V21 and V22 and V28 and a cross-model PASS at V22; V27 and V33 Hange evidence is explicitly left unscored, and HANGE-02 and HANGE-04 remain untested. Active-provisional adjudication ledger.; continuity `attack-on-titan-manga`
@@ -122,8 +123,11 @@ Reviewed analysis subjects in the `attack-on-titan` namespace of the [Character 
   - [`aot-relationship-conditioned-behavior-ledger` — AOT RELATIONSHIP CONDITIONED BEHAVIOR LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_RELATIONSHIP_CONDITIONED_BEHAVIOR_LEDGER.md) — **active provisional authority**
   - [`aot-v19-deep-reading` — AOT V19 deep reading — Hange sections: technical briefing, delegation and voice](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V19_DEEP_READING.md)
   - [`aot-v21-deep-reading` — AOT V21 deep reading — Hange sections (5.5, 6.3, 13.3): grief, Erwin argument and Mikasa](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V21_DEEP_READING.md)
+  - [`aot-v22-deep-reading` — V22 deep reading: command as epistemic governance](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V22_DEEP_READING.md)
   - [`aot-v27-deep-reading` — AOT V27 deep reading — Hange section 4.3: command doubt with procedural persistence](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V27_DEEP_READING.md)
   - [`aot-v28-deep-reading` — AOT V28 deep reading — Hange sections (4.6, 10.2, 11.4): source criticism and precaution](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V28_DEEP_READING.md)
+  - [`aot-v29-deep-reading` — V29 deep reading: protective lie and Levi's escape](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V29_DEEP_READING.md)
+  - [`aot-v31-deep-reading` — V31 deep reading: approach to Pieck and Magath and coalition-building](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V31_DEEP_READING.md)
   - [`aot-v32-deep-reading` — AOT V32 deep reading — Hange section 4.10: moral limit with time and logistics accounting](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V32_DEEP_READING.md)
   - [`aot-v33-deep-reading` — AOT V33 deep reading — Hange passages: succession criterion, final voice and observed-arc summary](../../series/attack-on-titan/02%20Sequential%20Readings/AOT_V33_DEEP_READING.md)
   - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Hange Zoë (command arc)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_COMMAND_AND_HEROES.md#6-hange-zo%C3%AB-command-arc) — **active provisional authority**
