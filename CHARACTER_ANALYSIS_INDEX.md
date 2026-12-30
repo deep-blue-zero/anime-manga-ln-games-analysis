@@ -35,6 +35,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`haikyu`](characters/index/haikyu.md) | 23 |
 | [`harmony`](characters/index/harmony.md) | 6 |
+| [`idol-x-idol-story`](characters/index/idol-x-idol-story.md) | 21 |
 | [`idoly-pride`](characters/index/idoly-pride.md) | 22 |
 | [`kamakura-sho`](characters/index/kamakura-sho.md) | 2 |
 | [`kimishinu`](characters/index/kimishinu.md) | 3 |
@@ -106,6 +107,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aisha Greyrat](characters/index/mushoku-tensei.md#aisha) | Japanese light-novel continuity | `mushoku-tensei:aisha@light-novel` | — |
 | [Aisha Kanbatta](characters/index/birdie-wing.md#aisha-kanbatta) | Birdie Wing television anime | `birdie-wing:aisha-kanbatta@television-anime` | アイシャ・カンバッタ |
 | [Aizawa Shota](characters/index/my-hero-academia.md#aizawa-shota) | My Hero Academia manga | `my-hero-academia:aizawa-shota@manga` | — |
+| [Akagiri Hibana](characters/index/idol-x-idol-story.md#hibana-akagiri) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:hibana-akagiri@japanese-manga` | 赤桐火花; Akagiri Hibana |
 | [Akari](characters/index/yuru-camp.md#akari) | Japanese manga | `yuru-camp:akari@manga` | チビイヌ子; あかり |
 | [Akazaki Kokoro](characters/index/idoly-pride.md#akazaki-kokoro) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:akazaki-kokoro@v2-cross-media` | — |
 | [Aki Hayakawa](characters/index/chainsaw-man.md#aki-hayakawa) | Japanese main manga | `chainsaw-man:aki-hayakawa@japanese-manga` | 早川アキ; Hayakawa Aki |
@@ -148,6 +150,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Anshi](characters/index/the-apothecary-diaries.md#anshi) | Japanese light novels | `the-apothecary-diaries:anshi@japanese-light-novels` | Anshi; 安氏; アンシ |
 | [Anson Sioux](characters/index/youjo-senki.md#anson-sioux) | Japanese light novels | `youjo-senki:anson-sioux@japanese-light-novels` | — |
 | [Aoi Amawashi](characters/index/birdie-wing.md#aoi-amawashi) | Birdie Wing television anime | `birdie-wing:aoi-amawashi@television-anime` | ALTHEA; 天鷲 葵 |
+| [Aoi Michiru](characters/index/idol-x-idol-story.md#michiru-aoi) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:michiru-aoi@japanese-manga` | 蒼井光; Aoi Michiru |
 | [Aoi Nadeshiko](characters/index/the-idolmaster.md#aoi-nadeshiko) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:aoi-nadeshiko@mobile-game` | 藍井撫子 |
 | [Aoyama Yuga](characters/index/my-hero-academia.md#aoyama-yuga) | My Hero Academia manga | `my-hero-academia:aoyama-yuga@manga` | — |
 | [Aqua](characters/index/konosuba.md#aqua) | Original light-novel continuity, main-principal and expanded analysis | `konosuba:aqua@original-light-novel` | — |
@@ -374,6 +377,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Funifura](characters/index/konosuba.md#funifura) | Original light-novel continuity, scoped current monograph | `konosuba:funifura@original-light-novel` | ふにふら |
 | [Furina](characters/index/genshin-impact.md#furina) | Genshin Impact game | `genshin-impact:furina@game` | — |
 | [Futaba Anzu](characters/index/the-idolmaster.md#futaba-anzu) | Cinderella Girls mobile games | `the-idolmaster:futaba-anzu@cinderella-girls-mobile-games` | — |
+| [Futaba Tsumugi](characters/index/idol-x-idol-story.md#tsumugi-futaba) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:tsumugi-futaba@japanese-manga` | 双葉紬; Futaba Tsumugi |
+| [Futaba Yuri](characters/index/idol-x-idol-story.md#yuri-futaba) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:yuri-futaba@japanese-manga` | 双葉優梨; Futaba Yuri |
 | [Fyodor Patrichev](characters/index/legend-of-the-galactic-heroes.md#fyodor-patrichev) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:fyodor-patrichev@original-novels` | — |
 | [Gagari Mimi](characters/index/kimishinu.md#gagari-mimi) | KimiShinu manga through Volume 9 and side stories | `kimishinu:gagari-mimi@manga-v09-side-stories` | ガガリ・ミミ |
 | [Gaibil](characters/index/konosuba.md#gaibil) | Original light-novel continuity, bounded expanded cohort | `konosuba:gaibil@original-light-novel` | ガイビル |
@@ -458,6 +463,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Helmut Lennenkamp](characters/index/legend-of-the-galactic-heroes.md#helmut-lennenkamp) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:helmut-lennenkamp@original-novels` | — |
 | [Heydrich Lang](characters/index/legend-of-the-galactic-heroes.md#heydrich-lang) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:heydrich-lang@original-novels` | — |
 | [Hifumi](characters/index/blue-archive.md#hifumi) | Blue Archive game | `blue-archive:hifumi@game` | — |
+| [Hiiragi Koyuki](characters/index/idol-x-idol-story.md#koyuki-hiiragi) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:koyuki-hiiragi@japanese-manga` | ユッキー; 柊小雪; Hiiragi Koyuki |
 | [Hiiragi Mao](characters/index/love-live-superstar.md#hiiragi-mao) | Love Live! Superstar!! television anime | `love-live-superstar:hiiragi-mao@television-anime` | 柊摩央 |
 | [Hijirisawa Yuna](characters/index/love-live-superstar.md#hijirisawa-yuna) | Love Live! Superstar!! television anime | `love-live-superstar:hijirisawa-yuna@television-anime` | Hijirisawa Yuuna; Hijirisawa Yūna; 聖澤悠奈 |
 | [Hikigaya Hachiman](characters/index/oregairu.md#hikigaya-hachiman) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:hikigaya-hachiman@ketsu-light-novels` | 比企谷八幡; ひきがや はちまん |
@@ -474,6 +480,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Himeno Yuki](characters/index/classroom-of-the-elite.md#himeno-yuki) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:himeno-yuki@original-light-novels-through-year-3` | 姫野ユキ; Himeno Yuki |
 | [Himesaki Rinami](characters/index/the-idolmaster.md#himesaki-rinami) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:himesaki-rinami@mobile-game-phase-3-core` | 姫崎莉波 |
 | [Himiko Toga](characters/index/my-hero-academia.md#himiko-toga) | My Hero Academia manga | `my-hero-academia:himiko-toga@manga` | — |
+| [Himukai Monaka](characters/index/idol-x-idol-story.md#monaka-himukai) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:monaka-himukai@japanese-manga` | 日向萌夏; Himukai Monaka |
 | [Hina](characters/index/blue-archive.md#hina) | Blue Archive game | `blue-archive:hina@game` | — |
 | [Hina](characters/index/girls-band-cry.md#hina) | Girls Band Cry television anime | `girls-band-cry:hina@television-anime` | — |
 | [Hinami](characters/index/tomozaki.md#hinami) | Bottom-Tier Character Tomozaki light novel | `tomozaki:hinami@light-novel` | — |
@@ -489,6 +496,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hisakawa Hayate](characters/index/the-idolmaster.md#hisakawa-hayate) | Cinderella Girls mobile games | `the-idolmaster:hisakawa-hayate@cinderella-girls-mobile-games` | — |
 | [Hisakawa Nagi](characters/index/the-idolmaster.md#hisakawa-nagi) | Cinderella Girls mobile games | `the-idolmaster:hisakawa-nagi@cinderella-girls-mobile-games` | — |
 | [Historia Reiss](characters/index/attack-on-titan.md#historia-reiss) | Attack on Titan manga | `attack-on-titan:historia-reiss@manga` | — |
+| [Hitoto Hitoe](characters/index/idol-x-idol-story.md#hitoe-hitoto) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:hitoe-hitoto@japanese-manga` | 一青偏; Hitoto Hitoe |
 | [Hiwatari Kanae](characters/index/the-idolmaster.md#hiwatari-kanae) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:hiwatari-kanae@mobile-game` | 氷渡香名江 |
 | [Hojo Karen](characters/index/the-idolmaster.md#hojo-karen) | Cinderella Girls mobile games | `the-idolmaster:hojo-karen@cinderella-girls-mobile-games` | — |
 | [Homare](characters/index/shine-post.md#homare) | SHINE POST television anime | `shine-post:homare@television-anime` | 虎渡誉 |
@@ -505,6 +513,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hubert Dee](characters/index/silent-witch.md#hubert-dee) | Silent Witch Japanese light novels | `silent-witch:hubert-dee@light-novel` | ヒューバード・ディー |
 | [Hyodo Shizuku](characters/index/idoly-pride.md#hyodo-shizuku) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hyodo-shizuku@v2-cross-media` | — |
 | [Hyoizaburoo](characters/index/konosuba.md#hyoizaburoo) | Original light-novel continuity, scoped current monograph | `konosuba:hyoizaburoo@original-light-novel` | ひょいざぶろー |
+| [Hōryū Shiori](characters/index/idol-x-idol-story.md#shiori-horyu) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:shiori-horyu@japanese-manga` | 宝龍紫織; Hōryū Shiori |
 | [Hōsen Kazuomi](characters/index/classroom-of-the-elite.md#hosen-kazuomi) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:hosen-kazuomi@original-light-novels-through-year-3` | 宝泉和臣; Hōsen Kazuomi |
 | [Ibotanokikōji Kaede](characters/index/a-certain.md#ibotanokikoji-kaede) | A Certain Dark Side ITEM Japanese light novels | `a-certain:ibotanokikoji-kaede@item-japanese-light-novels` | いぼたのきこうじかえで; 女貞木小路楓; Ibotanokikōji Kaede |
 | [Ibuki Mio](characters/index/classroom-of-the-elite.md#ibuki-mio) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:ibuki-mio@original-light-novels-through-year-3` | 伊吹澪; Ibuki Mio |
@@ -641,6 +650,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kirishima Eijiro](characters/index/my-hero-academia.md#kirishima-eijiro) | My Hero Academia manga | `my-hero-academia:kirishima-eijiro@manga` | — |
 | [Kiriyama Ikuto](characters/index/classroom-of-the-elite.md#kiriyama-ikuto) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:kiriyama-ikuto@original-light-novels-through-year-3` | 桐山生叶; Kiriyama Ikuto |
 | [Kiryūin Fūka](characters/index/classroom-of-the-elite.md#kiryuin-fuka) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:kiryuin-fuka@original-light-novels-through-year-3` | 鬼龍院楓花; Kiryuin Fuka; Kiryūin Fūka |
+| [Kisaragi Mei](characters/index/idol-x-idol-story.md#mei-kisaragi) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:mei-kisaragi@japanese-manga` | 如月夢; Kisaragi Mei |
 | [Kishibe](characters/index/chainsaw-man.md#kishibe) | Japanese main manga | `chainsaw-man:kishibe@japanese-manga` | 岸辺 |
 | [Kita Shinsuke](characters/index/haikyu.md#kita-shinsuke) | Japanese main manga (colour edition) | `haikyu:kita-shinsuke@japanese-manga` | 北信介; きた しんすけ |
 | [Kitō Hayato](characters/index/classroom-of-the-elite.md#kito-hayato) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:kito-hayato@original-light-novels-through-year-3` | 鬼頭隼; 鬼頭隼人; Kitō Hayato |
@@ -657,7 +667,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kohane](characters/index/project-sekai.md#kohane) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:kohane@game` | — |
 | [Koharu](characters/index/blue-archive.md#koharu) | Blue Archive game | `blue-archive:koharu@game` | — |
 | [Koikawa Tsukushi](characters/index/makeine.md#koikawa-tsukushi) | Makeine light novel | `makeine:koikawa-tsukushi@light-novel` | 新聞部女子; 恋川 ツクシ |
+| [Koinumaru Suzu](characters/index/idol-x-idol-story.md#suzu-koinumaru) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:suzu-koinumaru@japanese-manga` | 小犬丸鈴; Koinumaru Suzu |
 | [Kokono](characters/index/love-live-superstar.md#kokono) | Love Live! Superstar!! television anime | `love-live-superstar:kokono@television-anime` | ココノ |
+| [Kokonoe Kaede](characters/index/idol-x-idol-story.md#kaede-kokonoe) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:kaede-kokonoe@japanese-manga` | 九重楓; Kokonoe Kaede |
+| [Kokonoe Karin](characters/index/idol-x-idol-story.md#karin-kokonoe) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:karin-kokonoe@japanese-manga` | 九重華鈴; Kokonoe Karin |
 | [Kokuriko](characters/index/blue-archive.md#kokuriko) | Blue Archive game | `blue-archive:kokuriko@game` | — |
 | [Kokutō](characters/index/shiboyugi.md#kokutou) | Japanese light-novel continuity | `shiboyugi:kokutou@light-novel` | 黒糖 |
 | [Komari Chika](characters/index/makeine.md#komari-chika) | Makeine light novel | `makeine:komari-chika@light-novel` | 小鞠 知花 |
@@ -667,6 +680,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kongō Mitsuko](characters/index/a-certain.md#kongou-mitsuko) | A Certain Scientific Railgun Japanese manga | `a-certain:kongou-mitsuko@railgun-japanese-manga` | 婚后光子; Kongou Mitsuko |
 | [Konno Erika](characters/index/tomozaki.md#konno-erika) | Bottom-Tier Character Tomozaki light novel | `tomozaki:konno-erika@light-novel` | 紺野エリカ |
 | [Konuki Sayo](characters/index/makeine.md#konuki-sayo) | Makeine light novel | `makeine:konuki-sayo@light-novel` | 小抜 小夜 |
+| [Kotomori Anon](characters/index/idol-x-idol-story.md#anon-kotomori) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:anon-kotomori@japanese-manga` | 琴森愛音; Kotomori Anon |
 | [Kozono Erina](characters/index/days-with-my-stepsister.md#kozono-erina) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kozono-erina@original-light-novels` | 小園絵里奈; Kozono Erina |
 | [Kozume Kenma](characters/index/haikyu.md#kozume-kenma) | Japanese main manga (colour edition) | `haikyu:kozume-kenma@japanese-manga` | 孤爪研磨; こづめ けんま |
 | [Kudo Eiha](characters/index/days-with-my-stepsister.md#kudo-eiha) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kudo-eiha@original-light-novels` | 工藤英葉; Kudo Eiha |
@@ -862,6 +876,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nagayama Kojirō](characters/index/agents-of-the-four-seasons.md#nagayama-kojiro) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:nagayama-kojiro@japanese-light-novels` | 永山虎士郎; Nagayama Kojirō |
 | [Nagayama Sawa](characters/index/agents-of-the-four-seasons.md#nagayama-sawa) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:nagayama-sawa@japanese-light-novels` | Nagayama Sawa; 永山紗和; 紗和 |
 | [Nagisa](characters/index/blue-archive.md#nagisa) | Blue Archive game | `blue-archive:nagisa@game` | — |
+| [Nagisa Mimi](characters/index/idol-x-idol-story.md#mimi-nagisa) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:mimi-nagisa@japanese-manga` | ミミ助; 渚美海; Nagisa Mimi |
 | [Nagomi Kinoshita](characters/index/rent-a-girlfriend.md#nagomi-kinoshita) | Main manga continuity | `rent-a-girlfriend:nagomi-kinoshita@manga` | — |
 | [Nagumo](characters/index/agents-of-the-four-seasons.md#nagumo) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:nagumo@japanese-light-novels` | Nagumo; なぐも; 南雲 |
 | [Nagumo Miyabi](characters/index/classroom-of-the-elite.md#nagumo-miyabi) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:nagumo-miyabi@original-light-novels-through-year-2` | 南雲雅; Nagumo Miyabi |
@@ -878,6 +893,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nakiri Senzaemon](characters/index/shokugeki-no-soma.md#nakiri-senzaemon) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-senzaemon@manga` | — |
 | [Nana](characters/index/girls-band-cry.md#nana) | Girls Band Cry television anime | `girls-band-cry:nana@television-anime` | — |
 | [Nanahoshi Shizuka](characters/index/mushoku-tensei.md#nanahoshi) | Japanese light-novel continuity | `mushoku-tensei:nanahoshi@light-novel` | — |
+| [Nanakusa Ibuki](characters/index/idol-x-idol-story.md#ibuki-nanakusa) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:ibuki-nanakusa@japanese-manga` | 七種依吹; Nanakusa Ibuki |
 | [Nanakusa Nanami](characters/index/love-live-superstar.md#nanakusa-nanami) | Love Live! Superstar!! television anime | `love-live-superstar:nanakusa-nanami@television-anime` | 七草ナナミ |
 | [Nanami](characters/index/shine-post.md#nanami) | SHINE POST television anime | `shine-post:nanami@television-anime` | 兎塚七海 |
 | [Nanase Tsubasa](characters/index/classroom-of-the-elite.md#nanase-tsubasa) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:nanase-tsubasa@original-light-novels-through-year-3` | 七瀬翼; Nanase Tsubasa |
@@ -931,6 +947,9 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Orphanage Director](characters/index/to-be-hero-x.md#orphanage-director) | To Be Hero X animated series | `to-be-hero-x:orphanage-director@animated-series` | Dean; 院长 |
 | [Oscar Stauffenberg](characters/index/harmony.md#oscar-stauffenberg) | Original Japanese novel continuity | `harmony:oscar-stauffenberg@original-novel` | — |
 | [Oskar von Reuenthal](characters/index/legend-of-the-galactic-heroes.md#oskar-von-reuenthal) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:oskar-von-reuenthal@original-novels` | — |
+| [Otoboshi Aria](characters/index/idol-x-idol-story.md#aria-otoboshi) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:aria-otoboshi@japanese-manga` | 木村亜璃愛; 亜璃愛; 音星アリア; Otoboshi Aria |
+| [Otoboshi Tetsurō](characters/index/idol-x-idol-story.md#tetsuro-otoboshi) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:tetsuro-otoboshi@japanese-manga` | 音星鉄郎; Otoboshi Tetsurō |
+| [Otoboshi Tsubasa](characters/index/idol-x-idol-story.md#tsubasa-otoboshi) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:tsubasa-otoboshi@japanese-manga` | 音星翼; Otoboshi Tsubasa |
 | [Otohime](characters/index/konosuba.md#otohime) | Edited TRPG replay continuity, bounded character study | `konosuba:otohime@trpg-edited-replay` | みたらいおとひめ; 御手洗音姫 |
 | [Otome Sakura](characters/index/lycoris-recoil.md#otome-sakura) | Lycoris Recoil television anime | `lycoris-recoil:otome-sakura@television-anime` | — |
 | [Otto](characters/index/ascendance-of-a-bookworm.md#otto) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:otto@light-novel` | — |
@@ -1058,6 +1077,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Seiran's father](characters/index/agents-of-the-four-seasons.md#seiran-father) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:seiran-father@japanese-light-novels` | — |
 | [Seiran's mother](characters/index/agents-of-the-four-seasons.md#seiran-mother) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:seiran-mother@japanese-light-novels` | — |
 | [Sena](characters/index/konosuba.md#sena) | Original light-novel continuity, scoped current monograph | `konosuba:sena@original-light-novel` | セナ |
+| [Senba Ritsu](characters/index/idol-x-idol-story.md#ritsu-senba) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:ritsu-senba@japanese-manga` | 千馬律; Senba Ritsu |
 | [Sengoku Nadeko](characters/index/monogatari-series.md#sengoku-nadeko) | Monogatari Series original light novels | `monogatari-series:sengoku-nadeko@original-light-novels` | — |
 | [Senjōgahara Hitagi](characters/index/monogatari-series.md#senjogahara-hitagi) | Monogatari Series original light novels | `monogatari-series:senjogahara-hitagi@original-light-novels` | — |
 | [Sensei](characters/index/blue-archive.md#sensei) | Blue Archive game player-variable Sensei | `blue-archive:sensei@game-player-variable` | — |
@@ -1174,12 +1194,14 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tia](characters/index/konosuba.md#tia) | Original light-novel continuity, scoped cohort monograph | `konosuba:tia@original-light-novel` | ティア |
 | [Toba](characters/index/yuru-camp.md#toba) | Japanese manga | `yuru-camp:toba@manga` | 美波; 鳥羽先生; 鳥羽 |
 | [Todoroki Shoto](characters/index/my-hero-academia.md#todoroki-shoto) | My Hero Academia manga | `my-hero-academia:todoroki-shoto@manga` | — |
+| [Todoroki Urara](characters/index/idol-x-idol-story.md#urara-todoroki) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:urara-todoroki@japanese-manga` | 轟麗; Todoroki Urara |
 | [Togata Mirio](characters/index/my-hero-academia.md#togata-mirio) | My Hero Academia manga | `my-hero-academia:togata-mirio@manga` | — |
 | [Toki Ayano](characters/index/yuru-camp.md#toki-ayano) | Japanese manga | `yuru-camp:toki-ayano@manga` | 綾; 土岐綾乃 |
 | [Tokka](characters/index/shine-post.md#tokka) | SHINE POST television anime | `shine-post:tokka@television-anime` | トッカ |
 | [Tokoyami Fumikage](characters/index/my-hero-academia.md#tokoyami-fumikage) | My Hero Academia manga | `my-hero-academia:tokoyami-fumikage@manga` | — |
 | [Tokuda Kazuhiko](characters/index/lycoris-recoil.md#tokuda-kazuhiko) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:tokuda-kazuhiko@novels` | Kazuhiko Tokuda; Toku-san |
 | [Tokyo flower-shop proprietor](characters/index/maebashi-witches.md#tokyo-witch) | Maebashi Witches anime | `maebashi-witches:tokyo-witch@anime` | 悟りの魔女 |
+| [Toma Shuri](characters/index/idol-x-idol-story.md#shuri-toma) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:shuri-toma@japanese-manga` | 藤真朱璃; Toma Shuri |
 | [Tomozaki](characters/index/tomozaki.md#tomozaki) | Bottom-Tier Character Tomozaki light novel | `tomozaki:tomozaki@light-novel` | — |
 | [Totsuka Saika](characters/index/oregairu.md#totsuka-saika) | Original Japanese light novels, mainline | `oregairu:totsuka-saika@original-light-novels` | 戸塚彩加; とつか さいか |
 | [Totsuki Sheena](characters/index/kimishinu.md#totsuki-sheena) | KimiShinu manga through Volume 9 and side stories | `kimishinu:totsuki-sheena@manga-v09-side-stories` | トツキ・シーナ |
