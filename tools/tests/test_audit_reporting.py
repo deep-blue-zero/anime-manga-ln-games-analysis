@@ -21,6 +21,8 @@ from validate_repository import validate_audit_workflow
 
 AUDIT = ".github/workflows/repository-audit.yml"
 HOUSEKEEPING = ".github/workflows/global-index-housekeeping.yml"
+NIGHTLY = ".github/workflows/nightly-integration.yml"
+PAGES = ".github/workflows/pages.yml"
 
 
 def with_stubs(script: str, directory: Path, names: tuple[str, ...]) -> str:
@@ -144,7 +146,7 @@ class AuditReportingTests(unittest.TestCase):
             path: SnapshotEntry(path, "100644", (ROOT / path).read_bytes())
             for path in (AUDIT,)
         }
-        policy = {"allowed_workflows": [AUDIT, HOUSEKEEPING, ".github/workflows/nightly-integration.yml"]}
+        policy = {"allowed_workflows": [AUDIT, HOUSEKEEPING, NIGHTLY, PAGES]}
         self.assertEqual(validate_audit_workflow(GitSnapshot(ROOT, "TEST", entries), policy), [])
         variants = (
             original.replace("permissions:\n  contents: read", "permissions:\n  contents: read\n  statuses: write", 1),
@@ -153,13 +155,19 @@ class AuditReportingTests(unittest.TestCase):
             original.replace("    needs: audit", "    needs: unrelated", 1),
             original.replace("    runs-on: ubuntu-24.04", "    uses: owner/repo/workflow@ref", 1),
             original.replace("        shell: bash", "        uses: owner/action@ref\n        shell: bash", 1),
+            # Side by side, neither check's failure may be dropped.
+            original.replace('            test "${tests}" -eq 0\n', "", 1),
+            original.replace('            wait "${tests_pid}" || tests=$?\n', "", 1),
+            original.replace('"${audit_args[@]}"\n            run_tests\n', '"${audit_args[@]}" || true\n            run_tests\n', 1),
+            original.replace(" --scope auto --report-json", " --report-json", 1),
             # The reporter must target the audited commit, not the dispatch run's default head.
             original.replace(
                 "          AUDIT_COMMIT: ${{ github.event_name == 'repository_dispatch' && github.event.client_payload.commit_sha || github.sha }}\n          AUDIT_RESULT",
                 "          AUDIT_COMMIT: ${{ github.sha }}\n          AUDIT_RESULT", 1),
         )
-        for changed in variants:
-            with self.subTest(changed=changed[-100:]):
+        for index, changed in enumerate(variants):
+            with self.subTest(variant=index):
+                self.assertNotEqual(changed, original)
                 snap = GitSnapshot(ROOT, "TEST", {**entries, AUDIT: SnapshotEntry(AUDIT, "100644", changed.encode())})
                 failures = validate_audit_workflow(snap, policy)
                 self.assertTrue(failures)
@@ -167,7 +175,7 @@ class AuditReportingTests(unittest.TestCase):
     def test_all_workflow_shell_steps_parse(self) -> None:
         if not shutil.which("bash"):
             self.skipTest("bash is unavailable")
-        for path in (AUDIT, HOUSEKEEPING, ".github/workflows/nightly-integration.yml"):
+        for path in (AUDIT, HOUSEKEEPING, NIGHTLY, PAGES):
             for job in workflow(path)["jobs"].values():
                 for step in job.get("steps", []):
                     if step.get("shell") == "bash":
@@ -178,11 +186,59 @@ class AuditReportingTests(unittest.TestCase):
                             )
                             self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_validation_step_fails_when_either_check_fails(self) -> None:
+        if not shutil.which("bash"):
+            self.skipTest("bash is unavailable")
+        step = next(step for step in workflow(AUDIT)["jobs"]["audit"]["steps"] if step.get("id") == "validate")
+        for scope in ("content", "full"):
+            for validator, tests in ((0, 0), (1, 0), (0, 1), (1, 1)):
+                # A failed validator ends the step while the stub test run may still be writing here.
+                with self.subTest(scope=scope, validator=validator, tests=tests), \
+                        tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as directory:
+                    root = Path(directory)
+                    binaries = root / "bin"
+                    binaries.mkdir()
+                    install_stubs(binaries, {
+                        "python": (
+                            "import json, os, sys\n"
+                            "from pathlib import Path\n"
+                            "temp = Path(os.environ['RUNNER_TEMP'])\n"
+                            "if sys.argv[1] == '-':\n"
+                            "    exec(compile(sys.stdin.read(), '<workflow-stdin>', 'exec'), {'__name__': '__main__'})\n"
+                            "    sys.exit()\n"
+                            "if '--print-scope' in sys.argv:\n"
+                            "    print(os.environ['TEST_SCOPE'])\n"
+                            "    sys.exit()\n"
+                            "name = Path(sys.argv[1]).stem\n"
+                            "print('ran', name)\n"
+                            "(temp / 'audit-result.json').write_text(json.dumps(\n"
+                            "    {'audited_commit': os.environ['AUDIT_COMMIT'], 'integration_state': 'success'}))\n"
+                            "sys.exit(int(os.environ['TEST_' + name.upper()]))\n"
+                        ),
+                        "git": "",
+                    })
+                    environment = dict(
+                        os.environ, AUDIT_COMMIT="a" * 40, AUDIT_EVENT="push", AUDIT_BRANCH="series/example",
+                        RUNNER_TEMP=str(root), MANGA_ANIME_TEST_TMP=str(root / "tests"),
+                        GITHUB_OUTPUT=str(root / "outputs"), TEST_SCOPE=scope,
+                        TEST_VALIDATE_REPOSITORY=str(validator), TEST_AUDIT_EXECUTION=str(tests),
+                    )
+                    result = subprocess.run(
+                        ["bash", "-e", "-o", "pipefail"], input=with_stubs(step["run"], binaries, ("python", "git")),
+                        cwd=root, env=environment, text=True, capture_output=True, check=False,
+                    )
+                    passed = not (validator or tests)
+                    self.assertEqual(result.returncode == 0, passed, result.stdout + result.stderr)
+                    self.assertEqual((root / "outputs").exists(), passed)
+                    self.assertIn("ran validate_repository", result.stdout)
+                    if not validator:
+                        self.assertIn("ran audit_execution", result.stdout)
+
     def test_execution_summary_keeps_full_reports_out_of_the_job_log(self) -> None:
         script = workflow(AUDIT)["jobs"]["audit"]["steps"][-1]["run"]
         program = script.split("python - <<'PY'\n", 1)[1].rsplit("\nPY", 1)[0]
         report = {
-            "outcome": "success", "seconds": 1.5, "tests_run": 300, "skipped": 0,
+            "outcome": "success", "seconds": 1.5, "tests_run": 300, "skipped": 0, "deferred": 6,
             "errors": "malformed count " * 300,
             "tests": [{"id": f"test_{i}_" + "fixture" * 40, "seconds": 0.1} for i in range(300)],
         }
@@ -200,10 +256,11 @@ class AuditReportingTests(unittest.TestCase):
             self.assertNotIn("AUDIT_EXECUTION_REPORT_BEGIN", emitted)
             prefix = "AUDIT_EXECUTION_SUMMARY: test-timings.json "
             payload = next(line.removeprefix(prefix) for line in emitted.splitlines() if line.startswith(prefix))
-            self.assertEqual(json.loads(payload), {"outcome": "success", "seconds": 1.5, "tests_run": 300, "skipped": 0})
+            self.assertEqual(json.loads(payload), {
+                "outcome": "success", "seconds": 1.5, "tests_run": 300, "skipped": 0, "deferred": 6})
             self.assertLessEqual(max(map(len, emitted.splitlines())), 300)
             markdown = summary.read_text(encoding="utf-8")
-            self.assertIn("Tests executed: 300; skipped: 0", markdown)
+            self.assertIn("Tests executed: 300; skipped: 0; deferred: 6", markdown)
             self.assertIn("Archive validation: no completed report", markdown)
             self.assertIn(json.dumps(report, sort_keys=True, indent=2), markdown)
             self.assertEqual(set(outputs.read_text(encoding="utf-8").splitlines()), {"tests_run=300", "skipped=0"})
