@@ -51,8 +51,8 @@
       "sha256": "e4c2c87ef7857317b8468fe2ef1d680ae171a929c253865e0a3b6fc0f05eadcf"
     },
     "README.md": {
-      "bytes": 9668,
-      "sha256": "3f4b77fbdf6791e8b8ba7046e006c010989768114721e11492ac4ff231fb393e"
+      "bytes": 9922,
+      "sha256": "971ba917b02d0e2115bc4a7d8b4d6e34120ade2e5c537dc19abff526fab130a6"
     },
     "audits/ADDITION_REVIEW.md": {
       "bytes": 12695,
@@ -87,8 +87,8 @@
       "sha256": "ba85ca8ef8d3d4dfe8d0c94ce9f67d0cc7e1b2bece2b3b3a53ff6a28e8bab975"
     },
     "audits/README.md": {
-      "bytes": 2412,
-      "sha256": "43fed77c68de8f66e282432483cfd37e9fa929de514456907c226466675ed021"
+      "bytes": 2661,
+      "sha256": "bcb71c0fc5db1b5d1c6c3c5a71c2771b7e74da18642151b8adfeda8ce2893357"
     },
     "audits/TECHNICAL_REVIEW.md": {
       "bytes": 12708,
@@ -107,8 +107,8 @@
       "sha256": "e5f10a32d3d73edb06f3023d5d3f222ba859204865f8e676980d9083af01f241"
     },
     "data/README.md": {
-      "bytes": 3383,
-      "sha256": "0a775823e5147dc9d244e9f57e8727aef9c377044e597ac42505d73955f4d2ba"
+      "bytes": 3595,
+      "sha256": "b29a8c79f37103b2c48a9a6bd8e2adadc73a5597b0446f9398efb082739a58d3"
     },
     "data/atlas_reference.json": {
       "bytes": 10689,
@@ -119,24 +119,24 @@
       "sha256": "ba76dd2be0f242c456f46f8f6b7f9c42b40acb4178158c5de03443e9edd48506"
     },
     "interactive/README.md": {
-      "bytes": 2171,
-      "sha256": "03ef8801e1b3311acc1102894d2959b09baffc600acff09e5d9727365e31f06d"
+      "bytes": 2217,
+      "sha256": "432a84da731a898d4cd354c5d2542ddbf786840a402aa299acae9723a5e37c4f"
     },
     "interactive/atlas.html": {
       "bytes": 67104,
       "sha256": "23444c7b03a95982bdf6da286c85f60d95bb90f33eecade57f04cba77282e297"
     },
     "methodology/README.md": {
-      "bytes": 1154,
-      "sha256": "26803d37dbb2e00bfa39cbfbf73852faded1cc97dafd9289495d0911e5fc7b44"
+      "bytes": 1322,
+      "sha256": "15108e5c386179bfb3ab444b763fc7d1dcae6988b70dc3b97b3740237d2609b5"
     },
     "methodology/SCORING_PROTOCOL.md": {
       "bytes": 12515,
       "sha256": "7d729a9e634e309a04939f2e9e6686b0647eceb333b823c10ff18b1397b2ec86"
     },
     "scripts/README.md": {
-      "bytes": 9478,
-      "sha256": "fd73e74c85dbbafb61dbaca51e582e866c0a4c334623a0d673d168d77c3501c4"
+      "bytes": 9703,
+      "sha256": "ca515cb98a68112d1c74f907c2666c7ef31992bdfdbd87200bdc6403f0c42872"
     },
     "scripts/atlas_template.html": {
       "bytes": 28381,
