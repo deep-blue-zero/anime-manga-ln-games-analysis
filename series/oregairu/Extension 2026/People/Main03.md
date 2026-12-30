@@ -15,7 +15,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "The numbered novels from V01 through V14.5 with three separately selected Watari accounts in A02, A03 and A04"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.4
+study_version: OR26.5
 inspection_lanes: [TEXT, PAGE_IMAGE, ILLUSTRATION]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -597,9 +597,9 @@ She does very poorly indeed at frightening anybody. The children run away laughi
 
 Yui is there when the older pupils demand that the children choose who among them must stay. There are two questions for the author of the scheme. **May** they break the connections between these girls? And **can** they? He can answer one of those with a good deal more confidence than the other. When a child under pressure pleads necessity, Yui's echo is scarcely more than a sigh. There's a whole theory in Hachiman's account of how people conscript the phantom of everyone to do their worst work. The echo is entirely sufficient to recall what Yui said last night. It's a much harder matter to take it for agreement with his theory, let alone absolution of the child or of the high school pupils watching (S40 P152–216,224–265).
 
-The countdown has reached seven when he's about to bring it to an end, take the blame and explain the joke. Wait. A tug on his shirt hard enough to catch his neck. Yui's watching Rumi very intently. He sits back down. The count reaches three. Rumi raises her hand. A flash of light and running feet (P266–289).
+The countdown has reached seven when he's about to bring it to an end, take the blame and explain the joke. Wait. A tug on his shirt hard enough to catch his neck. The hand goes unnamed. The direction of Yui's gaze is a strong reason to think it hers. She has her eyes on Rumi. He sits back down. The count reaches three. Rumi raises her hand. A flash of light and running feet (P266–289).
 
-A few seconds, during which there was still plenty of scope for harm. The intervention belongs with the three of spades. In each case she has seen something, put her hand on him, interrupted an action already in progress and given a different person a turn. The crucial difference is in the range of things she could have known. Here she may not even have known what he was about to do. Understanding the other girl's next move in advance or deliberately stopping Hachiman taking responsibility would make for a more impressive feat of perception than is required to take this risk. It is quite enough to credit her with getting that time for Rumi (V03 S32 P26–34, S34 P1–23, V04 S40 P268–284).
+A few seconds, during which there was still plenty of scope for harm. On that reading the intervention belongs with the three of spades. In each case she has seen something, put her hand on him, interrupted an action already in progress and given a different person a turn. The crucial difference is in the range of things she could have known. Here she may not even have known what he was about to do. Understanding the other girl's next move in advance or deliberately stopping Hachiman taking responsibility would make for a more impressive feat of perception than is required to take this risk. It is quite enough to credit her with getting that time for Rumi (V03 S32 P26–34, S34 P1–23, V04 S40 P268–284).
 
 ## What gets to count
 

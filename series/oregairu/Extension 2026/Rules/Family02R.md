@@ -16,7 +16,7 @@ continuity: Watari supplementary witness · A03.07
 source_boundary: A supplement only as identified · A03.07
 temporal_boundary: "A03.07 alone · consecutive working evenings in the spring of Yui’s third year through the railway platform"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.4
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -101,7 +101,7 @@ When competing demands arise, start with what has actually been offered. A hosti
 
 **Disconfirmation.** Sustained pursuit after equally clear physical withdrawal, or a pattern of avoiding a bid when he expressly wants to join and the opening remains, would revise this reading.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for another bid, LOW for obtaining information about a person. D0 for the gesture with the phone and the uncompleted joke. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for another bid, LOW for obtaining information about a person. D0 for the gesture with the phone and the unfinished joke. Neither a picture taken on that occasion nor an identification of the person he suspects follows. Untested.
 
 ### Q3 — Tasting as a father and as one customer
 
@@ -137,7 +137,7 @@ When competing demands arise, start with what has actually been offered. A hosti
 
 **Disconfirmation.** A sustained demand for names and details after a comparable check, without a fresh invitation, would weaken the expectation.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for the interruption. LOW for the balance of reasons. D0 only for his conclusion about love. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for the interruption. LOW for the balance of reasons. D0 for his private conclusion about love. He has no confirmation from Yui, identification of a partner or evidence of a response to her feelings. Untested.
 
 ### Q5 — Distinguishing a willing listener from a captive one
 
@@ -159,30 +159,30 @@ When competing demands arise, start with what has actually been offered. A hosti
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. He can disclose an intention without having said anything to the people around him.
 
 ### Conditions
 
-P in the left column denotes CANDIDATE_POLICY, O denotes OBSERVED only. Scope ends with the named intervals. HIGH for an occurrence in his account, MODERATE for near variation of a repeated policy, LOW for projecting a single choice. A change of hearer, cost or actual disclosure can defeat a resemblance.
+P in the left column denotes CANDIDATE_POLICY, O denotes OBSERVED only. Scope ends with the named intervals. HIGH for an occurrence in his account, MODERATE for near variation of a repeated policy, LOW for an inference about a single choice. That choice alone supports no projection. A change of hearer, cost or actual disclosure can defeat a resemblance.
 
 | ID and span | Trigger and option | Warrant, collision and check |
 |---|---|---|
-| 01 O a | With juniors as an apparent audience, use current vocabulary, anecdotes and self-lowering to keep the floor, apologise at a poor reception and keep going. An apparent compliment immediately suggests a reward. Let a wish to be off bring an agreement to finish. | F02.01. His own wish for dinner. No certainty who actually objected. Costs their time. P253 defers talk. Work requiring full concentration untested. |
+| 01 O a | With junior colleagues apparently listening, he tried current vocabulary, anecdotes and jokes at his own expense. He apologized at a poor reception and continued. An apparent compliment suggested a reward. A wish to leave prompted agreement to finish. | F02.01. His own wish for dinner. No certainty who actually objected. Costs their time. P253 defers talk. Work requiring full concentration untested. |
 | 02 P b, h, k | Report return or delay briefly. On the first journey attend to the friendliness of the message. A change of plan can bring a very short update. | F02.02,11,15. Decoration observed at P39 only. No need for a full explanation or common recipient for every message. Test an urgent request for particulars. |
-| 03 O b | Explain unexpected household provision by money, season, likely conduct of wife. Allow pleasure in the earlier tart to cut the question short then. The present journey already counts as exercise when he revisits the question. | P43–59. Early tart defeated seasonal account. The examples are imagined. A real shortage could force inquiry. |
+| 03 O b | He considered money, the season and his wife's likely conduct as explanations for more desserts. He recalled how pleasure in a tart had cut short an earlier enquiry. This time he counted the journey as exercise. | P43–59. Early tart defeated seasonal account. The examples are imagined. A real shortage could force inquiry. |
 | 04 P b–d, k | A rare sight of daughter's activity suggests a record or a wish for one. Move quickly, stop at a hostile look, consider a better time. If shown an existing photograph, attend closely. | P72–84,94,113–123,361. Albums reported, skill his own claim. Interruption costs a picture. No right to circulate one, no established check for permission before first attempt. |
 | 05 P c–e | With wife joining in and daughter watching, answer expansively. Use recollection or ostentatious praise. A cold look at a verbal joke need not end his interest. A demand to get on and taste can interrupt the performance. | P85–113,179–189. Affection survives the comedy. Embarrassment or impatience for her. Physical intrusion under 04 has a lower threshold for retreat. Test a direct request for privacy. |
-| 06 O d | Hearing a reservation about the picture, notice arrangement, compare with what he ate. On correction affirm the actual work at once and try another account of authorship. | P118–136. Changed aesthetic judgment, speculative professional parallels. High risk of another misidentification. A label on the photograph would defeat the inference. |
+| 06 O d | A reservation about the picture drew his attention to the arrangement. He compared it with what he had eaten. Corrected, he affirmed the work at once and ventured another attribution. | P118–136. Changed aesthetic judgment, speculative professional parallels. High risk of another misidentification. A label on the photograph would defeat the inference. |
 | 07 P d | With a suspected secret and attention still available, commend qualities of the maker, wait for additions, then slip in a direct question. Allow hesitation and a missed chance when she withdraws. | P137–152, compare 01 for sustained pursuit. Tactic explicit, success partial. His wife's intervention complicates it. No established interrogation after the topic closes. |
 | 08 P e | On being asked for a taste, give approval first. A request for discrimination can get his own modest preference. When hurried to taste the next offering, allow his appetite to grow and narrower praise to come unprompted. | F02.07–08. His preference can disqualify him. The next plate still matters. Do not assume a general refusal of sugar, or an ability to speak for a group. |
-| 09 O e | Faced with sharing an apparent gift with Sable, compare, find a flattering reading, then ask about suitability. Visible evidence about intended use allows another accommodating account and more eating. | P190–199. Possible self-consolation. No certification about food for animals. Actual danger outside the evidence. |
+| 09 O e | At the prospect of sharing an apparent gift with Sable he found a flattering interpretation, then asked about suitability. Further evidence about intended use let him revise his account and continue eating. | P190–199. Possible self-consolation. No certification about food for animals. Actual danger outside the evidence. |
 | 10 P f | Hear his wife look forward to a favourable reception and Yui's protest. Suspect exclusion without hearing any plan. Consider the cost of waiting for an invitation. Offer practical advantages with enough exuberance to make refusal a joke. Prepare to laugh at himself, allow a check to interrupt. | P200–218. Three office possibilities are thoughts. The outing at P210 is his suggestion. Attempted cover fails before completion. LOW for effectiveness, open for repeated pursuit. A prior prohibition or a plainly distressed daughter removes the occasion. |
 | 11 P f–g | A spouse restrains the gesture and whispers a new implication. Seek an answer by look. At the daughter's absorption and ambiguous smile let the demand lapse. Hide feeling in breath and direction of gaze. | P214–228. Attraction can divert him without satisfying curiosity. P222 alternatives unrealised. P278,301 fear and need to talk remain. Test a direct question from her or evidence of harm. |
-| 12 O g | Exclaim at the girl's description of the pie. Privately compare his remembered compact with her testimony. After the mother's explanation P239 voice a joke, go on eating, imagine a future taste with mixed feelings. | P229–248. No demonstrated argument or check of recipe. Actual objection to further change could alter the reaction. |
-| 13 O h | With fresh knowledge and an early train, let a familiar view recall fewer shared excursions. Postpone direct return, look for quiet, order a specific unsweet drink and try a very tentative question of a stranger. | F02.11–12. Possible relief from drink his hypothesis. P261–266 a detour, P277 himself breaking solitude. No regular bar use established. |
+| 12 O g | He exclaimed at Yui's description of the pie and privately compared his memory of an agreement with her account. After his wife's explanation he joked, went on eating and imagined a future taste with mixed feelings. | P229–248. No demonstrated argument or check of recipe. Actual objection to further change could alter the reaction. |
+| 13 O h | With new information and an early train he recalled how seldom they went out together now. He postponed going home, sought quiet, ordered an unsweetened drink and ventured a question to a stranger. | F02.11–12. Possible relief from drink his hypothesis. P261–266 a detour, P277 himself breaking solitude. No regular bar use established. |
 | 14 P h–j | On reading reluctance, apologise where he may have imposed. At volunteered sympathy, accept, move closer and reciprocate. At an unsolicited challenge, check others' reactions before taking it up. | P279–304,317–325,354–359. Poor access to their reasons. A direct offer, unlike a halting response in service, lets him risk more. A confidant already known might change the calculation. |
 | 15 P i–j | Try to articulate simultaneous pleasure and difficulty. Offer support with qualifications. Ask how obstruction works, object on practical grounds, feelings and workplace analogy. Allow a concession to a cost he knows personally. | P299–359. Allow for his own fear, recoil and earlier experience. The other patron with swept-back hair seems to agree on a point at P341–342. Its scope is uncertain. They remain strangers. The toast does not settle the argument. Test an actual request from his daughter before inferring conduct. |
-| 16 O k | Wordless picture of work in progress brings timing to mind. Accept the can and the farewell without seeking contact. Answer home on the platform. Try the drink, check the label at the shock, continue and consider a change in himself. | F02.15. P274 contrasts. Sequence intact without making the image sole cause of leaving. No certainty of the next taste, future contact or lasting acceptance. |
+| 16 O k | A picture of work in progress without accompanying words reminded him of the time. He accepted a can and the farewell without seeking further contact. He sent word home from the platform, tried the drink, checked the label in surprise and went on drinking. He considered the possibility of a change in himself. | F02.15. P274 contrasts. Sequence intact without making the image sole cause of leaving. No certainty of the next taste, future contact or lasting acceptance. |
 
 ## 8. Speech, Voice and Register
 
@@ -222,3 +222,7 @@ Record version, interval, hearer, authority for shared information, the offer st
 OR26.3 · 30 December 2026. [ReadM23](../ReadM23.md) considered the first portrait. [FidM23](../FidM23.md) and [RivM23](../RivM23.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54a](../FidEd54a.md) and [RivEd54a](../RivEd54a.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Separate his private conclusion about love from any answer from Yui. Keep the attempted picture separate from the photograph he is shown. See [Judgments](../Judgments.md) at T25cd. This version remains untested.
+
+OR26.6 · 30 December 2026. A cautious inference about one choice supplies no basis for projecting it. See [Judgments](../Judgments.md) at T25cg. This version remains untested.

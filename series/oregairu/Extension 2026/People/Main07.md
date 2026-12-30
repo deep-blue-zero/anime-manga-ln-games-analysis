@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S10 to the personal leave-taking after the joint prom, with later reports bounded through V14.5"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.3
+study_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -267,7 +267,7 @@ The visitor will speak to the parents and would like the teacher there. Hiratsuk
 
 ## Giving the floor to someone else
 
-By graduation Iroha has an address and reads it. Hachiman’s affectionate assessment of how much of the effort should be credited to Hiratsuka does little to tell us who put the words on paper. Before the prom he sees Yukino talking with the teacher below the stage. A wave from Hiratsuka is echoed by Yukino’s mother. The visitor recalls his dancing, then the decoy and how well the plans have worked out. He is on the point of claiming the credit for her daughter, catches Haruno’s eye and thinks better of it (V14 S20 P121–142,567–603).
+By graduation Iroha has an address and reads it. Hachiman’s affectionate assessment of how much of the effort should be credited to Hiratsuka does little to establish who put the words on paper. Before the prom he sees Yukino talking with the teacher below the stage. A wave from Hiratsuka is echoed by Yukino’s mother. The visitor recalls his dancing, then the decoy and how well the plans have worked out. He is on the point of claiming the credit for her daughter, catches Haruno’s eye and thinks better of it (V14 S20 P121–142,567–603).
 
 He looks at Yukino. Hiratsuka laughs as if she has taken the point. All this is thanks to the understanding and cooperation of the parents. Isn’t that so, Madam Chair? A light tap on the back. Yukino, taken by surprise, rises to the occasion. She has gone from asking her mother to hurry up to bowing formally and making herself available to the guests. The visitor in turn will act as a director of the parents’ association. She begins with the finishing time and what will happen after dispersal. It is Yukino who identifies safety around the venue as the issue and offers documents. Hiratsuka follows the two away in Yukino’s train (P604–618). The elaborate politeness with its little joke has done nearly the reverse of awarding credit. It gives the ostensible beneficiary of the teacher’s intervention work to do before a particularly exacting witness. She will have to speak for herself.
 

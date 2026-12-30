@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V07.5 Side B, S26 P178 through S30 P232, before the summer break and V04"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.3
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -25,7 +25,7 @@ excluded_evidence: All other continuities and unselected supplements, later even
 
 ## 1. Executive Character Profile
 
-The former member who visits Sōbu High's judo club in the numbered novels, before the summer break, can concede the pleasure of a game while treating the harder life ahead as a reason for training now. Hachiman makes that very argument a public question about the visitor's own life. The graduate loses his answer and wins the bout. What brought him back to the school remains unresolved.
+The former member who visits Sōbu High's judo club in the numbered novels, before the summer break, can concede the pleasure of a game while treating the harder life ahead as a reason for training now. Hachiman makes that very argument a public question about the visitor's own life. The graduate runs out of words for a moment, replies again and wins the bout. What brought him back to the school remains unresolved.
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
@@ -43,7 +43,7 @@ Hardship beyond school figures both in the lecture at practice and in the conver
 
 ### Which use of seniority is possible
 
-B before V04 only. The intervals are the stated passages, ends inclusive. Update at each turn. No active state beyond this operation and no extension to the subsequent school year. Earlier history reported here belongs to its own time.
+V07.5 Side B before V04 in the story. First available at frozen checkpoint C. The intervals are the stated passages, ends inclusive. Update at each turn. No active state beyond this operation and no extension to the subsequent school year. Earlier history reported here belongs to its own time.
 
 | State | Valid from | Valid until | Change and access |
 |---|---|---|---|
@@ -54,7 +54,7 @@ B before V04 only. The intervals are the stated passages, ends inclusive. Update
 | e | S30 P35 | P69 | ROLE. A public call. A change of player has already happened. No assumption he watched every preceding move or shares Hachiman's view of the rules. He enters and throws. |
 | f | S30 P70 | P100 | PRESSURE. An excuse, a question, then a disputed restart. He looks down, protests and is challenged by Hachiman. No demonstrated access to a private understanding between others. |
 | g | S30 P101 | P165 | EXPOSURE. Questions about his university and use of time, looks toward spectators and loss of words in the exchange, then renewed physical resistance. Do not supply a count of listeners. The later report of a counterthrow at P181 dates to this bout. |
-| h | S30 P181 | P231 | REPORT. An undertaking exacted after the contest, Yui's memory of the glare, news after a few days and Hachiman's reflections. No direct new encounter with the graduate. No access for him to this discussion. |
+| h | S30 P181 | P231 | REPORT. An undertaking by Hachiman to keep away from the club after the contest, Yui's memory of the glare, news after a few days and Hachiman's reflections. No direct new encounter with the graduate. No access for him to this discussion. |
 
 ## 5. Situational Modifiers
 
@@ -74,11 +74,11 @@ First distinguish an opportunity to teach from an invitation to demonstrate, the
 
 **Appraisal.** The older man's own account makes preparation urgent. That account also allows a visitor to exercise authority over the club.
 
-**Expected behavior.** A warning about future demands is likely. He may allow the game its place and still urge work. He risks losing the audience for practical advice by treating a question as an invitation to lecture.
+**Expected behavior.** A warning about future demands is likely. In d he allowed a place for play and urged study. Taking a question as an opening to lecture may cost him the listener's attention.
 
 **Inhibitors and exceptions.** A challenge to his own use of time or a procedural dispute closes the teaching opportunity. Do not infer an order to run from a disagreement away from training.
 
-**Evidence and alternatives.** 01–03, 05–06. At S28 P53–58 he justified learning by experience. At S28 P547–554 he allowed play but included study as another demand. At S30 P102–126 the same comparison silenced him. A familiar way of asserting seniority fits both speeches without proving a public duty.
+**Evidence and alternatives.** 01–03, 05–06. At S28 P53–58 he justified learning by experience. At S28 P547–554 he allowed play and included study as another demand. At S30 P102–126 the same comparison briefly silenced him. A familiar way of asserting seniority fits both speeches without proving a public duty.
 
 **Disconfirmation.** An equally open chance to advise the same organizer in which he welcomed play alone as sufficient preparation would count against the warning.
 
@@ -86,7 +86,7 @@ First distinguish an opportunity to teach from an invitation to demonstrate, the
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. The first warning belongs to b alone until the second at d. Separate an invitation to compete from the later public call. At g the brief loss of words ends in a reply. At h Hachiman reports his own obligation. The graduate's apparent absence comes by a different route.
 
 ### Decision limits
 
@@ -94,13 +94,13 @@ Read the entries below as local applications or observations. Their short direct
 
 | Key | Trigger and move | Check against the nearest contrary evidence |
 |---|---|---|
-| 01 · b,d | In the position of the experienced older participant, the issue is what younger people can learn from an activity now. Invoke a harder world beyond school and the need to prepare. With the club stress bodily learning and endurance. With the organizer allow some fun, then warn against indulgence. | Mat03 S28 P53–58 and Mat04 P547–554. S26 P248 corroborates the reputation without identifying a third independent occasion. In g the pupil turns the rationale against the speaker and the instruction stops. Repeated indulgence without caution under the same instructional conditions would weaken the rule. The possibility of sincere conviction survives a use for authority. |
-| 02 · b | Training in progress, heat and different performance among the boys. Check the time, add running in proportion to delay and direct others to start free practice. Later abuse a pupil and apply techniques repeatedly in one direction. | Mat03 P40–58. Initial timing can look like ordinary severity to Hachiman, while Yukino already doubts safety. Mat01 S26 P244–253 contains complaints beyond anything verified here. No forecast of food, errands or a response to a direct refusal. A pupil explicitly asking for rest in his hearing would test the limit. |
-| 03 · d | An apparent stranger approaches deferentially while the guest watches a semifinal. A curt response becomes a qualified approval, then 01. Hesitate over taking part and leave the question open. | Mat04 S28 P539–558. Movement of the fan and the look Hachiman senses support no determinate private choice. The later appearance at e checks an outright refusal. A request naming an opponent and time in private could test what the publicity adds. |
-| 04 · e | Called upon in a final with people watching. Look twice, rise, change quickly and wave the junior off. Measure the distance before going in decisively. | Mat05–06 S30 P35–69. Hachiman explicitly considers embarrassment in both directions. A concrete opening and ability to win also matter. A comparable exhibition without a public test of courage would discriminate. Do not force a response to every challenge. |
-| 05 · f | After an apparently successful throw, the referee orders both back. Press the referee, look down, press again. Turn to the opponent at a warning about defiance. Resume reluctantly on the repeated direction. | Mat06 S30 P72–100. A trail remains on the surface. His protest has independent force in the loser's account. He can follow the direction without agreeing. An explanation by a referee with undisputed seniority would test the reach of the argument. No necessary attack on an official. |
-| 06 · g | During the renewed contest a younger opponent applies the lesson to the senior in public. Stop, rebuff, tighten the hold at the collar and look around. Answer the next comparison briefly, press forward, then lose words as Hachiman suggests why the graduate has come back. | Mat07 S30 P101–140. The order matters. The gaze, bitten lip and slackened arm are stronger evidence of disturbance than of university failure. A question in private with no contest in progress might remove two pressures at once. No certain admission or account of earlier defeat. |
-| 07 · g,h | When directly accused of flight, look startled. With the pull on the sleeve return force. Speak briefly, counter the attack and win. Later, on the opponent's account, require distance from the club. | Mat07–08 S30 P146–165,175–198. The sleeve movement competes with an explanation by provocation alone. Despite Yukino’s reading of a deliberate loss at P203,208 the opponent gives evidence of trying to win at P142–157,204–205,210. Yui remembers a threatening look. Shiroyama calls the result. The opponent is the likely speaker of the pained ending. No certain intention to injure or commitment by the senior himself to stay away. Compare the effect of an unaccompanied taunt before inferring a response in a different dispute. |
+| 01 · b,d | In the position of the experienced older participant, the issue is what younger people can learn from an activity now. Invoke a harder world beyond school and the need to prepare. In training he stressed bodily learning and endurance. With the organizer he made room for play and warned against indulgence. | Mat03 S28 P53–58 and Mat04 P547–554. S26 P248 corroborates the reputation without identifying a third independent occasion. In g the pupil turns the rationale against the speaker and the instruction stops. Repeated indulgence without caution under the same instructional conditions would weaken the rule. The possibility of sincere conviction survives a use for authority. |
+| 02 · b | The graduate checked the time in the heat, ordered extra running in proportion to delay and sent the others into free practice. He later abused a pupil verbally and repeatedly applied techniques in a one-sided exercise. | Mat03 P40–58. Initial timing can look like ordinary severity to Hachiman, while Yukino already doubts safety. Mat01 S26 P244–253 contains complaints beyond anything verified here. No forecast of food, errands or a response to a direct refusal. A pupil explicitly asking for rest in his hearing would test the limit. |
+| 03 · d | During a semifinal an apparent stranger addressed him deferentially. A curt reply gave way to qualified approval and a warning. At the invitation to compete he hesitated and left the question open. | Mat04 S28 P539–558. Movement of the fan and the look Hachiman senses support no determinate private choice. The later appearance at e checks an outright refusal. A request naming an opponent and time in private could test what the publicity adds. |
+| 04 · e | Called to the final in front of spectators, he looked twice, rose, changed quickly and waved the junior off. He gauged the distance, went in and threw Hachiman. | Mat05–06 S30 P35–69. Hachiman explicitly considers embarrassment in both directions. A concrete opening and ability to win also matter. A comparable exhibition without a public test of courage would discriminate. Do not force a response to every challenge. |
+| 05 · f | When the referee directed both players back after the apparent success, the graduate protested, looked down and protested again. He turned to Hachiman at the warning about defiance. He complied reluctantly when the referee repeated the direction. | Mat06 S30 P72–100. A trail remains on the surface. His protest has independent force in the loser's account. He can follow the direction without agreeing. An explanation by a referee with undisputed seniority would test the reach of the argument. No necessary attack on an official. |
+| 06 · g | During the renewed contest Hachiman turned the lesson back on him. The graduate stopped, cut him off, tightened his grip at the collar and looked around. He replied briefly to the next comparison and pressed forward. His words failed him for a time as Hachiman suggested why he had returned. | Mat07 S30 P101–140. The order matters. The gaze, bitten lip and slackened arm are stronger evidence of disturbance than of university failure. A question in private with no contest in progress might remove two pressures at once. No certain admission or account of earlier defeat. |
+| 07 · g,h | The graduate looked startled at the accusation of flight. Hachiman pulled the sleeve and felt resistance again. The graduate replied briefly, countered and won. Hachiman later reported that the graduate required him to stay away from the club. | Mat07–08 S30 P146–165,175–198. The sleeve movement competes with an explanation by provocation alone. Despite Yukino’s reading of a deliberate loss at P203,208 the opponent gives evidence of trying to win at P142–157,204–205,210. Yui remembers a threatening look. Shiroyama calls the result. The opponent is the likely speaker of the pained ending. No certain intention to injure or commitment by the senior himself to stay away. Compare the effect of an unaccompanied taunt before inferring a response in a different dispute. |
 
 ## 8. Speech, Voice and Register
 
@@ -127,10 +127,12 @@ Hachiman has good reason to represent the lesson as hypocrisy. His own attempt t
 
 ## 12. Known Limits and Abstention Conditions
 
-D0 requires the actual role and turn. D1 permits a further remark on balancing play and practice to the same organizer before the invitation, with MODERATE support for the warning, LOW for a repeated concession or gesture. D2 gives LOW support for urging preparation when another club member asks about study in this period. He explicitly includes study at S28 P553 but no observed answer concerns an individual's academic problem. D3 permits no decision about a later invitation to return or a contest against his own seniors. Hachiman's speculation at S30 P222–231 explicitly keeps alternatives open.
+D0 requires the actual role and turn. D1 permits a further remark on balancing play and practice to the same organizer before the invitation, with MODERATE support for the warning, LOW for another concession about play. The handling of the fan remains local. D2 gives LOW support for urging preparation when another club member asks about study in this period. He explicitly includes study at S28 P553 but no observed answer concerns an individual's academic problem. D3 permits no decision about a later invitation to return or a contest against his own seniors. Hachiman's speculation at S30 P222–231 explicitly keeps alternatives open.
 
 ## 13. Validation and Revision History
 
 Fix time, knowledge of the event, seniority in each direction, audience, physical engagement and whether the speaker is giving advice or having to answer for it. Test a rival account before selecting a move. Give separate confidence for speech, intent, contact and aftermath.
 
 OR26.3 · 30 December 2026. [ReadM35](../ReadM35.md) considered the first portrait. [FidM35](../FidM35.md) and [RivM35](../RivM35.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Place Side B before V04 in the story and first admit it at C for frozen comparisons. Distinguish the two warnings from the physical drills. Preserve the later reply and the direction of the undertaking after the bout. See [Judgments](../Judgments.md) at T25ce. This version remains untested.

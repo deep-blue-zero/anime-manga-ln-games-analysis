@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V06 S14 through V14 S20 at graduation, later references through V14.5 S11"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.3
+study_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -27,7 +27,7 @@ A nod from one girl starts the distribution of papers. The girl introducing hers
 
 ## Getting an answer
 
-Faculty adviser Atsugi's appeal to Yukino Yukinoshita as a younger sister puts into the room the memory of a particularly successful festival. Meguri recognizes whose sister she is. Her own contribution is the thought that being chair might help somebody secure a recommendation for university. She asks the room and watches Yukino. A smile can exert considerable pressure. Hachiman thinks Yukino might give in. Someone else answers. Meguri greets Minami Sagami's willingness with delight, prompts an introduction and affirms the value of wanting to improve. She takes the pen from the secretary and writes 相撲 (sumo wrestling) for 相模 (Sagami) on the board. A little later her handoff to 相模さん (Sagami-san) appears in print with the right characters. The mistake on the board is quite distinct from anything we can say about how she pronounces a name (V06 S16 P2–44,68–75).
+Faculty adviser Atsugi's appeal to Yukino Yukinoshita as a younger sister puts into the room the memory of a particularly successful festival. Meguri recognizes whose sister she is. Her own contribution is the thought that being chair might help somebody secure a recommendation for university. She asks the room and watches Yukino. A smile can exert considerable pressure. Hachiman thinks Yukino might give in. Someone else answers. Meguri greets Minami Sagami's willingness with delight, prompts an introduction and affirms the value of wanting to improve. She takes the pen from the secretary and writes 相撲 (sumo wrestling) for 相模 (Sagami) on the board. A little later her handoff to 相模さん (Sagami-san) appears in print with the right characters. The written mistake alone cannot establish how she pronounces the name (V06 S16 P2–44,68–75).
 
 There are explanations of the jobs in the papers and a few minutes in which to decide. When Meguri hands over to the new chair, Minami has trouble getting a single volunteer for publicity. Meguri offers the attractions of travel and perhaps a broadcast appearance. That almost works on Hachiman. It takes considerably less invention to handle the rush to work with the performing groups. She proposes rock, paper, scissors. He judges the distribution of labor quite reasonable by the end. He is more circumspect about the cause of the first hands going up (S16 P43–46,68–101).
 

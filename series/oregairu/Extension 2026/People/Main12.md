@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V02 S24 to V14.5 S19 in story order"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.5
+study_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -31,7 +31,7 @@ In second year Yui Yuigahama tries to find out what is going on among Kakeru Tob
 
 A real inquiry has been diverted. There is little evidence that Ebina set out to frustrate it. Her interest in boys’ love fiction has other uses, among them making friends. She says that it worked for her. During a summer discussion of the exclusion of a younger pupil, Rumi Tsurumi, Ebina proposes that a life organized around an interest might supply another circle outside school. Even Hachiman recognizes the force of that idea. A bid to recruit Yukino Yukinoshita follows. Hayama calls for tea and Miura takes Ebina out despite her protests. The same girl can make Hayama fall silent. When he proposes individual talks, she says that agreeable behavior on the spot gives no protection against a resumption of hostility afterward. Her judgment about girls can be questioned. She has identified a real weakness in the proposed remedy (V04 S24 P474–493, S38 P17–25).
 
-Tobe offers a clue to yet another use. He thinks he has better chances with her because so many boys are put off. Hachiman imagines a defensive purpose in advertising her taste, then qualifies his suspicion. His premise that a real enthusiast would hide it has very little to recommend it in this particular case. The interest costs her some opportunities for ordinary approval and brings her others. Its public effect does not tell us which of them she wants most (V04 S30 P78–86).
+Tobe offers a clue to yet another use. He thinks he has better chances with her because so many boys are put off. Hachiman imagines a defensive purpose in advertising her taste, then qualifies his suspicion. His premise that a real enthusiast would hide it has very little to recommend it in this particular case. The interest costs her some opportunities for ordinary approval and brings her others. Its public effect leaves open which of them she wants most (V04 S30 P78–86).
 
 ## The job of a director
 
@@ -51,7 +51,7 @@ Before the trip to Kyoto, Ebina visits the Service Club. A friendly はろはろ
 
 On the train, Hayama chooses a seat and Tobe joins him. Miura invites the girls. Ebina moves Yui before she can sort out the positions and pulls Saki into the seat opposite herself, next to Tobe, over an objection. Whatever advantage the arrangement gives her, the intervention is hers. At a shrine the boys give such an excellent demonstration of fellowship that Yui wants to know if it is enough. Ebina agrees. Her voice drops a little. They cannot relax until the end. Before Yui can finish asking what she means Ebina lifts her head, clenches a fist and demands much more. There is still something at stake. Shortly afterward she lets Tobe help with a bad fortune (S21 P93–114, S23 P227–246,264–278).
 
-The taxis take the friends in a different order. Yui proposes them and Hachiman explains how cheaply four can travel together. Ebina nods and immediately sets about securing Saki for company. Then Miura gets in, Hayama calls Tobe over and Tobe invites Ebina. Twice she says お先 (going on ahead), first to Yui and then to Saki. She waves and boards with Tobe. Hayama takes the front seat. Saki objects to the nickname and travels in the next car with Totsuka, Yui and Hachiman. On the train Ebina could put Saki next to Tobe. Here she accepts his invitation without Saki in the car. Both journeys give her company. Neither makes the journey a date (S33 P97–128,140–143).
+The taxis take the friends in a different order. Yui proposes them and Hachiman explains how cheaply four can travel together. Ebina nods and immediately sets about securing Saki for company. Then Miura gets in, Hayama calls Tobe over and Tobe invites Ebina. Twice she says お先 (going on ahead), first to Yui and then to Saki. She waves and boards with Tobe. Saki objects to the nickname. Hayama takes the front seat. Saki travels in the next car with Totsuka, Yui and Hachiman. On the train Ebina could put Saki next to Tobe. Here she accepts his invitation without Saki in the car. Both journeys give her company. Neither makes the journey a date (S33 P97–128,140–143).
 
 Miura gives Hachiman an account of what happens when an expectation becomes too costly. In her estimate Yui fits in by reading the room, Ebina by going against it. Hachiman adds that others have learned to accept a particular role for her and that this lets her keep her distance. Miura used to press introductions on Ebina, thinking refusal was shyness. What she remembers getting back was a smile and あ、じゃあもういいや (oh, in that case, never mind), as if they were strangers. Miura says she asks little now and fears losing the pleasure of their company. The terms of the earlier withdrawal are hers to report. It is Hachiman who imagines Ebina prepared to destroy what she has first. No one has to know the whole of Ebina’s past to take the danger seriously (S33 P313–334).
 

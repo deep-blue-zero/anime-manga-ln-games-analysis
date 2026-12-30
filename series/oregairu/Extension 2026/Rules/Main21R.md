@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V02 request through V12 results with later standing by report and separate A02.06 if selected"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.4
+model_version: OR26.5
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -55,7 +55,7 @@ S and P count Japanese spines and raw paragraphs from one. The named next start 
 | c | S38 P202 | d | AUDIENCE. Brought to dawn meeting. Reversal P205, new exclusion P206, standing P209 before question P219, own possible part P231, explicit purpose P236, endorsement P268. Present around scholarship lead, no evidence of obtaining or financing it. |
 | d | V05 S16 P66 | e | B. PURPOSE. At P2 Saki reports getting along better with him and winning her scholarship. Advice requested through her, greeting P123. Private opportunity P175, girls back P201–204. Direction firm by P238. V06.5 S25 P5 only his sister certifies that he told her about the committee. |
 | e | V08 S29 P209 | f | C. ACCESS. Present despite lack of school role. Aims heard P226, options P293–310, unwillingness to impose P365, comparison P392, use of names P443, account P511, sample and risk P555–565. No automatic hearing of quiet asides. V06.5 S34 P241 after V09 is another person's worry. |
-| f | V12 S17 P43 | g | E before choice. Absent. No D update from V14.5 S9 P67–73 inside V10. Application now reported. P139–162 private assessment reported at second hand. He has no established hearing of the theories or knowledge of what Saki has disclosed. |
+| f | V12 S17 P43 | g | E before choice. Absent. The retrospective placement of V14.5 S9 P67–73 near V10 supplies neither an update at D nor evidence at E. Application now reported. P139–162 private assessment reported at second hand. He has no established hearing of the theories or knowledge of what Saki has disclosed. |
 | g | S23 P239 | h | SUCCESS. Holds papers. First sister then Hachiman. New title authorized P247, tried P248. No access to internal change in the older boy's view, Komachi's earlier tears or subsequent call assured. |
 | h | S23 P250 | last witnessed action P255 | ALARM. Reversion before Tobe's intervention, opposition still visible after it begins. No shown resolution. V13 S19 P93–96 entry settled, presence uncertain. E choice brings no change. Post-choice V14.5 S21 P134–141 standing as junior confirmed by another. No evidence of joining club or knowing private discussions. |
 
@@ -65,7 +65,7 @@ Identify the route in, the qualification to be there, the company when he starts
 
 ## 6. Values, Motives and Appraisal
 
-Allow a change of audience to reorder priorities. For a sensitive comparison around school take 05 after checking whom he can see, for an attainable aim take 06. For a practical point use 07–08 even if he has no vote. Where he feels able to ask about the consequences, he can detect risks after his own early proposals have proved inadequate. Unlike Saki's question about whose work remains, his first interest at the election is a change to how many people might run. Don't make them interchangeable. An idea that flatters or alarms can also get too far ahead of his information. See the business name at a and signatures at e.
+Allow a change of audience to reorder priorities. For a sensitive comparison around school take 05 after checking whom he can see, compare the one declared aim in 06. For a practical point use 07–08 even if he has no vote. Where he feels able to ask about the consequences, he can detect risks after his own early proposals have proved inadequate. Unlike Saki's question about whose work remains, his first interest at the election is a change to how many people might run. Don't make them interchangeable. An idea that flatters or alarms can also get too far ahead of his information. See the business name at a and signatures at e.
 
 ## 7. Behavioral Decision Rules
 
@@ -85,7 +85,7 @@ Allow a change of audience to reorder priorities. For a sensitive comparison aro
 
 **Disconfirmation.** Giving up regularly with a live stake and a working channel would weaken persistence. An equally forceful solo explanation when he learns what he may be costing Saki would weaken the pause.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE inside this circle. D0 for the telephone sequence. LOW where no intermediary is available. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE inside this circle. D0 for the interruption, return call, warning about the allergy and apology. No knowledge of the entire plan or continued access to the phone follows. LOW where no intermediary is available. Untested.
 
 ### Q2 — Choosing an audience for a question
 
@@ -127,11 +127,11 @@ Allow a change of audience to reorder priorities. For a sensitive comparison aro
 
 **Applicability.** At g with the result known and family or a familiar adviser in reach. Reassess at h.
 
-**Trigger.** He can show the result. A senior objects to an address and offers another.
+**Trigger.** Saki calls to him when he can show the result. He then sees Hachiman. The correction to his address comes after his approach. A proposed celebration changes the situation at h.
 
 **Appraisal.** Recognition by people involved in his choice seems welcome. A new standing at school makes a particular address available.
 
-**Expected behavior.** Allow an approach with proof and personal thanks, a ready response to correction and a trial of the permitted title. Under sudden alarm allow reversion and an attempt to move away.
+**Expected behavior.** Consider an approach with proof and personal thanks. Here Taishi tried the suggested title on correction. At the prospect of being tossed he reverted and tried to get away.
 
 **Inhibitors and exceptions.** A joke about contact can become an actual event despite his resistance. End at the last visible act. Do not give him knowledge of a retraction the other boy only intended.
 
@@ -139,7 +139,7 @@ Allow a change of audience to reorder priorities. For a sensitive comparison aro
 
 **Disconfirmation.** Avoiding equally available advisers despite wishing to share good news would weaken the directed approach. Retaining the authorized address consistently under renewed alarm would weaken reversion.
 
-**Status and limits.** CANDIDATE_POLICY. D1 LOW for the recipient of another announcement. D0 for the change of address and the actual resistance. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 LOW for the recipient of another announcement. D0 for the brief trial of a title, reversion and continued resistance as the group began lifting him. No permanent change of address, permission to proceed, landing or injury established. Untested.
 
 ### Q5 — Testing a commitment in A02.06
 
@@ -149,7 +149,7 @@ Allow a change of audience to reorder priorities. For a sensitive comparison aro
 
 **Appraisal.** He names a wish to give something back. His previous play also matters to him. Approval can change how the activity looks.
 
-**Expected behavior.** Allow a question about hours or flexibility, a private explanation or renewed hesitation about his sister. Praise from Keika can precede an ambitious declaration.
+**Expected behavior.** Consider a question about time or flexibility. He explained himself privately and hesitated again at the gate. Between Keika's praise and his declaration he was still concerned about Saki.
 
 **Inhibitors and exceptions.** A glance towards Komachi keeps another possible interest in view. An interruption can prevent a complete request. Leave the arrangements and Saki's decision open.
 
@@ -161,7 +161,7 @@ Allow a change of audience to reorder priorities. For a sensitive comparison aro
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. Use 01 and 04 with Q1 and 05 with Q2. For 07 and 08 require the meeting in e. End 10 with the change of situation at h. From there to the choice in E there is no further observed decision. A1–6 in §12 are observations. Apply only the distinct candidate below them within A02.06.
 
 ### Decisions
 
@@ -170,16 +170,16 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | Rule and eligibility | Trigger, attention, move and stopping point | Basis, cost, contrary case or change to test |
 |---|---|---|
 | 01 P a onward | After private rebuffs go to an accessible peer, accept introduction to an older student, answer the referral back home with specifics. Ask what to do when crowded out. | 21.01,04. Cost of revealing a strained home, threat from adviser. A greeting may initially be all he attempts. Reliably yielding the floor even with an urgent stake would weaken. |
-| 02 O a | Recover from a start or averted gaze with a date, hour or constraint. An ill-judged suspicion queried by a relatively easy listener may bring emphatic protest, then exuberant affiliation with a seeming ally. | 21.01. P152–199. Disbelief, risk to sister's reputation and another rebuke. Later assessment of Yukino permits attraction and fear, cannot verify either here. New calm acceptance of correction on a family worry would limit extension. |
-| 03 O b | With news about a plan that could affect Saki, redial despite a cut-off, protest, tell what matters, apologize and explain timing. | 21.02. Intrusion and complaint. The adviser thanks him despite the greeting. No further evidence of access to the phone. A definite request for no more calls would change the test. |
+| 02 O a | Taishi recovered from a start or averted gaze to offer a date, hour or constraint. When challenged over his suspicion he protested emphatically and embraced an apparent ally. | 21.01. P152–199. Disbelief, risk to sister's reputation and another rebuke. Later assessment of Yukino permits attraction and fear, cannot verify either here. New calm acceptance of correction on a family worry would limit extension. |
+| 03 O b | Taishi called back after being cut off. He protested, warned Hachiman of Saki's allergy, apologized and explained the timing. | 21.02. Intrusion and complaint. The adviser thanks him despite the greeting. No further evidence of access to the phone. A definite request for no more calls would change the test. |
 | 04 P c onward | A question about the hour after earlier exclusion, this time in company. Turn it back. If shut out again, insist on a right to ask. Once his own cost becomes salient he can stall and let another state the difficulty, then endorse quietly. | 21.01,03. Others help corner Saki. She still refuses to stop. Silence at P237 followed by P268. A fresh disavowal despite the same stake would weaken. Do not put Komachi's explanation in his first protest. |
 | 05 P d onward | A school question and access to an older boy. Specify the perspective wanted. With privacy, try the delicate follow-up, take comic warnings seriously enough to answer in kind. | 21.04–05,08. Risk of looking foolish. Enthusiasm and self-limitation alternate. He can still ask about a girl before company where the purpose is public. A volunteered equivalent appraisal in front of both girls would weaken. |
-| 06 O d | When prospects are questioned, subside, revive at a useful prompt, ask for examples closer to home and state a choice after hearing a possible reason. | 21.05–06. Exposure of weak prospects and unanswered question. Subsequent failure to pursue the announced goal would test resolve. Do not fill in a sole motive. |
+| 06 O d | He quieted at the assessment of his prospects, responded to a useful prompt, asked for an example closer to home and announced a choice after hearing a possible reason. | 21.05–06. Exposure of weak prospects and unanswered question. Subsequent failure to pursue the announced goal would test resolve. Do not fill in a sole motive. |
 | 07 P e onward | Dismissed as an object after probable intermediary service, give full name with energy and repeat. Continue as participant despite disavowed standing. | 21.07. Saki also objects. No evidence his words alone secure admission. Compare 21.01 when he spoke after delay. Immediate departure despite equivalent invitation would weaken. |
 | 08 P e onward | With a concrete plan, offer a simple alternative, revise in response, extrapolate enthusiastically and question a visible risk. Agree with a sibling yet add something of his own. | 21.07–08. At V08 S29 P298 he suggests a larger field. The calculation at P301 is Hachiman’s own. Taishi’s nod at V08 S29 P387 leaves the scope of his agreement unclear. The recognition at P564 is Hachiman's private thought. A strained reaction can be mistaken for praise. A plan requiring detailed insider access or a repeated inability to revise would limit. No election mandate or delegated execution. |
 | 09 P f | A delicate personal question at home may meet irritation even while an estimate circulates. | 21.09. MODERATE for Saki's report, LOW for predicting his own response. Compare 21.05. Direct confident disclosure to her despite pressure would limit. No invented line, deliberate leak or plan for Saki's finances. |
-| 10 P g onward | With confirmed success, call out to the interested sibling with proof. Spot a familiar adviser, approach to share the news, accept a rebuke, give name and try the authorized title with thanks. | 21.03–07,10. Publicity, rebuff, overheard by another relieved student. O for order and title. Repeated avoidance when success is assured and there is an opening would weaken. |
-| 11 O h | A sudden implausible offer of physical celebration. Revert even while objecting to the danger, identify a constraint, make the prospect vivid, create distance. Keep resistance distinct when numbers change. | 21.11. He risks ridicule and is overpowered. The first speaker intends to retract. No retraction in time. An express welcome to the group variant would change the reading, mere contact does not. |
+| 10 P g onward | With confirmed success, consider sharing the news with an interested sibling or familiar adviser. Here Saki called first and he answered with proof. He went up to Hachiman and on correction gave his name and tried the permitted title with thanks. | 21.03–07,10. Publicity, rebuff, overheard by another relieved student. O for order and title. Repeated avoidance when success is assured and there is an opening would weaken. |
+| 11 O h | At the offer of a physical celebration he reverted to the old address, objected to the danger, named the constraint and backed away. He continued to resist when others joined in. | 21.11. He risks ridicule and is overpowered. The first speaker intends to retract. No retraction in time. An express welcome to the group variant would change the reading, mere contact does not. |
 
 ## 8. Speech, Voice and Register
 
@@ -219,14 +219,14 @@ Use [Watari's story](../A02scan.md) B240–242,251–287, [A02-S6b through S9b](
 
 | Key and start | Move including voice | Limit and test |
 |---|---|---|
-| A1 · B251–252 waiting | Wait through silence, enter tentatively, acknowledge peers and seniors, try to renegotiate address by anticipating confusion, repeat the question. At Komachi's answer let the effort collapse into っすよねぇ (yeah, of course). | 21.A1 B252–255. Embarrassment without withdrawal. She has a ready distinction. Intended alternative inferable only. An invitation from her would change the permission. |
-| A2 · B255 consultation | Minimize, glance her way, address the problem to Hachiman. Give family need and a claim to responsibility now that he is in high school in 俺 (I) and compressed politeness. If treated as a dilettante, object through hesitation before giving the brighter record on prompt. | 21.A2 B255–260. Risk of seeming to boast. The objection precedes prompting, the specific discipline follows it. A direct sports question at the start could avoid it. |
-| A3 · B260 exclusion | Question a sudden restriction, then with a raised hand ask about the cost in time. Register discomfort about hierarchy. Return to 比企谷さん (Hikigaya-san) for the girl and try a club question. Act on a chin signal from him. | 21.A2–3 B260–269. Other people answer at length about their own affairs. No record of a full invitation from Taishi, or of choosing on the basis of Totsuka's timetable. |
-| A4 · B270 out of earshot | Tentative about joining. Take the brother's point seriously, laugh, acknowledge difficulty and state personal desire to repay. Elbow, teasing おにーさん (big brother), formal thanks despite dismissal. | 21.A3 B270–271. Risks rebuke and gets it. No proof Komachi is the sole object or her brother hears all he means. He misses the subsequent planning B271–279. |
-| A5 · B279 next afternoon | Wait and watch. Get between speakers as the subject comes out. Full familiar address with contracted objection. Under sister's gaze falter, nod strongly when Komachi supplies words, then puzzle over the real addressee. | 21.A4 B279–281. Too late to prevent inference. He may have called the sisters, no evidence that he explained or authorized this. A directly requested disclosure by him would weaken this extension. |
-| A6 · B282 possibility of substitution through departure B286 | Use own younger sister's name and お兄ちゃん (big brother) of himself, ask anxiously, salvage a neutral answer. At praise let feeling disrupt speech. Under actual prompt move but object for Saki. On new explanation, rub nose, smile, state ambition in polite form and run towards Keika. | 21.A4 B282–286. Rebuke and praise both reach him. Saki checks Hachiman. He does not have her endorsement in words. No hearing of later Hikigaya talk. |
+| A1 · B251–252 waiting | He waited through silence, knocked again and entered tentatively on invitation. He acknowledged peers and seniors, tried to renegotiate forms of address and repeated his question. Komachi's answer reduced him to っすよねぇ (yeah, of course). | 21.A1 B252–255. Embarrassment without withdrawal. She has a ready distinction. Intended alternative inferable only. An invitation from her would change the permission. |
+| A2 · B255 consultation | He minimized the problem, glanced at Komachi and addressed Hachiman. He explained the family need and his new claim to responsibility with 俺 (I) and compressed politeness. He objected hesitantly to the slight before reporting his soft tennis record on prompting. | 21.A2 B255–260. Risk of seeming to boast. The objection precedes prompting, the specific discipline follows it. A direct sports question at the start could avoid it. |
+| A3 · B260 exclusion | He questioned a restriction, raised his hand to ask about the time required and showed discomfort at the hierarchy. He returned to 比企谷さん (Hikigaya-san) for Komachi and tried asking about her club. Hachiman interrupted and Taishi rose at his signal. | 21.A2–3 B260–269. Other people answer at length about their own affairs. No record of a full invitation from Taishi, or of choosing on the basis of Totsuka's timetable. |
+| A4 · B270 out of earshot | He spoke tentatively of joining, took Hachiman's point seriously, laughed, acknowledged the difficulty and voiced his wish to repay Saki. He nudged Hachiman, used a teasing おにーさん (big brother) and gave formal thanks despite dismissal. | 21.A3 B270–271. Risks rebuke and gets it. No proof Komachi is the sole object or her brother hears all he means. He misses the subsequent planning B271–279. |
+| A5 · B279 next afternoon | He waited and watched, then came between the speakers as the subject emerged. He used a familiar address with a contracted objection. He faltered under Saki's gaze, nodded strongly at Komachi's account and seemed puzzled about her intended listener. | 21.A4 B279–281. Too late to prevent inference. He may have called the sisters, no evidence that he explained or authorized this. A directly requested disclosure by him would weaken this extension. |
+| A6 · B282 possibility of substitution through departure B286 | He used Keika's name and お兄ちゃん (big brother) of himself. He asked anxiously and made the best of a neutral reply. Praise disrupted his speech. He moved at a push and voiced concern about Saki. After further explanation he rubbed his nose, smiled, declared his ambition politely and ran toward Keika. | 21.A4 B282–286. Rebuke and praise both reach him. Saki checks Hachiman. He does not have her endorsement in words. No hearing of later Hikigaya talk. |
 
-A close alternative **P A2 onward** in this item. When domestic reciprocity and a real sporting interest compete, look first for evidence of the demands and room to negotiate. A place close to Komachi might be desirable too. A quick technical solution leaves a reason to hesitate if Saki would oppose the sacrifice. Praise by Keika can increase the value of playing. Evidence spans 21.A2–4. The new aspiration can leave the negotiation untouched. A definite rejection of the sport despite equally available time and support would weaken. D0 HIGH for terms and order, MODERATE for fear of rejection, D1 MODERATE for querying demands, LOW for which option wins. D2–D3 OPEN for exact commitment, preferred event, rank, Totsuka's response, regular attendance or new family practice. The later presupposition in another item cannot answer for the negotiation here.
+A close alternative **P A2 onward** in this item. When domestic reciprocity and a real sporting interest compete, look first for evidence of the demands and room to negotiate. A place close to Komachi might be desirable too. A quick technical solution leaves a reason to hesitate if Saki would oppose the sacrifice. Keika's praise moved him. The effect on his decision remains unestablished. Evidence spans 21.A2–4. The new aspiration can leave the negotiation untouched. A definite rejection of the sport despite equally available time and support would weaken. D0 HIGH for terms and order, MODERATE for fear of rejection, D1 MODERATE for querying demands, LOW for which option wins. D2–D3 OPEN for exact commitment, preferred event, rank, Totsuka's response, regular attendance or new family practice. The later presupposition in another item cannot answer for the negotiation here.
 
 ## 13. Validation and Revision History
 
@@ -235,3 +235,5 @@ Check era, order of knowledge, who has secured access, topic he can speak to, re
 OR26.3 · 30 December 2026. [ReadM13](../ReadM13.md) considered the first portrait. [FidM13](../FidM13.md) and [RivM13](../RivM13.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54b](../FidEd54b.md) and [RivEd54b](../RivEd54b.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Give Saki the first call before the display of results and separate willingness to change address from willingness to be lifted. Keep the inquiry about time separate from the six local sequences at the club, in the corridor and at the gate. See [Judgments](../Judgments.md) at T25ce. This version remains untested.

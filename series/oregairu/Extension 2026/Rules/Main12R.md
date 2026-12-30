@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V02 S24 to V14.5 S19 in story order"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.5
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -25,7 +25,7 @@ excluded_evidence: All other continuities and unselected supplements, later even
 
 ## 1. Executive Character Profile
 
-Hina Ebina can make a place for a classmate who hangs back, insist that she take it and leave her distinctly unhappy about the company. Ebina can also recognize how little a show of assent guarantees. Her discretion about a possible match, delight in imaginary pairings and skill at directing a group make different demands on the next turn. Ebina supports Miura after a fall. Later she pushes her over despite resistance to a change she wants for a picture.
+In the numbered novels Hina Ebina can make a place for Saki Kawasaki at school or on a class trip, insist that she take it and leave her distinctly unhappy about the company. Ebina can also recognize how little a show of assent guarantees. Her discretion about a possible match, delight in imaginary pairings and skill at directing a group make different demands on the next turn. Ebina supports Yumiko Miura after a fall. Later Ebina wants a change for a photograph. Miura resists and Ebina pushes her over.
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
@@ -117,7 +117,7 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 **Appraisal.** A place in view can mean acknowledgment, company or a better arrangement for Ebina herself.
 
-**Expected behavior.** Call Saki in, offer a concrete reason or guide her by the hand. Expect possible persistence after a protest.
+**Expected behavior.** When she sees a place for Saki, Ebina may call her in, give a concrete reason and persist after a protest. Taking Saki by the hand belongs to the particular encounter.
 
 **Inhibitors and exceptions.** A contribution supplies a reason specific to the performance. At a consultation Saki can be given the floor. Movement toward the center can still be reluctant.
 
@@ -125,7 +125,7 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 **Disconfirmation.** Repeatedly leaving Saki aside at similar openings despite the same acknowledged contribution or available place.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for an invitation or insistence. D0 for physical means and any success. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for an invitation or insistence. D0 for the actual gestures and outcomes on each occasion. Success in a new arrangement is OPEN. Untested.
 
 ### Q4 — Qualify an assurance
 
@@ -143,7 +143,7 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 **Disconfirmation.** Repeatedly treating a likely answer as settled where she expressly recognizes that the person has yet to be asked.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for qualifying evidence. D0 for any particular consequence foreseen. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for qualifying evidence. D0 for the doubts she voices. Leave her foresight of a particular consequence OPEN. Untested.
 
 ### Q5 — Limit an approach
 
@@ -179,7 +179,7 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 **Disconfirmation.** Consistently pursuing such disclosures before his friends while avoiding equally available quieter exchanges.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for a limited aside. D0 for apology, exact disclosures or agreement. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for a limited aside. D0 for what she actually says and the circumstances of each answer. Neither a further apology nor a private agreement is established. Untested.
 
 ### Q7 — Offer another turn
 
@@ -197,22 +197,22 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 **Disconfirmation.** Regularly joining the adverse reaction instead of giving these students another opening when one is available.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for a prompt. D0 for the length and success of the exchange. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for a prompt. D0 for the observed turns. Duration and outcome in another room remain OPEN. Untested.
 
 ### Decisions by occurrence
 
 Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
 
-P means CANDIDATE_POLICY. O means OBSERVED, an option with narrower grounds. Status is local to this subject, version and named states. HIGH for directly witnessed acts in place, MODERATE for a P in a close variation. Keep O at D0. The priority and characteristic error in each case remain interpretations.
+P means CANDIDATE_POLICY. O means OBSERVED, confined to the occasion. Status is local to this subject, version and named states. HIGH for directly witnessed acts in place, MODERATE for a P in a close variation. Keep O at D0. The priority and characteristic error in each case remain interpretations.
 
 | Key and states | Opportunity, competing reasons and choice | Basis, limit and test for revision |
 |---|---|---|
 | 01 P a–i | Familiar company supplies a relation she can reimagine, an awkward subject or a point of shared interest. She may turn it into a pairing and pursue the elaboration even at risk of exasperating a listener. A real practical suggestion can come first. | M02.24a P155–165, M04.24b P481–491, V08 S22 P18–35, M11.10a, M13.30a. In b the useful proposal leads to recruitment. The early inquiry can be diverted without conscious evasion. Enthusiasm may be greater than the concern for Yui’s comfort, as in the game at V06.5 S30 P195–201. M14.16a uses ordinary questions with juniors. Consistent refusal to join familiar fan play in comparable easy company would weaken this. Privacy is only one possible benefit. |
 | 02 P c, i | An event needs an attraction, a design or an image. Consider the effect on the intended audience and give the idea a concrete form. Ask for clarification on an unfamiliar committee. She can realize another person's composition with their camera, then impose her own choice on the people posing. When the performer cannot rehearse, change the assignment, preserving the production over a particular pairing. | V06 S10 P31–48, S18 P17–49, M06.32a P124–132,156–164, V06.5 S13 P319–348, M13.28b P139–173 and M13.30a P1–15. The successful framing is judged by the person who wanted it. It carries no entitlement to touch. The class has trouble receiving the original proposal. Personal taste and publicity compete. V06.5 S27 P45–49 and S30 P113–134 divide the craft. In j, M14.36d P201–204,229–233,370 gives her no new appointment to direct. Ignoring a clearly acknowledged rehearsal impossibility despite a substitute would weaken the adjustment. |
-| 03 P c–d, j | Saki hangs back from an activity in which Ebina sees a place for her. Make participation concrete, appeal to a contribution or take her hand. Press through a first objection at the risk of imposing. | V06 S21 P153–164 and S23 P1–9, M06.32a P142–149, V07 S21 P102–112 and M14.36d P201–204. Concern about the seating may also serve Ebina personally. At V07 S33 P102–128 her initial move to secure Saki leaves them in different taxis. Saki's reminder of the earlier promise and her wish for another seat matter. Compare M04.24b, where Ebina herself is removed. Freely leaving an identical position open after a mild demurral would disfavor this tendency. M13.28b is an independent adverse comparison for the idea that the cost is confined to Saki. Miura loses clothing despite explicit resistance. Retain the Saki-specific means here. Do not predict physical force from a wish for company. |
+| 03 P c–d, j | Saki hangs back from an activity in which Ebina sees a place for her. She may make participation concrete, appeal to a contribution or press through a first objection at the risk of imposing. Her use of a hand to guide Saki remains local to the incident. | V06 S21 P153–164 and S23 P1–9, M06.32a P142–149, V07 S21 P102–112 and M14.36d P201–204. Concern about the seating may also serve Ebina personally. At V07 S33 P102–128 her initial move to secure Saki leaves them in different taxis. Saki's reminder of the earlier promise and her wish for another seat matter. Compare M04.24b, where Ebina herself is removed. Freely leaving an identical position open after a mild demurral would disfavor this tendency. M13.28b is an independent adverse comparison for the idea that the cost is confined to Saki. Miura loses clothing despite explicit resistance. Do not predict physical force from a wish for company. |
 | 04 P b–h | A proposed solution takes assent, trust or continuing harmony for granted. Identify what could still go wrong after the apparent success, ask for a check or accept a distinction about the quality of the information. | V04 S38 P17–25, V06.5 S25 P54–65, V10 S27 P139–156 and M10.27c. Yukino initiates the objection about occupational interests. V02 S20 P51–58 gives no certain channel to Ebina. Concern for her own circle makes her hopeful even while warning Hachiman. A conforming group can secure its own comfort by ignoring a refusal under 03. Treating a comparably doubtful proposal by Hayama as guaranteed merely because he proposed it would count against 04. |
 | 05 P d–i | Company matters but a personal claim is unwelcome. Keep a shared activity possible, change the terms or limit the disclosure. A persistent attempt to arrange intimacy risks a withdrawal that still looks friendly. | M07.18a, M07.33b P324–329, M09.12a P106–111,125–142, M09.30b and M13.30a. Withdrawal rests on Miura’s memory. Actual family constraints, pleasure in convention work and ordinary tact can explain individual turns. The call to pose succeeds at much lower personal cost. Ordinary cooperation persists at V09 S32 P245–249,277–284 and V11 S16 P96–103, S19 P280–282. Volunteering an unrestricted romantic introduction under the same immediate pressure would require revision. A new willing choice remains possible. |
-| 06 O d–f | Expecting a change in the group, she enlists help obliquely. Faced with a completed declaration she answers for herself after brief surprise, generalizes to anybody now and leaves. She can later acknowledge the benefit without describing each step. | M07.18a and V07 S20 P18–44, V07 S23 P227–246, S36 P47–74, M07.38a P49–92, M07.40a P48–74. She may have expected a solution quite unlike this one. A precise earlier commission or an answer to an uninterrupted Tobe would change the test. S40 P81–87 puts pressure on a literal reading of apparent availability. Neither permanent orientation nor an obligation to give reasons. |
+| 06 O d–f | As the group faced a change she asked for help obliquely. At Hachiman's declaration she showed brief surprise, answered him for herself, extended the present refusal to anybody and left. Later she acknowledged the benefit of his action without describing each step. | M07.18a and V07 S20 P18–44, V07 S23 P227–246, S36 P47–74, M07.38a P49–92, M07.40a P48–74. She may have expected a solution quite unlike this one. A precise earlier commission or an answer to an uninterrupted Tobe would change the test. S40 P81–87 puts pressure on a literal reading of apparent availability. Neither permanent orientation nor an obligation to give reasons. |
 | 07 P f–i | With Hachiman apart from the others, low expectations of mutual romance can enable an unusually pointed question, admission or criticism. Stop before a full account. Humor can interrupt the admission. If his circle appears hurt, a private inquiry is possible. | M07.40a P70–92, M09.30b P66–86, M10.27c, M13.30a P28–79. Mutual disinterest is her local account, with a complication in his thoughts at P26. Shared cynicism is his partial inference. The single apology only supports that repair locally. A dispute about his action survives his explanation. M145.19a permits silence. Openly completing a similarly sensitive account before his peers would weaken the audience preference. |
 | 08 P g–k | Others need a way back into talk. Offer a common occasion, try a familiar interest, prompt again or help fill a pause. If an answer runs on, a mild acknowledgment can leave the floor available without exposing the speaker further. | V08 S22 P20–36, M09.12a, V11 S10 P129–154 and M14.16a P58–95 and M145.19a. Her own interest can be sufficient. Saki gets to speak and the dispute resumes almost immediately. The karaoke room still falls quiet. It is Hayama who helps afterward at V14 S16 P135–139. The third-year routine is reported jointly. Her own silence can be unnerving in a pair. Deliberately joining the ridicule of these juniors in a comparably exposed exchange would undermine the narrow expectation of tolerance. |
 
@@ -259,3 +259,5 @@ Check state, agency, true listener, ownership of a task, disclosure already made
 OR26.4 · 30 December 2026. [ReadM15](../ReadM15.md) considered the first portrait. [FidM15](../FidM15.md) and [RivM15](../RivM15.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.5 · 30 December 2026. Decisions on OR26.4 follow [FidEd54d](../FidEd54d.md) and [RivEd54d](../RivEd54d.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.6 · 30 December 2026. Name the participants in the exchange about the photograph, keep the physical means of involving Saki local, restrict any further inference to the stated conditions and keep the answer in Kyoto with the actual speaker. See [Judgments](../Judgments.md) at T25cb. This version remains untested.

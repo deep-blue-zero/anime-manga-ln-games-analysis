@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V04 S18 to V09 S34, camp and Christmas only for action, retrospective references through V13 S26 with V14.5 S9 placed earlier"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.3
+study_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -69,7 +69,7 @@ One turn is especially hard to place. Three apparent voices single out Yuka. The
 
 With ten seconds left of the thirty Hayato has allowed them, Rumi is standing with her eyes closed, gripping her camera (S40 P152–270).
 
-Hachiman is about to rise from hiding and announce a practical joke. Yui stops him with a pull on his shirt. She has her eyes on Rumi. At three comes a little あの (Excuse me…). Rumi puts her hand up. The count stops. The three older students look at her. A blinding flash and repeated mechanical sounds, light enough that the boy in hiding has to work out afterward how she must have used the camera. While he is still seeing spots he hears her voice. 走れる？ (Can you run?) A direction, an injunction to hurry and several people running past (P271–289).
+Hachiman is about to rise from hiding and announce a practical joke. A pull on his shirt stops him. The hand goes unnamed. It is very likely Yui's, to judge by the way she has her eyes on Rumi. At three comes a little あの (Excuse me…). Rumi puts her hand up. The count stops. The three older students look at her. A blinding flash and repeated mechanical sounds, light enough that the boy in hiding has to work out afterward how she must have used the camera. While he is still seeing spots he hears her voice. 走れる？ (Can you run?) A direction, an injunction to hurry and several people running past (P271–289).
 
 There are two questions in the space of a few seconds. The older students were asking who would have to stay. Rumi asks whether someone can run. She has made an opening for others at a time when she could make excellent use of one herself. She may have refused to repeat her own act of abandonment. She may even have begun to repeat it and changed course. It would be a good deal harder to establish what she thought of her companions or whether she had seen through the older three.
 

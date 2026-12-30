@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S32 to V14 S36 P530 with reported duties and plans through S41 P40"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.3
+study_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -211,7 +211,7 @@ He comes in with Tobe and Hayama, giving Tobe's cheer back in a voice Hachiman c
 
 A cautious knock, permission from Yukino, a formal entrance and a familiar greeting to Hachiman mark the later meeting about a joint prom. What's the gathering for? Told what sort of person Hachiman has invited, Totsuka looks at the rest and points at himself. One of the people Hachiman won't feel bad about putting to trouble. Asked to lend the whole club including himself, he repeats the word for the extent of the request and agrees, tapping his chest. The answer is remarkably quick. There is a visible difference in the people present, above all the girl who was kept in the dark before. There is also a prior offer to call on. Neither reason for his readiness is stated (S36 P174–185).
 
-This time help from the players becomes a fact. The account of shifts and a greatly enlarged pool of labour credits Totsuka's personal standing. Members of the two sports clubs are doing physical work outside. At the event itself Yukino asks Hachiman to keep in touch with the two captains about guidance and security outside. Her instructions tell us what is expected. They stop short of reporting the result of each check (S36 P227–234,459–460, S38 P6–12).
+This time help from the players becomes a fact. The account of shifts and a greatly enlarged pool of labour credits Totsuka's personal standing. Members of the two sports clubs are doing physical work outside. At the event itself Yukino asks Hachiman to keep in touch with the two captains about guidance and security outside. Her instructions specify what is expected. They stop short of reporting the result of each check (S36 P227–234,459–460, S38 P6–12).
 
 During a break Totsuka finds himself next to Hachiman again, fanning himself in the oppressive heat of the sauna. When Tobe asks if Hachiman is going out with Yukino, Hayama and Totsuka exchange looks and sigh. Hayama taps Tobe on the head and tells him to leave it. Totsuka in a lowered voice reminds Tobe that they had talked about watching over them together, since asking would get a certain denial. Hachiman is taken aback. When he recovers well enough to penalise Tobe under the terms of a word game Totsuka joins in. He reaches his own limit in the heat and follows Zaimokuza and Tobe out. Only then does Hayama ask the question again (S36 P480–541).
 

@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V09 pickup through V12 café with separate A02.06 if selected"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.4
+model_version: OR26.5
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -64,9 +64,9 @@ Fix who can reach whom. At V09 S18 P271–279 Keika tugs at Hachiman’s blazer 
 
 ## 6. Values, Motives and Appraisal
 
-With no joint activity, first check for someone she is waiting for, someone she can enlist or something in sight she wants to share. Try 01–03 before giving her an explanation of her own feelings. A physical approach can precede reliable naming. If an invitation fails, the located object may remain unidentified even after the answer is praised. At b preserve the available cues and group movement under 04. Initiative off stage does not entitle her to break the arrangement.
+With no joint activity, first check for someone she is waiting for, someone she can enlist or something in sight she wants to share. Use 01 and 03 with the actual demonstration in 02 kept separate. A motive need not be assigned. A physical approach can precede reliable naming. If an invitation fails, the located object may remain unidentified even after the answer is praised. At b the group movement in 04 belongs to the stage arrangement. Initiative off stage does not entitle her to break the arrangement.
 
-A treat in reach can take precedence, then yield to a question about a possible quarrel, then take precedence again. Use 10–15 as the occasion arises. A claim at home can end a promising visit. Farewell after resistance need not be doleful. If departure is compulsory, distinguish how she answers from who makes it happen. She may echo an older person's odd word or catch a precise detail while apparently occupied. No extrapolation to legal knowledge, understanding of exams or ability to keep confidences. She can attend to a face, join a joke or repeat a phrase without sharing its whole point.
+At e attention to a treat gave way to a question about a possible quarrel and then returned to the treat. Keep that order local to 12–13. Use 10–11 and 14–15 only at their stated openings. A claim at home can end a promising visit. Farewell after resistance need not be doleful. If departure is compulsory, distinguish how she answers from who makes it happen. She may echo an older person's odd word or catch a precise detail while apparently occupied. No extrapolation to legal knowledge, understanding of exams or ability to keep confidences. She can attend to a face, join a joke or repeat a phrase without sharing its whole point.
 
 ## 7. Behavioral Decision Rules
 
@@ -86,13 +86,13 @@ A treat in reach can take precedence, then yield to a question about a possible 
 
 **Disconfirmation.** Habitually waiting for explicit permission at a comparable distance despite a visible and welcome partner would weaken initiative. A seat indicated only on instruction would narrow its extent.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for a bid in reach, LOW for another first meeting. D0 for the particular seat. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for a bid in reach, LOW for another first meeting. D0 for the seat Keika indicated and the space Saki made. Hachiman could see the earlier invitation through glass but could only guess at the words. Leave the object of the earlier nursery pointing open. Untested.
 
 ### Q2 — Taking the next turn in a demonstration
 
 **Applicability.** At a and c–g with a responsive older partner. Keep the object's identity, the names and the words local.
 
-**Trigger.** A distinct movement, word or answer is offered in a form she can repeat.
+**Trigger.** A movement or expression offers a model for a reply. A separate opening occurs when she hears herself mentioned in connection with something she remembers. Use 14 at f for that case.
 
 **Appraisal.** Doing something in turn appears attractive. The result need only keep the exchange going to work as play.
 
@@ -104,7 +104,7 @@ A treat in reach can take precedence, then yield to a question about a possible 
 
 **Disconfirmation.** Repeated exact reproduction without variation across comparable invitations to supply something herself would weaken the second part. Regularly declining another turn in a continuing exchange would weaken the first.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for joining. LOW for the form of reply. D0 for the volunteered score and the particular comparison. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for joining. LOW for the form of reply. D0 for the figure she reported on hearing herself named and for her comparison of the siblings. There was no immediate example of the number to copy. Its source and the actual score remain open. Untested.
 
 ### Q3 — When the visit is supposed to end
 
@@ -122,11 +122,11 @@ A treat in reach can take precedence, then yield to a question about a possible 
 
 **Disconfirmation.** Repeatedly greeting the end with immediate indifference despite an engrossing shared activity would weaken protest. Persistent distress despite a welcome alternative would narrow its proposed end.
 
-**Status and limits.** CANDIDATE_POLICY. D0 for staying attached at d. From e D1 MODERATE for possible protest. LOW for the inducement or final mood. Untested.
+**Status and limits.** CANDIDATE_POLICY. D0 at d for clinging, starting at a look, moving with Hachiman and leaving in Saki's arms. From e D1 MODERATE for a possible protest. LOW for any particular inducement or final mood. The child did not choose the timing. Untested.
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. Close C after the stage appearance in b and D after the workshop in d. For 11 require e. In the café Keika holds Hachiman's sleeve to delay him. Saki is the one who later draws him closer. The gate in A02.06 supplies no numbered decision.
 
 ### Decisions
 
@@ -135,20 +135,20 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | Rule and eligibility | Trigger, attention, move and stopping point | Basis, cost, contrary case or change to test |
 |---|---|---|
 | 01 P a onward | When waiting or wanting help and someone is available, approach and use clothing, pointing and short speech. Repeat the cue. Let the other come closer. | 22.01,07. A move back towards class can follow. He may miss the referent, Saki can anticipate it. Consistently waiting for explicit invitation in equally accessible company would weaken. Limit to the observed settings. |
-| 02 O a | To a simple demonstrated distinction, copy, then answer the changed question with fingers and a count. An enthusiastic answer can end the game even if the older player is still lost. | 22.01. No check on the count or assignment of the drawing. A different viewpoint or absence of demonstration would limit. No general arithmetic estimate. |
+| 02 O a | Keika copied a distinction she had been shown and answered the changed question with her fingers and a count. Hachiman praised her without settling which drawing she meant. | 22.01. No check on the count or assignment of the drawing. A different viewpoint or absence of demonstration would limit. No general arithmetic estimate. |
 | 03 P a onward | On a clear signal from Saki, rush, call and take contact. Respond to an introduction cue readily. An unfamiliar sound can provoke repetition and an unguarded opinion. | 22.02,06–07. Saki corrects, Hachiman may agree. No certainty about meeting every stranger. Consistent refusal of introduction in comparable company would weaken. |
-| 04 O b | In costume follow the public arrangement with other children. Distinguish the role on stage from the distribution in the hall. | 22.03. Public exposure, no volunteered choice or proof she could direct the sequence. Without cues no projection. |
+| 04 O b | In costume she took her place on stage with other children. The distribution in the hall was separate. | 22.03. Public exposure, no volunteered choice or proof she could direct the sequence. Without cues no projection. |
 | 05 P c onward | On recognition name the person in the form already used, point or move close. If the other person turns a correction into repeatable play, try it back. An objection need not prevent another try if the movement continues. | 22.02,04,06. Risk of hurting, surprise or discomfort. Saki intervenes. A consistent correction with no reciprocal offer could end it. Recognition without inclination to play in a changed mood remains possible. |
-| 06 O c | When the carer questions play, claim the active part, stay attached and invite her in as her expression changes. Submit to separation when she emphatically declines and takes hold. | 22.04. The claim can spare the older boy embarrassment without evidence that was the design. Continuing over the carer's direct intervention would limit. |
+| 06 O c | When Saki asked about the play, Keika said she was playing for Hachiman's benefit. Still attached to him, she invited Saki to join in. Saki declined and physically separated them. | 22.04. The claim can spare the older boy embarrassment without evidence that was the design. Continuing over the carer's direct intervention would limit. |
 | 07 P c onward | In an exchange with older visitors, straighten and give a fuller formula after a fragment. Check with Saki on an unexpected question, answer with a salient recent pleasure and elaborate the specific taste if somebody engages. | 22.05. Misunderstanding can continue. Hachiman guesses where the formula came from. A consistent rejection of rice with that sauce would weaken the preference beyond this meal. O for the particular formula. |
-| 08 O c–d | Participate under guidance, then cue Saki, present the bag on receipt and give credit after praise. | 22.04–05,07. Actual work and actual offer. Cannot identify authorship from appearance. No evidence for independent purchase, solitary preparation or what would happen without help. |
+| 08 O c–d | She worked under guidance. Later she tugged at Saki, received the bag, presented it to Hachiman and gave Saki credit after praise. | 22.04–05,07. Actual work and actual offer. Cannot identify authorship from appearance. No evidence for independent purchase, solitary preparation or what would happen without help. |
 | 09 P d onward | Try new names against familiar ones. With a suggested solution, repeat or use another conspicuous part of the introduction. Voiced assent precedes the first adoption, a nod the departure from the second suggestion. | 22.02,06. Costs surprise or correction. The same repair works once and fails immediately. Invariable adoption across fresh pairs would weaken. Do not generate deliberate rudeness by default. |
-| 10 P e onward | With familiar person behind a barrier, point and beckon despite a possible check. Once close make the invitation unambiguous by indicating the place. When a relevant object is to hand, announce and display it. | 22.01–02,08. Discomfort to elder, hand lowered. O for place and card. Persistent reliance on verbal prompts alone despite opportunity would weaken. No knowledge of brand strategy. |
+| 10 P e onward | With familiar person behind a barrier, point and beckon despite a possible check. In the café she indicated the place and later displayed a card. | 22.01–02,08. Discomfort to elder, hand lowered. O for place and card. Persistent reliance on verbal prompts alone despite opportunity would weaken. No knowledge of brand strategy. |
 | 11 P e onward | Hearing that somebody must go, tighten hold or complain. At an opening lean back in. When departure really comes, respond to company on the way or a concrete reason at home. Can part cheerfully. | 22.07–08,12. A glare may startle, Saki can carry her. The other person may be the one leaving. Holding on through all efforts to help would weaken. Give the timing to those who control it. |
-| 12 O e | A visible treat becomes available. Affirm, voice liking and pat. Answer an instruction with a promise about whom to pat. Agree to the secret and imitate its sign where the excluded person can see. | 22.09. Conspicuous failure to conceal. Saki objects to Hachiman's teaching. No subsequent test of the promise. A quiet successful secret under other conditions would limit. No general secrecy or comprehension of the older boy's reasoning. |
-| 13 O e | When two familiar voices fall quiet after a correction, break off eating, look between speakers, ask for peace. Accept reassurance with immediate care. Return to what she was doing. | 22.09. Some distress. No need for resolution or evidence she knows the argument. Sustained conflict, no answer or an unfamiliar party would change the question. |
+| 12 O e | Offered the pastry, she agreed, voiced affection and patted Hachiman. She made a promise about whom to pat. She agreed to a secret and copied its sign in sight of Saki, the very person it was supposed to exclude. | 22.09. Conspicuous failure to conceal. Saki objects to Hachiman's teaching. No subsequent test of the promise. A quiet successful secret under other conditions would limit. No general secrecy or comprehension of the older boy's reasoning. |
+| 13 O e | After the correction the two older voices fell quiet. Keika stopped eating, looked between them and asked them not to fight. Saki reassured her and wiped her face. Keika resumed eating. | 22.09. Some distress. No need for resolution or evidence she knows the argument. Sustained conflict, no answer or an unfamiliar party would change the question. |
 | 14 P f onward | When named within hearing on a topic with a remembered detail, supply that detail. A gesture or conspicuous word offers another way of joining without elaboration. | 22.06,09–10. Risk of unwanted disclosure. O for number. Independent recognition or rehearsal uncertain. Failing to join in despite a known simple detail and explicit prompt would weaken. No general memory estimate. |
-| 15 P g | Join a conspicuous greeting, look hard at a visible likeness and volunteer it. After a reaction, recast with a striking word. In reply to praise, offer some back. | 22.07,11. Concern or embarrassment to others. No proof of training, intent to embarrass or automatic reciprocal poke. O for the comparison and wording. A consistent lack of return to an equivalent compliment would weaken. |
+| 15 P g | Join a conspicuous greeting or reply to praise in kind. Here she remarked on a resemblance and then recast the comparison after a reaction. | 22.07,11. Concern or embarrassment to others. No proof of training, intent to embarrass or automatic reciprocal poke. O for the comparison and wording. A consistent lack of return to an equivalent compliment would weaken. |
 
 ## 8. Speech, Voice and Register
 
@@ -186,11 +186,11 @@ At the gate past mid-April after her brother's entry. [Watari's story](../A02sca
 
 | Key and interval | Move including voice | Limit and test |
 |---|---|---|
-| A1 · B280 to start of B282 | Recognize Komachi, call bare name, wave and run. At eye level, blink and nod under explanation of possible lost time with Saki. そうなんだ (oh, is that so). Let distress show. | 22.A1. The nod costs no undertaking. The older sister reaches out. Less distress under a less threatening account would be compatible. |
-| A2 · B282 embrace to B283 change of subject | Accept comfort. At an encouraging alternative, laugh, puff up, draw out たーくん (Tā-kun), then concede with しかたない (can't be helped). Answer his anxious question with a glance and one word. Join criticism. | 22.A1–2. Startles him. Keep who is imitated open. A free selection among carers or a follow-up without the suggestion would distinguish preference. |
-| A3 · B283 shared play through B286 departure | At talk of acting out a show, identify a figure, report play with Saki and appeal directly for confirmation. When Komachi praises her brother, respond with her own example. Use けーか (Kēka, own name) and like the impressive version of him. | 22.A2. Saki hides her face. Taishi is moved. Komachi supplies a category, Keika supplies tennis. Neither a standing verdict on him nor a detailed account of their game. |
+| A1 · B280 to start of B282 | She recognized Komachi, called her by her bare name, waved and ran. As Komachi explained at eye level that she might have less time with Saki, Keika blinked and nodded. そうなんだ (oh, is that so). Her eyes filled. | 22.A1. The nod costs no undertaking. The older sister reaches out. Less distress under a less threatening account would be compatible. |
+| A2 · B282 embrace to B283 change of subject | She received comfort from Komachi. At the suggestion of a substitute she laughed, puffed up, drew out たーくん (Tā-kun), then conceded with しかたない (can't be helped). She answered Taishi's anxious question with a glance and one neutral word. The favorable inference was his. She joined in criticizing him too. | 22.A1–2. Startles him. Keep who is imitated open. A free selection among carers or a follow-up without the suggestion would distinguish preference. |
+| A3 · B283 shared play through B286 departure | When the talk turned to acting out a show, Keika probably identified a figure. She reported playing with Saki and asked her to confirm it. In response to Komachi's praise of her own brother she gave an example of her own. She used けーか (Kēka, own name) and expressed liking for Taishi at his impressive best. | 22.A2. Saki hides her face. Taishi is moved. Komachi supplies a category, Keika supplies tennis. Neither a standing verdict on him nor a detailed account of their game. |
 
-Protect the order even if a user asks for her preference. Distress precedes substitution, reserve precedes praise and household logistics never settle. D0 HIGH for words and acts, MODERATE for alertness to comparison, LOW D1 for the precise response to another suggestion. D2–D3 OPEN for choosing another carer, sustaining a change at home, the model for her imitation or evaluating performance in a new sport.
+Preserve the order in any judgment about preference. Distress precedes substitution, reserve precedes praise and household logistics never settle. D0 HIGH for identified words and acts, MODERATE for the brief identification at B283 and for alertness to comparison. An analogy with another suggestion has LOW support and supplies no next reply. D2–D3 OPEN for choosing another carer, sustaining a change at home, the model for her imitation or evaluating performance in a new sport.
 
 ## 13. Validation and Revision History
 
@@ -199,3 +199,5 @@ Record the version, witness, position, reach and guidance, visible interest, wor
 OR26.3 · 30 December 2026. [ReadM13](../ReadM13.md) considered the first portrait. [FidM13](../FidM13.md) and [RivM13](../RivM13.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54b](../FidEd54b.md) and [RivEd54b](../RivEd54b.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Preserve Saki's physical role in separation and her separate part in the café. Distinguish an exact report from a demonstrated number. Leave the shortest identification in A02.06 less secure than Keika's own account of play. See [Judgments](../Judgments.md) at T25ce. This version remains untested.

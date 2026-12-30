@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S24 to V14.5 S19 in story order"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.4
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -45,7 +45,7 @@ Service to others recurs alongside a concern about what people will lose if they
 
 ### Select the encounter before applying a rule
 
-The letters identify intervals including their starts and excluding the indicated next start. The two parts of l separate occasions on either side of the choice within E. They divide the evidence **within** the older periods. At a change inside a scene apply only the knowledge and feedback already acquired. Changed selections in a repeated encounter do not count as independent evidence.
+The letters identify intervals including their starts and excluding the indicated next start. The two parts of l separate occasions on either side of the choice within E. They divide the evidence **within** the older periods. At a change inside a scene apply only the knowledge and feedback already acquired. Changed selections in a repeated encounter do not count as independent evidence. At B enter b through V04, omitting the earlier judo setting of V07.5 until C. At the choice stop before l2. At the close of E include l2 and m through V14 S41, omitting the references in both to V14.5. V14.5 adds no evidence at E even where a report looks back.
 
 | State | valid_from | valid_until | Change cause and accessible facts |
 |---|---|---|---|
@@ -61,7 +61,7 @@ The letters identify intervals including their starts and excluding the indicate
 | j | V13 S26 P466 | k | CONTEXT. The park isolates the two boys. P490 corrects an account of failure. P507 urges engagement. P509 returns the burden. P511 admits ownership. P518 still challenges the method. Only at P543 does the relevant term reach him here. |
 | k | V13 S27 P3 | l | KNOWLEDGE. Direct access to Hayama’s thought. He tests a deduction at P34–40 and hears confirmation at P41. REVEALED_NOT_NEW for his account of displaced atonement. UNRESOLVED for a lasting change in how he will act on it. |
 | l1 | After the café | l2 | CONTEXT. At graduation he asks an open question about a search. Hachiman asks what. Later, after Hachiman tries to close the subject, Hayama remarks that this time he has omitted that question. Hayama goes on to say that Haruno has come to see Hachiman’s decision too. Treat that as his confident estimate (V14 S20 P59–63,93–110). Neither the pair's roadside choices nor the subsequent joint work are available. |
-| l2 | V14 S32 after P461 | m | CONTEXT. The pair have answered one another. Keep the content outside his knowledge until evidence reaches him. The joint work gives him another role. At M14.36g everyone present hears Tobe. At M14.36h only Hayama hears P537. The report from M145.13b belongs in the gap before the next term. |
+| l2 | V14 S32 after P461 | m | CONTEXT. The pair have answered one another. Keep the content outside his knowledge until evidence reaches him. The joint work gives him another role. At M14.36g everyone present hears Tobe. At M14.36h only Hayama hears P537. Only with V14.5 admitted retrospectively can the report from M145.13b enter the gap before the next term. |
 | m | V14 S41 new class | V14.5 S19 P35 inclusive for this use | RELATIONSHIP. Proximity and easier pauses by Hachiman’s account. M145.19a overlaps M14.41c. M145.13b belongs earlier and contains conflicting reports. No state of proven intimacy or durable reform. |
 
 ## 5. Situational Modifiers
@@ -92,7 +92,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 **Disconfirmation.** Habitual abandonment of training for a routine outing despite an acceptable alternative, or consistent refusal of any accommodation.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for negotiation. D0 for each interruption and the work actually missed. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for negotiation. D0 for the interruptions and Hachiman's account of the cost of an interview. The full amount of practice lost remains OPEN. Untested.
 
 ### Q2 — Preserve a familiar circle
 
@@ -110,7 +110,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 **Disconfirmation.** Repeatedly choosing an immediate break over an available way to preserve the same relationships without a competing obligation.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for trying to preserve contact. D0 for displacement, the warning and the timing of advice. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for trying to preserve contact. D0 for the change of group, warning and timing of advice. His account of Ebina's position cannot establish her wishes or the lasting success of the arrangement. Untested.
 
 ### Q3 — Check the scope of a request
 
@@ -128,7 +128,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 **Disconfirmation.** Readily pledging the same resources to incompatible undertakings after acknowledging both, or treating any hint of difficulty as an assignment to him.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for limiting an offer. D0 for the exact settlement and any work by others. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for limiting an offer. D0 for the acts, permissions and refusals on each occasion. No completion by others follows from his agreement. The V13 refusal includes personal as well as official assistance. Untested.
 
 ### Q4 — Challenge the cost of a method
 
@@ -146,7 +146,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 **Disconfirmation.** Consistently praising the same public humiliation once its cost is in view. Further insistence that Hachiman must discharge the old debt would change the reading after j.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for questioning the method. D0 for force, apology, displacement of regret and the decision to contact Haruno. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for questioning the method. D0 for force, apology, his later account of the burden he displaced and his approach to Haruno. These examples establish no sequence to repeat. Untested.
 
 ### Q5 — Withhold an answer others could use
 
@@ -164,7 +164,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 **Disconfirmation.** Ready, full disclosure for the same inquirers while they are still exerting comparable pressure.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for restricting an answer. D0 for the initial, denial and deduced course. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for restricting an answer. D0 for the initial and the denial. The initial leaves the person unidentified. Hachiman deduces the course. Hayama has made no declaration of it here. Untested.
 
 ### Q6 — Resist the division of credit
 
@@ -182,7 +182,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 **Disconfirmation.** Repeated assent to the same dismissal of useful work, or endorsement of the account that he wants to sever these ties.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for challenging the comparison. D0 for the competition and the explanation of his own stake. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for challenging the comparison. D0 for the competition and his tentative explanation of his stake. A wish for an equal need not account for each earlier compliment. Untested.
 
 ### Q7 — Interrupt exposure before a group
 
@@ -200,7 +200,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 **Disconfirmation.** Repeated invitations to Tobe to keep pressing under the same exposed conditions. Passage of contact details at M14.20c already defeats a promise of general confidentiality.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for checking an intrusion. D0 for returning to the same question himself. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for checking an intrusion. D0 for returning to the question after the others leave in V14. He has no demonstrated knowledge of the locker transfer in V06.5. Untested.
 
 ### Q8 — Allow a pause or carry a conversation
 
@@ -222,7 +222,7 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. In particular compare 04, 08 and 09 with Q4. Force and a call to Haruno remain local even when an objection to a method is plausible elsewhere.
 
 The rules below inherit the intervals shown. P means CANDIDATE_POLICY. O means OBSERVED, a local exception or option only. Keeping an O visible can be decisive when declining an absolute forecast. Confidence is HIGH for the specified witnessed actions, MODERATE for a close application of P. An O alone cannot support a new application. No mechanical order of deliberation is implied.
 
@@ -231,12 +231,12 @@ The rules below inherit the intervals shown. P means CANDIDATE_POLICY. O means O
 | 01 P a–m | A valued invitation conflicts with practice or a current duty. Seek an accommodation. Try another time or a shorter contribution, giving notice where possible. A concrete claim of immediate need or conflict among those present can interrupt the current commitment. | M01.24a P32–77, M075.28a–b and M105.21f. Easing tension between Yui and Miura fits the first offer. He goes quiet when it returns. In judo he follows after Miura takes Iroha away (V07.5 S28 P626–671). Even a family commitment can remain opaque and a substitute unseen (V09 S12 P119). Repeated abandonment of practice for an ordinary outing would reverse the preference. |
 | 02 P a–m | Friends’ access to one another seems to depend on him. Favor a continuing arrangement over identifying someone to exclude. If his own place is the obstacle, he can accept displacement before securing another place. If a declaration threatens irreversible loss to two friends, favor delay and risk putting someone else under pressure. | V02 S22 P157–174, S24 P266–275 and P296–348 and M07.36b P180–235. Distinct stakes make the second application narrower. M04.38a permits a threatening exercise in hopes of solidarity. Ordinary attachment to the present is sufficient in Kyoto. Willing destruction of the same valued ties merely to get a clean decision would count against this. |
 | 03 P a–l | A familiar person asks for practicable help. Offer a bounded trial even with reservations, check who has authority or can actually do the work. If the end is acceptable and the proposed means conflict with an existing undertaking, separate those two answers. | M02.34a, M06.37b, M13.26c. Yui can get him to try, or to attend, without securing the outcome. The festival proposal is his own. At V09 S19 P41–75 he asks Hachiman to look after Iroha while declining to take over. He expressly denies a request to himself. Time pressure or the wish to impress can explain an individual offer. Unconditional pledge of the captains’ resources to both sides after learning of the conflict would defeat the distinction. |
-| 04 O b, c, e | In b, a match needs a participant. He can physically press Zaimokuza to join while greeting him pleasantly. In c, after failed persuasion, time pressure and an apparent cruelty, he can use sudden force. In e, he can use a humiliating comparison in an apparent effort at redress. | M075.28a P443–455 gives no injury to repair. M06.39a P187–206,225–267. A grip ends at Sagami’s intervention. M08.21b–d. The prior summons supports preparation more strongly than a script. Yukino and Yui can leave. Hachiman's protest afterward cuts off one topic but leaves the argument open. M02.22a favors settlement. Evidence of agreed staging or a fresh comparable response after an explicit veto could change the reading. No routine violence. |
+| 04 O b, c, e | At judo Hayama greeted Zaimokuza pleasantly and helped press him physically into participation. On the roof after persuasion failed, with time short and apparent cruelty before him, he seized Hachiman. On the later outing he made a humiliating comparison, possibly in an attempt at redress. | M075.28a P443–455 gives no injury to repair. M06.39a P187–206,225–267. A grip ends at Sagami’s intervention. M08.21b–d. The prior summons supports preparation more strongly than a script. Yukino and Yui can leave. Hachiman's protest afterward cuts off one topic but leaves the argument open. M02.22a favors settlement. Evidence of agreed staging or a fresh comparable response after an explicit veto could change the reading. No routine violence. |
 | 05 P c–l | When he sees Hachiman making one person bear a serious cost, expect an objection, apology or test of motive. Dependence on Hachiman’s ability can win before a result. The objection can follow in private or precede the outcome as in the park. | M06.39a, M07.36b and M07.38a P105–109, M08.21d, M13.26e. Guilt and rivalry can contribute as much as concern. At V06.5 S22 P207–253 he can see public distress without any demonstrated knowledge of who moved the rubbish. M105.21f and M11.19a permit praise and banter instead when the work itself is welcome. Unqualified approval after seeing the same public humiliation would weigh against this. |
 | 06 P b–l | Pressed to name an attachment or a track others want to use for their own plans, ration information. A fragment, refusal, counterquestion or teasing hypothetical can keep the exchange alive. Further provocation from Hachiman may expose feelings about him while the requested answer stays indirect. | M04.30a, M10.22b, M10.30a P246–321. A denial still gives Hachiman grounds for deduction. At M10.30b Hayama willingly names two supporters in public. An unforced choice may be unavailable even privately. Direct, ready disclosure under the same peer pressure would weaken this. |
 | 07 P c–l | When Hachiman underrates himself or installs Hayama as the good one, question the contrast. From f allow an explicit admission of personal interest in praise. In the race at g take winning seriously and resist an instruction offered as insight into him. | V06 S28 P50–61, M08.21d, V09 S32 P324–335, M10.30a P306–348, M10.31b P100–119. The tentative account of wanting an equal makes sincere praise possible. M11.19a P270–281 permits sincere appreciation while leaving open exactly whose interests he sees served. Ready acceptance of Hachiman's story of severance or abandoning a recoverable race for him would disfavor this local forecast. |
-| 08 O i–k | A report of Yukino insisting on managing alone recalls childhood. Seek confirmation, make a separate occasion, correct his own history and press Hachiman to commit. After the refusal, recognize the debt as his own yet continue to question the method. | M13.26c–f and M13.27a–b. The last challenge does not explicitly assign the debt again. Pressure, repair and envy all have evidence. M12.20c welcomes change. A renewed demand specifically grounded in the old debt or restraint in a comparable situation would help decide future direction. Neither has been seen. |
-| 09 O k | A conspicuous word from Hachiman suggests Haruno's involvement. Despite reluctance contact her, make a spare request, wait, query and press past a perceived warning. Do not credit him with the answer until she confirms. | M13.27a–b P8–50. He says to himself that three people need an answer to move on (P9). His pleasure in believing he alone understands her (P48–49) gives weaker grounds for making such reassurance an initial aim. The waiting can reflect custom. Haruno can interrupt and disagree. A different source of the term or explicit denial would defeat this inference and require reassessment. |
+| 08 O i–k | The report of Yukino's insistence on managing alone recalled childhood. He sought confirmation, found an occasion apart, corrected the account of his own past and pressed Hachiman to commit. After resistance he acknowledged his own debt and still questioned the method. | M13.26c–f and M13.27a–b. The last challenge does not explicitly assign the debt again. Pressure, repair and envy all have evidence. M12.20c welcomes change. A renewed demand specifically grounded in the old debt or restraint in a comparable situation would help decide future direction. Neither has been seen. |
+| 09 O k | A word from Hachiman suggested Haruno's involvement. Despite reluctance Hayama contacted her, made a brief request, waited, questioned her and pressed past what he took for a warning. Only her reply at P41 confirmed his deduction. | M13.27a–b P8–50. He says to himself that three people need an answer to move on (P9). His pleasure in believing he alone understands her (P48–49) gives weaker grounds for making such reassurance an initial aim. The waiting can reflect custom. Haruno can interrupt and disagree. A different source of the term or explicit denial would defeat this inference and require reassessment. |
 | 10 P c–m | Among friends treat a public intrusion as interruptible. Redirect the noisy speaker, offer a joke, task or practical next move. Keep the private return to a question he stopped at D0. Privacy of setting can support pressure. | M065.22a P230–241, M09.19d and V09 S19 P48–75, M14.20b and M14.36g–h. Annoyance or efficiency can explain the removal of Tobe. Only the sauna has this exact shift from checking a question to asking it himself. M14.20c contradicts general confidentiality. In M08.21b–c he creates a public ordeal himself. Inviting Tobe to persist in the same exposed circumstances would count against the public restriction. |
 | 11 P c–m | In low-demand company with Hachiman allow quiet. When extra listeners are struggling with a pause, help carry the exchange. A specific concern can override this tolerance even if Hachiman wants to stop. | V06 S23 P39–41, M11.19a, M145.19a. The last group repair also involves Ebina. Hachiman may underestimate how much Hayama listens. M14.20b resists dismissal. At V10 S17 P123–129 he drops a question about a gift after an evasive reply. Repeated insistence on talk in comparable quiet breaks with no pending issue would weaken this. |
 
@@ -285,3 +285,7 @@ Before answering, record state, current obligation, control of the situation, pr
 OR26.3 · 30 December 2026. [ReadM08](../ReadM08.md) considered the first portrait. [FidM08](../FidM08.md) and [RivM08](../RivM08.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54d](../FidEd54d.md) and [RivEd54d](../RivEd54d.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Separate the denial in the race from the course Hachiman deduces. Keep judo outside B, the later report outside E and three observations local. See [Judgments](../Judgments.md) at T25cd. This version remains untested.
+
+OR26.6 · 30 December 2026. Include the joint work and the V14 S41 class evidence at the close of E. In the preceding history the excluded later report is from V14.5. See [Judgments](../Judgments.md) at T25cg. This version remains untested.

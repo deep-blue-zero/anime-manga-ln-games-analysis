@@ -16,7 +16,7 @@ continuity: Watari supplementary witness · A01.06
 source_boundary: A supplement only as identified · A01.06
 temporal_boundary: "A01.06 only · the April night from journey home through departure beyond the gate"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.3
+model_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -82,7 +82,7 @@ First identify the precise object of a request. Weigh availability and cost with
 
 **Disconfirmation.** An immediate demand for particulars after an equally evasive account, or repeatedly talking over a comparable answer once directly involved, would weaken the respective branches.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for waiting with Yukino. LOW for the next words. D0 for the cup, fist, tap and timing of comfort. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for waiting with Yukino. LOW for the next words. D0 for the cup, fist and tap. Haruno reached Yukino before he could offer comfort. This delay leaves his likely timing on a further occasion OPEN. Untested.
 
 ### Q2 — Separating permission from the next expense
 
@@ -122,7 +122,7 @@ First identify the precise object of a request. Weigh availability and cost with
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. One evening supplies the examples. The succession of permissions is especially poor evidence for agreeing in advance to a further expense.
 
 ### Choices
 
@@ -130,18 +130,18 @@ Local P means CANDIDATE_POLICY within this family. Local O means OBSERVED on thi
 
 | Key and window | Condition and response | Warrant, cost and test |
 |---|---|---|
-| 01 O a | Coming home through a familiar service, notice the competence that makes inattention possible. Offer a near automatic farewell, answer a bow economically. | F01.01. His own uncertainty prevents an exact sequence of words. Unfamiliar service could demand fuller attention. |
-| 02 O b | At formal welcome thank and decline. Faced with smiling persistence, give the coat and retain the bag. | F01.02 P49–58. Explicit habit and wish to spare her. Stubbornness his own alternative. A real need for help would test it. No general refusal of service. |
+| 01 O a | On the way home he remarked on the driver's skill in making it possible to pay so little attention. He recalled an almost automatic farewell and a brief response to a bow. | F01.01. His own uncertainty prevents an exact sequence of words. Unfamiliar service could demand fuller attention. |
+| 02 O b | At the welcome he gave thanks and declined help. At smiling persistence he handed over his coat and retained his bag. | F01.02 P49–58. Explicit habit and wish to spare her. Stubbornness his own alternative. A real need for help would test it. No general refusal of service. |
 | 03 P b onward | Something seems wrong with the ordinary signs of family life. Compare what is missing as well as present, consider a harmless explanation and a personally costly one, postpone exposure without expressly refusing an audience. | F01.03, P71–95,247–253,307–314. The cat guess and Hayato are local. May miss relevant detail or allow another to set terms. Direct question or danger can end discretion. |
 | 04 P b onward | At mixed hints and no direct address, wait for a gap. Try a broad question before invoking what was reported. Keep face and bodily composure separate. Permit deliberate failure to notice a poor cover where interference could injure privacy. | F01.04,07, P120–134,249–260,292. Rattling cup and household witnesses. The daughter can evade and the elder can defeat this protection. A direct claim on him changes priority. |
 | 05 P c onward | A request from a daughter. Attend to what was actually asked, check wife's manner for objection. For an available apartment consider present use. In Haruno's return the attraction of her presence is already clear. A gap can invite a decision even on an incomplete account. Allow a near identical formula for two permissions. | P133–142,174–193. Inference from absence may fail. Difficulty pressing for more before assent. No need to infer complete helplessness or favouritism. A substantial unprovided cost or explicit continuing veto tests this move. |
-| 06 O c | On late disclosure of a costly plan away, react bodily, check previous knowledge, seek a steer. Try the earlier provision, then money, then possession of an asset. Yield only the possibility of a future transfer. | P142–173. His own desire for company exceeds his reliance on cost. Weak objections invite correction. No actual finding of affordability. A funded shorter course would test the priority. |
-| 07 O d | A usually articulate daughter hesitates. Check whether this is what she wanted to say, wait and swallow the immediate assent. State a practical absence of need, use 05 and value the response even while wishing she would stay. | P174–198. The girl keeps more to say, another questions necessity, rental opportunity remains. A costed appeal with no available resource might produce 06 instead. |
-| 08 O e | A look asks for support against a criticism he too once received. Privately discount the danger. Offer limited restraint at the risk of satisfying neither side. | P219–232. Earlier smoking and mahjong are memories. The cost calculation comes from his wife. A settled serious academic problem or direct request would alter the grounds. |
+| 06 O c | At the late disclosure of a plan to go abroad he reacted physically, checked who had known and sought guidance. He raised the earlier provision, money and ownership of an asset. He conceded only the possibility of a later transfer. | P142–173. His own desire for company exceeds his reliance on cost. Weak objections invite correction. No actual finding of affordability. A funded shorter course would test the priority. |
+| 07 O d | He asked whether the apartment was what Yukino had wanted to discuss, waited and held back an immediate assent. He explained the lack of practical need for the room, gave permission as in 05 and valued her response even as he wished she would stay. | P174–198. The girl keeps more to say, another questions necessity, rental opportunity remains. A costed appeal with no available resource might produce 06 instead. |
+| 08 O e | He took a look as a request for support under a criticism he remembered facing himself. Inwardly he discounted the danger. He urged a measure of restraint at some risk of satisfying neither side. | P219–232. Earlier smoking and mahjong are memories. The cost calculation comes from his wife. A settled serious academic problem or direct request would alter the grounds. |
 | 09 P e onward | On an alarming insinuation, fail to speak, take tea and try the account that permits discretion. At visible upset the first check on the bodily response may come from his wife. Turn at her intervention and renew the resolve to exercise restraint. He can be too slow to offer comfort. | P238–275, F01.07. O for freezing, mouth moving, fist and tap. The back that jumps is Yukino's. Comic violent language stays inside. No proof that he would always accept intervention. Actual danger outside. |
 | 10 P f | Once directly involved, address the daughter herself, then wait through the hard part. A considered and happy answer can obtain acknowledgment before he has worked through its cost. | P289–306 and 179–191. Pressure on a hesitant daughter, qualification of the promise. Another person making the introduction in her place would test reliance on her own answer. |
 | 11 P f | Acknowledgment exposes him to a demand for a date even when the daughter herself has excluded an immediate meeting. Leave the timing imprecise, invoke demands on time. A spouse can anticipate the evasion. Ask why she decides without claiming to have refused. | P307–316, compare P80–95. O for his actual objection about who decides. His reported workload has eased. No established absence of work. A real fixed conflict or both young people present could demand a clearer reply. |
-| 12 O f | At renewed wrangling, once no longer addressed, check the clock, prepare quickly and slip out alone, quiet even underfoot. Imagine a common interest with the rival. | F01.09 P323–352. Solitude sought at cost of leaving. No proof of drink taken, stagger, actual alliance, meeting, later change of habit or use of this exit in a dispute that still requires him. |
+| 12 O f | When the argument resumed without him he checked the time, prepared quickly and slipped out alone, quiet even underfoot. He imagined a common interest with a possible rival. | F01.09 P323–352. Solitude sought at cost of leaving. No proof of drink taken, stagger, actual alliance, meeting, later change of habit or use of this exit in a dispute that still requires him. |
 
 ## 8. Speech, Voice and Register
 
@@ -177,3 +177,5 @@ His strongest apparent act of generosity also fits convenience. The apartment is
 Record version, witness, interval, initiating person, exact object known, material and emotional costs, whether someone else objects and what crosses from thought into speech. Name the nearest failed move. Stop before any unshown resolution. The principal checked S25 through P352 including the Japanese for both permissions, the recommendation, threat and closing typography. See [Run](../Run.md) for the separate review and outstanding validation.
 
 OR26.3 · 30 December 2026. [ReadM17](../ReadM17.md) considered the first portrait. [FidM17](../FidM17.md) and [RivM17](../RivM17.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
+
+OR26.4 · 30 December 2026. Keep the timetable for the introduction open and the two permissions distinct. His missed opportunity to comfort Yukino supplies no fixed delay. See [Judgments](../Judgments.md) at T25cd. This version remains untested.

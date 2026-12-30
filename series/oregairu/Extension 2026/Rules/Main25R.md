@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V09 Christmas preparations through joint-prom work and optional A04.07"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.4
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -73,8 +73,8 @@ At the meeting board the immediate task is clear. A schedule approaching its nex
 ### Choosing between claims
 
 - Use 01 only conditionally, 02 even without it. In a shared job separate taking over a discrete action from offering a suggestion. At b the move to the board is hers. For the choice of play even a strong attribution supplies just one proposal. Use 04 only by report. Preserve the timing of the president's credit. No demonstrated tendency to seize a conspicuous part or ongoing right to control a job once shared.
-- If a senior's conversation is delaying a move, 09 is stronger than an inference of silence from manner. Proximity, timing and a shared destination allow the truncated request. Where information is missing, try 10. She can ask for attention herself before she offers the information. Preserve the order of the questions and her opportunity to speak. A familiar corrective reminder can expose a friend. Avoid granting her the friend's private reason for pretending to remember. If somebody else can do the task but may lack a way to recognise the people concerned, 11 can supplement 10. Use the actual relationship. Do not give a stranger the same address, imply the task requires two people or convert the practical benefit into her entire motive.
-- At l take 12 seriously alongside 07. She can be bothered and still be part of what is bothering people. No decision to defy the chair or power to release a student follows from the whispered comment. No assent follows from continued presence. A direct request for help from a boy trying to leave would create a conflict about which there is little evidence. At m model appearance, even if the earlier table were left out altogether.
+- If a senior's conversation is delaying a move, 09 is stronger than an inference of silence from manner. Proximity, timing and a shared destination allow the truncated request. Where information is missing, try 10. She can ask for attention herself before she offers the information. Preserve the order of the questions and her opportunity to speak. Here the familiar reminder risked exposing a friend. Avoid granting her the friend's private reason for pretending to remember. If somebody else can do the task but may lack a way to recognise the people concerned, 11 can supplement 10. Use the actual relationship. Do not give a stranger the same address, imply the task requires two people or convert the practical benefit into her entire motive.
+- At l compare 12 with 07. She showed disquiet while helping keep the boys there. No decision to defy the chair or power to release a student follows from the whispered comment. No assent follows from continued presence. A direct request for help from a boy trying to leave would create a conflict about which there is little evidence. At m the appearance stands independently of the earlier meeting.
 
 ## 7. Behavioral Decision Rules
 
@@ -94,13 +94,13 @@ At the meeting board the immediate task is clear. A schedule approaching its nex
 
 **Disconfirmation.** Missing several equally visible opportunities despite knowing the time or the names and having room to speak would weaken the expectation. Insisting on control once the senior resumed would change its limit.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for a small intervention by j. D0 for the precise correction, reminder and transfer of writing. D2 LOW for a correction that puts a friend’s standing at risk before outsiders. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for a small intervention by j. D0 for taking over at the board, the unfinished reminder to move and the names offered in the search. Hachiman wrote again. Iroha's later errors leave correct uptake uncertain. The remark about classmates probably concerns Iroha's class. The secretary's own class remains open. D2 LOW for a correction that puts a friend’s standing at risk before outsiders. Untested.
 
 ### Q2 — Offering help to the deputy
 
 **Applicability.** From f with the deputy under a load and at k once the search is his. The earlier outing supplies context only.
 
-**Trigger.** She is near enough to see the strain or knows that he may lack the means to recognize two pupils.
+**Trigger.** She can see a colleague under strain. In the search he admits difficulty, she offers names and he accepts the task. Only then does she offer to join him.
 
 **Appraisal.** Help can answer a practical need while allowing company. Closeness is already apparent at e and f. At V14 S31 P76–78 the familiar form of address surprises Iroha.
 
@@ -116,7 +116,7 @@ At the meeting board the immediate task is clear. A schedule approaching its nex
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. Begin the firm office evidence in b. Keep a and g conditional. End C in c and D in f. At the choice stop after the questioning in l. E continues through the group appearance in m. At m the appearance of the group supplies no shift for this officer. The A04.07 refusal and the undertaking to be careful are distinct.
 
 ### Decisions
 
@@ -124,19 +124,19 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 
 | Rule and eligibility | Trigger, attention, move and stopping point | Basis, cost, contrary case or change to test |
 |---|---|---|
-| 01 O a only | IF the same officer, answer the older boy's inquiry about news with the limit of what has already been tried, check the two listeners, suggest club activity. At P20 部活 (club activities) allows practice. Hachiman supplies the link to soccer at P21. | 25.01. MODERATE identity at best. Cost of volunteering an uncertain explanation. Hachiman acts. No reply from president, confirmed reason, preference for email or demonstrated earlier friendship. |
+| 01 O a only | The girl, possibly the secretary, answered the deputy's inquiry with what she had already tried. She glanced at both listeners and suggested club activity. At P20 部活 (club activities) allows practice. Hachiman supplies the link to soccer at P21. | 25.01. MODERATE identity at best. Cost of volunteering an uncertain explanation. Hachiman acts. No reply from president, confirmed reason, preference for email or demonstrated earlier friendship. |
 | 02 P b onward | A visitor is doing routine work in view of the officers. With an evident task she can perform, a minimal sound and physical move may be enough to take it over. | 25.02. The helper can and does write again. At V09 S33 P112 he calls his own lettering listless. Its effect on her is his guess. A refusal of the substitution or a more senior holder who actively wants the task would test. |
-| 03 O b | On a turn towards the officers, offer one possibility for the children. Retain the paired attribution. Join group agreement after details, before the two-part suggestion. | 25.03. MODERATE for theatre by order and other speaker's manner. The deputy's objection to song and Hachiman's move to the board also matter. No ownership of programme. |
-| 04 O c | On script work allow a contribution worth specific acknowledgment by the president. Use only as evidence of capacity and actual effort by report. | 25.03. No occasion to claim credit in the cited conversation, no evidence of a particular line, hours or share of supervision. |
-| 05 O d | Specific group assignment by president. An immediate firm nod can take the place of speech even with a less certain helper alongside. | 25.04. No proof of volunteering, stock obedience or knowledge of every term. Another girl answers the question. |
-| 06 O e | At a leisure venue leave in company with deputy. Preserve uncertainty about their route in. | 25.05. Both can be observed. No corresponding invitation, customary beverage, choice of clothes, awareness of observers or occasion to decide what to tell them. |
+| 03 O b | One of the paired proposals for the children, probably the play, came from her. She joined the officers' nod after the discussion of details and before the suggestion of two parts. | 25.03. MODERATE for theatre by order and other speaker's manner. The deputy's objection to song and Hachiman's move to the board also matter. No ownership of programme. |
+| 04 O c | Iroha gave her particular credit for work on the script. The secretary's hearing of that acknowledgment remains unestablished. | 25.03. No occasion to claim credit in the cited conversation, no evidence of a particular line, hours or share of supervision. |
+| 05 O d | She nodded firmly to the president's instructions on chairs and tea. Another helper appeared less certain. | 25.04. No proof of volunteering, stock obedience or knowledge of every term. Another girl answers the question. |
+| 06 O e | She left the café with the deputy. Who suggested the outing remains unknown. | 25.05. Both can be observed. No corresponding invitation, customary beverage, choice of clothes, awareness of observers or occasion to decide what to tell them. |
 | 07 P f onward | When work leaves a nearby colleague visibly flagging, allow repeated small acts of encouragement. When both have work to do allow some friendly conversation without requiring a rescue or stopping the whole task. | 25.06–07. MODERATE for this deputy, LOW for others. Potential interference or unwanted attention. No secure test of effect. A refusal of company or a first open grievance would change the problem. |
-| 08 O g | Given a knock admit the visitor with a brief, hesitant word, if identified. | 25.09. MODERATE identity. No right to treat him as expected help, friend or bearer of good news. No recognition proof in either direction. |
+| 08 O g | The girl who answered the knock, probably the secretary, admitted the visitor with a brief, hesitant word. | 25.09. MODERATE identity. No right to treat him as expected help, friend or bearer of good news. No recognition proof in either direction. |
 | 09 P h onward | When it is about time to move and seniors are talking, try a small interruption from where she stands. Name the move and allow a senior to call the departure. | 25.10. A possible social cost, a brief lag even after an apology. No evidence she means to break up a quarrel. Failure to react at a comparable deadline would weaken. No such intervention follows from a standing assignment alone at 25.11. |
-| 10 P j onward | At a specific gap in a search bid for the floor, wait for recognition, suggest names and a group. If the peer still needs prompting, remind her of the connection in familiar terms. | 25.12. Recognition ahead of her superior's. May expose unwelcome ignorance, correct names may be lost anyway. Persistent silence when she has the missing fact and a clear opening would test. O for smile and reminder, most likely about Iroha's own class. The secretary's exact class remains open. |
-| 11 P k onward | A companion has taken on a job he may not be able to complete. Volunteer a share with a reason to accept, using plain speech to this senior. Go with him upon acceptance. | 25.13, 25.06. Errand may remove two officers at once. No reproof for garbled names. Familiarity helps account for directness. A solo errand or a direct rebuff would test the role of personal interest. |
-| 12 O l | Help make escape difficult while the three are being questioned. Allow a very quiet response to a display of pressure, with no required personal challenge to the chair. | 25.13–14. Contributes to an uncomfortable position. Her own reaction audible. The other officer physically steps in. No repeated policy of restraint or protection. |
-| 13 O m | At the call for collective help allow a glum appearance with other officers. | 25.15. Risk of further work. No testimony that she had a choice, no enrolment on a particular day, no view on reward or motive. |
+| 10 P j onward | At a specific gap in a search bid for the floor, wait for recognition, suggest names and a group. Here she added a familiar reminder of the connection. | 25.12. Recognition ahead of her superior's. May expose unwelcome ignorance, correct names may be lost anyway. Persistent silence when she has the missing fact and a clear opening would test. O for smile and reminder, most likely about Iroha's own class. The secretary's exact class remains open. |
+| 11 P k onward | A companion has taken on a job he may not be able to complete. Consider offering a share with a reason to accept. Here she used plain speech to this senior and went with him on acceptance. | 25.13, 25.06. Errand may remove two officers at once. No reproof for garbled names. Familiarity helps account for directness. A solo errand or a direct rebuff would test the role of personal interest. |
+| 12 O l | She helped make it hard for the three boys to leave during questioning. She reacted very quietly to the pressure. The deputy intervened physically. | 25.13–14. Contributes to an uncomfortable position. Her own reaction audible. The other officer physically steps in. No repeated policy of restraint or protection. |
+| 13 O m | She looked glum with other officers when the group came to help. | 25.15. Risk of further work. No testimony that she had a choice, no enrolment on a particular day, no view on reward or motive. |
 
 ## 8. Speech, Voice and Register
 
@@ -175,10 +175,10 @@ Office alone could require the board work, the prompt and much of the search. Re
 
 | Key and interval | Occasion and move | Basis and limit |
 |---|---|---|
-| A1 P304 to before P460 | With hair gathered, no glasses, engaged with deputy. At suggestion object to repetition, name embarrassment and insist on refusal. もう (oh, really), 牧人くん (Makito-kun, familiar), やだってばー (I said I don't want to) drawn out. | 25.A1. Within what looks like cheerful conversation. Do not erase the refusal, give a count of previous proposals, a reason for change in appearance, a date or an alternative venue. |
-| A2 P460–467 | Apparently a witness to the exchanges at the door. Start at the comparison, then 気を付けます (I'll be careful), polite to the president in company. | 25.A2. Public exposure. Other officer's denial does not dictate her reply. Hachiman hears apology. No explicit confession, general rule of deference or demonstration of follow-through P495. |
+| A1 P304 to before P460 | She spoke to the deputy with her hair gathered and without glasses. She objected to the repeated suggestion, named her embarrassment and insisted on refusing. もう (oh, really), 牧人くん (Makito-kun, familiar), やだってばー (I said I don't want to) drawn out. | 25.A1. Within what looks like cheerful conversation. Do not erase the refusal, give a count of previous proposals, a reason for change in appearance, a date or an alternative venue. |
+| A2 P460–467 | She appeared to have witnessed exchanges at the door. She started at the comparison and answered with 気を付けます (I'll be careful), polite to the president in company. | 25.A2. Public exposure. Other officer's denial does not dictate her reply. Hachiman hears apology. No explicit confession, general rule of deference or demonstration of follow-through P495. |
 
-D0 HIGH on words and appearance, MODERATE on extent of attention and acceptance of reproof. D1 LOW on the relative formality of another reply in similar company. D2–3 OPEN on a direct challenge by one to the other's account, a private invitation without this embarrassment or a persistent work failure.
+D0 HIGH on words and appearance, MODERATE on extent of attention and acceptance of reproof. D1 LOW on comparison of register in similar company. Neither reply supplies a next move. D2–3 OPEN on a direct challenge by one to the other's account, a private invitation without this embarrassment or a persistent work failure.
 
 ## 13. Validation and Revision History
 
@@ -187,3 +187,7 @@ Return subject, version, period and lane, confidence of identification, audience
 OR26.3 · 30 December 2026. [ReadM24](../ReadM24.md) considered the first portrait. [FidM24](../FidM24.md) and [RivM24](../RivM24.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54b](../FidEd54b.md) and [RivEd54b](../RivEd54b.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Keep the identity of the two possible speakers conditional. Separate the secretary's information from the deputy's decision and his physical act. Her refusal in A04.07 stands even in cheerful company. See [Judgments](../Judgments.md) at T25ce. This version remains untested.
+
+OR26.6 · 30 December 2026. Include m in E without giving the secretary the deputy's shift. See [Judgments](../Judgments.md) at T25cg. This version remains untested.

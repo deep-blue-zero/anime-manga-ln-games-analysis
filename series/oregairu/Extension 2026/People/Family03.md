@@ -14,7 +14,7 @@ continuity: Watari supplementary witness · A03.07
 source_boundary: A supplement only as identified · A03.07
 temporal_boundary: "A03.07 only · second evening at the counter through the parting"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -25,7 +25,7 @@ excluded_evidence: All other continuities and unselected supplements, later even
 
 A slim man with a paperback, a rocks glass and hair brushed back from his forehead finds a way to join a conversation before speaking a word. He sends a drink. In Wataru Watari's [story for Yui Side](../A03.md) the name of the drink brings fatherhood back into the conversation by way of a joke. It may be a joke quite as much for the reader as for the bartender who names the drink. A little while ago she had been having great difficulty saying anything about it at all.
 
-It is [Yui's father](Family02.md) who describes him. The two men have been sitting apart at a counter on the top floor of a hotel in an expensive district. Neither he nor the reader has access to the other man's thoughts. P here counts raw paragraphs in S30 of the Japanese third anthology, A03.07 alone, the second evening of a story probably set in the spring of Yui's third year (P29,51–56,98,252–262). At P267–273 there are a few other customers, little noise beyond the quiet sound of jazz piano, time for a man with a book in one hand to drink slowly. The narrator can detect the air of an executive about him and the trace of a rather wild youth in the brusque way he deals with the one refractory strand of hair. He has difficulty judging even the man's age. The book has no title for us. One quiet evening supplies no special expertise, occupation or drinking habit.
+It is [Yui's father](Family02.md) who describes him. The two men have been sitting apart at a counter on the top floor of a hotel in an expensive district. Neither he nor the reader has access to the other man's thoughts. P here counts raw paragraphs in S30 of the Japanese third anthology, A03.07 alone, the second evening of a story probably set in the spring of Yui's third year (P29,51–56,98,252–262). At P267–273 there are a few other customers, little noise beyond the quiet sound of jazz piano, time for a man with a book in one hand to drink slowly. The narrator can detect the air of an executive about him and the trace of a rather wild youth in the brusque way he deals with the one refractory strand of hair. He has difficulty judging even the man's age. The narrator supplies no title for the book. One quiet evening supplies no special expertise, occupation or drinking habit.
 
 The new arrival has been asking the young woman serving him what a father should do on the possibility that his daughter will have a boyfriend. He has done his best to relieve her of the duty of carrying on the conversation. By the time he is contemplating the empty glass a fresh coaster arrives, then the Godfather. Only at his look of incomprehension does she indicate the donor (P278–292).
 

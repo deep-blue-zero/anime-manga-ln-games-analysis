@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V02 S22 through V12 S23, with a last check at V14 S10"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.4
+model_version: OR26.5
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -25,7 +25,7 @@ excluded_evidence: All other continuities and unselected supplements, later even
 
 ## 1. Executive Character Profile
 
-Yamato is the rugby player among Hayama's friends in the numbered novels. From the early classroom conversations into the spring celebrations, he can answer Ooka with little more than a nod and still be the one who decides where a joke will land. A report of a teacher nearby can stop him. Visible distress can draw immediate reassurance, though its effect is uncertain.
+Yamato is the rugby player among Hayama's friends in the numbered novels. From the early classroom conversations into the spring celebrations, he can answer Ooka with little more than a nod and still be the one who decides where a joke will land. A report of a teacher nearby stopped his proposal. He twice reassured Tobe in the same conversation, with uncertain effect.
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
@@ -48,7 +48,7 @@ Read each interval up to the start of the next, excluded. Do not give him a late
 | State | Valid from | Valid until | Conditions and change |
 |---|---|---|---|
 | a | V02 S22 | b | CONTEXT. Discussed by others at M02.22a. Access to practice and the conversation M02.24b. The names are on the board by M02.24e. No access established to the ruse or diagnosis. He could have seen the earphones. End A with V03. |
-| b | M075.28g before summer camp | c | ROLE. At V06 separate his part, physical discomfort, the band and the call from Miura. V06.5 sports gives a public turn and a quite different field task before B ends. |
+| b | M075.28g before summer camp | c | ROLE. The V07.5 laughter is retrospective evidence available at C. For B start at V06 and separate his part, physical discomfort, the band and the call from Miura. V06.5 sports gives a public turn and a quite different field task before B ends. |
 | c | M07.10a | d | RELATIONSHIP. Knows enough to join the turn about Tobe, then witnesses his request. He has left before Tobe comments on him. M07.17b and M07.18a concern one change in travel groups. No access to Ebina's separate reasoning. |
 | d | V07 S23 P13 | e | CONTEXT. Seat by Ooka. A photograph before play with Tobe at M07.23b. At M07.24a P87–94 update from a shared prospect to the risk of a teacher on the stairs. The report suffices without direct sight. |
 | e | M07.36a P146 | f | KNOWLEDGE. He can see distress. Separate the first response at P148–149, the interjection by Ooka and the second at P153–154. In M07.38a P9–15 he watches at a distance. At P104 he receives Tobe. Do not impute exact hearing in the grove or access to the private apology at P106–107. |
@@ -64,7 +64,7 @@ At d the teacher report stops the proposed course until Ooka supplies a differen
 
 ## 6. Values, Motives and Appraisal
 
-In a shared conversation use 01 before assuming more is needed. A performance with a friend as target can favor 02. If an apparent authority cost becomes salient, respect the break in play in 03. When Tobe's worry becomes immediate, 04 sets a different local precedent from 02, even though Hachiman sees entertainment. For a clear task, 05 can take priority over waiting. No evidence orders a teacher's direct command, a contrary request from Hayama and an explicit plea from Tobe in one situation. Do not predict leadership without a cue.
+In a shared conversation use 01 before assuming more is needed. A performance with a friend as target can favor 02. In 03 a report interrupted play. In 04 his response to Tobe's worry differed from 02, even though Hachiman saw entertainment. For a clear task, 05 can take priority over waiting. No evidence orders a teacher's direct command, a contrary request from Hayama and an explicit plea from Tobe in one situation. Do not predict leadership without a cue.
 
 ## 7. Behavioral Decision Rules
 
@@ -76,11 +76,11 @@ In a shared conversation use 01 before assuming more is needed. A performance wi
 
 **Appraisal.** A small contribution can keep the talk going. The common subject makes a personal story unnecessary.
 
-**Expected behavior.** Expect a short acknowledgment or one fact from his side. At the microphone he may qualify the point to the benefit of the other side.
+**Expected behavior.** Expect a short acknowledgment or one fact from his side. At the microphone his qualification favored the other side.
 
 **Inhibitors and exceptions.** A chance to shift the joke can interrupt agreement. With only a joint attribution leave individual wording open.
 
-**Evidence and alternatives.** 01 and 06. V02 S24 P179–185, V03 S12 P61–63, V08 S22 P15–20. At V06.5 S30 P169–175 the order may follow the assignment. V07 S10 P32–36 supplies an alternative to picking up Ooka's lead directly.
+**Evidence and alternatives.** 01. V02 S24 P179–185, V03 S12 P61–63, V08 S22 P15–20. At V06.5 S30 P169–175 the order may follow the assignment. V07 S10 P32–36 supplies an alternative to picking up Ooka's lead directly. The warning in 06 was probably his own contribution to Tobe.
 
 **Disconfirmation.** Regularly taking over the conversation with a new subject when his own team had just been mentioned would weaken this expectation.
 
@@ -96,7 +96,7 @@ In a shared conversation use 01 before assuming more is needed. A performance wi
 
 **Expected behavior.** He may join, pause over a cue and make the response about a different friend. An actual winner can still come under pressure.
 
-**Inhibitors and exceptions.** The teacher report interrupts this move. Visible anxiety can bring the response in 04, and imminent disclosure can draw quiet watching instead.
+**Inhibitors and exceptions.** A warning can interrupt play. At d the teacher's reported presence stopped the first suggestion. At e he reassured Tobe twice in the room, then watched quietly in the grove.
 
 **Evidence and alternatives.** 02–04. At V07 S10 P23–38 Yamato made Tobe the solo traveler. At S24 P86–106 he fell silent, joined the new game and joined Ooka in abuse when Tobe won. The other boy could be setting the terms, especially in the joint line. See also M07.23b and M11.9a.
 
@@ -108,11 +108,11 @@ In a shared conversation use 01 before assuming more is needed. A performance wi
 
 **Applicability.** From b in a shared task, through h at a public celebration. A recognizable part and companions are required.
 
-**Trigger.** A peer calls for immediate joint action.
+**Trigger.** A peer calls for shared action or visibly leads a familiar activity that Yamato can join at once. In h Tobe led. An instruction addressed personally to Yamato is unestablished.
 
 **Appraisal.** The direction is clear and can be acted on before anyone checks what another person wants. Duty and excitement vary by occasion.
 
-**Expected behavior.** Expect movement with the others. This can expose him to physical defeat or draw a resisting person into the performance.
+**Expected behavior.** Expect movement with the others. Joining says little about success or awareness of a third party's wishes.
 
 **Inhibitors and exceptions.** Allow hesitation where consequences for the group have just been raised. Do not infer a knowing decision to ignore a refusal on a new occasion.
 
@@ -120,24 +120,24 @@ In a shared conversation use 01 before assuming more is needed. A performance wi
 
 **Disconfirmation.** Hanging back repeatedly after an actionable call from these peers in a familiar task without a new obstacle would count against prompt movement.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for joining. D0 only for the resistance and the result. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for joining. D0 for the failure to stop the runner at the sports festival and participation in the celebration while Taishi resisted at h. His full objection may never have reached Yamato. No forecast of deliberate disregard or of the result. Untested.
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. At B exclude M075.28g and use the separate calls in V06 and V06.5 for Q3. At C laughter in M075.28g supplies no independent choice of a target. In g separate a likely warning to Tobe from a response to Ooka. Stop h at P255.
 
 ### What he may do next
 
-P denotes CANDIDATE_POLICY. O denotes OBSERVED only. HIGH applies to specified, attributed behavior, MODERATE to a close use of a P or a favored reading of an unattributed line. Extensions of a single observation are LOW at best. Different gestures at one meeting do not count as recurrence.
+P denotes CANDIDATE_POLICY. O denotes OBSERVED only. HIGH applies to specified, attributed behavior, MODERATE to a close use of a P or a favored reading of an unattributed line. O supports no further action, even at LOW confidence. Different gestures at one meeting do not count as recurrence.
 
 | Key | Conditions and likely choice | Evidence, rival and reversal |
 |---|---|---|
-| 01 P a–g | Ooka speaks about something Yamato can recognize. Acknowledge in a word or nod, or add his own point of access in one short turn. A larger audience permits changing the direction without addressing Ooka personally. | M02.24b P179–185, M03.12a P61–63, M08.22b P15–20. The public qualification at M065.30c P169–175 may arise from the job alone. M07.10a P32–36 permits waiting and choosing a different object. Repeated unsolicited redirection to himself despite a shared topic would weaken this. |
+| 01 P a–g | Ooka speaks about something Yamato can recognize. Acknowledge in a word or nod, or add his own point of access in one short turn. At the microphone he changed the direction without addressing Ooka personally. | M02.24b P179–185, M03.12a P61–63, M08.22b P15–20. The public qualification at M065.30c P169–175 may arise from the job alone. M07.10a P32–36 permits waiting and choosing a different object. Repeated unsolicited redirection to himself despite a shared topic would weaken this. |
 | 02 P b–g | Among boys looking for an audience or already playing, join in teasing and allow the target to shift. A cue offered by one friend can become a joke about another. | M07.10a P20–63,143–151, M07.23b P227–240, M07.24a P95–106, M10.24a P100–103,184–189, M11.9a P13–27. M075.28g P289–290 shows laughter, less evidence of changing the target. A novice trying to keep up could follow a lead. The pause before inventing Tobe's solo trip supports some independence. Repeated refusal to play where a particular friend would pay the cost would narrow the rule. |
-| 03 O d | At a forfeit game start a condition for the loser, looking to Ooka. When Hayama reports the teacher's presence, fall silent. A substitute from Ooka permits grumbling participation. | M07.24a P86–108, M07.24b P121–123 for the separate report. Leave the speaker of the snacks proposal open. Hachiman supplies the presumed fear. Yamato can press Tobe despite the actual outcome. Another proposal carrying a known personal sanction would test whether the teacher or the risk mattered. |
-| 04 O e | When Tobe is pacing and voices anxiety, offer forceful contact and categorical reassurance. Return to the same answer if the anxiety returns after Ooka's remark. Act without waiting for Hayama. | M07.36a P144–166. One episode. The first blow produces a cough. Tobe mentions easing tension during exchanges with Hayama here and Hachiman at M07.38a P18–21. Neither proves cause. When Tobe is waiting to speak at P9–15, Yamato holds back despite visible tension. Concern, role play and fun remain possible. A direct refusal of the second gesture or an injury would remove a material condition. No power to guarantee calm. |
-| 05 P b–h | When a peer gives a sharp cue for shared action with a part ready to take, move with the others even in dismay. Overriding resistance is O in h only. | M06.37b P84–98, M065.32d P128–136, M12.23e P248–256. In the last, Tobe leads even while Hayama is occupied. Celebration and role duty each explain only part of this set. M07.24a checks automatic participation when authority intervenes by report. Refusal in response to open resistance by the beneficiary would be informative. No reliable skill at stopping a runner follows. |
-| 06 O g | Hearing that Tobe may choose science, close ranks with Ooka and offer a practical warning in a whisper. A public correction of Ooka by Hayama instead permits agreement with Hayama. | M10.20a P49–68. The attribution of P60 rests on the endorsement at P61. Leisure may be Ooka's stronger interest. S24 P144 gives Tobe's view and his continuing hesitation. M10.20b P100–120 favors Ooka for P113, still uncertain. A solo, costly choice against Ooka would test the limit of alignment. |
+| 03 O d | As the game began he started to propose a condition for the loser and looked to Ooka. He fell silent when Hayama reported the teacher nearby. After Ooka offered a substitute he grumbled and joined in. The boys pressed Tobe even after he won. | M07.24a P86–108, M07.24b P121–123 for the separate report. Leave the speaker of the snacks proposal open. Hachiman supplies the presumed fear. Yamato can press Tobe despite the actual outcome. Another proposal carrying a known personal sanction would test whether the teacher or the risk mattered. |
+| 04 O e | While Tobe paced and spoke of his anxiety, Yamato gave forceful physical and verbal reassurance. Anxiety returned after Ooka's remark. Yamato repeated the gesture and assurance without waiting for Hayama. | M07.36a P144–166. One episode. The first blow produces a cough. Tobe mentions easing tension during exchanges with Hayama here and Hachiman at M07.38a P18–21. Neither proves cause. When Tobe is waiting to speak at P9–15, Yamato holds back despite visible tension. Concern, role play and fun remain possible. A direct refusal of the second gesture or an injury would remove a material condition. No power to guarantee calm. |
+| 05 P b–h | A clear cue for shared action and a recognizable part can bring him along even in dismay. In h the boys persisted while Taishi resisted. Yamato's own knowledge remains uncertain. | M06.37b P84–98, M065.32d P128–136, M12.23e P248–255. In the last, Tobe leads even while Hayama is occupied. Celebration and role duty each explain only part of this set. M07.24a checks automatic participation when authority intervenes by report. Refusal in response to open resistance by the beneficiary would be informative. No reliable skill at stopping a runner follows. |
+| 06 O g | When Tobe considered science, Yamato drew close with Ooka and probably whispered the practical warning. Later, after Hayama publicly corrected Ooka, Yamato joined the agreement with Hayama. | M10.20a P49–68. The attribution of P60 rests on the endorsement at P61. Leisure may be Ooka's stronger interest. S24 P144 gives Tobe's view and his continuing hesitation. M10.20b P100–120 favors Ooka for P113, still uncertain. A solo, costly choice against Ooka would test the limit of alignment. |
 
 ## 8. Speech, Voice and Register
 
@@ -164,7 +164,7 @@ The interpretation by fixed group roles has a good case at V02 S24 P182–186. T
 
 ## 12. Known Limits and Abstention Conditions
 
-D0 supports the observed option with the actual listener and task. D1 supports a brief response to another account of shared practice and prompt cooperation in another clear task among the same boys. Confidence in the particular words is lower if anyone else is listening. At D2, LOW support for offering something concrete to an anxious friend before a scheduled event. Physical repetition and choice of words both remain uncertain, especially when a chance to act is just about to arrive. A friend asking for quiet has changed the conditions. At D3 even a private meeting with Tobe during the trip in which he asks Yamato to oppose Hayama retains only the fact of prior support and some freedom to act before Hayama. Authority to decide the outcome remains OPEN. No alternate future supplies the answer.
+D0 supports the observed option with the actual listener and task. D1 supports a brief response to another account of shared practice and prompt cooperation in another clear task among the same boys. Confidence in the particular words is lower if anyone else is listening. At D2 leave help for an anxious friend before a scheduled event open. The two gestures at 04 belong to one occasion. Neither touch nor choice of words carries over. A friend asking for quiet has changed the conditions. At D3 even a private meeting with Tobe during the trip in which he asks Yamato to oppose Hayama retains only the fact of prior support and some freedom to act before Hayama. Authority to decide the outcome remains OPEN. No alternate future supplies the answer.
 
 ## 13. Validation and Revision History
 
@@ -173,3 +173,5 @@ Fix the interval, demand, role, exact listener, last cue, chance to dissent, bod
 OR26.3 · 30 December 2026. [ReadM28](../ReadM28.md) considered the first portrait. [FidM28](../FidM28.md) and [RivM28](../RivM28.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54a](../FidEd54a.md) and [RivEd54a](../RivEd54a.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Keep both gestures of reassurance in the same meeting. Distinguish the likely warning to Tobe from a response to Ooka. At the celebration the cue is collective and knowledge of the extent of Taishi's resistance remains open. See [Judgments](../Judgments.md) at T25ce. This version remains untested.

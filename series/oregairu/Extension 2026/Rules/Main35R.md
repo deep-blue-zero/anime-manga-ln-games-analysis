@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V07.5 Side B, S26 P178 through S30 P232, before the summer break and V04"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.4
+model_version: OR26.5
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -45,18 +45,18 @@ The useful repetition is small. He helps the consultants reach someone or see so
 
 ### Time, including two very different silences
 
-These are B events after the early material through V03 and before V04. Each named start runs to the next, excluded. Within each interval require actual prior exposure. The recollection of earlier physical education at S26 P191 describes help given before the opening, without a separate speaking state. See P64–72 on class obligations as Hachiman understands them. Nothing is extended to subsequent school occasions.
+The events in V07.5 Side B fall after V03 and before V04 in the story. The volume first becomes available at frozen checkpoint C. Each named start runs to the next, excluded. Within each interval require actual prior exposure. The recollection of earlier physical education at S26 P191 describes help given before the opening, without a separate speaking state. See P64–72 on class obligations as Hachiman understands them. Nothing is extended to subsequent school occasions.
 
 | State | Valid from | Conditions, change and access |
 |---|---|---|
 | a | S26 P178 | CONTACT. Familiar face in the Service Club. His report of the teacher's referral at P209. The group introduces itself. Hachiman's inability to supply a name is secure. Shiroyama's is uncertain. |
-| b | S26 P218 | ROLE. Speak for the visitors. The departures become explicit. The juniors supply the most damaging complaints after P242. Do not treat reports by two others as his statements or assume that he witnessed every penalty. |
+| b | S26 P218 | ROLE. He spoke for the visitors. The departures become explicit. The juniors supply the most damaging complaints after P242. Do not treat reports by two others as his statements or assume that he witnessed every penalty. |
 | c | S26 P254 | TASK. Direct intervention proposed, then recruitment at P279 and the return of leavers at P285. Observation arranged at S28 P12–23. The invitation to watch discloses the plan for a visit, with no guarantee he sees the observers at practice. |
 | d | S28 P29 | RANK. He is among those running and is still training at P69. P75–241 concerns deliberation elsewhere. Do not supply the outsiders' diagnoses or proposed removal. |
 | e | S28 P245 | TASK. The public plan is explained. Negotiation with the adviser by report. He has called the graduate by P374. Attendance, thanks, conversation with Hachiman and opening duties. No demonstrated access to bracket strategy or the conversation at P541–558. |
 | f | S28 P560 | KNOWLEDGE. He asks what was discussed. He gets a claim about staging and a request to referee. He has no established agreement from the graduate. His role as referee at P724 places him to see the entrant, without access to the private debate at P675–709. |
-| g | S30 P35 | AUTHORITY. Public challenge. He warns Hachiman and starts the bout. The claim of a slip and request for a ruling follow the throw. Sequence at P72–80 matters. |
-| h | S30 P82 | PRESSURE. The senior protests to him. Hachiman intervenes. He orders the return, restarts and calls a result after the next fall. No demonstrated hearing of all the taunts. Close direct use at P163 inclusive. |
+| g | S30 P35 | AUTHORITY. Public challenge. He warns Hachiman and starts the bout. The claim of a slip and request for a ruling follow the throw. He nodded and gave the first direction to return at P76–80, before the protest. |
+| h | S30 P82 | PRESSURE. The senior protests to him. Hachiman intervenes. He repeats the order to return, restarts and calls a result after the next fall. No demonstrated hearing of all the taunts. Close direct use at P163 inclusive. |
 | i | S30 P169–232 only | REPORT. A few days later Hachiman has had no further conversation with him. This is a limit on contact. Do not give the captain Yukino's instruction to thank him or Yui's report of returns as such. |
 
 ## 5. Situational Modifiers
@@ -77,11 +77,11 @@ Use the specific office first. The authority to stop his own juniors in b gives 
 
 **Appraisal.** Team entry matters. Securing a practical opportunity can be worthwhile before the organizers have answered every question. Earlier he may think the explanation complete.
 
-**Expected behavior.** Expect a concrete arrangement, a report back or a limited assent. A further question can trail off, leaving the other party free to claim too much.
+**Expected behavior.** Expect a concrete arrangement, report back or limited assent. Only in f did the limit become audible in an unfinished qualification. Hachiman could claim more than the captain had granted.
 
 **Inhibitors and exceptions.** Where he sees no credible way to secure a change, allow a direct negative. Stop at agreement to officiate before considering any particular call.
 
-**Evidence and alternatives.** 01 and 03–06. S28 P12–23,246–251,370–380,560–570. Duty to carry out a request fits the first two cases. P567–570 particularly supports acting while puzzled. S26 P255–281 limits persuasion. S30 P72–100 offers no reliable second case of knowing collaboration.
+**Evidence and alternatives.** 01 and 03–06. S28 P12–23,246–251,370–380,560–570. Duty fits the first two cases. P567–570 supports practical assent while puzzled. S26 P255–281 limits persuasion. Neither that assent nor the disputed restart at S30 P72–100 establishes a knowing agreement to manipulate the result.
 
 **Disconfirmation.** Repeated refusal of a feasible part of the same recruitment effort solely because the rest was unclear would reduce confidence. An explicit agreement to the trick would change the reading of f.
 
@@ -89,7 +89,7 @@ Use the specific office first. The authority to stop his own juniors in b gives 
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. Do not import Side B into frozen checkpoint B. In c the available day is a single arrangement. Compare it with the work in e before considering further practical help. At f acceptance concerned the office of referee. Separate the nod about an entrant from the nod before the disputed restart. The first direction preceded the protest. The second followed Hachiman's intervention.
 
 ### What to do with a partial undertaking
 
@@ -97,13 +97,13 @@ Read the entries below as local applications or observations. Their short direct
 
 | Key | Conditions and available move | Evidence, exception and reversal |
 |---|---|---|
-| 01 · c,e,f | Someone has proposed a way forward for the club but a practical element is still missing. Address what can concretely be done. Supply access, act as intermediary or agree to the specified function while another question remains. | Mat02 S28 P12–23 gives the next available day. Mat03–04 P246–251,369–379 gives an approach to the adviser and a requested invitation. Mat05 P560–570 gives assent to refereeing with hesitation over staging. At S26 P257–272 he has expressly discounted an approach with no credible prospect. A feasible request repeatedly left untouched solely because the rest is vague would weaken 01. The first arrangements may seem complete to him. Only at P560–570 is puzzlement apparent. No agreement to a hidden purpose. |
-| 02 · b | An inquiry addressed to the visitors. Hold the two juniors back, take the first account and halt a diversion over the reputation of judo. Later leave room for their distress where his own explanation fails. | Mat01 S26 P218–253. Discomfort at being the accuser, relevance and force of testimony compete. Yukino finally stops them with a look. A complaint cutting across an easy answer of his own would help decide why he waited. Avoid a universal defense or suppression of juniors. |
-| 03 · c | Asked to consider direct persuasion. Decline, then explain the impediments in response to successive questions. Accept the different aim of recruitment and state the risk to team entry. | Mat02 S26 P254–281, S28 P3–6. The adviser welcomes instruction, senior players have retired and the visitor has a record of success by the captain's account. He doubts return too. Actual willingness of an informed adviser to intervene would test that conclusion. No prior report of formal refusal. |
-| 04 · d,e | On the training floor under a senior, keep practicing. At the crowded tournament acknowledge help, answer cautiously about the graduate and attend to him on arrival. | Mat03–04 S28 P43–69,368–386,459–467. Presence and courtesy fit duty as well as admiration. His earlier provision for outside observation limits an obedience reading. A request for secrecy from the senior would expose a pressure absent here. |
-| 05 · f,g | Seeing a new middle entrant, meet Hachiman's eyes, consider, nod and let the contest proceed. At the final challenge say how strong the senior is. On hearing the answer about excitement show puzzlement, then start the bout. | Mat05 S28 P688–728 and S30 P1–11,35–59. The organizers' flexibility may suffice. Hachiman thinks his own cue was misread on the first occasion. An explicit eligibility rule or an advance objection by a player could change both decisions. |
-| 06 · g,h | After an apparently decisive throw and talk of sweat, no signal yet. A question about a fall, a look and nod. Send both to the line. Endure the protest. Repeat the direction after Hachiman intervenes and start again with little force. | Mat06 S30 P60–100. A mark visible on the floor to the narrator and apparently a reason for the graduate to look down. Shiroyama's inspection and understanding are OPEN. A good throw, a dubious excuse and the beneficiary's use of the word staging give real grounds for suspicion. A private explanation from the referee would change the estimate. Do not infer conspiracy or repeat the decision. |
-| 07 · h | On the next fall the signal is immediate and the scoring voice clear. | Mat07 S30 P150–165,181–191. The graduate wins. Contrast 06. An equally disputed fall would test the apparent restoration of assurance. No rule about relief, intervention after injury or making peace. |
+| 01 · c,e,f | Someone has proposed a way forward for the club but a practical element is still missing. Consider supplying access, acting as intermediary or accepting a specified function. The uncertainty in f concerned the rest of the arrangement. | Mat02 S28 P12–23 gives the next available day. Mat03–04 P246–251,369–379 gives an approach to the adviser and a requested invitation. Mat05 P560–570 gives assent to refereeing with hesitation over staging. At S26 P257–272 he has expressly discounted an approach with no credible prospect. A feasible request repeatedly left untouched solely because the rest is vague would weaken 01. The first arrangements may seem complete to him. Only at P560–570 is puzzlement apparent. No agreement to a hidden purpose. |
+| 02 · b | Shiroyama held the juniors back and took the first turn in answering the inquiry. He stopped a digression about the reputation of judo. When his explanation faltered, he allowed the juniors to describe their distress. | Mat01 S26 P218–253. Discomfort at being the accuser, relevance and force of testimony compete. Yukino finally stops them with a look. A complaint cutting across an easy answer of his own would help decide why he waited. Avoid a universal defense or suppression of juniors. |
+| 03 · c | He declined the proposal to persuade the graduate and explained the impediments under questioning. Yukino proposed recruitment. He agreed and identified the risk to team entry. He doubted the prospects of bringing leavers back when Yui raised that alternative. | Mat02 S26 P254–281, S28 P3–6. The adviser welcomes instruction, senior players have retired and the visitor has a record of success by the captain's account. He doubts return too. Actual willingness of an informed adviser to intervene would test that conclusion. No prior report of formal refusal. |
+| 04 · d,e | He continued training under the senior. At the crowded tournament he thanked Hachiman, answered cautiously about the graduate and attended to him on arrival. | Mat03–04 S28 P43–69,368–386,459–467. Presence and courtesy fit duty as well as admiration. His earlier provision for outside observation limits an obedience reading. A request for secrecy from the senior would expose a pressure absent here. |
+| 05 · f,g | With a change of entrant in the middle position, he met Hachiman's eyes, considered, nodded and let the contest proceed. At the final challenge he warned Hachiman of the graduate's strength. He looked puzzled by the reply about excitement, then started the bout. | Mat05 S28 P688–728 and S30 P1–11,35–59. The organizers' flexibility may suffice. Hachiman thinks his own cue was misread on the first occasion. An explicit eligibility rule or an advance objection by a player could change both decisions. |
+| 06 · g,h | After the apparent throw Hachiman mentioned sweat, saw no signal and asked about a fall. Shiroyama looked at him, nodded and directed both to the line. The graduate protested. After Hachiman intervened, Shiroyama repeated the direction and restarted with little force in his voice. | Mat06 S30 P60–100. A mark visible on the floor to the narrator and apparently a reason for the graduate to look down. Shiroyama's inspection and understanding are OPEN. A good throw, a dubious excuse and the beneficiary's use of the word staging give real grounds for suspicion. A private explanation from the referee would change the estimate. Do not infer conspiracy or repeat the decision. |
+| 07 · h | On the next fall he signaled promptly and called the point clearly. The graduate won. | Mat07 S30 P150–165,181–191. The graduate wins. Contrast 06. An equally disputed fall would test the apparent restoration of assurance. No rule about relief, intervention after injury or making peace. |
 
 ## 8. Speech, Voice and Register
 
@@ -119,7 +119,7 @@ At S28 P563–570 retain the breadth of 演出 (staging). It could concern the o
 
 ## 9. Directed Relationship Conditioning
 
-Shiroyama answers Yukino's formulation of the request and supplies Yui and Hachiman with different impediments. He can call on the adviser for the demonstration while doubting that the same man could secure a change of training. He checks his juniors' interventions and later lets them speak. He also warns Hachiman about a graduate he has welcomed. An instruction to that graduate as one of two players is possible once Shiroyama has a flag in his hand.
+Shiroyama answers Yukino's formulation of the request and supplies Yui and Hachiman with different impediments. He can call on the adviser for the demonstration while doubting that the same man could secure a change of training. He checks his juniors' interventions and later lets them speak. He also warns Hachiman about a graduate he has welcomed. As referee he directed both players back, including the graduate.
 
 ## 10. Domain-Specific Behavior
 
@@ -140,3 +140,5 @@ Fix the date, rank, actual request, disclosure, current office, other voices, bo
 OR26.3 · 30 December 2026. [ReadM35](../ReadM35.md) considered the first portrait. [FidM35](../FidM35.md) and [RivM35](../RivM35.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54a](../FidEd54a.md) and [RivEd54a](../RivEd54a.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Separate Side B in V07.5 from frozen checkpoint B. Keep the captain's practical assent distinct from a verdict about the score. Place the first instruction to return before the protest and the repetition after the intervention. See [Judgments](../Judgments.md) at T25ce. This version remains untested.

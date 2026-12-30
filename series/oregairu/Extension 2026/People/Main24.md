@@ -15,7 +15,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V09 Christmas preparations through joint-prom work with a later V14.5 report and optional A04.07"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -64,7 +64,7 @@ Before the play Iroha specifically reminds Hachiman to check the timing with the
 
 It takes a second event to find out what practical value he attaches to the work of an outsider. The school is to offer a series of consultations about future study. Iroha would like about six separate booths in a room with long tables and rows of chairs. Hiratsuka has asked for help and the three from the club turn up together (V10 S27 P317–323). She will go to get the people who are to advise the pupils. Over to the deputy.
 
-The narrative disposes of the giving of instructions in a sentence. It does preserve what he says to Hachiman as they carry in the partitions. 悪い、助かった (sorry, that was a help). They'd needed extra hands just for setting up the room. It is Hachiman who tells him what a relief it is to know what needs doing. A great improvement since Christmas, he thinks to himself, in motivation, in the ease with which the council works and even in the relations between us. If people can carry heavy things together there is hope of change. The work is very nearly done and they have time to spare (V10 S27 P327–341,350–357).
+The narrative disposes of the giving of instructions in a sentence. It does preserve what he says to Hachiman as they carry in the partitions. 悪い、助かった (sorry, that was a help). They'd needed extra hands just for setting up the room. It is Hachiman who tells him what a relief it is to know what needs doing. Hachiman sees an improvement since Christmas in motivation, in the ease with which the council works and even in their relations. If people can carry heavy things together there is hope of change. The work is very nearly done and they have time to spare (V10 S27 P327–341,350–357).
 
 The deputy has given a very good account of what he needed in the room and Hachiman a very moving account of what that labour can stand for. There is room in the last reflection for relations a good deal closer to home than his with the deputy. To the person carrying the other end there is no evidence he has said a word about any of them.
 

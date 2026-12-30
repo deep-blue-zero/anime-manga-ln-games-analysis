@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "The numbered novels from V01 through V14.5 with three separately selected Watari accounts in A01, A02 and A04"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.3
+model_version: OR26.4
 inspection_lanes: [TEXT, PAGE_IMAGE, ILLUSTRATION]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -28,7 +28,7 @@ excluded_evidence: All other continuities and unselected supplements, later even
 
 Yukino Yukinoshita, president of the Service Club during her second school year, can take a problem very seriously even while making fun of the person who brings it. She is quick to locate the step at which another person needs help. She can be nearly as quick to decide what that person ought to want. Given a deadline and the power to act, she may do the job herself even at considerable personal cost.
 
-With friends she can offer a cup of tea, demand an explanation and get back to her book, sometimes before anyone has understood what she wants herself. As the cost of leaving that question to others becomes apparent she makes increasingly particular claims on their attention. By the third school year she can ask a boy who matters to her for his company and make room for a friend with a painful interest in the same boy. Komachi now holds the presidency. The numbered stories allow considerably less time to observe how Yukino sustains the arrangement than how she helps bring it about (1936–1963, 1992–2000, 2036–2052).
+With friends she can offer a cup of tea, demand an explanation and get back to her book, sometimes before anyone has understood what she wants herself. As the cost of leaving that question to others becomes apparent she makes increasingly particular claims on their attention. By the third school year she can ask Hachiman Hikigaya for his company and make room for Yui Yuigahama despite the pain of Yui's own interest in him. Komachi now holds the presidency. The numbered stories allow considerably less time to observe how Yukino sustains the arrangement than how she helps bring it about (1936–1963, 1992–2002, 2036–2052).
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
@@ -4243,7 +4243,7 @@ The decisive unit of comparison is often a pair of turns. An unusually polite pr
 | Two audiences | S33 P194 奇遇ね (what a coincidence, see S27 P9), P207 どのあたりが虎 (which part is the tiger), P220 少し外すわ (stepping away for a moment), 先に行ってくれて構わないから (you can go on ahead, cf. S29 P113), P223 早く (hurry), P229 任せきり (left it entirely), P232 考えてはみたの (I have at least given it some thought). |
 | Tour | S34 P48 モーニング (morning, a breakfast special, P51 モーニングセット, breakfast set), P59 見かけた (caught sight), P81 行って見れば (if you go and see), P86 小町さんのためでしょう (it's for Komachi-san, right?), P110 息も整った (got my breath back). |
 | Experience and remainder | S36 P18 分断 (split apart), P22 ざわつき加減 (degree of commotion), P25 やられる側 (receiving end), P27 晒し者 (someone exposed to ridicule), 見世物 (spectacle), P105 少しだけね (just a little), P108 あなたも (you too), P126 そうよ (so I hear, after verb), P136 ロケーションとしては (as far as the location goes). |
-| Permission and protest | S38 P33 どういう風の吹き回し？ (what's come over you?), P43 まぁ、あなたに任せるわ (well, I'll leave it to you), P120 あなたのやり方 (your way of doing things), 嫌いだわ (I hate it), P124 もどかしい (frustrating), あなたのそのやり方 (that way of yours), とても嫌い (I really hate it), P129 先に戻るわ (I'll go back first). Intensity partly interpretive. Dislike possible. |
+| Permission and protest | S38 P33 どういう風の吹き回し？ (what's come over you?), P43 まぁ、あなたに任せるわ (well, I'll leave it to you), P120 あなたのやり方 (your way of doing things), 嫌いだわ (I hate it), P124 もどかしい (frustrating), あなたのそのやり方 (that way of yours), とても嫌い (I really hate it), P129 先に戻るわ (I'll go back first). A milder reading of dislike is possible. For the grounds for emphasizing the repetition and the manner of delivery see the [portrait](../People/Main02.md) at V07 S38 P116–130. |
 
 ### Voice · V08 · The right to stand
 
@@ -4565,13 +4565,13 @@ The decisive unit of comparison is often a pair of turns. An unusually polite pr
 | Interference | P196 うち (our family), P200 認めてくれた (acknowledged it), P202 口を挟む (interfere), sister. P203 それは (as for that, cf. P105). P206 わかってます (I understand), P213 取れるなら (if I can take it), boy. |
 | Appraisal | P227 試すまでもない (no need to try), 不可能 (impossible), P231 俺では (for me), P235 おたくの娘さん (your daughter, boy), P236 なっ、はぁ？ (wha… huh?), P238 ご息女 (your esteemed daughter, boy). |
 | Choice | P252 母親としては (as a mother), P255 あなたが決めなさい (you decide), mother. P258 考えるまでもない (no need to think), もう決まってる (already decided). |
-| Incitement | P268 無理しなくていい (no need to force yourself, boy), P272 安い挑発 (cheap provocation), P274 乗ってくれ (rise to it), 俺を助けてくれ (help me, boy, V09 S32 P144 私を助けてね, help me, Yukino). V14 S32 P276 乗ってあげるわ (I'll oblige), 私、負けず嫌いだから (I hate losing, you see). V01 S14 P177 安い挑発に乗る (rise to a cheap provocation), V13 S13 P438 負けず嫌いなの、私 (I hate losing, me). |
+| Incitement | P268 無理しなくていい (no need to force yourself, boy), P272 安い挑発 (cheap provocation), P274 乗ってくれ (rise to it), 俺を助けてくれ (help me), Hachiman. Compare V09 S32 P144 私を助けてね (help me), Yukino. V14 S32 P276 乗ってあげるわ (I'll oblige), 私、負けず嫌いだから (I hate losing, you see). V01 S14 P177 安い挑発に乗る (rise to a cheap provocation), V13 S13 P438 負けず嫌いなの、私 (I hate losing, me). |
 | Taking charge | V14 S32 P277 眦 (corner of eye, manajiri), P279 私が責任者として (I, as the person responsible), 収拾を図ります (will seek to bring it under control, same P93, cf. S20 P607 and V02 S22 P169 事態の収拾を図れば, if I seek to bring the situation under control). V14 S32 P284 必ずやり遂げなさい (be sure to see it through, mother), P285 言われるまでもない (no need to tell me). |
 | Circumstance | S32 P304 半歩先 (half a step ahead, also P320,332, cf. V13 S19 P205 friend), V14 S32 P306 仕方ない (cannot be helped), P308 あの状況で (in that situation), 断れるわけない (no way to refuse), P310 新興宗教 (new religion), 訪問販売 (door-to-door sales), P312 救済 (salvation), 詐欺以下 (worse than fraud). |
 | Distance | P315 言い包められる (talked round), P316 折れてくれた (gave way, boy), P321 母も姉も (both my mother and my elder sister), P323 私にわかるわけない (no way I could know), P329 一歩、二歩 (a step, two steps, V07 S40 P32, V12 S13 P393), V13 S35 P16 一歩離れて、二歩離れ (a step away, two steps away). |
 | Reception | V14 S32 P331 どうやら待ってくれていたらしい (it seems she waited for me, boy), P334 母さん (Mother), 姉さん (big sister), P336 見放されたのかも (perhaps given up on), P338 評価 (appreciation or assessment). |
 | Choice | P340 その責任はちゃんととる (will take proper responsibility for that, boy), P342 私の選択 (my choice), すべきことはもっと別のこと (what you should do is something quite different, S29 P13 言うべきこと, what I should say, boy private), S32 P344 無茶 (reckless). |
-| Pretext | P349 関わる (be involved), P352 口実 (pretext), boy. P355 約束 (promise), お願い、叶えて (grant the wish), P359 言えなくもない (it could be said, boy), P361 なんでもない放課後に (on an ordinary afternoon after school, relay, S29 P72 こんな, like this, omitted). |
+| Pretext | P349 関わる (be involved), P352 口実 (pretext), boy. P355 約束 (promise), お願い、叶えて (grant the wish), P359 言えなくもない (it could be said, boy), P361 なんでもない放課後に (on an ordinary afternoon after school), relayed. At S29 P72 こんな (like this) is omitted from the relay. |
 | Hope | S32 P365 あなたはそうかもしれないけど (that might be so for you, but), 私はちゃんとやる (I'll do it properly), だから、大丈夫 (so it will be all right), P368 ド下手くそ (terrible at it, heta in ruby on the middle graphs, boy). |
 | Grip | S32 P374 手放したら (if I let go), P377 袖口 (cuff), P378 手首 (wrist), P384 身を捩る (twist, yojiru), ようだった (it seemed, of resistance), boy. |
 | Will | P385 とりたい (want to take), とられせてくれ (approximately let me take it, irregular form in XHTML, no silent emendation), P387 聞く意志 (will to listen, his estimate), P388 意志の問題 (matter of will), 歪める権利 (right to distort), boy. |
@@ -4579,7 +4579,7 @@ The decisive unit of comparison is often a pair of turns. An unusually polite pr
 | Shape | V01 S14 P78 歪んでいる (crooked, yuga in ruby), V03 S22 P295 歪んだ価値観 (warped values, same reading), V11 S16 P75 歪んでいる (crooked, same reading), P78 元が (to begin with). V14 S32 P392–398 verbs unglossed, P400 歪な形 (irregular shape, ibitsu, first occurrence), V01 S12 P39 same reading by boy. |
 | Value | V14 S32 P401 対価 (price), P403 財産 (assets), P406 鑿 (chisel, nomi, private), P408 全部やる (I'll give everything), boy. P411 釣り合い取れてない (does not balance), 私の将来や進路 (my future and path), そこまでの価値、ない (not worth that much), あなたには、もっと (for you, more). |
 | Retort | P413 Hachiman says 俺の人生も (my life too), 元本保証 (principal guaranteed). P414 Yukino counters 詐欺の常套句 (standard line of a swindle), P416 もっと他に言うこと (something else to say), P417 Hachiman replies 言えねぇ (can't say it), P420 Hachiman thinks 常套句 (stock phrase). |
-| Denial | P426 たぶん (probably), P430 可愛げもない (no charm either, cf. V01 S14 P79 boy, private, V09 S32 P176,179 shared reports 可愛げがない, lack charm), V14 S32 P432 そこは否定してほしかった (I wanted you to deny that part). |
+| Denial | P426 たぶん (probably), P430 可愛げもない (no charm either). Compare V01 S14 P79 in Hachiman's thoughts and V09 S32 P176,179 in the shared reports 可愛げがない (lack charm). V14 S32 P432 そこは否定してほしかった (I wanted you to deny that part). |
 | Risk | P434 あなたに頼りきり (relying on you completely, V13 S13 P337), どんどんダメになる (get worse and worse, V12 S26 P421), 気がする (I have a feeling). |
 | Interruption | P436 それから、 (and then, comma), P437 いいよ (all right, boy), P440 全然嬉しくない (not at all pleased), P444 他にあるでしょ (surely there's something else), P445 大概のこと (most things, boy). |
 | Desire | P451 焦がれない (would not long, ko in ruby, private, V13 S35 P10), V14 S32 P452 足りないだろうけど (probably not enough, though), 勝手にやる (I'll do it on my own), 返事も (even a reply), boy. |
@@ -4772,3 +4772,5 @@ The principal knew the later events and earlier analyses, inspected the Japanese
 OR26.2 · See [independent returns and dispositions](../Judgments.md), [first submissions](../Drafts.md) and [comparison packets](../Versions.md). Recheck attribution and access, especially 174, 417, 549–554, 1647, 1680–1704 and I14. KQ2 loses a claim about increased confidence in a mistake. KQ4 separates the different uses of help. KQ12 preserves his unspoken alternatives and the order of their separate initiatives. The same 2,175 decisions now include 1,673 possible applications and 502 observations. Fifteen former P entries move to O. No extra events, performance judgment or change of authority.
 
 OR26.3 · 30 December 2026. See [FidM02b](../FidM02b.md), [RivM02b](../RivM02b.md), [ReadM02b](../ReadM02b.md) on the portrait alone and [Judgments](../Judgments.md). The readers received OR26.2. The present text distinguishes an attempt to explain from an explanation delivered, the proposal of an ending from its success and a plan to study together from choice of a school. No independent response test or change in authority.
+
+OR26.4 · 30 December 2026. Name both friends in the opening, include the joint intention at 2001–2002 in the study reference and give each comparison at the bridge its own gloss. The note on the protest in Kyoto points to the grounds for the stronger rendering. See [Judgments](../Judgments.md) at T25cb. This version remains untested.

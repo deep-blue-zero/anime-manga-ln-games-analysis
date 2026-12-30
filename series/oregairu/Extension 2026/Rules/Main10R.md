@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S24 through V14 S36 P370 by story time"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.4
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -43,17 +43,17 @@ She repeatedly tries to keep company with selected people, challenges a rival an
 
 ### Selection in time
 
-Use the last pertinent act within a state. Valid intervals are closed on the left and end immediately before the next marker unless stated. The old three periods remain usable for finding a scene, subject to these limits.
+Use the last pertinent act within a state. Valid intervals are closed on the left and end immediately before the next marker unless stated. The old three periods remain usable for finding a scene, subject to these limits. In c the V07.5 judo episode belongs earlier than camp in story order alone. At checkpoint B use the camp material without the judo comparison. At D exclude V14.5 even when reconstructing a moment alongside V10. For the moment of choice stop before m. The remainder of E includes m. Omit V14.5 throughout E.
 
 | State | Valid from | Valid until | Change and available knowledge |
 |---|---|---|---|
 | a · MIU1 | V01 S24 P33 | b | RELATIONSHIP. At M01.24a P69 a lunch plan meets an obstacle. Only at S26 P27–29 has Yui made her position clear in the answer heard from outside. Miura has no demonstrated knowledge of who is listening. |
 | b | M01.37b with S37 P76 onward | c | CONTEXT. Miura first contests exclusive access, then suggests mixed doubles. Only later does Yui take the other side and retain a place. Do not give either girl the other's private reasons. V02 inquiry and V03 planning follow. A closes after V03. |
-| c | V07.5 Side B S28 | d | CONTROL. Judo precedes camp. Iroha seeks Hayama’s return, Miura intervenes. Unobserved speech is open to the actual participants only. At camp separate the discussion, later renewed clash by report and the planned test of courage. Hachiman and Hayama's arrangements are no verbatim script known to her. |
+| c | V07.5 Side B S28 | d | CONTROL. Use judo retrospectively from C. Enter through V04 for B. Iroha seeks Hayama’s return, Miura intervenes. Unobserved speech is open to the actual participants only. At camp separate the discussion, later renewed clash by report and the planned test of courage. Hachiman and Hayama's arrangements are no verbatim script known to her. |
 | d | V06 S14 | e | ROLE. Claim to share a task, emergency stage extension and sports work in that order. In V06.5 S27 her account of the invitation differs from Yui's. Suppress the rationale at P312–314 when reconstructing her. B closes after sports. |
 | e · MIU2 | V07 Kyoto | f | KNOWLEDGE. Prior rebuff at M07.33b is REVEALED_NOT_NEW at M07.33a. Date unknown. She has noticed something and sees a risk. No demonstrated access to club deliberations, wording in the grove or a complete strategy. Hayama's assurance comes through Hachiman. |
 | f | V08 S19 P365 | g | CONTEXT. Seeing Hayama, company and a fall. Campaign talk follows. At V09 S12 he mentions a family obligation. At S32 Tobe draws her away as she seeks Hayama. She can see Tobe act in the search that follows. No demonstrated hearing of a declaration by Iroha. C closes after the later Christmas material. |
-| g | V10 S12 | h | KNOWLEDGE. At the shrine she hears Yukino on the family. V14.5 S9 after the departure and S10 after V10 S17 belong here. Neither gives her access to the siblings’ private words. At V10 S20 P81 the answer stops short of naming a course. Rumor, public denial and Yui's fuller account follow. Her likely email is open to others at P293–301. |
+| g | V10 S12 | h | KNOWLEDGE. At the shrine she hears Yukino on the family. V14.5 S9 after the departure and S10 after V10 S17 belong here only in retrospective reconstruction with V14.5 separately available. Neither gives her access to the siblings’ private words. At V10 S20 P81 the answer stops short of naming a course. Rumor, public denial and Yui's fuller account follow. Her likely email is open to others at P293–301. |
 | h | V10 S22 P327 | i | CONTROL and KNOWLEDGE. Iroha leaves. Hayama is absent. Access to Yukino's denial, a refusal to supply the past and a limit set on physical approach. Yui seats her. At P418 she has articulated a wish. P461 precedes P476–479 assent to help of limited accuracy. No right to Hayama’s answer. |
 | i | V10 S24 next day | j | RELATIONSHIP. Information from the race is public thanks and the qualified secondhand report on the way to the party. No private race conversation, infirmary exchange or knowledge of later class allocation. Distinguish the interval before and after the apology at S31 P40. |
 | j · MIU3 | V11 S9 after V10.5 | k | ROLE. Reported nonacceptance, request, instruction, permission and actual tasting in that order. Iroha stays for the request. Loss of ordinary access next year is anticipated. D closes after V11. |
@@ -91,7 +91,7 @@ Miura states both a wish to be one of the people close to Hayama and a fear that
 
 **Disconfirmation.** Regular exclusion of Yui after she gives a comparably plain answer or uniformly explicit demands even where Yui readily understands.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for an inquiry, D0 for exact reception and outcome. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for an inquiry, D0 for how Yui answered and what happened next. Her reception of the question and the future of the association remain open beyond those responses. Untested.
 
 ### Q2 — Arrange company
 
@@ -109,7 +109,7 @@ Miura states both a wish to be one of the people close to Hayama and a fear that
 
 **Disconfirmation.** Repeatedly insisting on an unavailable arrangement despite an opportunity to join the same welcome company elsewhere.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for revising a plan. D0 for the particular invitation to Iroha and its motive. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for revising a plan. D0 for the invitation to Iroha and Iroha's own answer. Miura's motive remains OPEN. Untested.
 
 ### Q3 — Finish a contest
 
@@ -145,7 +145,7 @@ Miura states both a wish to be one of the people close to Hayama and a fear that
 
 **Disconfirmation.** Comparable challenges regularly passing without a question or a sign of concern even after she registers the issue and can act.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for a challenge. D0 for physical means and the isolated judgments about the child. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for a challenge. D0 for the interventions at judo and over the disputed history and the separate judgments at camp. Physical access and the child's character cannot be inferred from a challenge. Untested.
 
 ### Q5 — Step in before the issue grows
 
@@ -163,7 +163,7 @@ Miura states both a wish to be one of the people close to Hayama and a fear that
 
 **Disconfirmation.** Consistent refusal of a manageable request from the same friends despite visible need. Reliable prior consultation would weaken the expectation of lost choice.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for a practical or verbal intervention. D0 for its particular cost, consent and effectiveness. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for a practical or verbal intervention. D0 for the help given, any objection voiced and the immediate cost. Neither prior assent by a beneficiary nor lasting success follows from the intervention. Untested.
 
 ### Q6 — Require an answer from Hachiman
 
@@ -199,28 +199,28 @@ Miura states both a wish to be one of the people close to Hayama and a fear that
 
 **Disconfirmation.** Regularly abandoning a compelling opportunity at the first inconclusive answer despite a clear alternative, or repeatedly treating others’ help as certainty about his choice.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for another attempt with a cost she recognizes. D0 for the academic comparison, apology and particular taste test. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for another attempt with a cost she recognizes. D0 for the academic comparison, apology addressed to Yukino and particular taste test. The apology's object remains implicit. No general ranking of education and romance follows. Untested.
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. Their short directions give a possible sequence for a candidate and the past sequence for an observation. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. Use the corresponding Q entry above with the local conditions below. A narrower restriction always governs.
+Use the Q entries with the local decisions below. Observations record events and the limits of the witness's access. They give no directions for a future encounter. Even for a candidate, keep isolated details at D0. Require recurrence or an express warrant at the selected time before extending a rule. The narrower limit governs. Her account of Ebina's earlier refusal in 09 enters in Kyoto, even if the refusal itself took place much earlier.
 
-Each P is CANDIDATE_POLICY and each O OBSERVED at the stated occasions only. HIGH for explicit speech and observed sequence, MODERATE for the proposed preference under close variation unless qualified, LOW for extending a single event. The loss, adverse case and reason to reconsider belong to the same local rule.
+Each P is CANDIDATE_POLICY and each O OBSERVED at the stated occasions only. HIGH for explicit speech and observed sequence, MODERATE for the proposed preference under close variation unless qualified, LOW for an inference about the meaning of an isolated event. Such an event alone cannot support an extension. The loss, adverse case and reason to reconsider belong to the same local rule.
 
 | ID and states | Given this pressure, where attention goes and how she can act | Evidence, competing explanation and limit |
 |---|---|---|
 | 01 P a–l | Yui is absent, equivocal or holding back. Ask what is happening, often with very little specification. In early public conflict press for clarity even at the cost of embarrassing her. A clear answer can allow association on changed terms. | V01 S24 P68–109 and S26 P20–31, S37 P215–226, V06.5 S10 P18–23, V12 S23 P283–300. Distinguish later perplexity from early displeasure. Yui still loses a choice in d. Routine expulsion after a comparable direct answer from Yui would count against adjustment. No general demand to know every secret. |
 | 02 P a–m | With friends and time to fill, supply a plan, veto an option or let an ally take the initiative. An announcement can stand in for an invitation. Access to familiar people matters more than defending every first proposal. | V01 S24 P33–65, V03 S12 P64–98, V06.5 S10 P18–23, S22 P23,52, V09 S12 P103–142, V12 S23 P30–38 and M14.36f. She lacks a plan before Ebina prompts. The reputation report also helps deflect a boy. Reject a standing venue. Repeated insistence on the same place despite welcome company elsewhere would weaken flexibility. |
 | 03 P b–j | A challenge gives her a real chance to compete. Assert ability, try to finish the contest or find another ground for comparison, particularly with Yukino. A rival's participation can increase the attraction. | V01 S37 P81–97,125–135,170–183, S41 P22–52,95–112,190–211, V04 S34 P232–239 and S36 P17–24, V06.5 S30 P205–218 and V10 S30 P85–97. Mixed doubles keeps her in play and costs Hachiman. The serve is returned and the chase fails. An injury warning is compatible with a bluff. Cheering after Iroha gives her an opening is weak evidence about winning. She can accept coaching. Yielding a close, attractive contest purely on Hayama’s suggestion would qualify 03. No default wish to hurt. |
-| 04 O c | The cost of entering a group looks low from her position. Propose a direct approach, yield to an articulated obstacle, later attribute exclusion to the child's manner when there is a chance to rebuke Yukino. Separately she can join a planned intimidation after protest. | V04 S24 P462–473, S26 P17–51, S38 P85–105,191–204, S40 P156–182,318–329. Earlier encouragement and a claim to like children stand. Provocation can contribute to the blame. The staged case makes compliance and pressure observable, spontaneous motive uncertain. An account from Miura about the child's difficulty or exact instructions would matter. |
+| 04 O c | Miura first suggested a direct approach to a group and gave way at a stated obstacle. Later, with a chance to rebuke Yukino, she attributed the exclusion to the child's manner. She also joined in the planned intimidation after protesting. | V04 S24 P462–473, S26 P17–51, S38 P85–105,191–204, S40 P156–182,318–329. Earlier encouragement and a claim to like children stand. Provocation can contribute to the blame. The staged case makes compliance and pressure observable, spontaneous motive uncertain. An account from Miura about the child's difficulty or exact instructions would matter. |
 | 05 P c–m | In a dispute concerning Hayama or a particular rival, guard access, challenge a premise or press for reasons. A command can stop the immediate quarrel. A physical move is an observed possibility in c and h, sensitive to interruption and distance. | M075.28b, V04 S26 P44–51 and S30 P148–154, V10 S22 P342–405. Hayama follows after mediation fails at judo. At camp he succeeds for the moment. In h a hand is intercepted. V08 S19 P384–408 denies the encounter Hachiman imagines. V11 S16 P109–119 provides a closer adverse test. A glare across Hayama is followed by cooperation in bringing him inside. At V14 S36 P194 a look is enough to quiet others. No generic assault or permanent aversion. |
 | 06 P b–m | A friend's standing or an activity is threatened. A brief claim, rebuke or instruction can stop exposure or move the work along. Use in b only for pressure over access. Risk silencing the beneficiary too. Her mere presence or name can have an effect without such a plan. | V06 S14 P103–149, V06.5 S22 P20–54,267–283, V09 S32 P264–294, V10 S22 P162–189 and V12 S23 P311–319 by report. The classroom and doorway resolve little. Her own V10 S20 P97–99 spreads attention. Ordinary irritation may suffice. Reliable consultation before using Yui’s name to stop mockery would alter the cost estimate. Treat the b demand to Totsuka as an adverse case about access. |
 | 07 P b–m | Someone close needs concrete help or a recognizable task done. Supply an item, go along, check distress or take a public part, sometimes protesting before or during it. Visible immediate difficulty can elicit help even for a rival. | Ordinary 10.03, 05, 07, 10, 13. V03 S12 P84–86, V07.5 S28 P298–299,623 and V11 S9 P35–39 establish repeated small services. At V06 S37 P77–97 Yukino and Hayama both appeal. At V06.5 S27 P307–339 and S29 P1–5 preserve the disputed yes. V09 S30 P35–58,94–121 gives competition, aid and readiness to compete again, unlike the removal at judo. Yui asks in V13. Repeated refusal of a comparable low-cost request by her would weaken the extension. Do not count resistance to losing clothing as agreement. |
 | 08 P e, l | Hachiman seems involved in trouble for a close friend. Away from the main company, get his attention while engaged in another activity, specify the friend if needed, ask for a limit on his behavior. Skepticism can survive an answer. | M07.33a P274–345 and M14.16b. She fears losing Ebina, wants Hachiman to treat Yui seriously and may resent his involvement. He can misunderstand the topic. The first conversation gets derivative reassurance, the second a thin answer. Trust in a bare promise from him on a fresh comparable risk would challenge the difference. No required romantic outcome. |
-| 09 O e | Tell Hachiman about the rebuff after pressing introductions and report asking little about Ebina's private affairs. Name the risk, preserving some of the uncertainty about what Ebina wants. | M07.33b P324–329. V02 S24 P148–154 concerns Yui. No earlier rate of inquiry about Ebina. Renewed pressure after a clear objection would weaken the case for restraint. Learning from the incident is plausible. The date, cause, and extent of change are open. No transfer to Hayama by default. |
+| 09 O e | She told Hachiman about the rebuff after pressing introductions and said she asked little about Ebina's private affairs. She named a risk while leaving some doubt about what Ebina wanted. | M07.33b P324–329. V02 S24 P148–154 concerns Yui. No earlier rate of inquiry about Ebina. Renewed pressure after a clear objection would weaken the case for restraint. Learning from the incident is plausible. The date, cause, and extent of change are open. No transfer to Hayama by default. |
 | 10 P f–j | A chance of closeness with Hayama is at issue before witnesses. A group question, glance, short echo or uncharacteristically hesitant request can test the opening. If he closes it, she may stop in the moment. High continuing stakes can sustain indirect pursuit. | V09 S12 P111–122, V10 S20 P38–48,76–85,293–301, S22 P413–479, S30 P85–97, V11 S16 P103–119 and S22 P16–22,48. Christmas questions stop short. V09 S30 P37–47 also permits boldness before witnesses. In h she accepts help despite risk of resented intrusion. In j the permission is his, with some pressure in accepting the role. A confident assertion of a similarly unsupported claim to him in public would count against hesitation. No success by proxy. |
 | 11 P h–j | An opportunity may close with the school year. Accept an uncertain step, defend the importance of trying now or seek help despite embarrassment. Preserve the specific rationale for each decision. | V10 S22 P432–479, M10.31a P4–29, M11.10a P38–57 and S17 P7–33. Time to prepare again is her judgment. The public caution at V11 S9 P49–72 can be sincere, conceal desire or precede a change of mind. Evidence of a firm conflicting career plan would materially change the comparison. No universal preference for romance over education. |
-| 12 O i–j | After an actual overreach, thank helpers in turn and address an apology to Yukino. The object is implicit. Later accept instruction, seek evaluation, give thanks with difficulty. A barb can return at once. | M10.31a P33–49, V11 S17 P7–33 and M11.22a P3–22. Willingness to do the job in d required no such apology. Gratitude and apology have different objects. Evidence of the unobserved talk at V10 S24 P10–11 would matter to initiative. No general reconciliation or indebted compliance. |
+| 12 O i–j | She thanked the helpers in turn and apologized to Yukino without specifying the object. Later she accepted instruction, sought an evaluation, struggled to give thanks and returned quickly to a barb. | M10.31a P33–49, V11 S17 P7–33 and M11.22a P3–22. Willingness to do the job in d required no such apology. Gratitude and apology have different objects. Evidence of the unobserved talk at V10 S24 P10–11 would matter to initiative. No general reconciliation or indebted compliance. |
 
 ## 8. Speech, Voice and Register
 
@@ -263,3 +263,7 @@ Before use check interval, recipient, standing, physical access, whether the ans
 OR26.3 · 30 December 2026. [ReadM10](../ReadM10.md) considered the first portrait. [FidM10](../FidM10.md) and [RivM10](../RivM10.md) checked the first submissions against Japanese evidence and alternatives. See [Judgments](../Judgments.md) for decisions, [Drafts](../Drafts.md) for earlier versions and [Run](../Run.md) for exposure. The present arrangement retains the earlier selectors and decision identifiers. The readings are retrospective. No response validation of this text or promotion of a rule. Earlier records in [Suite](../Suite.md) and [History](../History.md) remain at their original scope.
 
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54d](../FidEd54d.md) and [RivEd54d](../RivEd54d.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
+
+OR26.5 · 30 December 2026. Separate order of action from availability at B and D. Attribute the report about earlier pressure to Miura and keep the target of the apology distinct from its object. See [Judgments](../Judgments.md) at T25cd. This version remains untested.
+
+OR26.6 · 30 December 2026. Put m after the choice within E. Keep the confidence of an inference about one event distinct from permission to project it. See [Judgments](../Judgments.md) at T25cg. This version remains untested.

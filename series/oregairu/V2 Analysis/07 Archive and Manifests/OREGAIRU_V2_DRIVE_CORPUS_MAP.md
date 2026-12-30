@@ -19,7 +19,7 @@ next_artifact: OREGAIRU_V2_COMPLETION_AND_EXPANSION_STATUS.md
 
 ## Current operations added 2026-12-26
 
-The [release and edition register](../../Extension%202026/Admission.md) records the completed PR 195 receipt. Older release and acquisition notes below retain their dated scope. The original V2 analytical boundary and checkpoints remain fixed.
+The [release and edition register](../../Extension%202026/Admission.md) records completion of the V2 release in PR 195. The October directions below, including the proposed next artifact and acquisition steps, belong to that earlier record. For the 30 December discovery entries and current assignments use OR26 below. The original V2 analytical boundary and checkpoints remain fixed.
 
 **OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. The [main audit](../../Extension%202026/Audit.md) and [targeted decisions](../../Extension%202026/Hearing.md) are available for review. [Production](../../Extension%202026/Production.md) identifies the first 41 character studies and 34 proposed models. Consult [Corrigenda](../../Extension%202026/Corrigenda.md) and [the review decisions](../../Extension%202026/Judgments.md) for qualifications. Work continues on the outstanding assignments, revisions and source returns before testing. The run record distinguishes the earlier publication hold from the ordinary admission route following PR #1114. No successor is current.
 
