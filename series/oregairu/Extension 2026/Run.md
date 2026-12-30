@@ -35,8 +35,8 @@ macrp_run:
   publication_branch: series/oregairu
   previous_pull_request: 1114
   pull_request: 1248
-  last_audited_head: 22977d36938f36bb5a92992c34ef9b4761c63c51
-  last_verified_checkpoint: 22977d36938f36bb5a92992c34ef9b4761c63c51
+  last_audited_head: 159aefd1991f65c244fa77dee4eba119169c5876
+  last_verified_checkpoint: 159aefd1991f65c244fa77dee4eba119169c5876
 ```
 
 ## Mandate, holds and eligibility
