@@ -39,6 +39,9 @@ CANDIDATES = ("open-prs", "analysis-branches")
 # GitHub computes PR mergeability asynchronously after an audit or reconcile push.
 READINESS_POLLS = 12
 READINESS_PENDING = frozenset({None, "unknown", "blocked"})
+# Merges that may be on main before its own audit of them finishes. The limit
+# bounds how many merges can land on top of one that main's audit then fails.
+UNAUDITED_MERGES = 5
 GENERATED = frozenset({
     "governance/MANGA_ANIME_CORPUS_INDEX.md", "series/README.md",
     "series/registry.json", "studies/README.md", "studies/registry.json",
@@ -62,6 +65,8 @@ GUARDRAIL_ROOTS = (".github/", "crosswalk/", "provenance/", "governance/reposito
 GUARDRAIL_FILES = frozenset({"AGENTS.md", "LICENSE.md", "THIRD_PARTY_NOTICES.md", CONTROLLER,
                              "tools/pactrih_scale.py",  # The permitted PACTRIH scores.
                              "governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md",
+                             # What GitHub Pages publishes, and the rules for it.
+                             "governance/policies/PAGES_PUBLICATION.md", "tools/stage_pages_site.py",
                              PACTRIH + "audits/release_manifest.json",
                              PACTRIH + "maintenance/baseline_profiles.jsonl",
                              PACTRIH + "maintenance/calibration/anchor_bank.json"})
@@ -285,6 +290,9 @@ class Graph:
     def tree(self, sha: str) -> str:
         return self.git("rev-parse", exact_sha(sha) + "^{tree}")
 
+    def parents(self, sha: str) -> list[str]:
+        return self.git("rev-list", "--parents", "--max-count=1", exact_sha(sha)).split()[1:]
+
     def verify_runtime(self, base: str) -> None:
         # Apply runs only the reviewed gate on current main, never a local edit.
         content = self.git("show", f"{exact_sha(base)}:{CONTROLLER}", raw=True)
@@ -507,17 +515,49 @@ class Integrator:
             time.sleep(max(0, min(15, end - time.monotonic())))
         raise Blocked("Timed out awaiting housekeeping and the final exact-head audit")
 
-    def wait_post_merge(self, sha: str) -> None:
-        # The owner-token merge starts main's push audit on the merge commit.
+    def verify_main(self, base: str) -> None:
+        """Halt on a failed audit of main; wait only when too much of main is unaudited."""
         end = min(self.deadline, time.monotonic() + 1800)
-        while time.monotonic() < end:
-            status = self.api.status(sha)
-            if status and status["state"] in {"failure", "error"}:
-                raise Halt("Already integrated, but main's audit failed; further merges stopped")
-            if status and status["state"] == "success" and self.api.audit_run(sha, status):
-                return
+        while not self.main_verified(base):
+            if time.monotonic() >= end:
+                raise Halt("main's audit did not finish; further merges stopped")
             time.sleep(15)
-        raise Halt("Already integrated, but main's audit did not finish; further merges stopped")
+
+    def main_verified(self, sha: str) -> bool:
+        """Whether main rests on a passed audit, at most UNAUDITED_MERGES merges back.
+
+        A strict up-to-date merge gives main exactly its PR head's tree, so a
+        merge whose own audit is still running counts on that head's audit.
+        """
+        for _ in range(UNAUDITED_MERGES + 1):
+            audit = self.main_audit(sha)
+            if audit == "failed":
+                raise Halt(f"main's audit failed or is untrusted at {sha}; further merges stopped")
+            if audit != "running":
+                return audit == "passed"
+            parents = self.graph.parents(sha)
+            if (len(parents) != 2 or not self.graph.ancestor(*parents)
+                    or self.graph.tree(sha) != self.graph.tree(parents[1])):
+                return False
+            status = self.api.status(parents[1])
+            if not status or status["state"] != "success" or not self.api.audit_run(parents[1], status):
+                return False
+            sha = parents[0]
+        return False
+
+    def main_audit(self, sha: str) -> str:
+        """Main's own audit of a commit: passed, failed, running or missing."""
+        status = self.api.status(sha)
+        if status:
+            run = self.api.audit_run(sha, status, require_success=False)
+            if status["state"] != "success" or not run:
+                return "failed"
+        else:
+            # The reporter publishes a status last, so an audit can end without one.
+            run = self.api.source_audit("main", sha)
+        if not run or (run.get("conclusion") == "success" and not status):
+            return "missing"
+        return {None: "running", "success": "passed"}.get(run.get("conclusion"), "failed")
 
     def access_check(self) -> None:
         # Owner-only write access: no other collaborator, no pending invitation, no write-enabled deploy key.
@@ -545,9 +585,7 @@ class Integrator:
             if self.candidates == "analysis-branches":
                 self.access_check()
             protection_method(self.api.request("GET", f"rulesets/{MAIN_RULESET_ID}"), self.api.request("GET", ""))
-            status = self.api.status(base)
-            if not status or status["state"] != "success" or not self.api.audit_run(base, status):
-                raise Halt("The starting main commit does not have a successful independent audit")
+            self.verify_main(base)
         return base
 
     def process(self, branch: str, source: str, base: str, row: dict) -> str:
@@ -613,11 +651,11 @@ class Integrator:
             self.guard_mutation(branch, final, base)
             pr = self.api.request("POST", "pulls", {
                 "title": "Integrate " + branch, "head": branch, "base": "main",
-                "body": "Automated integration of an audited analysis branch. The merge gate rechecks the exact head, merges it with a merge commit, and verifies main's audit of the result.",
+                "body": "Automated integration of an audited analysis branch. The merge gate rechecks the exact head, merges it with a merge commit, and checks that main then has exactly the audited tree.",
             })
         row.update(pr=pr["number"], final_source_sha=final)
         self.check_time()
-        self.require_verification_budget()
+        self.verify_main(base)
         row["outcome"] = "merge_requested"
         self.save()
         self.guard_mutation(branch, final, base)
@@ -628,10 +666,9 @@ class Integrator:
         # The strict up-to-date rule closes the base race the expected SHA cannot,
         # so confirm it still holds after any wait.
         protection_method(self.api.request("GET", f"rulesets/{MAIN_RULESET_ID}"), self.api.request("GET", ""))
+        # Readiness polling takes time, so an audit of main may have failed since.
+        self.verify_main(base)
         self.same_heads(branch, final, base)
-        # Readiness polling and the final reads take time, so recheck the
-        # post-merge budget as the last step before the merge request.
-        self.require_verification_budget()
         try:
             result = self.api.request("PUT", f"pulls/{pr['number']}/merge", {"sha": final, "merge_method": "merge"})
         except (ApiError, OSError) as exc:
@@ -657,14 +694,10 @@ class Integrator:
         self.graph.fetch(merged)
         if self.graph.tree(merged) != self.graph.tree(final):
             raise Halt("Already integrated, but the resulting tree differs from the audited source")
-        self.wait_post_merge(merged)
-        row["outcome"] = "merged_verified"
+        row.update(outcome="merged_audit_pending",
+                   detail="main has exactly the audited tree; its own full audit of integration_sha has not passed yet")
         self.save()
         return merged
-
-    def require_verification_budget(self) -> None:
-        if self.deadline - time.monotonic() < 1800:
-            raise Deferred("Too little time remains to verify main after a merge; remaining candidates wait for the next run")
 
     def ready_pr(self, branch: str, number: int, final: str) -> dict:
         # GitHub recomputes mergeability asynchronously, so a PR read right after

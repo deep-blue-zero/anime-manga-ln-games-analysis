@@ -5,7 +5,7 @@ scope: JP_LIGHT_NOVEL_V01-V12_PLUS_ROUTED_SUPPLEMENTS
 source_boundary: "Historical audited Japanese main V01-V11 plus story-local V06.5/V08.5; additive owner-approved V12 local witness dated 2026-10-22"
 analytical_boundary: V12_PLUS_ROUTED_SUPPLEMENTS
 analytical_generation: V2_REMEDIATION
-generation: V1.7_COVERAGE_PRECISION
+generation: V1.8_V09_APOLOGY_PRECISION
 status: canonical
 release_state: mutable_active
 governing_method: "../00 Frameworks and Methods/TOMOZAKI_ANALYTICAL_METHOD.md"
@@ -283,7 +283,7 @@ These are targeted additions from the same locked supplements, independently rev
 | V06 | she directly owns the final attack as revenge and says Tama's `正しくて` uncalculated integrity is beautiful; calculability appears as a chosen risk limit | owning motive is not apology, restitution, or doctrinal integration | `DR06 §§4-6, 19-20` |
 | V07 | public explanation appears centerless to two observers; historical witnesses support deliberate construction; family discrepancy ethically stops inquiry | empty-center model strengthens, but no family event or diagnosis is then available | `DR07 §§8-9, 20-21` |
 | V08 | elite Atafami produces visible frustration and enjoyment; career planning is detailed but desire-poor; one-sister report preserves the discrepancy | game desire is domain-bounded; detailed route is not proof of owned life end | `DR08 §§4.3-4.4, 5.3, 9-10` |
-| V09 | coaching is strongly reconstructed as a reproducibility experiment; she accepts and formalizes Tomozaki’s proposed meeting pause, practices alone, says `寂しくても平気`, and resists being changed | tolerance of loneliness is not absence of loneliness; method validation is not the only possible motive | `DR09 §§4.4, 4.6, 5.3, 8-9` |
+| V09 | coaching is strongly reconstructed as a reproducibility experiment; she accepts and formalizes Tomozaki’s proposed meeting pause, practices alone, says `寂しくても平気`, and resists being changed; she explicitly apologizes when he confronts the use of his life as proof | tolerance of loneliness is not absence of loneliness; method validation is not the only possible motive; apology is a bounded acknowledgment, not demonstrated restitution or doctrine revision | `DR09 §§4.4, 4.6, 5.3, 8-9`; V09 `text/part0034.html` P285–292; [CRI §27](TOMOZAKI_CLAIM_REVISION_AND_EVIDENCE_INDEX.md#27-post-release-erratum--hinamis-v09-apology) |
 | V10 | private rupture coexists with public functioning; unsolicited care produces affect; she voluntarily discloses Nagisa and describes causal unknowability and chosen solitude for truth | birthday consequence is not cure; direct disclosure is not acceptance of rescue | `DR10 §§4.1, 4.6, 5.3, 8-9` |
 | V11 | video reactivates the rejected meaning form; she declares `私は空っぽ`, `私は弱キャラ`, withdraws from school, retains game capacity, wins the 3–2 set against Tomozaki, and says `人生はクソゲー` | crisis speech is direct but not an omniscient lifelong verdict; no affirmative future end or school return occurs | `DR11 §§4.2-4.8, 5.2, 8-9` |
 
@@ -894,3 +894,7 @@ V1.6 records this V12 extension and all-thirty-CS adjudication. It preserves Sec
 The earlier §13.5 formulation gave only “some later capacity to approach Tama” and left “confession” unresolved. That understated a direct recipient-facing act. The former CS-YUZ-02 crosswalk and open-question shorthand also joined missing apology with missing full accountability. The current formulations separate the actors and acts. Akiyama's full role, degree of pressure, restitution and durable conduct remain OPEN; Konno does not receive another person's apology. V06 mutual criticism can coexist with the earlier apology. No source-facing reading, old review receipt, CS identity or later V12 event is rewritten.
 
 Propagation: `CRI-SOC-002`, `CRI-KON-001`, `CRI-OQ-SOC-001`, social `SOC-C11`, the current map, and R06/supporting/ensemble responsibility. V12's scoped absence of a **new** accountability test remains valid. The apology changes present retrospective understanding, not what an earlier frozen analyst recorded.
+
+## 21. Retrospective coverage correction — Hinami's V09 apology, 2026-12-29
+
+**STRENGTHEN bounded acknowledgment; PRESERVE the limit on repair.** In the admitted V09 witness, `text/part0034.html` P285–292, Tomozaki confronts Hinami over using his life to prove her method. She looks away, recognizes his likely anger and explicitly apologizes. His narration identifies the apology as unusual. P295–298 shows that his sense of loss remains. The §7.3 row now records this direct act; the V06 non-apology for revenge remains a distinct event. [CRI §27](TOMOZAKI_CLAIM_REVISION_AND_EVIDENCE_INDEX.md#27-post-release-erratum--hinamis-v09-apology) owns the source verification and beforeimage. No durable revision of her proof system, global disposition to apologize, new CS identity, or change to the V12 state is inferred; frozen source-facing records remain unchanged.
