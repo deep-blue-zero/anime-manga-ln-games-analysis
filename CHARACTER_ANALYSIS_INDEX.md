@@ -31,7 +31,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 8 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
-| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 14 |
+| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 16 |
 | [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`haikyu`](characters/index/haikyu.md) | 23 |
 | [`harmony`](characters/index/harmony.md) | 6 |
@@ -559,6 +559,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Juha Hamilail](characters/index/birdie-wing.md#juha-hamilail) | Birdie Wing television anime | `birdie-wing:juha-hamilail@television-anime` | ユーハ・ハミライル |
 | [Julian Mintz](characters/index/legend-of-the-galactic-heroes.md#julian-mintz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:julian-mintz@original-novels` | — |
 | [Julius Juukulius](characters/index/re-zero.md#julius-juukulius) | Re:Zero main light novel | `re-zero:julius-juukulius@light-novel` | ユリウス・ユークリウス |
+| [Jun Kawakami](characters/index/girl-meets-rock.md#jun-kawakami) | Japanese collected manga | `girl-meets-rock:jun-kawakami@japanese-manga` | 川上純; かわかみ じゅん; Kawakami Jun |
 | [Juo Kunio](characters/index/the-idolmaster.md#juo-kunio) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:juo-kunio@mobile-game` | 十王邦夫 |
 | [Juo Ryuusei](characters/index/the-idolmaster.md#juo-ryuusei) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:juo-ryuusei@mobile-game` | 十王龍正 |
 | [Juān jiě](characters/index/to-be-hero-x.md#juan-jie) | To Be Hero X animated series | `to-be-hero-x:juan-jie@animated-series` | Miss J; 娟姐 |
@@ -774,6 +775,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Matheus Johann Weiss](characters/index/youjo-senki.md#matheus-johann-weiss) | Japanese light novels | `youjo-senki:matheus-johann-weiss@japanese-light-novels` | ヴァイス |
 | [Matsukaze Seiran](characters/index/agents-of-the-four-seasons.md#matsukaze-seiran) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:matsukaze-seiran@japanese-light-novels` | 松風青藍; Matsukaze Seiran |
 | [Matsushita Chiaki](characters/index/classroom-of-the-elite.md#matsushita-chiaki) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:matsushita-chiaki@original-light-novels-through-year-3` | 松下千秋; Matsushita Chiaki |
+| [Mawari Nikaidō](characters/index/girl-meets-rock.md#mawari-nikaido) | Japanese collected manga | `girl-meets-rock:mawari-nikaido@japanese-manga` | 二階堂まわり; 二楷堂まわり; にかいどう まわり; Nikaidō Mawari |
 | [Maxwell](characters/index/konosuba.md#maxwell) | Original light-novel continuity, scoped current monograph | `konosuba:maxwell@original-light-novel` | マクス; マクスウェル |
 | [Megu](characters/index/a-certain.md#megu-sadistic-dolls) | A Certain Dark Side ITEM Japanese light novels | `a-certain:megu-sadistic-dolls@item-japanese-light-novels` | メグ; Megu |
 | [Megumi](characters/index/konosuba.md#megumi) | Original light-novel continuity, bounded expanded cohort | `konosuba:megumi@original-light-novel` | メグミ |

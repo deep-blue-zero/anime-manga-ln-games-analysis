@@ -28,6 +28,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
 - Analytical coverage:
   - `v04-v06`: MANGA VOLUME: Japanese collected manga Volumes 04-06 (Chapters 31-57). Her first-year history is known only as disclosed there.; continuity `japanese-manga`
   - `v07-v09`: MANGA VOLUME: Japanese collected manga Volumes 07-09 (Chapters 58-84); substantial treatment read from V08, V09.; continuity `japanese-manga`
+  - `v10-v11`: MANGA VOLUME: Japanese collected manga Volumes 10-11 (Chapters 85-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: claims, disputes and evidence anchors concerning Tsuru](../../series/girl-meets-rock/EVIDENCE_CLAIM_AND_REVISION_LEDGER.md)
   - [`cp02` — Checkpoint 02: Tsuru's dyads and qualification record GMR-RG-0009 (sections 3.3, 7.1)](../../series/girl-meets-rock/checkpoints/GMR_CP02.md)
@@ -38,6 +39,8 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - [`v06-deep-reading` — V06 deep reading: deliberate sabotage, Student Council presidency and raid plot](../../series/girl-meets-rock/readings/GMR_JP_V06_READING.md)
   - [`v08-deep-reading` — V08 deep reading: pro-club motive read against the betrayal of Senba (sections 2.2, 3.1, 8.3)](../../series/girl-meets-rock/readings/GMR_JP_V08_READING.md)
   - [`v09-deep-reading` — V09 deep reading: estrangement from San and a concealed next-year plan (sections 2.2, 6.3, 7.3)](../../series/girl-meets-rock/readings/GMR_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: return as backstage catalyst and escalating recklessness (CG-0087, C-0094)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: self-exclusion from youth, first-year confession and register (CG-0098, C-0101)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
 
 <a id="ataru-noro"></a>
 
@@ -61,12 +64,14 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
 - Analytical coverage:
   - `v07`: MANGA VOLUME: Japanese collected manga Volume 07.; continuity `japanese-manga`
   - `v09`: MANGA VOLUME: Japanese collected manga Volume 09. The brief Volume 05 appearance is not claimed as coverage.; continuity `japanese-manga`
+  - `v10`: MANGA VOLUME: Japanese collected manga Volume 10 (Chapters 85-93). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: claims concerning Noro](../../series/girl-meets-rock/EVIDENCE_CLAIM_AND_REVISION_LEDGER.md)
   - [`cp03` — Checkpoint 03: trajectory and qualification record (sections 3.3, 7.1)](../../series/girl-meets-rock/checkpoints/GMR_CP03.md)
   - [`group-ledger` — Group and relationship ledger: subject and tie records for GMR-S-0078](../../series/girl-meets-rock/GROUP_RELATIONSHIP_AND_ROUTINE_LEDGER.md)
   - [`v07-deep-reading` — V07 deep reading: failed audition and turn toward Heartbreak (sections 2.1, 3.2)](../../series/girl-meets-rock/readings/GMR_JP_V07_READING.md)
   - [`v09-deep-reading` — V09 deep reading: punk pose, its collapse and helping Mizuo (sections 2.2, 6.3, 7.3, GMR-C-0081)](../../series/girl-meets-rock/readings/GMR_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: owning weak technique to play for Mizuo (CG-0085, C-0093)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
 
 <a id="ayame-fujii"></a>
 
@@ -91,6 +96,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - `v01-v03`: MANGA VOLUME: Japanese collected manga Volumes 01-03 (Chapters 1-30), denser from Volume 02. Excluded next-volume preview pages are outside coverage.; continuity `japanese-manga`
   - `v04-v06`: MANGA VOLUME: Japanese collected manga Volumes 04-06 (Chapters 31-57); substantial treatment read from V04, V06.; continuity `japanese-manga`
   - `v07-v09`: MANGA VOLUME: Japanese collected manga Volumes 07-09 (Chapters 58-84); substantial treatment read from V07, V09.; continuity `japanese-manga`
+  - `v10-v11`: MANGA VOLUME: Japanese collected manga Volumes 10-11 (Chapters 85-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: GMR-C-0009 and C-0014 with their revisions, and dispute GMR-D-0004; with later V04-V06 records for this subject](../../series/girl-meets-rock/EVIDENCE_CLAIM_AND_REVISION_LEDGER.md)
   - [`cp01` — Checkpoint 01: Ayame's dyad trajectories and coverage record, with gaps (sections 3.3, 6, 8.2)](../../series/girl-meets-rock/checkpoints/GMR_CP01.md)
@@ -104,6 +110,8 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - [`v06-deep-reading` — V06 deep reading: bench clash with Takami, coaching Hatono and sister-motivated midterm study (sections 2, 3.2, 5)](../../series/girl-meets-rock/readings/GMR_JP_V06_READING.md)
   - [`v07-deep-reading` — V07 deep reading: backing Hatono during the floor solo (sections 2.1, 3.2, 7.3)](../../series/girl-meets-rock/readings/GMR_JP_V07_READING.md)
   - [`v09-deep-reading` — V09 deep reading: crush confidence, warning about Tsuru and motive for playing (sections 2.2, 7.3)](../../series/girl-meets-rock/readings/GMR_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: Kusakabe confrontation, support bargain and free playing (CG-0083, C-0091)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: owning stubbornness, enjoyment and belonging (CG-0091)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
   - [`voice-register` — Form register: address, first-person and narration entries for Ayame (GMR-J-0004, J-0006 to J-0015); with later V04-V06 records for this subject](../../series/girl-meets-rock/DEPICTED_MUSIC_AND_PAGE_FORM_REGISTER.md)
 
 <a id="chihiro-hatono"></a>
@@ -133,6 +141,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - `v02-v03`: MANGA VOLUME: Japanese collected manga Volumes 02-03 (Chapters 13-30), with segregated volume extras. Excluded next-volume preview pages are outside coverage.; continuity `japanese-manga`
   - `v04-v06`: MANGA VOLUME: Japanese collected manga Volumes 04-06 (Chapters 31-57); substantial treatment read from V04, V05, V06.; continuity `japanese-manga`
   - `v07-v09`: MANGA VOLUME: Japanese collected manga Volumes 07-09 (Chapters 58-84); substantial treatment read from V07, V08, V09.; continuity `japanese-manga`
+  - `v10-v11`: MANGA VOLUME: Japanese collected manga Volumes 10-11 (Chapters 85-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`cp01` — Checkpoint 01: V01-V03 directed-dyad trajectories and Hatono's coverage record (sections 3.3, 6, 8.2)](../../series/girl-meets-rock/checkpoints/GMR_CP01.md)
   - [`cp02` — Checkpoint 02: Hatono's six-volume dyads, voice audit and qualification (sections 3.3, 4.3, 7.1, 8.2)](../../series/girl-meets-rock/checkpoints/GMR_CP02.md)
@@ -149,6 +158,8 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - [`v07-deep-reading` — V07 deep reading: the seated floor solo and festival set (sections 2.1, 3.2, 7.2-7.3)](../../series/girl-meets-rock/readings/GMR_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: guitar rivalry with Takami (sections 3.1, 8.2)](../../series/girl-meets-rock/readings/GMR_JP_V08_READING.md)
   - [`v09-deep-reading` — V09 deep reading: recognition of romantic feeling for Mizuo (sections 2.2, 7.2-7.3)](../../series/girl-meets-rock/readings/GMR_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: reading Reiha's forced smile and stopping her exit (CG-0086)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: accepting unreciprocated feelings and competitive resolve (CG-0093, C-0098)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
 
 <a id="gen-tono"></a>
 
@@ -206,6 +217,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - `v02-v03`: MANGA VOLUME: Japanese collected manga Volumes 02-03 (Chapters 13-30). Excluded next-volume preview pages are outside coverage.; continuity `japanese-manga`
   - `v04-v06`: MANGA VOLUME: Japanese collected manga Volumes 04-06 (Chapters 31-57); substantial treatment read from V04, V05.; continuity `japanese-manga`
   - `v07-v09`: MANGA VOLUME: Japanese collected manga Volumes 07-09 (Chapters 58-84); substantial treatment read from V07, V09.; continuity `japanese-manga`
+  - `v10-v11`: MANGA VOLUME: Japanese collected manga Volumes 10-11 (Chapters 85-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: GMR-C-0018 and its later strengthening, and dispute GMR-D-0008; with later V04-V06 records for this subject](../../series/girl-meets-rock/EVIDENCE_CLAIM_AND_REVISION_LEDGER.md)
   - [`cp01` — Checkpoint 01: Mizuo's dyad trajectories and qualification gaps (sections 3.3, 6, 7.1)](../../series/girl-meets-rock/checkpoints/GMR_CP01.md)
@@ -218,6 +230,35 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - [`v05-deep-reading` — V05 deep reading: closeness with Hatono and shielding her from Reiha (sections 2-3.2)](../../series/girl-meets-rock/readings/GMR_JP_V05_READING.md)
   - [`v07-deep-reading` — V07 deep reading: festival performance and band role (sections 2.1, 3.3, 7.3)](../../series/girl-meets-rock/readings/GMR_JP_V07_READING.md)
   - [`v09-deep-reading` — V09 deep reading: job resignation, past relationship and guilt over an accident (sections 2.2, 7.3)](../../series/girl-meets-rock/readings/GMR_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: guilt over Jun, withdrawal, release and imagined future (CG-0081, C-0092)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: resolve not to flee, apology and visit to Jun's mother (CG-0092)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
+
+<a id="jun-kawakami"></a>
+
+### Jun Kawakami
+
+- Entity ID: `girl-meets-rock:jun-kawakami`
+- Entity aliases:
+  - 川上純 (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: the project's name table (GMR-S-0113).
+  - かわかみ じゅん (ja-hira, ALTERNATIVE) — Printed ruby reading, V09 i0123 P2, per the project's records (GMR-S-0113).
+  - Kawakami Jun (ja-latn, TRANSLITERATION) — Project transliteration in family-name-first order.
+
+#### Subject: Japanese collected manga
+
+- Analysis subject ID: `girl-meets-rock:jun-kawakami@japanese-manga`
+- Series: `girl-meets-rock`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v09-v11`: MANGA VOLUME: Japanese collected manga Volumes 09-11, including retrospective childhood and middle-school episodes. The earlier unnamed Volume 07 flashback is not claimed as coverage.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`group-ledger` — Group and relationship ledger: subject and identity records for GMR-S-0113](../../series/girl-meets-rock/GROUP_RELATIONSHIP_AND_ROUTINE_LEDGER.md)
+  - [`v09-deep-reading` — V09 deep reading: reappearance, middle-school flashback and crosswalk injury](../../series/girl-meets-rock/readings/GMR_JP_V09_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: protector, rehab isolation, smoking exposure, expulsion of Reiha and arrest (CG-0088, C-0088)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: detention, self-negation and the defence lawyer's rebuke (CG-0099)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
 
 <a id="kaho-sakaguchi"></a>
 
@@ -298,6 +339,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - `v01-v03`: MANGA VOLUME: Japanese collected manga Volumes 01-03 (Chapters 1-30), largely as others see and confront him. Excluded next-volume preview pages are outside coverage.; continuity `japanese-manga`
   - `v04-v06`: MANGA VOLUME: Japanese collected manga Volumes 04-06 (Chapters 31-57); substantial treatment read from V04, V05, V06.; continuity `japanese-manga`
   - `v07-v09`: MANGA VOLUME: Japanese collected manga Volumes 07-09 (Chapters 58-84); substantial treatment read from V07, V08.; continuity `japanese-manga`
+  - `v10-v11`: MANGA VOLUME: Japanese collected manga Volumes 10-11 (Chapters 85-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: GMR-C-0009 and C-0015 with their revisions, and dispute GMR-D-0007; with later V04-V06 records for this subject](../../series/girl-meets-rock/EVIDENCE_CLAIM_AND_REVISION_LEDGER.md)
   - [`cp01` — Checkpoint 01: Takami's dyad trajectories, claim stabilization and open causality (sections 3.3, 6, 7.1)](../../series/girl-meets-rock/checkpoints/GMR_CP01.md)
@@ -312,6 +354,36 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - [`v06-deep-reading` — V06 deep reading: sterile home life, busking exchange with Kida and brother-linked appraisal of Hatono (sections 2-3, 7.2)](../../series/girl-meets-rock/readings/GMR_JP_V06_READING.md)
   - [`v07-deep-reading` — V07 deep reading: family and brother background to the performance (sections 2.1, 3.3, 6.4, 7.3)](../../series/girl-meets-rock/readings/GMR_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: release onstage and the two-year club pact (sections 2.2, 3.1, 8.2-8.3)](../../series/girl-meets-rock/readings/GMR_JP_V08_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: public defence of Tanikyu and mirrored loss (CG-0084, C-0092)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: quit boundary against rivalry and outside invitation (CG-0097, C-0103)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
+
+<a id="mawari-nikaido"></a>
+
+### Mawari Nikaidō
+
+- Entity ID: `girl-meets-rock:mawari-nikaido`
+- Entity aliases:
+  - 二階堂まわり (ja, ALTERNATIVE) — Variant form in the V04 records; the project logs the discrepancy as GMR-SD-0016.
+  - 二楷堂まわり (ja, ORIGINAL_SCRIPT) — Attested script with the wood-radical 楷, verified in V11 per the project's records (GMR-S-0063).
+  - にかいどう まわり (ja-hira, ALTERNATIVE) — Printed ruby reading, V04 i0173 P1, per the project's records (GMR-S-0063).
+  - Nikaidō Mawari (ja-latn, TRANSLITERATION) — Project transliteration in family-name-first order.
+
+#### Subject: Japanese collected manga
+
+- Analysis subject ID: `girl-meets-rock:mawari-nikaido@japanese-manga`
+- Series: `girl-meets-rock`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v04`: MANGA VOLUME: Japanese collected manga Volume 04.; continuity `japanese-manga`
+  - `v11`: MANGA VOLUME: Japanese collected manga Volume 11. Smaller appearances in Volumes 05, 09 and 10 are not claimed as coverage.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`group-ledger` — Group and relationship ledger: subject and directed-tie records for GMR-S-0063](../../series/girl-meets-rock/GROUP_RELATIONSHIP_AND_ROUTINE_LEDGER.md)
+  - [`v04-deep-reading` — V04 deep reading: introduction, friction with Reiha and enthusiasm for Momo's exhibit](../../series/girl-meets-rock/readings/GMR_JP_V04_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: Shichido misfit, childhood hurt, onstage clash and register switching (CG-0100, C-0104)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
 
 <a id="momo-uchida"></a>
 
@@ -337,6 +409,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - `v02-v03`: MANGA VOLUME: Japanese collected manga Volumes 02-03 (Chapters 13-30), with segregated volume extras. Excluded next-volume preview pages are outside coverage.; continuity `japanese-manga`
   - `v04-v06`: MANGA VOLUME: Japanese collected manga Volumes 04-06 (Chapters 31-57); substantial treatment read from V04, V05, V06.; continuity `japanese-manga`
   - `v07-v09`: MANGA VOLUME: Japanese collected manga Volumes 07-09 (Chapters 58-84); substantial treatment read from V07.; continuity `japanese-manga`
+  - `v11`: MANGA VOLUME: Japanese collected manga Volume 11 (Chapters 94-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`cp01` — Checkpoint 01: V01-V03 dyad trajectories and Momo's coverage record, with its gaps (sections 3.3, 8.2)](../../series/girl-meets-rock/checkpoints/GMR_CP01.md)
   - [`cp02` — Checkpoint 02: Momo's dyads, introspective register shift and coverage (sections 3.3, 4.3, 7.1, 8.2)](../../series/girl-meets-rock/checkpoints/GMR_CP02.md)
@@ -350,6 +423,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - [`v05-deep-reading` — V05 deep reading: blocking Rin's probe and the band-representative role (sections 2, 7.2)](../../series/girl-meets-rock/readings/GMR_JP_V05_READING.md)
   - [`v06-deep-reading` — V06 deep reading: sound sleep severance and self-acceptance, exposing Rin's lie and rebutting Tōno (sections 2-3, 6.4)](../../series/girl-meets-rock/readings/GMR_JP_V06_READING.md)
   - [`v07-deep-reading` — V07 deep reading: carrying her sound sleep history onto the stage (sections 3.2, 7.2)](../../series/girl-meets-rock/readings/GMR_JP_V07_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: feeling left behind, drum rescue and declining an outside band (CG-0094, C-0098)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
   - [`voice-register` — Form register: GMR-J-0002, J-0004 and V02-V03 dialect and address entries bearing on Momo's written speech; with later V04-V06 records for this subject](../../series/girl-meets-rock/DEPICTED_MUSIC_AND_PAGE_FORM_REGISTER.md)
 
 <a id="reiha-tatsumi"></a>
@@ -369,18 +443,21 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
 - Series: `girl-meets-rock`
 - Continuity: `japanese-manga`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `v02`: MANGA VOLUME: Japanese collected manga Volume 02 (Chapters 13-21).; continuity `japanese-manga`
   - `v04-v05`: MANGA VOLUME: Japanese collected manga Volumes 04-05 (Chapters 31-48).; continuity `japanese-manga`
+  - `v10-v11`: MANGA VOLUME: Japanese collected manga Volumes 10-11 (Chapters 85-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: claims and evidence anchors concerning Reiha](../../series/girl-meets-rock/EVIDENCE_CLAIM_AND_REVISION_LEDGER.md)
   - [`group-ledger` — Group and relationship ledger: subject and directed-tie records for GMR-S-0027](../../series/girl-meets-rock/GROUP_RELATIONSHIP_AND_ROUTINE_LEDGER.md)
   - [`v02-deep-reading` — V02 deep reading: public goodwill against private condescension, park performance and register drop](../../series/girl-meets-rock/readings/GMR_JP_V02_READING.md)
   - [`v04-deep-reading` — V04 deep reading: re-entry, former relationship with Mizuo and joint-live proposal](../../series/girl-meets-rock/readings/GMR_JP_V04_READING.md)
   - [`v05-deep-reading` — V05 deep reading: courtyard dare and switch into hostile Standard Japanese](../../series/girl-meets-rock/readings/GMR_JP_V05_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: Jun history, the lying ballad and defensive armour (CG-0082, C-0089)](../../series/girl-meets-rock/readings/GMR_JP_V10_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: sore-loser pride, ad hoc quartet, rivalry and reconciliation (CG-0096, C-0100)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
 
 <a id="rin-koyama"></a>
 
@@ -406,6 +483,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - `v02-v03`: MANGA VOLUME: Japanese collected manga Volumes 02-03 (Chapters 13-30), with segregated volume extras. Excluded next-volume preview pages are outside coverage.; continuity `japanese-manga`
   - `v04-v06`: MANGA VOLUME: Japanese collected manga Volumes 04-06 (Chapters 31-57); substantial treatment read from V04, V05, V06.; continuity `japanese-manga`
   - `v07-v09`: MANGA VOLUME: Japanese collected manga Volumes 07-09 (Chapters 58-84); substantial treatment read from V07, V08, V09.; continuity `japanese-manga`
+  - `v11`: MANGA VOLUME: Japanese collected manga Volume 11 (Chapters 94-102). Post-freeze bonus and paratext pages are not claimed as coverage.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`cp01` — Checkpoint 01: V01-V03 dyad trajectories and Rin's coverage record, with thin areas (sections 3.3, 6, 8.2)](../../series/girl-meets-rock/checkpoints/GMR_CP01.md)
   - [`cp02` — Checkpoint 02: Rin's dyads, manipulation dispute and qualification audit (sections 3.3, 6.3, 7.1, 8.2)](../../series/girl-meets-rock/checkpoints/GMR_CP02.md)
@@ -422,6 +500,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
   - [`v07-deep-reading` — V07 deep reading: burglary, forgery and band strategy at the festival (sections 2.1, 6.4, 7.2-7.3)](../../series/girl-meets-rock/readings/GMR_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: conflict with Tsuru and naming jealousy (sections 3.1, 8.3)](../../series/girl-meets-rock/readings/GMR_JP_V08_READING.md)
   - [`v09-deep-reading` — V09 deep reading: seeking bass critique and next-year planning (sections 2.2, 6.3, 7.3)](../../series/girl-meets-rock/readings/GMR_JP_V09_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: devotion after shock, discipleship plea and challenge to Tsuru (CG-0095, C-0102)](../../series/girl-meets-rock/readings/GMR_JP_V11_READING.md)
 
 <a id="tamaki-nitta"></a>
 
