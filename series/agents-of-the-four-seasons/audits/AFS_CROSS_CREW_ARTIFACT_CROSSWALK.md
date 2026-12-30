@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Source-aligned review of every first-crew
 artifact_id: AFS_CROSS_CREW_ARTIFACT_CROSSWALK
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight admitted Japanese books ending at AFS-JP-TWILIGHT-W01"
 basis_commit: "e90c64366bb1539f45783dfef0eea8d9f3e43c45"
 canonical_home: series/agents-of-the-four-seasons/audits/AFS_CROSS_CREW_ARTIFACT_CROSSWALK.md
 created: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -60,7 +60,7 @@ The [findings register](AFS_CROSS_CREW_FINDINGS.md) identifies consequential rev
 | [ANALYTICAL METHOD](../AFS_ANALYTICAL_METHOD.md) | `b9ee9577ad26a5c9d1872612e10fa3c992f21b85` | The first-start method distinguishes action, reports, disclosure, ordinary conduct and counterevidence. Both crews used it. Treat procedure as a condition of admissibility. It supplies no evidence that an individual reading is true. |
 | [BONDS AND DISCLOSURE LEDGER](../AFS_BONDS_AND_DISCLOSURE_LEDGER.md) | `f5d4cc9d5ca2dbd72f7bcaa3954801a32cdf720f` | Tested the person and direction of each important report, claim revisions and the two twins’ service. X13–X15, X23 and X33–X36 narrow recipient, memory or knowledge scope. The dated overlay preserves the earlier claims. |
 | [OFFICE AND SEASON LEDGER](../AFS_OFFICE_AND_SEASON_LEDGER.md) | `31aced8ba828099cd8afb4da56c5f4dfab4f63a8` | Tested C006, C008–C011 and the implied witnesses and dates of an office change. X27–X29 and X31–X33 distinguish reported precedent, visible performance and representation. |
-| [RECONSTRUCTION SPECIFICATION](../AFS_RECONSTRUCTION_SPECIFICATION.md) | `7ce01190e3b31dc211f0dceac97d946cfaa94ebd` | The recurrence threshold, whole-scene mask, eligibility test and abstention rule governed the new case. Its historical version note confused two surnames. X04 corrects that error. |
+| [RECONSTRUCTION SPECIFICATION](../AFS_RECONSTRUCTION_SPECIFICATION.md) | `7ce01190e3b31dc211f0dceac97d946cfaa94ebd` | The recurrence threshold, whole-scene mask, eligibility test and abstention rule governed the new case. Its historical version note confused two surnames. X24 corrects that error. |
 | [SOURCE REGISTER](../AFS_SOURCE_REGISTER.md) | `52e98b201bbe9635f1539e6e474a23bf07cc6cb0` | Each of eight original editions, 421 ordered spine items and 200 packaged image members was checked. X01 reconciles the different counting units. Historical story-illustration locations are qualified by X02. |
 | [SYNTHESIS ARCHITECTURE](../AFS_SYNTHESIS_ARCHITECTURE.md) | `e6d4a8adcaf6a6843edd910e02c5885020960c25` | Its separate cases for person-level qualification, cumulative evidence and reader/character clocks remain applicable. Application to two people inside one previous row produced additional portraits under X25. |
 | [CURRENT STATE AND CORPUS MAP](../CURRENT_STATE_AND_CORPUS_MAP.md) | `a3a8a5b255252dbbecbf67379ad8707eb8a7647d` | The holding revision routed readers to one completed crew and held character evaluation. That historical routing was correct when issued. The receiver’s report and revised map now identify current analytical authority and residual tests. |
@@ -85,7 +85,7 @@ The [findings register](AFS_CROSS_CREW_FINDINGS.md) identifies consequential rev
 | --- | --- | --- |
 | [C008 · AYAME](../characters/AFS_AYAME_MONOGRAPH.md) | `7b3d5ecb232a107376cb7a991196beaf8e1f2064` | At ten she chooses her role, then later judges her guilt. She recognizes Renri's performed foolishness. Her love for her sister and the adult household arrangements do not give her another person's vote. SPR1:s035:p0787–0834 · SPR2:s030:p1093–1114 · AUT2:s044:p0064–0100. |
 | [C156 · CHLOE](../characters/AFS_CHLOE_MONOGRAPH.md) | `3dc3dc5ed9b8c5bd93af85f674e6f6edef30259e` | She checks her appearance with Louise. Chloe questions Evan about Louise's safety, then takes blame personally. A friend's challenge to her country's superiority elicits a different response from Evan's leverage. AUT2:s022:p0293–0321 · AUT2:s027:p0219–0295,0348–0426,0549–0637. |
-| [C114 · EISEN](../characters/AFS_EISEN_MONOGRAPH.md) | `b7054925e7a3fc325c17da16c67c7ed7c5df70b6` | Noticing the sky and taking his wife's hand can show concern even where he cannot see the rite or rescue. Public rule R5 about taking official calls belongs to the crisis while his daughter is exposed. DAWN:s019:p0393–0515 · DAWN:s023:p0153–0188. |
+| [C114 · EISEN](../characters/AFS_EISEN_MONOGRAPH.md) | `b7054925e7a3fc325c17da16c67c7ed7c5df70b6` | Eisen finds Yuzuru unconscious, gives him first aid and carries him down the mountain (DAWN:s023:p0202–0208, [revised X10](AFS_CROSS_CREW_FINDINGS.md#x10--who-found-yuzuru)). At the later dawn, while Kaya is at the hospital, Eisen points out the changing sky to Shuri and takes her hand (s035:p0093–0097). Public rule R5 about taking official calls belongs to the crisis while his daughter is exposed. DAWN:s019:p0393–0515 · DAWN:s023:p0153–0188. |
 | [C064 · EKEN](../characters/AFS_EKEN_MONOGRAPH.md) | `a81b01a29c9f5465ed37458ebe43d77e440f6c63` | School absence, careful food placement and fan talk distinguish preference and service. He sets a condition on a glittering sticker while helping someone who frightens him. Correct the shared-romantic-suspicion attribution above. SUM1:s058:p0268–0277 · SUM1:s058:p0341 · SUM2:s029:p0098–0284. |
 | [C153 · EVAN BELL](../characters/AFS_EVAN_BELL_MONOGRAPH.md) | `78270c793c8dccdcc0084b1549ddc2665eea6ef8` | He comforts his dog on leaving and arranges for its care. He can also withhold support and constrain assistants; genuine attention to one dependent cannot exculpate what he does to another. AUT1:s036:p0278–0328,0859–0868 · AUT2:s022:p0282–0347 · AUT2:s024:p0086–0093 · AUT2:s027:p0348–0421. |
 | [C196 · HAORAN](../characters/AFS_HAORAN_MONOGRAPH.md) | `cf22c53843d82ff387e2738c2aa0c0545a46894d` | Chloe's commendation of his memory alters his expression. His family danger, disclosure to strangers, and his wish that Yijun stand behind him limit a reading of his earlier objection as simple opposition. AUT2:s022:p0019–0051,0190–0224 · AUT2:s027:p0141–0246,0581–0593. |

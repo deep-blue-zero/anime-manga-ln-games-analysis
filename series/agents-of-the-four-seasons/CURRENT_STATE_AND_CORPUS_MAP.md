@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Current state and corpus map"
 artifact_id: AFS_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: agents-of-the-four-seasons
-version: "3.0"
+version: "3.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_scope: "Canonical routing, run state and corpus map"
 source_boundary: "Eight verified Japanese Dengeki Bunko witnesses authorized in sequence from AFS-JP-SPR1-W01 through AFS-JP-TWILIGHT-W01; accepted through AFS-JP-TWILIGHT-W01"
 canonical_home: series/agents-of-the-four-seasons/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -45,7 +45,7 @@ sequential_execution:
   evaluation_readiness: ACCEPTED
 character_evaluation:
   state: HOLD
-  reason: Independent blind sequential reread, comparative audit and final authorship in progress.
+  reason: The blind rereading and comparative audit are complete. Character evaluation awaits acceptance and integration of the follow-up corrections and reconciliation of the affected discovery records on main, followed by the owner’s recorded decision on this hold in the corpus map.
   release_when: Independent audit, material corrections, final analytical products and dependent character evidence are accepted and integrated into main.
 source_admission: ACCEPTED_THROUGH_AFS-JP-TWILIGHT-W01
 run_authorization: OWNER_AUTHORIZED_20261228
@@ -88,7 +88,7 @@ The question that motivates this architecture is how a role that carries a seaso
 | [Study of protective and directed bonds](studies/AFS_PROTECTIVE_AND_DIRECTED_BONDS_STUDY.md) | Who protects whom, by what right, at what cost, and what the protected may refuse |
 | [Study of chronology, disclosure and focalization](studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md) | Story time, order of telling, who knows what and when, and the crosswalk from release to admission |
 | [62 character monographs](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) | One self-contained portrait for each person who qualifies; the register links them all |
-| [First-pass portrait acceptance](audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md) | The original review of 44 portraits, with its scope and limits |
+| [First-pass portrait acceptance](audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md) and [18 additional portraits](audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md) | Individual self-containment and fidelity results for all 62 portraits, with the scope and limits of each review |
 | [27 reconstruction models](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) | For each person with enough attested conduct, rules of conduct with their occasions, exceptions and limits; the register links them all. They are ordered records, and no advantage in prediction has been shown |
 | [First-pass model validation](audits/AFS_RECONSTRUCTION_VALIDATION.md) | The original tests and the seven unsuccessful model proposals at that time. A different, later construction qualified Evan Bell |
 | [Convergence record](audits/AFS_CONVERGENCE_RECORD.md) | Contradictions between studies, monographs and models, how each was settled in the Japanese text, and what remains open |
