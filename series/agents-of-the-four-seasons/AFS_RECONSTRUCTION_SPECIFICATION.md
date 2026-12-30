@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Reconstruction specification"
 artifact_id: AFS_RECONSTRUCTION_SPECIFICATION
 artifact_type: character_reconstruction_specification
 series: agents-of-the-four-seasons
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_scope: "How operational character models of this project are built, te
 source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 through AFS-JP-TWILIGHT-W01"
 canonical_home: series/agents-of-the-four-seasons/AFS_RECONSTRUCTION_SPECIFICATION.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -104,5 +104,7 @@ A prediction states how far it goes from the text: D0 for a situation that is sh
 
 - 1.0, 2026-12-28: first version, made at the third architecture and ledger review after the last book of the run.
 - 1.1, 2026-12-28: the held-out test is described step by step, after a pilot with two models in which the author was kept from the reserved scenes and separate readers answered questions with and without the model. Neither model predicted better than its control. The rule for promotion is narrowed, and publication without a demonstrated gain is regulated.
-- 1.2, 2026-12-28: after the audits, what counts toward the four rules is stated: no rule that almost anybody would follow, and a reported occasion only if it is named as one. One finished model was not published for the first reason. The fourth rule of Isurugi Eisen's model depends on the second of these points: one of its two occasions is reported.
+- 1.2, 2026-12-28: after the audits, what counts toward the four rules is stated: no rule that almost anybody would follow, and a reported occasion only if it is named as one. One finished model was not published for the first reason. The fourth rule of Fugeki Eisen's model depends on the second of these points: one of its two occasions is reported.
 - 1.3, 2026-12-28: the exception for a model that stops before the person's last book is stated, and the two version fields are told apart.
+
+- 1.4, 2026-12-29. Corrected the name in the version 1.2 note. The model subject is Fugeki Eisen (DAWN:s028:p0128, s035:p0093).
