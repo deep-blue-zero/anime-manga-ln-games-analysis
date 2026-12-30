@@ -590,3 +590,138 @@ Of Misae towards Hiroshi and of the children towards him V14 shows nothing; HNL-
 ### V14 qualification triggers
 
 Two named triggers are met, those of HNL-P0010 Takagiri and HNL-P0012 Kusaka, and their records are appended to the [table](#qualification); the outcomes are unchanged. No other trigger is met. Hiroshi explains no silence, and his work and home are as before. Misae is thought of and mentioned, and not heard. Kawaguchi neither leaves nor meets Haruka. The department head scolds without a consequence and is not shown learning about an earlier error of his own. Haruka gives her age and her studies, two gaps of her record; she does not speak about him, and he does not recognise her. HNL-P0003, HNL-P0007 to HNL-P0009, HNL-P0011 and HNL-P0013 to HNL-P0016 do not appear.
+
+## V15 records
+
+Witness for every bare locator: HNL-JP-V15-W01. Arguments are in the [V15 deep reading](readings/HNL_V15_DEEP_READING.md), dispositions in the [V15 checkpoint](checkpoints/HNL_V15_CHECKPOINT.md). This section holds everything that V15 brings, with the control values, the additions to the watch list and the history row; where a sentence above it says otherwise, the value here is the current one. The workers and staff of the market eating house of 127, the owner and guests of 128, the staff of 129, 130 and 135, the serving woman and guests of 131, the guests of 132, the old guest of 133 and the cook of 134 stay local to their chapters.
+
+| Control | State after V15 |
+|---|---|
+| Volumes entered | 5 of 5 |
+| Established people / state / knowledge events | 16 / 137 / 109 |
+| Directed edges / Japanese or ordinary samples | 171 / 158 |
+| Qualification | 3 QUALIFIED_PENDING, 13 DEFERRED_EVIDENCE; one record appended in V15 at a named trigger, outcome unchanged. The final term of all sixteen is set by the semantic checkpoint after V15 |
+| Reconstruction | NOT_READY; no model or test |
+| Next free IDs | HNL-P0017, HNL-E-0138, HNL-K-0110, HNL-D-0172, HNL-X-0159, HNL-PH-023, HNL-PC-0018 |
+
+### V15 identity and forms of address
+
+No key is new: nobody met for the first time in V15 speaks in two of its chapters.
+
+| Key | Name and forms of address | First locator | Basis; confidence |
+|---|---|---|---|
+| HNL-P0001 | 野原さん ("Mr Nohara") from Hatakeyama and Kawasaki, with ruby のはら; 野原くん ("Nohara") from the department head; 野原係長 ("Subsection Chief Nohara") from the woman who is probably Kusaka (i0055 P3); センパイ ("Senpai") from Kawaguchi; お客様 ("sir", as to a customer) from the driver; ひろし in captions of 127, 129 to 131, 133 and 134 | i0109 P2, i0055 P2–P3, i0137 P4, i0041 P4; captions i0005 P2, i0054 P6, i0070 P7, i0088 P6, i0122 P6, i0138 P4 | Speech and caption: HIGH |
+| HNL-P0004 | 川口 (Kawaguchi) with ruby かわぐち; 川口くん from the department head; calls himself 自分 and 僕 ("I") | i0056 P4, i0139 P2, i0137 P4, i0142 P4, i0146 P5 | Speech and thought: HIGH |
+| HNL-P0006 | 四杉 遥 (Shisugi Haruka) with ruby しすぎ はるか, from herself; 遥 in the last caption, 遥ちゃん from the manager | i0090 P2–P3, i0104 P4 | Caption: HIGH |
+| HNL-P0002 | みさえ (Misae) from Hiroshi, in speech and to himself; 妻 ("wife") in the caption | i0074 P2, i0087 P3, i0088 P6 | Speech: HIGH |
+| HNL-P0010 | 高桐くん from both men, with ruby たかぎり; あいつ ("that fellow") from Kawaguchi | i0068 P3, i0069 P4 | Speech: HIGH. The applauding man of i0055 P3 is he by hair, fringe and face: INFERENCE MODERATE to HIGH |
+| HNL-P0005 | 部長 ("department head"), no name | i0137 P3, i0139 P2 | Speech and display: HIGH; the man of i0055 P2 by look and by 野原くん: INFERENCE HIGH |
+| HNL-P0003, HNL-P0008 | しんのすけ (Shinnosuke), ひまわり (Himawari), named by Hiroshi | i0074 P4 | Speech alone: HIGH |
+| HNL-P0012 | not named; a woman with light hair and a thin plait applauds and says 「素敵です! 野原係長!!」 ("Wonderful, Subsection Chief Nohara!!") | i0055 P3 | by hair and plait: INFERENCE MODERATE to HIGH |
+
+**Name evidence.** The kana reading is taken from the page alone. PROJECT_TRANSLITERATION has the meaning given in the V11 block; no official Latin form was looked up.
+
+| Key | Source name | Kana reading and locator | Latin form and basis |
+|---|---|---|---|
+| no key, 127 | 畑山 | はたけやま: ruby, i0005 P2: verified | Hatakeyama: PROJECT_TRANSLITERATION |
+| no key, 128 | デューク花山 | はなやま: ruby, i0022 P4: verified; the first part is printed in katakana | Duke Hanayama: PROJECT_TRANSLITERATION |
+| no key, 133 | 川崎 | かわさき: ruby, i0109 P2: verified. Not Kawaguchi (川口) | Kawasaki: PROJECT_TRANSLITERATION |
+
+### V15 state
+
+| Event | Subject | Horizon; event time | Proposition | Type; change cause | Trigger, stakes, constraints | Evidence and flags | Counterevidence or alternative | Claims; reading |
+|---|---|---|---|---|---|---|---|---|
+| HNL-E-0132 | HNL-P0001 | V15 ch. 130; one noon, with a memory of ch. 13 | Still resents that his guest once ordered the dearer dish; sets out to make him feel it, sees that it does not work, twice tells himself to leave him alone, goes on when provoked, and gives the contest up in shame | TEMPORARY; RELATIONSHIP | Kawaguchi comes in and recalls the old lunch with delight | thought HIGH (i0056 P3–P6, i0060 P3–P5, i0062 P4, i0065 P1, P3, P5–P6), speech HIGH (i0069 P2); COMIC | the bowl was ordered for his own pleasure before Kawaguchi came (i0058 P5); in 13 he had ended glad to have paid (V02 i0070 P4) | HNL-C0003, HNL-K-0101; [section 4](readings/HNL_V15_DEEP_READING.md#4-one-lunch-remembered-by-two-men) |
+| HNL-E-0133 | HNL-P0001 | V15 ch. 134; one noon | Resolves to watch over Kawaguchi's failures warmly, curses him at the next one, and runs back to help | TEMPORARY; CONTEXT | two trips remembered; a mail from the department head before the coffee | thought HIGH (i0124 P1–P4, i0138 P1–P2), speech alone (i0138 P4) | the order leaves him no choice; the last words are milder than the curse | HNL-SP-0073; [section 6](readings/HNL_V15_DEEP_READING.md#6-kawaguchi-and-hiroshi) |
+| HNL-E-0134 | HNL-P0001 | V15 ch. 135; one day | Is happy that Kawaguchi grows, and says so to him | DEVELOPMENT; RELATIONSHIP | a large contract; a meal that is over | speech HIGH (i0153 P3–P5) | no thought of his is printed; the congratulation is the formula of the morning, the added sentence is not | HNL-Q0009, HNL-X-0147; [section 6](readings/HNL_V15_DEEP_READING.md#6-kawaguchi-and-hiroshi) |
+| HNL-E-0135 | HNL-P0004 | V15 ch. 135; one day. Prior event HNL-E-0117 | Wishes to know as much about places to eat as Hiroshi, and to become a big-hearted man like him; is ashamed to say the first and hides both | DEVELOPMENT; REVEALED_NOT_NEW for the regard, RELATIONSHIP for the second wish | a walk to an unknown shop; the words outside the restaurant | thought HIGH (i0142 P2–P6, i0143 P2, i0154 P1–P4) | the hope of a treat comes first and last (i0140 P3, i0154 P4) | HNL-K-0105, HNL-D-0164; [section 6](readings/HNL_V15_DEEP_READING.md#6-kawaguchi-and-hiroshi) |
+| HNL-E-0136 | HNL-P0006 | V15 ch. 132; fifteenth meeting. Prior event HNL-E-0130 | Works in a Hiroshima okonomiyaki shop, has learned to cook the dish and some of the dialect, and is trusted with the griddle | CIRCUMSTANCE; CONTEXT | a manager who snaps at two names for the dish | caption HIGH (i0090 P2–i0091 P1) | why she left the Italian restaurant is not said | HNL-Q0016, HNL-K-0107; [section 7](readings/HNL_V15_DEEP_READING.md#7-haruka-and-hiroshi) |
+| HNL-E-0137 | HNL-P0002 | V15 ch. 131; one evening. Prior event HNL-E-0109 | Has eaten with Hiroshi in Chinatown many times, knows the restaurant and likes its food; holds a lunch for 2,000 yen to be extravagance | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | a present, then a receipt | speech HIGH (i0087 P4–i0088 P5); the visits by his account (i0074 P4, i0075 P5) | she knows the sum and not its cause | HNL-C0005; [section 8](readings/HNL_V15_DEEP_READING.md#8-misae-and-hiroshi) |
+
+### V15 knowledge
+
+People without a key are entered where a belief about them, or a silence towards them, outlives the chapter.
+
+| Event | Subject | Proposition | State | How acquired | Time; reader horizon | Layer and confidence | Locators; claims |
+|---|---|---|---|---|---|---|---|
+| HNL-K-0101 | HNL-P0004 | That Hiroshi had wanted his bowl to gall him, and had misjudged him | not told; told that he got worked up | an apology in answer to his own | ch. 130; the reader knows | thought and speech HIGH | i0060 P5, i0062 P1, i0065 P1, i0069 P1–P2; HNL-C0003 |
+| HNL-K-0102 | HNL-P0004 | What Hiroshi ate in 13, and that the dearer order had angered him. Prior event HNL-K-0011 | in 130 BELIEVES that both had the seafood bowl, and gets no answer; in 135 KNOWS that he alone ordered it and SUSPECTS a grudge. How he came to know is UNKNOWN | not shown; a stiff smile noticed in 13 (HNL-K-0011), an unanswered question, a quarrel, a condition for the order | ch. 130, 135; the reader has known since 13 | speech and thought HIGH | i0059 P4, i0060 P2, i0146 P4–P6; HNL-Q0009, HNL-Q0016 |
+| HNL-K-0103 | HNL-P0001 | How the lunch of 13 ended: with Kawaguchi's praise of the tuna and his own gladness at having paid | not in what he recalls; whether forgotten or left aside is UNKNOWN | memory | ch. 130; the reader of 13 knows | thought HIGH for what is recalled | i0056 P3–P6, V02 i0068 P3–P6, i0070 P4; HNL-Q0016 |
+| HNL-K-0104 | HNL-P0001 | That Kawaguchi suspects the grudge and finds him small-minded | not told | a thought behind his back | ch. 135; the reader knows | thought HIGH | i0146 P5–P6; HNL-Q0009 |
+| HNL-K-0105 | HNL-P0001 | That Kawaguchi salutes him, and why | SUSPECTS the salute, first gives way, then does not quite believe the excuse; the reason is not told | two glances back; two denials | ch. 135; the reader knows | speech HIGH | i0142 P6–i0143 P2, i0154 P2–P4; HNL-Q0009 |
+| HNL-K-0106 | HNL-P0001 | That the face and the compliment that moved him were prepared for the sake of a treat | not told | "say it and be quick about it"; a compliment instead | ch. 135; the reader knows | thought HIGH; that the thanks are untrue is not said | i0140 P3–i0141 P5; HNL-Q0009 |
+| HNL-K-0107 | HNL-P0006 | Why he comes, and what he is about to call the dish. Prior event HNL-K-0098 | BELIEVES again that he may be after her, and until the end that he will use the forbidden name; then asks herself whether he is after her no longer. The belief of 125 is not mentioned | his entry; his study of the menu; a meal without the word | ch. 132; the reader knows every cause | thought HIGH | i0091 P7, i0093 P3–P4, i0104 P3; HNL-C0022 |
+| HNL-K-0108 | HNL-P0002 | Why the lunch cost 2,000 yen; that the street had reminded him of their first date | the first told later, by report of the caption, and accepted; the second not mentioned | the receipt; an account that the page leaves out | ch. 131; the reader knows both | speech and caption HIGH | i0074 P2, i0088 P3–P6; HNL-C0005 |
+| HNL-K-0109 | the owner of the shop of ch. 133, no key | That his guest had doubted him and been convinced, and that he missed his train over the talk | not told; hears that the food was delicious and perhaps the cry over the tray (i0117 P2) | a word at the end of the meal; his own request to go on, granted | ch. 133; the reader knows | thought and speech HIGH | i0115 P1, P6–i0116 P1, i0120 P2–P4, i0121 P1–P2; HNL-Q0009 |
+
+### V15 directed relationships
+
+One row for each direction of a recurring pair, with the prior edge in the first cell. The pairs of one chapter, Hiroshi with Hatakeyama, with the driver, with the owner of 133 and with Kawasaki, have no row, since none of the four has a key; the driver and the owner are argued in [section 9](readings/HNL_V15_DEEP_READING.md#9-the-driver-and-the-old-cook). Too short for a row are the applause and the one call of praise of the woman who is probably Kusaka (i0055 P3), the formal praise of the department head for Kawaguchi (i0139 P2), what Kawaguchi says of Takagiri (i0069 P4), and the children, whom Hiroshi names alone and includes in a plan (i0074 P4, i0088 P4). The edges HNL-D-0149 and HNL-D-0138 remain the latest for them.
+
+| Event | From → to | Horizon; setting | Expressed position and shown conduct | Recipient response | Inferred state; confidence | Asymmetry | Counterevidence or alternative | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-D-0161; prior HNL-D-0156 | HNL-P0001 → HNL-P0004 | ch. 130; MEAL | Hears him recall the old lunch, leaves his question unanswered, shows off his bowl, breaks off an outburst, takes the larger share of the blame, asks him for a loan | delight, then mockery, an apology, a teasing complaint at the till | an old grudge kept, a day's quarrel settled, gladness to have him there; HIGH | seniority; at the till reversed | the grudge may have grown small beside a third man's meal (i0068–i0069 P3) | i0059 P1–i0060 P5, i0062 P1, i0067 P4, i0069 P2–P3, i0070 P7; HNL-C0003, HNL-C0004, HNL-Q0009 |
+| HNL-D-0162; prior HNL-D-0161 | HNL-P0001 → HNL-P0004 | ch. 134, 135; absent, then WORK, MEAL | Says to himself that the meals of 72 and 78 were meant to cheer him, curses him and goes to help; treats him, sets the dish, reproves him, tells him that his growth makes him happy | none; then obedience, a hidden criticism, a hidden salute | patience that breaks at the first mail; approval spoken without a prompt after the meal; HIGH for the words | superior and host | the first praise of the day follows a flattery (i0141 P1–P3); why the same dish he does not say (i0146 P4) | i0124 P1–P4, i0138 P1–P4, i0140 P2, i0141 P3–P5, i0146 P3–P4, i0150 P3–P4, i0153 P3–P5; HNL-C0004, HNL-C0015 |
+| HNL-D-0163; prior HNL-D-0157 | HNL-P0004 → HNL-P0001 | ch. 130; WORK, MEAL | Applauds him, joins him unasked, recalls the treat with thanks, answers show with show, apologises first, thinks of the reward that he had missed, lends | silence, show, a share of the blame | trust and candour, then shame and attention; HIGH | junior; pays for himself | he may have known more of the contest than he says (i0066 P2) | i0055 P3, i0058 P3, i0059 P4, i0064 P5, i0066 P5, i0069 P1, P5–P6, i0070 P7; HNL-Q0016 |
+| HNL-D-0164; prior HNL-D-0163 | HNL-P0004 → HNL-P0001 | ch. 135; WORK, MEAL | Puts on a sweet face for a treat, steers him away from the tuna restaurant by praise, obeys, finds him small-minded and fussy, fears a rebuke, is moved, salutes and denies it | pleasure, a treat, a reproof, a question | calculation and admiration side by side; at the end the admiration conceals itself; HIGH for the thoughts | junior and guest; he alone is open to the reader | the wish to be treated frames the chapter (i0140 P3, i0154 P4) | i0140 P3–i0141 P1, i0142 P2–i0143 P7, i0146 P5–P6, i0150 P5, i0153 P4–i0154 P4; HNL-Q0009, HNL-Q0016 |
+| HNL-D-0165; prior HNL-D-0154 | HNL-P0001 → HNL-P0006 | ch. 132; MEAL, guest and cook | Is glad to be taught, begins to thank her for the lesson, says that the food was delicious | explanations that cover his words; a sigh | courtesy and pleasure in being taught; no sign that he knows her; HIGH | guest | the praise may be meant for the manager as well | i0095 P1–P2, i0098 P6, i0100 P5–P6, i0104 P4; HNL-Q0016 |
+| HNL-D-0166; prior HNL-D-0155 | HNL-P0006 → HNL-P0001 | ch. 132; MEAL, cook and guest | Fears him again, then fears for the peace of the shop; talks over him, cooks and explains well, is relieved | attention, praise | dread that turns into zeal; at the end a milder question; HIGH for the thoughts | she cooks before him; does not tell him of the forbidden name | the manager within hearing may keep her from warning him | i0091 P6–P7, i0093 P4–P5, i0094–i0098, i0104 P3; HNL-Q0016 |
+| HNL-D-0167; prior HNL-D-0160 | HNL-P0001 → HNL-P0002 | ch. 131; absent, then DOMESTIC | Remembers their first date in the street, brings her favourite mooncakes, tells her of the lunch, shows the receipt, proposes to go together, pleads | delight, praise of the restaurant, anger | attachment that shares place, present and plan; a memory and a price left unmentioned; HIGH | husband; explains himself | he hands her the receipt himself, so that nothing suggests concealment | i0074 P2–P4, i0087 P3–i0088 P6; HNL-C0005 |
+| HNL-D-0168; prior HNL-D-0142 | HNL-P0002 → HNL-P0001 | ch. 131; DOMESTIC | Helps him out of his jacket, is delighted, decides that all will share, asks for the shop, praises it, charges him with extravagance and walks off; accepts his explanation in the end | an invitation; an explanation that is not printed | warmth and an exact objection; acceptance after a long time; HIGH for the words, MODERATE for the acceptance, which the caption reports | wife; reads the receipt | she walks off at the sum, before he has given a reason, so that no word of his is refused | i0087 P3–i0088 P6; HNL-C0005 |
+| HNL-D-0169; prior HNL-D-0158 | HNL-P0001 → HNL-P0005 | ch. 130, 134; WORK | Takes praise before the office with a smile; breaks off his noon at once at his mail | praise; an order | ready obedience; his annoyance falls on Kawaguchi and not on the sender; HIGH | subordinate | he complains aloud where nobody hears it (i0138 P4) | i0055 P2–P3, i0137 P3–i0138 P4; HNL-Q0009 |
+| HNL-D-0170; prior HNL-D-0159 | HNL-P0005 → HNL-P0001 | ch. 130, 134; WORK | Announces his contract to the office; asks him, with an apology, to come back because Kawaguchi is in trouble | a smile; return | reliance and open praise; HIGH for the words | superior | he hands the trouble down, as in 120 | i0055 P2, i0137 P3–P4; HNL-Q0004 |
+| HNL-D-0171; prior HNL-D-0150 | HNL-P0001 → HNL-P0010 | ch. 130; MEAL, at another table | Recognises him with a start, names the dish that he eats, does not greet him and is ashamed of his own noise | none; he is not shown noticing them | surprise and shame before a quiet eater; HIGH | senior; the junior eats at about three times the price | nothing shows whether Takagiri heard them | i0068 P3–P5, i0069 P1–P4; HNL-Q0016 |
+
+Of Takagiri towards Hiroshi V15 shows the applause of i0055 P3 only; HNL-D-0151 remains the latest record.
+
+### V15 ordinary and expression samples
+
+| Sample | Subject | Audience | Horizon; situation | Layer; attribution | Japanese form and gloss | Register or pragmatic feature | Baseline or exception | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-X-0147 | HNL-P0001 | Kawaguchi | ch. 135; MEAL, outside the shop | speech; HIGH | 「おまえが成長してくのが嬉しいよ」 ("It makes me happy to see you growing") | plain form with よ; the subject of the feeling is himself | earlier approval concerned a deed, a taste or a phrase (20, 45, 107), or stayed a thought (V10 i0141 P5) | i0153 P5; HNL-E-0134 |
+| HNL-X-0148 | HNL-P0001 | Kawaguchi | ch. 135; MEAL | speech; HIGH | 「オレと同じ焼き鳥丼でいいな?」 ("The same grilled-chicken bowl as me will do, right?") | a question in form and an order in use; emphasis dots beside オレと同じ ("the same as me") | in 13 he had left the choice open and been silent about the result | i0146 P4; HNL-SP-0023 |
+| HNL-X-0149 | HNL-P0001 | Kawaguchi | ch. 130; MEAL | speech; HIGH | 「いや… オレの方こそ悪かったな」 ("No... I'm the one who was in the wrong") | 方こそ takes the larger share of the fault; the reason follows as つい ("without meaning to") | the thoughts show a resolve (i0060 P5) and two failed attempts to leave him alone (i0062 P4, i0065 P3) | i0069 P2; HNL-C0003 |
+| HNL-X-0150 | HNL-P0004 | Hiroshi | ch. 130; MEAL | speech; HIGH | 「今まで気づきませんでした……」 ("I didn't notice until now...") | full です and ます on the page after Takagiri's meal, in place of clipped っす; the old ease returns at the till (i0070 P7) | the fuller forms may belong to apologising and not to a mood | i0069 P1–P6; HNL-D-0163 |
+| HNL-X-0151 | HNL-P0004 | Hiroshi | ch. 135; WORK | speech, with a prepared face; HIGH | 「これも全てセンパイの指導のおかげです」 ("This is all thanks to your guidance, Senpai") | the set phrase of a grateful junior with full です | beside it he thinks of the treat (i0140 P3, P7) | i0141 P1; HNL-K-0106 |
+| HNL-X-0152 | HNL-P0004 | self | ch. 135; MEAL | thought; HIGH | 「センパイってそういう器の小さい所あるよな〜」 ("Senpai does have that small-minded side to him") | あるよな asks for agreement that nobody can give; an indulgent judgement | Hiroshi's own word for what he had feared to seem in 13 (V02 i0058 P4) | i0146 P6; HNL-K-0104 |
+| HNL-X-0153 | HNL-P0004 | self | ch. 135; WORK | thought, with a salute; HIGH | 「いつかセンパイみたいな懐の深い男になれるようガンバります!!」 ("I'll work hard so that one day I can become a big-hearted man like Senpai!!") | a vow in ます form to a man who does not hear it | answers the small-mindedness of i0146 P6 | i0154 P2; HNL-E-0135 |
+| HNL-X-0154 | HNL-P0006 | Hiroshi | ch. 132; WORK | speech; HIGH | 「それでは調理に入らせていただきまぁーす」 ("Then I shall begin cooking") | drawn vowels of the bright counter voice, against plain 「900円です」 ("That's 900 yen", i0104 P1) at the till | the drawn forms cluster where she is keeping him from speaking | i0094 P6; HNL-D-0166 |
+| HNL-X-0155 | HNL-P0002 | Hiroshi | ch. 131; DOMESTIC | speech; HIGH | 「どんだけ贅沢してるのよ〜〜〜!!」 ("Just how extravagant can you get!!") | a question in form, a reproach in use | in 80 she listed a disorder item by item | i0088 P5; HNL-C0005 |
+| HNL-X-0156 | HNL-P0001 | Haruka, and the manager within hearing | ch. 132; MEAL | speech; HIGH | 「おいしかったです!」 ("It was delicious!") | polite past form in the farewell, as in 131 and 133; to himself he uses うまい ("good") | the thoughts give the ground that the word leaves out (i0103 P4) | i0104 P4; [section 11](readings/HNL_V15_DEEP_READING.md#11-what-the-cook-hears) |
+| HNL-X-0157 | HNL-P0001 | the taxi driver, no key | ch. 129; MEAL, outside the shop | speech; HIGH | 「運転手さんのこだわりの食べ方で」 ("with your own particular way of eating it") | gives the credit for his pleasure to the other man in the word that he mostly uses of himself | about a cook he says no such thing in V15 | i0054 P2; [section 9](readings/HNL_V15_DEEP_READING.md#9-the-driver-and-the-old-cook) |
+| HNL-X-0158 | HNL-P0001 | self | ch. 134; MEAL, alone | speech or thought beside the call; HIGH for the words | 「川口 やってくれたなぁ〜〜〜!!」 ("Kawaguchi, now you've really done it!!") | ironic やってくれた of a deed done to him; followed by あの野郎 ("that so-and-so"), then by a milder grumble | on the way to this lunch he had resolved to be warm (i0124 P4) | i0138 P1–P4; HNL-E-0133 |
+
+### V15 qualification triggers
+
+One named trigger is met, that of HNL-P0002 Misae, in a reduced form, and a record is appended. The outcome is unchanged. No other trigger is met: Hiroshi explains no silence, and his work and home are as before; Kawaguchi neither leaves nor meets Haruka, and nobody speaks of 84; the department head decides against nobody; Haruka does not speak about him, and he does not recognise her; Takagiri is present in 130 without a word or a thought; Kusaka, if it is she, applauds and calls out her praise, which is no decision. HNL-P0007, HNL-P0009, HNL-P0011 and HNL-P0013 to HNL-P0016 do not appear.
+
+| subject_key | assessment_boundary | Outcome | Source-grounded rationale | Largest gaps | Next review trigger | Monograph path | Self-containment ref | Fidelity ref | Prior record |
+|---|---|---|---|---|---|---|---|---|---|
+| HNL-P0002 Misae, third record | V01–V15, ch. 1–135 | DEFERRED_EVIDENCE | The trigger "takes, or refuses to take, his word about himself" is met in a reduced form and in its first half only: the caption reports that she accepted his explanation after a long time (V15 i0088 P6). She had walked off at the sum before he began it, so that no refusal is shown. The scene of two pages shows welcome, delight, knowledge of a restaurant, a decision for everybody and an exact objection within a minute (V15 i0087 P3–i0088 P5). She judges the food and the money more surely than the man: the sum is right and its cause wrong. All this agrees with the sketch of a warm, exact and scolding wife and does not exclude it | Conduct towards anybody outside the family; an aim or decision of her own beyond the household; what made her accept it; whether she suspects what she is not told | The semantic checkpoint after V15, where the question is closed for or against her | NONE | NONE | NONE | second record |
+
+### V15 additions to the watch list
+
+| Person | Why watched | Rank |
+|---|---|---|
+| Hatakeyama (畑山), V15 ch. 127 | A dealer at work since half past two at night, courteous and exact, who recommends a lunch that he has no time to share (i0006 P5–i0009 P6). A juice and its supply are planned | next, if the business returns |
+| The taxi driver, V15 ch. 129 | Asks leave for every step and settles them all; gives up a waiting charge; ends with a pun (i0041 P4–i0054 P6) | low |
+| Duke Hanayama (デューク花山), V15 ch. 128 | Appears on a screen only, with three rules, one of them against despair (i0022 P4–i0023 P3, i0036 P4–P5) | low |
+| The manager of the okonomiyaki shop, V15 ch. 132 | Mild, and enraged by two names for his dish (i0090 P5–i0091 P2, i0104 P4) | next, if Haruka's job continues |
+| The owner of がんこ こだわり屋, V15 ch. 133 | Explains why everything in his kitchen is ordinary; has kept guests by talking since the days when the street was full (i0113 P6–i0116 P4, i0122 P5) | low |
+| Kawasaki (川崎), V15 ch. 133 | Finds the train for his visitor, picks him up on the way and corrects his guess about the owner (i0109 P2–P5, i0121 P4–i0122 P6) | low |
+
+No person of the [watch list above](#watch-list) returns. The client of the two trips to Nagoya is drawn in a memory (i0124 P2).
+
+### V15 correction of an earlier row
+
+The row stands in the [table above](#directed-bonds-in-force-at-the-end-of-v10) and is not edited there.
+
+| Correction | Prior record | Old → new | Source basis | Affected claims |
+|---|---|---|---|---|
+| HNL-PC-0017 | Row Hiroshi → Kawaguchi of the directed bonds in force at the end of V10 | "meant approval in 32, 72 and 78 and as encouragement on the evening of 90, otherwise in thought (20, 37, 45, 84, 90)" → approval is spoken in part in 20 and 45 also: in 20 he tells him to keep on as he is, in 45 that he can talk about food. What he thinks beyond that stays unsaid. In 107 he tells him that a phrase of his is right, and in 135 he approves aloud three times | V03 i0036 P4; V05 i0144 P2; V12 i0137 P7; i0140 P2, i0141 P3, i0153 P5 | none |
+
+### V15 history
+
+| Event | Date | Old → new | Unit scope | Evidence routes | Remaining gap | Role |
+|---|---|---|---|---|---|---|
+| HNL-PH-022 | 2026-12-30 | V15 entered: no key, six state, nine knowledge, eleven directed and twelve expression records, one qualification record at a named trigger, six watch-list rows. V11 to V15 are entered. After the closure review HNL-PC-0017 was added, and the identity rows of HNL-P0001 and HNL-P0012, HNL-E-0132, HNL-K-0102, HNL-K-0108, HNL-K-0109, HNL-D-0168, HNL-X-0149, HNL-X-0158 and the third record of HNL-P0002 were corrected (`V15/C-70` to `V15/C-72`, `V15/C-78`, `V15/C-81`, `V15/C-82`, `V15/C-94`, `V15/C-97`, `V15/C-102`) | V15 | [V15 checkpoint](checkpoints/HNL_V15_CHECKPOINT.md) | thoughts of Misae; home and post at real risk; how Kawaguchi learned of the grievance; Hiroshi's thoughts in 135 | V15 closing session |
