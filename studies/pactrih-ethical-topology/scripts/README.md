@@ -1,6 +1,6 @@
 # Scripts
 
-[build_atlas.py](build_atlas.py) generates the standalone v4 atlas and projection metadata from the [CSV and inherited successor history](../data/README.md), the maintained [HTML template](atlas_template.html), and the pinned [v3 reference](../data/atlas_reference.json). Without `--write` it checks byte-for-byte reproducibility. It never changes scores or acceptance pins. [validate_scores.py](validate_scores.py) independently checks the release and the preserved import lineage. Python 3.10+ and Node.js on PATH are required; no third-party Python package is needed. Run from the repository root:
+[build_atlas.py](build_atlas.py) generates the standalone v5 atlas and projection metadata from the [CSV and inherited successor history](../data/README.md), the maintained [HTML template](atlas_template.html), the [series index](../data/series_index.json), and the pinned [v3 reference](../data/atlas_reference.json). Without `--write` it checks byte-for-byte reproducibility. It never changes scores or acceptance pins. [validate_scores.py](validate_scores.py) independently checks the release and the preserved import lineage. Python 3.10+ and Node.js on PATH are required; no third-party Python package is needed. Run from the repository root:
 
 ```sh
 python studies/pactrih-ethical-topology/scripts/build_atlas.py
@@ -102,9 +102,9 @@ Scores come only from a `REVIEWED` assessment in `maintenance/assessments/`. Nev
    CHROME_PATH=/path/to/chrome node studies/pactrih-ethical-topology/scripts/check_atlas_browser.js OUTPUT_DIR
    ```
 
-   [check_atlas_browser.js](check_atlas_browser.js) covers the views, filters, marker shapes, search, selection, radar, every scoped name, neighbors, labels, tooltip and clear, and fails on a page error or an outside request. To see half points in the atlas, run `python studies/pactrih-ethical-topology/scripts/tests/half_point_fixture.py EMPTY_DIR`, then the same check on the copy it builds. Look at the screenshots it saves and inspect the v12 and subsequent values for any corrected character.
+   [check_atlas_browser.js](check_atlas_browser.js) covers the opening view, every series, the group buttons, marker shapes, a phone layout, search, selection, radar, every scoped name, neighbors, labels, tooltip and clear, and fails on a page error or an outside request. To see half points in the atlas, run `python studies/pactrih-ethical-topology/scripts/tests/half_point_fixture.py EMPTY_DIR`, then the same check on the copy it builds. Look at the screenshots it saves and inspect the v12 and subsequent values for any corrected character.
 4. Rewrite [BROWSER_ACCEPTANCE.md](../audits/BROWSER_ACCEPTANCE.md) with the atlas SHA-256, the environment and what you saw.
 5. Run `publish_release.py --refresh` to update the manifest's file fingerprints. Repeat it after any later edit to a listed file.
 6. Run the three commands at the top of this page, then the repository's author preflight. The validator refuses an atlas whose hash the browser record does not name.
 
-Keep the original-prefix pins and the historical source manifest unchanged. Never repin a file to silence a failure you have not explained. A change to the projection algorithm or the template is separate work and needs its own evidence and tests. A successful build does not certify an assessment; the owner's merge accepts and publishes it.
+Keep the original-prefix pins and the historical source manifest unchanged. Never repin a file to silence a failure you have not explained. A change to the projection algorithm, the template or the series index is separate work and needs its own evidence and tests. Raise `ATLAS_VERSION` for a visible change, run `publish_release.py --atlas-only --date YYYY-MM-DD`, describe it in the changelog, then do steps 3–6. That command publishes no score and keeps the dataset version. A successful build does not certify an assessment; the owner's merge accepts and publishes it.

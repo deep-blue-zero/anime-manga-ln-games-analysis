@@ -96,6 +96,22 @@ async function check(profile) {
     }
   };
   const text = selector => run(sel => document.querySelector(sel).textContent, selector);
+  const show = async wanted => {   // Press group buttons until exactly these groups are on the map.
+    for (const unit of Object.keys(manifest.unit_counts)) {
+      const button = `[data-unit="${unit}"]`;
+      if ((await run(sel => document.querySelector(sel).getAttribute('aria-pressed'), button) === 'true') !== wanted.includes(unit)) await click(button);
+    }
+  };
+  const plot = () => run(() => {
+    const frame = document.getElementById('scatter').getBoundingClientRect();
+    const inside = e => { const b = e.getBoundingClientRect();
+      return b.width > 0 && b.left >= frame.left && b.right <= frame.right && b.top >= frame.top && b.bottom <= frame.bottom; };
+    const marks = [...document.querySelectorAll('#scatter [style*="cursor"]')], labels = [...document.querySelectorAll('#scatter .plabel')];
+    return { colors: new Set(marks.map(m => m.getAttribute('fill'))).size, inside: marks.every(inside),
+      centers: marks.map(m => { const b = m.getBoundingClientRect(); return `${Math.round(b.x + b.width / 2)},${Math.round(b.y + b.height / 2)}`; }),
+      labels: labels.map(l => l.textContent), labelsInside: labels.every(inside), figure: marks.map(m => m.getAttribute('points')).find(points => points?.split(' ').length === 3),
+      shapes: marks.map(m => m.tagName === 'circle' ? 'Character' : m.getAttribute('points').split(' ').length === 4 ? 'Faction' : 'Historical Agent') };
+  });
 
   for (const domain of ['Page', 'Runtime', 'Log', 'Network']) await send(`${domain}.enable`);
   const { product } = await send('Browser.getVersion');
@@ -103,19 +119,38 @@ async function check(profile) {
   await waitFor(() => loaded, 'the page');
 
   const total = manifest.subject_count, units = { All: total, ...manifest.unit_counts };
-  assert.equal(await text('#mCount'), String(total));
+  const figures = manifest.unit_counts['Historical Agent'];
+  const start = await plot();
+  assert.equal(await text('#mCount'), `${figures} / ${total}`);
+  assert.deepEqual(start.shapes, Array(figures).fill('Historical Agent'), 'The map opens with the historical figures only');
+  assert.equal(start.labels.length, figures, 'Each of them is labeled');
+  assert.ok(start.labelsInside, 'Opening labels stay inside the plot');
+  assert.equal(new Set(start.centers).size, figures, 'No figure hides another');
+  await shot('opening-view');
+
+  await set('projection', 'pca');
+  const alone = (await plot()).figure;
+  const series = await run(() => [...document.querySelectorAll('#seriesAdd option')].filter(o => o.value).map(o => [o.value, Number(o.textContent.match(/\((\d+)\)$/)[1])]));
+  assert.equal(series.reduce((sum, item) => sum + item[1], 0), total - figures, 'Every other subject belongs to one series');
+  for (const projection of ['ethics', 'pca']) for (const [title, size] of series) {
+    await set('projection', projection); await set('seriesAdd', title);
+    const seen = await plot();
+    assert.equal(seen.shapes.length, figures + size, `${title}: marks`);
+    assert.equal(seen.labels.length, figures + size, `${title}: labels`);
+    assert.ok(seen.inside && seen.labelsInside, `${title}: a mark or label lies outside the plot`);
+    if (projection === 'pca') assert.equal(seen.figure, alone, `${title}: adding a series moved an existing point`);
+    await click('#mapChips .chip');
+    assert.equal((await plot()).shapes.length, figures, `${title}: removed again`);
+  }
+  await set('projection', 'ethics');
+  const [largest] = [...series].sort((a, b) => b[1] - a[1]);
+  await set('seriesAdd', largest[0]); await shot('one-series'); await click('#resetMap');
+  await set('labelsMode', 'selected');
   let views = 0;
   for (const projection of ['ethics', 'pca']) for (const k of ['8', '10', '12']) for (const colorBy of ['R', 'cluster'])
     for (const [unit, count] of Object.entries(units)) {
-      await set('projection', projection); await set('clusterK', k); await set('colorBy', colorBy); await set('unitFilter', unit);
-      const seen = await run(() => {
-        const marks = [...document.querySelectorAll('#scatter [style*="cursor"]')];
-        const frame = document.getElementById('scatter').getBoundingClientRect();
-        return { colors: new Set(marks.map(m => m.getAttribute('fill'))).size,
-          inside: marks.every(m => { const b = m.getBoundingClientRect();
-            return b.width > 0 && b.left >= frame.left && b.right <= frame.right && b.top >= frame.top && b.bottom <= frame.bottom; }),
-          shapes: marks.map(m => m.tagName === 'circle' ? 'Character' : m.getAttribute('points').split(' ').length === 4 ? 'Faction' : 'Historical Agent') };
-      });
+      await set('projection', projection); await set('clusterK', k); await set('colorBy', colorBy); await show(unit === 'All' ? Object.keys(manifest.unit_counts) : [unit]);
+      const seen = await plot();
       const view = `${projection}, k=${k}, ${colorBy}, ${unit}`;
       assert.equal(seen.shapes.length, count, `${view}: marks`);
       assert.ok(seen.inside, `${view}: a mark lies outside the plot`);
@@ -125,7 +160,7 @@ async function check(profile) {
       if (colorBy === 'cluster' && unit === 'All') assert.equal(seen.colors, Number(k), `${view}: colors`);
       ++views;
     }
-  await set('unitFilter', 'All'); await set('clusterK', '10'); await shot('pca-clusters');
+  await show(Object.keys(manifest.unit_counts)); await set('clusterK', '10'); await shot('pca-clusters');
   await set('projection', 'ethics'); await set('colorBy', 'R');
 
   const names = await run(() => [...document.querySelectorAll('#subjectList option')].map(option => option.value));
@@ -146,7 +181,8 @@ async function check(profile) {
   if (latest.size) await shot('inherited-history');
   const added = names.slice(manifest.preserved_prefix.rows); // Every scoped profile, newest last.
   for (const name of added) {
-    await click('#clearSelection'); await search(name);
+    await click('#resetMap'); await search(name);
+    assert.equal(await text('#mCount'), `${figures + 1} / ${total}`, `${name}: search adds it to the map`);
     assert.ok((await text('#primaryName')).startsWith(name), `${name}: search and select`);
     const legend = await run(() => {
       const label = document.querySelector('#radar .radar-title'), box = label.getBoundingClientRect();
@@ -155,7 +191,7 @@ async function check(profile) {
     });
     assert.deepEqual(legend, { name, inside: true }, `${name}: radar legend`);
   }
-  await click('#clearSelection');
+  await click('#resetMap'); await show(Object.keys(manifest.unit_counts));
   const five = added.slice(-5);
   for (const name of five) await search(name);
   assert.equal(await text('#mSelected'), '4 / 4');
@@ -176,7 +212,7 @@ async function check(profile) {
     labels[mode] = await run(() => document.querySelectorAll('#scatter .plabel').length);
   }
   assert.deepEqual([labels.none, labels.selected, labels.all], [0, 4, total]);
-  await shot('ethics-all-labels'); await set('labelsMode', 'selected');
+  await shot('ethics-all-labels'); await set('labelsMode', 'auto');
 
   await click('#clearSelection');
   assert.equal(await text('#mSelected'), '0 / 4'); assert.deepEqual(await chosen(), []);
@@ -195,12 +231,19 @@ async function check(profile) {
   await mouse('mousePressed', spot, { button: 'left', clickCount: 1 }); await mouse('mouseReleased', spot, { button: 'left', clickCount: 1 });
   assert.ok(tip.text.startsWith((await text('#primaryName')).split(' · ')[0].trim()), 'A click selects the point under the pointer');
 
+  await click('#resetMap'); await set('seriesAdd', largest[0]);
+  await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true }); await pause(200);
+  const phone = await plot();
+  assert.ok(phone.inside && phone.labelsInside, 'Phone: a mark or label lies outside the plot');
+  assert.equal(await run(() => document.documentElement.scrollWidth), 390, 'Phone: no sideways scrolling');
+  await shot('phone');
+
   assert.deepEqual(errors, [], 'Page errors');
   assert.deepEqual(requests.filter(url => url !== pathToFileURL(atlas).href), [], 'Requests beyond the page itself');
   socket.close();
   console.log(JSON.stringify({ result: 'PASS', browser: product, platform: `${os.type()} ${os.release()}`,
     atlas_sha256: crypto.createHash('sha256').update(fs.readFileSync(atlas)).digest('hex'), subjects: total, units: manifest.unit_counts,
-    views_checked: views, scoped_names_checked: added.length, inherited_reviews_checked: latest.size,
+    series_checked: series.length, views_checked: views, scoped_names_checked: added.length, inherited_reviews_checked: latest.size,
     labels, errors: 0, external_requests: 0, screenshots: fs.readdirSync(output).sort() }, null, 2));
 }
 
