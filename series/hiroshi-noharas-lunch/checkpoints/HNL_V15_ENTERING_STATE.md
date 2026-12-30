@@ -26,7 +26,7 @@ Bare numbers are chapters. The volumes hold nine chapters each: V01 has 1 to 9, 
 
 | Item | Entry |
 |---|---|
-| **Accepted commit that closes V14** | **TO BE ENTERED BY THE INTEGRATING SESSION BEFORE V15 IS OPENED** |
+| **Accepted commit that closes V14** | `41ac20b7ff75f82b2f27e874fd35d4e1a796ee95` |
 | Rule | [Section 8.6 of the semantic checkpoint after V10](HNL_SEMANTIC_CHECKPOINT_V10.md#86-what-is-withheld-for-the-tests-of-a-model). The author receives the project as it stood at that commit and nothing written later, and has taken no part in V15 or in any later work on fifteen volumes |
 | Withheld volume | V15, with everything that is known of it from the end matter of V14 |
 | Withheld chapters | 56, 78, 81 and 122 |
