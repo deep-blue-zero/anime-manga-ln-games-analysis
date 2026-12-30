@@ -193,6 +193,28 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`sum2-reading` — Azami Rindō: teaches Nadeshiko restraint through attachment; the true Rindō against the false voice (AFS-SUM2 E030, E031)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
   - [`twilight-reading` — Azami Rindō: teaching Nadeshiko to give thanks where she apologizes, and what he does not notice (AFS-TWILIGHT-E008)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
 
+<a id="enishi-boy"></a>
+
+### Boy from Enishi at Kaguya's selection
+
+- Entity ID: `agents-of-the-four-seasons:enishi-boy`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:enishi-boy@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: The boy from Enishi: helping Kaguya, caring for his family and failing selection](../../series/agents-of-the-four-seasons/characters/AFS_ENISHI_BOY_MONOGRAPH.md)
+
 <a id="chloe"></a>
 
 ### Chloe
@@ -220,6 +242,29 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`monograph` — Character monograph: Portrait of Chloe, a child of twelve, from one night and one day in the seventh of the eight verified Japanese books](../../series/agents-of-the-four-seasons/characters/AFS_CHLOE_MONOGRAPH.md)
   - [`office-ledger` — Chloe: office and season rows naming the subject, AUT2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
 
+<a id="daphne"></a>
+
+### Daphne
+
+- Entity ID: `agents-of-the-four-seasons:daphne`
+- Entity aliases:
+  - Daphne (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - ダフネ (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (AUT2:s044:p0103).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:daphne@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Daphne, the Kashū Spring Agent: silence, mediated introductions and joining the rescue](../../series/agents-of-the-four-seasons/characters/AFS_DAPHNE_MONOGRAPH.md)
+
 <a id="evan-bell"></a>
 
 ### Evan Bell
@@ -241,11 +286,13 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut2-reading` — Evan Bell: the household, the call that recruits Chloe, and his intentions in the forest, including toward his son (AFS-AUT2-E009, E015, E018)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
   - [`bonds-ledger` — Evan Bell: person entry and rows naming the subject through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Evan Bell, acting head of the Kashū branch of the church of the living gods, as shown in the sixth and seventh books](../../series/agents-of-the-four-seasons/characters/AFS_EVAN_BELL_MONOGRAPH.md)
   - [`office-ledger` — Evan Bell: office and season rows naming the subject, AUT2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Evan Bell at state AUT2: conditional rules, written voice, directed relationships and limits](../../series/agents-of-the-four-seasons/characters/AFS_EVAN_BELL_RECONSTRUCTION_MODEL.md)
 
 <a id="fugeki-eisen"></a>
 
@@ -378,6 +425,30 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`reconstruction-model` — Reconstruction model: Fugeki Kaya at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_KAYA_RECONSTRUCTION_MODEL.md)
   - [`series-synthesis` — Integrated series synthesis: cross-pair analysis of Fugeki Kaya (§§2.4, 4.5, 5, 7, 8.4)](../../series/agents-of-the-four-seasons/studies/AFS_INTEGRATED_SERIES_SYNTHESIS.md)
   - [`twilight-reading` — Fugeki Kaya: her school day, her quarrel with Yuzuru over risk, the pursuit, hiding her trouble from friends and facing the dusk rite (AFS-TWILIGHT-E010–E014)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
+
+<a id="fugeki-reiko"></a>
+
+### Fugeki Reiko
+
+- Entity ID: `agents-of-the-four-seasons:fugeki-reiko`
+- Entity aliases:
+  - Fugeki Reiko (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - ふげき れいこ (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (DAWN:s033:p0211).
+  - 巫覡禮子 (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (DAWN:s033:p0211).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:fugeki-reiko@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Fugeki Reiko, Yuzuru's mother: grief, apology to Kaya and owning her earlier conduct](../../series/agents-of-the-four-seasons/characters/AFS_FUGEKI_REIKO_MONOGRAPH.md)
 
 <a id="fugeki-shuri"></a>
 
@@ -546,6 +617,50 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`spr2-reading` — Hazakura Ayame: the order obeyed, selection as Agent beside Ruri's body and the call that brings Ruri back (E016, E018–E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Hazakura Ayame: what she conceals behind the summoning sentence, becoming guard, the contract with Renri, the hearing and the dance (E001–E009, E028–E029)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
   - [`sum2-reading` — Hazakura Ayame: argues for the hunt, resumes the protector role, claims and accepts Renri (AFS-SUM2 E003, E031, E038, E039, E048)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+
+<a id="hazakura-father"></a>
+
+### Hazakura father
+
+- Entity ID: `agents-of-the-four-seasons:hazakura-father`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:hazakura-father@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: The father of Ruri and Ayame: joint parental decisions and his protest at the hearing](../../series/agents-of-the-four-seasons/characters/AFS_HAZAKURA_FATHER_MONOGRAPH.md)
+
+<a id="hazakura-mother"></a>
+
+### Hazakura mother
+
+- Entity ID: `agents-of-the-four-seasons:hazakura-mother`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:hazakura-mother@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 3, 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: The mother of Ruri and Ayame: training, the hearing and the wedding compromise](../../series/agents-of-the-four-seasons/characters/AFS_HAZAKURA_MOTHER_MONOGRAPH.md)
 
 <a id="hazakura-ruri"></a>
 
@@ -730,6 +845,50 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`reconstruction-model` — Reconstruction model: Jude at state AUT2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_JUDE_RECONSTRUCTION_MODEL.md)
   - [`series-synthesis` — Integrated series synthesis: cross-pair analysis of Jude (§§3.4, 4.3, 6.3, 8.1)](../../series/agents-of-the-four-seasons/studies/AFS_INTEGRATED_SERIES_SYNTHESIS.md)
 
+<a id="jude-mother"></a>
+
+### Jude's mother
+
+- Entity ID: `agents-of-the-four-seasons:jude-mother`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:jude-mother@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: The mother of Jude, born Jack: seeking recognition, drinking and remembered affection](../../series/agents-of-the-four-seasons/characters/AFS_JUDE_MOTHER_MONOGRAPH.md)
+
+<a id="kaguya-mother"></a>
+
+### Kaguya's mother
+
+- Entity ID: `agents-of-the-four-seasons:kaguya-mother`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:kaguya-mother@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Kaguya's mother: home life, lapsed calls and coming to see her son](../../series/agents-of-the-four-seasons/characters/AFS_KAGUYA_MOTHER_MONOGRAPH.md)
+
 <a id="kangetsu-itecho"></a>
 
 ### Kangetsu Itechō
@@ -816,6 +975,28 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`sum1-reading` — Kantsubaki Rōsei: the boat with Hinagiku, the decision to go to Ryūgū and his account of the gods (E018, E020, E025–E026)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
   - [`sum2-reading` — Kantsubaki Rōsei: guilt over the god–guard bond, manipulating Itechō for his good, the ice rabbits (AFS-SUM2 E006, E007, E034)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
   - [`twilight-reading` — Kantsubaki Rōsei: the rescue of Kaya, his counsel to Yuzuru and Kaya, staying on, and the private talk with Nadeshiko about love and its costs (AFS-TWILIGHT-E012–E014, E031)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
+
+<a id="kayo-spring-chief"></a>
+
+### Kayō chief of the Spring village
+
+- Entity ID: `agents-of-the-four-seasons:kayo-spring-chief`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:kayo-spring-chief@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 1, 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Kayō chief of the Spring village: the summons of Sakura, the concealed return and her appeal](../../series/agents-of-the-four-seasons/characters/AFS_KAYO_SPRING_CHIEF_MONOGRAPH.md)
 
 <a id="kayo-hinagiku"></a>
 
@@ -948,6 +1129,30 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`reconstruction-model` — Reconstruction model: Kimikage Raichō at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_RAICHO_RECONSTRUCTION_MODEL.md)
   - [`series-synthesis` — Integrated series synthesis: cross-pair analysis of Kimikage Raichō (§§4.3, 8.1-8.2)](../../series/agents-of-the-four-seasons/studies/AFS_INTEGRATED_SERIES_SYNTHESIS.md)
   - [`sum2-reading` — Kimikage Raichō: courtship and isolation of Ruri, impersonation of Rindō, using the twins as bait, and violence (AFS-SUM2 E004, E026-029, E033, E035, E047)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+
+<a id="kodachi-keito"></a>
+
+### Kodachi Keito
+
+- Entity ID: `agents-of-the-four-seasons:kodachi-keito`
+- Entity aliases:
+  - Kodachi Keito (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - こだち けいと (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s024:p0386).
+  - 小太刀景斗 (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s024:p0386).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:kodachi-keito@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Kodachi Keito, Taiga's father: inherited prejudice against the Amane family and paternal concern](../../series/agents-of-the-four-seasons/characters/AFS_KODACHI_KEITO_MONOGRAPH.md)
 
 <a id="kodachi-taiga"></a>
 
@@ -1145,6 +1350,30 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`spr1-reading` — Misuzu Henderson: the decision to keep Nadeshiko, as Gozen (E016)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Misuzu Henderson: mothering by force, her history as Mikami sees it, the captivity, the roof garden and the window (E008, E014–E015, E021, E024)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
 
+<a id="murata"></a>
+
+### Murata
+
+- Entity ID: `agents-of-the-four-seasons:murata`
+- Entity aliases:
+  - Murata (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - むらた (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s018:p0036-0037).
+  - 村田 (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s018:p0036-0037).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:murata@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Murata, Kaya's teacher: school safety, accommodations and the limits of a teacher's authority](../../series/agents-of-the-four-seasons/characters/AFS_MURATA_MONOGRAPH.md)
+
 <a id="nagatsuki-reiko"></a>
 
 ### Nagatsuki Reiko
@@ -1191,6 +1420,54 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Reviewed current evidence:
   - [`monograph` — Character monograph: Portrait of Nagayama Kojirō, priest of the Ryūgū shrine and friend of the Archer of Dusk, mainly from the eighth verified book](../../series/agents-of-the-four-seasons/characters/AFS_KOJIRO_MONOGRAPH.md)
 
+<a id="nagayama-sawa"></a>
+
+### Nagayama Sawa
+
+- Entity ID: `agents-of-the-four-seasons:nagayama-sawa`
+- Entity aliases:
+  - Nagayama Sawa (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - 永山紗和 (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s014:p0296).
+  - 紗和 (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s014:p0296).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:nagayama-sawa@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 4, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Nagayama Sawa, Kojirō's mother: her household, guests and audiences](../../series/agents-of-the-four-seasons/characters/AFS_NAGAYAMA_SAWA_MONOGRAPH.md)
+
+<a id="nagumo"></a>
+
+### Nagumo
+
+- Entity ID: `agents-of-the-four-seasons:nagumo`
+- Entity aliases:
+  - Nagumo (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - なぐも (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s018:p0094, p0339).
+  - 南雲 (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (TWILIGHT:s018:p0094, p0339).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:nagumo@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Nagumo of Aoino: respectful address, overriding Kaya's refusals and disputed motives](../../series/agents-of-the-four-seasons/characters/AFS_NAGUMO_MONOGRAPH.md)
+
 <a id="nazuna"></a>
 
 ### Nazuna
@@ -1228,16 +1505,41 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analysis subject ID: `agents-of-the-four-seasons:noah@japanese-light-novels`
 - Series: `agents-of-the-four-seasons`
 - Continuity: `agents-of-the-four-seasons-japanese-light-novels`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `monograph`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut2-reading` — Noah: the one Jude served: how he made a family for an unwanted boy, his capture and death (AFS-AUT2-E012, E016, E017, E023)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
   - [`bonds-ledger` — Noah: person entry and rows naming the subject through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`monograph` — Character monograph: Noah, Winter Agent of Saushū: welcoming Jude, his family visits and his death](../../series/agents-of-the-four-seasons/characters/AFS_NOAH_MONOGRAPH.md)
   - [`office-ledger` — Noah: office and season rows naming the subject, AUT2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+
+<a id="robert"></a>
+
+### Robert
+
+- Entity ID: `agents-of-the-four-seasons:robert`
+- Entity aliases:
+  - Robert (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - ロバート (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (AUT2:s044:p0103).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:robert@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Robert, Daphne's guardian: mediating for her and bringing her forward](../../series/agents-of-the-four-seasons/characters/AFS_ROBERT_MONOGRAPH.md)
 
 <a id="rouo-renri"></a>
 
@@ -1303,6 +1605,50 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`monograph` — Character monograph: Portrait of Sanekazura Miyabi, head of maids to the Agent of Autumn, in the eight verified Japanese books](../../series/agents-of-the-four-seasons/characters/AFS_SANEKAZURA_MONOGRAPH.md)
   - [`reconstruction-model` — Reconstruction model: Sanekazura Miyabi at state AUT2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_SANEKAZURA_RECONSTRUCTION_MODEL.md)
 
+<a id="seiran-father"></a>
+
+### Seiran's father
+
+- Entity ID: `agents-of-the-four-seasons:seiran-father`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:seiran-father@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: The father of Matsukaze Seiran: ambition for office and conditional recognition of his son](../../series/agents-of-the-four-seasons/characters/AFS_SEIRAN_FATHER_MONOGRAPH.md)
+
+<a id="seiran-mother"></a>
+
+### Seiran's mother
+
+- Entity ID: `agents-of-the-four-seasons:seiran-mother`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:seiran-mother@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: The mother of Matsukaze Seiran: indulgence and objections to his father's expectations](../../series/agents-of-the-four-seasons/characters/AFS_SEIRAN_MOTHER_MONOGRAPH.md)
+
 <a id="shirahagi-koyoi"></a>
 
 ### Shirahagi Koyoi
@@ -1332,6 +1678,52 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Shirahagi Koyoi: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Shirahagi Koyoi, guard in the escort of the Agent of Autumn, in the eight verified Japanese books](../../series/agents-of-the-four-seasons/characters/AFS_SHIRAHAGI_MONOGRAPH.md)
   - [`reconstruction-model` — Reconstruction model: Shirahagi Koyoi at state AUT2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_SHIRAHAGI_RECONSTRUCTION_MODEL.md)
+
+<a id="tsukihi-superior"></a>
+
+### Tsukihi's superior
+
+- Entity ID: `agents-of-the-four-seasons:tsukihi-superior`
+- Entity aliases:
+  - _None._
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:tsukihi-superior@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Aragami Tsukihi's superior: responsibility, the reassignment and advice on advancement](../../series/agents-of-the-four-seasons/characters/AFS_TSUKIHI_SUPERIOR_MONOGRAPH.md)
+
+<a id="unami"></a>
+
+### Unami
+
+- Entity ID: `agents-of-the-four-seasons:unami`
+- Entity aliases:
+  - Unami (en, ALTERNATIVE) — Project rendering of the admitted Japanese text; no official Latin-script spelling is asserted or was verified.
+  - うなみ (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (SUM2:s045:p0405-0407).
+  - 卯浪 (ja, ORIGINAL_SCRIPT) — From the name-evidence table of characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md (SUM2:s045:p0405-0407).
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:unami@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`monograph` — Character monograph: Unami: avowed justice, hostility to Ruri and surrender under threat](../../series/agents-of-the-four-seasons/characters/AFS_UNAMI_MONOGRAPH.md)
 
 <a id="yijun"></a>
 
