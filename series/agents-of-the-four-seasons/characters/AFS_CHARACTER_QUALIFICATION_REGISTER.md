@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Character qualification register"
 artifact_id: AFS_CHARACTER_QUALIFICATION_REGISTER
 artifact_type: character_qualification_audit
 series: agents-of-the-four-seasons
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_scope: "Which persons of the eight books support a self-contained port
 source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 through AFS-JP-TWILIGHT-W01"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md
 created: 2026-12-28
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -113,7 +113,7 @@ The state names the last book in which the person acts, or in which the past sce
 
 ## Documents
 
-A path stands here only when the document exists. Self-containment and fidelity are the two separate results of the acceptance review. How the reviews were made, and what they do not show, is in the [acceptance record](../audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md).
+A path stands here only when the document exists. Self-containment and fidelity are the two separate results of the acceptance review. The [first-pass record](../audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md) gives the decisions for the original 44 portraits. The [additional acceptance record](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md) identifies the reviewers, source checks and reviewed versions for the other 18.
 
 | No. | Person | Monograph | Self-containment | Fidelity | Model | Validation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -162,26 +162,26 @@ A path stands here only when the document exists. Self-containment and fidelity 
 | 46 | Louise | [AFS_LOUISE_MONOGRAPH.md](AFS_LOUISE_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 47 | Leo | [AFS_LEO_MONOGRAPH.md](AFS_LEO_MONOGRAPH.md) | PASS | PASS | none planned | — |
 
-| Historical entry and individual key | Person | Monograph | Review | Fidelity evidence | Model | Further assessment |
+| Historical entry and individual key | Person | Monograph | Self-containment | Fidelity | Model | Acceptance record |
 | --- | --- | --- | --- | --- | --- | --- |
-| 38 (C015) | Kayō chief of the Spring village | [Portrait](AFS_KAYO_SPRING_CHIEF_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 40 (C096) | Unami | [Portrait](AFS_UNAMI_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 41 (C116) | Fugeki Reiko | [Portrait](AFS_FUGEKI_REIKO_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 48 (C159) | Noah | [Portrait](AFS_NOAH_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 49 (C251) | Kaguya’s mother | [Portrait](AFS_KAGUYA_MOTHER_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 50 (C264) | Kodachi Keito | [Portrait](AFS_KODACHI_KEITO_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 51 (C259) | Nagumo | [Portrait](AFS_NAGUMO_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 52 (C106) | Nagayama Sawa | [Portrait](AFS_NAGAYAMA_SAWA_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 53 (C261) | The boy from Enishi | [Portrait](AFS_ENISHI_BOY_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 54 (C056) | The Hazakura mother | [Portrait](AFS_HAZAKURA_MOTHER_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 54 (C057) | The Hazakura father | [Portrait](AFS_HAZAKURA_FATHER_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 55 (C088) | Seiran’s mother | [Portrait](AFS_SEIRAN_MOTHER_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 55 (C089) | Seiran’s father | [Portrait](AFS_SEIRAN_FATHER_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 60 (C154) | Daphne | [Portrait](AFS_DAPHNE_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 60 (C237) | Robert | [Portrait](AFS_ROBERT_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 64 (C199) | Jude’s mother | [Portrait](AFS_JUDE_MOTHER_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 66 (C258) | Murata | [Portrait](AFS_MURATA_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
-| 67 (C257) | Tsukihi’s superior | [Portrait](AFS_TSUKIHI_SUPERIOR_MONOGRAPH.md) | [Cross-crew review](../audits/AFS_CROSS_CREW_FINDINGS.md) | Primary locators in portrait | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | — |
+| 38 (C015) | Kayō chief of the Spring village | [Portrait](AFS_KAYO_SPRING_CHIEF_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C015](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 40 (C096) | Unami | [Portrait](AFS_UNAMI_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C096](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 41 (C116) | Fugeki Reiko | [Portrait](AFS_FUGEKI_REIKO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C116](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 48 (C159) | Noah | [Portrait](AFS_NOAH_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C159](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 49 (C251) | Kaguya’s mother | [Portrait](AFS_KAGUYA_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C251](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 50 (C264) | Kodachi Keito | [Portrait](AFS_KODACHI_KEITO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C264](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 51 (C259) | Nagumo | [Portrait](AFS_NAGUMO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C259](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 52 (C106) | Nagayama Sawa | [Portrait](AFS_NAGAYAMA_SAWA_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C106](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 53 (C261) | The boy from Enishi | [Portrait](AFS_ENISHI_BOY_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C261](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 54 (C056) | The Hazakura mother | [Portrait](AFS_HAZAKURA_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C056](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 54 (C057) | The Hazakura father | [Portrait](AFS_HAZAKURA_FATHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C057](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 55 (C088) | Seiran’s mother | [Portrait](AFS_SEIRAN_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Supplemental review, C088](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#seirans-mother) |
+| 55 (C089) | Seiran’s father | [Portrait](AFS_SEIRAN_FATHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C089](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 60 (C154) | Daphne | [Portrait](AFS_DAPHNE_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C154](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 60 (C237) | Robert | [Portrait](AFS_ROBERT_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C237](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 64 (C199) | Jude’s mother | [Portrait](AFS_JUDE_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C199](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 66 (C258) | Murata | [Portrait](AFS_MURATA_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C258](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 67 (C257) | Tsukihi’s superior | [Portrait](AFS_TSUKIHI_SUPERIOR_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C257](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
 
 ## Five contested first-pass decisions
 

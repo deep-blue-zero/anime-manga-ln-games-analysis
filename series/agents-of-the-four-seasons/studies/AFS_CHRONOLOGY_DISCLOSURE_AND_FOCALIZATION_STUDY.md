@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Chronology, disclosure and focalization"
 artifact_id: AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY
 artifact_type: specialist_synthesis
 series: agents-of-the-four-seasons
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md
 created: 2026-12-28
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -367,7 +367,7 @@ The eight narrative ranges contain 121 placed pictures, of which 69 are plates a
 | SPR2:s035 (i-451) | After “Welcome back” | Rōsei and Hinagiku, forehead to forehead | No sentence describes the gesture |
 | SUM1:s052 (i-451) | Before the chapter's end | Zansetsu as a shadow behind Itechō | Draws a metaphor of Itechō's as though it were present |
 | SUM2:s034 (i-255) | Before the scene is told | Raichō apart; Renri holding Eken, who weeps | Anticipates where sympathy will lie |
-| DAWN:s021 (i-201) | After a report | Kaya beside the injured Yuzuru | The montage associates Kaya with his injured body. She remembers supporting him (DAWN:s031:p0011–0015). The search and the emergency crew’s transport are reported at DAWN:s021:p0065. Neither image nor memory identifies her as his finder |
+| DAWN:s021 (i-201) | After the report of hospital transport | A diagonal division links Kaya in tears with the injured Yuzuru | The preceding report credits the emergency crew with taking Yuzuru to hospital (s021:p0065). Only later does the narration identify Eisen as the person who found him unconscious, gave him first aid and carried him down (s023:p0202–0205). Kaya remembers supporting Yuzuru’s weight (s031:p0011–0015). The plate leaves the timing of her contact open. [Corrected finding X10](../audits/AFS_CROSS_CREW_FINDINGS.md#x10--who-found-yuzuru) |
 | DAWN:s040 (i-392-393) | Before the last page | Kaya calls his name in the snow | Yuzuru has called to Kaya, and she has grasped his scarf and looked at his face (DAWN:s039:p0143–0155). The illustrated answer names him. The ensuing prose gives her welcome (DAWN:s041:p0006) |
 | AUT2:s045 (i-444-445) | After the scene | Hinagiku singing among petals and swallows; three onlookers at the left edge | Leaves out Daphne, who works with her, and the rubble |
 | AUT2:s051 (i-494-495) | Before the last sentence | Nadeshiko as a child, asleep against Rindō, with a sentence of love in her childish spelling | Says in the present what the imagined grown woman does not finish saying (AUT2:s050:p0380) |

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Cross-crew findings and dated corrections
 artifact_id: AFS_CROSS_CREW_FINDINGS
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight admitted Japanese books ending at AFS-JP-TWILIGHT-W01"
 basis_commit: "e90c64366bb1539f45783dfef0eea8d9f3e43c45"
 canonical_home: series/agents-of-the-four-seasons/audits/AFS_CROSS_CREW_FINDINGS.md
 created: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -120,9 +120,9 @@ Remove credit for the lineage limb. The proposed Autumn identification for Jude 
 
 Dawn reading, “What she saw,” and formal study §9, i-201. Independent DAWN I008, C051 and C067. **Overclaim · high severity · revise.**
 
-The report credits a search and transport by emergency personnel (DAWN:s021:p0065–0067). Hair and a hand in the illustration support physical contact, and Kaya recalls the weight of supporting him (s023:p0056–0057, s031:p0011–0015). No source identifies the first finder.
+**Correction of 2026-12-30.** Eisen finds Yuzuru unconscious and gives him first aid. On learning that the emergency crew will take time to arrive, Eisen carries Yuzuru down the mountain on his back. The narration gives this sequence retrospectively as Eisen returns home exhausted (DAWN:s023:p0202–0208). The earlier report has already told the reader that a search took place and that emergency personnel took Yuzuru to hospital (s021:p0065–0067). Reiko later tells Kaya why she could hardly have made the descent with Yuzuru on her back. The passage credits Eisen with accomplishing it (s033:p0268–0269).
 
-The current image row and this overlay preserve contact and leave discovery open. Test would require an actual approach, named finder or witness to first discovery.
+The plate at s021:I008 links the crying Kaya and the injured Yuzuru across its divided composition. At the hospital Kaya sees his blood beneath her nails (s023:p0056–0057). Later she remembers how heavy his unconscious body felt when she supported him (s031:p0011–0015). The timing of that contact and the handover to the emergency crew are left unstaged. The original X10 in version 1.0 wrongly left the finder unidentified. The [chronology study, §9](../studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md#9-the-placed-illustrations) now follows the order in which the book discloses each person's part.
 
 ### X11 · Recognition before the illustrated reply
 
