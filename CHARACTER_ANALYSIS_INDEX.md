@@ -15,7 +15,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
 | [`a-certain`](characters/index/a-certain.md) | 79 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
-| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 45 |
+| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 62 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
 | [`attack-on-titan`](characters/index/attack-on-titan.md) | 9 |
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
@@ -221,6 +221,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Boris Konev](characters/index/legend-of-the-galactic-heroes.md#boris-konev) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:boris-konev@original-novels` | — |
 | [Boss](characters/index/to-be-hero-x.md#boss) | To Be Hero X animated series | `to-be-hero-x:boss@animated-series` | 社长; 老板 |
 | [Bowa](characters/index/to-be-hero-x.md#bowa) | To Be Hero X animated series | `to-be-hero-x:bowa@animated-series` | ボワール; 波娃; Bōwá |
+| [Boy from Enishi at Kaguya's selection](characters/index/agents-of-the-four-seasons.md#enishi-boy) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:enishi-boy@japanese-light-novels` | — |
 | [Brad](characters/index/konosuba.md#brad) | Original light-novel continuity, bounded expanded cohort | `konosuba:brad@original-light-novel` | ブラッド |
 | [Brain Unglaus](characters/index/overlord.md#brain-unglaus) | Japanese light novels | `overlord:brain-unglaus@japanese-light-novels` | ブレイン・アングラウス |
 | [Brant](characters/index/wuthering-waves.md#brant) | Wuthering Waves game | `wuthering-waves:brant@game` | — |
@@ -275,6 +276,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Da Xiong](characters/index/to-be-hero-x.md#da-xiong) | To Be Hero X animated series | `to-be-hero-x:da-xiong@animated-series` | 大雄; Dàxióng |
 | [Dabi](characters/index/my-hero-academia.md#todoroki-toya) | My Hero Academia manga | `my-hero-academia:todoroki-toya@manga` | Todoroki Toya |
 | [Daniel](characters/index/konosuba.md#daniel) | Fantastic Days novelization, bounded character study | `konosuba:daniel@fantastic-days-novelization` | ダニエル |
+| [Daphne](characters/index/agents-of-the-four-seasons.md#daphne) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:daphne@japanese-light-novels` | Daphne; ダフネ |
 | [Dark Stalker (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-dark-stalker) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-dark-stalker@original-light-novel` | — |
 | [Darkness](characters/index/konosuba.md#darkness) | Original light-novel continuity, main-principal and expanded analysis | `konosuba:darkness@original-light-novel` | Dustiness Ford Lalatina |
 | [De Lugo](characters/index/youjo-senki.md#de-lugo) | Japanese light novels | `youjo-senki:de-lugo@japanese-light-novels` | — |
@@ -357,6 +359,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Fugeki Eken](characters/index/agents-of-the-four-seasons.md#fugeki-eken) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:fugeki-eken@japanese-light-novels` | 巫覡慧剣; Fugeki Eken |
 | [Fugeki Kaguya](characters/index/agents-of-the-four-seasons.md#fugeki-kaguya) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:fugeki-kaguya@japanese-light-novels` | Kaguya Fugeki; 巫覡輝矢; Fugeki Kaguya |
 | [Fugeki Kaya](characters/index/agents-of-the-four-seasons.md#fugeki-kaya) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:fugeki-kaya@japanese-light-novels` | 巫覡花矢; Fugeki Kaya |
+| [Fugeki Reiko](characters/index/agents-of-the-four-seasons.md#fugeki-reiko) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:fugeki-reiko@japanese-light-novels` | Fugeki Reiko; ふげき れいこ; 巫覡禮子 |
 | [Fugeki Shuri](characters/index/agents-of-the-four-seasons.md#fugeki-shuri) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:fugeki-shuri@japanese-light-novels` | 巫覡朱里; Fugeki Shuri |
 | [Fugeki Sōshi](characters/index/agents-of-the-four-seasons.md#fugeki-soshi) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:fugeki-soshi@japanese-light-novels` | 巫覡蒼糸; Fugeki Sōshi |
 | [Fugeki Tōko](characters/index/agents-of-the-four-seasons.md#fugeki-toko) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:fugeki-toko@japanese-light-novels` | 巫覡透織子; Fugeki Tōko |
@@ -439,6 +442,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hayasaka Mei](characters/index/idoly-pride.md#hayasaka-mei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hayasaka-mei@v2-cross-media` | — |
 | [Hayashi](characters/index/girls-band-cry.md#hayashi) | Girls Band Cry television anime | `girls-band-cry:hayashi@television-anime` | — |
 | [Hazakura Ayame](characters/index/agents-of-the-four-seasons.md#hazakura-ayame) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:hazakura-ayame@japanese-light-novels` | 葉桜あやめ; Hazakura Ayame |
+| [Hazakura father](characters/index/agents-of-the-four-seasons.md#hazakura-father) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:hazakura-father@japanese-light-novels` | — |
+| [Hazakura mother](characters/index/agents-of-the-four-seasons.md#hazakura-mother) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:hazakura-mother@japanese-light-novels` | — |
 | [Hazakura Ruri](characters/index/agents-of-the-four-seasons.md#hazakura-ruri) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:hazakura-ruri@japanese-light-novels` | Ruri Hazakura; 葉桜瑠璃; Hazakura Ruri |
 | [Hazuki Hana](characters/index/love-live-superstar.md#hazuki-hana) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-hana@television-anime` | 葉月花 |
 | [Hazuki Ren](characters/index/love-live-superstar.md#hazuki-ren) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-ren@television-anime` | 葉月恋 |
@@ -557,6 +562,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Jougasaki Rika](characters/index/the-idolmaster.md#jougasaki-rika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-rika@cinderella-girls-mobile-games` | — |
 | [João Lebello](characters/index/legend-of-the-galactic-heroes.md#joao-lebello) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:joao-lebello@original-novels` | — |
 | [Jude](characters/index/agents-of-the-four-seasons.md#jude) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:jude@japanese-light-novels` | Jack Bell; Jude; ジャック・ベル; ジュード |
+| [Jude's mother](characters/index/agents-of-the-four-seasons.md#jude-mother) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:jude-mother@japanese-light-novels` | — |
 | [Juha Hamilail](characters/index/birdie-wing.md#juha-hamilail) | Birdie Wing television anime | `birdie-wing:juha-hamilail@television-anime` | ユーハ・ハミライル |
 | [Julian Mintz](characters/index/legend-of-the-galactic-heroes.md#julian-mintz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:julian-mintz@original-novels` | — |
 | [Julius Juukulius](characters/index/re-zero.md#julius-juukulius) | Re:Zero main light novel | `re-zero:julius-juukulius@light-novel` | ユリウス・ユークリウス |
@@ -569,6 +575,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kagamihara Sakura](characters/index/yuru-camp.md#kagamihara-sakura) | Japanese manga | `yuru-camp:kagamihara-sakura@manga` | 各務原桜 |
 | [Kageyama Tobio](characters/index/haikyu.md#kageyama-tobio) | Japanese main manga (colour edition) | `haikyu:kageyama-tobio@japanese-manga` | 影山飛雄; かげやま とびお |
 | [Kagiyama Sasuke](characters/index/a-certain.md#kagiyama-sasuke) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kagiyama-sasuke@item-japanese-light-novels` | かぎやまさすけ; 鉤山佐助; Kagiyama Sasuke |
+| [Kaguya's mother](characters/index/agents-of-the-four-seasons.md#kaguya-mother) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kaguya-mother@japanese-light-novels` | — |
 | [Kagyū](characters/index/a-certain.md#kagyu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kagyu@item-japanese-light-novels` | かぎゆう; 火牛; Kagyū |
 | [Kaho Sakaguchi](characters/index/girl-meets-rock.md#kaho-sakaguchi) | Japanese collected manga | `girl-meets-rock:kaho-sakaguchi@japanese-manga` | 坂口夏帆; さかぐち かほ; Sakaguchi Kaho |
 | [Kairi Okayasu](characters/index/peach-girl.md#okayasu-kairi) | Japanese manga | `peach-girl:okayasu-kairi@manga` | 岡安浬; Okayasu Kairi |
@@ -609,6 +616,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kaya](characters/index/blue-archive.md#kaya) | Blue Archive game | `blue-archive:kaya@game` | — |
 | [Kaya Rinha](characters/index/the-idolmaster.md#kaya-rinha) | Gakuen Idolmaster mobile-game targeted scene analysis | `the-idolmaster:kaya-rinha@mobile-game` | — |
 | [Kayoko](characters/index/blue-archive.md#kayoko) | Blue Archive game | `blue-archive:kayoko@game` | — |
+| [Kayō chief of the Spring village](characters/index/agents-of-the-four-seasons.md#kayo-spring-chief) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kayo-spring-chief@japanese-light-novels` | — |
 | [Kayō Hinagiku](characters/index/agents-of-the-four-seasons.md#kayo-hinagiku) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kayo-hinagiku@japanese-light-novels` | Hinagiku Kayo; 雪柳雛菊; 花葉雛菊; Kayō Hinagiku |
 | [Kayō Shungetsu](characters/index/agents-of-the-four-seasons.md#kayo-shungetsu) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kayo-shungetsu@japanese-light-novels` | 花葉春月; Kayō Shungetsu |
 | [Kayō Zansetsu](characters/index/agents-of-the-four-seasons.md#kayo-zansetsu) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kayo-zansetsu@japanese-light-novels` | 伏竜童子; 花葉残雪; Kayō Zansetsu |
@@ -643,6 +651,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kobayakawa Sae](characters/index/the-idolmaster.md#kobayakawa-sae) | Cinderella Girls mobile games | `the-idolmaster:kobayakawa-sae@cinderella-girls-mobile-games` | — |
 | [Kobayashi Rindō](characters/index/shokugeki-no-soma.md#kobayashi-rindo) | Shokugeki no Soma manga | `shokugeki-no-soma:kobayashi-rindo@manga` | — |
 | [Kobeni Higashiyama](characters/index/chainsaw-man.md#kobeni-higashiyama) | Japanese main manga | `chainsaw-man:kobeni-higashiyama@japanese-manga` | コベニ; 東山コベニ; Higashiyama Kobeni |
+| [Kodachi Keito](characters/index/agents-of-the-four-seasons.md#kodachi-keito) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kodachi-keito@japanese-light-novels` | Kodachi Keito; こだち けいと; 小太刀景斗 |
 | [Kodachi Taiga](characters/index/agents-of-the-four-seasons.md#kodachi-taiga) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kodachi-taiga@japanese-light-novels` | 小太刀大河; Kodachi Taiga |
 | [Kogane Mochiko](characters/index/fx-fighter-kurumi-chan.md#kogane-mochiko) | Japanese manga | `fx-fighter-kurumi-chan:kogane-mochiko@manga` | 小金萌智子; Kogane Mochiko; ともこ |
 | [Kohane](characters/index/project-sekai.md#kohane) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:kohane@game` | — |
@@ -843,6 +852,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mujinayama](characters/index/a-certain.md#mujinayama) | A Certain Dark Side ITEM Japanese light novels | `a-certain:mujinayama@item-japanese-light-novels` | むじなやま; 貉山; Mujinayama |
 | [Murai](characters/index/legend-of-the-galactic-heroes.md#murai) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:murai@original-novels` | — |
 | [Murasame Shuka](characters/index/the-idolmaster.md#murasame-shuka) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:murasame-shuka@mobile-game` | 村雨愁佳 |
+| [Murata](characters/index/agents-of-the-four-seasons.md#murata) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:murata@japanese-light-novels` | Murata; むらた; 村田 |
 | [Mutsuki](characters/index/blue-archive.md#mutsuki) | Blue Archive game | `blue-archive:mutsuki@game` | — |
 | [Myne](characters/index/ascendance-of-a-bookworm.md#myne) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:myne@light-novel` | — |
 | [Nabatame Haru](characters/index/shine-post.md#nabatame-haru) | SHINE POST television anime | `shine-post:nabatame-haru@television-anime` | — |
@@ -850,8 +860,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nagase Mana](characters/index/idoly-pride.md#nagase-mana) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:nagase-mana@v2-cross-media` | — |
 | [Nagatsuki Reiko](characters/index/agents-of-the-four-seasons.md#nagatsuki-reiko) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:nagatsuki-reiko@japanese-light-novels` | 長月礼子; Nagatsuki Reiko |
 | [Nagayama Kojirō](characters/index/agents-of-the-four-seasons.md#nagayama-kojiro) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:nagayama-kojiro@japanese-light-novels` | 永山虎士郎; Nagayama Kojirō |
+| [Nagayama Sawa](characters/index/agents-of-the-four-seasons.md#nagayama-sawa) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:nagayama-sawa@japanese-light-novels` | Nagayama Sawa; 永山紗和; 紗和 |
 | [Nagisa](characters/index/blue-archive.md#nagisa) | Blue Archive game | `blue-archive:nagisa@game` | — |
 | [Nagomi Kinoshita](characters/index/rent-a-girlfriend.md#nagomi-kinoshita) | Main manga continuity | `rent-a-girlfriend:nagomi-kinoshita@manga` | — |
+| [Nagumo](characters/index/agents-of-the-four-seasons.md#nagumo) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:nagumo@japanese-light-novels` | Nagumo; なぐも; 南雲 |
 | [Nagumo Miyabi](characters/index/classroom-of-the-elite.md#nagumo-miyabi) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:nagumo-miyabi@original-light-novels-through-year-2` | 南雲雅; Nagumo Miyabi |
 | [Nagumo Miyabi](characters/index/classroom-of-the-elite.md#nagumo-miyabi) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:nagumo-miyabi@original-light-novels-through-year-3` | 南雲雅; Nagumo Miyabi |
 | [Nakahara Mizuki](characters/index/lycoris-recoil.md#nakahara-mizuki) | Lycoris Recoil television anime | `lycoris-recoil:nakahara-mizuki@television-anime` | — |
@@ -982,6 +994,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Rionor](characters/index/konosuba.md#rionor) | Original light-novel continuity, bounded character study | `konosuba:rionor@original-light-novel` | リオノール |
 | [Rito Oriya](characters/index/86-eighty-six.md#rito-oriya) | 86 - Eighty-Six original light novels | `86-eighty-six:rito-oriya@original-light-novels` | リト・オリヤ |
 | [Roadside Tranquility Girl (Main 5)](characters/index/konosuba.md#main05-roadside-tranquility-girl) | Original light-novel continuity, bounded character study | `konosuba:main05-roadside-tranquility-girl@original-light-novel` | — |
+| [Robert](characters/index/agents-of-the-four-seasons.md#robert) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:robert@japanese-light-novels` | Robert; ロバート |
 | [Robota](characters/index/lycoris-recoil.md#robota) | Lycoris Recoil television anime | `lycoris-recoil:robota@television-anime` | ロボ太 |
 | [Rockwell](characters/index/genocidal-organ.md#rockwell) | Original novel | `genocidal-organ:rockwell@original-novel` | ロックウェル |
 | [Rom](characters/index/re-zero.md#rom) | Re:Zero main light novel | `re-zero:rom@light-novel` | — |
@@ -1042,6 +1055,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Seia](characters/index/blue-archive.md#seia) | Blue Archive game | `blue-archive:seia@game` | — |
 | [Seibu Rio](characters/index/shine-post.md#seibu-rio) | SHINE POST television anime | `shine-post:seibu-rio@television-anime` | — |
 | [Seira Amawashi](characters/index/birdie-wing.md#seira-amawashi) | Birdie Wing television anime | `birdie-wing:seira-amawashi@television-anime` | 天鷲世良 |
+| [Seiran's father](characters/index/agents-of-the-four-seasons.md#seiran-father) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:seiran-father@japanese-light-novels` | — |
+| [Seiran's mother](characters/index/agents-of-the-four-seasons.md#seiran-mother) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:seiran-mother@japanese-light-novels` | — |
 | [Sena](characters/index/konosuba.md#sena) | Original light-novel continuity, scoped current monograph | `konosuba:sena@original-light-novel` | セナ |
 | [Sengoku Nadeko](characters/index/monogatari-series.md#sengoku-nadeko) | Monogatari Series original light novels | `monogatari-series:sengoku-nadeko@original-light-novels` | — |
 | [Senjōgahara Hitagi](characters/index/monogatari-series.md#senjogahara-hitagi) | Monogatari Series original light novels | `monogatari-series:senjogahara-hitagi@original-light-novels` | — |
@@ -1175,6 +1190,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tsukasa](characters/index/project-sekai.md#tsukasa) | Project SEKAI game — Wonderlands×Showtime | `project-sekai:tsukasa@game` | — |
 | [Tsukasa Akeuraji](characters/index/medalist.md#tsukasa-akeuraji) | Japanese manga | `medalist:tsukasa-akeuraji@manga` | 明浦路司; Akeuraji Tsukasa |
 | [Tsukasa Eishi](characters/index/shokugeki-no-soma.md#tsukasa-eishi) | Shokugeki no Soma manga | `shokugeki-no-soma:tsukasa-eishi@manga` | — |
+| [Tsukihi's superior](characters/index/agents-of-the-four-seasons.md#tsukihi-superior) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:tsukihi-superior@japanese-light-novels` | — |
 | [Tsukimori Kizuna](characters/index/fx-fighter-kurumi-chan.md#tsukimori-kizuna) | Japanese manga | `fx-fighter-kurumi-chan:tsukimori-kizuna@manga` | 月森きずな; Tsukimori Kizuna |
 | [Tsukimura Temari](characters/index/the-idolmaster.md#tsukimura-temari) | Gakuen Idolmaster mobile-game Phase-7 definitive monograph | `the-idolmaster:tsukimura-temari@mobile-game` | 月村手毬 |
 | [Tsukinoki Koto](characters/index/makeine.md#tsukinoki-koto) | Makeine light novel | `makeine:tsukinoki-koto@light-novel` | 月之木 古都 |
@@ -1195,6 +1211,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ulrich Kessler](characters/index/legend-of-the-galactic-heroes.md#ulrich-kessler) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:ulrich-kessler@original-novels` | — |
 | [Umayahara Mitsu](characters/index/tomozaki.md#umayahara-mitsu) | Bottom-Tier Character Tomozaki light novel | `tomozaki:umayahara-mitsu@light-novel` | 馬屋原ミツ |
 | [Umi](characters/index/rent-a-girlfriend.md#umi) | Main manga continuity | `rent-a-girlfriend:umi@manga` | — |
+| [Unami](characters/index/agents-of-the-four-seasons.md#unami) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:unami@japanese-light-novels` | Unami; うなみ; 卯浪 |
 | [Underground physician (A Certain Dark Side ITEM)](characters/index/a-certain.md#item-underground-physician) | A Certain Dark Side ITEM Japanese light novels | `a-certain:item-underground-physician@item-japanese-light-novels` | 闇医者 |
 | [Uraraka Ochako](characters/index/my-hero-academia.md#uraraka-ochako) | My Hero Academia manga | `my-hero-academia:uraraka-ochako@manga` | — |
 | [Ushijima Wakatoshi](characters/index/haikyu.md#ushijima-wakatoshi) | Japanese main manga (colour edition) | `haikyu:ushijima-wakatoshi@japanese-manga` | 牛島若利; うしじま わかとし |
