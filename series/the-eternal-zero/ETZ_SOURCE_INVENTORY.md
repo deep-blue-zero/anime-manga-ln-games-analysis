@@ -4,10 +4,10 @@ series: the-eternal-zero
 artifact_id: ETZ_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ETZ-G1
-version: "1.6"
+version: "1.7"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; volumes 01-03 admitted and read"
+source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; volumes 01-04 admitted and read"
 canonical_home: series/the-eternal-zero/ETZ_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -37,7 +37,7 @@ The equal spine and image counts suggest fixed-layout comic volumes, but page co
 | ETZ-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | INSPECTED_FOR_DECLARED_SCOPE | Admitted 2026-12-30 / 208 of 208 images |
 | ETZ-JP-V02-W01 | Main | V02 | Japanese collected-volume EPUB | INSPECTED_FOR_DECLARED_SCOPE | Admitted 2026-12-30 / 200 of 200 images |
 | ETZ-JP-V03-W01 | Main | V03 | Japanese collected-volume EPUB | INSPECTED_FOR_DECLARED_SCOPE | Admitted 2026-12-30 / 198 of 198 images |
-| ETZ-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / edition pages only |
+| ETZ-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | INSPECTED_FOR_DECLARED_SCOPE | Admitted 2026-12-30 / 198 of 198 images |
 | ETZ-JP-V05-W01 | Main | V05 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / edition pages only |
 
 Volume 05 is the latest supplied volume. Its colophon lists chapters 32 to 40 and a 最終話 (“final chapter”), and an end card reads 完 (“end”), so the edition itself presents the serialization as finished in five volumes. Completeness of the page sequence is still checked volume by volume.
@@ -55,7 +55,7 @@ Each alias is bound in the private evidence plane to one immutable package diges
 | ETZ-JP-V01-W01 | 208 | 1–7 | 2010-07-28 | whole volume, i0001–i0208 |
 | ETZ-JP-V02-W01 | 200 | 8–15 | 2010-11-27 | whole volume, i0001–i0200 |
 | ETZ-JP-V03-W01 | 198 | 16–23 | 2011-07-28 | whole volume, i0001–i0198 |
-| ETZ-JP-V04-W01 | 198 | 24–31 | 2011-11-28 | i0001, i0003, i0196–i0198 |
+| ETZ-JP-V04-W01 | 198 | 24–31 | 2011-11-28 | whole volume, i0001–i0198 |
 | ETZ-JP-V05-W01 | 258 | 32–40 and a final chapter | 2012-04-28 | i0001, i0003, i0254–i0258 |
 
 Those pages were opened by edition checkers in separate contexts, who do not serve as readers. In every volume i0001 is a colour cover, i0002 is blank, i0003 is a title page, and the last pages are credits and colophon; volume 05 adds an end card and one decorative text page. No advertisement, preview, afterword or bibliography was met in the end matter. The chapter counts explain volume 05's larger page count.
@@ -74,13 +74,13 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
-| ETZ-SRC-01 | Five packages bound; volumes 01 to 03 read, the rest unread | No narrative claim beyond volume 03 |
+| ETZ-SRC-01 | Five packages bound; volumes 01 to 04 read, the rest unread | No narrative claim beyond volume 04 |
 | ETZ-SRC-02 | Witness binding and image order VERIFIED 2026-12-30; chapter starts mapped by position, labels sealed | Confirm printed chapter labels as each volume is read |
 | ETZ-SRC-03 | Credited roles, publisher and first printings VERIFIED 2026-12-30 from title pages and colophons (`ETZ-ED-01`) | Read from each volume's credits and colophon on first inspection |
 | ETZ-SRC-04 | CLOSED 2026-12-30: volume 01 shows a wartime setting with naval aviation, several time layers and one long account; the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed the homes that serve them | Later volumes are read for what they add or change |
-| ETZ-SRC-05 | What 0 names is open after volume 03: one printed use of ゼロ in the story of volume 01, many of 零 in volume 02 and three in volume 03, always inside the name of an aircraft or its units; none is linked to the title | Establish its referent, if any, from inspected pages; never from the outside association |
+| ETZ-SRC-05 | What 0 names is open after volume 04: one printed use of ゼロ in the story of volume 01, many of 零 in volume 02, three in volume 03, always inside the name of an aircraft or its units; volume 04 adds 零 as a number in 十死零生 (ten deaths, zero lives) and ゼロ in "zero risk"; none is linked to the title | Establish its referent, if any, from inspected pages; never from the outside association |
 | ETZ-SRC-06 | Covers, title pages and end matter classified 2026-12-30; volume 05's count explained by its ten chapters; other apparatus unclassified | Separate covers, colour inserts, tables of contents, maps, diagrams, character introductions, epigraphs, notes, afterwords, source credits, bonus pages and previews, with spoiler horizons |
-| ETZ-SRC-07 | Reading order and facing pages VERIFIED from the packages 2026-12-30; a pixel measurement finds colour only on the five covers; drawn spreads confirmed for volumes 01 to 03 | Verify drawn spreads volume by volume before any spread or page-turn claim |
+| ETZ-SRC-07 | Reading order and facing pages VERIFIED from the packages 2026-12-30; a pixel measurement finds colour only on the five covers; drawn spreads confirmed for volumes 01 to 04 | Verify drawn spreads volume by volume before any spread or page-turn claim |
 | ETZ-SRC-08 | Novel, film, other adaptations, translations, serialization, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
 | ETZ-SRC-09 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |
 | ETZ-SRC-10 | Print, printed ruby and story lettering VERIFIED legible; handwriting judged page by page | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and period-vocabulary inspection |
@@ -100,5 +100,6 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | ETZ-SRC-E04 | 2026-12-30 | ETZ-JP-V01-W01: IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; printed labels of chapters 1–7 confirmed at i0005–i0006, i0058, i0085, i0109, i0133, i0158 and i0183 and on the contents page | Direct inspection of all 208 images by the principal's page contexts; independent openings listed in the checkpoint |
 | ETZ-SRC-E05 | 2026-12-30 | ETZ-JP-V02-W01: IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; printed labels of chapters 8–15 confirmed at i0005, i0031, i0055, i0079, i0103, i0127, i0151 and i0175 and on the contents page | Direct inspection of all 200 images by the principal's page contexts; independent openings listed in the checkpoint |
 | ETZ-SRC-E06 | 2026-12-30 | ETZ-JP-V03-W01: IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; printed labels of chapters 16–23 confirmed at i0005, i0029, i0053, i0077, i0101, i0125, i0149 and i0173 and on the contents page | Direct inspection of all 198 images by the principal's page contexts; independent openings listed in the checkpoint |
+| ETZ-SRC-E07 | 2026-12-30 | ETZ-JP-V04-W01: IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; printed labels of chapters 24–31 confirmed at i0005, i0029, i0053, i0077, i0101, i0125, i0149 and i0173 and on the contents page | Direct inspection of all 198 images by the principal's page contexts; independent openings listed in the checkpoint |
 
-Package bindings and a position-only page map exist in the private evidence plane. The [volume 01 reading](readings/ETZ_V01_DEEP_READING.md) is accepted; its [checkpoint](checkpoints/ETZ_V01_CHECKPOINT.md) lists the pages each context opened. Accepted since: [volume 02](readings/ETZ_V02_DEEP_READING.md), with its [checkpoint](checkpoints/ETZ_V02_CHECKPOINT.md). [volume 03](readings/ETZ_V03_DEEP_READING.md), with its [checkpoint](checkpoints/ETZ_V03_CHECKPOINT.md).
+Package bindings and a position-only page map exist in the private evidence plane. The [volume 01 reading](readings/ETZ_V01_DEEP_READING.md) is accepted; its [checkpoint](checkpoints/ETZ_V01_CHECKPOINT.md) lists the pages each context opened. Accepted since: [volume 02](readings/ETZ_V02_DEEP_READING.md), with its [checkpoint](checkpoints/ETZ_V02_CHECKPOINT.md); [volume 03](readings/ETZ_V03_DEEP_READING.md), with its [checkpoint](checkpoints/ETZ_V03_CHECKPOINT.md); [volume 04](readings/ETZ_V04_DEEP_READING.md), with its [checkpoint](checkpoints/ETZ_V04_CHECKPOINT.md).
