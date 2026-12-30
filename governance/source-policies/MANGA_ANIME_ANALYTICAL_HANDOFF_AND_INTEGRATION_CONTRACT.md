@@ -2,11 +2,11 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.7"
+version: "1.8"
 status: canonical
 scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -250,7 +250,7 @@ Before semantic acceptance, authority promotion, or integration of substantial a
 1. Sample the introduction or synopsis, at least one substantial middle section, and the concluding synthesis or exit state. For long, character-intensive documents, extend the sample to every major relationship and any section where actors could be confused.
 2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary? For newly introduced or substantively revised Japanese names, check the recorded original form, reading, official spelling or labeled transliteration, source locator, and unresolved status against section 15.2; a name is not verified merely by repeated use.
 3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
-4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
+4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. If the work under review contains a translation-sensitive quotation as defined in section 15.8, select one and check whether the commentary explains how the choice of wording affects the claim. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
 5. For sustained argument, trace a central judgment through a concrete detail to its implications and strongest material qualification. For shorter records, check that the wording preserves attribution, uncertainty and limits. For standalone operational character models, include the [model review](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md#editorial-review) in this same sample, within the scope of the work.
 6. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
 
@@ -267,6 +267,16 @@ Quote the verified wording of the source actually inspected. Follow each non-Eng
 Distinguish verbatim evidence from paraphrase and reconstruction. Identify a borrowed translation by edition or track. A single document-level note may identify analyst translations throughout. If only a localization is available, identify it and limit the claim accordingly. Never back-translate to supply an unattested original or silently substitute subtitles for spoken dialogue.
 
 Where an interpretation turns on register, wordplay, forms of address or an omitted subject, explain what the English rendering loses. Preserve plausible alternatives when the wording leaves a consequential question open. A choice made in translation cannot independently establish the interpretation it assumes.
+
+#### Translation-sensitive quotations
+
+If a defensible change in English wording could materially change a conclusion or the confidence it warrants, or if the conclusion depends on a nuance the translation obscures, add a brief explanation beside the quotation or in a linked note. Keep the immediate parenthetical translation. Routine quotations need no additional annotation.
+
+1. Give an idiomatic English rendering in the parentheses. Add a literal gloss where it helps the reader see what the rendering supplies, omits or changes.
+2. Identify the relevant feature of the original and explain its effect in this exchange or passage. Address the relationship between speakers, cultural context or an allusion where the evidence supports it and it affects the reading.
+3. Give any credible alternative rendering that changes the inference. Explain which evidence favors a reading, what remains uncertain and which conclusions hold across the alternatives. If the evidence cannot decide between them, qualify the claim accordingly.
+
+Use continuous prose or a note as space permits. For example, in an invented exchange, a speaker replies 「もういい。」 (“That's enough.”) after asking a friend for help and watching the first attempt fail. “Never mind” suggests the speaker is withdrawing the request. Either reading supports stopping the attempt. A claim that the speaker has lost patience with the friend needs further evidence, such as the speaker's next remark.
 
 ### 15.9 Register by analytical purpose
 
@@ -323,6 +333,10 @@ Source transcripts, raw evidence fields, machine syntax and creative passages re
 This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
 
 ## Changelog
+
+### v1.8 - 2026-12-29 - Translation-sensitive quotations
+
+Section 15.8 specifies when and how to explain a consequential translation choice. Section 15.6 includes such a passage in the existing editorial sample when present. Section 15.10 continues to govern scope and preservation.
 
 ### v1.7 - 2026-12-28 - Analytical Monograph Register
 
