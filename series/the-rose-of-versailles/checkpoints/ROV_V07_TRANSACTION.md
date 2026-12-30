@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V07_TRANSACTION
 artifact_type: transaction_record
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Participants, coverage, contributions, challenges, dispositions, ledger manifest, closing checks, editorial check and exit freeze for volume 07"
 source_boundary: "ROV-JP-V07-W01, i0001-i0193, i0191 opened by the scout only; nothing later admitted"
@@ -657,7 +657,7 @@ The ten contexts wrote their findings independently of each other. The principal
 | 4.8 | Minor | After the duel she did have a word for him, though none on the closeness | Adopted | 16 |
 | 4.9 | Minor | “A fight for life” says neither that she stakes her life nor that it lasts all her life | Adopted | 43; ROV-S-0246; packet for volume 08 |
 | 4.10 | Minor | The narration takes over Robespierre’s figure and not his conclusion | Adopted | ROV-A-0107 |
-| 4.11 | Minor | Oscar knows of Girodelle’s love since V06/i0131 | Adopted | ROV-E-0306 |
+| 4.11 | Minor | Oscar knows of Girodelle’s love since V06/i0131 | Adopted; the page is corrected at the close of V08: since V06/i0082 p4 | ROV-E-0306 |
 | 4.12 | Minor | The pistol in the dark is at i0181 p4 | Adopted | ROV-F-0046 |
 | 5.1 | Material | ROV-C0010: of the four pages cited only V01/i0015 has a comic and small scene beside its caption; the bridal procession is solemn | Adopted | ROV-RV-0207 |
 | 5.2 | Minor | That the narration names no cause holds of i0185 and not of Antoinette | Adopted | ROV-RV-0207 |

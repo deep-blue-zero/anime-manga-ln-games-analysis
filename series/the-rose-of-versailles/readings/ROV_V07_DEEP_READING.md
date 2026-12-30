@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V07_DEEP_READING
 artifact_type: deep_reading
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Integrated reading of volume 07 at the volume 07 boundary"
 source_boundary: "ROV-JP-V07-W01; story evidence i0003-i0190, other images inspected as apparatus; volumes 01 to 06 as accepted; nothing later admitted"
@@ -502,7 +502,7 @@ So the volume stops at a point of rest in the action and in the middle of a scen
 
 *Antoinette and her children.* She goes where the ceremony takes her, and by the boy’s own word both parents come to him every day; he speaks of it with an apology (i0038; i0054). She answers his look and not the apology. *Antoinette and Louis*: they look at each other once; then he explains nothing, she asks nothing, and each is alone with the empty Treasury (i0067). *Antoinette and the people*: silence from one side, and from the other a fight in which they are the enemy without being named (i0049–i0051).
 
-*Oscar and Bouillé.* He hears objections as a forgetting of station, and calls the second one rebellion (i0086; i0123). What she says of the elected deputies, and then of an army, he leaves unanswered. *Oscar and Girodelle*: she challenges him by name before his men; that she counts on what he feels for her is LOW. She has known since volume 06 that he loves her (V06/i0136). She looks after him without knowing what he is ready to pay for it (i0148 p2–p3). *Oscar and Robespierre*: she would help him, and he tells her to let go and that rain does not matter to him; he is not shown to learn that the nailed door had been hers (i0104–i0105; i0089).
+*Oscar and Bouillé.* He hears objections as a forgetting of station, and calls the second one rebellion (i0086; i0123). What she says of the elected deputies, and then of an army, he leaves unanswered. *Oscar and Girodelle*: she challenges him by name before his men; that she counts on what he feels for her is LOW. She has known since volume 06 that he loves her (V06/i0082 p4). She looks after him without knowing what he is ready to pay for it (i0148 p2–p3). *Oscar and Robespierre*: she would help him, and he tells her to let go and that rain does not matter to him; he is not shown to learn that the nailed door had been hers (i0104–i0105; i0089).
 
 *Oscar and Rosalie, Oscar and Bernard.* Rosalie’s joy at the sight of her is undiminished, and Oscar jokes and laughs in her house on the night of her father’s sword (i0177–i0179). Bernard owes her a debt and warns her out of regard for her (MODERATE to HIGH), without telling her what he knows or fears (i0181; i0186). She trusts him with twelve lives. *Bernard and Robespierre*: admiration since their school days, and a hope that stands three pages before the caption of the scaffold (i0181–i0185). *Saint-Just and Robespierre*: reverence, by the narration alone (i0185).
 
