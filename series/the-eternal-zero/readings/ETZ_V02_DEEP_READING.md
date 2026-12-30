@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V02_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 02; not the final integrated authority"
 source_boundary: "ETZ-JP-V02-W01, 200 of 200 images; unit-end spoilers; no later volume"
@@ -607,3 +607,11 @@ At the end of volume 02 the facts and open points of the pages are these.
 **0.** 零 is printed only in names of the aircraft. ゼロ and 永遠 stand only in the title.
 
 **Uncertainty that matters most.** The wording of conversations remembered for more than sixty years; the source of the order; the difference between not wanting to die and fearing death; whether Ito's concession of 臆病 is meant as fact or for the sake of argument; and what the volume, as distinct from Ito and from Kentaro, holds about the three who smiled and the one who did not wish to.
+
+## Errata
+
+Added 2026-12-30 with the [semantic checkpoint after volume 03](../checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md). The text above stands as accepted.
+
+- **People, Miyabe Kyuzo.** Old: “come from two witnesses who do not know of each other” Read: “come from two witnesses, neither of whom is shown being told of the other”.
+- **Sequence 4.** Old: “The two witnesses remain unknown to one another through the whole volume (ETZ-C0064).” Read: “Neither witness is shown being told of the other in this volume (ETZ-C0064, ETZ-CR0073).”
+- **Who knows what at the end.** Old: “He does not know of Hasegawa, of the mother's wish or of the comparison with terrorists.” Read: “He is not shown being told of Hasegawa, of the mother's wish or of the comparison with terrorists.”

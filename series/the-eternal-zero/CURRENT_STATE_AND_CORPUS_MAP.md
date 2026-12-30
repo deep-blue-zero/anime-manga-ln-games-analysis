@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ETZ-G1
-version: "1.6"
+version: "1.7"
 status: canonical
 authority_scope: "Single one-lane manga route and run state; findings stand in the linked records"
 source_boundary: "Japanese manga volumes 01-03 read and accepted; the later volumes bound and edition-checked, not admitted"
@@ -46,23 +46,24 @@ character_evaluation:
 
 # The Eternal Zero — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `ETZ-RUN-20261230-V01-V05`, authorized by the owner on 2026-12-30 ([run authorization](ETZ_SOURCE_INVENTORY.md#run-authorization)), is active: `continuous_sequential`, V01 to V05, one volume per unit. The committed high-water mark is V03. The mandatory [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) is accepted, and volume 04 is the next unit. The evaluation hold is effective on `main` and outlasts this run. When this run completes, both next fields become `NONE_SEQUENTIAL_RUN_COMPLETE` and `evaluation_readiness` records the pending state that is true then; ACCEPTED is recorded only at the accepted closeout of both readings.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `ETZ-RUN-20261230-V01-V05`, authorized by the owner on 2026-12-30 ([run authorization](ETZ_SOURCE_INVENTORY.md#run-authorization)), is active: `continuous_sequential`, V01 to V05, one volume per unit. The committed high-water mark is V03. The mandatory [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) and the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md) are accepted, and volume 04 is the next unit. The evaluation hold is effective on `main` and outlasts this run. When this run completes, both next fields become `NONE_SEQUENTIAL_RUN_COMPLETE` and `evaluation_readiness` records the pending state that is true then; ACCEPTED is recorded only at the accepted closeout of both readings.
 
-Canonical root `series/the-eternal-zero/`; identity The Eternal Zero / 永遠の0, credited 原作 (“original work”) 百田尚樹 and 作画 (“art”) 須本壮一, publisher 双葉社, import medium `manga`. One source lane exists. ETZ-G1 is procedural authority only. An [independent foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) accepted it with repairs, which are applied; the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed its homes and prepared them for further tellers. Canonical metadata is not owner approval or literary analysis.
+Canonical root `series/the-eternal-zero/`; identity The Eternal Zero / 永遠の0, credited 原作 (“original work”) 百田尚樹 and 作画 (“art”) 須本壮一, publisher 双葉社, import medium `manga`. One source lane exists. ETZ-G1 is procedural authority only. An [independent foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) accepted it with repairs, which are applied; the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed its homes and prepared them for further tellers, and the checkpoint after volume 03 changed how tellers, framing and claims are recorded. Canonical metadata is not owner approval or literary analysis.
 
 Five Japanese EPUBs (volumes 01–05) are bound to immutable packages and edition-checked; volumes 01 to 03 are admitted and read. Volume 01 sets a present-day search by a brother and sister beside a former pilot's testimony about naval aviation in the war, with two scenes that have no teller. In volume 02 the second witness, Ito Kanji (伊藤寛次), tells of a carrier and of the Miyabe he knew there. In volume 03 the third witness, Izaki Genjiro (井崎源次郎), tells of an island base and of the Miyabe who led him in the air. What 0 names in the work is open. The edition presents the serialization as finished in volume 05.
 
 | Home | Responsibility |
 |---|---|
 | [Method](ETZ_ANALYTICAL_METHOD.md) | Prospective manga reading, the historical-context boundary, time layers and accounts of the past, depicted war action, framing kept neutral, Japanese military and period register, page form |
-| [Architecture](ETZ_SYNTHESIS_ARCHITECTURE.md) | Sixteen duties, one lane, distinct gates, specialist coverage, reconstruction §7 and ownership; version 1.2 after the first-volume review |
+| [Architecture](ETZ_SYNTHESIS_ARCHITECTURE.md) | Sixteen duties, one lane, distinct gates, specialist coverage, reconstruction §7 and ownership; version 1.3 after the checkpoint on volumes 01 to 03 |
 | [Source inventory](ETZ_SOURCE_INVENTORY.md) | Five witness rows, edition and exclusion controls, gaps |
 | [People/relationships](ETZ_PERSON_RELATIONSHIP_LEDGER.md) | Typed identity and affiliation, state, knowledge, whereabouts and vital-status, directed-edge, expression and qualification schemas; current index of people and contested events; records through volume 03 |
 | [Depicted history, accounts and page form](ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md) | Depicted-history, outside-context, time-layer, account, contested-event, action, framing, disclosure, page-form, rendering, lettering and term schemas; records through volume 03 |
-| [Claims/revisions](ETZ_CLAIM_REVISION_LEDGER.md) | History, open-question and prediction schemas; 113 claims and 38 questions through volume 03 |
+| [Claims/revisions](ETZ_CLAIM_REVISION_LEDGER.md) | History, open-question and prediction schemas; current table of claims and questions; 115 claims and 40 questions through volume 03 |
 | [Volume 01 reading](readings/ETZ_V01_DEEP_READING.md) | First crew's complete reading of volume 01; [entering freeze](checkpoints/ETZ_V01_ENTERING_FREEZE.md) and [transaction record](checkpoints/ETZ_V01_CHECKPOINT.md) |
 | [Volume 02 reading](readings/ETZ_V02_DEEP_READING.md) | First crew's complete reading of volume 02; [entering freeze](checkpoints/ETZ_V02_ENTERING_FREEZE.md) and [transaction record](checkpoints/ETZ_V02_CHECKPOINT.md) |
 | [Volume 03 reading](readings/ETZ_V03_DEEP_READING.md) | First crew's complete reading of volume 03; [entering freeze](checkpoints/ETZ_V03_ENTERING_FREEZE.md) and [transaction record](checkpoints/ETZ_V03_CHECKPOINT.md) |
+| [Semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md) | Comparison of the accounts of volumes 01 to 03, second review of the design, forecasts and confidence; the [entering freeze of volume 04](checkpoints/ETZ_V04_ENTERING_FREEZE.md) follows from it |
 | [Producer review](ETZ_BOOTSTRAP_REVIEW.md) | Transfer and receiving obligations |
 | [Foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) | Independent receiving review, dispositions and limits |
 | [First-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) | Decisions on every setting-dependent home, the coverage rule, corrections to volume 01 |

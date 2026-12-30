@@ -4,10 +4,10 @@ series: the-eternal-zero
 artifact_id: ETZ_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ETZ-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Manga method for one source lane; procedure only, no narrative findings"
-source_boundary: "Japanese manga volumes 01-05 bound; volume 01 read; volumes 02-05 unread"
+source_boundary: "Japanese manga volumes 01-05 bound; reading state in the entrypoint"
 canonical_home: series/the-eternal-zero/ETZ_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []

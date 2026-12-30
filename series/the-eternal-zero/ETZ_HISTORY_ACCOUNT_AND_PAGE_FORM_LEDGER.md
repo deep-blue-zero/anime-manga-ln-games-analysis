@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER
 artifact_type: historical_context_and_visual_form_ledger
 generation: ETZ-G1
-version: "1.5"
+version: "1.6"
 status: canonical
 authority_scope: "Depicted-history, outside-context, time-layer, account, contested-event, action, framing, term, disclosure, page-form, rendering-register, lettering and pattern schemas, with the accepted volume 01 records; no accuracy finding"
 source_boundary: "ETZ-JP-V01-W01 to ETZ-JP-V03-W01 read in full; volumes 04-05 bound, not admitted"
@@ -26,16 +26,16 @@ do_not_use_as_current_authority: false
 | Outside-context notes | 5 | Prior exposure disclosed; supports no claim |
 | Time-layer records | 99 | Volumes 01 to 03 |
 | Account records | 82, in 35 sittings | Three long testimonies, one account told inside another, and shorter family and present-day accounts |
-| Contested events | 7 (ETZ-EV-0001 to ETZ-EV-0007) | Versions stand side by side; none is chosen |
+| Contested events | 9 (ETZ-EV-0001 to ETZ-EV-0009) | Versions stand side by side; none is chosen |
 | Action records | 47 | As drawn or told |
 | Framing records | 167; volume 01 indexed by subject, later rows carry the tag | Views kept with their holders; work-level patterns are candidates |
-| Terms with one fixed gloss | 103 | Volumes 01 to 03; a gloss is a project aid, not an explanation by the work |
+| Terms with one fixed gloss | 109 | Volumes 01 to 03; a gloss is a project aid, not an explanation by the work |
 | Running list of ゼロ, 零, 0 and 永遠 | Volumes 01 to 03 entered | One line or more for every volume, zero included |
 | Disclosure records | 72 | No clue had prospective credit |
 | Page layout, reading order and colour verified | Volumes 01 to 03: right to left, facing pairs even then odd; colour on the covers only | Edition-specific; later volumes unread |
 | Inspected form instances | 100 form, 33 rendering, 94 lettering | Volumes 01 to 03 |
-| Motif or imagery patterns | 36 | Volumes 01 to 03 |
-| Correction rows | 4 | Page turns wrongly described; no claim changes |
+| Motif or imagery patterns | 37 | Volumes 01 to 03 |
+| Correction rows | 30, of which 10 in the person ledger | One series for both ledgers; a change of a claim stands in the claim ledger |
 | Historical accuracy | OUT_OF_SCOPE | No accuracy finding is ever made |
 | Novel, film, reception or summary comparison | OUT_OF_SCOPE | No external event, line, motive, outcome or stance claim |
 
@@ -52,10 +52,10 @@ Named history is page evidence of what the work depicts. A depicted-history reco
 | Depicted history `ETZ-H-nnnn` | What the page names or shows (war, campaign, battle, date, place, unit, ship, aircraft or other equipment, institution, policy, real person); channel (caption, dialogue, account, letter or document, map or diagram, apparatus, image only); time layer; first locator and horizon; who in-world asserts it and with what knowledge; LABEL_ONLY where a name is applied without the page establishing what it refers to; related account, action, framing and claim records. No accuracy field |
 | Outside context `ETZ-OC-nnnn` | The general historical or other outside knowledge used; why it was used; the question it framed (question ID); the analyst who supplied it; statement that it supports no claim. Never cited as evidence |
 | Time layer `ETZ-TL-nnnn` | Exact locator range; `layer_key`, which names only the depicted time and place as the pages give them; `teller`, or NONE; `date_basis` (PRINTED, INFERRED, NONE), with the marker and its source layer (caption date, dialogue, document); telling time or frame where one exists; device that marks the shift (caption, border, tone, gutter, page turn); ambiguity; related account records. Key, teller and date basis are separate fields. Two tellers share a key only if the pages give both the same place and time; otherwise the keys are linked as POSSIBLY_SAME |
-| Account `ETZ-A-nnnn` | Teller; recipient; `sitting_id` (`ETZ-SIT-nnnn`), which joins the rows of one teller to one audience on one occasion; time layer of the telling and of the events told; what is recounted; teller's basis (WITNESSED, HEARD, DOCUMENT, INFERRED, UNSTATED); stated and possible motives; what the page shows of the events (SHOWN_AS_TOLD, SHOWN_DIFFERENTLY, DRAWN_BEYOND_WORDS, REPORTED_ONLY); DRAWN_BEYOND_WORDS may stand beside SHOWN_AS_TOLD and means that the drawing inside a telling holds something the teller does not say, which does not make it a second witness; omissions marked by the page; agreement or conflict with other accounts (IDs), preserved unharmonized; locators; related person, knowledge, vital-status and claim records |
-| Contested event `ETZ-EV-nnnn` | Neutral handle; one line for each teller, with account ID, basis, what is said, what is drawn and the date as given; confidence that the lines concern the same event, and why; what differs; open questions. No row says which version happened. An event is opened when a second version exists, or when one teller's version is openly questioned on the pages or leaves the deciding fact unknown |
+| Account `ETZ-A-nnnn` | Teller; recipient; `sitting_id` (`ETZ-SIT-nnnn`), which joins the rows of one teller to one audience on one occasion, and whose own row states who could hear it and for how long, and what the teller had been asked or told before speaking, or that the pages do not say; time layer of the telling and of the events told; what is recounted; teller's basis (WITNESSED, HEARD, DOCUMENT, INFERRED, UNSTATED); stated and possible motives; what the page shows of the events (SHOWN_AS_TOLD, SHOWN_DIFFERENTLY, DRAWN_BEYOND_WORDS, REPORTED_ONLY); DRAWN_BEYOND_WORDS may stand beside SHOWN_AS_TOLD and means that the drawing inside a telling holds something the teller does not say, which does not make it a second witness; omissions marked by the page; agreement or conflict with other accounts (IDs), preserved unharmonized; locators; related person, knowledge, vital-status and claim records |
+| Contested event `ETZ-EV-nnnn` | Neutral handle; one line for each teller, with account ID, basis, what is said, what is drawn and the date as given; confidence that the lines concern the same event, and why; what differs; open questions. No row says which version happened. An event is opened when a second version exists, or when one teller's version is openly questioned on the pages or leaves the deciding fact unknown. The handle begins with the kind: EVENT, REPEATED_CONDUCT or JUDGEMENT. A repeated conduct, or a judgement on one person, is opened when two or more tellers speak of it and differ in word, ground or place of view; a line of a judgement gives the word used and every basis given for it. Lines of an earlier record are cited, not copied |
 | Action `ETZ-X-nnnn` | A row needs an act, drawn or told, with an outcome or a risk. Who, in which unit, aircraft or vessel as named; orders and who gave them, as shown or told, only when the page gives them; what the page shows of manoeuvre, risk, injury and outcome; outcome SHOWN or REPORTED_BY; technical or tactical claims with their speaker, as depiction only, and only when the page gives them; time layer; locators; related person, vital-status, page-form and framing records |
-| Framing `ETZ-FR-nnnn` | A row needs a holder or a page device, a live rival reading, and content that no account, state, edge or claim already holds. One holder on one subject in one sitting is one row. One subject tag: DEATH_IN_SERVICE, SURVIVAL, DUTY_AND_ORDERS, STATE_AND_WAR, SERVICE, OPPONENTS, CIVILIANS_AND_FAMILIES or MEMORY. Fields: exact locators and time layer; actor or group as the page names it (person, unit, institution, civilians, family, opposing force); the act or claim framed, in the page's own terms where it has them; channel (character speech or thought with the holder named, narration or caption, apparatus, page form); consequence shown or reported and who bears it, including civilians, families and people on any side; the proposed framing, stated descriptively; rival readings; contrary evidence and counterexamples, with anything the inspected pages leave unshown stated only as an absence in those pages; uncertainty, as confidence or UNRESOLVED; whether the record concerns a character's view or the narration's presentation; related person, action, account, vital-status and claim records. The horizon and the absence of an analyst EVALUATION stand in the conventions of the volume's tables unless a row departs from them; an EVALUATION keeps its own field and is never merged with description. A candidate pattern at the level of the work is a claim, not a framing row |
+| Framing `ETZ-FR-nnnn` | A row needs a holder or a page device, a live rival reading, and content that no account, state, edge or claim already holds. One holder on one subject in one sitting is one row. One subject tag: DEATH_IN_SERVICE, SURVIVAL, DUTY_AND_ORDERS, STATE_AND_WAR, SERVICE, OPPONENTS, CIVILIANS_AND_FAMILIES or MEMORY. The row keeps one tag. If it also bears on a second subject, its field of related records ends with `also: TAG`, and the index names the row again in the last column of that subject. The field of contrary evidence opens with the spoken answer that the view received on the occasion, or with `NO ANSWER PRINTED`, or cites the edge that holds it. A cross-index of framing records answers questions that cut across the tags and is continued with each volume. Fields: exact locators and time layer; actor or group as the page names it (person, unit, institution, civilians, family, opposing force); the act or claim framed, in the page's own terms where it has them; channel (character speech or thought with the holder named, narration or caption, apparatus, page form); consequence shown or reported and who bears it, including civilians, families and people on any side; the proposed framing, stated descriptively; rival readings; contrary evidence and counterexamples, with anything the inspected pages leave unshown stated only as an absence in those pages; uncertainty, as confidence or UNRESOLVED; whether the record concerns a character's view or the narration's presentation; related person, action, account, vital-status and claim records. The horizon and the absence of an analyst EVALUATION stand in the conventions of the volume's tables unless a row departs from them; an EVALUATION keeps its own field and is never merged with description. A candidate pattern at the level of the work is a claim, not a framing row. A claim of the domain FRAMING, ETHICS or INSTITUTION cites the framing rows on which it rests, or says that there are none |
 | Disclosure `ETZ-D-nnnn` | What is disclosed; to whom (named character, reader only, both); channel (dialogue, account, letter or document, flashback, demonstration, page turn, caption, apparatus); first locator and horizon; earlier details now read as preparing it, each marked PROSPECTIVELY_FLAGGED (with its freeze reference) or RETROSPECTIVE; a detail flagged in a frozen range note before the disclosure is PROSPECTIVELY_FLAGGED with that range as freeze reference, if the flag did not rest on outside knowledge; REVEALED_NOT_NEW where it concerns the past; affected knowledge, vital-status, account and claim records |
 | Page/sequence form `ETZ-F-nnnn` | Witness/image/panels or spread; literal description; structural feature (panel shape and count, page turn, spread, establishing panel, aircraft or cockpit framing, motion rendering, figure scale against machines and sky, empty or silent panel, cut-away, reaction close-up, in-panel document or photograph, time-layer marker, colour page); proposed effect and evidence label; confidence; rival account; related disclosure/person/action/framing/claim IDs; full reading anchor |
 | Rendering register `ETZ-R-nnnn` | Exact locator; register (ordinary, detailed mechanical, heightened, symbolic or dreamlike, simplified); literal description first; proposed framing effect; whether the register breaks the work's own convention; no literal-event, accuracy, endorsement or diagnostic inference by default |
@@ -91,6 +91,7 @@ Append consequential records within the accepted volume transaction. Reclassify 
 | ETZ-HH-004 | 2026-12-30 | Amended the schemas after the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md): layer keys, sittings, drawing beyond the words, contested events, terms, title words, subject tags and locator form | Volume 01 rows unchanged. Their additions, with four corrections of page-turn statements, stand in the [section after them](#first-volume-review-additions-to-the-volume-01-records) |
 | ETZ-HH-005 | 2026-12-30 | Added the volume 02 records with the accepted reading | Earlier rows unchanged |
 | ETZ-HH-006 | 2026-12-30 | Added the volume 03 records with the accepted reading | Earlier rows unchanged |
+| ETZ-HH-007 | 2026-12-30 | Amended after the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md): kinds of contested record, who could hear a sitting and what the teller had been told, second framing tag and printed answer; added two contested records, links between time layers, a pattern, terms, corrections and a cross-index of framing rows. From volume 04 the records stand in a file for each volume | Earlier rows unchanged |
 
 ## Volume 01 records
 
@@ -1804,3 +1805,146 @@ Each framing row stands under one tag. The last column names records that alread
 | OPPONENTS | 4 | ETZ-FR-0146, ETZ-FR-0150, ETZ-FR-0152, ETZ-FR-0166 | Lives as a price: ETZ-C0081, ETZ-CR0048. The mistake explained and repeated: ETZ-C0111 |
 | CIVILIANS_AND_FAMILIES | 8 | ETZ-FR-0130, ETZ-FR-0133, ETZ-FR-0135, ETZ-FR-0141, ETZ-FR-0147, ETZ-FR-0154, ETZ-FR-0156, ETZ-FR-0157 | Costs counted in ships, and those left out: ETZ-C0092, ETZ-CR0057. The daughter's question and the father's sentence: ETZ-C0073. One photograph: ETZ-C0088 |
 | MEMORY | 4 | ETZ-FR-0129, ETZ-FR-0131, ETZ-FR-0137, ETZ-FR-0143 | Testimony that varies with the question: ETZ-C0074. A week of recall: ETZ-C0077. What was learned after the war: ETZ-C0082, ETZ-C0101. Witnesses set side by side in thought: ETZ-C0098. What Kentaro keeps to himself: ETZ-C0099, ETZ-CR0058. The question not put to Ito: ETZ-C0112. A listener won: ETZ-C0102 |
+
+## Semantic checkpoint after volume 03: additions
+
+Accepted 2026-12-30 with the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md).
+
+**Conventions for the semantic checkpoint after volume 03.** These rows come from a comparison of the accepted volumes with one another. They add to earlier records and rewrite none. Every locator carries its volume; several images after one volume mark belong to that volume. Names in capitals are the layer keys of the time-layer tables. A contested record may concern an event, a conduct that is said to have been repeated, or a judgement on one person; its handle begins with the kind. Lines of an earlier record are cited and not copied. "Said" gives the teller's words, "Drawn" what the page shows inside his telling, which is no second witness. The corrections go on in the series that begins in the person ledger; ETZ-HR-0015 to ETZ-HR-0030 concern this ledger. No row says which version happened, and none judges historical accuracy.
+
+### Contested events: new records
+
+| Event | Handle | Why it is open | Same event? confidence and why | What differs | Open questions; claims |
+|---|---|---|---|---|---|
+| ETZ-EV-0008 | REPEATED_CONDUCT. Miyabe stands clear of fights, or leaves them | Several men say that he stayed out of fights or left them, and none gives a reason that he gave | One habit seen from two sides: 0.5. The sighting concerns a flight already outside the airspace; Izaki's rule concerns leaving a fight in progress. Different occasions, on both sides without a date | The word: 逃げる (to run away), 待避 (standing clear), 離脱 (leaving). The place of view: from a fight below, or from the wingman's own seat. The basis: talk, one sighting, repeated experience. The number: a habit, one day, whenever he left | ETZ-Q0002, ETZ-Q0008, ETZ-Q0017, ETZ-Q0028, ETZ-Q0040; ETZ-C0003, ETZ-C0027, ETZ-C0069, ETZ-C0086; ETZ-CR0088 |
+| ETZ-EV-0009 | JUDGEMENT. Miyabe is called a coward, or timid | The word is said by many and denied by one, on grounds that are not the same | One reputation at Rabaul behind the reports of Hasegawa and Izaki: 0.75. Ito's 臆病 (timidity) is no independent voice, since the word had been put to him first | A noun for the man, 臆病者 (coward), or a quality in him, 臆病 (timidity). The ground: a wish to be saved, care for a parachute, looking about, a rumour, a sentence about distance; for no speaker of V03 the leaving of fights | ETZ-Q0017, ETZ-Q0029, ETZ-Q0036; ETZ-C0003, ETZ-C0035, ETZ-C0055, ETZ-C0079, ETZ-C0080, ETZ-C0113; ETZ-CR0075, ETZ-CR0079 |
+
+### Contested events: lines of the new records
+
+| Event | Teller; sitting | Account | Basis | Said | Drawn | Date as given |
+|---|---|---|---|---|---|---|
+| ETZ-EV-0008 | Hasegawa; ETZ-SIT-0007 | ETZ-A-0010 | UNSTATED | 奴はいつも逃げ回っていた (he was always running about to get away; V01 c2 i0080 panel 3) | Not drawn | None |
+| ETZ-EV-0008 | Unseen men, overheard; ETZ-SIT-0009, inside ETZ-SIT-0007 | ETZ-A-0019 | UNSTATED | He is good at running away and is unhurt for that reason (V01 c5 i0148 panel 2) | The men at their talk | None |
+| ETZ-EV-0008 | The bearded veteran, overheard; ETZ-SIT-0010, inside ETZ-SIT-0007 | ETZ-A-0020; the line stands under ETZ-EV-0002 | WITNESSED by his word | He agrees that Miyabe is good at running away, 俺もそう思う (I think so too; V01 c5 i0148 panel 3), and gives as a case one flight standing clear, 待避, outside the airspace (V01 c5 i0149 panel 2) | Three small aircraft without a readable mark | 先日 (the other day) |
+| ETZ-EV-0008 | Izaki; ETZ-SIT-0031 | ETZ-A-0075 | WITNESSED | 小隊長が空戦域を離脱すれば列機も従わざるを得ません (when the flight leader leaves the zone of the fight, the wingmen cannot but follow), and he used to be vexed (V03 c20 i0110 panels 4–5) | One occasion: two aircraft turn away, another is still in front of Izaki; no danger behind him | None; soon after Miyabe became his flight leader |
+| ETZ-EV-0008 | Ito; ETZ-SIT-0017 and ETZ-SIT-0023 | None | — | Nothing on this. He was not asked, and saw no fight of Miyabe's with an enemy (ETZ-CR0029) | — | — |
+| ETZ-EV-0009 | Hasegawa; ETZ-SIT-0007 | ETZ-A-0010, ETZ-A-0021 | UNSTATED at first; then the check of a parachute, WITNESSED, and his conclusion from it | The greatest coward of the naval air corps (V01 c2 i0074); later a coward who runs about because he does not want to die (V01 c5 i0153, c6 i0159) | The check, with a mocking face on Ishioka | Rabaul |
+| ETZ-EV-0009 | Unseen men, overheard; ETZ-SIT-0009 | ETZ-A-0019 | UNSTATED | お命大事 (one's precious life), in mockery; the noun is not used (V01 c5 i0149 panel 3) | The men at their talk | None |
+| ETZ-EV-0009 | Kentaro to Ito; ETZ-SIT-0018 | ETZ-A-0036 | HEARD, source not named | 臆病者のパイロット (a cowardly pilot; V02 c9 i0034) | Not drawn | None |
+| ETZ-EV-0009 | Ito; ETZ-SIT-0017 and ETZ-SIT-0023 | ETZ-A-0037, ETZ-A-0055; ETZ-FR-0124 | WITNESSED for the man; a guess, marked twice, for the cause of his survival | Not 勇敢 (brave), he thinks, but a first-rate pilot; perhaps alive owing to 臆病, for which nobody has reason to blame him (V02 c9 i0035, c15 i0183) | — | None |
+| ETZ-EV-0009 | Flyers under the awning, inside Izaki's telling; ETZ-SIT-0031 | ETZ-A-0074 | WITNESSED: his looking about in the air | 生まれついての臆病者 (a coward from birth; V03 c20 i0105) | The rolling aircraft, laughter | Before Miyabe led Izaki's flight |
+| ETZ-EV-0009 | Nishizawa, inside Izaki's telling; ETZ-SIT-0031 | ETZ-A-0074 | WITNESSED: the same flying | Against the others: they must learn from the way he flies (V03 c20 i0105 panel 5) | One man objects, one laughs | The same talk |
+| ETZ-EV-0009 | Izaki of most men there, and of himself then and now; ETZ-SIT-0031 | ETZ-A-0074 | UNSTATED for most men; his own opinion for himself | Most took him for ただの臆病者 (a mere coward). He himself thought then that 臆病 outweighed care, and now calls that thought 勝手な (self-serving; V03 c20 i0106–i0107) | Old Izaki, a hand on his head | Then, and now |
+| ETZ-EV-0009 | The officer, inside Izaki's telling; ETZ-SIT-0031 | ETZ-A-0081 | HEARD: a rumour; and the sentence about the distance, which he has just heard | この臆病者め (you coward), to his face, with two blows (V03 c22 i0167–i0170) | The blows, from two sides | August 7, Showa 17 |
+
+Beside ETZ-EV-0009, and not lines of it: the living grandfather denies that a coward's blood runs in Kentaro and reports nothing of Miyabe's conduct (V02 c8 i0013–i0014). What Kentaro puts to his mother is a supposition without a speaker (ETZ-C0099). Keiko takes the word over from Hasegawa before her brother, 臆病者だったなんて (to think that he was a coward; V01 c7 i0188, ETZ-FR-0081), and Kentaro passes it to the living grandfather as hearsay (V02 c8 i0013); neither knew the man. A drawing by nobody in the story, the title of V01 c2, sets the noun in quotation marks (ETZ-FR-0100).
+
+### Links between time layers across the volumes
+
+These lines add to time layers of volumes 01 to 03. "Before", "after" and "same" concern the order inside the story.
+
+| Layer | Relation | Basis | Confidence | Claims; questions |
+|---|---|---|---|---|
+| ETZ-TL-0049 and ETZ-TL-0050, ATTACK-DAY and ATTACK-NIGHT | Before ETZ-TL-0058, MIDWAY-BATTLE-DAY | Ito tells of the attack, of the Coral Sea and, a month after that, of Midway (V02 c12 i0113–i0115) | HIGH | ETZ-C0058; ETZ-CR0071 |
+| ETZ-TL-0046, ANNOUNCEMENT-SHOWA-17-11-26 | By its content before ETZ-TL-0049; by its printed year after ETZ-TL-0017, HAS-RABAUL. ETZ-TL-0056 has the year that fits | V02 c9 i0050, c12 i0104; V03 c18 i0061 | 0.95 that the printed year does not fit the order | ETZ-C0058; ETZ-Q0026 |
+| ETZ-TL-0074, DECK-EDGE-EVENING | Same as the talk in ETZ-TL-0050, ATTACK-NIGHT | Place, people and the avowal agree; the wording differs (V03 c16 i0017–i0019; V02 c10 i0076–i0078) | 0.85 | ETZ-C0074 |
+| ETZ-TL-0050, ATTACK-NIGHT | Before ETZ-TL-0090, BIRTH-IN-JUNE: no child had been born when Miyabe spoke to Ito | V03 c21 i0139 panel 3 | HIGH | ETZ-C0087; ETZ-CR0076 |
+| ETZ-TL-0058, MIDWAY-BATTLE-DAY | Same battle as ETZ-TL-0092, MIDWAY-LOSS-OF-FOUR-CARRIERS; before ETZ-TL-0090, BIRTH-IN-JUNE, by Miyabe's word right after his return | V02 c14 i0172; V03 c21 i0139, c22 i0150 | HIGH | ETZ-C0058, ETZ-C0082 |
+| ETZ-TL-0080, WARD-AFTER-MIDWAY | After ETZ-TL-0058 by the talk of the men; before ETZ-TL-0082, since Miyabe is at Rabaul from then on in Izaki's telling | V03 c17 i0048–i0051, c18 i0061–i0062 | HIGH for the first; 0.8 for the second | ETZ-C0076, ETZ-C0089; ETZ-Q0030 |
+| ETZ-TL-0082, RABAUL-SHOWA-17-JULY | A month after the rumour of four sunk carriers; before ETZ-TL-0096, RABAUL-SHOWA-17-08-07 | V03 c18 i0061, c22 i0157 | HIGH | ETZ-CR0071 |
+| ETZ-TL-0085 to ETZ-TL-0091, from PORT-MORESBY-SORTIE-JULY to SORTIES-FROM-THAT-DAY-ON | After ETZ-TL-0082, and begun before ETZ-TL-0096; ETZ-TL-0091 has no printed end and may run on | The order of the telling, with 翌日 (the next day), ほどなく (before long) and その日以来 (from that day on); ETZ-TL-0090 is told here and lies earlier | MODERATE, 0.8 | ETZ-C0070 |
+| ETZ-TL-0097, GUADALCANAL-FLIGHT-NEXT-DAY | Before ETZ-TL-0017, HAS-RABAUL, autumn of Showa 17 | V03 c23 i0185; V01 c3 i0092 | HIGH | ETZ-C0064; ETZ-Q0040 |
+| ETZ-TL-0040, ETZ-TL-0044 to ETZ-TL-0050 and ETZ-TL-0058, Ito's time aboard; then ETZ-TL-0082, ETZ-TL-0085 to ETZ-TL-0089, ETZ-TL-0096 and ETZ-TL-0097, Izaki's weeks; then ETZ-TL-0017 and ETZ-TL-0023 to ETZ-TL-0028, Hasegawa's months | In this order in the story; the volumes tell them in the order Hasegawa, Ito, Izaki | As above | HIGH | ETZ-CR0068, ETZ-CR0076 |
+| ETZ-TL-0064, RABAUL-AFTER-MIDWAY | Contains Izaki's weeks and Hasegawa's months, if Ito's hearsay of more than a year is right | V02 c15 i0181, i0183 | MODERATE | ETZ-Q0021 |
+| ETZ-TL-0028, GUADALCANAL-ESCORT-DAY | Showa 17 to 18; the two months and the two years do not fit closely | V01 c3 i0092, c7 i0200; V02 c8 i0012 | 0.7 that one figure is loose | ETZ-C0016; ETZ-CR0068 |
+| ETZ-TL-0071, QUESTION-IN-HER-TEENS | Decades before ETZ-TL-0012, SIX YEARS BEFORE | V03 c16 i0009; V01 c2 i0059 | HIGH | ETZ-Q0010; ETZ-CR0087 |
+
+### Sittings: what the teller had been asked or told, and who could hear
+
+These lines add to earlier records.
+
+| sitting_id | Who could hear it, and for how long | Asked or told before he spoke | Locators |
+|---|---|---|---|
+| ETZ-SIT-0007 | Keiko throughout; Kentaro except while he is outside with the telephone, when ETZ-SIT-0008 is spoken | Keiko asks about Miyabe Kyuzo and says that they know nothing. How the visit was arranged, and with what words, is not printed. The word 臆病者 is Hasegawa's own | V01 c2 i0073–i0074, c5 i0137–i0142 |
+| ETZ-SIT-0011 | Kentaro alone; Keiko is not told on a page | He has spoken all of ETZ-SIT-0007. Kentaro has doubted the blame before his sister and not before him | V01 c7 i0186–i0205 |
+| ETZ-SIT-0017 | Kentaro; Kaiha from V02 c11 i0086 on | Letters had gone to associations of former servicemen; their text is not printed. Kentaro tells him that Miyabe is said to have been a cowardly pilot, as hearsay | V02 c8 i0012, c9 i0033–i0034 |
+| ETZ-SIT-0023 | Kentaro and Kaiha, before her camera | His own first day; Kentaro's summary of the opening months; Kentaro's word that Miyabe died in August of Showa 20 | V02 c12 i0104–i0112, c15 i0184 |
+| ETZ-SIT-0026 | Kentaro, with Kaiha beside him | Did he say that he loved my grandmother? | V03 c16 i0016 panel 2 |
+| ETZ-SIT-0031 | Kentaro, Keiko, Suzuko and 誠一, from the greeting to the end of V03 | A message from the siblings a week before, whose text is not printed; a question before あ私ですか? (oh, me?) that is not printed either. Neither the word of Hasegawa nor the reporter's comparison is shown as told to him | V03 c18 i0060, c20 i0107 |
+
+### Patterns
+
+| Key | Proposed relation | Witness scope | Occurrences | Counter-instances checked | Variation | Competing account | Effect or OPEN | Related claims |
+|---|---|---|---|---|---|---|---|---|
+| ETZ-FP-0037 | Type of even stroke in running captions and unspoken thoughts belongs to Kentaro; the type of the balloons, whose kana swell and thin, belongs to nobody in particular | V01 to V03 | V01 c1 i0053, c7 i0205, i0206; V02 c8 i0017, c12 i0104; V03 c16 i0027, c17 i0043, i0052 | Kentaro's boxes in balloon type: V02 c15 i0193; V03 c18 i0054, i0055. Others, all in balloon type: V01 c4 i0112; V02 c12 i0114, c14 i0163, c15 i0188 (voice inferred); V03 c16 i0018, c17 i0040, c18 i0061, c23 i0192 (voice open). Plate and display words in type of even stroke: V01 c3 i0092, c5 i0149; V02 c14 i0152 | Black boxes, white boxes and letters without a box | The type varies by chapter, size and place, and Kentaro has most of the captions in which it varies | Points to Kentaro where it stands and proves nothing where it is missing; 0.7, nineteen pages compared, six of them on an enlargement | ETZ-C0115; ETZ-C0049 |
+
+#### Patterns: additions to earlier records
+
+| Key | What the comparison adds | Locator | Effect on the pattern |
+|---|---|---|---|
+| ETZ-FP-0005 | In the V03 row, for "Light although told: i0017–i0019, i0026–i0027, i0062–i0063" read: light although told, V03 c16 i0017 panel 3 and c18 i0062–i0063, with one black band; run off the page and without ground, c16 i0018–i0019, i0026; c16 i0027 with one white gutter. In V01 black goes with years without war as well: c4 i0112–i0120, c7 i0194, i0197–i0198 | V01 c4, c7; V03 c16, c18 | For "no longer marks a witness" read "marks departure from the present scene, not a witness" (ETZ-CR0065, ETZ-CR0066). A program that measured the page edges found no present-day scene of a whole page with a black frame |
+| ETZ-FP-0008 | The lists of V01 to V03 are a selection. Of 270 story turns counted, 74 give overleaf what the left-hand page holds back (27 percent), 4 leave it open, 47 change place or time only, 145 withhold nothing. V01 c2 i0079 is to be struck: its sentence is finished. Turns with a disclosure, left-hand images. V01: 13, 19, 25, 29, 33, 39, 43, 45, 49, 69, 73, 87, 97, 123, 127, 145, 147, 149, 159, 163, 179, 195. V02: 13, 25, 29, 35, 45, 47, 69, 85, 109, 121, 135, 139, 145, 147, 149, 153, 155, 161, 163, 173, 187, 193. V03: 9, 15, 17, 31, 57, 59, 61, 65, 67, 71, 89, 93, 95, 109, 117, 119, 123, 127, 129, 131, 137, 147, 153, 163, 167, 171, 175, 179, 181, 187 | V01 to V03, turns from an odd to the next even image, without title pages and plates | A minority of turns, and the common craft of the serial page is a full rival. HIGH for a minority, MODERATE for the figure: one classifier, from page notes, about ten borderline cases either way. Two turns mislead, V03 c19 i0089 and c22 i0163 |
+| ETZ-FP-0023 | Gate and ward, two of the longer scenes that nobody tells, each follow directly on the comparison with terrorists and turn on a photograph in somebody's hands; the first fight (V01 c1 i0019–i0026), a third, stands before any such talk | V01 c1 i0030–i0041; V03 c17 i0032–i0049 | HIGH for the order, 0.5 for a design; two cases (ETZ-CR0089) |
+| ETZ-FP-0030 | Type of even stroke points to Kentaro, 0.7; the type of the balloons points to nobody. The statement on boxes and ground stands | As at ETZ-FP-0037 | Narrowed in one direction only |
+
+### Terms
+
+These rows take words out of rows that held several, so that one printed word has one row and one gloss. The older rows keep their first word: ETZ-T-0046 飛行隊長, ETZ-T-0050 悔しい and 悔しさ, ETZ-T-0072 軍部, ETZ-T-0085 離脱.
+
+| term_id | Printed form | Ruby | First locator | Explained | Project gloss | Users | Later explanation, with horizon |
+|---|---|---|---|---|---|---|---|
+| ETZ-T-0104 | 飛行長 | none | V02 c9 i0052 | UNEXPLAINED | the officer in charge of flying | Ito, who protests to him about his duty | Whether one man holds this post and that of 飛行隊長 is not said, at V03 |
+| ETZ-T-0105 | 悔い | none | V02 c9 i0053 panel 4 | BY_CHARACTERS | regret one would have in dying | Young Ito | — |
+| ETZ-T-0106 | 心残り | none | V02 c11 i0090 | BY_CHARACTERS | something left undone | Old Ito | — |
+| ETZ-T-0107 | 無念 | none | V02 c15 i0192 panel 4 | BY_CHARACTERS | bitter regret of one who could not do what he wished | Kentaro | — |
+| ETZ-T-0108 | 海軍部 | none | V03 c22 i0151 | UNEXPLAINED | an office of the navy | Izaki | — |
+| ETZ-T-0109 | 空戦域 | none | V03 c20 i0110 panel 4 | BY_CHARACTERS | the area of the air fight | Izaki | — |
+
+#### Terms: additions to earlier records
+
+| Key | What the comparison adds | Locator |
+|---|---|---|
+| ETZ-T-0005 | 出撃命令 is the order to take off. The word does not say whether the man had put himself forward, 志願 (ETZ-T-0014) | V02 c15 i0188 |
+| ETZ-T-0025 | 待避, beside 離脱 (ETZ-T-0085): the first is said of a flight already outside the airspace, the second of leaving a fight in progress. Neither word says that anyone fled | V01 c5 i0149; V03 c20 i0110 |
+
+### Corrections to earlier records
+
+| revision_id | prior_record | date | old | new | reason | affected claims |
+|---|---|---|---|---|---|---|
+| ETZ-HR-0015 | ETZ-A-0058 | 2026-12-30 | "Agrees with V01 ETZ-A-0029 on an order; that one is marked as surmise, this one is not" | "Both have 命令 (order). V01 ETZ-A-0029 sets it against volunteering and marks it as surmise; here it is the order to take off, unhedged, and says nothing on whether he had put himself forward" | Wordings of V01 c7 i0200 panel 3 and V02 c15 i0188 compared; 0.65 that the caption leaves consent open | ETZ-C0049; ETZ-CR0070, ETZ-CR0086 |
+| ETZ-HR-0016 | ETZ-A-0076 | 2026-12-30 | Agreement cell: ETZ-A-0042 of V02 alone is compared | Add: "Beside V01 c5 i0146: counsel to a man of lower rank to hold firmly to the feeling of returning alive, from a teller who holds it against him" | The strongest agreement of two tellers had no entry | ETZ-C0114 |
+| ETZ-HR-0017 | ETZ-A-0078 | 2026-12-30 | Agreement cell: ETZ-A-0040 of V02 and the ward are compared | Add: "The two names agree with V02 c8 i0011, from the living grandfather; 0.75 that the tellers are independent, and ETZ-Q0032 and ETZ-Q0039 bear on it" | Here alone a comrade's report of private matters meets what the family knows | ETZ-C0088 |
+| ETZ-HR-0018 | ETZ-L-0061 | 2026-12-30 | "Ito inferred (0.85); no name printed" | Add: "In the type of the balloons, which decides nothing on the voice: Kentaro's boxes at V02 c15 i0193 have it too" | V02 c15 i0188 and i0193 compared. The grade stays | ETZ-C0049, ETZ-C0115 |
+| ETZ-HR-0019 | ETZ-R-0013; ETZ-F-0033; ETZ-TL-0035 | 2026-12-30 | "other type"; "the caption in another typeface"; "captions in a different typeface". In ETZ-R-0013 the effect "A voice from after the event" | "The type of even stroke in which most compared captions of Kentaro stand, first at V01 c1 i0053"; the effect "None of its own" | V01 c7 i0205 and i0206 compared with V01 c1 i0053 | ETZ-C0115 |
+| ETZ-HR-0020 | ETZ-F-0049; ETZ-TL-0056 | 2026-12-30 | "without a named voice"; "known as such only at i0110 and i0112" | Add: "The type of even stroke, so far found with Kentaro alone, stands from V02 c12 i0104 on; his name comes at V02 c12 i0110 and i0112" | A sign of the voice had been overlooked; the late naming stands | ETZ-C0115 |
+| ETZ-HR-0021 | ETZ-L-0080 | 2026-12-30 | "The same means serves the asking and the telling voice" | "The same size and freedom from a box serve the asking and the telling voice; the type differs" | V03 c17 i0052 compared with V03 c18 i0061 | ETZ-C0115 |
+| ETZ-HR-0022 | ETZ-F-0097 | 2026-12-30 | "Three white boxes of equal kind" | Add: "One type in all three boxes, that of the balloons; it decides nothing on the voice" | V03 c23 i0192 compared | ETZ-C0091 |
+| ETZ-HR-0023 | ETZ-L-0009 | 2026-12-30 | "The plate cannot be given to him with certainty" | Add: "Its type is unlike that of Hasegawa's captions" | V01 c3 i0092 compared with V01 c4 i0112 | None |
+| ETZ-HR-0024 | ETZ-L-0092 | 2026-12-30 | "boards at the altar with 花道協会 高木 and 孫一同" | "boards at the altar with 花道協会 高木, 子供一同 (all the children) and 孫一同 (all the grandchildren)" | V03 c16 i0010 panel 4; both boards stand in ETZ-L-0018 for V01. The boards are a formula and prove no brother or sister of 清子 | None |
+| ETZ-HR-0025 | ETZ-L-0074 | 2026-12-30 | 一飛曹 "(a petty officer's rank)" | 一飛曹 "(a flying rank)" | An equivalent rank is outside knowledge and is not used as a gloss | None |
+| ETZ-HR-0026 | ETZ-FR-0140 | 2026-12-30 | "Keiko puts it as 精神構造 (mental make-up)" | "Keiko offers it to him as his meaning, 精神構造が違うとおっしゃりたいんですよね (you want to say that their mental make-up differs, don't you), and gives no opinion of her own" | V03 c17 i0046 panel 2. That she agrees is possible, 0.5 | ETZ-C0071, ETZ-C0097 |
+| ETZ-HR-0027 | ETZ-FR-0155 | 2026-12-30 | 海軍部 "(the navy section)" | 海軍部 "(an office of the navy)"; the same gloss in ETZ-C0103 | One gloss for one word, ETZ-T-0108 | ETZ-C0103, wording only |
+| ETZ-HR-0028 | ETZ-H-0087 | 2026-12-30 | 志願 "(volunteering)" | 志願 "(putting oneself forward)" | The fixed gloss, ETZ-T-0014; see ETZ-CR0080 | ETZ-C0097, wording only |
+| ETZ-HR-0029 | ETZ-T-0046; ETZ-T-0050; ETZ-T-0072; ETZ-T-0085 | 2026-12-30 | Two to four words in one row | One word in each row; the others stand at ETZ-T-0104 to ETZ-T-0109 | "One gloss" cannot be checked where a row holds several words | None |
+| ETZ-HR-0030 | ETZ-EV-0002 | 2026-12-30 | Under "What differs": "no second version" | Add: "The sighting stands beside Izaki's report of leaving fights under ETZ-EV-0008. No version of this day is added" | A repeated conduct has its own record | ETZ-C0003, ETZ-C0069 |
+
+### Cross-index of framing records, volumes 01 to 03
+
+Each framing row keeps its one subject tag. This table answers questions that cut across the tags. It is continued with each volume.
+
+| Question | Records |
+|---|---|
+| Views held by women, alone or with a man | ETZ-FR-0004, ETZ-FR-0006 to ETZ-FR-0008, ETZ-FR-0018 (by inference), ETZ-FR-0024, ETZ-FR-0031, ETZ-FR-0033, ETZ-FR-0053, ETZ-FR-0054, ETZ-FR-0079 to ETZ-FR-0081, ETZ-FR-0095, ETZ-FR-0101, ETZ-FR-0117, ETZ-FR-0127, ETZ-FR-0129, ETZ-FR-0133, ETZ-FR-0143; Kaiha's being moved, ETZ-ST0098; Keiko's words to the reporter, inside ETZ-FR-0140 |
+| People who live where the war is fought | ETZ-FR-0036, ETZ-FR-0056, ETZ-FR-0098, ETZ-FR-0116, ETZ-FR-0128, ETZ-FR-0135, ETZ-FR-0147, ETZ-FR-0156, ETZ-FR-0157; ETZ-C0062, ETZ-C0092 |
+| Ground crews and builders | ETZ-FR-0019, ETZ-FR-0020, ETZ-FR-0039, ETZ-FR-0040, ETZ-FR-0075, ETZ-FR-0104, ETZ-FR-0122, ETZ-FR-0156, ETZ-FR-0157; ETZ-X-0021, ETZ-X-0035, ETZ-W0046 |
+| Decisions of superiors objected to; objections punished | ETZ-FR-0107, ETZ-FR-0119, ETZ-FR-0141, ETZ-FR-0158 to ETZ-FR-0161; ETZ-C0083 |
+
+#### Held elsewhere: column for the framing index of volume 01
+
+| Subject tag | Records of volume 01 that hold a framing on the subject and have no framing row of their own |
+|---|---|
+| DEATH_IN_SERVICE | Fine departures asserted: ETZ-C0020. Order, will and report of the last flight: ETZ-EV-0004, ETZ-Q0004 |
+| SURVIVAL | Praise that turns to disappointment: ETZ-C0018. The aim of returning alive: ETZ-C0007. The charge and its grounds: ETZ-C0003, ETZ-C0027, ETZ-C0028 |
+| DUTY_AND_ORDERS | Two standards for a soldier: ETZ-C0029 |
+| OPPONENTS | The fighting in China in one clause: ETZ-C0021. The man under the parachute: ETZ-C0005, ETZ-EV-0001 |
+| MEMORY | A daughter's death told once: ETZ-C0032. Shame before a witness: ETZ-C0019 |

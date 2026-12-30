@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V01_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 01; not the final integrated authority"
 source_boundary: "ETZ-JP-V01-W01, 208 of 208 images; unit-end spoilers; no later volume"
@@ -559,3 +559,8 @@ Confidence is highest where words are printed and the speaker is fixed, and lowe
 Added 2026-12-30 with the [first-volume review](../audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md). The text above stands as accepted.
 
 - **Sequence 9, first paragraph.** "The join lies behind a page turn" is wrong. The first fight ends on i0162 and the second begins on i0163, and these two pages face each other. The turn comes after i0163 and hides the act on i0164, as the next paragraph says. The conclusion is unchanged.
+
+Added 2026-12-30 with the [semantic checkpoint after volume 03](../checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md). The text above stands as accepted.
+
+- **Page form.** Old: “The turn of the page does a good part of the volume's argument.” Read: “About one story turn in four carries a disclosure (22 of 93)”.
+- **Page form.** Old: “In the gate scene nearly every left-hand page closes on a face, and the next page gives what belongs to it; the exception is i0051, where the couple walk away.” Read: “In the gate scene three of six turns, after i0043, i0045 and i0049, give overleaf what the left-hand page looks at”.

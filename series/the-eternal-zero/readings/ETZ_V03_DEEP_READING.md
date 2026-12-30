@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V03_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 03; not the final integrated authority"
 source_boundary: "ETZ-JP-V03-W01, 198 of 198 images; unit-end spoilers; no later volume"
@@ -690,3 +690,24 @@ The promise to teach fishing (i0073), the contents of 坂井's report, the men a
 **0.** 零 only in the name of the aircraft; ゼロ only on the title; 永遠 once in the story, in 永遠の謎.
 
 **Uncertainty that matters most.** Why Miyabe left fights. Whether Izaki's regret takes back his judgement. The standing of the ward. Whether the reason given on the field and the reason given in the wood are one. How far a volume that lets its doubts be answered by rescues knows which of them it has not answered.
+
+## Errata
+
+Added 2026-12-30 with the [semantic checkpoint after volume 03](../checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md). The text above stands as accepted.
+
+- **Governing thesis.** Old: “In the two earlier volumes the wish to live was something that Miyabe had said and that others judged.” Addition: apart from the parachutes, which he made his wingmen wear (V01 i0152), and the counsel to Ishioka (V01 i0146).
+- **Governing thesis.** Old: “and for the first time it is laid on another man as an order” Read: “and it is laid on another man as an explicit order”.
+- **Governing thesis.** Old: “The verb has changed with the person.” Read: “The verb has changed with the person, with the question and with the date: when he spoke to Ito the child was not yet born (V03 i0139)”.
+- **Sequence 2, last paragraph.** Old: “The first witness was asked about cowardice and spoke of cowardice.” Read: “The first witness was asked about Miyabe and brought the word 臆病者 (coward) himself (V01 i0073–i0074)”.
+- **Sequence 10.** Old: “and neither man knows of the other” Read: “and neither man is shown being told of the other”.
+- **People, Izaki and his family.** Old: “does not listen and is excused (V02 i0086)” Read: “does not listen and is excused (V02 i0087)”.
+- **Knowledge, rank and role.** Old: “Kentaro alone holds everything that has been told” Read: “Kentaro alone has heard all three witnesses; one stretch of Hasegawa's testimony was told to Keiko alone (V01 i0142)”.
+- **Knowledge, rank and role.** Old: “The three witnesses still do not know of one another.” Read: “As far as is shown, no witness has been told of another (ETZ-CR0073)”.
+- **Other points of comparison, row on the wish to live.** Old: “That he alone be saved, as Hasegawa took it (V01 i0150)” Addition: returning alive, as Miyabe told him, no ground given (V01 i0146).
+- **Other points of comparison, row on the time over the island.** Old: “One figure from two tellers who do not know of each other” Read: “One figure from two tellers, neither of whom is shown being told of the other; common knowledge at the base may stand behind both”.
+- **Japanese register.** Old: “None of those who say 臆病者 names a flight from a fight” Read: “In V03 none of those who say 臆病者 names a flight from a fight; in V01 Hasegawa joins the noun to running, as a habit (V01 i0153, i0159)”.
+- **Page form.** Old: “Ito's past at i0017–i0019 has no black at all.” Read: “Ito's past at i0018–i0019 is one picture of dark sea and sky that runs off the page and has no page ground; i0017 panel 3 stands on a white page”.
+- **Page form.** Old: “Black therefore goes with the war as darkness more than with testimony” Read: “Black shows that the page has left the present-day scene, and fixes neither teller nor war nor testimony (ETZ-CR0065)”.
+- **Exit state.** Old: “The three witnesses do not know of each other.” Read: “As far as is shown, no witness has been told of another; whether Izaki and Hasegawa met at Rabaul is not asked”.
+- **Exit state.** Old: “Izaki does not know of the reporter. The reporter does not know of any witness.” Read: “Izaki is not shown being told of the reporter, nor the reporter of any witness”.
+- **Exit state.** Old: “Kentaro is the only person who has everything” Read: “Kentaro is the only person who has heard all three witnesses”.
