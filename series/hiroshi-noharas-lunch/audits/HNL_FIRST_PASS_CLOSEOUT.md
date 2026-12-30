@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_FIRST_PASS_CLOSEOUT
 artifact_type: closeout_record
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "What the first pass V01 to V15 read, made and accepted, at which commits, with which limits and debts, and how it is frozen; no literary finding of its own, no grade, and no claim that anything has been published"
 run_id: HNL-RUN-20261228-V01-V15
@@ -31,6 +31,8 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 The run is HNL-RUN-20261228-V01-V15, opened on the owner's instruction of 2026-12-28: a continuous reading of V01 to V15, one volume at a time, without confirmation between volumes, followed by the closeout and a handoff to a second crew. It was opened after an independent [review of the foundation](HNL_FOUNDATION_REVIEW.md), in which all checks passed and two defects of the architecture were repaired.
 
 The frozen commit is `af4bb69e1cf61984ae132a98a33674604b608174`. A record cannot name the commit that contains it. This closeout, the [manifest](HNL_EVIDENCE_MANIFEST.md), the [handoff](HNL_SECOND_CREW_HANDOFF.md) and the [neutral baseline](HNL_BLIND_CREW_BASELINE.md) were therefore committed after it, in the next commit of project work, together with the entries in the [entrypoint](../CURRENT_STATE_AND_CORPUS_MAP.md) and the [source inventory](../HNL_SOURCE_INVENTORY.md) that name them. That commit changes no reading, checkpoint, ledger, portrait, study, synthesis or model.
+
+**Correction after the freeze.** On 2026-12-30 one control value in the [people ledger for V11 to V15](../HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md#v15-records) was corrected. It still called the three models untested, although their test had been recorded in this closeout, the acceptance record, the architecture and the entrypoint. No finding, count, verdict or readiness changes. The correction is HNL-PH-024 of that ledger, and the [manifest](HNL_EVIDENCE_MANIFEST.md) gives the new digest beside the frozen one.
 
 This record states what was done and accepted within the project. It does not declare the analysis published, audited or final, open another reading, or grade a model.
 

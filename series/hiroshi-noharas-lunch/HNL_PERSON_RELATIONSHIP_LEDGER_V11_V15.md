@@ -601,8 +601,8 @@ Witness for every bare locator: HNL-JP-V15-W01. Arguments are in the [V15 deep r
 | Established people / state / knowledge events | 16 / 138 / 109 |
 | Directed edges / Japanese or ordinary samples | 171 / 158 |
 | Qualification | 3 QUALIFIED_PENDING, 13 DEFERRED_EVIDENCE; one record appended in V15 at a named trigger, outcome unchanged. The semantic checkpoint after V15 has entered the [final records of all sixteen](#final-qualification-records-after-v15) |
-| Reconstruction | NOT_READY; three untested, noncurrent drafts, no test judged |
-| Next free IDs | HNL-P0017, HNL-E-0139, HNL-K-0110, HNL-D-0172, HNL-X-0159, HNL-PH-024, HNL-PC-0021 |
+| Reconstruction | NOT_READY; three noncurrent drafts, tested on V15 and four withheld chapters, none better than a routine expectation ([record](audits/HNL_ACCEPTANCE_RECORD.md#test-of-the-reconstruction-models)) |
+| Next free IDs | HNL-P0017, HNL-E-0139, HNL-K-0110, HNL-D-0172, HNL-X-0159, HNL-PH-025, HNL-PC-0021 |
 
 ### V15 identity and forms of address
 
@@ -730,6 +730,7 @@ HNL-PC-0017 concerns a row of the [table above](#directed-bonds-in-force-at-the-
 |---|---|---|---|---|---|---|
 | HNL-PH-022 | 2026-12-30 | V15 entered: no key, six state, nine knowledge, eleven directed and twelve expression records, one qualification record at a named trigger, six watch-list rows. V11 to V15 are entered. After the closure review HNL-PC-0017 was added, and the identity rows of HNL-P0001 and HNL-P0012, HNL-E-0132, HNL-K-0102, HNL-K-0108, HNL-K-0109, HNL-D-0168, HNL-X-0149, HNL-X-0158 and the third record of HNL-P0002 were corrected (`V15/C-70` to `V15/C-72`, `V15/C-78`, `V15/C-81`, `V15/C-82`, `V15/C-94`, `V15/C-97`, `V15/C-102`) | V15 | [V15 checkpoint](checkpoints/HNL_V15_CHECKPOINT.md) | thoughts of Misae; home and post at real risk; how Kawaguchi learned of the grievance; Hiroshi's thoughts in 135 | V15 closing session |
 | HNL-PH-023 | 2026-12-30 | Semantic checkpoint after V15: sixteen final qualification records, three people QUALIFIED_PENDING (HNL-P0001, HNL-P0004, HNL-P0006) and thirteen not qualified; HNL-E-0138, HNL-PC-0018 and HNL-PC-0019 entered; HNL-D-0168 completed. State events 137 → 138; people, knowledge, edges and samples unchanged | V01 to V15 | [semantic checkpoint after V15](checkpoints/HNL_SEMANTIC_CHECKPOINT_V15.md) | the gaps named in the qualification records; the three portraits | semantic checkpoint |
+| HNL-PH-024 | 2026-12-30 | Correction after the freeze of the first pass: the control value "Reconstruction" of V15 "three untested, noncurrent drafts, no test judged" → tested, none better than a routine expectation. The value had not been carried forward when the test was recorded. NOT_READY stands; no person, state, knowledge, edge, sample or qualification record changes | V01 to V15 | [acceptance record](audits/HNL_ACCEPTANCE_RECORD.md#test-of-the-reconstruction-models); [closeout, section 9](audits/HNL_FIRST_PASS_CLOSEOUT.md#9-test-of-the-models) | none | correction after the closeout |
 
 ### Final qualification records after V15
 
