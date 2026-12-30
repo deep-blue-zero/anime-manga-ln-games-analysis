@@ -72,7 +72,7 @@ Digital copies of printed works are kept on Google Drive as primary sources. A s
 
 Never add raw acquisition evidence, source media, private migration evidence, credentials, unreviewed binaries, symlinks, submodules, or hooks.
 
-The approved workflows are the content-read-only `.github/workflows/repository-audit.yml` with its isolated status-only reporter, the default-branch, exact-output-allowlisted `.github/workflows/global-index-housekeeping.yml`, and the owner-dispatched bulk-merge workflow `.github/workflows/nightly-integration.yml` under `governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md`. The CI agent runs the same merge gate outside Actions. Scheduled workflow apply is prohibited. Every other workflow remains prohibited without a separately reviewed owner amendment.
+The approved workflows are the content-read-only `.github/workflows/repository-audit.yml` with its isolated status-only reporter, the default-branch, exact-output-allowlisted `.github/workflows/global-index-housekeeping.yml`, the owner-dispatched bulk-merge workflow `.github/workflows/nightly-integration.yml` under `governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md`, and the owner-activated `.github/workflows/pages.yml`, which publishes only allowlisted files from audited `main` to GitHub Pages under `governance/policies/PAGES_PUBLICATION.md`. The CI agent runs the same merge gate outside Actions. Scheduled workflow apply is prohibited. Every other workflow remains prohibited without a separately reviewed owner amendment.
 
 ## License
 

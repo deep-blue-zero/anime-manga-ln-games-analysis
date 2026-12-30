@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Amane Ichizu of Hagata"
 artifact_id: AFS_ICHIZU_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_ICHIZU_MONOGRAPH.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -30,7 +30,7 @@ In the order of events Ichizu is first met in the amusement park Ryūgū Utopia.
 
 A few minutes later, out of breath, she climbs into a black van in the car park, takes off the cap, and asks: 「成功しましたか、大河」 ("Did it succeed, Taiga?") (TWILIGHT:s014:p0793–0796). Next to her sits the man whom Eken serves, Fugeki Kaguya, the Archer of Dusk. An Archer is a human being chosen to shoot an arrow into the sky every day from a holy mountain; the Archer of Dusk brings the night. Taiga has shown Kaguya a dagger and told him that Eken is a hostage. In truth Eken has merely been held up by a girl who bought him pastry (TWILIGHT:s022:p0205).
 
-Both halves of this are true of her. The collision was planned, and the pleasure was probably not put on for the purpose: five days later, when she will hardly eat, a packet of curry with a sticker of the same bird is what she agrees to eat (TWILIGHT:s033:p0677–0692). She was sorry in advance, she was happy, and she carried on with what she had come to do.
+The collision was planned. During the encounter Ichizu names her favorite character, responds readily to Eken’s questions and bounces with apparent pleasure. His impression and her words support the possibility of genuine enjoyment within the deception (TWILIGHT:s014:p0823–0835). Five days later she agrees to eat the branded curry on condition that Eken gives it to her. The narrator thinks she wants to answer his kindness. This second exchange bears on what she can accept from him after the injury she helped cause (TWILIGHT:s033:p0685–0694). She was sorry in advance, she was happy, and she carried on with what she had come to do.
 
 ## What she had been brought up to be
 

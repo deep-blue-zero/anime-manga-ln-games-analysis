@@ -2,14 +2,14 @@
 title: "Chainsaw Man — State, Knowledge and Relationship Ledger"
 artifact_id: CM_STATE_LEDGER
 artifact_type: state_knowledge_relationship_ledger
-version: "2.33"
+version: "2.34"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V24 (CM-TX-0024; CM_CP01–CM_CP16 reconciled; next permitted operation CM_CP17)"
-source_boundary: "Japanese main manga V01–V24 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V24 / CM-WV-0024); CM_CP01–CM_CP16 closed; next permitted operation mandatory final CM_CP17"
+authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V24 (CM-TX-0024; CM_CP01–CM_CP17 reconciled; next permitted operation CM-HO-0001)"
+source_boundary: "Japanese main manga V01–V24 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V24 / CM-WV-0024); CM_CP01–CM_CP17 closed; next permitted operation CM-HO-0001"
 created: 2026-11-07
 last_updated: 2026-12-29
 ---
@@ -43,9 +43,9 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 
 | Administrative gap | Current state | Required evidence |
 |---|---|---|
-| CM-SA-001 No identities/events/ties admitted | **POPULATED_THROUGH_V24 (`CM-TX-0024`)** (`272` subjects `CM-S-0001`–`0272`; **`938` active directed ledger rows in `469` reciprocal row pairs** [not a count of individually evidenced directions or distinct dyads; `16` returning pairs + `CM-REL-0893`–`0940`, `12` `V24` placeholders `0898, 0900, 0902, 0904, 0906, 0910, 0918, 0920, 0924, 0926, 0927, 0938`; `0253`/`0254` retracted]) | `CM_CP17` |
-| CM-SA-002 Time/knowledge/state continuity unknown | **POPULATED_THROUGH_V24 (`CM-TX-0024`)** (`350` knowledge `CM-K-0001`–`0350`, `308` active causal `CM-A-0001`–`0309` [`0103` retracted]; red `デンジーマン` (“Denjiman”) leg/tooth erasure & vomit reversal `i0032`–`0045`, CA self-injury loophole `i0094`, `ヨタカ` (“Nightjar”) guilt `i0102`–`0104`, `淘(とう)汰(た)` (“culling”) collapse `i0123`–`0125`, Pochita self-erasure reset `i0138`–`0141` restoring `死(し)` (“Death”) & post-reset Ch. 232; `0/164` scar remarks; `V12/i0031` `1/4,216`) | `CM_CP17` |
-| CM-SA-003 Ordinary/relationship/opportunity coverage unknown | **POPULATED_THROUGH_V24 (`CM-TX-0024`)** (`233` ordinary `CM-O-0001`–`0233` [`0` bonus; P2 `公(こう)安(あん)` (“Public Safety”) `34/2,285` / `41` (`42` w/ `V19/i0101`) incl. div.; yrs `1/4,216`; Reze `0/2,346` live post-`V11/i0127` P1], `238` inst. `CM-I-0001`–`0238`) | `CM_CP17` |
+| CM-SA-001 No identities/events/ties admitted | **POPULATED_THROUGH_V24 (`CM-TX-0024`)** (`272` subjects `CM-S-0001`–`0272`; **`938` active directed ledger rows in `469` reciprocal row pairs** [not a count of individually evidenced directions or distinct dyads; `16` returning pairs + `CM-REL-0893`–`0940`, `12` `V24` placeholders `0898, 0900, 0902, 0904, 0906, 0910, 0918, 0920, 0924, 0926, 0927, 0938`; `0253`/`0254` retracted]) | Reconciled `CM_CP17`; close `CM-HO-0001` |
+| CM-SA-002 Time/knowledge/state continuity unknown | **POPULATED_THROUGH_V24 (`CM-TX-0024`)** (`350` knowledge `CM-K-0001`–`0350`, `308` active causal `CM-A-0001`–`0309` [`0103` retracted]; red `デンジーマン` (“Denjiman”) leg/tooth erasure & vomit reversal `i0032`–`0045`, CA self-injury loophole `i0094`, `ヨタカ` (“Nightjar”) guilt `i0102`–`0104`, `淘(とう)汰(た)` (“culling”) collapse `i0123`–`0125`, Pochita self-erasure reset `i0138`–`0141` restoring `死(し)` (“Death”) & post-reset Ch. 232; `0/164` scar remarks; `V12/i0031` `1/4,216`) | Reconciled `CM_CP17`; close `CM-HO-0001` |
+| CM-SA-003 Ordinary/relationship/opportunity coverage unknown | **POPULATED_THROUGH_V24 (`CM-TX-0024`)** (`233` ordinary `CM-O-0001`–`0233` [`0` bonus; P2 `公(こう)安(あん)` (“Public Safety”) `34/2,285` / `41` (`42` w/ `V19/i0101`) incl. div.; yrs `1/4,216`; Reze `0/2,346` live post-`V11/i0127` P1], `238` inst. `CM-I-0001`–`0238`) | Reconciled `CM_CP17`; close `CM-HO-0001` |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -94,6 +94,7 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 | CM-ST-H041 | 2026-12-29 | Appended `CM-JP-V23` (`CM-TX-0023`; [CM_JP_V23_READING.md](readings/CM_JP_V23_READING.md)) | Added `CM-S-0246`–`0257`, `CM-K-0321`–`0336`, `CM-A-0284`–`0297` (`296` active), `26` returning `CM-REL` pairs (upgrading `0671`) + `CM-REL-0831`–`0892` (`890` active directed ledger rows in `445` reciprocal row pairs [not a count of individually evidenced directions or distinct dyads]; `15` placeholders), `CM-O-0214`–`0223`, `CM-I-0214`–`0226`; `V01`–`V22` byte-identical |
 | CM-ST-H042 | 2026-12-29 | Applied `CM_CP16` (`V23` / `V01`–`V23`; [CM_CP16.md](checkpoints/CM_CP16.md); `0` new `CM-S`/`CM-REL` IDs) | Verified `257` subjects (`0001`–`0257`), `336` knowledge (`0001`–`0336`), `296` active causal (`0001`–`0297`), `890` active directed ledger rows in `445` reciprocal row pairs (`0` backfills needed; `V24` starts `CM-S-0258`, `CM-REL-0893`), `223` ordinary (`0` bonus; Part 2 `公(こう)安(あん)` (“Public Safety”) `34/2,121` explicit; Reze `0/2,182`), & `226` institutional via `161` `STILL_IMAGE` checks (`0` failed); `V01`–`V23` bodies byte-identical; cleared `V24` |
 | CM-ST-H043 | 2026-12-29 | Appended `CM-JP-V24` (`CM-TX-0024`; [V24](readings/CM_JP_V24_READING.md)) | Added `CM-S-0258`–`0272` (`0268` unnamed superior), `CM-K-0337`–`0350`, `CM-A-0298`–`0309` (`308` act.), `16` ret. + `CM-REL-0893`–`0940` (`938` active directed ledger rows in `469` reciprocal row pairs [not a count of individually evidenced directions or distinct dyads]; `12` placeholders), `CM-O-0224`–`0233`, `CM-I-0227`–`0238`; `V01`–`V23` intact |
+| CM-ST-H044 | 2026-12-29 | Applied final `CM_CP17` (`V01`–`V24`; [CM_CP17.md](checkpoints/CM_CP17.md); `0` new `CM-S`/`CM-REL`) | Audited `272` subjects (`0001`–`0272`; `0268` unmerged mole-absent `i0157`), `350` knowledge, `308` active causal, `938` active directed ledger rows in `469` reciprocal row pairs (`0` backfills; `CM-REL-0941+`), `233` ordinary (`公(こう)安(あん)` (“Public Safety”) `34/2,285`; Reze `0/2,346`), & `238` inst. via `186` `STILL_IMAGE` checks (`24/24` vols, `0` failed); `V01`–`V24` bodies byte-identical; cleared `CM-HO-0001` |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Accumulated State Records
 

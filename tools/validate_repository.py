@@ -11,7 +11,7 @@ import re
 import shlex
 import unicodedata
 from pathlib import Path, PurePosixPath
-from typing import Any, Mapping
+from typing import Any, Callable, Mapping
 from urllib.parse import unquote_to_bytes
 
 from character_index_core import (
@@ -44,6 +44,7 @@ from character_index_core import (
     validate_repository_path,
     validate_schema_document,
 )
+import stage_pages_site
 from generate_character_index import generated_output_errors, render_outputs
 from generate_reconstruction_index import (
     generated_output_errors as reconstruction_output_errors,
@@ -159,6 +160,9 @@ AUDIT_COMMIT_EXPRESSION = (
 )
 HOUSEKEEPING_WORKFLOW_PATH = ".github/workflows/global-index-housekeeping.yml"
 NIGHTLY_WORKFLOW_PATH = ".github/workflows/nightly-integration.yml"
+APPROVED_WORKFLOWS = {
+    AUDIT_WORKFLOW_PATH, HOUSEKEEPING_WORKFLOW_PATH, NIGHTLY_WORKFLOW_PATH, stage_pages_site.WORKFLOW,
+}
 GLOBAL_AUTOMATION_WRITE_PATHS = set(ROUTING_OUTPUTS)
 DJFW_TSV_WHITESPACE_ATTRIBUTE_RULE = (
     '"studies/doujinshi-fanwork-comparative-taxonomy/01 Project Registry and '
@@ -290,12 +294,11 @@ def validate_audit_workflow(
 ) -> list[str]:
     """Enforce content-read-only validation and an isolated exact-status reporter."""
 
-    expected = {AUDIT_WORKFLOW_PATH, HOUSEKEEPING_WORKFLOW_PATH, NIGHTLY_WORKFLOW_PATH}
     declared = set(policy.get("allowed_workflows", []))
     errors: list[str] = []
-    if declared != expected:
+    if declared != APPROVED_WORKFLOWS:
         errors.append(
-            "allowed_workflows must contain only the repository audit, global index housekeeper, and nightly integrator"
+            "allowed_workflows must contain only the repository audit, global index housekeeper, nightly integrator, and Pages publisher"
         )
     entry = snapshot.get(AUDIT_WORKFLOW_PATH)
     if entry is None:
@@ -337,7 +340,13 @@ def validate_audit_workflow(
         "audit_args+=(--discovery-branch-confinement)",
         'steps.validate.outputs.integration_state',
         'mkdir -p "${MANGA_ANIME_TEST_TMP}"',
-        'python tools/audit_execution.py --snapshot commit --commit "${AUDIT_COMMIT}" --report-json "${RUNNER_TEMP}/test-timings.json"',
+        'python tools/audit_execution.py --snapshot commit --commit "${AUDIT_COMMIT}" --scope auto --report-json "${RUNNER_TEMP}/test-timings.json"',
+        '            python tools/validate_repository.py "${audit_args[@]}"\n'
+        "            tests=0\n"
+        '            wait "${tests_pid}" || tests=$?\n'
+        '            cat "${RUNNER_TEMP}/tests.log"\n'
+        '            test "${tests}" -eq 0\n',
+        '            python tools/validate_repository.py "${audit_args[@]}"\n            run_tests\n          fi\n',
         '--timings-json "${RUNNER_TEMP}/audit-timings.json"',
     )
     for fragment in required_fragments:
@@ -535,7 +544,7 @@ def validate_global_index_automation(
         if fragment in text:
             errors.append(f"global index housekeeping workflow contains prohibited capability: {fragment}")
     declared = set(policy.get("allowed_workflows", []))
-    if declared != {AUDIT_WORKFLOW_PATH, HOUSEKEEPING_WORKFLOW_PATH, NIGHTLY_WORKFLOW_PATH}:
+    if declared != APPROVED_WORKFLOWS:
         errors.append("global index automation workflow inventory is not exact")
     return errors
 
@@ -575,6 +584,107 @@ def validate_nightly_integration(snapshot: GitSnapshot) -> list[str]:
             errors.append("nightly integration may only acquire and run the bound controller")
     except (ValueError, TypeError, AttributeError, UnicodeError, DomainError) as exc:
         errors.append(f"invalid nightly integration contract: {exc}")
+    return errors
+
+
+PAGES_BUILD_CONDITION = (
+    "github.repository == 'deep-blue-zero/anime-manga-ln-games-analysis' && github.ref == 'refs/heads/main' && "
+    "((github.event_name == 'workflow_dispatch' && github.actor == github.repository_owner) || "
+    "(github.event_name == 'workflow_run' && github.event.workflow_run.event == 'push' && "
+    "github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && "
+    "github.event.workflow_run.head_repository.full_name == github.repository))"
+)
+PAGES_ENVELOPE = {
+    "on": {"workflow_run": {"workflows": ["Repository audit"], "types": ["completed"], "branches": ["main"]},
+           "workflow_dispatch": None},
+    "permissions": {},
+    "concurrency": {
+        "group": "pages-${{ (github.event_name == 'workflow_dispatch' || github.event.workflow_run.event == 'push') "
+                 "&& 'production' || github.run_id }}",
+        "cancel-in-progress": False,
+    },
+    "env": {"SOURCE_SHA": "${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}"},
+}
+PAGES_PERMISSIONS = {
+    "build": {"contents": "read", "statuses": "read"},
+    "deploy": {"pages": "write", "id-token": "write"},
+    "verify": {},
+}
+# The build runs these in order: exact commit, audit, release checks, clean tree, staging.
+PAGES_BUILD_COMMANDS = (
+    'test "$(git rev-parse HEAD)" = "${SOURCE_SHA}"',
+    'select(.context == "Repository integration audit")',
+    'if [[ "${state}" != "success" ]]; then',
+    "python studies/pactrih-ethical-topology/scripts/build_atlas.py\n",
+    "python studies/pactrih-ethical-topology/scripts/validate_scores.py\n",
+    "python -m unittest discover -s studies/pactrih-ethical-topology/scripts/tests -p 'test_*.py'\n",
+    'test -z "$(git status --porcelain --untracked-files=all)"',
+    'python tools/stage_pages_site.py --commit "${SOURCE_SHA}" --output "${RUNNER_TEMP}/site"',
+)
+
+
+def validate_pages_publication(snapshot: GitSnapshot) -> list[str]:
+    """Keep Pages to audited main, the allowlisted bytes and least privilege; prove the site can be staged."""
+    errors: list[str] = []
+
+    def read(path: str) -> bytes:
+        entry = snapshot.get(path)
+        if entry is None or entry.mode != "100644":
+            raise ValueError(f"missing or not a regular file: {path}")
+        return entry.data
+
+    try:
+        # Staging every snapshot catches a release that could not be deployed before it merges.
+        stage_pages_site.render("0" * 40, read)
+        text = read(stage_pages_site.WORKFLOW).decode("utf-8", "strict")
+        workflow = _restricted_yaml_load(text.replace("\non:", '\n"on":'), stage_pages_site.WORKFLOW)
+        if set(workflow) != {"name", "jobs", *PAGES_ENVELOPE}:
+            errors.append("Pages workflow envelope is not exact")
+        for key, expected in PAGES_ENVELOPE.items():
+            if workflow.get(key) != expected:
+                errors.append(f"Pages workflow {key} differs from the approved contract")
+        jobs = workflow["jobs"]
+        if {name: job.get("permissions") for name, job in jobs.items()} != PAGES_PERMISSIONS:
+            errors.append("Pages jobs or their permissions differ from the approved contract")
+        if any(job.get("runs-on") != "ubuntu-24.04" or {"container", "services", "strategy", "defaults"} & set(job)
+               for job in jobs.values()):
+            errors.append("Pages jobs must run directly on the approved hosted runner")
+        build, deploy, verify = jobs["build"], jobs["deploy"], jobs["verify"]
+        if build.get("if") != PAGES_BUILD_CONDITION:
+            errors.append("Pages build must accept only a successful push audit of main or an owner dispatch on main")
+        if (deploy.get("needs") != "build" or "if" in deploy
+                or deploy.get("environment", {}).get("name") != "github-pages"):
+            errors.append("Pages deployment must follow the build and use the github-pages environment")
+        if verify.get("needs") != ["build", "deploy"]:
+            errors.append("Pages verification must follow the deployment")
+        for name, action in (("build", "actions/upload-pages-artifact"), ("deploy", "actions/deploy-pages"), ("verify", None)):
+            uses = [step["uses"] for step in jobs[name]["steps"] if "uses" in step]
+            pinned = len(uses) == 1 and re.fullmatch(re.escape(str(action)) + r"@[0-9a-f]{40}", uses[0])
+            if "uses" in jobs[name] or not (pinned if action else not uses):
+                errors.append(f"Pages {name} job may use only its approved action, pinned to a full commit SHA")
+        # A condition or tolerated failure on a build step could skip a check before the upload.
+        if (len(build["steps"]) != 5 or any("if" in step for step in build["steps"])
+                or "stage_pages_site.py" not in build["steps"][-2].get("run", "") or "uses" not in build["steps"][-1]):
+            errors.append("Pages build must run its four approved steps unconditionally, then upload")
+        if build["steps"][-1].get("with") != {"path": "${{ runner.temp }}/site"}:
+            errors.append("Pages may upload only the staged directory")
+        script, position = "\n".join(str(step.get("run", "")) for step in build["steps"]), 0
+        for command in PAGES_BUILD_COMMANDS:
+            found = script.find(command, position)
+            if found < 0:
+                errors.append(f"Pages build is missing a required check or runs it out of order: {command.strip()}")
+            else:
+                position = found
+        current, publish = deploy["steps"]
+        if ('if [[ "${head}" != "${SOURCE_SHA}" ]]; then' not in current.get("run", "")
+                or publish.get("if") != "steps.current.outputs.current == 'true'" or "with" in publish):
+            errors.append("Pages must deploy only the current head of main")
+        for fragment in ("secrets.", "pull_request", "inputs.", "continue-on-error", "|| exit 0", "set +e",
+                         "git push", "git commit", "git add", "--write"):
+            if fragment in text:
+                errors.append(f"Pages workflow contains prohibited capability: {fragment}")
+    except (AttributeError, KeyError, TypeError, ValueError, UnicodeError, DomainError) as exc:
+        errors.append(f"invalid Pages publication contract: {exc}")
     return errors
 
 
@@ -2100,7 +2210,8 @@ def _validate_run_admission(
 
 
 def _completed_publication_previous(
-    snapshot: GitSnapshot, prefix: str, entrypoint: str, classification: Mapping[str, Any]
+    snapshot: GitSnapshot, prefix: str, entrypoint: str, classification: Mapping[str, Any],
+    unchanged_on_main: Callable[[str, Any], bool],
 ) -> tuple[Any, list[str]]:
     """Recover an exact historical completion without trusting a mutable label."""
     path = prefix + PROOF_NAME
@@ -2127,6 +2238,8 @@ def _completed_publication_previous(
         if transition:
             raise DomainError("completion proof has no valid active-to-completed transition: " + "; ".join(transition))
 
+        legacy_paths: set[str] = set()
+
         def readings(view: GitSnapshot) -> dict[str, bytes]:
             result = {}
             for name, entry in view.entries.items():
@@ -2134,17 +2247,32 @@ def _completed_publication_previous(
                     classified, fallback, failures = _is_substantive_sequential_artifact(
                         name, entry, classification,
                     )
-                    if failures or fallback:
+                    if failures:
                         raise DomainError("completion proof cannot classify historical/current Markdown: " + name)
                     if classified:
                         if not entry.qualifies_as_evidence:
                             raise DomainError("completion proof reading is not a regular blob: " + name)
+                        if fallback:
+                            legacy_paths.add(name)
                         result[name] = entry.data
             return result
 
         frozen, candidate = readings(completed), readings(snapshot)
         if not frozen or frozen != candidate:
             raise DomainError("completion proof reading set or bytes differ from the completed snapshot")
+
+        # Sections 3.9.3–4: keep untyped readings in both sets. Only an
+        # omitted field on the exact activation and admission-base blob is safe.
+        if legacy_paths:
+            activation = GitSnapshot.from_commit(
+                snapshot.root, PROJECT_INITIATION_BASELINE, paths=legacy_paths,
+            )
+            for name in sorted(legacy_paths):
+                entry = snapshot.entries[name]
+                front = _yaml_front_matter(entry.data, name)
+                if (front is None or "artifact_type" in front
+                        or activation.get(name) != entry or not unchanged_on_main(name, entry)):
+                    raise DomainError("unverified legacy reading in completion proof: " + name)
         return active, []
     except (DomainError, UnicodeError, ValueError, TypeError) as exc:
         return None, [f"{path}: invalid completed-run publication proof: {exc}"]
@@ -2376,8 +2504,14 @@ def validate_project_initiation_gate(
     authority: AuthorityGraph | None = None,
     *,
     check_evaluation_closeout: bool = False,
+    comparison: str | None = None,
 ) -> list[str]:
-    """Enforce the prospective project-initiation gate without rewriting legacy roots."""
+    """Enforce the prospective project-initiation gate without rewriting legacy roots.
+
+    ``comparison`` is the main commit that admissions, seals and releases are
+    judged against; see ``initiation_comparison_commit``. Without it they use
+    main's tip, or its first parent when the snapshot is that tip.
+    """
 
     errors: list[str] = []
     if control is None:
@@ -2408,9 +2542,10 @@ def validate_project_initiation_gate(
         )
         base_seals: dict[str, tuple[str, dict[str, str]]] = {}
         releases: dict[str, tuple[str, dict[str, str]]] = {}
+        comparison = None
     else:
-        base_seals = _base_run_closure_seals(snapshot.root, base_commit)
-        releases = _base_run_closure_releases(snapshot.root, base_commit)
+        base_seals = _base_run_closure_seals(snapshot.root, comparison or base_commit)
+        releases = _base_run_closure_releases(snapshot.root, comparison or base_commit)
     current_seals_by_prefix: dict[str, Mapping[str, Any]] = {}
 
     rows: list[tuple[str, Mapping[str, Any]]] = []
@@ -2441,13 +2576,13 @@ def validate_project_initiation_gate(
     admission_tree: dict[str, tuple[str, str]] = {}
     prior_rows: dict[str, list[Mapping[str, Any]]] = {}
     history = None
-    comparison = None
     if base_commit is not None:
         try:
-            comparison = (
-                run_git(snapshot.root, "rev-parse", base_commit + "^1").decode().strip()
-                if snapshot.identity == base_commit else base_commit
-            )
+            if comparison is None:
+                comparison = (
+                    run_git(snapshot.root, "rev-parse", base_commit + "^1").decode().strip()
+                    if snapshot.identity == base_commit else base_commit
+                )
             raw = run_git(snapshot.root, "ls-tree", "-r", "-z", "--full-tree", comparison)
             for item in raw.split(b"\0"):
                 if item:
@@ -2620,7 +2755,7 @@ def validate_project_initiation_gate(
                         and ("run_state" not in prior_state or (
                             isinstance(prior_run, str) and prior_run in TERMINAL_RUN_STATES))):
                     proved_previous, proof_errors = _completed_publication_previous(
-                        snapshot, project_prefix, entrypoint, classification,
+                        snapshot, project_prefix, entrypoint, classification, unchanged_on_main,
                     )
                     errors.extend(proof_errors)
                     if proved_previous is not None:
@@ -4261,6 +4396,28 @@ def _reconstruction_integration_base(root: Path, target: str | None, kind: str) 
     return base
 
 
+def initiation_comparison_commit(root: Path, kind: str, commit: str | None) -> str | None:
+    """Return the main commit that a snapshot's run state and seals are judged against.
+
+    A branch is compared with the main it already contains, so another project's
+    newer history on main cannot fail it. A commit already on main is compared
+    with its first parent, however far main has advanced since. Protected main
+    accepts only an up-to-date head, for which this is main's tip.
+    """
+
+    target = _reconstruction_target_commit(root, kind, commit)
+    main_commit = _run_closure_base_commit(root)
+    if kind != "commit" and target is not None and main_commit is not None:
+        try:
+            merging = run_git(root, "rev-parse", "--verify", "-q", "MERGE_HEAD^{commit}").decode("ascii").strip()
+        except DomainError:
+            merging = None
+        if merging is not None:
+            # A merge being prepared already contains the main it is merging.
+            return run_git(root, "merge-base", main_commit, target, merging).decode("ascii").strip()
+    return _reconstruction_integration_base(root, target, kind)
+
+
 def _reconstruction_delta_paths(root: Path, kind: str, base: str, commit: str | None) -> set[str]:
     if kind == "commit":
         args = ["diff", "--name-only", "--no-renames", "-z", base, str(commit), "--"]
@@ -4629,6 +4786,7 @@ def main() -> int:
             errors.extend(timer.call("audit_workflow", validate_audit_workflow, snapshot, policy))
             errors.extend(timer.call("housekeeping", validate_global_index_automation, snapshot, policy))
             errors.extend(timer.call("nightly_contract", validate_nightly_integration, snapshot))
+            errors.extend(timer.call("pages_contract", validate_pages_publication, snapshot))
             errors.extend(timer.call("whitespace_exceptions", validate_named_whitespace_exceptions, snapshot, policy))
             # One authority graph serves every consumer of this snapshot; each
             # builds its own only when called outside a validator run.
@@ -4659,6 +4817,7 @@ def main() -> int:
                             project_gate_control,
                             authority,
                             check_evaluation_closeout=args.phase == "current",
+                            comparison=initiation_comparison_commit(root, kind, commit),
                         )
                     )
                 except DomainError as exc:
