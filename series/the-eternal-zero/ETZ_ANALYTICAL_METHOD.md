@@ -4,10 +4,10 @@ series: the-eternal-zero
 artifact_id: ETZ_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ETZ-G1
-version: "1.2"
+version: "1.3"
 status: canonical
-authority_scope: "INITIAL manga method for one source lane; no narrative findings"
-source_boundary: "Japanese manga volumes 01-05 metadata verified; no narrative admission or inspection"
+authority_scope: "Manga method for one source lane; procedure only, no narrative findings"
+source_boundary: "Japanese manga volumes 01-05 bound; volume 01 read; volumes 02-05 unread"
 canonical_home: series/the-eternal-zero/ETZ_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -19,7 +19,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Read the supplied edition
 
-The source is the Japanese manga edition of 永遠の0, volumes 1–5, creator metadata 百田尚樹/須本壮一. [The source inventory](ETZ_SOURCE_INVENTORY.md) separates what is listed from what has been inspected. When the run opens, only covers, contents pages, credits and colophons have been inspected, for the edition check, and a few pages of volume 01 for legibility. The metadata gives one creator string and no roles; the roles recorded in the inventory come from the volumes' own credits.
+The source is the Japanese manga edition of 永遠の0, volumes 1–5, creator metadata 百田尚樹/須本壮一. [The source inventory](ETZ_SOURCE_INVENTORY.md) separates what is listed from what has been inspected. When the run opened, only covers, title pages, credits and colophons had been inspected, for the edition check, and a few pages of volume 01 for legibility; the inventory lists what has been read since. The metadata gives one creator string and no roles; the roles recorded in the inventory come from the volumes' own credits.
 
 This method analyzes the supplied volumes. A prose novel and a film of the same title exist; that is outside knowledge, and neither is supplied. The method does not import the novel, the film, any other adaptation, a translation, magazine serialization, an outside synopsis, a review, a wiki, an interview, the author's public statements or the work's reception. Where an analyst has read the novel, seen the film or met descriptions of the work, its author or the debates about it, they disclose that exposure before each unit and test their reading against it as a contamination risk, not as evidence. The novel is the nearest and strongest risk: it can supply a scene, a line, a motive or an outcome that the manga presents differently or not at all.
 
@@ -29,7 +29,7 @@ The [architecture](ETZ_SYNTHESIS_ARCHITECTURE.md) defines where findings accumul
 
 The title is 永遠の0. 永遠 means eternity or permanence; 0 is the numeral zero, written as an ASCII digit in the import record and as a full-width ０ in the embedded volume titles. The English title, The Eternal Zero, is the label on the Drive folder and import records. A common outside association of 0 in a Pacific War setting is the Imperial Japanese Navy's Type 0 carrier fighter (零式艦上戦闘機, often called the Zero). That association is outside knowledge. What 0 names in the work (an aircraft, a person, a number, a nickname, a state, several of these or something else), and what is eternal, are open questions for the pages to answer.
 
-The setting is expected, from outside knowledge only, to involve the Pacific War and naval aviation. The first-volume review confirms, revises or retires the homes that serve that expectation. Never treat the title's associations, the English label or general knowledge of the period as a fact of this work. Record what the pages claim and what they show.
+The setting was expected, from outside knowledge only, to involve the Pacific War and naval aviation. The [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed the homes that serve that expectation from the pages of volume 01. Each volume adds at least one line to the running list of ゼロ, 零, 0 and 永遠 in the history ledger, even when none is printed. Never treat the title's associations, the English label or general knowledge of the period as a fact of this work. Record what the pages claim and what they show.
 
 ## Historical-context boundary
 
@@ -59,9 +59,9 @@ Before each unit, disclose prior exposure, including the novel, the film and gen
 
 ## Time layers, accounts and causality
 
-Record the time layer of every scene: the depicted time (with the source layer of each date or period marker) and, where the work has a later frame, the time from which it is told or recalled. Whether the work has one layer or several is unverified; the field exists because any work set in a historical period may be framed from a later time. A recalled scene is dated to its depicted time and to the horizon at which the reader receives it, and its teller is recorded.
+Record the time layer of every scene: the depicted time (with the source layer of each date or period marker) and, where the work has a later frame, the time from which it is told or recalled. Volume 01 has several layers. The layer names the depicted place and time as the pages give them; the teller, or the absence of one, is a separate field, so that two tellers of the same place and time can be compared. A recalled scene is dated to its depicted time and to the horizon at which the reader receives it, and its teller is recorded.
 
-Where a character gives an account of the past (an event, a person, a death, a decision), record it as an account: who tells it, to whom, in which time layer, what the teller witnessed versus heard, the teller's stated and possible motives, what the account leaves out, and whether the page shows the event or only reports it. An account is the teller's version. It does not become the work's fact by vividness, by being drawn as a scene, by repetition or by the teller's confidence. Where accounts of the same past differ, keep each with its teller and horizon; do not harmonize them, and do not use the novel or general history to choose between them. A person known only through others' accounts is recorded as ACCOUNT_ONLY at that horizon.
+Where a character gives an account of the past (an event, a person, a death, a decision), record it as an account: who tells it, to whom, in which time layer, what the teller witnessed versus heard, the teller's stated and possible motives, what the account leaves out, and whether the page shows the event or only reports it. An account is the teller's version. It does not become the work's fact by vividness, by being drawn as a scene, by repetition or by the teller's confidence. Join what one teller says to one audience on one occasion as a single sitting. Mark a drawing inside a telling that holds more than the teller says; it is not a second witness. Where a second version of an event exists, or a told event leaves its deciding fact unknown, open a contested-event record. Where accounts of the same past differ, keep each with its teller and horizon; do not harmonize them, do not read the difference as change in the person described, and do not use the novel or general history to choose between them. A person known only through others' accounts is recorded as ACCOUNT_ONLY at that horizon.
 
 Explain each consequential sequence in connected prose: the entering situation, named actors' perceived stakes, knowledge, rank, orders, resources and options, the choice or constraint, and the consequence. Keep apart what happened, what a character knows or believes happened, and what the reader has been shown. Orders, duty and institutional pressure are constraints to describe, not explanations that end analysis; record who gave an order, who received it, what discretion the page shows, and what the person did.
 
@@ -83,7 +83,7 @@ For page form, record panel shape, count and order, page turns, spreads, establi
 
 ## Locators, inspection and claim revision
 
-Use `ETZ-JP-V01-W01 / V01 / Ch.<verified label or UNKNOWN> / i0001 / p<visible label or NONE> / panel <n> / balloon <n>`. One-based image occurrence follows the bound EPUB order, including apparatus. Panel numbers follow inspected reading order, with ambiguity stated. Apparatus pages carry the suffix `/ apparatus` after their image occurrence. Crops retain the full-page parent and coordinates. Ranges use `i0001–i0004`; a sound effect or other lettering outside a balloon is `lettering <n>`.
+The full form is `ETZ-JP-V01-W01 / V01 / Ch.<verified label or UNKNOWN> / i0001 / p<visible label or NONE> / panel <n> / balloon <n>`, where `p` is the printed page. The working form is `V02 c8 i0012 panel 3`; the volume may be left out only inside that volume's own reading and tables. `p` for a panel occurs in volume 01 records only and is not used in new ones. Chapter numbers are the printed ones, which run on across volumes; a plate after the last scene belongs to the chapter it closes. One-based image occurrence follows the bound EPUB order, including apparatus. Panel numbers follow inspected reading order, with ambiguity stated. Apparatus pages carry the suffix `/ apparatus` after their image occurrence. Crops retain the full-page parent and coordinates. Ranges use `i0001–i0004`; a sound effect or other lettering outside a balloon is `lettering <n>`.
 
 Inspect pages at native size and never support a claim from a reduced page; use an enlarged crop for small print or ruby. Give every image one review state: REVIEWED_MATERIAL, NO_MATERIAL_ADDITION, DUPLICATE, EXCLUDED (with the reason) or UNRESOLVED_READABILITY. Unreadable or uninspected detail is listed as a gap and is not inferred.
 
@@ -97,7 +97,7 @@ Each major thesis records support, inferential warrant, strongest counterreading
 
 Apply the [standing source-reading configuration](ETZ_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading) at the authorized frontier. Its transaction records the independent findings and the principal's adjudication alongside coverage, claim revisions and remaining gaps.
 
-A future `readings/ETZ_VNN_DEEP_READING.md` carries `artifact_type: deep_reading` only under an authorized run. It contains witness/admission/coverage, exposure and entering state, the current-unit story synopsis, governing and rival theses, connected causal prose for consequential sequences, named character and directed relationship changes, knowledge, rank and role, whereabouts and vital-status changes, time-layer and account records, depicted-history and action records with their channels, framing records with rival readings, open questions and their state, ordinary and Japanese expression, page form, counterreadings, claim and forecast changes, an exact ledger-update manifest and exit uncertainty.
+A future `readings/ETZ_VNN_DEEP_READING.md` carries `artifact_type: deep_reading` only under an authorized run. It contains witness/admission/coverage, exposure and entering state, the current-unit story synopsis, governing and rival theses, connected causal prose for consequential sequences, named character and directed relationship changes, knowledge, rank and role, whereabouts and vital-status changes, time-layer and account records, depicted-history and action records with their channels, framing records with rival readings, open questions and their state, ordinary and Japanese expression, page form, counterreadings, claim and forecast changes by ID, an exact ledger-update manifest and exit uncertainty. From volume 02 the claims table stands only in the claim ledger, and the sections on people, knowledge, history, framing, register and form give what is new, changed or contrary instead of retelling the sequences. A new teller's account is first set out by itself; a section **Against earlier accounts** then takes each contested event in turn, without choosing a version. Material forecasts made in frozen range notes enter the claim ledger with their outcomes, failures included.
 
 Update source, person/relationship, history/account/page-form and claim records and the current state together with acceptance. A justified "no material change" stays in the reading manifest rather than filler rows.
 

@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V01_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 01; not the final integrated authority"
 source_boundary: "ETZ-JP-V01-W01, 208 of 208 images; unit-end spoilers; no later volume"
@@ -553,3 +553,9 @@ Hasegawa has said what he had never said, and to one listener. He remains alone,
 Three things would change this reading most. A different account of the parachute killing, and of the fight before it, could turn ETZ-C0005, ETZ-C0006 and ETZ-C0025 round. A statement about the gate scene's teller would settle ETZ-C0008 to ETZ-C0010 and with them the reading of the first chapter. Any page that says how Miyabe came to his last flight would test ETZ-C0001, which at present rests on a contrast between what he said at Rabaul and what others report of his death. Between the two lie at least two years of which the volume tells nothing about him.
 
 Confidence is highest where words are printed and the speaker is fixed, and lowest in the first chapter's airmen, who have no teller. The reading has been made with knowledge of the work's reputation in the background. Where it leans toward Miyabe, a later reader should press hardest.
+
+## Errata
+
+Added 2026-12-30 with the [first-volume review](../audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md). The text above stands as accepted.
+
+- **Sequence 9, first paragraph.** "The join lies behind a page turn" is wrong. The first fight ends on i0162 and the second begins on i0163, and these two pages face each other. The turn comes after i0163 and hides the act on i0164, as the next paragraph says. The conclusion is unchanged.

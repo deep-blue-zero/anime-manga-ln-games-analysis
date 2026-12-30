@@ -4,10 +4,10 @@ series: the-eternal-zero
 artifact_id: ETZ_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ETZ-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; no narrative admission"
+source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; volume 01 admitted and read"
 canonical_home: series/the-eternal-zero/ETZ_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -77,7 +77,7 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ETZ-SRC-01 | Five packages bound; volume 01 read, volumes 02–05 unread | No narrative claim beyond volume 01 |
 | ETZ-SRC-02 | Witness binding and image order VERIFIED 2026-12-30; chapter starts mapped by position, labels sealed | Confirm printed chapter labels as each volume is read |
 | ETZ-SRC-03 | Credited roles, publisher and first printings VERIFIED 2026-12-30 from title pages and colophons (`ETZ-ED-01`) | Read from each volume's credits and colophon on first inspection |
-| ETZ-SRC-04 | Pacific War setting, naval aviation, time layers and account structure are unverified expectations | First-volume architecture review confirms, revises or simplifies the affiliation, time-layer, account and action homes |
+| ETZ-SRC-04 | CLOSED 2026-12-30: volume 01 shows a wartime setting with naval aviation, several time layers and one long account; the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed the homes that serve them | Later volumes are read for what they add or change |
 | ETZ-SRC-05 | What 0 names is open after volume 01: one printed use of ゼロ, not linked to the title | Establish its referent, if any, from inspected pages; never from the outside association |
 | ETZ-SRC-06 | Covers, title pages and end matter classified 2026-12-30; volume 05's count explained by its ten chapters; other apparatus unclassified | Separate covers, colour inserts, tables of contents, maps, diagrams, character introductions, epigraphs, notes, afterwords, source credits, bonus pages and previews, with spoiler horizons |
 | ETZ-SRC-07 | Reading order and facing pages VERIFIED from the packages 2026-12-30; a pixel measurement finds colour only on the five covers; drawn spreads confirmed for volume 01 | Verify drawn spreads volume by volume before any spread or page-turn claim |

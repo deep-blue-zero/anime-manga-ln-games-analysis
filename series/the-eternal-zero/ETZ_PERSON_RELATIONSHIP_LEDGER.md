@@ -4,9 +4,9 @@ series: the-eternal-zero
 artifact_id: ETZ_PERSON_RELATIONSHIP_LEDGER
 artifact_type: character_relationship_ledger
 generation: ETZ-G1
-version: "1.2"
+version: "1.3"
 status: canonical
-authority_scope: "Typed identity and affiliation, state, knowledge, whereabouts and vital-status, directed-edge, expression and qualification schemas; zero findings"
+authority_scope: "Typed identity and affiliation, state, knowledge, whereabouts and vital-status, directed-edge, expression and qualification schemas, a current index and the accepted volume 01 records; no qualification and no character model"
 source_boundary: "ETZ-JP-V01-W01 read in full; volumes 02-05 bound, not admitted"
 canonical_home: series/the-eternal-zero/ETZ_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
@@ -21,6 +21,7 @@ do_not_use_as_current_authority: false
 | Admitted / inspected volumes | 1 / 1 |
 | Established people / affiliation / state / knowledge / whereabouts and vital-status events | 32 / 26 / 39 / 34 / 30 |
 | Directed edges / Japanese or ordinary samples | 50 / 45 |
+| Current index | End of volume 01: 17 lines for 18 persons, 4 contested events |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Heightened rendering, a teller's account of someone, a rank or uniform, the novel, the film, outside biography of a real person or an outside summary cannot substitute for person-level evidence.
@@ -29,13 +30,15 @@ Each record links full causal prose and exact witness support. Heightened render
 
 **Identity:** `subject_key | source_name (printed script) | reading (kana or UNKNOWN) | reading_evidence (RUBY/LISTING_IN_EDITION/NONE + locator) | latin_form (VERIFIED_OFFICIAL/PROJECT_TRANSLITERATION/NONE + basis) | name_conflicts | preferred_name | descriptive_handle_before_naming | nicknames/aliases/disclosure_points | REAL_PERSON_NAMED_ON_PAGE/FICTIONAL_OR_UNMARKED | presence_by_horizon (DIRECT/ACCOUNT_ONLY/BOTH) | time_layers_present | first_locator | identity_uncertainty | confidence`. Immutable ETZ-P0001-style project keys are assigned only after inspection; they are not global discovery IDs. A subject whose name or identity is withheld keeps one key from first appearance, with the naming recorded as a disclosure point. REAL_PERSON_NAMED_ON_PAGE records only that the page names a person the analyst recognizes as historical; the record and every claim about that person concern the work's portrayal, and outside biography is an OUTSIDE_CONTEXT note at most. ACCOUNT_ONLY marks a person who, at that horizon, reaches the reader only through others' accounts. A later revelation that two figures are one, or one figure is two, is a correction with history, not a silent merge.
 
-**Affiliation:** `event_id | subject | unit/chapter/horizon | time_layer | event_time | rank/unit/role/posting_as_presented | channel (caption, dialogue, document, uniform or insignia as drawn, apparatus) | prior_event | change (ENLISTMENT, POSTING, TRANSFER, PROMOTION, DEMOTION, DISCHARGE, CIVILIAN_ROLE, OTHER) | locators/claims`. Rank, unit and role are the page's; insignia read from the drawing are recorded with confidence and never resolved from outside knowledge.
+**Rows drawn from accounts.** In affiliation, state and directed-relationship records, a row drawn from an account names its teller. `prior` links rows of one teller, or rows the pages show directly; two tellers' differing pictures of a person are never chained as development. Where the difference concerns one event, the rows cite its contested-event record (`ETZ-EV-nnnn`) in the [history ledger](ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md#record-schemas).
+
+**Affiliation:** `event_id | subject | unit/chapter/horizon | time_layer | event_time | rank/unit/role/posting_as_presented | channel (caption, dialogue, document, uniform or insignia as drawn, apparatus) | entry_mode (APPLIED/CALLED_UP/ORDERED/UNSTATED), what it was for and who says so | prior_event | change (ENLISTMENT, TRAINING, POSTING, TASK, TRANSFER, PROMOTION, DEMOTION, DISCHARGE, CIVILIAN_ROLE, OTHER) | locators/claims`. Rank, unit and role are the page's; insignia read from the drawing are recorded with confidence and never resolved from outside knowledge. The entry mode belongs to the one entry, course or task it is stated for and is not carried over to another. A first sighting without a change belongs in the identity row. Rank, unit and service words follow the term table of the history ledger.
 
 **State:** `event_id | subject | unit/chapter/horizon | time_layer | event_time | valid_from/until | prior_event | proposition | disposition/development/temporary_condition/circumstance_induced | trigger/stakes/constraints (including orders) | evidence_layer/confidence | heightened_rendering_flag | change_cause | supporting_locators | counterevidence/alternative | claims/full_reading_anchor`. Change cause: DISPOSITION, KNOWLEDGE, RELATIONSHIP, CONTEXT, ROLE, ORDERS, CIRCUMSTANCE, LOSS, AGE, REVEALED_NOT_NEW, UNRESOLVED. ORDERS marks a change the pages attribute to an order or institutional demand, kept apart from the person's own choice until the page shows how the two relate. CIRCUMSTANCE marks injury, exhaustion, hunger or the strain of combat. LOSS marks a change following a death, disappearance or parting, with the vital-status record linked. AGE marks a person shown at different ages across time layers; a person in a later frame and the same person in a recalled scene keep separate state events.
 
 **Knowledge:** `event_id | subject | proposition | KNOWS/BELIEVES/SUSPECTS/UNAWARE/MISINFORMED/UNKNOWN | how_acquired (witnessed, told, account, letter or document, inferred) | event_time | time_layer | disclosure_unit | reader_horizon | source_layer/confidence | prior_event | locators/claims`. UNAWARE and MISINFORMED require diagnostic evidence; silence is not proof. A belief formed from an account links the account record.
 
-**Whereabouts and vital status:** `event_id | subject | unit/chapter/horizon | time_layer | event_time | place_as_shown_or_named | PRESENT/ABSENT/MISSING/BELIEVED_MISSING_BY/DEAD_SHOWN/DEAD_REPORTED_BY/SURVIVED_SHOWN/SURVIVED_REPORTED_BY/UNKNOWN | whose_account | evidence_layer/confidence | prior_event | account/action records | locators/claims`. A person reported dead, missing or surviving by one character is DEAD_REPORTED_BY, BELIEVED_MISSING_BY or SURVIVED_REPORTED_BY that character until the pages show it. A person not seen again is UNKNOWN, not dead. The manner of a death, as shown or as reported, is linked to the action or account record, never filled from the novel, the film or history.
+**Whereabouts and vital status:** `event_id | subject | unit/chapter/horizon | time_layer | event_time | place_as_shown_or_named | PRESENT/ABSENT/MISSING/BELIEVED_MISSING_BY/DEAD_SHOWN/DEAD_REPORTED_BY/SURVIVED_SHOWN/SURVIVED_REPORTED_BY/UNKNOWN | whose_account | evidence_layer/confidence | prior_event | account/action records | locators/claims`. A person reported dead, missing or surviving by one character is DEAD_REPORTED_BY, BELIEVED_MISSING_BY or SURVIVED_REPORTED_BY that character until the pages show it. A person not seen again is UNKNOWN, not dead. An unknown whereabouts is recorded here only, not as an action. The manner of a death, as shown or as reported, is linked to the action or account record, never filled from the novel, the film or history.
 
 **Directed relationship:** `event_id | from | to | unit/chapter/horizon | time_layer | expressed_position | shown_conduct | recipient_response | inferred_state/confidence | rank/age/kinship/dependence/knowledge_asymmetry | prior_edge | counterevidence/alternative | claims/reading/locators`. Reverse edges need independent support; no reciprocal state is filled automatically. Rank, kinship or service in the same unit does not by itself establish respect, loyalty, affection or resentment in either direction. An edge reported only through a third party's account is recorded with that teller.
 
@@ -45,11 +48,11 @@ Each record links full causal prose and exact witness support. Heightened render
 
 Event IDs run `ETZ-AF0001` for affiliation, `ETZ-ST0001` for state, `ETZ-K0001` for knowledge, `ETZ-W0001` for whereabouts and vital status, `ETZ-E0001` for directed relationships, `ETZ-S0001` for samples and `ETZ-QL0001` for qualification.
 
-Records stand by volume at the end of this file.
+The current index stands before the records; the records stand by volume at the end of this file.
 
 ## Updates, corrections and coverage
 
-Append material records with each accepted volume. Stable IDs and first disclosure horizons survive. Current indexes route latest IDs by subject, direction, time layer and horizon without replacing history. Correct through `correction_id | prior_record | date | old/new | source_basis | affected_claims`; interpretive changes enter claim history.
+Append material records with each accepted volume. Stable IDs and first disclosure horizons survive. The current index is rewritten at each acceptance. It has one line for each principal person and each contested event, with the latest IDs by teller, claims, questions and reading section, and it replaces no history. One fact has one home row. Other tables cite its ID and add only the field that is their own. Correct through `correction_id | prior_record | date | old/new | source_basis | affected_claims`; interpretive changes enter claim history. New rows use the locator form of the [history ledger](ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md#channel-and-update-rules). The fields amended on 2026-12-30 apply from volume 02; volume 01 rows keep their accepted form.
 
 Coverage controls change only with `event_id | date | old/new | unit_scope | evidence_routes | remaining_gap | role`. No-change belongs in the reading manifest unless the absence itself matters. At checkpoints, check ordinary, duty and combat contexts, interlocutor and rank variety, time layers, source layers, knowledge, affiliation, whereabouts and vital states at their own horizons, people known only through accounts, and contradictory cases.
 
@@ -58,6 +61,44 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 | ETZ-PH-001 | 2026-12-11 | Initialized identity, affiliation, state, knowledge, whereabouts and vital-status, directed-edge, expression and qualification schemas | No person, relationship, affiliation, whereabouts or loss finding |
 | ETZ-PH-002 | 2026-12-30 | Added name-evidence fields, sample kind and event ID patterns after the independent foundation review | Schema only; no finding |
 | ETZ-PH-003 | 2026-12-30 | Added the volume 01 records with the accepted reading | First person, relationship and expression records |
+| ETZ-PH-004 | 2026-12-30 | Amended the schemas after the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md): entry mode, tellers named in rows drawn from accounts, no chain across tellers, one home row for each fact; added the current index | Volume 01 rows unchanged |
+
+## Current index
+
+State at the end of volume 01. The index is rewritten at each acceptance; the records below it stay as they are. "Latest rows" names the newest row of each kind that carries a person's position, set out by the teller who gives it; "shown" marks rows that the pages show without a teller. Reading sections are those of the [volume 01 reading](readings/ETZ_V01_DEEP_READING.md). Persons without a line here are reached through their identity row and the records that cite it.
+
+### Persons
+
+| Person | Name as printed | At the end of volume 01 | Latest rows, by teller | Claims | Questions | Reading section |
+|---|---|---|---|---|---|---|
+| ETZ-P0001, Miyabe | 宮部久蔵 | Dead in every account; nothing is told of the time between the escort and his death | Kentaro's voice: ETZ-AF0002, ETZ-W0008. The living grandfather: ETZ-W0002, ETZ-W0009. Hasegawa: ETZ-AF0003 to ETZ-AF0005, ETZ-ST0001, ETZ-ST0002, ETZ-ST0005 to ETZ-ST0007, ETZ-W0006, ETZ-W0010, ETZ-E0005, ETZ-E0006, ETZ-E0008, ETZ-E0009. From several voices: ETZ-AF0006. Shown: ETZ-W0030 | ETZ-C0001, ETZ-C0003, ETZ-C0005 to ETZ-C0008, ETZ-C0013 to ETZ-C0015, ETZ-C0024 to ETZ-C0026 | ETZ-Q0002 to ETZ-Q0006, ETZ-Q0008, ETZ-Q0014, ETZ-Q0016, ETZ-Q0017 | People, Miyabe |
+| ETZ-P0002, Kentaro | 佐伯健太郎 | Alone on a wet path; can no longer run away from the search; knows what Keiko has not heard | Shown: ETZ-AF0018, ETZ-ST0032, ETZ-K0029, ETZ-W0029, ETZ-E0030, ETZ-E0037, ETZ-E0039, ETZ-E0050. 麻衣子: ETZ-K0032 | ETZ-C0011, ETZ-C0018, ETZ-C0019, ETZ-C0032 | ETZ-Q0006, ETZ-Q0013 | People, Kentaro |
+| ETZ-P0003, Keiko | 慶子 | On a park bench; a little disappointed in Miyabe; pities Hasegawa | Shown: ETZ-AF0019, ETZ-ST0036, ETZ-K0028, ETZ-K0029, ETZ-K0034, ETZ-W0029, ETZ-E0032, ETZ-E0034, ETZ-E0038, ETZ-E0041 | ETZ-C0002, ETZ-C0018, ETZ-C0021, ETZ-C0026, ETZ-C0032 | ETZ-Q0011, ETZ-Q0013, ETZ-Q0016 | People, Keiko |
+| ETZ-P0004, Hasegawa | 長谷川, formerly 石岡梅男 | Alone in his house; has told Kentaro what he says he told no one before; has not withdrawn the charge | His own word: ETZ-AF0016, ETZ-ST0021, ETZ-W0017, ETZ-K0023 to ETZ-K0025, ETZ-E0014, ETZ-E0025, ETZ-E0028. Shown: ETZ-ST0023, ETZ-ST0024, ETZ-W0018, ETZ-E0027. Keiko's summary: ETZ-AF0011 | ETZ-C0003, ETZ-C0004, ETZ-C0015 to ETZ-C0017, ETZ-C0025, ETZ-C0027 to ETZ-C0029, ETZ-C0031, ETZ-C0032 | ETZ-Q0012, ETZ-Q0014, ETZ-Q0015 | People, Hasegawa |
+| ETZ-P0005, the living grandfather | none | Alive; has broken his silence and asked pardon | Shown: ETZ-ST0037, ETZ-E0040. Kentaro: ETZ-W0025. His own word: ETZ-K0001 | ETZ-C0014 | ETZ-Q0010 | People, the living grandfather |
+| ETZ-P0006, the grandmother | none | Dead six years before the search | Kentaro: ETZ-AF0026, ETZ-W0024 | — | ETZ-Q0010 | People, the living grandfather |
+| ETZ-P0007, the siblings' mother | none | Alive; wonders what her father was like | Keiko: ETZ-K0003, ETZ-W0026, ETZ-E0043 | — | ETZ-Q0010 | People, the living grandfather |
+| ETZ-P0008, 麻衣子 | 麻衣子 | On the telephone only; encourages Kentaro | Shown: ETZ-ST0039, ETZ-K0032, ETZ-K0033, ETZ-E0049 | — | — | People, 麻衣子 |
+| ETZ-P0009 and ETZ-P0010, the couple at the gate | none | Walk away together after the report about their son | Shown: ETZ-ST0009, ETZ-ST0010, ETZ-K0011, ETZ-W0012, ETZ-E0045 to ETZ-E0048 | ETZ-C0023, ETZ-C0033 | ETZ-Q0006 | People, the couple at the gate |
+| ETZ-P0011, the couple's son | 安部久[…], incomplete | Left on a 特攻 sortie; nobody says that he is dead | The flyer at the gate: ETZ-W0011. Photograph and sash: ETZ-AF0021 | ETZ-C0009 | ETZ-Q0007 | Seq. 2 |
+| ETZ-P0012, the flyer at the gate | none | Stays on the field; Miyabe by inference (0.85), kept under his own key | Shown: ETZ-AF0020, ETZ-ST0008, ETZ-K0009, ETZ-K0010, ETZ-W0013, ETZ-E0044 | ETZ-C0008 to ETZ-C0010 | ETZ-Q0006, ETZ-Q0007 | Seq. 2 |
+| ETZ-P0013, the shouting pilot | none | Takes off amid cheers; not assigned to a named man | Shown: ETZ-W0014 | ETZ-C0009 | ETZ-Q0007 | Seq. 2 |
+| ETZ-P0016, the newspaper person | none | Known only as the source of a comparison | Keiko: ETZ-K0005; account ETZ-A-0004 | ETZ-C0002 | ETZ-Q0011 | Seq. 1 |
+| ETZ-P0017, the maintenance man | none | Last seen at Rabaul; may hold something back about Miyabe | Hasegawa: ETZ-AF0022, ETZ-K0015, ETZ-E0015 | ETZ-C0013 | ETZ-Q0009 | Seq. 5 |
+| ETZ-P0018, the bearded veteran | none | The only eyewitness named for the 待避 (standing clear) | Hasegawa: ETZ-AF0024, ETZ-K0017, ETZ-K0018, ETZ-E0007 | ETZ-C0003 | ETZ-Q0002, ETZ-Q0017 | Seq. 8 |
+| ETZ-P0020, the American airman | none | Killed under his parachute, by Hasegawa's word | Hasegawa: ETZ-AF0025, ETZ-ST0038, ETZ-W0019 | ETZ-C0005, ETZ-C0006 | ETZ-Q0003 | Seq. 9 |
+| ETZ-P0028, Hasegawa's daughter | none | Dead in a road accident at nine | Hasegawa: ETZ-W0022, ETZ-E0026 | ETZ-C0032, ETZ-C0033 | — | Seq. 12 |
+
+### Contested events
+
+The full entries stand in the [history ledger](ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md#contested-events). None says which version happened.
+
+| Event | Tellers | Latest account rows | Claims | Questions | Reading section |
+|---|---|---|---|---|---|
+| ETZ-EV-0001, the shooting of the man under the parachute | Hasegawa | ETZ-A-0023 | ETZ-C0005, ETZ-C0006, ETZ-C0025 | ETZ-Q0003, ETZ-Q0014 | Seq. 9 |
+| ETZ-EV-0002, Miyabe's flight during the fight of thirty-two to nine | The bearded veteran, through Hasegawa | ETZ-A-0020 | ETZ-C0003, ETZ-C0027 | ETZ-Q0002, ETZ-Q0017 | Seq. 8 |
+| ETZ-EV-0003, the day of the escort to Guadalcanal | Hasegawa | ETZ-A-0024, ETZ-A-0025 | ETZ-C0016, ETZ-C0031 | ETZ-Q0008, ETZ-Q0015 | Seq. 10 |
+| ETZ-EV-0004, the way to Miyabe's last flight | Kentaro's voice; the living grandfather; Hasegawa | ETZ-A-0001; ETZ-A-0002; ETZ-A-0029 | ETZ-C0001, ETZ-C0014, ETZ-C0015 | ETZ-Q0004, ETZ-Q0015, ETZ-Q0016 | Seq. 12 |
 
 ## Volume 01 records
 
