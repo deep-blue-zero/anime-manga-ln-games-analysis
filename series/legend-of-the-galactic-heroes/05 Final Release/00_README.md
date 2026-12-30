@@ -34,7 +34,7 @@ character_reconstruction_runs:
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 project_initialization:
   status: canonical
-  architecture_lifecycle: INITIAL
+  architecture_lifecycle: STABILIZED
   governing_method: series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Full_Series_Analytical_Method_v1.md
   method_status: canonical
   synthesis_architecture: series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md
@@ -50,16 +50,17 @@ project_initialization:
     - series/legend-of-the-galactic-heroes/07 Sequential Reread/STATE.md
     - series/legend-of-the-galactic-heroes/07 Sequential Reread/TRANSACTIONS.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: G05
+  next_permitted_operation: NONE
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: M01
   terminal_boundary: G05
-  committed_high_water_mark: G04
-  next_candidate_operation: G05
+  committed_high_water_mark: G05
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
+  evaluation_readiness: PENDING_ANALYSIS
 sequential_reread:
   generation: LOGH-SR1
   authorization: Owner-commissioned Japanese reread and diagnostic audit of the existing corpus
