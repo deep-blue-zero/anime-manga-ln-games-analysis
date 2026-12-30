@@ -137,9 +137,11 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: LIGHT_NOVEL CHAPTER: Shinbashi passages in the U14 reading.; continuity `three-days-of-happiness-original-novel`
   - `monograph-scope`: LIGHT_NOVEL CHAPTER: Bounded to Ch14 P0010–P0077 of TDH-JP-01 (pub intervention, gathering and car loan), with the later public sighting of Ch15 P0075–P0094 used only as a limit; no direct perception of Miyagi is attested. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Shinbashi novel monograph: bounded portrait of Kusunoki's neighbour](../../series/three-days-of-happiness/studies/TDH_SHINBASHI_NOVEL_MONOGRAPH.md)
+  - [`reading-u14` — U14 deep reading: the intervention, his account, the party and the car keys](../../series/three-days-of-happiness/readings/TDH_U14_DEEP_READING.md)
 
 <a id="substitute-watcher"></a>
 
@@ -159,6 +161,9 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: LIGHT_NOVEL CHAPTER: Substitute passages in the U12 and U14 readings; the U14 identity is inferential.; continuity `three-days-of-happiness-original-novel`
   - `monograph-scope`: LIGHT_NOVEL CHAPTER: Bounded to passages within Ch12 P0004–P0173, Ch14 P0155–P0168 and Miyagi's report at Ch15 P0089–P0105 of TDH-JP-01. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Substitute watcher novel monograph: bounded portrait of Miyagi's unnamed replacement](../../series/three-days-of-happiness/studies/TDH_SUBSTITUTE_WATCHER_NOVEL_MONOGRAPH.md)
+  - [`reading-u12` — U12 deep reading: the substitute's two days and what he tells Kusunoki](../../series/three-days-of-happiness/readings/TDH_U12_DEEP_READING.md)
+  - [`reading-u14` — U14 deep reading: accompaniment to the second sale](../../series/three-days-of-happiness/readings/TDH_U14_DEEP_READING.md)
