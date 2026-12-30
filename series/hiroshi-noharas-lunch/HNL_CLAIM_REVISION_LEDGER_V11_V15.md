@@ -355,7 +355,7 @@ Witness for bare locators in this section: HNL-JP-V15-W01. Locators of other vol
 | Forecasts | 43, closed |
 | Volumes entered | 5 of 5 |
 | Intertext claims accepted | 0 |
-| Next free IDs | HNL-C0026, HNL-R0103, HNL-Q0019, HNL-CH-025 |
+| Next free IDs | HNL-C0026, HNL-R0103, HNL-Q0019, HNL-CH-026 |
 
 ### V15 tests
 
@@ -474,3 +474,12 @@ Questions that are not named were closed by the semantic checkpoints after V05 a
 | HNL-Q0011, voice of the closing captions | The pages leave it open; nothing about a person depends on it | CLOSED as not decidable in general; one paragraph in the same analysis |
 | HNL-Q0013, standards framed by gender | Four lines in V12 to V14 (100, 104, 115, 123), none a standard of his own | CLOSED; one paragraph in the integrated synthesis |
 | HNL-Q0018, what makes him say what his family is worth | One near case since V05 (86) | CLOSED for lack of evidence |
+
+### Answers given in the closeout
+
+No claim is changed by a study or a portrait. What each of them adds to the state above is entered here.
+
+| Question or event | Date | Result | Home |
+|---|---|---|---|
+| HNL-Q0016, what has changed on each side when a person or place returns | 2026-12-30 | ANSWERED for Hiroshi and Kawaguchi. Of what the two keep from each other, only the anger over the bowl of 13 is shown to outlive its chapter (130, 135). The insight of 78, that Hiroshi had himself raised Kawaguchi's spirits too far, leads back to 72 and is missing when he remembers both journeys in 134; that his memory spares him is possible there and LOW. Three of the four links stand in V15, so that the return may be a habit of the last volume | [Study, sections 3, 4 and 7](studies/HNL_HIROSHI_KAWAGUCHI_RELATIONSHIP_STUDY.md) |
+| HNL-CH-025 | 2026-12-30 | First two products of the closeout accepted: the study of Hiroshi and Kawaguchi and the portrait of Haruka. No claim, count or falsifier changes | [Acceptance record](audits/HNL_ACCEPTANCE_RECORD.md) |

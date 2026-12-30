@@ -1,0 +1,47 @@
+---
+title: "Style of Hiroshi Nohara's Lunch — acceptance record of the closeout products"
+series: hiroshi-noharas-lunch
+artifact_id: HNL_ACCEPTANCE_RECORD
+artifact_type: acceptance_record
+generation: HNL-G1
+version: "1.0"
+status: canonical
+authority_scope: "How each study, portrait and the synthesis of the closeout was written, reviewed and accepted, and what its acceptance does not cover; no literary finding"
+source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01, chapters 1 to 135"
+canonical_home: series/hiroshi-noharas-lunch/audits/HNL_ACCEPTANCE_RECORD.md
+created: 2026-12-30
+last_updated: 2026-12-30
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: true
+---
+
+# Acceptance record of the closeout products
+
+This page tells stories only as far as a correction has to be named. Whoever is to read the volumes independently does not open it.
+
+## How a product is accepted
+
+The [semantic checkpoint after V15](../checkpoints/HNL_SEMANTIC_CHECKPOINT_V15.md#12-role-gaps-and-readiness-of-the-later-products) fixes the question of each product, its decisive chapters, its strongest rival and what it must not claim. The author of a product has taken no part in the reading of the volumes and works from the accepted readings and ledgers and from chosen pages. A reviewer who has met neither the project nor the author reads the document alone first, then tests it against readings, ledgers and pages. For a portrait the reviewer first answers the nine kinds of question of the [initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), section 5.5.1, from the portrait alone; SELF-CONTAINMENT and FIDELITY are separate results. The author answers every item, and the reviewer looks at the changed text once more and gives the final result. Wordings that this second look still asks for are entered exactly as given. The integrator then reads the document and places it.
+
+All these contexts belong to one model family. No person who reads Japanese has checked a translation. No author or reviewer opened more than fourteen page images, so that most quotations rest on the accepted readings, and each document lists the pages that its author saw. In what follows "blocking" is an error that carries the argument, "material" one that changes a claim.
+
+## Results
+
+| Product | First round | Final result | Pages opened: author, reviewer |
+|---|---|---|---|
+| [Study of Hiroshi Nohara and Kawaguchi](#study-of-hiroshi-nohara-and-kawaguchi) | Not accepted: 3 blocking, 13 material, 11 minor items | Accepted after twelve listed changes, all entered | 14, 14 |
+| [Portrait of Shisugi Haruka](#portrait-of-shisugi-haruka) | SELF-CONTAINMENT PASS with three gaps; FIDELITY FAIL: 2 blocking, 14 material, 11 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after fifteen listed changes, all entered | 14, 14 |
+
+## Study of Hiroshi Nohara and Kawaguchi
+
+[Document](../studies/HNL_HIROSHI_KAWAGUCHI_RELATIONSHIP_STUDY.md). The first version held that two matters return because Hiroshi remembers them, and that both have changed in his memory in his own favour. In 135 it is Kawaguchi who remembers; in 130 the thing left out would have done Hiroshi credit; only 134 fits, and it now stands as one case at LOW. A vow of Kawaguchi's had been cut to a cheer and is now quoted in full. The author then compared every shortened quotation with its page or reading: in five the cut had changed the sense and in five more it had dropped something of weight, and all ten are corrected. Six chapters in which something is kept back without any consequence were added to the table (19, 31, 33, 47, 49, 92). Of the twenty-seven items twenty-two were adopted and five qualified.
+
+**Not covered.** The list of Kawaguchi's unanswered questions is one analyst's, and so is the choice of the chapters in the table.
+
+## Portrait of Shisugi Haruka
+
+[Document](../studies/HNL_SHISUGI_HARUKA_MONOGRAPH.md). The first version held that her fear leaves her service untouched and named, as the chapter that would refute it, one in which fear spoils the service. Chapters 5 and 26 come close to that, and the thesis was narrowed: fear does not decide whether the guest is served and does affect what he gets beyond it. The first version also held that her work hides the fear from him. In six chapters it can be seen (5, 15, 26, 62, 116, 125), and he is not shown noticing. Of the twenty-seven items twenty-three were adopted and four qualified. The three gaps, the portrait from speech and conduct alone, the occasion of chapter 35 and the forms of address, are closed.
+
+**Not covered.** Three quotations and some details of the drawing rest on pages that only the reviewer opened. Statements that something is never shown rest on the readings and ledgers.
