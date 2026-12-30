@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-RESEARCH
 artifact_type: analytical_method
 scope: SOURCE_CRITICAL_HISTORICAL_RESEARCH
 generation: HEA-V1
-version: "1.3"
+version: "1.4"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -109,7 +109,9 @@ State which of these a source supports. Moving to a later row needs further evid
 
 For each consequential decision, record five things.
 
-**Agency.** One of `DIRECT` (did it), `ORDERED`, `APPROVED`, `DELEGATED` (set the end and left the means), `TOLERATED` (knew, could have acted, did not), `DRAFTED` (wrote what another authority decided and issued), `INSTITUTIONAL` (done by a body the person led, with no located personal act), `REPORTED` (attributed by a witness and not otherwise confirmed).
+**Agency.** One of `DIRECT` (did it), `ORDERED`, `APPROVED`, `DELEGATED` (set the end and left the means), `TOLERATED` (knew, could have acted, did not), `DRAFTED` (wrote what another authority decided and issued), `ENDORSED` (praised or defended what others did, without power over the outcome), `INSTITUTIONAL` (done by a body the person led, with no located personal act), `REPORTED` (a witness names the person and does not show what their part was).
+
+The code says what the person's part was. How well that is confirmed belongs in `certainty`. If a single witness says that someone ordered an execution, the code is `ORDERED` and the certainty is low. An ancient person is otherwise marked down twice for one weakness. `APPROVED` needs power over the outcome. Without it, approval shows an attitude and is `ENDORSED`.
 
 **Knowledge.** What the person demonstrably knew at the time, and how that is known. Hindsight goes in a separate sentence.
 
@@ -162,7 +164,7 @@ A material claim gets a stable ID in the subject's evidence ledger. The ledger i
 | `contrary` | The same, for evidence that weakens or limits the claim |
 | `certainty` | `ESTABLISHED`, `WELL_SUPPORTED`, `CONTESTED`, `WEAK` or `UNRESOLVED` |
 | `limits` | What the claim does not show |
-| `bears_on` | Questions from the seven constructs the claim may inform, as `{axis, how}`. It says why the claim is relevant, never how high |
+| `bears_on` | Questions from the seven [shared constructs](../pactrih-ethical-topology/methodology/SCORING_PROTOCOL.md#constructs) the claim may inform, as `{axis, how}`. It says why the claim is relevant, never how high. A claim listed under two axes names a different part of the evidence for each |
 | `audit` | `PENDING`, `CONFIRMED`, `CORRECTED`, `DISPUTED` or `NOT_AUDITED` |
 | `revision` | Earlier wording and the reason for change. Empty at first |
 
@@ -191,7 +193,7 @@ Every dossier is audited by a separate context that did not do the research. It 
 
 The synthesis must adopt each finding or answer it in writing. It may also add or reword claims, and nobody has yet checked those.
 
-**Closing check.** A further context, which took no part in the dossier, therefore tests every claim added or reworded after the audit, and every load-bearing sentence of the monograph, against the sources. It also asks whether a reader with the monograph alone would come away with a true picture. Until this is done the dossier is *integrated* and not *closed*. Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
+**Closing check.** A further context, which took no part in the dossier, therefore tests every claim added or reworded after the audit, and every load-bearing sentence of the monograph, against the sources. It also asks whether a reader with the monograph alone would come away with a true picture. Until this is done the dossier is *integrated* and not *closed*. The closing context corrects what it finds. If it had to correct more than a quarter of the claims it tested, another context checks the new wording at source before the dossier closes, since wording written at that rate of error should not go unread. Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
 
 ## 10. Blinding
 
@@ -231,3 +233,4 @@ Substantial prose follows [Section 15 of the handoff contract](../../governance/
 | 1.1 | Parties added to Section 2.4; portrait claims defined in Section 8 | The Socrates research and audit showed that "established" could mean "the text says so" or "it happened", and that friendly witnesses from one circle could pass as independent | Socrates, corrected at synthesis |
 | 1.2 | Closing check added to Section 9; agency of defended policies and the form of negative claims settled in Section 8 | The Socrates synthesis added 14 claims that no one had audited; the Mill audit found that one agency field was carrying two facts; the closing check of Socrates found negative statements wider than the search behind them | All |
 | 1.3 | `DRAFTED` agency; search extent in source records; wording rule for utterances | Mill drafted despatches that others issued; the audit could not tell how far long volumes had been searched | From tranche 2. Pilot dossiers keep their records and note the difference |
+| 1.4 | `ENDORSED` agency; `REPORTED` limited to an unclear part; second check after many late corrections; constructs linked and double use limited | [First review](governance/METHOD_REVIEW_01.md), findings 09 and 11 and its note on the Mill closing check | Agency codes: from the dossiers begun after this version. Second check: all, including Mill |

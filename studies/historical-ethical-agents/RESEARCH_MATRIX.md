@@ -14,18 +14,18 @@ canonical_home: studies/historical-ethical-agents/RESEARCH_MATRIX.md
 
 # Research matrix
 
-One row per person. "Researched", "audited", "integrated" and "closed" are the first four [completion gates](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#8-completion-gates). The last column says what the evidence could support **if** the owner adopts an assessment protocol. It is not an eligibility decision, and nobody has been screened or scored.
+One row per person. "Researched", "audited", "integrated" and "closed" are the first four [completion gates](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#8-completion-gates). The last column says what the evidence could support **if** the owner adopts an assessment protocol. It is not an eligibility decision, and nobody has been screened or scored. A name links to its monograph once the dossier is closed.
 
 | Tranche | Person | Dates | Inherited row | Stage | Sources read | Claims | Audit findings | What the evidence could support |
 | ---: | --- | --- | --- | --- | ---: | ---: | --- | --- |
 | 1 | [Socrates](subjects/socrates/05_MONOGRAPH.md) | c.470-399 BCE | No | Closed | 64 | 80 | 34, none rejected; all answered | Portraits as portraits. The man on two questions only; no full profile |
 | 1 | [John Stuart Mill](subjects/john-stuart-mill/05_MONOGRAPH.md) | 1806-1873 | No | Closed | 50 | 105 | 24, one rejection; all answered | Agent-level work outside office; years in office cannot be judged; thought separately |
-| 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/01_SOURCE_BASIS.md) | 1908-1973 | Yes | Audited | 52 | 99 | 33, none rejected; being answered | — |
-| 2 | Abraham Lincoln | 1809-1865 | Yes | Planned | — | — | — | — |
-| 2 | [Deng Xiaoping](subjects/deng-xiaoping/01_SOURCE_BASIS.md) | 1904-1997 | Yes | Planned | — | — | — | — |
-| 2 | Margaret Thatcher | 1925-2013 | Yes | Planned | — | — | — | — |
+| 1 | Lyndon B. Johnson | 1908-1973 | Yes | Integrated | 71 | 100 | 33, none rejected; all answered | — |
+| 2 | Abraham Lincoln | 1809-1865 | Yes | Audited | 34 | 96 | 42, one supporting citation rejected; being answered | — |
+| 2 | Deng Xiaoping | 1904-1997 | Yes | Researched | 73 | 74 | — | — |
+| 2 | Margaret Thatcher | 1925-2013 | Yes | Researched | 64 | 72 | — | — |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Planned | — | — | — | — |
-| 3 | Fidel Castro | 1926-2016 | Yes | Planned | — | — | — | — |
+| 3 | Fidel Castro | 1926-2016 | Yes | Researched | 52 | 71 | — | — |
 | 3 | Idi Amin | c.1925-2003 | Yes | Planned | — | — | — | — |
 | 3 | Adolf Hitler | 1889-1945 | Yes | Planned | — | — | — | — |
 | 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Planned | — | — | — | — |
@@ -64,6 +64,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Gamal Abdel Nasser | `hist:gamal-abdel-nasser@political-career-1949-1970` | Agent | Proposed |
 | Fidel Castro | `hist:fidel-castro@political-career-1953-2008` | Agent | Proposed |
 | Fidel Castro | `hist:fidel-castro@insurgency-1953-1958` | Phase | Proposed |
+| Fidel Castro | `hist:fidel-castro@government-1959-2008` | Phase | Proposed |
 | Idi Amin | `hist:idi-amin@rule-1971-1979` | Agent | Proposed |
 | Adolf Hitler | `hist:adolf-hitler@political-career-1919-1945` | Agent | Proposed |
 | Confucius (Kongzi) | `hist:confucius@analects` | Representation | Proposed |

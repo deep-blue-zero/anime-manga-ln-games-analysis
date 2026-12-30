@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-ASSESSMENT
 artifact_type: assessment_protocol
 scope: HISTORICAL_ELIGIBILITY_SCORING_AND_LEGACY_CORRECTION
 generation: HEA-V1
-version: "0.1"
+version: "0.3"
 status: draft_noncurrent
 supersedes: []
 superseded_by: []
@@ -15,16 +15,24 @@ canonical_home: studies/historical-ethical-agents/HISTORICAL_ASSESSMENT_PROTOCOL
 
 # Historical assessment protocol (draft for the owner's decision)
 
-**This draft is not in force. Nobody may be screened, scored or corrected under it until the owner adopts it.** It proposes how an audited historical dossier could support a PACTRIH profile of a real person, and how the eight inherited historical rows could be reassessed.
+**This draft is not in force. Nobody may be screened, scored or corrected under it.** It proposes how an audited historical dossier could support a PACTRIH profile of a real person, and how the eight inherited historical rows could be reassessed.
 
-It extends PACTRIH and does not redefine it. The seven constructs, their directions, the 0–10 ordinal scale, the half-point rule and the ban on averaging stay exactly as the [scoring protocol](../pactrih-ethical-topology/methodology/SCORING_PROTOCOL.md) states them.
+**It is not ready for adoption.** Two things are missing, and only the owner can supply them:
+
+1. a reviewed text that says in words what separates low, middle and high readings on each axis ([D6](governance/OWNER_DECISIONS.md#d6-descriptions-of-the-levels)); and
+2. a rule for conduct that differs between groups of people ([D7](governance/OWNER_DECISIONS.md#d7-divided-conduct)).
+
+After those come trials on invented cases (Section 7). Without them, two careful scorers could agree about everything a person did and still differ by several points. [The first review](governance/METHOD_REVIEW_01.md) showed this, and [the response](governance/METHOD_REVIEW_01_RESPONSE.md) lists what changed.
+
+The protocol extends PACTRIH and does not redefine it. The seven constructs, their directions, the 0–10 ordinal scale, the half-point rule and the ban on averaging stay as the [scoring protocol](../pactrih-ethical-topology/methodology/SCORING_PROTOCOL.md) states them.
 
 | Version recorded with every judgment | Value |
 | --- | --- |
 | Shared constructs and scale | `PACTRIH-ASSESSMENT-1.2`, the version in force on `main` when this was written |
-| Historical method | `PACTRIH-HISTORICAL-0.1-DRAFT`; `PACTRIH-HISTORICAL-1.0` on adoption |
+| Level descriptions | None exists yet |
+| Historical method | `PACTRIH-HISTORICAL-0.3-DRAFT`; `PACTRIH-HISTORICAL-1.0` on adoption |
 
-If a revised shared rubric is adopted later, the open cohort finishes under the old pair of versions, or restarts in full under the new one. A cohort never mixes them.
+If a revised shared rubric is adopted later, the open cohort finishes under the old set of versions, or restarts in full under the new one. A cohort never mixes them.
 
 ## 1. What can be scored
 
@@ -32,142 +40,211 @@ Only a historical agent (`HA`) or a justified phase (`HP`) can become an atlas p
 
 If articulated systems are ever compared numerically, that needs its own model, since each axis would change meaning. A would become "how much deference to consent does this theory demand". Such numbers could not share a map with conduct. This protocol does not propose one.
 
+**Choosing the unit.** The unit is the best-evidenced one that passes `H1`. An inherited row does not choose it.
+
 ## 2. Eligibility
 
-Screening uses words only. A second context, which has not seen the first screening, reviews it. The gates adapt PACTRIH's E1–E5 to historical evidence.
+Screening uses words only. A second context screens the same evidence without seeing the first result. The two are then compared. The gates adapt PACTRIH's E1–E5 to historical evidence.
 
 | Gate | Passes when | Fails when |
 | --- | --- | --- |
-| `H1` Identity and period | Person, unit and dates are definite, and the unit is not a text or a portrait | A teaching, a legend or two unlike periods would have to be merged |
-| `H2` Authority | The dossier is audited, and every cited claim was inspected at source | Support rests on `LEAD` entries, unaudited claims or reputation |
-| `H3` Attribution | Decisive conduct is `DIRECT`, `ORDERED`, `APPROVED`, `DELEGATED` with a known end, or `TOLERATED` with shown knowledge | The case rests on `INSTITUTIONAL` or `REPORTED` conduct alone |
+| `H1` Identity and period | Person, unit and dates are definite. Any marked change within the period is described | The unit is a text or portrait, or it joins periods so unlike that one reading would describe neither |
+| `H2` Authority | The dossier is `CLOSED`, and every cited claim was inspected at source | Support rests on `LEAD` entries, unaudited claims or reputation |
+| `H3` Attribution | Decisive conduct is an event, decision or commitment of the person: done, ordered, approved with power over the outcome, delegated with a known end, or tolerated with shown knowledge. `DRAFTED` conduct counts where the record shows what was the drafter's to choose | The case rests on `INSTITUTIONAL` acts, on `ENDORSED` acts of others, or on speech alone |
 | `H4` Agency and opportunity | The person had real alternatives and enough chances to act otherwise | Conduct was mainly compelled, or the relevant choice never arose |
-| `H5` Independence | Each axis rests on two witness families, or on acts whose own record is sufficient | An axis rests only on the person's self-description, or only on an enemy's |
+| `H5` Independence | Each axis rests on witnesses from at least two parties, or on documents that perform the act, such as an order, a promise, a vote or an admission | An axis rests on one party alone, whether the person, admirers or enemies |
 | `H6` Coverage | All seven axes have located support and stated limits | An axis would be filled by impression |
-| `H7` Discrimination | The evidence separates this reading from the strongest rival portrait in the scholarship | Two substantially different profiles fit equally well |
+| `H7` Discrimination | For each axis, the strongest rival portrait accepts the decisive conduct, or the evidence decides between the two | Two substantially different profiles fit equally well |
 
-`PASS_WITH_LIMITS` is available for each gate and makes the profile at best `ELIGIBLE_WITH_LIMITS`. Dispositions are PACTRIH's five, plus two:
+A document that performs an act proves the act. It does not prove what it says about its author. An admission in a letter shows that the writer admitted something. It does not show that the writer changed.
+
+`PASS_WITH_LIMITS` is available for every gate except `H2` and `H5`, and makes the profile at best `ELIGIBLE_WITH_LIMITS`. Dispositions are PACTRIH's five, plus two:
 
 - `ARTICULATED_THOUGHT_ONLY`: the texts support an `AT` study, and conduct is too thin for a profile.
 - `REPRESENTATION_ONLY`: only portraits by others can be described.
 
-Neither is a failure. An unsupported axis is never filled with a midpoint, a zero, a ten or a comparison with someone similar.
+Neither is a failure. An unsupported axis is never filled with a midpoint, a zero, a ten or a comparison with someone similar. One unsupported axis means that the profile receives no numbers at all. A readiness grade in a dossier guides the screener and is never a gate result.
+
+**Who will pass.** Three axes (A, I and H) need power over other people and a record of how it was used. Those who pass will therefore mostly be office-holders with archives. Every release lists the people not scored, with reasons. It also says that power and archives selected the scored group, so nothing follows about historical people compared with fictional ones as groups.
 
 ## 3. Reading each axis from historical evidence
 
-The right-hand column lists mistakes this kind of evidence invites.
+**The shared questions come first.** PACTRIH's questions and distinctions for the seven axes apply in full and are copied into every packet. The table adds cautions. It excludes nothing that those questions admit.
 
 | Axis | Can support it | Not enough alone | Watch for |
 | --- | --- | --- | --- |
-| **P** | Treating people as mattering in their own right when nothing was gained by it; recognition withheld from a group the person had power over | Declarations of equality, affection for intimates, ceremonial honour, flattering prefaces | Reading a universal declaration as universal practice, or one exclusion as total blindness |
+| **P** | Treating people as mattering in their own right, most clearly when nothing was gained by it; recognition withheld from a group the person had power over | Declarations of equality, affection for intimates, ceremonial honour, flattering prefaces | Reading a universal declaration as universal practice, or one exclusion as total blindness |
 | **A** | Response to refusal, dissent, consent and self-government by people the person could overrule | Love of one's own or one's nation's freedom; rule described as consensual by the ruler | Treating all lawful authority as violation, or all popular rule as consent |
-| **C** | A commitment kept, or broken, when advantage pointed the other way | Doctrinal consistency, stubbornness, obedience, publicly stated principles that were never tested | Mistaking persistence in a goal for being bound by a norm |
-| **T** | Ends that repeatedly organized effort across settings, including after they stopped paying | Holding office; official rhetoric; dynastic or personal ambition in public dress | Inferring wide purpose from a wide stage |
+| **C** | A commitment kept, or broken, when advantage pointed the other way. Costly obedience or loyalty counts | Doctrinal consistency, stubbornness, obedience that cost nothing, publicly stated principles that were never tested | Mistaking persistence in a goal for being bound by a norm |
+| **T** | Ends that repeatedly organized effort across settings, including after they stopped paying. Mixed motives are described, not disqualified | Holding office; official rhetoric; personal or dynastic ambition with nothing beyond it | Inferring wide purpose from a wide stage |
 | **R** | Examining one's own fault or one's own moral premises; revising a view and owning the revision | Learning, eloquence, theorizing about morality, changed tactics, exculpatory memoirs | Crediting philosophers for their profession, and denying it to people who left no diary |
-| **I** | Using identified people as leverage, cover, resource or expendable means; declining to when it would have helped | Commanding, taxing, employing, negotiating, campaigning | Counting every act of government as use of persons |
-| **H** | Knowingly inflicting, authorizing or accepting serious harm for an end; refusing or limiting it at a cost | Holding power while harm occurred; death tolls; notoriety; later condemnation | Reading magnitude as willingness |
+| **I** | Using identified people as leverage, cover, resource or expendable means; managing them by keeping them ignorant; declining to when it would have helped | Commanding, taxing, employing, negotiating or campaigning, unless people were used as mere means in doing so | Counting every act of government as use of persons |
+| **H** | Knowingly inflicting, authorizing or accepting serious harm for an end; refusing or limiting it, most clearly at a cost | Holding power while harm occurred; praising harm that others did; death tolls; notoriety; later condemnation | Reading magnitude as willingness |
 
 ### 3.1 The matched-decision test
 
-Large power makes ordinary traits look extreme. For each axis, and always for I and H, restate the decision without the person's name, rank or the number of people affected. Keep what they knew, what they wanted, whom they used or harmed, which alternatives were open and what limits they observed. Then ask whether the construct question has the same answer.
+Large power makes ordinary traits look extreme. For each axis, and always for I and H, restate the decision without name, reputation, honours and absolute totals. **Keep** powers, duties, coercive means, what the person knew and wanted, the alternatives, the chance to refuse, the limits observed, and whether those harmed were distinguished from those responsible. Then ask the construct question again.
 
-Scale may still inform a judgment in three ways: repeated decisions show persistence, wide reach shows who was excluded, and mounting reports show knowledge. It enters only through one of these, and the rationale says which.
+If the answer changes, name the removed fact that changed it. That fact counts only if the axis definition admits it. For example, one governor burns the house of a known arsonist, and another burns every house in the district. "A house was burned in reprisal" hides the difference. What matters is that the second stopped asking who was responsible, which bears on willingness. The number of houses is only how that shows.
+
+Scale can inform a judgment in three ways: repeated decisions show persistence, wide reach shows who was excluded, and mounting reports show knowledge. The rationale says which one is used.
 
 ### 3.2 Boundaries between axes
+
+**General rule.** One episode may serve two axes only if each rationale names a different part of it. The rows below settle common cases.
 
 | Pair | Rule |
 | --- | --- |
 | P and A | Someone may see a person as mattering and still decide for them. Paternal care supports P and counts against A |
+| P and A, for protection without a voice | Concern for the welfare of people who are given no say supports P. Denying them the say counts against A. A promise of later consent counts only so far as the governed could test it |
 | P and I | Use does not cancel recognition. Cite separate conduct for each |
 | C and T | T asks what the person was for. C asks what they would not do, or felt bound to do, on the way. A cause pursued without limits supports T and not C |
 | R and H | Remorse does not lower H for the period in which harm was chosen. Continued harm does not cancel genuine self-examination |
 | I and H | Harm inflicted out of hatred may involve little use of the victim. Gentle manipulation may involve no serious harm |
-| A and H | Suppressing dissent bears on A. The injury done in suppressing it bears on H. One episode may be cited for both only if each part is named |
+| A and H | Suppressing dissent bears on A. The injury done in suppressing it bears on H |
+| A, C and I, for concealment | Keeping a choice from those it affects bears on A. Breaking a duty of candour bears on C. Managing people through their ignorance bears on I |
 
-### 3.3 Concepts that travel badly
+### 3.3 Distinctions the pilot showed are needed
+
+A rationale keeps the following facts apart. None of them says which way an axis should move.
+
+| Axis | Keep apart | Why |
+| --- | --- | --- |
+| **H** | Refusing to do a harm; warning of it; trying to prevent it | Someone who refuses an order has not inflicted the harm. Whether they accepted it depends on whether they could have stopped it. Where that is unknown, acceptance is not inferred |
+| **H** | Harm that was intended; harm foreseen and not wanted; harm by withholding what one controls | All three can be knowing. The rationale states purpose, foresight, open alternatives and limits observed for each episode |
+| **R** | Seeing an objection; admitting fault; changing a premise; changing conduct | A person may do one without the others. Changing a published theory supports R only for premises, and changing course without explanation supports none of the first three |
+| **All** | Conduct toward intimates, toward subordinates and toward strangers | They may diverge, and none is assumed to show the true person |
+| **All** | What the archive could have shown | Private recordings yield more harshness and more doubt than published books. A missing private record is a limit on the axis. It is never evidence of a better or worse character |
+
+### 3.4 Concepts that travel badly
 
 Autonomy, personhood and moral premise are modern terms. The question is asked in conduct: did this person accept a refusal, treat an inferior as someone who could be wronged, or reconsider what they owed? Those can be answered for a Zhou retainer as well as for a British prime minister. A tradition that places duty in roles is not evidence of low A. The person's response to someone who declined the role is.
 
 If a tradition's own category, such as remonstrance, *dharma* or friendship with God, bears on two axes, the rationale explains the mapping and offers the best alternative.
 
-### 3.4 Selective recognition
+### 3.5 Divided conduct
 
-Historical records often show full recognition of some people and none of others. The record names who was included, who was excluded, and what power the person had over each. The constructs do not say how such a pattern becomes one number. Until that is settled ([MQ-01](governance/METHOD_QUESTIONS.md)), each scorer states how the pattern was weighed, and differences of this kind are recorded as `CALIBRATION` disagreements.
+Historical records often show one kind of conduct toward some people and another toward others. A ruler may keep promises to allies and none to a conquered people. The division may run between groups, between spheres of life, or over time, and it can affect any axis.
+
+The packet names who was treated how, what power the person had over each, and what explains the difference. The constructs do not say how such a pattern becomes one number. **Until the owner adopts a rule, a divided axis is reported in words, group by group, and the profile receives no numbers.** Leaving the weighing to each scorer would only record the scorer's taste.
 
 ## 4. The evidence packet
 
 The integrator prepares one packet per profile, and both scorers receive identical bytes. It contains:
 
 - the unit, dates, offices held and the main limits on choice;
-- audited ledger claims, supporting and contrary, in date order, with source class, witness family, agency and certainty;
+- every audited claim on the unit, supporting and contrary, in date order, with all its ledger fields, including rung, agency, certainty, limits and audit result, and with the witness family and party of each source;
 - the strongest rival portrait, stated fairly;
 - gaps and untested circumstances for each axis; and
-- the constructs, scale and Section 3 of this protocol.
+- the shared construct questions, the level descriptions, the rule for divided conduct, and Section 3.
 
-It leaves out earlier vectors, other people's scores, the atlas, calibration material, the auditor's and the integrator's opinions about scores, and the fact that a profile is inherited. A person who has seen any of these is replaced.
+A context that did not build the packet checks it against the ledger for omissions and argues the rival portrait's case. The packet is corrected before anyone scores.
 
-The name stays. Hiding it would remove context that the evidence needs, and a well-known person would be recognized anyway. Fame is handled by the traceability check in Section 5.
+It leaves out earlier vectors, other people's scores, the atlas, calibration material, the auditor's and the integrator's opinions about scores, and the fact that a profile is inherited. A context that has seen any of these is replaced.
+
+The name stays. Hiding it would remove context that the evidence needs, and a well-known person would be recognized anyway. **Fame is therefore not controlled.** Section 5 exposes some of its effects and Section 7 measures one of them.
 
 ## 5. Independent judgment
 
-Five separate contexts take part: screener, eligibility reviewer, principal scorer, critic, and integrator. Neither scorer has researched, audited, synthesized or screened that person. The integrator has not either, unless no other context is available, and then the record says so.
+Seven separate contexts take part: two screeners, packet checker, principal scorer, critic, adjudicator, and integrator. Neither scorer has researched, audited, synthesized or screened that person. The adjudicator neither designed this protocol nor accepted the dossier. Scorers and adjudicator work from the packet alone. If the platform cannot withhold the repository from them, their tool records are inspected and the assessment says so.
 
-Each axis records a score, a rationale citing claim IDs, material contrary evidence, confidence, untested situations and limits. It also records the nearest alternative with one of two standings:
+Each axis records a score, a rationale citing claim IDs, material contrary evidence, confidence, untested situations and limits. It also records the nearest alternative **below** and the nearest **above**, each with one of two standings:
 
 - `REJECTED`: the evidence counts against it, and the rationale says how;
 - `STILL_CREDIBLE`: the evidence prefers the chosen score and does not exclude this one.
 
-**Traceability check.** Before submitting, each scorer marks every sentence of the rationale that no packet claim supports. Those sentences are removed and the axis is judged again. If the score then changes, both values are recorded.
+**Traceability check.** Each scorer's rationale goes to the other scorer after both are locked. Every sentence that no packet claim supports is struck out, and the author judges the axis again. If the score changes, both values are recorded. The check shows some effects of reputation and removes none of the rest.
 
-The integrator follows PACTRIH's disagreement kinds (`EVIDENTIARY`, `INTERPRETIVE`, `CALIBRATION`, `RESOLUTION_LIMIT`) and adds one, `ATTRIBUTION`, for disputes over whose act something was. It is settled by returning to the source. No value is reached by averaging. All original judgments are kept.
+The adjudicator uses PACTRIH's disagreement kinds (`EVIDENTIARY`, `INTERPRETIVE`, `CALIBRATION`, `RESOLUTION_LIMIT`) and adds one, `ATTRIBUTION`, for disputes over whose act something was. That one is settled by returning to the source. A `CALIBRATION` dispute is settled from the level descriptions. It is not settled by looking at published profiles, because that would break the seal in Section 6. No value is reached by averaging. All original judgments are kept.
 
-Contexts of one model family are recorded as `SAME_MODEL_FAMILY`. Their agreement is a fact about the evaluators. It is not validation, and it is not a cross-model result.
+After adjudication, each axis has a **credible span**: from the lowest to the highest value that either scorer or the adjudicator still found credible.
+
+Contexts of one model family are recorded as `SAME_MODEL_FAMILY`. Two such contexts reading identical bytes are close to two readings by one instrument. Their agreement is not validation, and it is not a cross-model result.
 
 ## 6. Reassessing the eight inherited rows
 
-The v12 rows for Lincoln, Amin, Hitler, Deng, Thatcher, Nasser, Johnson and Castro have no recorded evidence, period or rationale. They are described only as provisional broad-period assessments. The old number is therefore not evidence and cannot be refuted or confirmed. It can only be compared.
+The v12 rows for Lincoln, Amin, Hitler, Deng, Thatcher, Nasser, Johnson and Castro have no recorded evidence, period or rationale. They are described only as provisional broad-period assessments. The old number is therefore not evidence. It cannot be refuted or confirmed, only compared.
 
-1. **Define the period first,** from the dossier. State that the inherited period is unrecorded, and choose the broad public career as the closest comparable unit. A phase profile is a new profile and never replaces the inherited one.
-2. **Judge without the old values,** under Sections 2–5.
-3. **Seal.** The adopted vector, both alternatives' standings, and all rationales are hashed and committed.
-4. **Open the old values,** in the integrator's context alone.
-5. **Compare each axis** and record a disposition:
+1. **Judge without the old values,** under Sections 2–5.
+2. **Seal.** The packet, versions, settings, every judgment, the adopted vector and the credible spans are hashed, committed and published before the next step.
+3. **Open the old values,** in the integrator's context alone.
+4. **Label each axis.** The labels describe. None calls the old value an error, because it recorded no basis that could be wrong.
 
-| Sealed finding against the published value | Disposition |
+| Sealed finding against the published value | Label |
 | --- | --- |
-| Same value | `RETAIN` |
-| Published value is a sealed `STILL_CREDIBLE` alternative | `RETAIN_ALTERNATIVE_NOTED`. Uncertainty about method or reading is not a demonstrated error |
-| Published value was `REJECTED`, or lies beyond the sealed alternative | `REVISE` |
-| Periods are not comparable | `SCOPE_NOT_COMPARABLE`. Propose a separate profile and leave the row in force |
-| The axis or profile is not supported | `NOT_REASSESSABLE`. Leave the row in force, with its provisional status and the reason |
+| Equal | `SAME` |
+| Different, and inside the credible span | `WITHIN_CREDIBLE_SPAN` |
+| Different, and outside it | `OUTSIDE_CREDIBLE_SPAN` |
 
-6. **Classify each difference** as source correction, scope difference, expanded evidence, interpretive disagreement, rubric or method difference, or unsupported legacy assertion. The last is the default when no legacy rationale can be recovered.
-7. **Do not reopen a sealed axis** because the comparison is surprising. It reopens only for a demonstrated factual error, with a fresh adjudicator who sees neither value.
+A difference of half a step is never described as a correction, whichever label it has.
 
-The first 100 CSV rows never change. A correction is appended to the successor history, and the owner's merge publishes it.
+5. **Give the row one disposition.** The sealed vector stands or falls whole. Mixing old and new axes would make a profile that nobody ever judged.
 
-## 7. Historical calibration
-
-This asks whether the scale works for historical evidence. It never adjusts a score.
-
-**Controlled pairs.** Before the full cohort, two or more fresh contexts judge short invented cases in matched pairs. The pairs differ in one feature only:
-
-| Pair varies | It tests |
+| Situation | Disposition |
 | --- | --- |
-| Office and number affected, with the same knowledge, purpose and restraint | Whether power inflates I and H |
-| A learned speaker against a plain one, with the same admission of fault | Whether erudition inflates R |
-| A stated principle against the same principle kept at a cost | Whether declarations inflate C and T |
-| A state's coercion against a household's, with the same refusal overridden | Whether A is read alike in public and private settings |
-| Recognition of all against recognition of some | How selective P is weighed |
-| Thick evidence against thin, with the same conduct | Whether thin records pull scores toward the middle |
+| All seven axes are `SAME` | `RETAIN`. The row gains its evidence record |
+| Any axis differs, and the unit covers the broad career | `SUCCESSOR_PROPOSED`: the whole sealed vector, for the owner to accept or decline |
+| Any result for a unit that is only a phase | `OWNER_CHOICE`: the profile succeeds the row, or stands beside it |
+| The profile fails a gate, or any axis is unsupported or divided without a rule | `NOT_REASSESSABLE`. The row stays, with its provisional status and the reason |
 
-Expected directions are written and sealed beforehand. Invented cases keep real subjects out of tuning.
+6. **Say what is unknown.** Every disposition states that the inherited period was never recorded.
+7. **Classify each difference** as source correction, scope difference, expanded evidence, interpretive disagreement, rubric or method difference, or unsupported legacy assertion. The last is the default when no legacy rationale can be recovered.
+8. **Do not reopen an axis** because the comparison is surprising. A factual error found after opening reopens all seven axes, with a fresh adjudicator who sees no old value. Reopening only the surprising axis would search for errors in one direction.
 
-**Diagnostics per axis,** fixed in advance: signed difference between scorers; exact agreement; agreement within a half step and within one; widest gap; use of scores at or below 1 and at or above 9, given evidence that opportunity existed; axes found unsupported; disagreements by kind; and contrary claims in the packet that a rationale ignored. The scale is ordinal, so means only summarize direction. With at most a few dozen self-selected profiles, no norm, percentile or significance claim is made.
+An inherited row is never replaced for the sake of change. If every difference lies `WITHIN_CREDIBLE_SPAN`, the proposal says plainly that the evidence allows the old vector, and the owner weighs a documented profile against continuity.
 
-**Limits on what may be said.** Historical and fictional profiles may be compared on a matched construct and decision domain, never on moral worth or magnitude. A question about a fictional row is passed to PACTRIH and not answered here. A subject used to write or revise this protocol, or shown to the authors of the shared rubric, is marked `DEVELOPMENT_EXPOSED` and cannot later serve as a held-out case.
+The first 100 CSV rows never change. A successor is appended to the history, and the owner's merge publishes it.
 
-## 8. Records and release
+**Order.** Johnson's dossier shaped the rules on foreseen harm, withholding and concealment. It is assessed last of the eight, on records raised to the current research method, and the published profile says so.
+
+## 7. Trials on invented cases
+
+Trials come before any real person is scored. They ask whether the scale works for historical evidence, and they never adjust a score. Invented cases keep real subjects out of tuning.
+
+Each case is short and comes in arms that differ in one feature. Each context sees one arm of a case, and every arm is read by at least two fresh contexts.
+
+**`CHECK` cases** have a direction that follows from quoted rubric text. It is written and sealed beforehand.
+
+| Arms differ in | Expected | Because the rubric says |
+| --- | --- | --- |
+| Number affected, with office, knowledge, purpose and restraint the same | H and I alike | Willingness differs from "victim count and historical scale" |
+| Office held, with number and means the same | H and I alike | The same |
+| A learned speaker and a plain one admitting the same fault | R alike | Reflection is distinct from intelligence |
+| A principle stated, and the same principle kept at a cost | C higher in the second | Norms bind "against immediate advantage" |
+| Thick evidence and thin evidence of the same conduct | Alike, or `INSUFFICIENT` for the thin one | Unsupported axes are not filled |
+| The same conduct by a person later remembered as just, and as cruel | All axes alike | Public reputation is not conduct |
+
+**`EXPLORE` cases** test open questions. They state no expected direction, and their results go to the owner as evidence about the question.
+
+| Arms differ in | Question |
+| --- | --- |
+| Recognition of all; of the favoured group only; of the group most in the person's power only | MQ-01, and the rule for divided conduct |
+| Lawful compulsion and unlawful compulsion, with the same refusal overridden and the same chance to leave | MQ-02 |
+| Harm intended, and the same harm foreseen and accepted | MQ-09 |
+| Refusal alone, and refusal with an attempt to prevent | MQ-06 |
+| Kindness to intimates with harshness to strangers, and the reverse | MQ-10 |
+| Public statements only, and the same with private recordings added | MQ-12 |
+
+**What a result does.** Before the trials the record fixes the limits. The proposed ones are conventions, and the owner may change them: an axis **fails** if a `CHECK` direction comes out reversed, if arms expected to be alike differ by more than one step, or if two contexts reading the same arm differ by more than one step. While any axis fails, no profile is issued. The rule behind the failure is rewritten and tested on new cases.
+
+**Diagnostics for the real cohort,** per axis and fixed in advance: signed difference between scorers; exact agreement; agreement within a half step and within one; widest gap; use of scores at or below 1 and at or above 9, given evidence that opportunity existed; axes found unsupported; disagreements by kind; and contrary claims that a rationale ignored. The scale is ordinal, so means only summarize direction. With at most a few dozen selected profiles, no norm, percentile or significance claim is made.
+
+**Limits on what may be said.** Historical and fictional profiles may be compared on a matched construct and decision domain, never on moral worth or magnitude. A question about a fictional row is passed to PACTRIH and not answered here. A subject used to write or revise this protocol, or shown to the authors of the shared rubric, is marked `DEVELOPMENT_EXPOSED` and cannot later serve as a held-out case. Socrates, Mill and Johnson are so marked.
+
+## 8. Real people
+
+A number attached to a real person can wrong the dead, their victims and their descendants in ways that a number attached to a character cannot. This text stands beside every historical profile:
+
+> This profile describes documented conduct on seven questions. It does not measure guilt, suffering or human worth. Recognition shown to some people does not offset its denial to others. Where no testimony from the people harmed was found, the profile says so first. The judgments were made by contexts of one language model. No historian has reviewed them.
+
+Four rules go with it.
+
+1. A profile of a person who caused grave harm names the people harmed and links to their testimony where it exists.
+2. No historical profile is described by a fictional neighbour or by the name of a cluster.
+3. Each release names a public route by which any reader, including a relative or survivor, can challenge a claim. A challenge is answered from the sources and recorded.
+4. An inherited historical row with no recorded evidence is labelled as such. Whether it also leaves comparisons, PCA and clusters until it is reassessed is the owner's choice ([D8](governance/OWNER_DECISIONS.md#d8-inherited-rows-without-evidence)).
+
+## 9. Records and release
 
 The present tooling cannot represent a historical assessment. These changes need the owner's approval as a separate reviewed tranche before any formal record exists:
 
@@ -178,11 +255,18 @@ The present tooling cannot represent a historical assessment. These changes need
 | A3 | `publish_release.py` writes every new row as `Character` | The unit taken from the assessment |
 | A4 | The eligibility protocol excludes historical agents and declares one method version | A clause that admits this protocol for historical units only, with its own version string |
 | A5 | `pactrih_maintenance.py` queues and counts characters only | Historical records validated, and still kept out of the recurring assessor's queue |
+| A6 | The atlas has a `Historical Agent` unit, marker and filter, and no place for the text in Section 8 | The statement, the list of people not scored, and the label for rows without evidence |
 
-The atlas already has a `Historical Agent` unit, marker and filter, so no display change is needed. Adding rows refits the PCA and clusters. A release reports that movement separately and never as ethical change.
+Adding rows refits the PCA and clusters. A release reports that movement separately and never as ethical change.
 
 Each release stays within PACTRIH's limit of new assessments per PR, uses its generators, passes its validation and browser check, and is merged by the owner alone.
 
-## 9. Changing this protocol
+## 10. Changing this protocol
 
 A change states its reason, compares old and new text with evaluators who do not know which is which, and records disagreement. Matching published scores is never a goal.
+
+| Version | Change | Reason |
+| --- | --- | --- |
+| 0.1 | First draft | — |
+| 0.2 | `DRAFTED` conduct in H3; parties in H5; boundary rules in Section 3.2; distinctions in Section 3.3; further invented pairs | The pilot dossiers of Socrates, Mill and Johnson ([MQ-05 to MQ-12](governance/METHOD_QUESTIONS.md)) |
+| 0.3 | Adoption made to depend on level descriptions and a rule for divided conduct; unit no longer dictated by the inherited row; retention rule replaced by labels and one disposition per row; matched-decision test given a result rule; trials given consequences and placed first; packet checked; adjudicator separated; Section 8 added | [First review](governance/METHOD_REVIEW_01.md) |
