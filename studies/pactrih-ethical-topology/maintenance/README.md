@@ -1,5 +1,7 @@
 # PACTRIH maintenance records
 
+[Open the hosted Interactive Ethical Atlas](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/) to view published profiles, rather than pending assessments.
+
 These files hold the working history of the PACTRIH assessor: who was considered, why they were admitted or deferred, how they were assessed, and whether an assessment is still current. A vector recorded here is a proposal until the owner merges its release into the [published dataset](../data/README.md). A reassessment flag leaves the last publication in effect. See [inherited corrections](../methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md#6-correcting-an-inherited-row).
 
 | Path | Holds | Who changes it |
