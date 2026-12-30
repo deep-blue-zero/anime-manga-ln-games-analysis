@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Sanekazura Miyabi: reconstruction model"
 artifact_id: AFS_SANEKAZURA_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "297107e9ed3bba46a18f6d80e9f15373285b0ca2"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_SANEKAZURA_RECONSTRUCTION_MODEL.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -94,7 +94,7 @@ The five rules are `CANDIDATE_POLICY`; none is promoted. The number R4 is vacant
 
 | Listener | Register |
 | --- | --- |
-| Nadeshiko | 撫子様, 御身; です/ます with くださいな ("please do"); she calls herself 真葛 as well as 私 (`AUT1:s012:p0222–0226`; `AUT1:s012:p0911`). Praise, small jokes, food. |
+| Nadeshiko | 撫子様, 御身; です/ます with くださいな ("please do," AUT1:s012:p0270). She calls herself 真葛 as well as 私 (`AUT1:s012:p0222–0226`; `AUT1:s012:p0911`). Praise, small jokes, food. |
 | Rindō | 阿左美様; polite, with a reproof inside the politeness (`AUT1:s012:p0260–0266`) |
 | Shirahagi | 白萩くん; plain and motherly; in the hospital pleading and childish: ずるいわ ("that's not fair", `AUT2:s013:p0225`) |
 
