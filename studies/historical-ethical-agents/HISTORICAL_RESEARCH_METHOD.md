@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-RESEARCH
 artifact_type: analytical_method
 scope: SOURCE_CRITICAL_HISTORICAL_RESEARCH
 generation: HEA-V1
-version: "1.0"
+version: "1.2"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -88,6 +88,8 @@ A `P1` source is not thereby truthful. A royal inscription is a primary source f
 
 Later works often repeat one testimony. Sources that depend on the same account belong to one **witness family** and count once. Each dossier names its families and says which claims rest on one family only. Ten biographies citing one memoir are one witness.
 
+**Witnesses who share a side.** Plato and Xenophon wrote separately, so they are two families. Both were devoted to Socrates, so they are one **party**. The source basis names parties as well as families. A claim supported by one party alone is at most `WELL_SUPPORTED`, however many of its members say it.
+
 ### 2.5 What a record can establish
 
 State which of these a source supports. Moving to a later row needs further evidence, and the dossier shows it.
@@ -163,7 +165,13 @@ A material claim gets a stable ID in the subject's evidence ledger. The ledger i
 | `audit` | `PENDING`, `CONFIRMED`, `CORRECTED`, `DISPUTED` or `NOT_AUDITED` |
 | `revision` | Earlier wording and the reason for change. Empty at first |
 
-`ESTABLISHED` needs two independent witness families, or one source whose nature makes the point certain, such as a statute for its own text. A claim about motive is never `ESTABLISHED` from the person's own later account.
+`ESTABLISHED` needs two independent witness families, or one source whose nature makes the point certain, such as a statute for its own text. `agency` codes the act that the statement names. "Mill told the committee that..." is a `DIRECT` utterance, even where the policy he defended was the Company's. Who made the policy goes in `limits`. A claim that asserts both is split.
+
+A claim about motive is never `ESTABLISHED` from the person's own later account.
+
+**Claims about portraits.** In a claim whose unit is an `HR`, `certainty` grades only whether the text presents the figure this way. The statement names the text ("Plato's Socrates tells Crito..."), and `agency` codes what the figure does in the scene. Such a claim never carries over to the person. If the same thing is asserted of the person, that is a second claim on the `HA` unit, with its own certainty, its own witnesses and its own limits.
+
+**Negative claims.** "No source says" is a claim about a search. Its `limits` name the texts searched, the language, and how they were searched. The monograph says "in the sources read here", and names them where the point carries weight.
 
 **No numbers.** Nothing in a dossier proposes, hints at or ranks a score. Phrases such as "very high instrumentality" are scores in words and are not used.
 
@@ -178,7 +186,9 @@ Every dossier is audited by a separate context that did not do the research. It 
 3. It then opens the research files and tests them: locators and quotations, translation, chronology, agency, independence of witnesses, omitted counterevidence, overclaiming and sufficiency.
 4. It records each finding with a disposition: `CONFIRMED`, `CORRECT`, `QUALIFY`, `REJECT` or `OPEN`.
 
-The synthesis must adopt each finding or answer it in writing. Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
+The synthesis must adopt each finding or answer it in writing. It may also add or reword claims, and nobody has yet checked those.
+
+**Closing check.** A further context, which took no part in the dossier, therefore tests every claim added or reworded after the audit, and every load-bearing sentence of the monograph, against the sources. It also asks whether a reader with the monograph alone would come away with a true picture. Until this is done the dossier is *integrated* and not *closed*. Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
 
 ## 10. Blinding
 
@@ -209,3 +219,11 @@ There is no quota of sources or pages, and difficulty is not an exemption. A thi
 ## 14. Language of the output
 
 Substantial prose follows [Section 15 of the handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#15-analytical-language-quotations-register-and-referential-clarity): English exposition in an impersonal academic voice, named people, brief quotations with translations, and a thesis that evidence could overturn. Historical persons are referred to by name. An office is named only where it matters.
+
+## 15. Versions
+
+| Version | Change | Reason | Dossiers affected |
+| --- | --- | --- | --- |
+| 1.0 | First version | — | — |
+| 1.1 | Parties added to Section 2.4; portrait claims defined in Section 8 | The Socrates research and audit showed that "established" could mean "the text says so" or "it happened", and that friendly witnesses from one circle could pass as independent | Socrates, corrected at synthesis |
+| 1.2 | Closing check added to Section 9; agency of defended policies and the form of negative claims settled in Section 8 | The Socrates synthesis added 14 claims that no one had audited; the Mill audit found that one agency field was carrying two facts; the closing check of Socrates found negative statements wider than the search behind them | All |

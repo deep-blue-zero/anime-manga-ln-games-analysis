@@ -14,13 +14,13 @@ canonical_home: studies/historical-ethical-agents/RESEARCH_MATRIX.md
 
 # Research matrix
 
-One row per person. "Researched", "audited" and "integrated" are the first three [completion gates](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#8-completion-gates). The last column says what the evidence could support **if** the owner adopts an assessment protocol. It is not an eligibility decision, and nobody has been screened or scored.
+One row per person. "Researched", "audited", "integrated" and "closed" are the first four [completion gates](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#8-completion-gates). The last column says what the evidence could support **if** the owner adopts an assessment protocol. It is not an eligibility decision, and nobody has been screened or scored.
 
 | Tranche | Person | Dates | Inherited row | Stage | Sources read | Claims | Audit findings | What the evidence could support |
 | ---: | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| 1 | Socrates | c.470-399 BCE | No | Planned | — | — | — | — |
-| 1 | John Stuart Mill | 1806-1873 | No | Planned | — | — | — | — |
-| 1 | Lyndon B. Johnson | 1908-1973 | Yes | Planned | — | — | — | — |
+| 1 | [Socrates](subjects/socrates/05_MONOGRAPH.md) | c.470-399 BCE | No | Closed | 64 | 80 | 34, none rejected; all answered | Portraits as portraits. The man on two questions only; no full profile |
+| 1 | [John Stuart Mill](subjects/john-stuart-mill/01_SOURCE_BASIS.md) | 1806-1873 | No | Audited | 41 | 92 | 24, one rejection; being answered | — |
+| 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/01_SOURCE_BASIS.md) | 1908-1973 | Yes | Researched | 52 | 70 | — | — |
 | 2 | Abraham Lincoln | 1809-1865 | Yes | Planned | — | — | — | — |
 | 2 | Deng Xiaoping | 1904-1997 | Yes | Planned | — | — | — | — |
 | 2 | Margaret Thatcher | 1925-2013 | Yes | Planned | — | — | — | — |
@@ -46,10 +46,11 @@ One row per person. "Researched", "audited" and "integrated" are the first three
 
 | Person | Unit | Kind | Status |
 | --- | --- | --- | --- |
-| Socrates | `hist:socrates@plato-early-dialogues` | Representation | Proposed |
-| Socrates | `hist:socrates@xenophon-memorabilia` | Representation | Proposed |
-| Socrates | `hist:socrates@aristophanes-clouds` | Representation | Proposed |
-| Socrates | `hist:socrates@recoverable-person` | Agent | Proposed |
+| Socrates | `hist:socrates@plato-early-dialogues` | Representation | Portrait only |
+| Socrates | `hist:socrates@xenophon-memorabilia` | Representation | Portrait only |
+| Socrates | `hist:socrates@aristophanes-clouds` | Representation | Portrait only |
+| Socrates | `hist:socrates@aristotle-reports` | Representation | Too thin |
+| Socrates | `hist:socrates@recoverable-person` | Agent | Partly supported |
 | John Stuart Mill | `hist:john-stuart-mill@liberty-utilitarianism-representative-government` | Thought | Proposed |
 | John Stuart Mill | `hist:john-stuart-mill@public-life-1823-1873` | Agent | Proposed |
 | Lyndon B. Johnson | `hist:lyndon-b-johnson@public-career-1937-1969` | Agent | Proposed |

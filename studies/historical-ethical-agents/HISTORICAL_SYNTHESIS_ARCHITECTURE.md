@@ -4,7 +4,7 @@ artifact_id: HEA-ARCHITECTURE
 artifact_type: synthesis_architecture
 scope: HISTORICAL_CORPUS_ARCHITECTURE
 generation: HEA-V1
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -91,6 +91,7 @@ The initiation gate still applies in substance: a method, this architecture, an 
 | Research | `SUBSTANTIVE_ANALYSIS` | Files 01–03 | Legacy vectors, atlas descriptions, draft rubrics |
 | Audit | `SUBSTANTIVE_ANALYSIS` | File 04 | The same, and files 01–03 until its own observations are written |
 | Synthesis | `DEEP_SYNTHESIS` | Files 05–06, ledger corrections | The same |
+| Closing check | `SUBSTANTIVE_ANALYSIS` | Part D of file 04 | The same |
 | Eligibility, scoring, adjudication | `PREMIUM_QUALITY_FIRST` | As the adopted assessment protocol says | As that protocol says |
 | Integrator | `DEEP_SYNTHESIS` | Method, registry, matrix, cross-subject questions, acceptance | Legacy vectors, until independent judgments are sealed |
 
@@ -113,7 +114,7 @@ Lanes write only their own dossier files. Shared files are written by the integr
 1. **Researched:** files 01–03 complete.
 2. **Audited:** file 04 complete, each finding answered.
 3. **Integrated:** files 05–06 complete and checked against Section 13 of the method.
-4. **Dispositioned:** the registry states which units the evidence supports.
+4. **Closed:** the closing check in Section 9 of the method is done, its corrections are made, and the registry states which units the evidence supports.
 5. **Assessed:** only under the adopted protocol.
 6. **Published:** a score is published only by the owner's merge of a PACTRIH release.
 
