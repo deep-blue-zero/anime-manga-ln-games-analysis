@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ETZ-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; no narrative admission"
@@ -34,7 +34,7 @@ The equal spine and image counts suggest fixed-layout comic volumes, but page co
 
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
-| ETZ-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / edition pages only |
+| ETZ-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | INSPECTED_FOR_DECLARED_SCOPE | Admitted 2026-12-30 / 208 of 208 images |
 | ETZ-JP-V02-W01 | Main | V02 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / edition pages only |
 | ETZ-JP-V03-W01 | Main | V03 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / edition pages only |
 | ETZ-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / edition pages only |
@@ -52,7 +52,7 @@ Each alias is bound in the private evidence plane to one immutable package diges
 
 | Alias | Occurrences | Chapters listed in the colophon | First printing | Opened so far |
 |---|---|---|---|---|
-| ETZ-JP-V01-W01 | 208 | 1–7 | 2010-07-28 | i0001, i0003, i0206–i0208 |
+| ETZ-JP-V01-W01 | 208 | 1–7 | 2010-07-28 | whole volume, i0001–i0208 |
 | ETZ-JP-V02-W01 | 200 | 8–15 | 2010-11-27 | i0001, i0003, i0198–i0200 |
 | ETZ-JP-V03-W01 | 198 | 16–23 | 2011-07-28 | i0001, i0003, i0196–i0198 |
 | ETZ-JP-V04-W01 | 198 | 24–31 | 2011-11-28 | i0001, i0003, i0196–i0198 |
@@ -74,13 +74,13 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
-| ETZ-SRC-01 | Five packages listed, content unreviewed | No narrative or completeness claim |
+| ETZ-SRC-01 | Five packages bound; volume 01 read, volumes 02–05 unread | No narrative claim beyond volume 01 |
 | ETZ-SRC-02 | Witness binding and image order VERIFIED 2026-12-30; chapter starts mapped by position, labels sealed | Confirm printed chapter labels as each volume is read |
 | ETZ-SRC-03 | Credited roles, publisher and first printings VERIFIED 2026-12-30 from title pages and colophons (`ETZ-ED-01`) | Read from each volume's credits and colophon on first inspection |
 | ETZ-SRC-04 | Pacific War setting, naval aviation, time layers and account structure are unverified expectations | First-volume architecture review confirms, revises or simplifies the affiliation, time-layer, account and action homes |
-| ETZ-SRC-05 | What 0 names in the work is unverified | Establish its referent, if any, from inspected pages; never from the outside association |
+| ETZ-SRC-05 | What 0 names is open after volume 01: one printed use of ゼロ, not linked to the title | Establish its referent, if any, from inspected pages; never from the outside association |
 | ETZ-SRC-06 | Covers, title pages and end matter classified 2026-12-30; volume 05's count explained by its ten chapters; other apparatus unclassified | Separate covers, colour inserts, tables of contents, maps, diagrams, character introductions, epigraphs, notes, afterwords, source credits, bonus pages and previews, with spoiler horizons |
-| ETZ-SRC-07 | Reading order and facing pages VERIFIED from the packages 2026-12-30; colour pages inside the volumes and drawn spreads unverified | Verify layout, facing pages and colour before any spread, page-turn or colour claim |
+| ETZ-SRC-07 | Reading order and facing pages VERIFIED from the packages 2026-12-30; a pixel measurement finds colour only on the five covers; drawn spreads confirmed for volume 01 | Verify drawn spreads volume by volume before any spread or page-turn claim |
 | ETZ-SRC-08 | Novel, film, other adaptations, translations, serialization, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
 | ETZ-SRC-09 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |
 | ETZ-SRC-10 | Print, printed ruby and story lettering VERIFIED legible; handwriting judged page by page | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and period-vocabulary inspection |
@@ -97,5 +97,6 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | ETZ-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-11-17 import record (group 4), import manifest, propagation manifest and live folder listings |
 | ETZ-SRC-E02 | 2026-12-30 | METADATA_VERIFIED_CONTENT_UNREVIEWED → IDENTITY_BOUND, all five aliases | Local bytes and digests against both manifests, CRC, spine and image map |
 | ETZ-SRC-E03 | 2026-12-30 | Edition and end matter checked, all five aliases | Direct inspection of covers, title pages, credits and colophons by non-reader contexts |
+| ETZ-SRC-E04 | 2026-12-30 | ETZ-JP-V01-W01: IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; printed labels of chapters 1–7 confirmed at i0005–i0006, i0058, i0085, i0109, i0133, i0158 and i0183 and on the contents page | Direct inspection of all 208 images by the principal's page contexts; independent openings listed in the checkpoint |
 
-Package bindings and a position-only page map exist in the private evidence plane. No reading exists.
+Package bindings and a position-only page map exist in the private evidence plane. The [volume 01 reading](readings/ETZ_V01_DEEP_READING.md) is accepted; its [checkpoint](checkpoints/ETZ_V01_CHECKPOINT.md) lists the pages each context opened.
