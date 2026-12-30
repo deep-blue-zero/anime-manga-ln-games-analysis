@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: HNL-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "One-lane episodic food-manga longitudinal architecture and derived-use contract, amended after the first-volume review and the semantic checkpoints after V05 and V10"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
@@ -150,7 +150,7 @@ Rules use trigger + perceived stakes + current state → response family, with i
 
 Confidence is HIGH/MODERATE/LOW/OPEN; distance D0 attested, D1 near variant, D2 new in-world or state, D3 cross-scenario with explicit assumptions. Abstain where evidence cannot constrain the response. The parent work and any adaptation cannot supply missing psychology, history or relationships.
 
-Genuine held-out evaluation requires evidence withheld from the model author before fitting, with prior exposure disclosed. Withheld are V15 as a whole and, as single scenes, chapters 56, 78 and 81. The author of a model works in a context that has never seen V15, anything written after the commit that closes V14, or the preview in the end matter of V14, and receives the evidence as [section 8.6 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#86-what-is-withheld-for-the-tests-of-a-model) lays down. Portraits, studies and synthesis are written from all volumes and are closed to that author. Freeze predictions before test release. Material already seen, or known from the parent work or an adaptation, is a RETROSPECTIVE_CONSISTENCY_TEST. An independent reviewer records diagnostic opportunity, observed evidence and SUPPORTED/PARTLY_SUPPORTED/CONTRADICTED/NO_DIAGNOSTIC_OPPORTUNITY/CONFOUNDED/UNRESOLVED with reasoning.
+Genuine held-out evaluation requires evidence withheld from the model author before fitting, with prior exposure disclosed. Withheld are V15 as a whole and, as single scenes, chapters 56, 78, 81 and, chosen when V14 closed, 122. The author of a model works in a context that has never seen V15, anything written after the commit that closes V14, or the preview in the end matter of V14, and receives the evidence as [section 8.6 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#86-what-is-withheld-for-the-tests-of-a-model) lays down. Portraits, studies and synthesis are written from all volumes and are closed to that author. Freeze predictions before test release. Material already seen, or known from the parent work or an adaptation, is a RETROSPECTIVE_CONSISTENCY_TEST. An independent reviewer records diagnostic opportunity, observed evidence and SUPPORTED/PARTLY_SUPPORTED/CONTRADICTED/NO_DIAGNOSTIC_OPPORTUNITY/CONFOUNDED/UNRESOLVED with reasoning.
 
 Generated dialogue, scenes and predictions remain synthetic outputs, never source observations. No simulation is authorized. Discovery and capability registries remain the designated agents' responsibilities.
 
@@ -169,6 +169,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.2 | 2026-12-28 | First-volume review passed with amendments; lifecycle EVOLVING. Principle, venue and depicted-food homes narrowed; price/time, taste-assertion and lettering records retired as separate types; chapter comparison and habit, preference and circumstance states added; specialist dimensions rotate; review coverage, rebuilt claims, mapping, spoilers and checkpoint length regulated. Method and the three ledgers move to 1.2 with it; V01 records stay as written |
 | 1.3 | 2026-12-28 | Semantic checkpoint after V05 passed. Ledgers held in files of five volumes; depicted-food record and three comparison columns retired; comparison fields for named aims, beliefs about people and words to other people; second specialist rotation with one coding question; no routine forecasts; entering state may link to the tables at the end of V05. Method moves to 1.3 with it |
 | 1.4 | 2026-12-29 | Semantic checkpoint after V10 passed. Third specialist rotation; one first-stage question for the reviewer; no forecasts; volume blocks last in the ledgers for V11 to V15; V15 and three chapters withheld from the author of a model; one relationship study and one bounded code-of-conduct study named, venue study dropped. Method moves to 1.4 with it |
+| 1.5 | 2026-12-30 | V14 closed. Chapter 122 added to the scenes withheld from the author of a model, by the rule of section 8.6 of the semantic checkpoint after V10; no other rule changes, and the method stays at 1.4 |
 
 ## 9. Execution and retrieval
 
