@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Source register"
 artifact_id: AFS_SOURCE_REGISTER
 artifact_type: source_register
 series: agents-of-the-four-seasons
-version: "1.10"
+version: "1.11"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_scope: "Metadata provenance, verified witness identity, admission sequ
 source_boundary: "Eight verified Japanese Dengeki Bunko witnesses; narrative admitted through AFS-JP-TWILIGHT-W01"
 canonical_home: series/agents-of-the-four-seasons/AFS_SOURCE_REGISTER.md
 created: 2026-11-15
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 ---
@@ -66,7 +66,7 @@ Counts cover every spine member, including notices and back matter. All images i
 
 **Admission sequence.** The owner's run authorization fixes publisher release order, with upper before lower inside each simultaneous pair: SPR1, SPR2, SUM1, SUM2, DAWN, AUT1, AUT2, TWILIGHT. Nothing in the verified packages contradicts it. It is an admission order only. It establishes neither story chronology nor what any character knows.
 
-**Locators.** `SPR1:s013:p0042` names the unit, the one-based spine position and the numbered nonblank paragraph. `SPR1:s016:i-080-081` names an image in that position.
+**Locators.** `SPR1:s013:p0042` names the unit, the one-based spine position and the numbered nonblank text or illustration position. Blank paragraphs retain their physical place in the private extraction and do not increment this count. `SPR1:s016:i-080-081` names an image in that position.
 
 **Exposure order inside a unit.** The entering state is frozen before the unit's text or art is opened. The cover, color plates and contents page can disclose later events, so the principal inspects them after the prose has been read and its within-unit judgments frozen. Chapter-title art and placed illustrations are inspected at their spine position. Notices, colophons, publisher forms and store pages are not narrative evidence. Afterwords, previews and bonus stories are classified book by book when reached and stay outside narrative evidence. Classification is recorded in the unit checkpoint.
 
@@ -78,17 +78,23 @@ Admission means that every required participant inspected the listed range and t
 
 | Witness | Narrative range | Placed story art | Classified outside narrative | Checkpoint |
 | --- | --- | ---: | --- | --- |
-| AFS-JP-SPR1-W01 | s010–s047 (4,751 numbered paragraphs) | 13 | s001–s009 cover, color plates, title page, notice, contents; s048 afterword; s049–s053 forms, cover, colophon | [SPR1](checkpoints/AFS_SPR1_CHECKPOINT.md) |
-| AFS-JP-SPR2-W01 | s010–s039 (5,582 numbered paragraphs) | 15 | s001–s009 cover, color plates, title page, notice, contents; s040 afterword; s041–s045 forms, cover, colophon | [SPR2](checkpoints/AFS_SPR2_CHECKPOINT.md) |
-| AFS-JP-SUM1-W01 | s009–s060 (5,853 numbered paragraphs) | 17 | s001–s008 cover, color plates, title page, notice, contents; s061 afterword; s062–s066 forms, cover, colophon | [SUM1](checkpoints/AFS_SUM1_CHECKPOINT.md) |
-| AFS-JP-SUM2-W01 | s010–s056 (5,770 numbered paragraphs) | 16 | s001–s009 cover, color plates, title page, notice, contents; s057 afterword; s058–s062 forms, cover, colophon | [SUM2](checkpoints/AFS_SUM2_CHECKPOINT.md) |
-| AFS-JP-DAWN-W01 | s009–s042 (4,476 numbered paragraphs) | 15 | s001–s008 cover, color plates, title page, notice, contents; s043 afterword; s044–s049 forms, cover, colophon | [DAWN](checkpoints/AFS_DAWN_CHECKPOINT.md) |
-| AFS-JP-AUT1-W01 | s009–s038 (5,159 numbered paragraphs) | 13 | s001–s008 cover, color plates, title page, notice, contents; s039 afterword; s040–s045 forms, cover, colophon | [AUT1](checkpoints/AFS_AUT1_CHECKPOINT.md) |
-| AFS-JP-AUT2-W01 | s009–s052 (5,544 numbered paragraphs) | 17 | s001–s008 cover, color plates, title page, notice, contents; s053 afterword; s054–s059 forms, cover, colophon | [AUT2](checkpoints/AFS_AUT2_CHECKPOINT.md) |
-| AFS-JP-TWILIGHT-W01 | s009–s035 (6,220 numbered paragraphs) | 15 | s001–s008 cover, color plates, title page, notice, contents; s036 afterword; s037–s042 forms, cover, colophon | [TWILIGHT](checkpoints/AFS_TWILIGHT_CHECKPOINT.md) |
+| AFS-JP-SPR1-W01 | s010–s047 (4,751 numbered positions, 4,738 text) | 13 | s001–s009 cover, color plates, title page, notice, contents; s048 afterword; s049–s053 forms, cover, colophon | [SPR1](checkpoints/AFS_SPR1_CHECKPOINT.md) |
+| AFS-JP-SPR2-W01 | s010–s039 (5,582 numbered positions, 5,567 text) | 15 | s001–s009 cover, color plates, title page, notice, contents; s040 afterword; s041–s045 forms, cover, colophon | [SPR2](checkpoints/AFS_SPR2_CHECKPOINT.md) |
+| AFS-JP-SUM1-W01 | s009–s060 (5,853 numbered positions, 5,836 text) | 17 | s001–s008 cover, color plates, title page, notice, contents; s061 afterword; s062–s066 forms, cover, colophon | [SUM1](checkpoints/AFS_SUM1_CHECKPOINT.md) |
+| AFS-JP-SUM2-W01 | s010–s056 (5,770 numbered positions, 5,754 text) | 16 | s001–s009 cover, color plates, title page, notice, contents; s057 afterword; s058–s062 forms, cover, colophon | [SUM2](checkpoints/AFS_SUM2_CHECKPOINT.md) |
+| AFS-JP-DAWN-W01 | s009–s042 (4,476 numbered positions, 4,461 text) | 15 | s001–s008 cover, color plates, title page, notice, contents; s043 afterword; s044–s049 forms, cover, colophon | [DAWN](checkpoints/AFS_DAWN_CHECKPOINT.md) |
+| AFS-JP-AUT1-W01 | s009–s038 (5,159 numbered positions, 5,146 text) | 13 | s001–s008 cover, color plates, title page, notice, contents; s039 afterword; s040–s045 forms, cover, colophon | [AUT1](checkpoints/AFS_AUT1_CHECKPOINT.md) |
+| AFS-JP-AUT2-W01 | s009–s052 (5,544 numbered positions, 5,527 text) | 17 | s001–s008 cover, color plates, title page, notice, contents; s053 afterword; s054–s059 forms, cover, colophon | [AUT2](checkpoints/AFS_AUT2_CHECKPOINT.md) |
+| AFS-JP-TWILIGHT-W01 | s009–s035 (6,220 numbered positions, 6,205 text) | 15 | s001–s008 cover, color plates, title page, notice, contents; s036 afterword; s037–s042 forms, cover, colophon | [TWILIGHT](checkpoints/AFS_TWILIGHT_CHECKPOINT.md) |
 
 The ruby gives the surname 寒月 as かんげつ 111 times in the eight books and as かんづき once (SPR1:s045:p0005). The project uses Kangetsu.
 
 ## Publisher identity references
 
 [Dengeki Bunko's Agents of the Four Seasons series page](https://promo.kadokawa.co.jp/dengekibunko/special/syunkasyuutou/) and [Yen Press English prose catalog](https://yenpress.com/series/agents-of-the-four-seasons) distinguish the umbrella title and editions. Title-level KADOKAWA Japanese product references and their edition release dates appear with the candidate slots above.
+
+## Independent source reconciliation
+
+After the blind reading, both inventories were bound back to the same eight original Japanese EPUBs. Every whole-file digest above matched. The private reproduction of the first crew’s extractor agreed byte for byte on all 421 spine components and all 200 embedded image bindings. Within the admitted narratives there are 43,234 numbered nonblank text records and 121 numbered illustration placements, for 43,355 positions. The original Japanese markup also contains 3,257 blank paragraphs in those ranges. The public handoff’s phrase “43,355 numbered paragraphs and 121 placed pictures” counts the pictures twice if read as an additive total. Both crews located the same narrative content.
+
+Opening and closing paratext, previews, marketing copy and other editions supplied no narrative evidence. The [cross-crew handoff](audits/AFS_INDEPENDENT_AUDIT_AND_FINAL_HANDOFF.md) names the independent freeze, restored inventory and operational qualifications on image order and prospective capture.

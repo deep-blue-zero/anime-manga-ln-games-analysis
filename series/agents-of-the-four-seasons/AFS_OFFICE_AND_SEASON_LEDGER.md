@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Office and season ledger"
 artifact_id: AFS_OFFICE_AND_SEASON_LEDGER
 artifact_type: longitudinal_ledger
 series: agents-of-the-four-seasons
-version: "2.4"
+version: "2.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_scope: "Separate claimed offices, powers, rites and institutional resp
 source_boundary: "All eight admitted Japanese novel units of the first continuous run, through AFS-JP-TWILIGHT-W01; the series is not complete at this point"
 canonical_home: series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md
 created: 2026-11-15
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -584,3 +584,20 @@ April 7 is called the fourth day of the journey and April 10 the eighth (AUT2:s0
 
 The morning's journeys in Enishi are too short for the distances given: school and Shiranui lie an hour and a half apart (TWILIGHT:s018:p0153). Where the dusks of June 1 to June 4 were shot is not said.
 **Archers.** One sentence of exposition says that the Archer of Dawn and the Archer of Dusk bring day and night by shooting arrows into the sky (narrated, s013:p0318). No Archer appears, and nothing is said of how they are chosen, attended or governed. The two Archer books are not evidence here. In the second book Shungetsu and the child Sakura each think of the sunset as an Archer's work (SPR2:s013:p0005; SPR2:s019:p0055–0062), and a sunrise is credited to the Archer of Dawn (SPR2:s038:p0108). Still no Archer appears. `SUM1` brings the Archer of Dusk on stage and settles most of these points for his side: descent from a clan, one holy mountain, a keeper taken from the clan, a clan that governs and pays (AFS-SUM1-E035 to E037, E047). Of the choice of an Archer it is said only that he or she must be a chosen descendant of the clan that made a contract with the gods of morning and night (SUM1:s024:p0326–0327). For the Archer of Dawn little more than a name has been given. The two later Archer books are still not evidence here. `SUM2` adds how a keeper is made and what limits a shot (AFS-SUM2-E049, E050), and gives the Archer of Dawn a surname, a voice, a school and a keeper who is to answer her telephone while she sleeps (SUM2:s045:p0046). For the choice, youth and succession of an Archer it adds only that Kaguya was a child. `DAWN` supplies most of what was missing: the choice by a dream and a sanctuary, retirement in life, the way a child was held in the office and the reform of it, and the two posts as one kind of work (AFS-DAWN-E031 to E033, E043, E044). Not told are how Kaguya himself was chosen, who his predecessor was, and what an unsteady dawn looks like. `TWILIGHT` closes the gap that was left for Dusk, the way in which Kaguya was chosen, and opens another: an Archer of Dusk once lived elsewhere, and the clan has not told its Archers what was left behind there.
+
+## Cross-crew adjudication at the eighth-book boundary
+
+These supplements apply to the current interpretation of the cited records. Earlier records retain their dates and the information then available.
+
+| Affected record | Reconciled claim | Scope and contrary case |
+| --- | --- | --- |
+| AFS-SPR2-E032 and AFS-C009 | The succession mark appears on Ayame when Ruri dies. After Ruri’s revival the two continue to hold Summer together. | The new bearer does not disappear when her sister returns. The joint tour is reported. The elders entertain simultaneous as well as alternating manifestations, and neither is chosen as the observed technical division (SUM1:s034:p0015–0022). The sisters retain individual identities after marriage. No case establishes succession after the later death of either one of two holders. (SPR2:s033:p0402–0452, s038:p0140–0141, SUM2:s053:p0723–0735, AUT1:s012:p0347, p1140.) |
+| AFS-SPR2-E033, AFS-DAWN-E034 and AFS-AUT2-E034 | The narrated action and the stated prerequisites differ between calling back a dead person and healing a living one. The text says the dead must be called. Someone close has a better chance of being heard. | Closeness is graded, and the quality of the voice to the recipient matters. For the still-living Yuzuru the narration expressly says a call is unnecessary. A dual office, kinship tie or marriage is no general technical prerequisite. (SPR2:s033:p0579–0631, AUT2:s011:p0244–0249, DAWN:s033:p0457–0459.) |
+| AFS-SUM2-E049 and the Dawn substitution | Eken calculates the time, sees Kaguya shoot in the north and sees the change of sky. Eisen sees the change and directs Shuri’s attention to it. | This substitution shows one practiced Dusk Archer performing Dawn’s work on one occasion. The narration infers his sensitivity to the local vein from his confidence as he approaches. Nobody in this passage measures it, and those at the hospital cannot witness the release from there. Regular reciprocal interchange still lacks evidence. (DAWN:s035:p0087–0093, s033:p0457–0459.) |
+| AFS-C008 and the local cost of healing | After Nadeshiko says the local vein will suffice, Renri declines divine treatment and asks for ordinary care. His calculation of environmental cost belongs to the patient making the objection. | The group honors the refusal. This is evidence about discretion, without an observed depletion of the mountain or a subsequently lost season. (SUM2:s049:p0165–0202.) |
+
+The [chronology study](studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md) identifies reader access to each officeholder’s explanation. The [office study](studies/AFS_OFFICES_COSMOLOGY_AND_INSTITUTIONS_STUDY.md) weighs the relation between these explanations and effects observed elsewhere.
+
+**AFS-C009, succession and discovery.** The explanation at SPR1:s035:p0450–0454 is explicitly set within Sakura’s case against abandoning the search. The text at s047:p0003–0011 specifies why three days without publicly reported signs of a successor were taken as confirmation of Nadeshiko’s survival in this investigation. A missing report is weaker evidence than proof that nobody succeeded. Nadeshiko’s signs emerged without a witness and an officer discovered her only after a neighbor called. The narrative’s modal account of the old bearer’s death remains an inference (AUT1:s032:p0551–0558). The Archer succession differs again. Older holders commonly retire, children are brought by the clan, and Kaguya’s involuntary release during unconsciousness reaches the reader through the clan’s record. His personal perception resumes with the changed sky and the form of address (DAWN:s012:p0713–0732, TWILIGHT:s020:p0161–0209).
+
+**AFS-SPR2-E032, continuing dual tenure.** Lower Spring marks Ruri’s retention of power after revival as unexplained. Upper Summer says Ruri naturally retained it and treats Ayame’s continued status as the unexplained part. This difference in the object of wonder survives the sources’ agreement that the twins both hold office (SPR2:s038:p0140–0141, SUM1:s019:p0108–0113).

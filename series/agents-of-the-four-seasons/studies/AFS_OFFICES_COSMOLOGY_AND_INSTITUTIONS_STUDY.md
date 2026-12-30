@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — What the offices do, and who governs thos
 artifact_id: AFS_OFFICES_COSMOLOGY_AND_INSTITUTIONS_STUDY
 artifact_type: specialist_synthesis
 series: agents-of-the-four-seasons
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/studies/AFS_OFFICES_COSMOLOGY_AND_INSTITUTIONS_STUDY.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -79,7 +79,7 @@ The following table separates the three kinds of support for the main statements
 | Agents can thaw, grow, command, wither and freeze; Autumn can also heal and call back the dead | Many times, in limited places; healing and calling back at SPR2:s033:p0505–0560, AUT2:s011:p0089–0145 and AUT2:s040:p0347 | — | The healing of an illness, which Nadeshiko says is impossible (DAWN:s026:p0224) |
 | One rite brings a season to a place | Once in full (SPR1:s015:p0398–0452), once in brief (SPR1:s035:p0293–0309) | The narration: at once in the place of the rite, gradually around it (SPR1:s035:p0294). Sakura declares a whole area finished (SPR1:s020:p0061) | The edge of the area; how the last region differs from the next |
 | A season fails without its Agent | Ten years without spring, as a condition that persons see and live in (SPR1:s013:p0096–0102) | Narration (SPR1:s013:p0011–0015; SUM1:s026:p0145–0153) | A region without its season while the neighboring seasons keep their usual length |
-| A new Agent is chosen at once when the old one dies | Hinagiku, Ruri, Ayame, Nadeshiko, Liam, Noah | Narration (SPR1:s035:p0452–0453; AUT1:s012:p1106) | Whether one of two holders would be succeeded; whether a state near death counts |
+| A new Agent is chosen at once when the old one dies | Hinagiku and Ayame have narrated transitions tied to the deaths of their predecessors. Selection is also attested for Ruri, Nadeshiko, Liam and Noah. Their predecessors’ deaths at those instants are not all independently witnessed | Narration (SPR1:s035:p0452–0453; AUT1:s012:p1106) | Whether one of two holders would be succeeded; whether a state near death counts |
 | The arrow brings dusk or dawn | Several shots at the expected hour; one early shot with an early dusk (DAWN:s028:p0147–0153) | Myth, narration, the Archers themselves; the clan's observatories, by Kaguya's account (TWILIGHT:s022:p0565) | A shot that is left out |
 | One Archer can do the other's work | Once (DAWN:s035:p0087–0092) | Kaguya, from the myth and by hearsay from abroad (DAWN:s028:p0072, p0080–0089) | How long one person could do both. Whether Kaguya was back and awake for the dusk of November 9 is not narrated; Rōsei later calls the journey a success (TWILIGHT:s018:p0987) |
 
@@ -121,7 +121,7 @@ The needs of the work and the needs of safety are different things. Agents are h
 
 ## How a person is made into a function
 
-The selection of an Agent follows one pattern in the cases that are told. When a holder dies, or becomes too old to use the power, another member of the old families has it at the same moment (SPR1:s035:p0452–0453). A mark in the form of a flower, the *kamiaza*, appears on the body with pain; a voice calls the name; the power breaks out whether or not the person agrees (SPR1:s047:p0003–0010; AUT1:s032:p0550–0554). Each season has its flower: cherry for Spring, lily for Summer, chrysanthemum for Autumn, peony for Winter. Hinagiku is found delirious among flowers in the house where she had been hidden, directly after her mother's death (SPR2:s016:p0206–0213). Ruri has pain and begs the voice not to call her (SUM1:s012:p0135–0145). Nadeshiko, five years old, is alone in her parents' flat, and the authorities learn of it because somebody downstairs complains about the smell (AUT1:s032:p0545–0558). Liam, whose name is still Luka Fox, is in his parents' restaurant when the power breaks out. His parents, startled at the stove, are badly burned; within six hours the family is in the keeping of the Season Tower, and he is to give up his name (AUT1:s028:p0018–0043). Ayame is called at the instant of her sister's death and thinks that the god of summer is a fool (SPR2:s033:p0395–0426).
+The selection of an Agent follows one pattern in the cases that are told. When a holder dies, or becomes too old to use the power, another member of the old families takes on the power, in the account given within Sakura’s argument (SPR1:s035:p0450–0454). Nadeshiko’s onset goes unwitnessed. The narration infers that her elderly predecessor probably died then. The agency discovers the signs only after a neighbor calls (AUT1:s032:p0551–0558). Actual succession, its detection, and the public inference drawn from silence have different evidentiary force. A mark in the form of a flower, the *kamiaza*, appears on the body with pain; a voice calls the name; the power breaks out whether or not the person agrees (SPR1:s047:p0003–0010; AUT1:s032:p0550–0554). Each season has its flower: cherry for Spring, lily for Summer, chrysanthemum for Autumn, peony for Winter. Hinagiku is found delirious among flowers in the house where she had been hidden, directly after her mother's death (SPR2:s016:p0206–0213). Ruri has pain and begs the voice not to call her (SUM1:s012:p0135–0145). Nadeshiko, five years old, is alone in her parents' flat, and the authorities learn of it because somebody downstairs complains about the smell (AUT1:s032:p0545–0558). Liam, whose name is still Luka Fox, is in his parents' restaurant when the power breaks out. His parents, startled at the stove, are badly burned; within six hours the family is in the keeping of the Season Tower, and he is to give up his name (AUT1:s028:p0018–0043). Ayame is called at the instant of her sister's death and thinks that the god of summer is a fool (SPR2:s033:p0395–0426).
 
 No human being makes this choice, and why it fell on this person is not known. The books offer several principles and confirm none: descent does not matter and only fitness does (narrated near Rōsei, SPR1:s045:p0275); the young and thick-blooded are taken (Sakura, SPR1:s039:p0081–0083); the most fitting young life from the families of the age of the gods (narrated, SUM1:s019:p0109). “Fitting” is not explained anywhere, and of Ruri the narration says that no one knows the reason (SUM1:s012:p0142). Kaya asks as a child whether she was chosen because she was bad (DAWN:s031:p0274), and Kaguya is told that he must be pure (TWILIGHT:s020:p0212).
 
@@ -291,3 +291,13 @@ The claims are those of the [bonds and disclosure ledger](../AFS_BONDS_AND_DISCL
 | In Kyōkoku an institution harms the cycle in whose name it speaks | AFS-C005 | Supports the wording in force |
 | Reform has changed how some children are kept, and not selection, resignation or judgment | AFS-C005, AFS-C020 | Agrees with the last wording of AFS-C020: the treatment of some holders has changed, the scale has not |
 | The public receives the seasons and the night as a matter of course and is hardly heard | AFS-C023 | Agrees with the observation |
+
+## Who can verify a public benefit?
+
+Nazuna sees a sprout become a rose in Hinagiku’s hand. Her first question asks whether Hinagiku is a god. Hinagiku tells the child that the power is entrusted to her. Sakura introduces the term for a living god. The rose gives all three participants access to a result. It cannot choose between Sakura’s name for Hinagiku and Hinagiku’s understanding of what has been entrusted to her. At the grave, the child’s ordinary reason for wanting the snow gone supplies a purpose for the work of Spring more particular than either title could give. (SPR1:s013:p0298–0314, s015:p0256–0308, p0365–0409.)
+
+The Dusk Archer Kaguya brings dawn while Kaya is at the hospital. His keeper Eken calculates the time of the northern sunrise and sees Kaguya shoot. The light reaches people who never see an arrow. Eisen notices the sky change and directs his wife’s attention to it. Nadeshiko has been concentrating on a different task at the hospital. The narrator cautiously infers that Kaguya had sensed the local vein, then makes a much stronger statement about the sufficiency of a practiced Archer. These are different evidentiary steps. The multiple witnesses establish the local outcome and the burden shared by this party. They give no experiment in which neither Archer shoots and no second example of the two keeping both schedules indefinitely. (DAWN:s033:p0457–0459, s035:p0087–0093.)
+
+The limits matter to institutional judgments. A council can defend restrictions by invoking a national risk that an individual patient cannot test. Yet the text sometimes lets the patient himself identify a cost the authorities would otherwise overlook. After Kaguya offers his own vitality and the Autumn Agent Nadeshiko offers to use the local vein instead, Renri chooses ordinary treatment for a wound that can be stitched. Rindō and Nadeshiko attend to that choice. The scene shows discretion exercised without observing an environmental calamity that would have followed the other decision. Offices are real constraints on these lives. The surviving uncertainty concerns how much of the constraint is necessary on each particular occasion. (SUM2:s049:p0165–0202.)
+
+Two voices issuing from a child’s body can have different narrative status. Rindō likens the sudden fluency of Nadeshiko beside the dead Ruri to somebody else having entered her. At Dawn the narrative expressly separates a different speaker from Kaya and gives “Morning” as a tentative identification. The analogy in one book does not establish actual possession in the other, and the latter voice cannot be evidence of how Kaya herself habitually speaks. (SPR2:s033:p0579–0585, DAWN:s014:p0347–0364.)
