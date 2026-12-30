@@ -1,0 +1,96 @@
+---
+study_id: historical-ethical-agents
+artifact_id: HEA-MATRIX
+artifact_type: research_matrix
+scope: SUBJECT_COVERAGE_AND_READINESS
+generation: HEA-V1
+status: active_provisional
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: true
+canonical_home: studies/historical-ethical-agents/RESEARCH_MATRIX.md
+---
+
+# Research matrix
+
+One row per person. "Researched", "audited" and "integrated" are the first three [completion gates](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#8-completion-gates). The last column says what the evidence could support **if** the owner adopts an assessment protocol. It is not an eligibility decision, and nobody has been screened or scored.
+
+| Tranche | Person | Dates | Inherited row | Stage | Sources read | Claims | Audit findings | What the evidence could support |
+| ---: | --- | --- | --- | --- | ---: | ---: | --- | --- |
+| 1 | Socrates | c.470-399 BCE | No | Planned | — | — | — | — |
+| 1 | John Stuart Mill | 1806-1873 | No | Planned | — | — | — | — |
+| 1 | Lyndon B. Johnson | 1908-1973 | Yes | Planned | — | — | — | — |
+| 2 | Abraham Lincoln | 1809-1865 | Yes | Planned | — | — | — | — |
+| 2 | Deng Xiaoping | 1904-1997 | Yes | Planned | — | — | — | — |
+| 2 | Margaret Thatcher | 1925-2013 | Yes | Planned | — | — | — | — |
+| 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Planned | — | — | — | — |
+| 3 | Fidel Castro | 1926-2016 | Yes | Planned | — | — | — | — |
+| 3 | Idi Amin | c.1925-2003 | Yes | Planned | — | — | — | — |
+| 3 | Adolf Hitler | 1889-1945 | Yes | Planned | — | — | — | — |
+| 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Planned | — | — | — | — |
+| 4 | Han Fei | c.280-233 BCE | No | Planned | — | — | — | — |
+| 4 | Ashoka | r. c.268-232 BCE | No | Planned | — | — | — | — |
+| 4 | Marcus Aurelius | 121-180 | No | Planned | — | — | — | — |
+| 5 | Thomas Aquinas | c.1225-1274 | No | Planned | — | — | — | — |
+| 5 | Ibn Khaldun | 1332-1406 | No | Planned | — | — | — | — |
+| 5 | Niccolò Machiavelli | 1469-1527 | No | Planned | — | — | — | — |
+| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Planned | — | — | — | — |
+| 6 | Immanuel Kant | 1724-1804 | No | Planned | — | — | — | — |
+| 6 | Mary Wollstonecraft | 1759-1797 | No | Planned | — | — | — | — |
+| 6 | Friedrich Nietzsche | 1844-1900 | No | Planned | — | — | — | — |
+| 7 | Hannah Arendt | 1906-1975 | No | Planned | — | — | — | — |
+| 7 | Frantz Fanon | 1925-1961 | No | Planned | — | — | — | — |
+
+## Units
+
+| Person | Unit | Kind | Status |
+| --- | --- | --- | --- |
+| Socrates | `hist:socrates@plato-early-dialogues` | Representation | Proposed |
+| Socrates | `hist:socrates@xenophon-memorabilia` | Representation | Proposed |
+| Socrates | `hist:socrates@aristophanes-clouds` | Representation | Proposed |
+| Socrates | `hist:socrates@recoverable-person` | Agent | Proposed |
+| John Stuart Mill | `hist:john-stuart-mill@liberty-utilitarianism-representative-government` | Thought | Proposed |
+| John Stuart Mill | `hist:john-stuart-mill@public-life-1823-1873` | Agent | Proposed |
+| Lyndon B. Johnson | `hist:lyndon-b-johnson@public-career-1937-1969` | Agent | Proposed |
+| Lyndon B. Johnson | `hist:lyndon-b-johnson@presidency-1963-1969` | Phase | Proposed |
+| Abraham Lincoln | `hist:abraham-lincoln@public-life-1832-1865` | Agent | Proposed |
+| Abraham Lincoln | `hist:abraham-lincoln@presidency-1861-1865` | Phase | Proposed |
+| Deng Xiaoping | `hist:deng-xiaoping@party-career-1927-1992` | Agent | Proposed |
+| Deng Xiaoping | `hist:deng-xiaoping@paramount-leadership-1978-1992` | Phase | Proposed |
+| Margaret Thatcher | `hist:margaret-thatcher@public-career-1959-1990` | Agent | Proposed |
+| Margaret Thatcher | `hist:margaret-thatcher@premiership-1979-1990` | Phase | Proposed |
+| Gamal Abdel Nasser | `hist:gamal-abdel-nasser@political-career-1949-1970` | Agent | Proposed |
+| Fidel Castro | `hist:fidel-castro@political-career-1953-2008` | Agent | Proposed |
+| Fidel Castro | `hist:fidel-castro@insurgency-1953-1958` | Phase | Proposed |
+| Idi Amin | `hist:idi-amin@rule-1971-1979` | Agent | Proposed |
+| Adolf Hitler | `hist:adolf-hitler@political-career-1919-1945` | Agent | Proposed |
+| Confucius (Kongzi) | `hist:confucius@analects` | Representation | Proposed |
+| Confucius (Kongzi) | `hist:confucius@analects-sayings` | Thought | Proposed |
+| Confucius (Kongzi) | `hist:confucius@recoverable-person` | Agent | Proposed |
+| Han Fei | `hist:han-fei@hanfeizi-core-chapters` | Thought | Proposed |
+| Han Fei | `hist:han-fei@shiji-63` | Representation | Proposed |
+| Han Fei | `hist:han-fei@recoverable-person` | Agent | Proposed |
+| Ashoka | `hist:ashoka@edict-policy` | Thought | Proposed |
+| Ashoka | `hist:ashoka@reign-as-inscribed` | Agent | Proposed |
+| Ashoka | `hist:ashoka@asokavadana-and-chronicles` | Representation | Proposed |
+| Marcus Aurelius | `hist:marcus-aurelius@meditations` | Thought | Proposed |
+| Marcus Aurelius | `hist:marcus-aurelius@emperor-161-180` | Agent | Proposed |
+| Thomas Aquinas | `hist:thomas-aquinas@summa-theologiae-moral-part` | Thought | Proposed |
+| Thomas Aquinas | `hist:thomas-aquinas@recoverable-person` | Agent | Proposed |
+| Ibn Khaldun | `hist:ibn-khaldun@muqaddima` | Thought | Proposed |
+| Ibn Khaldun | `hist:ibn-khaldun@career-1352-1406` | Agent | Proposed |
+| Niccolò Machiavelli | `hist:niccolo-machiavelli@prince-and-discourses` | Thought | Proposed |
+| Niccolò Machiavelli | `hist:niccolo-machiavelli@chancery-1498-1512` | Agent | Proposed |
+| Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Proposed |
+| Wang Yangming (Wang Shouren) | `hist:wang-yangming@official-career-1506-1529` | Agent | Proposed |
+| Immanuel Kant | `hist:immanuel-kant@critical-moral-philosophy` | Thought | Proposed |
+| Immanuel Kant | `hist:immanuel-kant@recoverable-person` | Agent | Proposed |
+| Mary Wollstonecraft | `hist:mary-wollstonecraft@vindications` | Thought | Proposed |
+| Mary Wollstonecraft | `hist:mary-wollstonecraft@adult-life-1778-1797` | Agent | Proposed |
+| Friedrich Nietzsche | `hist:friedrich-nietzsche@published-works-1878-1888` | Thought | Proposed |
+| Friedrich Nietzsche | `hist:friedrich-nietzsche@adult-life-1869-1889` | Agent | Proposed |
+| Hannah Arendt | `hist:hannah-arendt@published-political-thought` | Thought | Proposed |
+| Hannah Arendt | `hist:hannah-arendt@public-life-1933-1975` | Agent | Proposed |
+| Frantz Fanon | `hist:frantz-fanon@published-works-1952-1961` | Thought | Proposed |
+| Frantz Fanon | `hist:frantz-fanon@clinical-and-political-career-1943-1961` | Agent | Proposed |

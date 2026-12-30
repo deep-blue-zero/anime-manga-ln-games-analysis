@@ -1,0 +1,13 @@
+{
+  "study_id": "historical-ethical-agents",
+  "stable_slug": "historical-ethical-agents",
+  "canonical_title": "Historical Ethical Agents",
+  "repository_path": "studies/historical-ethical-agents/",
+  "canonical_entrypoint": "studies/historical-ethical-agents/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_UNREVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_HISTORICAL_ETHICAL_AGENTS",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Source-critical research on historical political leaders and thinkers, keeping conduct, articulated thought and later portrayals apart, as evidence for future ethical comparison."
+}
