@@ -70,3 +70,19 @@ All these contexts belong to one model family. No person who reads Japanese has 
 ## Comparison of the products
 
 The authors of the five documents did not see one another's final texts. A reader who had taken no part in the project compared them with one another and with the semantic checkpoint after V15: 43 chapters in the full reading, 47 quotations and 114 locators that at least two of them share, and three pages. No central statement contradicts another, and no locator carries different Japanese words. Fifteen contradictions were found, four of them material: how the silence of 13 ends, an order of 135 stated as the consequence of 13, a failed apology in 78 attributed to praise, and a guess of 110 that is spoken and had been counted as a thought. Thirteen corrections were entered in the five documents, which are now at version 1.1, and two as an erratum in the checkpoint. Differences that remain answer different questions, for instance eight of ten chapters for all juniors and seven of eight for Kawaguchi alone.
+
+## Test of the reconstruction models
+
+Evidence maps, models and registers of predictions for Hiroshi, Kawaguchi and Haruka were written by three authors who had V01 to V14 without chapters 56, 78, 81 and 122, and were frozen before the test. The files are unchanged since then, by comparison of their digests. One context described sixty-two situations from V15 and the four chapters and wrote the key; a second checked both in four rounds. Each situation was answered twice, by the author of the model and by a reader who knew one page about the series. Two judges compared the answers without knowing which came from the model, and a third settled their differences. They had agreed on 112 of 124 verdicts.
+
+| Person | Situations | Of these able to tell the two answers apart | Model: supported, partly, contradicted | Routine: supported, partly, contradicted | Better verdict: model, routine, neither |
+|---|---:|---:|---|---|---|
+| [Hiroshi Nohara](../reconstruction/HNL_HIROSHI_VALIDATION.md) | 26 | 10 | 1, 2, 7 | 1, 3, 6 | 1, 2, 7 |
+| [Kawaguchi](../reconstruction/HNL_KAWAGUCHI_VALIDATION.md) | 23 | 18 | 3, 9, 6 | 5, 8, 5 | 4, 6, 8 |
+| [Haruka](../reconstruction/HNL_HARUKA_VALIDATION.md) | 13 | 11 | 3, 2, 5 | 3, 5, 1 | 3, 5, 1 |
+
+For Haruka one situation is confounded and one answer of the routine unresolved. Of the forty-five predictions in the registers none succeeded where the routine expectation would have failed. **None of the three models predicts better than ordinary expectation, and none is ready for use.** The numbers are small, so that neither a small advantage nor a small disadvantage could be recognised.
+
+A reviewer who had taken no part recounted every table and checked forty-nine of the sixty-two verdicts; none had to change. Of twenty-one items eighteen were adopted and three in part, and four more from a second look were settled.
+
+**Not covered.** The situations were chosen by a reader who knew the outcomes. Authors, judges and reviewer belong to one model family. The test asks what a person does at a given moment and not whether a model describes motives rightly.

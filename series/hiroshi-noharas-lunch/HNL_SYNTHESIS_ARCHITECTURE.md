@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: HNL-G1
-version: "1.6"
+version: "1.7"
 status: canonical
 authority_scope: "One-lane episodic food-manga longitudinal architecture and derived-use contract, amended after the first-volume review and the semantic checkpoints after V05, V10 and V15"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
@@ -35,7 +35,7 @@ The parent work is a boundary, not a second lane. This repository holds no ク�
 
 Day-one homes: method, architecture, source inventory, [person/relationship ledger](HNL_PERSON_RELATIONSHIP_LEDGER.md), [meal, venue and page-form ledger](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md), [claim ledger](HNL_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](HNL_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, expression and qualification schemas. The meal/venue/page-form ledger exists because every V01 chapter carries a choice, a venue, a dish, assertions about taste and food-centred page devices. Its centre is one meal row and one comparison row per chapter; principles, venues, forms and patterns have separate rows only where they reach beyond a single meal. Neither ledger replaces full prose. From V02 onward each volume's records form their own block. Each ledger is held in files of five volumes. A new file opens in the transaction of the semantic checkpoint before its first volume and begins with the schemas and the state in force; the earlier file then closes, and a later correction to one of its rows is entered in the new file under the row's ID. Cumulative tables name chapters, so that they can be cut at the end of any volume.
 
-Future `readings/` holds each volume's full argument. `checkpoints/` holds each volume's transaction record and the V05, V10 and V15 semantic checkpoints; `studies/` holds earned character, relationship and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
+`readings/` holds each volume's full argument. `checkpoints/` holds each volume's transaction record and the V05, V10 and V15 semantic checkpoints; `studies/` holds earned character, relationship and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
 
 ## 3. Sixteen-duty contract
 
@@ -76,7 +76,7 @@ Future `readings/` holds each volume's full argument. `checkpoints/` holds each 
 | Running gags and motifs | Cumulative pattern table with rule, chapters, counterexamples and doubtful chapters | Patterns justified, not assumed | initialized at V01 |
 | Eating, alcohol, health, money, gender norms and workplace ethics | Material CONTEXT/ETHICS claims | Specialist only if independent recurring work emerges; no advice or diagnosis | no specialist; standards framed by gender were followed under HNL-Q0013, which is closed, and receive one paragraph in the integrated synthesis |
 | Parent-work intertext | Claim ledger INTERTEXT claims | Account of references that the pages mark; comparison only under a new lane | deferred to the first marked reference in a chapter |
-| Reconstruction | Prospective coverage plus §7 | Derived models only when evidence is adequate | NOT_READY |
+| Reconstruction | Prospective coverage plus §7 | Derived models only when evidence is adequate | NOT_READY; three drafts tested, none better than a routine expectation |
 | Parent work, adaptations, translations, outside restaurant data | Excluded | Not applicable without a separate source and assignment | N/A |
 | Incidental detail | Local reading only | No persistent class without retrieval need | local-only |
 
@@ -140,7 +140,7 @@ Production order: source binding and authorized OPEN run → volume 01 reading w
 
 ## 7. Reconstruction pathway and evaluation
 
-The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY: three untested, noncurrent drafts exist, as the entrypoint states.
+The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY: three noncurrent drafts exist and have been [tested](reconstruction/HNL_HIROSHI_VALIDATION.md), and none of them predicts better than a routine expectation. The evidence that was withheld for the test is used up. A new version needs a volume that its author has not seen.
 
 Capture per subject and state: volume/witness/chapter horizon, situation and stakes (including time, money and company), interlocutor, speech, behavior, monologue, report, observer role and inference, locator, reading and claim route, Japanese status, counterevidence and limits. Comic rendering is an observation channel, not direct mind access, and monologue is self-presentation to be tested against conduct. Ordinary working contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps.
 
@@ -171,6 +171,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.4 | 2026-12-29 | Semantic checkpoint after V10 passed. Third specialist rotation; one first-stage question for the reviewer; no forecasts; volume blocks last in the ledgers for V11 to V15; V15 and three chapters withheld from the author of a model; one relationship study and one bounded code-of-conduct study named, venue study dropped. Method moves to 1.4 with it |
 | 1.5 | 2026-12-30 | V14 closed. Chapter 122 added to the scenes withheld from the author of a model, by the rule of section 8.6 of the semantic checkpoint after V10; no other rule changes, and the method stays at 1.4 |
 | 1.6 | 2026-12-30 | Semantic checkpoint after V15 passed. Study of the code of conduct replaced by a chapter of the portrait of Hiroshi; one analysis of Japanese expression and page form named; question of the study of Hiroshi and Kawaguchi restated; readiness of every later product recorded; ledgers closed except for corrections, qualification records and errata. The method stays at 1.4 |
+| 1.7 | 2026-12-30 | Reconstruction drafts tested on V15 and the four withheld chapters; none better than a routine expectation, so that the state remains NOT_READY and the withheld evidence is used up. `readings/` no longer described as future. No rule changes |
 
 ## 9. Execution and retrieval
 
