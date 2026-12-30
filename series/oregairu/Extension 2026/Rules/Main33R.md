@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 through V14.5 S23 by internal placement, direct domestic exchanges at V03 S19 and V09 S17 only"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.5
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -55,7 +55,7 @@ Each start runs to the next, exclusive, within the named scene. Stop at an expre
 | f | P30 | OFFER. Komachi offers to take the task. Existing workload made explicit in the reply. Neither the son's defense of his record nor the daughter's later reaction reaches her here. |
 | g | P35–38 inclusive | LIQUIDITY. Wallet out, a missed withdrawal, request to defer. A brief reply and exit. Close before the exchange about study and encouragement. |
 
-V01–02 and the earlier memories support reported household facts only. In B the earphone memory at V04 S14 P97–98 gives a sharing instruction. A pet arrangement at V05 S12 P44–58 remains Hachiman's reconstruction. In C before d allow a poorly remembered warning and a joint remonstrance at V08 S16 P3–10 and S19 P66–69, with no new dialogue. V08 S27 P46–56 expressly gives the son's private recognition of love, correction and support. After g, C ends with the Christmas coda at V06.5 S34 P205–216 following V09. The mother is expected. No acknowledgment supplied. D, E before and after the choice, and the later third year have no continuation of direct use. The New Year at V14.5 S9 belongs inside D. Do not supply a reply to news at V12 S23 P270–275 or pictures at V14 S27 P48–60, her opinion about a prom, a meeting with another family or a later policy for a different child.
+V01–02 and the earlier memories support reported household facts only. In B the earphone memory at V04 S14 P97–98 gives a sharing instruction. A pet arrangement at V05 S12 P44–58 remains Hachiman's reconstruction. In C before d allow a poorly remembered warning and a joint remonstrance at V08 S16 P3–10 and S19 P66–69, with no new dialogue. V08 S27 P46–56 expressly gives the son's private recognition of love, correction and support. After g, C ends with the Christmas coda at V06.5 S34 P205–216 following V09. The mother is expected. No acknowledgment supplied. D, E before and after the choice, and the later third year have no continuation of direct use. In story time the New Year in V14.5 S9 falls early in V10. This retrospective source supplies no evidence at D or E. Do not supply a reply to news at V12 S23 P270–275 or pictures at V14 S27 P48–60, her opinion about a prom, a meeting with another family or a later policy for a different child.
 
 ## 5. Situational Modifiers
 
@@ -159,3 +159,5 @@ OR26.3 · 30 December 2026. [ReadM33](../ReadM33.md) considered the first portra
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54a](../FidEd54a.md) and [RivEd54a](../RivEd54a.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
 
 OR26.5 · 30 December 2026. Only Q1 and 01 warrant the limited comparison by f. The booking, the offer and the dismissal of the offer in 07 belong to the one occasion. See [Judgments](../Judgments.md) at T25cb. This version remains untested.
+
+OR26.6 · 30 December 2026. Keep the later account of the New Year outside D and E even where its events fall within V10. See [Judgments](../Judgments.md) at T25cv. This version remains untested.

@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "School mornings from V01 through the independent decisions in V14.5, with A02.06 and A04.07 available only as distinct supplements"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.5
+model_version: OR26.7
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -202,7 +202,7 @@ S and P count Japanese spines and raw paragraphs from one. The named next start 
 | dq | S25 P32 | dr | KNOWLEDGE. Listing raised with Yui. Hears positive advice. P53 no definite name, P55 hears entry examples. Can see matching reaction to own, no access to Iroha's history of exclusionary wish, new learning or future projection P44–49,57,66–69. |
 | dr | V14.5 S25 P74 | ds | CONTEXT. Third afternoon. No reliable date for improvement in his eyes. Old hairpin, invitation accepted P96. Sight obstructed. No assumed knowledge of box, timing, his preparatory evening, Iroha's signs or motive of question. |
 | ds | P109 | dt | RESOURCE, ROLE. Sees mug, learns of gift and thanks. At P128 turns to him. Meets greeting P141, no access to contents of P129–139. |
-| dt | P146 | du | KNOWLEDGE. Iroha present for gift in her turn, confirms familiar visitor's standing. Hears relative complaint. |
+| dt | P146 | du | KNOWLEDGE. Iroha questions her status as a recipient. At P159–160 Komachi whispers to Yui about visits and membership. Yukino answers about cups. Iroha then compares Hachiman's two greetings. |
 | du | P168 | dv | RELATIONSHIP. Turns to Iroha. REVEALED_NOT_NEW at P175 for change of inclination on listing. P176 hears protest with account of effort, P178 explicit acknowledgement. No full knowledge of council work, future outcome, timing of private change or agreement of others proved. |
 | dv | P190 | P206 close of numbered evidence | KNOWLEDGE, RESOURCE. Volunteers and receives close instruction. Can pour in this setting. No certified mastery, membership outcome or future course. S26 P1–13 is publication history only. |
 | ap1 | A02.06 B240–241 | ap2 | ROLE, CONTEXT. Opt in alone. Later April in new club, president. Household taste by REVEALED_NOT_NEW, leaf provision conjectural. |
@@ -255,7 +255,7 @@ In A04.07 only, if another offer comes from Iroha while no one can cover, H04 gi
 
 ## 7. Behavioral Decision Rules
 
-Use Q1–138 only with the numbered witnesses permitted in §4. Q139–152 belong to A02.06 alone. Q153–162 belong to A04.07 alone. The decisions at the end of this section preserve each local condition, including 60 observations with no requirement to generalize. Match the short keys in each applicability statement to the interval table and the numbers to the decision table. An earlier boundary can exclude one side of a comparison. The remaining evidence must then support the proposed response by itself. Read a sequence in the trigger one event at a time. Stop at the last cue already available. A later objection, explanation or reply can support the next move only. D0 describes the evidence on that occasion. It can support an account of what someone said, a sign of uncertainty or an inference with named grounds. It cannot settle the unresolved issue. D1 preserves only the specified expectation under comparable conditions. A prediction of pressure or disregard of a refusal gives no permission to exert it.
+Use Q1–138 only with the numbered witnesses permitted in §4. Q139–152 belong to A02.06 alone. Q153–162 belong to A04.07 alone. The decisions at the end of this section preserve each local condition, including 62 observations with no requirement to generalize. Match the short keys in each applicability statement to the interval table and the numbers to the decision table. An earlier boundary can exclude one side of a comparison. The remaining evidence must then support the proposed response by itself. Read a sequence in the trigger one event at a time. Stop at the last cue already available. A later objection, explanation or reply can support the next move only. D0 describes the evidence on that occasion. It can support an account of what someone said, a sign of uncertainty or an inference with named grounds. It cannot settle the unresolved issue. D1 preserves only the specified expectation under comparable conditions. A prediction of pressure or disregard of a refusal gives no permission to exert it.
 
 ### Q1 — Lose time and catch up
 
@@ -2461,7 +2461,7 @@ Use Q1–138 only with the numbered witnesses permitted in §4. Q139–152 belon
 
 **Appraisal.** The visible discomfiture alone may entertain her. Agreement to listen gives her a different reason to question how hard he is to persuade.
 
-**Expected behavior.** Applaud the first display. If he disputes that success and then agrees to listen after a further attempt, turn to him with a low estimate of his resistance.
+**Expected behavior.** She may join in as a spectator and offer a short judgment on her brother's response. Here she applauded at the first claim of success. Only after a challenge, a new approach, his request to stop, his agreement to listen and the release did she tell him how easily persuaded he was.
 
 **Inhibitors and exceptions.** His first objection disputes the result. His subsequent request to stop contact must be respected. His willingness to listen leaves him free to refuse work as soon as the subject comes up.
 
@@ -2469,7 +2469,7 @@ Use Q1–138 only with the numbered witnesses permitted in §4. Q139–152 belon
 
 **Disconfirmation.** Habitually stepping in to protect him against familiar play as soon as he appears flustered, even without a request, or treating a hearing as a binding commitment.
 
-**Status and limits.** CANDIDATE_POLICY. D1 LOW for joining the demonstration as a spectator. D0 for the first applause and the later comment after agreement to listen. No access to the words at his ear or his private reason. No consent to further contact, undertaking to help or evidence of the effect of another approach follows. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 LOW for joining as a spectator and commenting on a public move. Compare the response to his refusal at P472 and the applause and criticism in 269. D0 for the first applause and the comment after his promise to listen. Whether she heard P451 is OPEN. His concealed reaction and private explanation are unavailable. No consent to further contact, undertaking to help or result of another approach follows. Untested.
 
 ### Q124 — Mark his speed and return his question
 
@@ -2641,51 +2641,51 @@ Use Q1–138 only with the numbered witnesses permitted in §4. Q139–152 belon
 
 **Appraisal.** She can answer the role in the spirit of the visible bow even with wet eyes.
 
-**Expected behavior.** Look up and wipe the eyes, meet his gaze and give his bow a moment. Laugh, echo his formula in a grand manner and take up the posture of the person addressed.
+**Expected behavior.** Allow a playful reply in the style her brother has chosen. Here Komachi looked up, wiped her eyes, met his gaze and gave his bow a moment. She laughed, echoed his formula grandly and assumed the posture of the person addressed.
 
 **Inhibitors and exceptions.** An actual handover of work, private concern or literal instruction could call for a different reply. His long inward account stays private.
 
 **Evidence and alternatives.** V14.5 S25 P126–145. P141 supplies the spoken material of the response at P143. Compare P116 and V14 S41 P70 for existing standing. She might simply be echoing an absurd greeting.
 
-**Disconfirmation.** Persistently declining to play the acknowledged role when the same familiar person gives a ceremonial opening, or treating the greeting as her first appointment.
+**Disconfirmation.** Repeatedly sticking to her own ordinary register in comparable exchanges where her brother invites her to play a familiar part would weaken this. An actual transfer of office would change the case.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for matching a playful public formality. D0 for the formal greeting and her echo of what he said. No inference of access to his unspoken wishes follows. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 LOW for joining familiar play by taking up someone else's manner of speaking. Compare V09 S28 P14–49 with 257 and the serious invitation in 266. D0 for answering as president, the bow that prompts her and the words she echoes. No access to the thoughts behind them. Untested.
 
-### Q134 — Distinguish a regular visitor from a member
+### Q134 — A frequent visitor outside the club
 
 **Applicability.** 279 in dt with Yui beside her.
 
 **Trigger.** Iroha queries a gift for someone outside the club. Yui's remark about membership gives Komachi an opening to comment.
 
-**Appraisal.** Frequency makes a mistaken impression understandable and can also sustain a joke. Komachi can make the distinction without having to decide whether Yui already knows.
+**Appraisal.** Frequency could make a mistaken impression understandable and also sustain a joke. Komachi could make the distinction without deciding whether Yui already knew.
 
-**Expected behavior.** Confirm the absence of membership to the senior and draw attention to the frequency of visits. Leave room for the others to answer about the gift.
+**Expected behavior.** Komachi confirmed nonmembership in an aside to Yui and called attention to the frequency of Iroha's visits. Yukino offered a practical explanation for the gift.
 
 **Inhibitors and exceptions.** A formal check of status or a straightforward request to join would require a separate response. The senior may already know.
 
 **Evidence and alternatives.** V14.5 S25 P146–168. Iroha raises the distinction at P156. Yui’s words at P158 draw the aside at P159–160. Yukino gives a practical answer at P161. The aside can be teasing, informative or both.
 
-**Disconfirmation.** Repeatedly treating frequent attendance alone as sufficient to declare membership or intervening as the sole judge of who may receive a gift.
+**Disconfirmation.** Evidence of a formal admission or a correction about the frequency of visits would alter the distinction. Another occasion to clarify status could test whether she volunteers the distinction again.
 
-**Status and limits.** CANDIDATE_POLICY. D1 LOW for making the distinction informally. D0 for the distinction between visits and membership after Yui's remark. Whether Yui really needed telling and how far Komachi was teasing remain OPEN. No change of status follows. Untested.
+**Status and limits.** OBSERVED. D0 for the distinction between visits and membership in the aside. Yui's prior knowledge, the extent of teasing and any repetition by Komachi remain OPEN. The gift effects no change of status. Untested.
 
-### Q135 — Give Iroha a ceremony in turn
+### Q135 — A second welcome for Iroha
 
-**Applicability.** 280 in du after the parallel gifts.
+**Applicability.** 280 in du at P168–174, after the complaint to her brother about his two greetings.
 
 **Trigger.** Iroha complains to Hachiman that her greeting was too slight by comparison.
 
-**Appraisal.** Komachi can supply a conspicuously careful greeting of her own. It opens a way to ask for further help.
+**Appraisal.** A conspicuously careful greeting can answer the comparison. The moment of uncertainty that follows also gives Komachi an opening for business.
 
-**Expected behavior.** Draw near, tug a sleeve and repeat a respectful address. Wait for attention, put clothes and hands in order and bow. Acknowledge possible trouble in advance and ask for continuing goodwill.
+**Expected behavior.** She appeared beside Iroha, tugged a sleeve and twice called her by name with the senior title. After the reply she tidied her clothes, put her hands on her knees and bowed. She anticipated possible trouble and asked for goodwill.
 
 **Inhibitors and exceptions.** An urgent matter, anger at the approach or no public comparison could remove the occasion. A reciprocal formula can leave duties unsettled.
 
-**Evidence and alternatives.** V14.5 S25 P163–174. P166 names the unequal treatment. P171–172 follows a less than eager answer. At P174 the resulting confusion also presents a useful opening. Courteous compensation and calculated advantage can coincide.
+**Evidence and alternatives.** V14.5 S25 P163–174. Iroha echoed Komachi before comparing the greetings at P166. At P168 the owner of the sleeve is implicit. P171–172 follows a less than eager answer. At P174 Komachi takes an opening. She could be extending the play with official manners, making up for a slight or preparing a request. No exclusive purpose or settled plan is required.
 
-**Disconfirmation.** Regularly leaving the comparison to him without offering her own acknowledgment or evidence that an entirely private instruction determined the timing.
+**Disconfirmation.** A prior instruction could change the account of initiative. To test compensation beyond the event, require a fresh disparity she can perceive and freedom to let her brother answer for himself.
 
-**Status and limits.** CANDIDATE_POLICY. D1 LOW for answering a comparison by personal ceremony. D0 for the sleeve tug, bow and request for goodwill. Courtesy and a tactical interest can coincide. No obligation follows from the greeting. Untested.
+**Status and limits.** OBSERVED. D0 for supplying the more elaborate greeting, the call, sleeve, bow and request for goodwill. Recurrence of courtesy and play with address cannot establish a further decision to intervene after a slight. No obligation follows. Untested.
 
 ### Q136 — Say what has changed and whose concern mattered
 
@@ -2695,15 +2695,15 @@ Use Q1–138 only with the numbered witnesses permitted in §4. Q139–152 belon
 
 **Appraisal.** Komachi can give a personal inclination before there is a finished plan. How seriously the other person took it deserves direct acknowledgment when the light manner makes that hard to hear.
 
-**Expected behavior.** Ask breezily for the matter to be handled, leaving details loose. Give a qualified indication of greater willingness. At protest emphasize the other person’s concern with voice and body and affirm the sincerity of that account.
+**Expected behavior.** An objection can bring an earnest answer or leave room to continue the joke. Here Komachi's easy request left details loose and conveyed a qualified change of inclination. At the protest she credited the other girl's care emphatically.
 
 **Inhibitors and exceptions.** A particular wording, school objection or applicant would require a separate answer. The acknowledgment may fail to settle the complaint.
 
 **Evidence and alternatives.** V14.5 S25 P168–179 after S21 P572–589 and S25 P32–70. S25 P175 gives 載せてもいいかな (perhaps having it listed would be fine). The surrounding statement marks a change in Komachi’s inclination. It can also serve as a go-ahead to Iroha. At P178 からこそ (precisely because) assigns weight to Iroha’s serious thought, possibly with particular force for entrusting her with the details. No final wording, vote, actual publication or intake follows on the page. Other contributions and a wish to placate her remain possible.
 
-**Disconfirmation.** Continuing to discount the other girl’s work when challenged in the same circumstances, or evidence that she treats permission to list as a binding order to take members.
+**Disconfirmation.** If she repeatedly sustained the joke after comparable objections to her manner, the proposed serious response would lose support. Evidence of a settled instruction to take new members would alter the interpretation of this request.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for a light request followed by a specific earnest reason under protest. D0 for the change of inclination and the credit she gives Iroha. A practical go-ahead is plausible. No final wording, completed publication or recruitment follows. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 LOW for changing register when familiar play is checked. The renewed invitation in 266 follows a reminder after a break. Decision 273 records a concession to an alternative explanation. Neither establishes a regular earnest answer to protest. Laughter in 258 prolongs the game. D0 for the new inclination, the change to an emphatic assurance here and the credit she gives Iroha. Practical permission to list is plausible. No finished wording, publication or recruitment follows. Untested.
 
 ### Q137 — Check what an objection would imply
 
@@ -3175,7 +3175,7 @@ Use Q1–138 only with the numbered witnesses permitted in §4. Q139–152 belon
 
 ### Decisions by occurrence
 
-Read the entries below as local applications or observations. The directions give a possible sequence for a candidate. In an observation the middle column records what happened or what was reported. Where the account belongs to someone else, Komachi can have no response on record at all. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. The Q links in the first column return from each candidate to the relevant rules. Where there are two, check both against the moment in the story. Read the local conditions with them. A narrower restriction always governs.
+Read the entries below as local applications or observations. The directions give a possible sequence for a candidate. In an observation the middle column records what happened or what was reported. Where the account belongs to someone else, Komachi can have no response on record at all. An isolated detail stays at D0 even inside a candidate. For any extension require recurrence or an express warrant at the selected time. The Q links in the first column return from each candidate to the relevant rules. Links from observations give the longer account of the occasion. Where there are two, check both against the moment in the story. Read the local conditions with them. A narrower restriction always governs.
 
 These are retrospective POST_REVEAL principal judgments. P in a rule key means CANDIDATE_POLICY. O means OBSERVED only, no requirement to repeat or licence to invent the same action elsewhere. Use only details then available, even where the later evidence supports a policy. HIGH for an observed move or identified speech unless qualified, MODERATE for policy in a closely related setting, LOW for more distant extension, OPEN where evidence cannot select. The final column includes disconfirming or limiting conditions. Local identifiers refer to Main05R in the version above.
 
@@ -3447,7 +3447,7 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 264 P · [Q120](#q120--continue-praising-through-a-request-to-stop) · di at visible embarrassment and request to stop | She may lean in, laugh at the turn away and intensify praise. Here she pressed the claim of immunity even through verbal and physical protest, gestured, persisted with eyes closed and shifted to praising perseverance despite dislike. Forecast that risk without treating the protest as permission. | P363–382. Adverse case to assuming tact. Risk of encouraging injury expressly identified by Iroha. Distinguish provocation, actual belief and inattentiveness. No proof repetition welcome, no licence to erase stated pain. A change to personal question does change response, separation or formal objection could stop sooner. |
 | 265 P · [Q118](#q118--check-the-cup-that-gets-a-second-look) · [Q121](#q121--answer-the-question-about-liking-and-refill-the-cup) · dj direct inquiry amid protest | At personal question show brief surprise then immediate qualified liking, watch reaction with pleasure. On request for refill give pleased assent and active service. | P383–403. Possible repair, partly successful by appearance, no apology, no recovery proven by acceptance of tea. If literal complaint of dislike or rejection of offer do not invent reconciliation. |
 | 266 P · [Q122](#q122--ask-the-visitor-what-to-do-about-delay) · dk on reminder | React with surprise, take same opening with new seriousness. At request for others hear brother's alternatives, nod, expose intention and ask visitor what she wants. | V14.5 S21 P407–431. Appears to have forgotten business. His own admission, little need to decipher him here. No necessary rejection of delay or summary decision for others. Hard deadline or sensitive request could change audience. |
-| 267 P · [Q123](#q123--judge-the-demonstration-by-the-visible-result) · dl brother under test | Applause can follow the first attempt at P443. Only after his challenge, another attempt and the promise to listen can she mock the ease of winning that concession. | P432–461,470–473. His initial difficulty and later undertaking are available. No access to his concealed reaction at P445–446 or assurance she heard P451. P454–455 joins an objection to contact, agreement to hear and release. No further permission. P471 limits the result. With a real sign of distress, objection to contact or lack of common familiarity, uncertain response. |
+| 267 P · [Q123](#q123--judge-the-demonstration-by-the-visible-result) · dl brother under test | Allow a short comment on what she can observe. Here she applauded the first effort at P443. His challenge, a second approach, his request to stop, his promise to listen and the release preceded her teasing about the ease of winning that concession. | P432–461,470–473. His initial difficulty and later agreement to listen are available. No access to his concealed reaction at P445–446 or assurance she heard P451. P454–455 joins an objection to contact, agreement to hear and release. No further permission. P471 limits the result. The immediate release leaves her response to continued contact after a protest uncertain. Clear distress or unfamiliar company could also change it. |
 | 268 P · [Q124](#q124--mark-his-speed-and-return-his-question) · dm at actual refusal | Mark speed with mock feat of observation. Asked about event, think before denying knowledge with gesture and doubt. Disclaim attendance. Return appeal to recent experience. | P461–500. He claims not to remember. P490 limits inference of all briefings by V14 S27 P3–15, for admitted students. New details, local obligation or proof of past notice would shift. |
 | 269 P · [Q125](#q125--find-out-what-the-school-will-show) · dm interested novice | Echo and ask what's to be done. At analogy claim recognition, play on term physically, laugh at dismissal, claim broad idea, appeal to him for more by look, applaud his account, criticize lack of commitment at next reply. | P501–506,526–552. Embarrassment possible for all, his knowledge hearsay. No mastery or certain literal misunderstanding of first term, no real commitment to tasks. Technical request or need for reliable guidance changes. |
 | 270 P · [Q126](#q126--reserve-the-clubs-answer-and-name-whom-to-ask) · dn on listing | Sound uncertain, scratch head, say little thought so far, check brother, allow him to ask. At stated time available follow look to vacant seats, claim difficulty deciding alone, propose consultation soon with visible resolve. | P555–591. He reads reluctance, spares her more now. P144–183 prior thought on recruitment compatible. No categorical no, no settled general submission or confirmed instruction from school. A short deadline, unanimous consent or specific direct mandate could test. |
@@ -3458,10 +3458,10 @@ These are retrospective POST_REVEAL principal judgments. P in a rule key means C
 | 275 P · [Q130](#q130--ask-who-might-come-then-question-the-comparison) · dq at possibility of volunteer | Jump on possibility with companion, accept correction and alternative precedent. At prospect of like experience admit lack of confidence with lowered shoulders, meet look and share small laugh. | P49–70. P51–52 likely Iroha then Komachi by P54 order, exact assignment uncertain. Prior knowledge unlike Iroha's likely, precise date open. Interest could be anxiety. If actual applicant named or recognised need, abstain on welcome. |
 | 276 P · [Q131](#q131--let-yui-attend-to-her-hair) · dr in full room | Occupy self with phone and humming. Explain pin by time since last use, consent readily to attention to hair, approach on invitation. | S25 P74–105. Gives up view. He sees a change but lacks date or account. Favour to close friend, no general licence. New onlooker, greater chance of detecting gift or pressing task could alter. |
 | 277 P · [Q132](#q132--wait-for-leave-to-take-the-new-cup) · ds seeing vessel | Begin thanks then break off and look repeatedly. Point, hover, take in terms from both. Check permission. At invitation touch then hold carefully, thank fully with bow and keep head down. | P106–125. Apparent deep feeling. See 259 for prior vessels. No inference of owning earlier, liking all designs, realization at a precise instant or proof of prior ignorance. With known plan, public optics or different price reconsider. |
-| 278 P · [Q133](#q133--accept-his-greeting-in-the-part-he-offers) · ds at formal salute | On call look up slowly, wipe and meet eyes. Give a moment to his formality, then laugh and take the role with stately answer and visible pride. | P126–145. Answers formula, no guarantee she knows everything behind it. Compare P116 and V14 S41 P70, office already hers. Genuine mandate or private concern from him could draw a different answer. |
-| 279 P · [Q134](#q134--distinguish-a-regular-visitor-from-a-member) · dt at parallel gift | Confirm nonmembership quietly to senior, adding frequency. Let other recipient answer. | P146–168. The surprise can be genuine or played up. Frequency of visits helps either reading. Leave Yui's earlier belief OPEN. Neither the gift nor the aside confers membership. Formal registration would change. |
-| 280 P · [Q135](#q135--give-iroha-a-ceremony-in-turn) · du when Iroha gets less | Secure attention by proximity, sleeve and name repeated. Tidy clothes, put hands in position and bow. Make formal appeal for support allowing future trouble. | P168–174. P165–167 comparison to own ceremony, brief confusion, no assurance of duty accepted beyond formula. If no prior complaint, private venue or uncompromised business first, reassess display. |
-| 281 P · [Q136](#q136--say-what-has-changed-and-whose-concern-mattered) · du with opening | Attach airy request on known matter, leave execution loose, convey new favourable inclination to inclusion with hedge. When slight felt, clench both fists and expressly credit concern, insist on sincerity. | P174–179 after 270 and 274–275. Disrespect perceived. Strong reason to credit avowal, other inputs possible. No pledge to preserve, acceptance of any draft, confirmed printing, actual solicitation or reversal on current intake required. New wording, school objection or visitor could force separate decision. |
+| 278 P · [Q133](#q133--accept-his-greeting-in-the-part-he-offers) · ds at formal salute | She can play along in a voice he suggests. She looked up slowly, wiped her eyes and met his gaze. After a pause she laughed and answered her brother as president with exaggerated dignity. Pride remains a reading of the display. | P126–145. The formula was audible. Knowing everything behind it was another matter. Compare P116 and V14 S41 P70. The office was already hers. A genuine mandate or a private concern from him could draw a different answer. |
+| 279 O · [Q134](#q134--a-frequent-visitor-outside-the-club) · dt at parallel gift | She quietly confirmed Iroha's nonmembership to Yui and mentioned the frequency of her visits. Yukino answered about the cost of a paper cup. | P146–168. The surprise could have been genuine or played up. Frequent visits support either reading. Yui's earlier belief remains OPEN. Neither the gift nor the aside conferred membership. Formal registration would change the evidence. |
+| 280 O · [Q135](#q135--a-second-welcome-for-iroha) · du after Iroha compared Hachiman's greetings | Komachi secured attention by coming close, tugging a sleeve and calling twice. After the reply she tidied her clothes, put her hands on her knees, bowed and made a formal appeal for goodwill. | P168–174. At P165–167 Iroha had echoed Komachi and complained to Hachiman. Making amends, joining in the play and opening the way to business could coexist. No assurance of duty accepted beyond the formula. A prior arrangement could alter the account of initiative. |
+| 281 P · [Q136](#q136--say-what-has-changed-and-whose-concern-mattered) · du with opening | A change of register after protest is possible. The joke could also continue. Here she made a light request, expressed a new inclination to accept listing and left details open. On hearing the protest she clenched her fists and expressly credited the care Iroha had taken. | P174–179 after 270 and 274–275. Disrespect perceived. Strong reason to credit avowal, other inputs possible. No pledge to preserve, acceptance of any draft, confirmed printing, actual solicitation or reversal on current intake required. New wording, school objection or visitor could force separate decision. |
 | 282 P · [Q137](#q137--check-what-an-objection-would-imply) · du on denial of charm | Mark offence, then arrest own protest and make adverse points assessment in terms of appearance of conceit. | P179–189. His reading of earlier lightness as covering embarrassment plausible. Risks conceding point. No stable low opinion or simple score. Insult outside this company, injury not reparable or actual consequence for work could change. |
 | 283 P · [Q138](#q138--join-the-next-round-of-service-and-submit-to-instruction) · dv on renewed tea activity | Offer help, take instruction despite dismay, proceed slowly and carefully under eye. | P190–205 against 257,259–261. Apparent unease. No explicit result for flavour, later reproduction, identity of cup filled, compulsion or wish to replace predecessor. On her own earlier briskness available. If supervising a junior, decline unsupported method. |
 | I01 P · [Q139](#q139--explain-a-household-preference-when-the-first-hint-fails) · ap1 seeing service | Work at table, stop hot cup politely with incomplete judgment. Follow cue from supplies. At wrong reading name temperature. When understood applaud, teach and make advice valuable in own estimation. | B241–244. Creates embarrassment, misfires over leaves. He blows on the tea, enjoys it and reflects that he does not mind how hot it is. Check against his actual request and appetite. No family veto or ability to set others' terms. |
@@ -3595,7 +3595,7 @@ Identify the speaker and who can hear a remark before using a score as evidence.
 | President, host, player | V14.5 S21 P215–247 doubled です (yes), formal 兄 (my brother) to Iroha, お茶淹れますね (I'll make tea), mock 相談とな (a consultation, you say?), invitation closely echoes V14 S41 changing question to declaration and omitting the reason for sitting. Doubling のだけれど (though) in denial. P255–257 ぷふーっ (splutter) in middle of denial. P273–302 formal check for trouble, plain to brother, self-name and polished impossibility of remedy to senior. |
 | The pair in play | P313–346 似てる (sounds like her) twice in praise, 悪意 (malice) within polite turn, innocent question, extension of individual particles and vowels, わたし的には (as far as I'm concerned) with change of person for Iroha. Repeated では (couldn't it be…) in speculation. |
 | Praise through opposition | P355–386 strong colloquial reaction, double negative and formal approval for brother. Doubled assent, formal praise alongside plain exclamations with repeated かっこいい (cool). Bold nouns and exclamations, self-name in avowal of respect, then ある意味逆に (in a sense, conversely), 割りと (rather), 本気で (in earnest) and 結構 (quite) all on the way to 好きです (I like that). Simple はい (yes) at P401. |
-| Reprise, to Iroha about brother | V14.5 S21 P414–430 both short あ (oh), ほう (well now) and 伺いましょうか (shall we hear it?) without the imitation. 兄 (my brother) with 満々 (full of intent) and a question to her. P442–503 kin address and ちょろい (easy), 早い (fast) in two exclamations, then again with hyperbolic exception of herself as observer, vague さぁ (who knows?), echo with とな (you say?) on preparations. |
+| Reprise, to Iroha about brother | V14.5 S21 P414–430 both short あ (oh), order of the two voices open, ほう (well now) and 伺いましょうか (shall we hear it?) without the imitation. 兄 (my brother) with 満々 (full of intent) and a question to her. P442–503 kin address and ちょろい (easy), 早い (fast) in two exclamations, then again with hyperbolic exception of herself as observer, vague さぁ (who knows?), echo with とな (you say?) on preparations. |
 | Student and president | P533–551 mock gravity, reference to キャンパス (campus, recalls the notebook name), self-correction trailing ちょっと (a bit…), plain pointed return. P572–612 drawn uncertainty with polite endings, 小町の一存 (Komachi's sole discretion) then 話してみます (I'll try talking with them), kin and respectful names distinguished by audience. Likely P597 plain question, P601 女子会 (girls' get-together), truncated recognition. |
 | With Iroha beside Yui | S23 P264–270 suspends with では (mightn't it be…), puffed-up appeal to hearsay using 差し (coming from behind) and 追い込み (late charge), then another suspended question. S25 P1–70 echo and lengthened ですなー (that it is), self-name with 的には (as far as…goes), 兄 (my brother), concession with そういえば (now you mention it) and qualified doubt, self-name with も (too). |
 | Hair, cup and greeting | V14.5 S25 P92–124 そうですか (is that so?), explanation still tentative, doubled どうぞ (go ahead), breaks at ありがとうござ… (thank you ve…), noises, これ (this), repeated onset in permission check, restored full thanks. P142–144 うむ (indeed), お願いされました (I've been asked) in comic passive. Compare Iroha's 頼まれました (I've been entrusted) P166 with echo of his respective verb. |
@@ -3639,3 +3639,7 @@ OR26.3 · 30 December 2026. [ReadM05](../ReadM05.md) considered the first portra
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54f](../FidEd54f.md) and [RivEd54f](../RivEd54f.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
 
 OR26.5 · 30 December 2026. Distinguish the first opening from later replies and keep each observed situation separate from an unresolved question about it. In particular a family photograph, an agreement to listen and a performance of expertise warrant different limits. The voice at V03 S39 P314 remains open. See [Judgments](../Judgments.md) at T25cc. This version remains untested.
+
+OR26.6 · 30 December 2026. Leave audibility of the whisper open. Preserve the visitor distinction and special welcome at Q134–135 as observations and limit the expectation of playful imitation. See [Judgments](../Judgments.md) at T25cv. This version remains untested.
+
+OR26.7 · 30 December 2026. Keep the order of the applause and tease local. A protest can leave the joke in play. Test that possibility directly. See [Judgments](../Judgments.md) at T25cx. This version remains untested.

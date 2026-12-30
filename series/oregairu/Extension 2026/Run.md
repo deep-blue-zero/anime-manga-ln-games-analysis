@@ -2018,3 +2018,438 @@ The previous draft at `22977d36938f36bb5a92992c34ef9b4761c63c51` remained open a
 **Recovery.** Replaying 11,153 operations in 226 changes on the 75 current papers restored all 301 recorded texts, 30,513,989 bytes, identical to the separately preserved local copies. The 64 added versions since T25bx include intermediate texts corrected before circulation. Count the model restriction on the end of E across twelve of them and the earlier direction at T25cd as the same consequential error. See T25cg for its withdrawal. Distinguish a test at the choice itself from one after the end of Volume 14. The later volume's retrospective stories are available at neither point.
 
 **Review requested.** Check the exact proposed commit, the recovery and source boundaries, the remaining limits on D0, the scope of information available to a listener or a reader, the separation of a time of choice from the later states and the precision of the historical repairs. Preserve objections and a decision in a subsequent record. This draft neither completes the assignments nor tests a response. Continue independent review of Main04R at 3, further checks on the two longer models and work on Main01 under the selection limits at T25ca. Nominating a review head does not close any of those questions.
+
+### T25cm · Main01 b and the comparison of two invitations, 30 December
+
+The principal amended the working V02 portion at T25ck. The paragraph on the teacher's question, b002, decision 155 and the first account of voice in this portion now separate the hesitant sound, visual evidence and private retrospective estimate. The possibility of a sigh remains. The new contact details and changed access still require their own subsequent events. The hashes below cover UTF-8 without terminal newline. The earlier texts are preserved. The project has no new individual submission at this point.
+
+| V02 portion | Lines | Bytes | SHA-256 |
+|---|---:|---:|---|
+| Study | 367 | 78323 | `5291b6925874cf71b3d8b41dca1028aa01f3a85ea1dd900c050f3ae3ba3393d4` |
+| States | 61 | 12295 | `8928bf54d6876192c8deb83f2e09f601708a190fdcdde26524480e6c2b6b5f5a` |
+| Decisions | 141 | 39671 | `7fad95d183837a7fbc7cfbd5ae0b911e93b01eaabf817ef8fc272134b319cc6b` |
+| Voice | 31 | 11853 | `cce05a73b5a0723c556665bdafdee71901a178494b5321bc060d5bd8eea915b7` |
+| Ordinary evidence | 34 | 8777 | `708570989829729dfb724f6f38ddce7a53b65ee0d2ca4cee0d5cd525f612a687` |
+
+**Question before the next comparison.** [MA26](MA26.md) 34 and [M07.5b](Middle.md) already distinguish an actual penalty and a proposed group outing. The older model H1057–1066 describes the invention of an external reason. EX-HAC-02 at L1735–1749 allows the boy to accept a reason supplied. A single response could illustrate both descriptions if he volunteered his own new terms to avoid a refusal. Is the distinction also audible to a listener? Can a direct and enthusiastic response be available even at this stage? What changes when one companion asks instead of another or proposes the same destination? Is play itself a competing explanation? The earlier records for the other characters identify most turns but only partly address the boy's spoken forms, the proposed change in terms and the adequacy of comparison with the first invitation.
+
+The bounded check uses V07.5 S21 P21–48,96–118,132–145,523–545 and S23 P1–27 including reading aids. Use the first protest, family evidence, change of companion, change of proposer, supplied penalty and expansion of the party. Stop at the contrast in kind and audience of the reasons for accepting or refusing. The direct reviews at [RivM03](RivM03.md) 646–659, [FidM02](FidM02.md) 81–82 and [FidM05](FidM05.md) 290–296 also permit a test of what he heard. Those line references concern the deposited reports. None of those reviewers saw this proposal. The detailed design selects 115 positions within the principal's earlier 2,801 in this book. The rest of the comparison uses existing analytical work, with no attempt to extend that coverage. It is a character test within R and bounded T. No general reading and no change to A or B.
+
+### T25cn · Local review of T25cl, 30 December
+
+**Review copy.** At 15:48 UTC the principal committed the proposed next draft `2b663e72bfe3984b81a2e8698726e1095515afe5`. Its tree is `0ca9b29449d292c3a7632dcba170afa136061487` and the Oregairu tree is `4076443d56b345e696c8ba33516d43edf809e160`. The first parent `41e4844f344e1395081f9945e10dcf4c80e97e9b` preserved the five additional reports. This submission ends at T25cl. The independent requests to Gate25d on the publication, controls and review record and to Trace25d on the evidential warrant in the revised papers were made against that exact commit. Both are new contexts instructed to consult only that pinned repository and its specified history. They have no direct primary inspection or model test in this assignment. No publication result, test result or disposition of those reports is implied.
+
+All 159 reports on the preservation line compared equal to the corresponding proposed files. The index preflight passed at 17,868 paths with the nine unrelated assessment notices. The author check against the previous submission, 27 unchanged reading candidates, three holds, exact historical social role ledger, all 75 current papers, 301 version recoveries and the six specified register updates were checked. The whitespace, scope and link checks passed. Of 3,661 local references in the inspected Markdown outside code and the historical section of the map, 485 pointed within a document. The 524 fragments include those and 39 in other files. The 15 references present in historical recovery instructions resolve at the restored paths. Twelve external references were counted separately. No claim of network verification of the twelve.
+
+The 292 paths against the stated base total 24,101,384 bytes. SHA-256 of the concatenated lines, sorted by repository path with file SHA-256, space, path and LF, is `923b6d0239024b8680a08f6d7d8d6eaea58b11c5b3dfb1eec46577b320ba4d3f`. The 362 files in the entire extension total 28,489,341 bytes with corresponding digest `b1c6cccfb6b3379a4af1db8af338ca7c4db85f1566774f712dcd86640fb8067b`. In preparing these counts a local guard initially equated the number of retained digests with the number of proposed updates. Six of the 60 digests in its input are unchanged controls. The corrected guard confirms all 60 and separately checks the exact 54 changed extension paths in the principal's update. Five further paths on the review line and the change at map L22 give the 60 paths since T25bx.
+
+**Work outside the review copy.** T25cm was fixed in the private working record before the new display and entered in this file after the check. The principal examined all 115 positions, 114 with text, using reading aids. All were repeat inspections. Komachi's denial of the household rule at S21 P35 and Hachiman's private P36 directly challenge the excuse at P31. Her description of regular play at P103 meets his reluctant admission at P106. In contrast P112–114 gives a positive invitation with a very public change of mind before the destination is known. P133–143 lets the same suggestion have a different result depending on whose voice gets his attention. This supplies a rival to both a fixed rule of reluctance and the view that he is choosing the game. S21 P527–545, S23 P1–8 supports [MA26](MA26.md) 34 on the separate penalty. P9–25 tests the limits of anyone's control of its scope. Preserve EX-HAC-02, qualify §9.3 of the earlier Hachiman model and retain [M07.5b](Middle.md). The heading in the Hachiman ledger before HEN-059 remains a hypothesis to test against the individual turns.
+
+### T25co · Two wrong answers on the same team, 30 December
+
+**Targeted comparison for Main01.** The earlier operational model at §8.8 L995–1006 assigns the low cost of a possible loss of the relationship as a reason for ease of rough address to Zaimokuza. §15.15–16 L1591–1611 distinguishes local expertise and partiality to Totsuka. The juxtaposition in [Main09](People/Main09.md) L76 and [Main11](People/Main11.md) L102 makes possible a direct test of the proposed motive against three simpler explanations. The errors may differ. The two boys may ask for different kinds of response. Competition or the wish to gain physical proximity may suffice. The records of the other two participants leave details of the boy's responses and reported thought open. Check also how Hachiman handles the reversal of roles.
+
+The principal selects V07.5 S21 P350–397 for the first errors, forms of address and correction, P416–424 for reversal and P480–506 for the social question and the reception of comfort. The criterion for stopping is an account of the audible difference, the reach of the narrator's self-explanation if any, the quality of the comparison and an adverse case for expertise. It does not require reconstructing all the questions, scoring the game or rechecking the article. Use [M075.21a–b](Occurrences.md) and the existing personal and independent records elsewhere. With T25cm this is 199 positions inside S21 and S23 of a single earlier bonus, all repeats. No extension through the rest of the chapter or backward through the previous party.
+
+### T25cp · How far does he generalize from someone leaving, 30 December
+
+**Result of T25co.** The principal inspected all 84 positions, all nonempty. At S21 P350–361 Hachiman has a teammate's answer before the question is finished and a performance of cuteness to contend with. He withholds an explanation. P372–378 gives him a hesitant effort when others have held back and a direct apology. This time he gives a principle and seeks physical proximity. P418–423 makes his private acknowledgment of a similar premature answer an adverse case for the first player's incompetence. P480–506 puts him on the receiving end of both boys' support. Keep the different treatment in §8.8 and §15.16. Treat low cost of a lost relationship as one hypothesis. The local explanations include the provocation, apparent distress, opportunity for closeness and the embarrassment of being classed with Zaimokuza. No second question supplies a controlled comparison of personalities. Keep the knowledge of Chiba within L1593–1595's existing limit. His guess about the poll fails after he argues that the restriction to Chiba is irrelevant.
+
+**Next comparison.** The narrator ledger HEN-062–064 and [Ledgers 12](Ledgers.md) pose a question for the same person's earlier state. Does Hachiman's pessimism about return disqualify the contrary instance he already knows? Was cost to the captain foreseen, acknowledged afterward, or both? The [judo comparisons](Home.md) on the captain and the visitor separate the roles and the disputed ruling but leave open how much of Hachiman's earlier thinking, including his expressed principle of guarding one's position, he actually uses against an opponent or acknowledges in the aftermath. A contrary reading might give him considerable practical confidence in his own skill and assume he has planned a loss. Compare his original audience and later conduct, the precise generalization and exception, the alternative authority proposed to the girls, what he says as he attempts the throw and what remains unknown after apparent success.
+
+Use V07.5 S26 P46–76,282–294, S28 P233–251, S30 P137–158,179–192,218–232, 114 positions. Relate these to the independent selections in [LEN26](LEN26.md) L81, [FidEd54a](FidEd54a.md) 27–29, [RivEd54a](RivEd54a.md) 23 and Home Mat01–08. Stop at the relative weight of those interpretations and the limit of the boy's information at the close. No general comparison of summer episodes or additional physical investigation. With T25cm and T25co this gives 313 positions in five spines of V07.5, wholly inside the 2,801 earlier personal positions here. None closes an uninspected part of the corpus.
+
+### T25cq · The job given to another boy, 30 December
+
+**T25cp result.** The selected return reached 114 positions, 112 nonempty. The principal repeated the same request after a display interruption. It is credited once. The loan of a partner and attention in PE elicit Zaimokuza's unflattering description. Hachiman takes up the joke, considers a possible effect on the other person and expects to continue relying on that attention (S26 P64–72). His private recognition of a successful return at P291–292 is consistent with a spoken default, not a universal assertion. [LEN26](LEN26.md) 81 stands. At S28 P233–251 he works out whom to enlist, gives the girls a figure for the public and reports withholding a purpose from the judo club partly on grounds of possible opposition. Neither the precise degree of understanding by Yui nor approval of the second purpose by the adviser is established. At S30 P141–158 an opponent already showing signs of discomfiture can still be the object of a real attempt at victory. The restoring of force in his arm has more than one possible cause. The later promise, pain and acknowledgment of imposing on Shiroyama at P181–191 narrow HEN-064 to a strong local case of retrospective awareness. P222–232 offers a possible experience of refuge, expressly leaves the graduate's next choice open and turns the wish for a place of return on the narrator.
+
+**Remaining distinction.** The account at [Home](Home.md) Mat04–08 provides independent grounds for doubting a fully shared arrangement. It does not identify what the boy might expect to cost his referee at each point. The earlier H1 at L106, H2 at L118–128, §4.1 L337–341 and §13.2 L1256–1267 of the model make a matter of timing consequential. If he arranged to lose and spend his own standing for the client, the burden on that client could be an entirely unforeseen by-product. If he made a specific calculation that the client could afford one dubious ruling, the timing of the calculation matters as much as the eventual expression of regret. Does an admission of the utility of either outcome in fact concede an intention to lose? What does Yukino ask of him, what authorization does he seek from the captain, where does he locate a limit and what can he claim by the time of the explanation?
+
+Select V07.5 S28 P387–415,562–575 and S30 P74–102,201–216. These 88 positions in two spines compare arrangement of the draw, terms with the referee, the ruling including hesitation, and challenge after the event. Stop on distinguishing opportunity from intention, benefit from anticipation and the cost visible to each party. There is no further test of the graduate's history or of the rules of judo. With T25cm, T25co and T25cp these are 401 positions inside the same earlier personal coverage. No new volume reading.
+
+### T25cr · The limit he sees during the match, 30 December
+
+**T25cq result.** The principal checked 88 positions, 86 nonempty. The register at T25cq is the selection. S28 P398–408 allows a second arrangement if the team does not reach the final. P409–415 allows losing and credits the arrival of the man with most of the success Hachiman needs. Neither establishes an intention to lose a bout. S28 P562–570 gives the captain an office. His comprehension of the extra term remains in doubt. P574–575 is a previous occasion of handing over a mop. At S30 P74–86 Hachiman distinguishes the reactions of many from the one response he needs. His correction at P86 matters against his confident P81. At P89–95 he draws attention to himself. At P97 he sees considerable strain in the referee and represents a deceit as insurance he cannot use again. P99 supplies further evidence in the voice. This is knowledge before the end, distinct from the retrospective admission at P191. Neither dates an assessment of the full cost before P562 of S28. The leading alternative at P203,208 is Yukino's. Against it place the attempt at P142–158, the admission at P204 and the private account of confidence at P205. Retain [Mat04–08](Home.md), [M35](Judgments.md) and [M07.5f](Middle.md) with these distinctions. The independent judgments on the two judo participants in M35 constrain this reading. The earlier integration in Home and the present application are by the principal.
+
+The four bounded comparisons used 401 distinct positions, 396 with text. All were already in the principal's selections. In the working order for Main01, portion i follows V03 and precedes V04 but enters neither A nor B. At C or later, use S19–23 after the party and S26–30 after tests before summer vacation. Keep the autumn and post-festival material separate. The principal verified consecutive links and numbering in a, corrected b, c and i, 306 states, 524 decisions or observations, 143 ordinary entries. These are private drafts before independent review, with no new studies or candidate versions in the submission at T25cl. The following digests are for portion i as of this record, UTF-8 without a final newline.
+
+| Main01 i | Lines | Bytes | SHA-256 |
+|---|---:|---:|---|
+| Study | 195 | 49305 | `eabbca1425fc99d09308de9b63d7f421cfe103a95686daab0d689de3e76306d3` |
+| States | 67 | 10767 | `f02d6ccb00d6e34cb52ffa9bad83b1bbcc17daf0623548ba1c7ab4b08f339516` |
+| Decisions | 82 | 25089 | `6ee2468851b5b96922198663cdd702717b4daba88eedb7d9a589389f194b7bd0` |
+| Voice | 16 | 5687 | `13d72b7a26edc54536afdf484058eaf17e121e37776721a1b39f0d3b0194a01f` |
+| Ordinary evidence | 27 | 6019 | `a66cb63b59da3b414cf2b9b08f37dbdc6b3ce030e97b6610edf121ccf81f7690` |
+
+### T25cs · A pause and a ceremony, 30 December
+
+**R and bounded T before new decisions.** A reader of T25cl raises two possible extrapolations. Can a repeated repair of conversation be distinguished from a report of the ease of pauses in one pair and what can the reader use at E itself? Does careful performance in answer to an unequal welcome have support beyond the occasion, and what did a member of the same audience know about a different exchange? Relevant older rulings include [Ordinary](Ordinary.md) 08.04–05,09 and 05.181–182, [FidM05](FidM05.md) 267,280 and [RivM05](RivM05.md) 267,280. The individual claims are narrower than a general ability to manage a public occasion. A real recurrence, a distinction made by a witness, or signs of a shared arrangement could strengthen the case. Differences of audience or chronology, an unconfirmed hearing, and a report available only later could weaken it. No extension of the claims to other stories.
+
+Two unexposed contexts will check these questions against the Japanese first, registering their evidence and uncertainty before reading the specified positions in the submission at `2b663e72bfe3984b81a2e8698726e1095515afe5`. These are directed comparisons. No discovery, new sequence or blind test credit. The starting positions and permitted searches are as follows.
+
+- **Pause25e.** V06 23/28–50, V10 17/119–134, V11 19/247–288, V14 41/1–20 and V14.5 19/4–40. Check the two participants and their company, alternation, question pending, practical or social demands, who observes a change and which account bears it. One independently chosen local contrast of at most 18 additional positions within these spines if an alternative on the distribution of speech needs testing. Stop on giving the maximum application under each boundary, distinguishing the two descriptions of the class from independent occasions.
+- **Guest25e.** V14.5 21/416–474, 25/120–184. Check the order of initiative and approach, spoken address, concealed response, possible access to the next words and what arrangement if any becomes binding, including the earlier greeting in this pair of exchanges. One independently chosen local contrast of at most 18 additional positions within these spines to challenge the proposed explanation. Stop on distinguishing a repeatable resource of speech or movement from an explanation of the choice on a particular occasion.
+- **Principal.** V11 19/256–285, V14 41/3–14 and V14.5 19/10–35, 21/432–461,470–473, 25/126–145,159–179. Separate what an observer reports about another's practical help, what he says about his own effort, and what he cannot have observed. Distinguish what an onlooker can confirm about a confidential statement from the scope of the performance that follows. Use the comparisons above and the existing records for the other cases.
+
+The independent starting selections are 138 and 124 positions with no intersection. The principal's 143 are inside the combined 262. All 262 fall inside earlier personal inspections. No effort to complete a chapter, fill a coverage gap or extend the comparison into another book. There is no change to the earlier ceiling on Main04R.
+
+### T25ct · Interpreter and helper, 30 December
+
+**Principal receipt for T25cs.** All 143 selected positions were inspected with reading aids. All nonempty. The starting sets for Pause25e and Guest25e were followed by the two reported contrasts at V06 S23 P14–27 and V14.5 S21 P398–415. Each preliminary record is present intact by digest at the beginning of the return. The principal's questions were informed by the project and the initial review of T25cl. The two readers submitted independent first records of the assigned passages before examination of the papers. Reconciliation awaits separate preservation.
+
+**R and bounded T.** Two sentences in [Iroha's study](People/Main04.md) at T25cl identify a function and a person in a silent exchange. On the first, the English allows the listener to be assigned the work. On the second, several people have an interest in the work and the addressee of a spoken comment may differ from the person intended by a subsequent look. The checks at [FidEd54g](FidEd54g.md) Q224–225 distinguish the roles and later request but leave the specific communication open. The words matter for the role of the organizer, the identity or availability of her helper and the perspective from which anyone can be said to have intervened. A third possibility is that no person is being asked to intervene.
+
+Before reading this analysis, **Role25e** checks V09 S15 P52–81 and V14 S14 P11–40, 60 positions, for audience, actual identification, the grammatical agent of holding someone back and any ambiguity of the relevant expression. Stop when the witness permits a decision about the actors, the difference between an action and an intention, and the minimum context needed to avoid equivocation in English. Record the first judgment and its hash before comparing the corresponding passages of the portrait and model. No additional search. The principal checks S15 P65–81 in V09 and S14 P15–32 in V14, 35 of the same 60. These are disjoint from the 294 positions in the other two assignments. All 354 have prior personal coverage. The three questions do not require a sequence of reading records. Earlier checks remain separate. A general search of the same meetings or extension to subsequent rehearsal is unnecessary. Iroha's third model remains fixed during review.
+
+**Publication record in progress.** A guarded push of the T25cl proposal stopped at the precondition on main. The fetch showed `0190d9c4474ffa45a2a9d188f9bac4060d59f2c2` in place of `c5174f3ec8a9e00e6c2d9d1eece95210a9414045`. All 59 changes on main were confined to another series. Its incorporation in the local publication worktree changed no byte of the Oregairu tree. At this point only the proposed index was available. Recheck the commit, independent comparison, target, preflight and subsequent audit on their own terms.
+
+### T25cu · The same proposal against the new main, 30 December
+
+**First assessment.** [Gate25d](Gate25d.md) and [Trace25d](Trace25d.md) support continued circulation of the exact T25cl submission at `2b663e72bfe3984b81a2e8698726e1095515afe5` as a draft. These are independent documentary reviews. The larger sample of the audit record and the closer study of the language of selected decisions have different limits. Neither is a primary reading, a test, a full independent pass over 75 papers or permission to use a candidate. Both retain the objection to D0 in Main04R. Trace25d finds material questions about hearing, distribution of responsibility, later knowledge and warranted repetition. Resolve these separately. Keep the model under review. Preserve the readings that passed the local challenges, including the two readings of an objection in Main02, the absence of the inferred course from the spoken denial in Main08 and Shiroyama's two directions to the contestants in Main35R and Main36R.
+
+The returns were stored at `65ce86ade3da0cd70649ab0c95b4a216b053b300` after a routing preflight over 17,741 paths. The following SHA-256 values cover the bodies before the eleven lines of metadata and separation. References to independent reports in these decisions use body lines unless a file line is specified.
+
+- Gate25d `deca850db4ff1d06697829f2898ca7914c8aceab6558a1a960b8a4d1875a380d`
+- Trace25d `f7098d6d62fd00bd9cb47d06c99eb834975322452eb8da1aa9c78872d67e4872`
+
+**Correction of scope, minor.** At T25by–bz, read the cited 3,607 V03 positions as the later personal selections from r30 through r54e2. [CO26](CO26.md) c at file lines 206 and 225 already attributes V03 S10 P1–34 to the coordinator. P1–9 add nine to that later selection. The combined personal count is 3,616 raw. [CO56](CO56.md) at 28 is unchanged, 3,616 raw and 3,541 with text in the project, 30 and 24 outside. Accept Gate25d 37–43. The additional record of at least 63,798 positions in the review is a lower bound on earlier personal coverage. It is no further source credit. Repeat inspection counts towards the limit on the scope of T even when it adds no positions. Retain the design limit at T25ca on any further comparison. A decision to reconstruct from the existing evidence authorizes no program of revisiting the spines in sequence.
+
+**Editorial references.** At [Versions](Versions.md) 26 the link in prose to Run 946 identifies the heading T25ai here. The ledger digest itself is at 950 on the submitted tree, `cb1a05369d4fbcdd016d15ebad36867bd9bd164d96dd393b27b9e76f2348185f`. Dating the opening instructions moved the reference. Keep the original text. In [Dates25d](Dates25d.md) file line 64 two immediate English glosses use commas. For the parenthetical treatment use file line 124 and [Corrigenda](Corrigenda.md) 78. This identifies a presentation issue in the preserved report. No difference of reading follows.
+
+**Base change and validation.** The first preflight on the combined index reported changes in the other series. The comparison for the reconstruction used the earlier first parent while incorporation of main was pending. Its 59 incoming paths were all present on the new main. The principal retained that result and tested the identical index tree in a separate checkout at the new base. There the path and object comparison showed exactly the same 292 Oregairu changes as at T25cn. The repository preflight on that index passed over 17,922 paths with the nine notices outside this series. The principal committed only after verifying the index tree, series tree, both parents, scope, whitespace and absence of unstaged changes.
+
+- Candidate `159aefd1991f65c244fa77dee4eba119169c5876`. First parent `2b663e72bfe3984b81a2e8698726e1095515afe5`. Second parent and new main `0190d9c4474ffa45a2a9d188f9bac4060d59f2c2`.
+- Repository tree `6587a0c64bf1dd21be3172e498a49e5923432ea7`. Series tree `4076443d56b345e696c8ba33516d43edf809e160`. Both the revised and the earlier comparisons retain the manifest digest and byte counts at T25cn.
+- The same two independent readers compared the exact new submission with their respective prior checks. [Gate25r](Gate25r.md) and [Trace25r](Trace25r.md) checked the complete change records on the two bases and retained the draft recommendations and all open objections. This is verification by two reviewers with prior exposure. The comparison adds no analytical sample.
+- A further check returned 301 recoveries and 3,661 local links in the T25cn scope with no failure. The previously published branch and main were both ancestors, the author check passed and the other five open proposals had 764 files with no overlap at the check. The principal checked the earlier PR state and destination, pushed the reviewed draft without rewriting history, then read back the open draft at the exact commit. All 28 links to 27 local destinations in the review description resolve on that tree.
+
+**External result.** The principal verified draft [PR 1248](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1248), head and base above, and the success of [audit 52792937743](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52792937743) at that head. Integrity and publication completed at 16:38:26 UTC. The integration status showed success at 16:38:30 and the reporting job completed successfully at 16:38:31. The revised description with that result was verified at 16:39 UTC. No approval, merge, clearance for evaluation or status for a later revision follows.
+
+**Pending review of individual papers.** The independent Japanese comparison of Main04R returned and was preserved at `ae80ba8e5fc2bdd0b2f96ca62a9bdf1b3373045f` after preflight at 17,745 paths. [RivEd54g](RivEd54g.md) has body SHA-256 `34b032feab311e2487057ed9fce0a264fa1546267e46a25da42602a9f7c80e9c`, 237,737 bytes with the original 7,021-byte preflight receipt intact. The completed return still requires disposition beside [FidEd54g](FidEd54g.md) before the model is revised. A new document reader, Tense25h, has the observations in §7 of Main02R and Main03R at the submitted head for a separate comparison under the editorial standard. The remit includes the contribution-specific keys and excludes sealed exercises. No grades or independent approval.
+
+**Correction before circulation.** The principal's first summary of Trace25d 74 at this entry transposed the role and the count. The first wording, “the directions given to the two referees in Main35 and Main36”, was wrong. At [Main35R](Rules/Main35R.md) 06 and [Main36R](Rules/Main36R.md) 05–07 Shiroyama is the referee and gives the direction twice. The graduate is the opponent. See V07.5 S30 P72–100. No change in either paper. Prior Run digest `fc9f7bcbe6d622c2b854ad908bb4828d6878396a0531a6738c8c8c8077288743`.
+
+### T25cv · The listener and the next speaker, 30 December
+
+**T25cs–ct receipts.** The principal checked all 35 additional positions with readings at V09 S15 P65–81 and V14 S14 P15–32, all with text. Together the two directed comparisons by the principal cover 178 distinct positions, all within the independent returns. The assignments used independent new contexts for different questions. The first accounts precede the comparison with the draft. Purpose, limits and subsequent exposure travel with each. No unaided discovery, prior prediction or test credit. Each initial digest is of the first specified number of bytes. Each whole digest is of the complete return before the eleven additional lines. The returns were preserved at `c49503962f11bde91ee828208cf43f7150137132` after a routing check of 17,744 paths.
+
+| Report | First bytes | First SHA-256 | Whole SHA-256 |
+|---|---:|---|---|
+| [Pause25e](Pause25e.md) | 6606 | `3f840d5eccf772dd35c9b03fedc82444ad4919ba170b5f9da4e4239227725219` | `d3a0a0af1c7b9c9b358162a45b609b9ee9ad4c523d378da3cda0e139844452cd` |
+| [Guest25e](Guest25e.md) | 5402 | `45d103cf4aad7b07dbfc7bdf511b697b00833c31760ec350cb7bc49024c02a7c` | `509bb115baf07a0064251dab08c4627144218a2f37ac8a9457eb3a248d6ef8b7` |
+| [Role25e](Role25e.md) | 4698 | `9f190bceb0fcb8e3c8dc0a132ce3ec2f816e75d37c547177d80e6c2fa56eb39a` | `d3b5791cbc75c1ca0ef02aeec522057d75d63bd2bb7f3165cac5ed9bec415b25` |
+
+- Pause25e inspected the stated V06, V10, V11, V14 and V14.5 intervals plus V06 S23 P14–27, 152 positions, 149 nonempty. The extra interval checks what was asked and answered before the walk.
+- Guest25e checked both stated V14.5 intervals plus S21 P398–415, 142 positions, 140 nonempty. A refill and the reminder about the business of the visit test who takes the initiative. The two blanks are P404 and P406.
+- Role25e inspected V09 S15 P52–81 and V14 S14 P11–40, 60 positions with text. No addition. The three reviewers together cover 354 distinct positions on nine spines, 349 with text. All fall within prior principal coverage. No new images, distinct additions to CO56 or attempt at a full reading.
+
+**Action.** [Judgments](Judgments.md) at T25cv records the accepted objections, qualifications and contrary cases. Four portraits and seven models have 61 changed body lines. Four [Ordinary](Ordinary.md) entries change. In Main05R, Q134 and Q135 now have nominal headings and OBSERVED status. Their two local links change accordingly. Of the 314 local decisions 252 remain candidates and 62 are observations. The 162 longer accounts comprise 160 candidates and two observations. Across 34 models the 771 explicit status fields now distinguish 716 candidates from 55 observations. These counts omit the much larger tables of local cases. They carry no acceptance or test result. Main04R remains exactly at its assigned digest.
+
+**Ledger recovery.** Apply the following substitutions to the revised lines in order. Each record gives the line number and ordered pairs of revised and previous wording. Replace each first string by the second exactly once on that line to recover `81dd328b342e2663e6452efd61b1ed400c03371dd6a44ab25687316192d321fa`. The earlier ledger instructions still apply from that point.
+
+```jsonl
+[38,[["In the later account Hachiman feels less need to fill silences with Hayama.","Hachiman feels less need to fill dyadic silences."],["OS, A for approaches in the new class at M14.41c. Only at M145.19a a report of filling gaps in company, shared credit with Ebina.","OS, A for filling pauses in company in the new class."]]]
+[1208,[["S response to display, agreement to listen and refusal to help. U hearing of whisper. His private reason unavailable.","S response to display and failure. U actual knowledge of appeal, reason or commitment."]]]
+[1215,[["raises face, wipes eyes, looks steadily at him","wipes eyes, looks up, stares"]]]
+[1216,[["| 05.182 · P146–173 | DB reaches from the side, tugs a sleeve and, after the reply, smooths blazer and skirt, puts hands on knees and bows. DS confirms nonmembership and mentions frequent visits in an aside to Yui. Later calls Iroha twice and asks formally for goodwill. | R seeking attention and adjusting dress, S possible relief for a slighted senior. U equality of feeling, commitments or any office transferred. |","| 05.182 · P146–173 | DB aside to Yui, reaches from side, sleeve pull, blazer and skirt smoothed, hands on knees and bow. DS recognition of frequent visitor, formal request. | R seeking attention and adjusting dress, S relief for slighted senior possible. U equality of feeling, commitments or any office transferred. |"]]]
+```
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main04 | `458c827ca1ae5ed385101cb3922f650c669bd1621f0bd637965c7a6aed2b6899` |
+| People/Main05 | `dc68b9b6366368e4d59b84084dcb3c6488c3530d920f5bcbf17fbde42b14cf5b` |
+| People/Main08 | `5830c6327a4647e3da69c2464140f92a16fb142c92c07d703f7954112edb978f` |
+| People/Main12 | `b17046de97ccc2bba9592c8712bb95db36c2c5364c997d671f543f17098bb4ab` |
+| Rules/Family01R | `4c8034894cafa5a98d4b20c1cd5d8b5caad2eb5f49a3ef4b222c45c7056d07e4` |
+| Rules/Family02R | `fa398ee8440bcccd143bb4f9ee1f9b86baa76fcf5531d30d7dfca765de88b092` |
+| Rules/Main05R | `9e9c53417669519b195c5cc1732744032ea8de4daf111b223a0433f7ba078f03` |
+| Rules/Main08R | `2f32101243d1217a04b6ceca1628fca8adc0e346a06a1609850822305e5bdd56` |
+| Rules/Main12R | `02f91cfe8736bb3bdae77cce7a7f929d17a1c747de1eb98e27f5237d49deefbf` |
+| Rules/Main14R | `474e30112a0c6e1ac9a6e856063c70ed0b136ba3f8a34dcee1633e4a0f622bc2` |
+| Rules/Main33R | `6dde3d1305f76a042d3121b90f330bb762aa718ad8c9495a765a18e613123a38` |
+| Drafts | `42cbb100b0a82c21a2867a0515a178043da3005703d4c2d5933b856e9c9ab206` |
+| Production | `8a7238f1f8e52eb7ac885259552e3c9ac43ab6894f5abe890802e0548080ad4d` |
+| Judgments | `9a304f5ebe41f3886312b56dfb59f0edcda8822597a594802ced590ccc5ecab8` |
+| Ordinary | `f373ad1aa9799f12227b21adb460ece85e9d23a11fc377d3ab820cc635b8f039` |
+
+### T25cw · Overlap since CO56 and review of the changes, 30 December
+
+**Circulation and recovery.** Gate25r and Trace25r were preserved at `b96df98eac1d72cb3aea38dfcc60d5d31ec45c11`, after the preflight over 17,747 paths. Their body digests are `e302a39a90b582a44f395ea5f84e5eb89668849967c04ab623dd6146d463cf26` and `e4091ad726b12ca729eaea1b93146a982d91b034138e1211503622dacce10010` respectively. The principal verified the comparison in T25cu and the scope of the external result. The working record now goes beyond that submission. At T25cv the principal recovered 312 versions with 237 reversals comprising 11,299 operations. All 32,141,901 bytes matched the 75 series of working files. The principal also recovered the preceding digest of Ordinary by the four line reversals and verified that the eleven revised papers retained the Japanese forms. This does not certify every translation.
+
+**Numbered TEXT through T25cv.** [CO56](CO56.md) already includes r54g. Count that prior principal inspection there. The new principal row here combines T25ci–ck (223/215), T25cm–cr (401/396) and T25cs–cv (178/178). The repeated V07.5 display counts once. Include only the specified returned positions. No credit for refused, unsuccessful or solely structural checks. The table uses sets of book, spine and raw paragraph with the same nonempty classification as CO56. The two last columns measure positions outside the earlier project set. Entries in those columns are zero even for independently selected extras. A shared location can support a second reading of the issue. It cannot establish a second event.
+
+| Record | Books | Spines | Raw | With text | Added raw | Added with text |
+|---|---:|---:|---:|---:|---:|---:|
+| [FidEd54g](FidEd54g.md) | 10 | 86 | 13,074 | 12,925 | 0 | 0 |
+| [RivEd54g](RivEd54g.md) | 10 | 86 | 13,179 | 13,021 | 0 | 0 |
+| Principal | 7 | 22 | 802 | 789 | 0 | 0 |
+| [Pause25e](Pause25e.md) | 5 | 5 | 152 | 149 | 0 | 0 |
+| [Guest25e](Guest25e.md) | 1 | 2 | 142 | 140 | 0 | 0 |
+| [Role25e](Role25e.md) | 2 | 2 | 60 | 60 | 0 | 0 |
+| [Voice25d](Voice25d.md) | 1 | 4 | 43 | 43 | 0 | 0 |
+| [Dates25d](Dates25d.md) | 2 | 9 | 345 | 331 | 0 | 0 |
+| Two Iroha reviews combined | 10 | 86 | 13,483 | 13,302 | 0 | 0 |
+| Shared by those two | 10 | 86 | 12,770 | 12,644 | 0 | 0 |
+| Other five reviews combined | 7 | 21 | 742 | 723 | 0 | 0 |
+| All seven reviews combined | 12 | 100 | 13,950 | 13,753 | 0 | 0 |
+| Principal also in reviews | 7 | 18 | 403 | 395 | 0 | 0 |
+| All returns combined | 12 | 103 | 14,349 | 14,147 | 0 | 0 |
+
+All 339 spines in the earlier union remain accounted for, 64,020 raw of 64,751 and 62,776 with text of 63,374. Keep the CO56 complement of 731 and 598. The two Iroha reviews add respectively 2,141/2,092 and 2,246/2,188 outside the assigned numbered passages, with 304/281 in the first alone and 409/377 in the second alone relative to each other. These figures do not estimate rates of error. The other five reviews and the combined pair have 275/272 positions in common. Of the principal's later 802/789, 399/394 are outside these seven reviews. They are in V07.5 and have earlier coverage. Do not treat this statement as evidence of independent agreement on all claims.
+
+**Further lanes and exposure.** Both reviewers of Main04R checked the same five numbered assets, the three uses of the V10 image, the 48 B240–287 pages in A02.06 and all 539/533 positions at A04.07 S32. No increment to numbered TEXT for any of these. Each viewed the V14 S21 and V14.5 S17 images again. The reports record a further 17 and 26 page visits respectively, each within the same 48. No independent OCR authority. The two 500-position samples differ. The first reader records 469 nonempty, then 1,641/1,623 new positions on comparison, the second 479 and 1,746/1,709. These are additions to each individual's selection. The total including A04.07 is 13,613/13,458 for fidelity and 13,718/13,554 for the challenge.
+
+The first reader retained a revised source account with the qualification about the unavailable original prefix at the end of FidEd54g. The second reader's prefix of 61,427 bytes before the candidate comparison has SHA-256 `a4d9893362043dac3bbae53330106a4306fc2ce74a1d685792fdcdedf2c75285`, verified by the principal. Both readers examined the same 8,764-line candidate. Two readings with independent adverse selections can still share prior familiarity and an assignment. Count no blind-test evidence. The principal will compare their objections across all 414 entries and local decisions. Keep the different meanings of a direct observation, a report, an uncertainty and a proposal for transfer explicit. A missing assertion about the actual event remains unsupported even at the original distance.
+
+**Other assignments.** The three readers of T25cs–ct return to the changed passages on their earlier evidence alone, with the digests at T25cv. No new source reading by these readers. The document review of Main02R and Main03R covers 502 and 158 observations respectively, with 28 and 7 of those in optional contributions. Its flags identify possible editorial work. They do not count as verified failures of observation or model performance. The historical assessment and new review effects will be distinguished at disposition.
+
+### T25cx · Three returns and a separate inventory, 30 December
+
+[Judgments](Judgments.md) records the disposition of the three editorial comparisons at T25cv. Welcome25f and Class25f are by Guest25e and Pause25e respectively. They were preserved with the independent Tense25h inventory at `9cdf20b3db57ae1782c562946f163da37d553781` after preflight at 17,750 paths. Call25f is by Role25e. It was preserved at `becb796e77f9b7e5a62e6906bacc12543a5b3e6f` after preflight at 17,751 paths. These are body digests before the eleven lines added to each file. Tense25h consulted the exact T25cl submission after the base change. It does not assess the four new versions here.
+
+| Return | SHA-256 |
+|---|---|
+| [Welcome25f](Welcome25f.md) | `4ba67c55a592b1fcb1f2e25dfda7453250c51a9be8114246e4804c6b7320aac6` |
+| [Class25f](Class25f.md) | `d74fbf94644d3c0ceafb3ab12f6731ce977908c553b524e096b970b64e32598b` |
+| [Tense25h](Tense25h.md) | `b91e55606777500d7b5d0d22f729942ec5641a404e12a096e342ad5c14f0d3bf` |
+| [Call25f](Call25f.md) | `e7609868406a08f2bddc25eb0afec66f0e1dd003f7c6130a8bee85d73e6c854b` |
+
+A scan of the 75 papers before this revision for consecutive identical groups of three to eleven English words without intervening punctuation found the one repetition identified at Main04 L1274. The principal checked the connected prose at the edits. The changes are ten body lines in one portrait and three models. For these changes there was no new source display, claim of independent acceptance or change to the eligibility register. The recovery instructions at T25cv still apply to Ordinary.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main04 | `27015e4f1f9e4af8e9fe39f4d0f1aff275a85a6b5e335d0be71c078ba8f8182f` |
+| Rules/Main05R | `738c225b3ec4f3707e51c9fd4db22e0eba894eea14b5c1db51a9bd12e748987f` |
+| Rules/Main08R | `eb58c3748c2064a0168256501b493bbb996a393c9e1072808f83921b1cf47c8d` |
+| Rules/Main12R | `d73c7359e13a9cfb42b6e588fa769019e1d6fe174842415788e2d9eab73002f8` |
+| Drafts | `aba65ef395ed88c6a901de07c72c8e0369211fa72cc39bf6dc4305445f74d9e9` |
+| Production | `2998192a9e63af83f7b992b082e4e9b0bb149f06cf619f1168847ba508dba704` |
+| Judgments | `c3d4e0bb32da68d8bdc59a9e69043e160c09f8d657c43feaf9e68c1b96a9f9be` |
+
+### T25cy · Adjudication of Main04R, 30 December
+
+The principal compared both sets of 414 judgments on Main04R OR26.3 at T25cw and incorporated the preceding held issues. Earlier direct evidence and the independent exceptions remain as recorded. The decision at [Judgments](Judgments.md) includes three targeted returns. These were specified in local working notes before reinspection. All are repeats within the same direct selections. No new authority, no change of volume coverage and no response evidence.
+
+- T25cy.1 · Main04 v7, Main04R v3 and Q95–96, bt, 172–173. The two readers and the existing account leave open who agrees with Yui and which charge comes back. If the agreement is Iroha's the senior supplies no audible approval at that point. If a different reproach comes back there is no local symmetry of calculation. Read only V11 S9 P278–292 for the move into and out of the inner answer through the sisters qualification and P304–321 for the statement of month, source of recall, charge and rejoinder. Stop at the transition to dismissal. Resolve separately or leave unassigned. Repeat only within the inspected exchange. No new admission or expansion into either surrounding episode. Recorded at 17:00:28 UTC, read at 17:00:34, 33 raw and 33 nonempty.
+- T25cy.2 · Optional A02.06 only. At I13 and Q379 the paper mentions only a general tactic. RivEd54g at Q379 proposes a stronger attribution of frequency in the additional group alternative. A firsthand claim of use would qualify the generalization even if the identity of a particular correspondent remained unknown. Check B263–265 in the previously inspected page images only for the preparation, reply, register and subsequent recognition, including other possible speakers and the boundary with Hachiman's imagined correspondence. Stop on the turn to the counterexample or at the last named page. Retain the likely attribution, leave open or reject on the evidence. No change to the extension boundary, no use outside A02.06, no transfers to the numbered series. Recorded at 17:14:50 UTC. B263–265 inspected again 17:15:06 UTC and the older previews compared at 17:17:36. The cached 800 by 1200 displays differed from fresh previews in JPEG encoding only. The same three PNGs in the two matching local archives separately reproduced all three earlier preview checksums at quality 89 and supplied the fresh displays at 93. No additional pages.
+- T25cy.3 · V09 S14 P122–130 only. RivEd54g-27 identifies a missing intermediate term in Main04R Q11 and the register's paraphrase of P126. The gloss could move directly from ease of handling to reliability or pass through an expression about her own ease. The latter changes the range of compatible motives. Compare the forms with ruby between the check on the reduced offer and its acceptance. Stop at acceptance. Repeat only within principal and both reviewers' prior inspection. No search of the rest of the chapter. Recorded by 17:22:14 UTC, read at 17:22:21, nine raw and nine nonempty.
+
+**Versions.** Main04 OR26.7 `27015e4f1f9e4af8e9fe39f4d0f1aff275a85a6b5e335d0be71c078ba8f8182f` changes in one paragraph. Main04R OR26.3 `f60c1dceca67dad3e3db72d423a9c4bcbe20475de0ec39f951f152fdfc93fb60` changes in 1,440 body lines plus version and history. The two changed headings are Q297 and Q351. The applicability lines retain the same identifiers. Before adding links the changes include all 81 O and 87 P rows, 201 triggers, nine appraisals, 109 accounts of expected behaviour, 14 exceptions, 20 evidence discussions, 27 disconfirmation fields and 413 status clauses. Exactly 50 of 365 Q proposals now mark D1 LOW. The 49 Q observations remain observations. The occurrence table retains 527 P and 81 O. Thirty O rows inform at least one candidate without licensing repetition.
+
+The cross-reference check joins all 608 decisions with all 414 Q entries in 632 links. Twenty-two decisions have multiple destinations. Compare the Q numbers with their applicability fields, the original identifier order and the actual heading fragments. Compare each updated paper to the prior version recovered from [Drafts](Drafts.md). The three changes to Japanese script occur only in the explanation of the spelling at A02 B278, the brief self-report at B264 and the intermediate repair at V09 S14 P126. The access question remains open where the original subject could not be determined. These comparisons are local checks of the revisions. No independent acceptance of this version or change to any frozen office, forecast, model, eligibility or test record.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main04 | `172c08a3240ba91c627707ecda5c1f0982d7fc9d33f8fdacbfa16baedc9eda21` |
+| Rules/Main04R | `348788e6bd773e776151a6dd67922d9ce687cf93d9171e953e2831e3de535cb8` |
+| Drafts | `525d60c7b874ef5832d422c0b55644be9ff86bab2d22e085398b6201c6d7e8dc` |
+| Production | `cd3b9d51369168a46b9f26fe23594c6c56ea122f5f0b430e3a9ffc1730ea6b90` |
+| Judgments | `a72b9b70d8d8cf421cee88e3187915cf04b015208317fd9b84777469814d003f` |
+
+### T25cz · After an objection, 30 December
+
+Three new contexts compared the [Iroha model](Rules/Main04R.md) at version 4, `348788e6bd773e776151a6dd67922d9ce687cf93d9171e953e2831e3de535cb8`. Read25h inspected Q1–210 and 352 links to 328 entries. Hold25h took Q211–414 and the other 280 entries. Neither used primary material. Term25h read the disputed turns independently before comparison of 14 Q, 19 decisions, 18 register entries and two paragraphs in the [portrait](People/Main04.md) at version 8, `172c08a3240ba91c627707ecda5c1f0982d7fc9d33f8fdacbfa16baedc9eda21`. Its first 11,840 bytes have digest `9eadbce6ec5647e88343dc81bb991c766ed487dba817fb0a113931f86b44af46`. The full body digests below exclude the eleven added lines. All three preserved at `3e474cc6538b66a411c68b9837b779759bf8d526`, index preflight passed at 17,754 paths with nine notices concerning other works.
+
+| Reader | SHA-256 |
+|---|---|
+| [Read25h](Read25h.md) | `8e3e7fd17d3a1d4449f5e8a24a656f9552612494087c2bf6cad8a62dcdddcc4e` |
+| [Hold25h](Hold25h.md) | `ebc171a498a094fd1461e58612761e29e8f1541f83056d21ec26f8532d3fbbd5` |
+| [Term25h](Term25h.md) | `bff91aec67ee3771e6db776cf2d6a8f6f9bd1507d236bd236b094a8988f45dd6` |
+
+**Term25h.** The question was whether the revised language still assigned a movement, repair, inference or qualification to the wrong person. Select disputed turns and the changes of expression around them, stop at the assigned edges and preserve uncertainty about the adjacent clauses. V09 S14 P110–141 · V11 S9 P278–292, S9 P304–321 · V14 S37 P53–64, S37 P96–114 · V14.5 S21 P370–390, S23 P257–271, S25 P1–11. Total 143 positions with text. Separately A04 S32 P101–113, S32 P186–193, S32 P322–339, S32 P527–539 in A04.07, 52 with text. A02.06 B263–265 and B277–279, six visual checks on the scan. All repeat earlier inspections. Compare the file digests and stated exposure in the return.
+
+**T25cz2.** The two editorial accounts and the independent Japanese reading left a possible reversal of a decision after refusal, retrieval of an answer before its cue, and misattribution of speech or action. The principal selected the disputed turns, the immediately competing explanations and both ends of the transitions named in [Judgments](Judgments.md). Stop at the first resolution of the conflict or preserve the alternatives at the edge of each block. Only the following passages were displayed again.
+
+V09 S30 P94–121, S33 P52–61, S33 P88–108 · V10 S20 P236–248, S22 P228–232 · V10.5 S13 P223–226, S15 P41–64, S15 P291–315 · V11 S12 P185–188, S12 P198–215, S13 P205–208, S13 P219–224, S17 P35–39, S19 P274–276, S19 P304–306 · V13 S13 P113–124, S13 P245–257, S34 P184–188 · V14 S20 P476–490, S36 P339–351, S37 P44–48, S37 P105–114 · V14.5 S18 P4–16, S23 P266–271, S25 P1–4, S25 P40–47, S25 P168–179.
+
+This is 289 raw positions including one blank at V13 S34 P188. All 288 with text are in FidEd54g and all but V11 S19 P276 in RivEd54g. Their reviews concerned the earlier submission. Separately A04 S32 P145–156, S32 P186–193, S32 P323–331, S32 P527–539 in A04.07, 42 positions with text. At B264 use the earlier visual return and the independent reading. The lack of a tag remains decisive. No further scan display for the principal. Within this transaction the two Japanese returns overlap at 20 numbered positions. The union is 412 raw and 411 with text, plus 64 distinct positions in A04.07 and the six pages. These repeats add nothing to the numbered union at T25cw. No sequential record, evaluator access, response or acceptance decision.
+
+The revisions touch 57 fields of 20 Q entries, 21 occurrence rows, four register lines and three passages in the intervals or overview. The 632 links between the 608 decisions and 414 Q are preserved. With Q414 and H33 now observations there are 526 P and 82 O occurrences, 364 proposed uses including 50 at D1 LOW, and 50 Q observations. Keep the earlier classifications in [Drafts](Drafts.md) and at T25cy. No change in eligibility or authority. Review of Main02R and Main03R continues separately.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main04 | `48d072af4551363ecaaf71118b2a8e11db75910d97fd584f36748b5156b97255` |
+| Rules/Main04R | `794fde23c4daa7c4ca4b78e4293a49304fda72a54fe5b0df64090a47bcac781e` |
+| Drafts | `559cdadbeef83943fae5d712fbab9d92e33173a975dadf48180f743b8721f32f` |
+| Production | `05e7a8178b59acc1c649f817702c37e372068eb47a2ae3ee5e536a3bc90a250c` |
+| Judgments | `c98676569b39be4ca6f5fca2146548256febded570f66fb0b488ae8cc1aba159` |
+
+### T25da · Who was addressed, 30 December
+
+[Follow25j](Follow25j.md), [Edge25j](Edge25j.md) and [Turn25j](Turn25j.md) return to T25cz, Main04 version 9 and Main04R version 5. All three are POST_REVEAL in their original contexts. They used the earlier reviews and the revised papers. No Japanese files were reopened by these readers. Preserved at `1b0e24206557e902ef0c246bfac24d4eaf1a0cbf` after preflight at 17,757 paths with nine unrelated notices. Hashes of the returns before the eleven lines added on intake follow.
+
+| Return | SHA-256 |
+|---|---|
+| [Follow25j](Follow25j.md) | `4b8bc08bd608e1b95636419f68c7c3ad406304ac72d786f986fbf75760c193a9` |
+| [Edge25j](Edge25j.md) | `6f4a4dae61e25f7f7b582d2e0d28ce1e7cbeac43124e5e2eddc31030b84a6023` |
+| [Turn25j](Turn25j.md) | `23d69c03a5133838c4ba88cac094bb70fb8d79339b8363d58442327dd68b4f77` |
+
+**Main03R.** [Tense25h](Tense25h.md) returned a complete editorial inventory of the observations at version 5, `eddd397ef1c0b904ed99abd4c35c90fd61a66dada8aa2cf90faacd1163b11fd1`. See T25cx for its record. The principal compared the action and limitation of each observation with its interval and the account in [Main03](People/Main03.md) at version 3. The principal also returned directly to the following Japanese passages. Each selection was fixed before that check. Stop at the identified change of addressee, witness or response, or retain uncertainty at the edges. No general search beyond these comparisons.
+
+1. **T25da.1** · V02 S22 P111–156. Decide the direction of each display after the apology, with the earlier communication left undated. 46 positions.
+2. **T25da2** · V12 S26 P418–427, S29 P3–24 · V13 S22 P403–412, S24 P1–5, S25 P3–25, S26 P27–35 and P409–423, S33 P35–43 · V14 S30 P8–24, S41 P106–119 · V14.5 S25 P29–36 and P49–64. Compare each side of the change of witness, retrospective report, intervention in a conversation and the earliest evidence for the later practical initiative. 158 positions.
+3. **T25da3** · V07.5 S14 P244–269 · V09 S28 P457–481, S30 P1–5 · V12 S26 P114–126. Decide who wanted a picture, heard an objection, gave notice and requested a copy. 69 positions.
+
+All 273 with text, previously inspected by the principal. No increase to T25cw. [Judgments](Judgments.md) gives the limits of the findings and the reason for departing from part of the editorial account. Eleven lines outside the decisions and 155 O and five P decisions changed. The numbered sequence retains 984 P and 151 O. The separately selectable A02.06, A03.07 and A04.07 retain together 52 P and seven O. No change to eligibility, authority or test history. Main02R from the same inventory remains under review.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main03R | `d49d92eb69ef353ecae9fde9ff0ce9b8b12e2649eef19f42acc260bc33ab1d4a` |
+| Drafts | `ccc4f3a70d63c4959cb4b402904f885cbd26cb1883d093622e25f30c5844eed4` |
+| Production | `87db0a59bb49cf070a2e9f6c2e69812c990fc5494004b44581c2066027ba3dd3` |
+| Judgments | `40eedf462001366e84c52318f82c2746e444e38bb65bfcdc692205220aaeff5e` |
+
+### T25da6 · Limits of a private account, 30 December
+
+[Take25k](Take25k.md) and [Ear25k](Ear25k.md) are two fresh retrospective comparisons. Both inspected [Main03R](Rules/Main03R.md) at version 6, `d49d92eb69ef353ecae9fde9ff0ce9b8b12e2649eef19f42acc260bc33ab1d4a`. Take25k read all 171 changed body lines against version 5. Ear25k first inspected the same 17 Japanese windows as T25da.1, T25da2 and T25da3, on the same issues and stopping at their edges. The initial 4,805 bytes have digest `083479960a859e8c2b7006b44acc64a227d9995758d1d5a419e14687bcbd48a0`. They precede comparison. Allow for the incidental references disclosed in that return. Its 273 positions with text bear on the portions actually present. In particular the V14.5 remarks at wc–wd bear on 1125–1129 and YQ8. They give no independent reading of 1130–1135. The revised portrait is separate from these two returns. See [Judgments](Judgments.md) for retained objections and limits.
+
+| Return | SHA-256 before the eleven intake lines |
+|---|---|
+| [Take25k](Take25k.md) | `9fa353ff43232935966dfa86e430bf2a865c7a0bc2b57c6a604b2d41a662b4f6` |
+| [Ear25k](Ear25k.md) | `61e782751074f681e105b747949e0ab23f1070954247971bfc3f10ec215769cd` |
+
+Preserved at `d151556a04686b4fecc74fbbeefa9e8b6da76ef0`, index preflight passed with 17,759 paths and nine unrelated notices. The working literary comparison at T25da was with [Main03](People/Main03.md) version 3. At this check the principal verified its exact recovery through version 4 to the working version 5, `156063d3ab5e1fb7efe5f64a857b51c6081d104ab9219b3771f3768e2b5911c6`. The discovery metadata and the qualification of the hand at L600 and L602 are the only intervening differences beyond version numbers. Version 6 amends L1862, L1880, L1940 and L2366 of that working study.
+
+**T25da4.** At issue were the audience of a promise, the visible tear, Yui's responsibility for inaction, the other girl's place in an ending and the scope of a paired description of voices. Stop on identifying the acts on both sides of each exchange and who could hear them or preserve the alternative at the edge. V09 S28 P457–481 and S30 P1–5,248–264 · V12 S27 P53–73 and S29 P3–24 · V13 S25 P11–25. The provisional upper bound at V09 S30 was reduced from 266 to 264 before display. Total 105 with text. Separately A04.07 S32 P500–525 and P530–538, 35 with text.
+
+**T25da5.** Take the alternative of an accepted request, the limits on praise as belief and the immediate responses to the proposal in the club. Stop after the invitation and response, the correction, or the switch to private judgment within these passages. V07 S23 P141–172 · V10.5 S9 P189–196,207–216 · V14.5 S25 P23–28,37–48,65–70. Total 74 with text. The shared comparison at T25db1 also supplies V12 S26 P418–427 and V13 S26 P409–423 for 947. Count these under T25db1. The 179 principal positions here and Ear25k have 67 in common, giving 385 distinct numbered positions with text. All are repeats of earlier inspections, as are the A04 positions. No increase over T25cw.
+
+The model changes concern 24 body lines. Neither review is a response trial or exact head acceptance. No changes to eligibility, authority, classification of decisions or policy counts.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main03 | `70ce287527298a53a74e9d65cb0b010358dca66aaaa0821621cc08603435d5bd` |
+| Rules/Main03R | `3593595aab0a969c81633dd199f48c11b9e1511ee8f8b033c4df3975b510213a` |
+| Drafts | `5f21dc91807b83e924255a5b5e9a7f6909cf706c092aa019c3f687a18c163c51` |
+| Production | `c4c784ca36b40dd9d425de9ae36848e1071fa05df7ddef7eb13801e5c2cdc285` |
+| Judgments | `cc9c4093cbcff94aa3f1662a0548b54cef191b246e4df456f3e6b11e389383d0` |
+
+### T25da8 · The order of the objections, 30 December
+
+Two reviewers returned to their own criticisms of [Main03R](Rules/Main03R.md) and one new reader supplied a check independent of both. All three compared parts of version 7 at `3593595aab0a969c81633dd199f48c11b9e1511ee8f8b033c4df3975b510213a`. The study in the latter two comparisons was [Main03](People/Main03.md) version 6 at `70ce287527298a53a74e9d65cb0b010358dca66aaaa0821621cc08603435d5bd`.
+
+* [Check25m](Check25m.md) compared all 24 revised model lines to the previous version and Take25k. [Note25m](Note25m.md) checked the changes within Ear25k's earlier 17 passages and the assigned parts of the portrait. No new Japanese reading in either return.
+* **T25da7.** For [Room25m](Room25m.md) the issue was whether agreement to a picture, the praise and the subsequent explanations could be assigned to the right people. Include the first tear, the different account in private and the club analogy as adverse cases. Stop at the answer, the change of perspective or the given limits. V07 S23 P141–172 · V09 S30 P248–264 · V10.5 S9 P189–196,207–216 · V12 S27 P53–73 and S29 P3–7 · V14.5 S25 P23–70. Seven windows, 141 positions with text. Of these 117 are in T25da4–5 and the remaining 24 in the earlier V14.5 return. For a further test of individual voices and possible access to a whisper use A04.07 S32 P500–525,530–538 alone, 35 positions with text, all repeats. No increase in distinct coverage. The reader wrote the first account before consulting the drafts. See the return for incidental exposure during comparison, the two lines of the portrait and the limits on claims from the adjoining passages.
+* [Who25l](Who25l.md) belongs to the separate T25db1 inquiry, including the shared check on V13 S26 P409–423. Count those readings there.
+
+| Return | SHA-256 before the eleven intake lines |
+|---|---|
+| [Who25l](Who25l.md) | `c5925a3817da857aeb7ac54cf14220e3cf860f632876fccd469c96879575d69c` |
+| [Check25m](Check25m.md) | `31b40b58fe0796ec46c96e454addac96d7cba9f4bc02305c5a449082d40e0a04` |
+| [Note25m](Note25m.md) | `28fd267c5825d01e9e9145326b8fcc6811e03554fde0c74eea917a78eee02320` |
+| [Room25m](Room25m.md) | `4b732e572ac4a48e0139b6d76a790ba86d09765ec01f8e820ef12c0dc72d6b21` |
+
+Preserved at `bfdbfaf3fe971cf90648fee433892980a5135548`. Index preflight passed with 17,763 paths and nine unrelated notices. [Judgments](Judgments.md) distinguishes the changes to speech attribution, touch and the sequence of objections. Six lines of the model and one of the study change, apart from version information. No new occasion, eligibility, reclassification, test or acceptance decision.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main03 | `00c57f3f76f3e07507050ed125f31df0e3d16fd255381afaf59dccab4f8044f7` |
+| Rules/Main03R | `e92dd26a6f6eaa98c238480f6781545757cbd27e747dcf8af6c82587b6d4d719` |
+| Drafts | `359871d973edc2e54e92d90731fb11043f9f1664eb0b54ad191afc036ba9f4f2` |
+| Production | `84a8d8bcd1e3b24e02b0bc0e62f750d475b694ae0c7a9d90c7bd6cb197ea3a77` |
+| Judgments | `9bd43f1fd9b7f76697e15eb55a6cc5481082b0b245e43304801e2c1a986b821c` |
+
+### T25db2 · The difference between a request and a report, 30 December
+
+[Tense25h](Tense25h.md) read all 502 observation rows of [Main02R](Rules/Main02R.md) version 4 at `159aefd1991f65c244fa77dee4eba119169c5876`. [Who25l](Who25l.md) recorded a first reading of the Japanese before comparison with the same model at `7a5c294e770a3ab84ab9f29b774d02ebbf77c1ab2a33b0c6894d33c984b27dfc`. See T25da8 for the separate intake of the latter, preserved at `bfdbfaf3fe971cf90648fee433892980a5135548`. [Judgments](Judgments.md) at T25db2 resolves both. The principal alone drafted the changes.
+
+**T25db1.** Check reports of permission and opposition, disputed reach of a refusal, a private disclosure, a handoff and possible access to other people's speech. The test ends on identifying the actor, timing, listener and grounds of permission or preserving the unresolved alternative in each cut. The principal and Who25l each read the following 24 windows in Japanese with the reading aids retained.
+
+* V06.5 S27 P298–308, S30 P167,234 · V08 S16 P122–131, S22 P94–110, S24 P4–11,103–109, S30 P206–215, S33 P4–6 · V09 S14 P99–120 · V10 S30 P435–452.
+* V12 S26 P418–427, S27 P16–32 · V13 S21 P45–56,289–295,331–335, S26 P383–387,409–423,484–500.
+* V14 S19 P37–54, S18 P29–43, S24 P17–57, S34 P40–45 · V14.5 S15 P20–30.
+
+287 raw, 285 nonempty, including one divider at V14 S19 P45. The shared checks for Main03R 947 are included. The corresponding report has 284 positions of prose or speech. Treat the independent reading and the subsequent comparison as parts of one assignment.
+
+**T25db1b.** In expanding a compressed entry a convenient subject can displace the actual person making the offer, assigning work, releasing a grip, moving to a seat or requesting something from a partner. Take the decision and its reception or the nearest break, keeping any residual uncertainty. V12 S13 P245–252 · V14 S20 P401–416, S32 P368–392, S34 P61–67,75–92, S36 P132–136,299–309. 90 with text.
+
+**T25db1c.** Seek a name beyond the end of the telephone episode, a day for the morning visit, the people on both sides of two exchanges about chocolate and the author of markings on a document. Stop at the specified edges. V06.5 S27 P292–318 · V08 S22 P3–10,89–110 · V11 S12 P140–154, S19 P12–25 · V14 S34 P68–74. 93 with text. These two additional returns have 28 positions in common with T25db1. Union of the three principal returns 442 raw, 440 nonempty, 439 excluding the divider. All repeat prior coverage. No new distinct positions. A separate context recorded a first reading of the additional 183 before seeing this revision, SHA-256 `a590e8e372cf3ad3999db1257ef34896941b765c6727b87cf8827a7555e8d65c`. Its comparison remains pending.
+
+| Selection | Earlier P | Earlier O | Earlier O revised | Earlier O retained | Revised P | Revised O |
+|---|---:|---:|---:|---:|---:|---:|
+| Numbered | 1,578 | 474 | 409 | 65 | 1,577 | 475 |
+| A01.06 | 30 | 3 | 2 | 1 | 30 | 3 |
+| A02.06 | 31 | 16 | 16 | 0 | 31 | 16 |
+| A04.07 | 34 | 9 | 9 | 0 | 34 | 9 |
+| All, for inventory only | 1,673 | 502 | 436 | 66 | 1,672 | 503 |
+
+Tense25h's 23 cases of confusing an instruction with a choice, 17 of possible overstatement of evidence, 20 other actors or background events and 376 other instances of abbreviated wording account for the 436. These counts measure editorial decisions. The earlier P rows revised are 606, 1470–1474, 1499 and 1712. Only 1471 changes class. In all, 473 body lines change including 19 intervals and ten lines of exposition. The 2,175 item identifiers and their state assignments, the sixteen conditional policies and all four selectors survive. The revised model is awaiting review. No new evidence class, test result or authority.
+
+| Updated file | SHA-256 |
+|---|---|
+| Rules/Main02R | `5f8527d1f93ba635de9d9e02d846b59ab0383efe57f030d21ed987790db78f25` |
+| Drafts | `10b5daee81a720f60f71cc84bc8a30880bd029b2178fef4fb120691151b01ed3` |
+| Production | `be17d14a7d45fe73a5d835f31602537fd1863ef862c388ee64d80a4b07566b21` |
+| Judgments | `9e5432b7780922e0063c36eb8d796ef52a08655807d40d0611d3851db8846dc0` |
+
+### T25db4 · Testing the conditions for using a precedent, 30 December
+
+Comparison of [Main02R](Rules/Main02R.md) version 5 at `5f8527d1f93ba635de9d9e02d846b59ab0383efe57f030d21ed987790db78f25` with [Main02](People/Main02.md) version 3 at `d6f6c4ff1e5364d5c6637e7b00628b890e2f19b1c6ac1b240e554c8be61756f0` and the Japanese identified below. The reviewers had distinct remits. [Scope25n](Scope25n.md) compared all 473 revised body lines and the identifiers and state assignments of all 2,175 decisions. [Act25n](Act25n.md) read T25db1b–c before the 29 selected entries and 19 states. [Cafe25n](Cafe25n.md) read T25db1 before comparison to 25 selected entries, related states and six policies. The latter two had the same source selections as the principal in the corresponding parts of T25db2. Their own first accounts precede comparison and remain in the reports. Count distinct positions once.
+
+| Return | SHA-256 before the eleven intake lines |
+|---|---|
+| [Act25n](Act25n.md) | `2603d57010879e9937e3abbd03d7183390137d4bf6f0f62912e4cdb7565e53fd` |
+| [Cafe25n](Cafe25n.md) | `1724060a07c502bc38d4ebf075afab93efae05eabebf220eb318a02f73503e00` |
+| [Scope25n](Scope25n.md) | `f8ae17f8bb91774a2766fd7adc47a1fb9c62510ceea7fffc1d4e2cabb722c482` |
+
+Detached checkpoint `56d336d042b8891541e02e23e752937b61c86dfe` passed index preflight with 17,766 paths and nine notices concerning other series. See [Judgments](Judgments.md) for the claims, rejected objections and revisions. This is a local intermediate checkpoint.
+
+**T25db3, b and c.** An expanded description of who attended to whom can assume permission, knowledge, choice, an act of speaking or a completed undertaking. Check the actual subjects and verbs, then the next action, opposing interpretation and audience. Stop at each fixed edge with any unproved attribution open. The principal read the Japanese with ruby. Three new contexts recorded first accounts before the comparison. No novel, new continuity, independent reading unit or new distinct coverage was added.
+
+* **T25db3.** Reported platform, gift, self-check, find, refusal, confidence, movement, statement of terms, access and allocation. V08 S30 P201–215 · V11 S19 P333–351 · V12 S12 P269–286, S14 P8–30, S26 P425–434 · V14 S19 P26–38,53–70, S32 P286–300,448–456, S34 P30–51, S36 P283–315. Eleven windows, 195 raw, 191 nonempty including two dividers. First account `0363487d888d1c8f7e4c2f7d8d03b6f9c04a9220cc8770fe9b54c18d1d39726a`.
+* **T25db3b.** Order, recipient, tense, missing start, relay and degree of attachment in 126, 985, 1005, 1104, 1286, 1361, 1416, 1679 and 1958. V03 S30 P459–490,529–555 · V10.5 S19 P70–79, S21 P74–82,154–163 · V11 S19 P318–330 · V12 S22 P198–207 · V13 S13 P281–293, S26 P484–500 · V14 S29 P70–74, S32 P358–364, S41 P107–114. Twelve windows, 161 raw, 159 nonempty including one divider. First account `e0bbd20779daeee8c0bc07bf15f9039f44fb3e51db4994294e149c70e2ecbf54`. A combined private display for this reviewer was blocked before any excerpt was returned. Clarification of the existing permission and shorter scoped displays permitted all twelve checks.
+* **T25db3c.** Gesture, recipient, reaction and evidential status in 26, 151, 409, 419, 452, 531, 589, 1101, 1221, 1333, 1400, 1442, 1497, 1695, 1879, 1919–1920. V01 S28 P179–188 · V07.5 S19 P21–33, S21 P1–14, S24 P39–47 · V06.5 S23 P281–290, S27 P91–95 · V07 S29 P81–89 · V08 S15 P11–16 · V11 S19 P273–275 · V12 S12 P299–308, S26 P264–270 · V13 S26 P236–242 · V14 S9 P3–14, S14 P32–40, S32 P417–424 · V14.5 S13 P78–89, S15 P20–33. Seventeen windows, 158 positions with text. First account `5b1015c044e012d74e5cc6b28d6732dcc18b70adff92e6c41cf49a7e510bbd4d`.
+
+These 40 windows total 514 raw and 508 nonempty positions, 505 excluding dividers. With T25db1 and its two additions, 894 raw and 886 nonempty, 882 excluding dividers. These are repeat checks. Four passages of the study, eight states and 46 decisions change. 1712 moves from P to O, leaving 1,576 P and 476 O in the numbered novels. A02.06 I37 changes wording only. Across the four separate selections 1,671 P and 504 O. No additional policy, transfer of authority or evaluation. The independent comparisons to this revision remain pending.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main02 | `ff60e8f14b41e3ae2d34aebd6a8363d0a7e7e0f3fccb49351ffc6483e42540ac` |
+| Rules/Main02R | `2393ab06556d6d8ea1a249bcc3b1d5fbdbc5026cbc96308526130a81c43a671b` |
+| Drafts | `b8683b969775c53c46680a40fe46da453cfe88239af5314fef1c2169c52f3bd4` |
+| Production | `bb9c491b07bdcb53fe962e57380ecf156955df216066dc556aac2926ca9f6be6` |
+| Judgments | `7b0627cf7e040fcbd144b03b44c625bba04c3779e075733fc5eaa1a6918e522a` |
+
+### T25db6 · The earlier speaker and the later meeting, 30 December
+
+[Motion25o](Motion25o.md), [Answer25o](Answer25o.md) and [Turn25o](Turn25o.md) completed comparison against version 6 of [Main02R](Rules/Main02R.md), `2393ab06556d6d8ea1a249bcc3b1d5fbdbc5026cbc96308526130a81c43a671b`. The latter two compared selected lines of version 4 of [Main02](People/Main02.md), `ff60e8f14b41e3ae2d34aebd6a8363d0a7e7e0f3fccb49351ffc6483e42540ac`. Their reports record the incidental locator results. All three first accounts were verified byte for byte inside the reports against T25db4, respectively 8,686, 8,301 and 7,579 bytes. Those readings are counted there. Of the 22 decisions considered by Motion25o, twenty had some overlap, 1346 and 1349 none. The nine further decisions in Answer25o and eighteen in Turn25o have the individual coverage limits shown there.
+
+| Review | Original SHA-256 before intake |
+|---|---|
+| [Motion25o](Motion25o.md) | `d934c391fb09d4116c91a1cc6b2c86f210a7214bdb636c7559357d9f8e745e81` |
+| [Turn25o](Turn25o.md) | `fd35886877532e3c0cd6a2f0ac2ccf48ef929d8a3e2bd7de3a30921fc38ac9c0` |
+| [Answer25o](Answer25o.md) | `9db9c8264d030f136eff04514f1c78cc9e8fef3d351a5d17564ce272faa50038` |
+
+At intake only Motion25o needed a final LF, giving body SHA-256 `5110651868ade91767dc767ec72bdda2b3f29167e9c53ddb5bf8ab6701275fc6` after the eleven lines of metadata and separation. The other bodies are unchanged. Local checkpoint `e4fb3a29630b1f82c49099fd41060bfd8057fd72` passed index preflight with 17,769 paths and nine unrelated notices.
+
+**T25db5.** The identity of the person glancing toward Hachiman was missing from the beginning of the cited window. The principal read V10.5 S19 P60–75, including the explanation and the turn back to him, and found the antecedent. The additional request for P60–69 by Answer25o was blocked by automatic approval review as outside that reviewer's initial assignment. It returned no text. Keep the independent objection on its original evidence. No additional inspection by that reviewer is claimed.
+
+**T25db5b–c.** Test the unmarked direction of a message and presence at a greeting. Stop at the responding speaker and obtain a separate location for a woman present, leaving personal inferences open. The principal read V14 S11 P10–26, S15 P3–13, V14.5 S13 P67–77 and S15 P109–117. The first two passages offered no names. For the approach, greeting and announcement the principal compared V14 S9 P19–33 and S11 P27–42. Retain the attribution by context and the difference between the accounts of the response. The three returns at T25db5 have 95 positions with text, six overlapping T25db3b. Across T25db1, 3 and 5 and their component returns, 983 distinct raw, 975 nonempty, 971 excluding four dividers. All are repeat inspections within cumulative coverage.
+
+[Judgments](Judgments.md) at T25db6 gives the decisions. The only change to the portrait is the reference at L2702. Six decisions and one state in the model change, including 1444 from P to O. In the numbered novels 1,575 P and 477 O. In inventory across separate selections 1,670 P and 505 O. The sixteen policies have no new test result. Check the final revisions at exact head. No promotion or authority change.
+
+| Updated file | SHA-256 |
+|---|---|
+| People/Main02 | `aa9044c0d177eb48b721aec7e2a25c88ca78978dc918acbfce216806152f3cb3` |
+| Rules/Main02R | `21dac6fcc368c624785d5442b518c2dcaf6d5ce2ed8658784b1b02b689a8d60c` |
+| Drafts | `b4785c7b841943c2367d1ec04ee4aefcdebecea13715188e22265f7b79ebe0e8` |
+| Production | `d2a538b7dfa945accd64484649ce3a23b3e0d1c2b905f777e8aa7fbb1211c133` |
+| Judgments | `88a19c4b7d8eb2370eb9588fba23ab3aa4fb18d225580305fdb1001354c19e82` |
+
+### T25db7 · Review of the revisions, 30 December
+
+The principal compared the submission through T25cl at `159aefd1991f65c244fa77dee4eba119169c5876` with the working files. Draft PR 1248 still had that head and the same base `0190d9c4474ffa45a2a9d188f9bac4060d59f2c2` at the 19:07 UTC fetch. The 30 further reports on the review line through `e4fb3a29630b1f82c49099fd41060bfd8057fd72` entered the local review copy at `cae91e4f3d6b034d75f2a2df4391eda8f57d45c7`. No other paths changed at that step. The intended additional changes are six portraits, ten models and the five registers [Drafts](Drafts.md), [Judgments](Judgments.md), [Ordinary](Ordinary.md), [Production](Production.md) and this record. No further change to the map, reading candidates, V2 ledgers or authority. The release and evaluation holds remain in effect.
+
+**How to read the revisions.** The earlier request to withhold the third Iroha model led to the joint disposition at T25cy and a further check of version 4 at T25cz. The 414 questions and 608 decisions are different sets. The 632 links include multiple grounds for some decisions. A successful request for attention establishes neither permission for further contact nor a promise to work. A listener's access to an explanation and a sister's observation of what happened in company are different questions. See Komachi Q123 and Iroha Q343. For the classroom encounters in Main08 and Main12 see T25cv and T25cx. For Yui and Yukino see the entries from T25da to T25db6. Distinguish what is contingent on the identity of the person addressed from what is uncertain even with the speaker and listener known. The three changes from P to O at T25db2, T25db4 and T25db6 withdraw particular projections in the numbered novels. None establishes an inability to repeat the conduct.
+
+**Version history.** Recovery from the current 75 papers and 255 reversals took 15,117 operations and restored all 330 versions, 44,842,411 bytes. The recorded digests and the independently stored local copies agreed throughout. There are 29 additional versions since T25cl. The previous review table remains available in that commit. The table here now identifies the corresponding version at T25db7. The dated records retain the earlier judgments and their limits.
+
+**Request for review.** Check the evidence and its limits in the changed citations, examples, qualifications, transfers and accounts of direct inspection. Check preservation and recovery against the exact proposed commit. No response test, operational acceptance or new reading transaction. The work on Main01 is still in preparation. Its separate first submission and its independent assessments remain ahead.
+
+### T25db8 · Division of the version register, 30 December
+
+The local preflight on tree `50f58ced11bf7df07f9fca3fd0ef21ccb63b8b95` stopped at the review limit. The single version register then had 1,087,102 bytes, 38,526 above 1 MiB. Its SHA-256 was `b4785c7b841943c2367d1ec04ee4aefcdebecea13715188e22265f7b79ebe0e8`. That tree was not submitted. No other defect is implied or excluded by the size result.
+
+The first 838,046 bytes, through T25cl, are exactly the version register at `159aefd1991f65c244fa77dee4eba119169c5876`, SHA-256 `b7b59d55d7ef58dca3aef7f8a840570687ec291a23c5d8d0b34db84e14a8a0a0`. [Part one](Drafts.md) retains them as its prefix followed by a link. [Part two](Drafts2.md) has a separate header and retrieval instructions. The original 249,056-byte continuation begins with the LF before the heading about the pause and the greeting. Concatenation with the preserved prefix restores the former single register byte for byte. This also gives the meaning of each intervening Drafts digest in T25cv through T25db6. At those dates it covers the first 838,046 bytes and the suffix through the LF closing the corresponding JSON block. For actual recovery, use both parts and apply operations in the order specified there. [Production](Production.md) names both.
+
+The additional path takes the comparison with the preceding submission from 51 files to 52. There is no change to any paper, decision, assignment, reading, hold or review body. Before circulation repeat the recovery, index, reference and scope checks and request review of the exact new commit.

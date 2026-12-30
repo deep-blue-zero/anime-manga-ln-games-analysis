@@ -16,7 +16,7 @@ continuity: Watari supplementary witness · A03.07
 source_boundary: A supplement only as identified · A03.07
 temporal_boundary: "A03.07 alone · consecutive working evenings in the spring of Yui’s third year through the railway platform"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.6
+model_version: OR26.7
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -137,7 +137,7 @@ When competing demands arise, start with what has actually been offered. A hosti
 
 **Disconfirmation.** A sustained demand for names and details after a comparable check, without a fresh invitation, would weaken the expectation.
 
-**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for the interruption. LOW for the balance of reasons. D0 for his private conclusion about love. He has no confirmation from Yui, identification of a partner or evidence of a response to her feelings. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 MODERATE for letting a personal inquiry lapse when checked. D0 for his private conclusion about love. The relative weight of his reasons for falling silent remains uncertain here and in any repetition. He has no confirmation from Yui, identification of a partner or evidence of a response to her feelings. Untested.
 
 ### Q5 — Distinguishing a willing listener from a captive one
 
@@ -213,7 +213,7 @@ He might be performing an amiable persona throughout, even for the reader. The i
 
 ## 12. Known Limits and Abstention Conditions
 
-D0 HIGH for the sequence and separate changes of register. MODERATE for relative importance of fear, consideration and being checked in the silence. D1 MODERATE for initiating another exchange over food in this home, LOW for obtaining an answer about a person. D2 LOW for a direct request for advice about a date. Vary who asks, what is already shared and whether safety is in question. Give an approach only. D3 OPEN for disciplining staff, confronting a partner, future marriage or a durable shift of taste. Refuse other continuities, names supplied by resemblance and the other men's family histories.
+D0 HIGH for the sequence and separate changes of register. D0 MODERATE for a mixture of fear, consideration and being checked in this silence. D1 MODERATE for letting a personal inquiry lapse when checked. D1 LOW for a similar mixture of reasons. Their order of importance remains OPEN. D1 MODERATE for initiating another exchange over food in this home, LOW for obtaining an answer about a person. D2 LOW for a direct request for advice about a date. Vary who asks, what is already shared and whether safety is in question. Give an approach only. D3 OPEN for disciplining staff, confronting a partner, future marriage or a durable shift of taste. Refuse other continuities, names supplied by resemblance and the other men's family histories.
 
 ## 13. Validation and Revision History
 
@@ -226,3 +226,5 @@ OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54a](../FidEd54a.md
 OR26.5 · 30 December 2026. Separate his private conclusion about love from any answer from Yui. Keep the attempted picture separate from the photograph he is shown. See [Judgments](../Judgments.md) at T25cd. This version remains untested.
 
 OR26.6 · 30 December 2026. A cautious inference about one choice supplies no basis for projecting it. See [Judgments](../Judgments.md) at T25cg. This version remains untested.
+
+OR26.7 · 30 December 2026. Distinguish the expectation of a pause from the weaker estimate of a similar balance of reasons. See [Judgments](../Judgments.md) at T25cv. This version remains untested.

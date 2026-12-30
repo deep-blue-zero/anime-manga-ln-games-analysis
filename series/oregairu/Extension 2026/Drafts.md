@@ -1511,3 +1511,7 @@ At T25ck the study of Komachi makes explicit the inference from whom she is addr
 ```jsonl
 ["Main05",5,[[153413,153449," wait a little. He'd like some more time with his own little"],[153339,153368,"He's quite willing to make"],[153264,153281,"thinks they"],[144205,144305,"). The same difficulty, two quite different readings of the help they want from her"],[143975,144125,"scheme by which they'd managed it in the summer"],[143914,143914," quite extraordinary"],[143897,143897," in the summer"],[143837,143865,"The two of them"],[860,861,"4"]]]
 ```
+
+## Continuation from T25cv
+
+For all later updates read [the second part](Drafts2.md) with this register. When recovering an earlier version, collect the tables and reversal records from **both** parts first. The rule at [Procedure](#procedure) applies across the boundary. [Production](Production.md) gives the working versions and [Run](Run.md) at T25db8 identifies the exact division.

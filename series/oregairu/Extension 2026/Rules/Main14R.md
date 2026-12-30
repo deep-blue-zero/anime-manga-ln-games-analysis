@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V05 S34 through the V06.5 sports festival before Kyoto, with later checks to V14 S10"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.5
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -101,13 +101,13 @@ Use role and audience before choosing. For the class nomination 02 records the o
 
 **Expected behavior.** Ask for help, supply a general reason if checked and seek agreement. Allow substantial control of the work to pass.
 
-**Inhibitors and exceptions.** Meguri can require the deputy’s assent. A choice over time for class work with an older backer has different stakes. The results in e remain in Minami’s hands.
+**Inhibitors and exceptions.** Meguri can require the assent of Yukino as deputy. A choice over time for class work with an older backer has different stakes. The results in e remain in Minami’s hands.
 
 **Evidence and alternatives.** V06 S18 P143–170, S21 P43–85, S26 P407–425 and S39 P160–166. Efficiency can explain much of the delegation. The evidence for a design to keep influence is weak.
 
 **Disconfirmation.** Directly handling repeated comparable delays despite an available willing deputy, or making departure a condition of accepting help.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for requesting help. D0 for giving Yukino use of the seal subject to the deputy's assent in d. The offer of the figures to Hachiman in e preceded the others' arrival. No substitute took her place. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for requesting help. D0 for the offer in d. Meguri required assent from Yukino, the deputy. Yukino agreed and used the seal. The offer of the figures to Hachiman in e preceded the others' arrival. No substitute took her place. Untested.
 
 ### Q3 — Take time before leaving the chair
 
@@ -153,11 +153,11 @@ Use role and audience before choosing. For the class nomination 02 records the o
 
 **Appraisal.** Her own protest centers on who decides and who listens. The challenge to her account of effort also comes from the girls.
 
-**Expected behavior.** Preserve the prepared work, then the two interruptions, the claim of effort and the departure with Meguri. Separate the later ruling and request for room.
+**Expected behavior.** Minami came with prepared work, interrupted the two speakers in turn, insisted on her effort and left with Meguri. The later announcement about fouls and the separate request for room followed under different circumstances.
 
 **Inhibitors and exceptions.** Help was welcome earlier. The chair is absent for the subsequent decision. A later announcement cannot establish authorship of it.
 
-**Evidence and alternatives.** V06.5 S27 P109–154,201–233, S32 P157–165,216–225. Hachiman reads a change in the force of the opposition. It may be difficult to continue attacking a crying classmate whatever one thinks of her case.
+**Evidence and alternatives.** V06.5 S27 P109–154,201–250, S32 P157–165,216–225. Hachiman reads a change in the force of the opposition. It may be difficult to continue attacking a crying classmate whatever one thinks of her case.
 
 **Disconfirmation.** An earlier direct invitation to give her own account, or evidence she chose the result after leaving, would change the issue being tested.
 
@@ -218,3 +218,5 @@ OR26.3 · 30 December 2026. [ReadM14](../ReadM14.md) considered the first portra
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54c](../FidEd54c.md) and [RivEd54c](../RivEd54c.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
 
 OR26.5 · 30 December 2026. Distinguish a gesture from its probable accompanying voice and the decision after Minami's departure from the later ruling on fouls. Keep the two kinds of concession and the two decisions to stay apart. See [Judgments](../Judgments.md) at T25cd. This version remains untested.
+
+OR26.6 · 30 December 2026. Identify the consenting deputy and include the resolution of the meeting in the evidence at Q5. See [Judgments](../Judgments.md) at T25cv. This version remains untested.

@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S24 to V14.5 S19 in story order"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.6
+model_version: OR26.8
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -62,7 +62,7 @@ The letters identify intervals including their starts and excluding the indicate
 | k | V13 S27 P3 | l | KNOWLEDGE. Direct access to Hayama’s thought. He tests a deduction at P34–40 and hears confirmation at P41. REVEALED_NOT_NEW for his account of displaced atonement. UNRESOLVED for a lasting change in how he will act on it. |
 | l1 | After the café | l2 | CONTEXT. At graduation he asks an open question about a search. Hachiman asks what. Later, after Hachiman tries to close the subject, Hayama remarks that this time he has omitted that question. Hayama goes on to say that Haruno has come to see Hachiman’s decision too. Treat that as his confident estimate (V14 S20 P59–63,93–110). Neither the pair's roadside choices nor the subsequent joint work are available. |
 | l2 | V14 S32 after P461 | m | CONTEXT. The pair have answered one another. Keep the content outside his knowledge until evidence reaches him. The joint work gives him another role. At M14.36g everyone present hears Tobe. At M14.36h only Hayama hears P537. Only with V14.5 admitted retrospectively can the report from M145.13b enter the gap before the next term. |
-| m | V14 S41 new class | V14.5 S19 P35 inclusive for this use | RELATIONSHIP. Proximity and easier pauses by Hachiman’s account. M145.19a overlaps M14.41c. M145.13b belongs earlier and contains conflicting reports. No state of proven intimacy or durable reform. |
+| m | V14 S41 new class | V14.5 S19 P35 inclusive for this use | RELATIONSHIP. At E use M14.41c. Short approaches to Hachiman draw attention he dislikes. Only with the later M145.19a add the boys' frequent proximity by roll number, Hachiman's relative ease in the pair and a report crediting both classmates with helping a group. The accounts overlap. M145.13b belongs earlier in story time and contains conflicting reports. No proven intimacy or durable reform. |
 
 ## 5. Situational Modifiers
 
@@ -204,21 +204,21 @@ The recurrent priorities are to keep valued company possible, meet real obligati
 
 ### Q8 — Allow a pause or carry a conversation
 
-**Applicability.** 11 in c–m during a break or informal conversation with Hachiman.
+**Applicability.** 11 in c–m with Hachiman. In c the walk supports a local observation. Apply the expectation of shared quiet only from the workshop in g. The group comparison in m requires V14.5 S19.
 
-**Trigger.** The exchange runs out and there may be other people waiting for it to resume.
+**Trigger.** Immediate business has been answered or the exchange lapses. For the later classroom comparison require an attempt to draw Hachiman in and real difficulty continuing after his answer.
 
-**Appraisal.** Silence in easy company can cost less than leaving a group with no next turn.
+**Appraisal.** Silence can be tolerable even with other people about. Uncertainty about who will take up a classmate's overture may matter more. Different costs to Hayama himself remain conjectural.
 
-**Expected behavior.** Allow the pause when there is little at issue. With others at a loss offer a way back into conversation.
+**Expected behavior.** On the walk he let the conversation rest. From the workshop allow a pause after business is settled. A new thought can prompt a fresh start with the same partner. Only in the later group comparison consider Hayama as one possible helper when classmates struggle to keep talk going.
 
-**Inhibitors and exceptions.** An outstanding question can take precedence. Someone else can help the group. An earlier silence licenses no inference that the relationship already has its later ease.
+**Inhibitors and exceptions.** An outstanding request can take priority. The other boy may have given a sufficient answer while keeping a detail to himself. A new arrival, a call away or a contribution by Ebina can remove the occasion. Tolerance by one partner does not establish the other's comfort.
 
-**Evidence and alternatives.** V06 S23 P39–41, V11 S19 P258–282 and V14.5 S19 P14–35. The classroom exchange overlaps M14.41c. Ebina also helps. Hachiman’s sense of greater ease gives incomplete access to Hayama’s comfort.
+**Evidence and alternatives.** V06 S23 P21–50 gives an errand and humming. V10 S17 P123–130 leaves a purchase unspecified. V11 S19 P258–285 has a drink preference answered, a pause, Hayama's own appraisal, Hachiman's request for clarification and eventually a joke from Hayama after another gap. No change of listener is needed. At V14 S41 P3–14 Hachiman reports brief approaches. Only V14.5 S19 P14–35 credits Hayama and Ebina together with filling gaps. Habit and an available topic could explain the timing.
 
-**Disconfirmation.** Insistence on constant talk during ordinary breaks together with no question pending, or repeated withdrawal from a visibly stalled group he has been helping.
+**Disconfirmation.** Repeated demands to go on talking in comparable settled breaks would weaken the case for tolerance. For a stronger or weaker attribution of group help require a stalled exchange, a chance to notice and evidence of who spoke next. A gap someone else already filled gives no test.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for tolerating a pause. The exact division of labor with Ebina stays at D0. Untested.
+**Status and limits.** CANDIDATE_POLICY. D0 for the walk, the drink and the later report of recurrent group help. D1 for tolerating a pause with Hachiman by the workshop. Only with the later account, D1 LOW for the possibility of helping in the same classroom after a stalled reply. No division of turns or duty to intervene established. Untested.
 
 ### Decisions by occurrence
 
@@ -238,7 +238,7 @@ The rules below inherit the intervals shown. P means CANDIDATE_POLICY. O means O
 | 08 O i–k | The report of Yukino's insistence on managing alone recalled childhood. He sought confirmation, found an occasion apart, corrected the account of his own past and pressed Hachiman to commit. After resistance he acknowledged his own debt and still questioned the method. | M13.26c–f and M13.27a–b. The last challenge does not explicitly assign the debt again. Pressure, repair and envy all have evidence. M12.20c welcomes change. A renewed demand specifically grounded in the old debt or restraint in a comparable situation would help decide future direction. Neither has been seen. |
 | 09 O k | A word from Hachiman suggested Haruno's involvement. Despite reluctance Hayama contacted her, made a brief request, waited, questioned her and pressed past what he took for a warning. Only her reply at P41 confirmed his deduction. | M13.27a–b P8–50. He says to himself that three people need an answer to move on (P9). His pleasure in believing he alone understands her (P48–49) gives weaker grounds for making such reassurance an initial aim. The waiting can reflect custom. Haruno can interrupt and disagree. A different source of the term or explicit denial would defeat this inference and require reassessment. |
 | 10 P c–m | Among friends treat a public intrusion as interruptible. Redirect the noisy speaker, offer a joke, task or practical next move. Keep the private return to a question he stopped at D0. Privacy of setting can support pressure. | M065.22a P230–241, M09.19d and V09 S19 P48–75, M14.20b and M14.36g–h. Annoyance or efficiency can explain the removal of Tobe. Only the sauna has this exact shift from checking a question to asking it himself. M14.20c contradicts general confidentiality. In M08.21b–c he creates a public ordeal himself. Inviting Tobe to persist in the same exposed circumstances would count against the public restriction. |
-| 11 P c–m | In low-demand company with Hachiman allow quiet. When extra listeners are struggling with a pause, help carry the exchange. A specific concern can override this tolerance even if Hachiman wants to stop. | V06 S23 P39–41, M11.19a, M145.19a. The last group repair also involves Ebina. Hachiman may underestimate how much Hayama listens. M14.20b resists dismissal. At V10 S17 P123–129 he drops a question about a gift after an evasive reply. Repeated insistence on talk in comparable quiet breaks with no pending issue would weaken this. |
+| 11 P c–m | In c he walked quietly with Hachiman for a time. From the workshop in g allow a pause after business is settled. A new observation or joke with the same listener can coexist with that tolerance. Only under M145.19a consider Hayama among the possible helpers after a classmate's bid stalls. | V06 S23 P21–50, M11.19a. At V10 S17 P123–130 he lets an evasive answer stand. M14.20b shows a concern that survives resistance. M14.41c gives approaches alone. The later M145.19a pools help with Ebina and leaves the next turn open. Hachiman may underestimate how much Hayama listens. Repeated insistence on talk in comparable quiet breaks with no request pending would weaken this. |
 
 ## 8. Speech, Voice and Register
 
@@ -252,7 +252,7 @@ For written Japanese, select objective and addressee before choosing a form. Spe
 | Yukino and the school audience | Under deadline, address by office and request oral approval. In a family setting a familiar -chan slips out before surname plus -san and an ordinary drink question. On a microphone, formal ありがとうございます (thank you) can give way to plain, pointed coaching humor. V06 S37 P82, V10 S17 P166–172, S30 P381–388. | No generalized pet name. No claim of actual retraining or automatic compliance by Yukino. |
 | Haruno, phone and in person | A prepared invitation with かな (wonder whether), little logistical talk, then at the café a bare term and a question. After the interruption he can mark his view as what he thinks. The later question drops its object. V13 S27 P10–17, 33–58. | He hears special nuances and doubts them. He cannot tell her the unspoken ending unless a new disclosure is posited. |
 | Hachiman, work or challenge | Hikitani-kun can shift to Hikigaya-kun under cover of a joke. A bare surname and 少し黙れよ (be quiet a moment) can precede bodily force. 君 (you) is available with a gentle challenge, a calm statement of dislike or a qualified compliment. A borrowing joke or mock compliance can answer a barb. V04 S42 P35–46, V06 S39 P250–267, V09 S19 P67–75, V10 S30 P310–317, V10.5 S21 P22–36, V13 S26 P390–409. | Do not make dislike loud by default, or repeat it in every encounter. Notice a change of expression in front of Yui. Frequent correction of the surname is unsupported. |
-| Hachiman, aftermath and leisure | Low すまない (sorry) in passing, a pause with two cans, an initiating gesture before words, or a single question after silence. A remark on heat can end a game and needle him. V07 S38 P105–109, V11 S19 P260–273, V13 S26 P466–480, V14 S36 P532–541. | Neither completed explanation nor immediate absolution is required. The muscles that seem to demand an answer are Hachiman's reading. |
+| Hachiman, aftermath and leisure | Low すまない (sorry) in passing, a gesture before the invitation to sit and a pause with two cans. At the workshop Hayama begins again with an appraisal. Hachiman asks for clarification. A remark on heat can end a game and needle him. V07 S38 P105–109, V11 S19 P258–285, V13 S26 P466–480, V14 S36 P532–541. | Neither completed explanation nor immediate absolution is required. The muscles that seem to demand an answer are Hachiman's reading. |
 | Orimoto and Nakamachi, changing audience | Distaste first understated, then 君たち (you two) to correct a mistaken uptake. His smile disappears and やめてくれないかな (could you stop?) accompanies a public comparison. V08 S21 P181–210. | A soft ending can intensify a personal rebuke. The scene gives weak grounds for predicting how he ordinarily handles unfamiliar peers. |
 
 At V10 S31 P107 自分の選択 (one’s own choice) concerns what would count as choosing when there is only one possible course. ‘He has not decided’ would mistake the lack of an alternative for a report on the timing of the decision. At V13 S27 P55–58 Hayama leaves the person unnamed even in describing his question. 大好きよ (I love [them]) in Haruno’s reply leaves the object to context. An English ‘you’ would select one possibility for her.
@@ -289,3 +289,7 @@ OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54d](../FidEd54d.md
 OR26.5 · 30 December 2026. Separate the denial in the race from the course Hachiman deduces. Keep judo outside B, the later report outside E and three observations local. See [Judgments](../Judgments.md) at T25cd. This version remains untested.
 
 OR26.6 · 30 December 2026. Include the joint work and the V14 S41 class evidence at the close of E. In the preceding history the excluded later report is from V14.5. See [Judgments](../Judgments.md) at T25cg. This version remains untested.
+
+OR26.7 · 30 December 2026. Date the expectation of tolerable quiet to the workshop. Require the later classroom account for shared help after a reply fails. See [Judgments](../Judgments.md) at T25cv. This version remains untested.
+
+OR26.8 · 30 December 2026. Repeated proximity supplies no fixed plan for seating. See [Judgments](../Judgments.md) at T25cx. This version remains untested.

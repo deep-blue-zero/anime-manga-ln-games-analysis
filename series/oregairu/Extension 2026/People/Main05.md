@@ -15,7 +15,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "School mornings from V01 through the independent decisions in V14.5, with A02.06 and A04.07 available only as distinct supplements"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.5
+study_version: OR26.6
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -942,7 +942,7 @@ Hachiman can see a great deal of mischief in this without giving up his belief t
 
 Somebody has to remember that Iroha had an enquiry to make. Hachiman does. Two discoveries close together to judge by their faces. Iroha makes exactly the same approach. Komachi has a very good second turn available, almost the same opening and a perfectly serious manner. No imitation now. Iroha would prefer the others to be there. Hachiman's in no hurry at all, if next week or the week after or two months hence would suit her. Komachi nods at his appeal to her. Having heard what her brother intends by way of postponement, what would Iroha like to do? A very pretty performance of the duties of the chair. He's the first to confirm the accuracy of the gloss (V14.5 S21 P407–431).
 
-But Iroha knows how to deal with him. She can do it in a moment with a tremor in the voice, a look and a hand closing on her uniform. An appreciative sound, applause from Komachi. He thinks he can tell when Iroha means it. It will take holding him by the sleeve and whispering in his ear to get him to say out loud that he'll listen. Iroha can now appeal directly to the spectator. And Komachi can tell him how easy he is. The aside itself may have been quite lost to her. A moment later it's the astonishing speed of his refusal of help at the mere mention of summer that calls out the very lively admiration of the same spectator. Iroha can dispense with labour (P432–481).
+Iroha claims to know how to deal with him. A tremor in the voice, a look, a hand closing on her uniform. A claim of instant success. An appreciative sound, applause from Komachi. He thinks he can tell when Iroha means it. She takes him by the cuff and whispers in his ear. In a rush he asks her to stop and says he'll listen. She lets go at once and turns to the spectator in triumph. And Komachi can tell him how easy he is. The aside itself may have been quite lost to her. A moment later it's the astonishing speed of his refusal to help at the mere mention of summer that calls out the very lively admiration of the same spectator. Iroha can dispense with labour (P432–481).
 
 The council has some work in prospect for a school information day. Hachiman wants to know from Komachi whether they've had one before. A delay and a negative movement of the head. She doesn't know. Well, she was an applicant till the other day. She didn't go to any such talk. And didn't he have the opportunity himself? Both siblings and the president of the council have missed an event intended in large part for parents as far as Iroha can tell. It's important to keep in view the admitted students' meeting where Komachi tried on the uniform. She can have gone there and know very little of the arrangements for people still thinking of applying (P482–505, V14 S27 P3–15).
 

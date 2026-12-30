@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V02 S24 to V14.5 S19 in story order"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.6
+model_version: OR26.8
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -54,10 +54,10 @@ Use the last applicable turn inside the interval. Right limits are exclusive exc
 | e | M07.38a P49 | f | CONTROL. A slight response follows Tobe’s first address. She listens in silence at P65–66. He begins again at P74. The completed declaration comes from Hachiman at P84. She answers at P91 and leaves. No subsequent talk among the boys, no certain command of his entire plan. |
 | f | M07.40a P48 | g | RELATIONSHIP. She has arranged a chance to give thanks. Hachiman waits at P49 and identifies her provisionally at P50. Ebina speaks at P51, asks about understanding at P58 and explicitly credits help at P67. P64–66 is his interior account. P70–92 supplies an account of herself now, without proof it always held or that an offer to him stands. |
 | g | V08 return | h | CONTEXT. At V08 S19 the gaze meets Hachiman's, then Miura falls. Public play and group plans remain available. The campaign suggestions at S29 come after the Friday joke. M09.30b P76–82 introduces her private question about harm. Only P80 conveys his answer to her. Include the Christmas coda after V09 through C. |
-| h | V10 course discussion | i | KNOWLEDGE. A personal answer at S20 P42, a different channel at P70. Recollection of a visit in S27 and later private qualification at P213. V10.5 precedes V11's workshop. She has already discussed the risk of making a present before the club request. At S10 P137–142 she can invite Saki to speak. M11.19a P280–282 gives a likely taste of chocolate during preparation. M11.22a gives the later cookies. D ends there. |
+| h | V10 course discussion | i | KNOWLEDGE. A personal answer at S20 P42, a different channel at P70. Recollection of a visit in S27 and later private qualification at P213. V10.5 precedes V11's workshop. She has already discussed the risk of making a present before the club request. At S10 P137–142 she can invite Saki to speak. In M11.19a P280–282 Hayama names Tobe as a beneficiary. Hachiman infers that Tobe got a taste of Ebina's chocolate during preparation. M11.22a gives the later cookies. D ends there. |
 | i | V12 graduation period | j | ROLE and RELATIONSHIP. At M13.28b P155–173 Ebina first takes the camera herself, returns it and imposes a change. At M13.30a she has observed and heard something from Yui by P51. Acquisition time and details stay open. Separate the exchange by the camera from P80–86 and the subsequent karaoke gathering. |
 | j | V14 after the choice | k | CONTEXT. Joint preparations. Seeing two people act together supplies no transcript of their decision. Earlier V14.5 stories cannot all be put here. |
-| k | M14.41c | M145.19a P34 inclusive | RELATIONSHIP. A new class, overlapping accounts of a routine. Ordinary talk continues. Hachiman’s discomfort alone cannot fix the reason for a silence. No inference of romantic change. |
+| k | M14.41c | M145.19a P34 inclusive | RELATIONSHIP. At the close of E, brief approaches in the new classroom draw attention to Hachiman. Only with M145.19a add the overlapping account of filling gaps with Hayama and the effect on Hachiman of a silence with Ebina alone. No allocation of turns, private reason for a silence or inference of romantic change. |
 
 ## 5. Situational Modifiers
 
@@ -173,7 +173,7 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 **Expected behavior.** Ask briefly, qualify a claim or offer a criticism. Leave room for a joke, an unfinished thought or a return to the others.
 
-**Inhibitors and exceptions.** The hearing of nearby friends can limit volume. His answer can end a topic without convincing her. A shared silence also occurs.
+**Inhibitors and exceptions.** The hearing of nearby friends can limit volume. His answer can end a topic without convincing her. The silence with him at M145.19a is a later comparison only.
 
 **Evidence and alternatives.** V07 S40 P69–92, V09 S30 P70–86, V10 S27 P210–215 and V13 S30 P28–79. Compare the earlier reminder at V07 S36 P47–74. She can already make a separate approach at d. Leave what she will say there under 06. Ordinary tact could explain the discretion. Only the beach exchange explicitly supplies mutual lack of interest as a reason to talk.
 
@@ -183,7 +183,7 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 ### Q7 — Offer another turn
 
-**Applicability.** 08 in g–k when someone has difficulty speaking or a common interest is available.
+**Applicability.** 08 in g–k when someone has difficulty speaking or a common interest is available. For the particular help attributed to the two classmates after Hachiman's replies, require the later report in k.
 
 **Trigger.** A standoff, a series of short replies or a stalled conversation.
 
@@ -197,7 +197,7 @@ At V07 S40 P70–92 Ebina can value the present company, deny her ability to sus
 
 **Disconfirmation.** Regularly joining the adverse reaction instead of giving these students another opening when one is available.
 
-**Status and limits.** CANDIDATE_POLICY. D1 for a prompt. D0 for the observed turns. Duration and outcome in another room remain OPEN. Untested.
+**Status and limits.** CANDIDATE_POLICY. D1 for a prompt. D0 for the observed turns. Only with M145.19a allow D1 LOW for Ebina as one possible helper after Hachiman's replies in the new classroom. Hachiman names both helpers and gives no arrangement for taking turns. Duration and outcome in another room remain OPEN. Untested.
 
 ### Decisions by occurrence
 
@@ -213,8 +213,8 @@ P means CANDIDATE_POLICY. O means OBSERVED, confined to the occasion. Status is 
 | 04 P b–h | A proposed solution takes assent, trust or continuing harmony for granted. Identify what could still go wrong after the apparent success, ask for a check or accept a distinction about the quality of the information. | V04 S38 P17–25, V06.5 S25 P54–65, V10 S27 P139–156 and M10.27c. Yukino initiates the objection about occupational interests. V02 S20 P51–58 gives no certain channel to Ebina. Concern for her own circle makes her hopeful even while warning Hachiman. A conforming group can secure its own comfort by ignoring a refusal under 03. Treating a comparably doubtful proposal by Hayama as guaranteed merely because he proposed it would count against 04. |
 | 05 P d–i | Company matters but a personal claim is unwelcome. Keep a shared activity possible, change the terms or limit the disclosure. A persistent attempt to arrange intimacy risks a withdrawal that still looks friendly. | M07.18a, M07.33b P324–329, M09.12a P106–111,125–142, M09.30b and M13.30a. Withdrawal rests on Miura’s memory. Actual family constraints, pleasure in convention work and ordinary tact can explain individual turns. The call to pose succeeds at much lower personal cost. Ordinary cooperation persists at V09 S32 P245–249,277–284 and V11 S16 P96–103, S19 P280–282. Volunteering an unrestricted romantic introduction under the same immediate pressure would require revision. A new willing choice remains possible. |
 | 06 O d–f | As the group faced a change she asked for help obliquely. At Hachiman's declaration she showed brief surprise, answered him for herself, extended the present refusal to anybody and left. Later she acknowledged the benefit of his action without describing each step. | M07.18a and V07 S20 P18–44, V07 S23 P227–246, S36 P47–74, M07.38a P49–92, M07.40a P48–74. She may have expected a solution quite unlike this one. A precise earlier commission or an answer to an uninterrupted Tobe would change the test. S40 P81–87 puts pressure on a literal reading of apparent availability. Neither permanent orientation nor an obligation to give reasons. |
-| 07 P f–i | With Hachiman apart from the others, low expectations of mutual romance can enable an unusually pointed question, admission or criticism. Stop before a full account. Humor can interrupt the admission. If his circle appears hurt, a private inquiry is possible. | M07.40a P70–92, M09.30b P66–86, M10.27c, M13.30a P28–79. Mutual disinterest is her local account, with a complication in his thoughts at P26. Shared cynicism is his partial inference. The single apology only supports that repair locally. A dispute about his action survives his explanation. M145.19a permits silence. Openly completing a similarly sensitive account before his peers would weaken the audience preference. |
-| 08 P g–k | Others need a way back into talk. Offer a common occasion, try a familiar interest, prompt again or help fill a pause. If an answer runs on, a mild acknowledgment can leave the floor available without exposing the speaker further. | V08 S22 P20–36, M09.12a, V11 S10 P129–154 and M14.16a P58–95 and M145.19a. Her own interest can be sufficient. Saki gets to speak and the dispute resumes almost immediately. The karaoke room still falls quiet. It is Hayama who helps afterward at V14 S16 P135–139. The third-year routine is reported jointly. Her own silence can be unnerving in a pair. Deliberately joining the ridicule of these juniors in a comparably exposed exchange would undermine the narrow expectation of tolerance. |
+| 07 P f–i | With Hachiman apart from the others, low expectations of mutual romance can enable an unusually pointed question, admission or criticism. Stop before a full account. Humor can interrupt the admission. If his circle appears hurt, a private inquiry is possible. | M07.40a P70–92, M09.30b P66–86, M10.27c, M13.30a P28–79. Mutual disinterest is her local account, with a complication in his thoughts at P26. Shared cynicism is his partial inference. The single apology only supports that repair locally. A dispute about his action survives his explanation. Only in the later comparison at M145.19a does he describe the effect of her sudden silence in the pair. Openly completing a similarly sensitive account before his peers would weaken the audience preference. |
+| 08 P g–k | Others need a way back into talk. Offer a common occasion, try a familiar interest or prompt again. Only in the later classroom comparison consider her as one of the possible helpers after Hachiman's reply stalls. If an answer runs on, a mild acknowledgment can leave the floor available without exposing the speaker further. | V08 S22 P20–36, M09.12a, V11 S10 P129–154 and M14.16a P58–95 and M145.19a. Her own interest can be sufficient. Saki gets to speak and the dispute resumes almost immediately. The karaoke room still falls quiet. It is Hayama who helps afterward at V14 S16 P135–139. M14.41c supplies short approaches at E. M145.19a alone reports her help alongside Hayama's without assigning turns. In that later account the boy worries when she goes quiet with him. Deliberately joining the ridicule of these juniors in a comparably exposed exchange would undermine the narrow expectation of tolerance. |
 
 ## 8. Speech, Voice and Register
 
@@ -261,3 +261,7 @@ OR26.4 · 30 December 2026. [ReadM15](../ReadM15.md) considered the first portra
 OR26.5 · 30 December 2026. Decisions on OR26.4 follow [FidEd54d](../FidEd54d.md) and [RivEd54d](../RivEd54d.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
 
 OR26.6 · 30 December 2026. Name the participants in the exchange about the photograph, keep the physical means of involving Saki local, restrict any further inference to the stated conditions and keep the answer in Kyoto with the actual speaker. See [Judgments](../Judgments.md) at T25cb. This version remains untested.
+
+OR26.7 · 30 December 2026. Limit the report of filling gaps to the later classroom evidence. Keep the identity of the next speaker open. See [Judgments](../Judgments.md) at T25cv. This version remains untested.
+
+OR26.8 · 30 December 2026. Identify Tobe as the probable taster. State the later limit at the point of a possible intervention in the classroom. See [Judgments](../Judgments.md) at T25cx. This version remains untested.

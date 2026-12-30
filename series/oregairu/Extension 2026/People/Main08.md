@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S24 to V14.5 S19 in story order"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.4
+study_version: OR26.5
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -115,7 +115,7 @@ During graduation Hayama will not let a conversation about Haruno end with Hachi
 
 On a break before the last push, he objects to a sauna endurance contest because the boys entered at different times. Once Tobe changes the rules, Hayama briskly starts the game and later tells the restless proposer to supply conversation. Tobe asks in front of everyone whether Hachiman and Yukino are dating. Hayama taps his head and checks him. Totsuka supplies the explanation about an earlier understanding. Only after the others have gone does Hayama break a long silence to ask how things really stand. The single elliptical question feels coercive to Hachiman. Hayama gets an incomplete denial, laughs and exits with an ostensible comment on the heat that also works as a breach of the game rule and a tease. Tobe does not hear this reply. Hayama has neither a transcript of the choice between the pair nor the power to define it for them (S36 P478–541).
 
-A report of sending Tobe in his place belongs to a festival outing between the joint prom and the new school term. The report competes with the suggestion that Tobe volunteered. Hachiman supplies the clever words he imagines Hayama might have used (V14.5 S13 P155–174). The genuinely later classroom shows something smaller and surer. Alphabetical proximity repeatedly puts the boys next to one another. Hayama and Ebina draw Hachiman into attention he does not want and help fill the pauses his mechanical replies produce. Alone with Hayama, Hachiman finds silence bearable partly because he thinks neither of them expects much communication. Familiarity with imperfect attention can make a relationship easier to live in. Nothing here settles their rivalry, a romance or the durability of anyone's new commitments (V14 S41 P3–14, V14.5 S19 P14–35).
+A report of sending Tobe in his place belongs to a festival outing between the joint prom and the new school term. The report competes with the suggestion that Tobe volunteered. Hachiman supplies the clever words he imagines Hayama might have used (V14.5 S13 P155–174). In the new classroom, two accounts of ordinary talk belong together. Volume 14 gives the short approaches from Hayama and Ebina and the unwelcome attention they bring Hachiman. Volume 14.5 adds the frequent proximity of the boys by roll number, assigned in kana order. It also credits both classmates with filling the pauses Hachiman's mechanical replies produce in company. In conversation with Hayama himself, Hachiman finds silence bearable partly because he thinks neither of them expects much communication. Familiarity with imperfect attention can make a relationship easier to live in. Nothing here settles their rivalry, a romance or the durability of anyone's new commitments (V14 S41 P3–14, V14.5 S19 P14–35).
 
 ## Recognizing another approach
 
