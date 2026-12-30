@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_CLAIM_REVISION_LEDGER
 artifact_type: claim_revision_ledger
 generation: ROV-G1
-version: "1.18"
+version: "1.19"
 status: canonical
 authority_scope: "Claim, open-question and forecast schemas, controls, corrections, history and current claim and question state through volumes 01-09; the records are in ledgers/"
 source_boundary: "Japanese volumes 01-09 accepted; nothing later admitted"
@@ -55,7 +55,7 @@ The records stand in one file per volume. A row stays in the file of the volume 
 | [V06](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | 141 | claim 38 (ROV-C0107 to ROV-C0144); question 10 (ROV-Q-0051 to ROV-Q-0060); revision 93 (ROV-RV-0097 to ROV-RV-0189) |
 | [V07](ledgers/ROV_CLAIM_REVISION_LEDGER_V07.md) | 34 | claim 6 (ROV-C0145 to ROV-C0150); question 6 (ROV-Q-0061 to ROV-Q-0066); revision 22 (ROV-RV-0190 to ROV-RV-0211) |
 | [V08](ledgers/ROV_CLAIM_REVISION_LEDGER_V08.md) | 33 | claim 7 (ROV-C0151 to ROV-C0157); question 5 (ROV-Q-0067 to ROV-Q-0071); revision 21 (ROV-RV-0212 to ROV-RV-0232) |
-| [V09](ledgers/ROV_CLAIM_REVISION_LEDGER_V09.md) | 107 | claim 8 (ROV-C0158 to ROV-C0165); question 3 (ROV-Q-0072 to ROV-Q-0074); revision 96 (ROV-RV-0233 to ROV-RV-0328) |
+| [V09](ledgers/ROV_CLAIM_REVISION_LEDGER_V09.md) | 108 | claim 8 (ROV-C0158 to ROV-C0165); question 3 (ROV-Q-0072 to ROV-Q-0074); revision 97 (ROV-RV-0233 to ROV-RV-0329) |
 
 ## Current claim and question state
 
@@ -184,7 +184,7 @@ Generated from the rows with each volume; no source for a claim. The proposition
 | [ROV-C0119](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | ROV-C0032: Oscar’s question with the violin, what her life as a man and her first love had been for, gets one late and partial answer | CONTESTABLE | ROV-RV-0266 (REVISE, V09) | V06 |
 | [ROV-C0120](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | ROV-C0045: André keeps away from Oscar for the sake of his oath and sees rank as the one thing between them | SUPPORTED | ROV-RV-0165 (REVISE, V06) | V06 |
 | [ROV-C0121](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | Girodelle’s offer to keep André beside his wife is meant kindly and insults him, since it leaves him a servant beside another man’s wife | CONTESTABLE | initial | V06 |
-| [ROV-C0122](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | Oscar obeys the letter of her father’s order about attire and turns the ball against its purpose, a public refusal; what she refuses for life in words is the gown, and the reason she withholds | SUPPORTED | initial | V06 |
+| [ROV-C0122](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | Oscar obeys the letter of her father’s order about attire and turns the ball against its purpose, a public refusal; what she refuses for life in words is the gown, and the reason she withholds (OBSERVATION, HIGH; the evening of V04/i0130–i0141 as a ground INFERENCE, MODERATE) | SUPPORTED | ROV-RV-0329 (REVISE, V09) | V06 |
 | [ROV-C0123](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | Girodelle’s kiss calls up another in Oscar’s memory (V06/i0083–i0085), and that other is André’s; which of his two kisses is meant no page decides. She finds Girodelle’s wrong by its measure, crying 「ち…ちがう……！」 (“N … no ……!”, which also means “it is different”) (V06/i0084 p1–p2). In André’s arms she repeats the words of … | CONTESTABLE | ROV-RV-0316 (REVISE, V09) | V06 |
 | [ROV-C0124](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | To the end of volume 06 Alain speaks of Oscar with dislike and hides his respect from her and from the men; before André he owns to it (V06/i0089), and through his sister Diane she hears that he takes her name for “God and sword” (V06/i0036). In volume 07 he shows it to her face in one act of trust (V07/i0027–i0028) … | SUPPORTED | ROV-RV-0320 (REVISE, V09) | V06 |
 | [ROV-C0125](ledgers/ROV_CLAIM_REVISION_LEDGER_V06.md) | ROV-C0100: To Diane Oscar says aloud that she is powerless, and asks for pardon | SUPPORTED | ROV-RV-0162 (REVISE, V06) | V06 |
@@ -335,6 +335,8 @@ Append material changes with the accepted volume, never automatic confirmations.
 | ROV-CC-022 | ROV-RV-0263 | 2026-12-30 | Support: “Neither coach nor ambush is told to Antoinette to her death (ROV-Q-0028, ROV-Q-0029)”; now the coach is not told to her; of the ambush she knows, and not that the Countess was behind it or that her own name was used | V03/i0069 p2–p3 | ROV-C0054 |
 | ROV-CC-023 | ROV-RV-0256, ROV-Q-0027, ROV-C0055 | 2026-12-30 | ROV-RV-0256 Support: “In volume 09 she leaves the country in a list of names (V09/i0015)”; ROV-Q-0027 Disposition: “the Countess leaves the country (i0014–i0015)”; ROV-C0055 Falsifier: “at the head of those who go abroad”; now in all three at the head of those who leave, and in the first that “abroad” and “England” are words of other gentlemen about themselves | V09/i0014 p3–p4; V09/i0015 c3 | ROV-C0050 |
 | ROV-CC-024 | ROV-C0020, ROV-C0031, ROV-C0051, ROV-C0083, ROV-C0090, ROV-C0104, ROV-C0124, ROV-C0132, ROV-C0150 | 2026-12-30 | Continued with the studies after V09: ROV-C0020 Latest revision “ROV-RV-0305”, now “ROV-RV-0325”, Falsifier; ROV-C0031 Latest revision “ROV-RV-0304”, now “ROV-RV-0328”, Falsifier; ROV-C0051 Latest revision “ROV-RV-0311”, now “ROV-RV-0322”, Falsifier; ROV-C0083 Latest revision “ROV-RV-0289”, now “ROV-RV-0326”, Falsifier; ROV-C0090 Latest revision “ROV-RV-0317”, now “ROV-RV-0327”, Falsifier; ROV-C0104 Latest revision “ROV-RV-0299”, now “ROV-RV-0321”, Falsifier; ROV-C0124 Latest revision “ROV-RV-0232”, now “ROV-RV-0320”, Falsifier; ROV-C0132 Latest revision “ROV-RV-0134”, now “ROV-RV-0324”, Falsifier; ROV-C0150 Latest revision “ROV-RV-0245”, now “ROV-RV-0323”, Falsifier | The nine revision rows | ROV-C0020, ROV-C0031, ROV-C0051, ROV-C0083, ROV-C0090, ROV-C0104, ROV-C0124, ROV-C0132, ROV-C0150 |
+| ROV-CC-025 | ROV-RV-0254 | 2026-12-30 | Support: “and Necker speaks of the hungry to Louis while she stands by (V08/i0039)”; now that of her it is not shown whether she hears of them, and that at V04/i0059 the Countess de Polignac turns her question aside. Last cell: “nobody but Oscar, Necker and one father has told her”; now nobody but Oscar and one father is shown telling her, and Necker’s words go to Louis | V08/i0039 p1–p4; V04/i0059 p2–p4; reading of volume 08 | ROV-C0063 |
+| ROV-CC-026 | ROV-C0122 | 2026-12-30 | Continued with the convergence audit: Latest revision “initial”, now “ROV-RV-0329” | V04/i0130 p5; V04/i0143 p2 | ROV-C0122 |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -353,3 +355,4 @@ Append material changes with the accepted volume, never automatic confirmations.
 | ROV-CH-013 | 2026-12-30 | V09 records | 165 claims, 74 questions and 247 revisions in force through volumes 01–09 |
 | ROV-CH-014 | 2026-12-30 | Semantic checkpoint after V09 | 72 revisions entered; claims and questions reviewed |
 | ROV-CH-015 | 2026-12-30 | Studies after V09 | 9 revisions entered, ROV-RV-0320 to ROV-RV-0328; cells corrected as ROV-CC-019 to ROV-CC-024 list; no claim, question or status added or removed |
+| ROV-CH-016 | 2026-12-30 | Convergence of studies | 1 revision entered, ROV-RV-0329; cells corrected as ROV-CC-025 and ROV-CC-026 list; no claim, question or status added or removed |

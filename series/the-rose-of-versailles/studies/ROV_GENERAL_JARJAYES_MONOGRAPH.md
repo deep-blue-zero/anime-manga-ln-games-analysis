@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_GENERAL_JARJAYES_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Bounded character study of General Jarjayes in the nine supplied volumes; home of ROV-C0132 and ROV-C0149; no reconstruction model"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
@@ -35,7 +35,7 @@ The General is heard of at the frontier garrison and at an inn in アラス (Arr
 
 ## What has a title
 
-He is no silent man. The scene of Oscar's birth is farce, and he fills it. A sixth girl has arrived, and he complains: 「王家をお守りし軍を指揮する将軍の家に女などはいらぬわ！」 (“A general's house, which guards the royal family and commands the army, has no use for girls!”) (V01/i0006). His wish is stated as a need of the office. The baby's cry pleases him, and within a page she has a boy's name, a career and a new kinship: 「わしのむすこだわかったな！」 (“You are my son, understood!”) (V01/i0007). What the role did to her, and what she made of it, is the matter of [another study](ROV_ROLE_AND_PRESENTATION.md). For him it is the pattern in small: something strikes him, and it comes out as a decision about somebody else.
+He is no silent man. The scene of Oscar's birth is farce, and he fills it. A sixth girl has arrived, and he complains: 「王家をお守りし軍を指揮する将軍の家に女などはいらぬわ！」 (“A general's house, which guards the royal house and commands the army, has no use for girls!”) (V01/i0006). His wish is stated as a need of the office. The baby's cry pleases him, and within a page she has a boy's name, a career and a new kinship: 「わしのむすこだわかったな！」 (“You are my son, understood!”) (V01/i0007). What the role did to her, and what she made of it, is the matter of [another study](ROV_ROLE_AND_PRESENTATION.md). For him it is the pattern in small: something strikes him, and it comes out as a decision about somebody else.
 
 His joy is open when it concerns rank. He comes beaming with the news that Oscar is to command the Guards: 「よろこべ！オスカル」 (“Rejoice, Oscar!”) (V02/i0068 p2). Even delight arrives in the imperative. It can be quiet, too. After the affair of the Queen's necklace he meets her at home with a smile: 「ご苦労だった」 (“you have done good work”), her promotion to brigadier is settled, 「よくやったぞ」 (“well done”) (V04/i0110 p2; that the man is he is INFERENCE, HIGH, by likeness). When he hears that she has caught the thief called the Black Knight, he is loud again: 「よくやった！」 (“Well done!”), and in the same breath, 「いよいよ将軍としてわたしのあとをつがせられるぞ！」 (“At last I can have you succeed me as a general!”) (V05/i0069 p1). He tells her of his pride to her face, in terms of the service.
 
@@ -171,7 +171,7 @@ This explains well when he appears, and it reaches into scenes that seem most hi
 
 A second rival, simple loyalty to King and house, explains the blow, the sword and most of volume 09, but not the order to guard her, the wish on the stairs or the chair.
 
-The evidence has changed the opening claim in three ways. He must not be called a man who cannot show what he feels, since he beams, rages, begs, weeps and says thank you. His severities must not all be read as care, since the blow serves the Queen and the sword the house. And his meeting with Fersen, which looks like the best proof of grief turned into duty, proves little. What remains is narrower. His pride in his daughter he can tell her. That she cannot live without André he can tell André. That she may go where she has chosen he says out of her hearing. That he is afraid for her his wife says for him, and he on no page. His own conduct lets it be inferred when he sets a guard over her and when he hammers at her door, and not where he has trained her for the danger. As father and as head of a house he owns to nearly every feeling that his office can use. What the office cannot use, such fear as he has for Oscar and the wish about André, he leaves unsaid or half said before the person whom it concerns.
+The evidence has changed the opening claim in three ways. He must not be called a man who cannot show what he feels, since he beams, rages, begs, weeps and says thank you. His severities must not all be read as care, since the blow serves the Queen and the sword the house. And his meeting with Fersen, which looks like the best proof of grief turned into duty, proves little. What remains is narrower. His pride in his daughter he can tell her. That she cannot live without André he can tell André. That she is to go where she has chosen he says out of her hearing. That he is afraid for her his wife says for him, and he on no page. His own conduct lets it be inferred when he sets a guard over her and when he hammers at her door, and not where he has trained her for the danger. As father and as head of a house he owns to nearly every feeling that his office can use. What the office cannot use, such fear as he has for Oscar and the wish about André, he leaves unsaid or half said before the person whom it concerns.
 
 ## Boundary and sources
 
