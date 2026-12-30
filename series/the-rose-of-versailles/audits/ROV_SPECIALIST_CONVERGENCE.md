@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SPECIALIST_CONVERGENCE
 artifact_type: specialist_convergence_audit
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 date: 2026-12-30
 status: canonical
 authority_scope: "Comparison of the four specialist studies and eleven character monographs with one another and with the claims in force; settlement of their conflicts; joint findings; differences left standing; absent specialists; whether an accepted document is opened again before the synthesis"
@@ -46,7 +46,7 @@ Where sentences disagree, the page decides, then the last revision row of the cl
 
 **7. The last picture of the pair.** *Pair* ends by saying that nobody who is left puts Oscar and André together. *Framing* cites V09/i0009 for the weeping maids only. *André* mentions “a picture” above the bed. The page draws the two among stars over the bed of André’s grandmother, each with an arm round the other. No painted picture is meant, and the painter who stands there looks elsewhere. The sentence of *Pair* is true of the persons and incomplete for the page. *Correction:* all three.
 
-**8. The word “I” on the leaf after the black page.** *Oscar* builds on there being “no word for ‘I’” in her last sentences (V08/i0190), and *Pair* says that love stops at that page. At its foot stand three verbs more, 「愛し… 憎み… 泣き…」 (“Loving … hating … weeping …”), which run on over the leaf to 「わ…たし…も…」 (“I … too …”) (V08/i0191 p1). *Pair* does not mention them, and *Oscar* quotes them in another section without the “I” in which they end. *Role* reads both pages. Its reading stands: that this “I” claims the earlier lines is INFERENCE, MODERATE to HIGH, and it sets beside the truth of oneself what all human beings do. *Correction:* *Oscar* limits its sentence to the page and adds the next; *Pair* says that the word “loving” is there, with nobody named, and that a reader who prefers the account by love may claim it. The conclusion of *Pair* can stand: she wants to lie beside André, and it is France that she greets.
+**8. The word “I” on the page that faces the black page.** *Oscar* builds on there being “no word for ‘I’” in her last sentences (V08/i0190), and *Pair* says that love stops at that page. At its foot stand three verbs more, 「愛し… 憎み… 泣き…」 (“Loving … hating … weeping …”), which run on, on the facing page, to 「わ…たし…も…」 (“I … too …”) (V08/i0191 p1). *Pair* does not mention them, and *Oscar* quotes them in another section without the “I” in which they end. *Role* reads both pages. Its reading stands: that this “I” claims the earlier lines is INFERENCE, MODERATE to HIGH, and it sets beside the truth of oneself what all human beings do. *Correction:* *Oscar* limits its sentence to the page and adds the next; *Pair* says that the word “loving” is there, with nobody named, and that a reader who prefers the account by love may claim it. The conclusion of *Pair* can stand: she wants to lie beside André, and it is France that she greets.
 
 **9. Two rivals under one name.** *Oscar* tests the objection that love moves her at every turn. *Pair*, *Role* and the [checkpoint after volume 09](../checkpoints/ROV_V09_SEMANTIC_CHECKPOINT.md) test a wider one, that people act for somebody whom they love *or answer for*. In the wide form the boarded door can be claimed, since Oscar had been charged with protecting the deputies (V07/i0086 p3). General Bouillé’s desk can hardly be claimed even then, for she names nobody and says what an army is for (V07/i0122 p4). *Correction:* two sentences in *Oscar*, “The strongest rival”.
 
@@ -243,7 +243,7 @@ Two rows were added besides and are given here in full. The first stands in the 
 - All fifteen documents, the notes and this audit come from separate sessions of one provider’s model. They share habits of reading, and what one tends to overlook another may overlook as well.
 - No single session read all fifteen from the first line to the last. Each document was read in full by at least one, and this session read of each the parts named above and every passage in dispute.
 - The rarer comparisons rest on the page notes of the nine readings, which do not copy every balloon. Where this audit says that no document, or no page, has something, the search went through the fifteen texts and those notes.
-- The new paragraphs proposed here have been read by nobody but their author.
+- The changed passages were read again in their places by a second session that had written none of these documents. It opened eight pages, took none of the 112 corrections back, and led to 31 further changes of wording, which are made.
 - Shares of argument, as for *Rank*, were counted by paragraph and depend on how a mixed paragraph is sorted.
 - Nothing here draws on history outside the manga, on an adaptation or on a side story.
 

@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANDRE_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Character study of André Grandier (ROV-P0004) from his first appearance to his death, on the evidence of the nine supplied volumes"
 source_boundary: "Japanese volumes 01-09 as supplied (ROV-JP-V01-W01 to ROV-JP-V09-W01)"
@@ -135,7 +135,7 @@ She is the only relation who is shown, and between them love takes the form of s
 
 ### The General
 
-For the General he feels gratitude, respect and, once, defiance. The older man takes him in, orders him into the French Guards to watch Oscar, 「いいか オスカルのそばをはなれるな」 (“Listen: do not leave Oscar’s side”) (V05/i0109 p4), and gets a prompt 「はいっ！だんなさま」 (“Yes, Master!”), by his face glad or relieved, from a man who not long before had forced himself on his daughter and does not say so (V05/i0110 p1). In volume 07 the General comes to kill Oscar for disobeying the crown. André seizes the sword arm, says that he will not let go, threatens him with a dagger, and then offers himself instead. Ten lives like his would not be enough, but 「なにとぞ オスカルの命と ひきかえに わたくしを…」 (“I beg you, in exchange for Oscar’s life, take me …”) (V07/i0157 p3). What he begs for is permission to give. The General reflects, in words without a balloon, that the grandmother would hardly outlive the grandson, lets the sword sink and calls him a cunning criminal (V07/i0158 p4–p5). That spares André; for sparing Oscar he gives no reason. Most probably he already knew that the Queen had pardoned her (INFERENCE, MODERATE to HIGH; ROV-C0149), so that André may have offered his life for something that the crown no longer asked. Later he says half a sentence, 「おまえが」「貴族でさえあったら…」 (“If only you … were a noble …”) (V08/i0019 p3), and makes him her shadow. On no page does André tell Oscar of either commission.
+For the General he feels gratitude, respect and, once, defiance. The older man takes him in, orders him into the French Guards to watch Oscar, 「いいか オスカルのそばをはなれるな」 (“Listen: do not leave Oscar’s side”) (V05/i0109 p4), and gets a prompt 「はいっ！だんなさま」 (“Yes, Master!”), by his face glad or relieved, from a man who not long before had forced himself on his daughter and does not say so (V05/i0110 p1). In volume 07 the General comes to kill Oscar for disobeying the crown. André seizes the sword arm, says that he will not let go, threatens him with a dagger, and then offers himself instead. Ten lives like his would not be enough, but 「なにとぞ オスカルの命と ひきかえに わたくしを…」 (“I beg you, in exchange for Oscar’s life, take me …”) (V07/i0157 p3). What he begs for is permission to give. The General reflects, in words without a balloon, that the grandmother would hardly outlive the grandson, lets the sword sink and calls him a cunning criminal (V07/i0158 p4–p5). That spares André; for sparing Oscar he gives no reason. Most probably he already knew that the Queen had pardoned her (INFERENCE, MODERATE to HIGH; ROV-C0149), so that André may have offered his life for something that the crown no longer asked. Later the General says half a sentence, 「おまえが」「貴族でさえあったら…」 (“If only you … were a noble …”) (V08/i0019 p3), and makes him her shadow. On no page does André tell Oscar of either commission.
 
 ### Alain
 

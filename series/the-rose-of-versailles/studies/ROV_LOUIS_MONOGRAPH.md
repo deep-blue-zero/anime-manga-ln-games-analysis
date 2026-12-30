@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_LOUIS_MONOGRAPH
 artifact_type: character_monograph
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 date: 2026-12-30
 status: canonical
 authority_scope: "Louis XVI as these nine volumes portray him, V01 to V09/i0156, with his marriage as a pair and with Louis Joseph and Louis Charles from the father's side; home of ROV-C0104 and ROV-C0159"
@@ -138,7 +138,7 @@ Much that Louis decides costs him no struggle. He orders that the fugitives of t
 
 It is otherwise when somebody wants something else of him. Four times he then says no, or lays something down, and holds to it: he will not have Fersen banished; he sends Fersen home; he will not flee again; he binds his son. The third is the fullest, because he explains it.
 
-In February 1792 Fersen has come back into the guarded palace at the risk of his life with a new plan. On black pages, by the light of a candle, the King's face is large and quiet. 「せっかくだが わたしには この逃亡計画を 実行することは できない」 (“It is good of you, but I cannot carry out this plan of escape”), he says. 「わたしは フランス国民と 国民議会に対し もうパリから 逃げださないことを 約束したのだ」 (“I have promised the people of France and the National Assembly not to run away from Paris again”). 「国民との約束を やぶるわけには いかない…」 (“I cannot break a promise to the nation …”; the word is the one that had been “people” just before, and carries both), 「それが 国王として 最後のつとめ だろうと思う……」 (“That, I think, is most likely my last duty as King ……”) (V09/i0126 p2–p5). He knows that the nobles who fled call him a coward without decision, and 「安全な場所から 人を非難するのは たやすいことだ」 (“It is easy to censure a man from a safe place”) (V09/i0127 p5).
+In February 1792 Fersen has come back into the guarded palace at the risk of his life with a new plan. On black pages, by the light of a candle, the King's face is large and quiet. 「せっかくだが わたしには この逃亡計画を 実行することは できない」 (“It is good of you, but I cannot carry out this plan of escape”), he says. 「わたしは フランス国民と 国民議会に対し もうパリから 逃げださないことを 約束したのだ」 (“I have promised the people of France and the National Assembly not to run away from Paris again”). 「国民との約束を やぶるわけには いかない…」 (“I cannot break a promise to the nation …”; the Japanese word, 国民, is the one rendered “people” just before, and carries both), 「それが 国王として 最後のつとめ だろうと思う……」 (“That, I think, is most likely my last duty as King ……”) (V09/i0126 p2–p5). He knows that the nobles who fled call him a coward without decision, and 「安全な場所から 人を非難するのは たやすいことだ」 (“It is easy to censure a man from a safe place”) (V09/i0127 p5).
 
 Compared with the page about the gambling, the taxpayers of volume 02 were a principle, and the nation of volume 09 has his word. Again somebody whom he values wants it otherwise, with a cry and then in tears, and this time the reason holds. Nor does he blame himself. The man of volume 05 looked for every fault in himself; this one answers those who find fault with him.
 
