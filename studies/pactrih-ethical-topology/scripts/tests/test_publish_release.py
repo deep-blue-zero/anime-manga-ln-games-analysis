@@ -155,6 +155,20 @@ class InheritedPublishTests(unittest.TestCase):
         self.assertEqual(release.publish(self.root, {}, "2026-12-23"), [])
         self.assertEqual(self.snapshot(), files)
 
+    def test_a_display_change_republishes_the_atlas_without_touching_scores(self):
+        before, version = self.snapshot(), validator.DATASET_VERSION
+        template = self.root / "scripts/atlas_template.html"
+        release.write(template, template.read_text(encoding="utf-8").replace("</h1>", " (display fixture)</h1>"))
+        release.republish_atlas(self.root, "2026-12-30")
+        files = self.snapshot()
+        changed = {path for path in files if files[path] != before[path]}
+        self.assertEqual(changed, {release.HTML_FILE, release.VALIDATOR_FILE, release.MANIFEST_FILE})
+        self.assertEqual(validator.load_atlas(files[release.HTML_FILE])[0], validator.load_atlas(before[release.HTML_FILE])[0])
+        manifest = json.loads(files[release.MANIFEST_FILE])
+        self.assertEqual((manifest["dataset_version"], manifest["release_date"]), (version, "2026-12-30"))
+        source = files[release.VALIDATOR_FILE].decode("utf-8")
+        self.assertEqual(release.set_pins(source, self.root), source)
+
     def test_mixed_release_appends_only_the_new_scoped_row(self):
         self.correction(self.changed)
         self.append({**assessment(), "record_type": "ASSESSMENT", "assessment_id": "assessment:scoped",

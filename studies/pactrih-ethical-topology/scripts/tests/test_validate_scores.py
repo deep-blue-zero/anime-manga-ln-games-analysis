@@ -174,7 +174,8 @@ class SnapshotValidationTests(unittest.TestCase):
             for name in ("data", "interactive", "audits", "scripts"):
                 (root / name).mkdir()
             shutil.copytree(ROOT / "maintenance", root / "maintenance")
-            for name in ("data/atlas_reference.json", "scripts/atlas_template.html", validator.successors.OVERLAY_PATH,
+            for name in ("data/atlas_reference.json", "data/series_index.json", "scripts/atlas_template.html",
+                         validator.successors.OVERLAY_PATH,
                          "audits/source_manifest.json", "audits/projection_metadata.json"):
                 (root / name).write_bytes((ROOT / name).read_bytes())
             (root / "data/pactrih_scores.csv").write_bytes(self.csv_data)
