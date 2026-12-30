@@ -2,13 +2,13 @@
 title: "The Apothecary Diaries — Current State and Corpus Map"
 artifact_id: AP_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "2.6"
+version: "2.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AP-INITIAL
-authority_scope: "Accepted INITIAL foundation (G0/G1 passed), verified local V01–V16 Japanese inventory, and active continuous-sequential run AP-RUN-20261226-V01-V16 (12/16 units closed: V01–V12 through AP-TX-0012 [ACCEPTED_AT_BOUNDARY]; longitudinal checkpoints AP_CP01 and AP_CP02 closed; scheduled checkpoint AP_CP03 triggered before V13; next permitted operation AP_CP03)"
+authority_scope: "Accepted INITIAL foundation (G0/G1 passed), verified local V01–V16 Japanese inventory, and active continuous-sequential run AP-RUN-20261226-V01-V16 (12/16 units closed: V01–V12 through AP-TX-0012 [ACCEPTED_AT_BOUNDARY]; longitudinal checkpoints AP_CP01, AP_CP02, and AP_CP03 [ACCEPTED_AT_BOUNDARY] closed across V01–V12; next permitted operation V13)"
 source_boundary: "Admitted: Japanese V01–V12 (AP-WV-0001–0012, 657/657 spines, 51,074/51,074 blocks, 251 unique / 316 spine-referenced illustrations); authorized unadmitted: Japanese V13–V16 (AP-WV-0013–0016); separate simplified Chinese V15 (AP-WV-ZH15, 11,003,624 B) strictly NOT_ADMITTED / EXCLUDED"
 created: 2026-11-07
 last_updated: 2026-12-30
@@ -29,7 +29,7 @@ project_initialization:
     - CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md
     - CHECKPOINT_AND_INTEGRATION_LEDGER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: AP_CP03
+  next_permitted_operation: V13
 sequential_execution:
   run_id: AP-RUN-20261226-V01-V16
   mode: continuous_sequential
@@ -37,7 +37,7 @@ sequential_execution:
   authorized_start: V01
   terminal_boundary: V16
   committed_high_water_mark: V12
-  next_candidate_operation: AP_CP03
+  next_candidate_operation: V13
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -47,22 +47,22 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 This is the single current retrieval surface for **The Apothecary Diaries / 薬屋のひとりごと**, credited in verified EPUB metadata to **日向夏** (“Natsu Hyūga”; illustrator **しのとうこ** “Touko Shino”), publisher **主婦の友社** (“Shufunotomo Co., Ltd.”), rooted at `series/the-apothecary-diaries/`. The INITIAL foundation passed independent G0 semantic review (`AP-GR-0001`) and G1 witness, capability, and run-authorization verification (`AP-GR-0002`) on **2026-12-26**.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Explicit owner authorization (2026-12-26 direct orchestration assignment, governed receipt archived in the private evidence plane) governs continuous sequential run **`AP-RUN-20261226-V01-V16`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V16`, `confirmation_between_units: false`, `run_state: active`, `committed_high_water_mark: V12`, `next_permitted_operation: AP_CP03`, `next_candidate_operation: AP_CP03`). Scope is strictly bounded to the **16 original Japanese main light novels (`AP-JP-V01` / `AP-WV-0001` through `AP-JP-V16` / `AP-WV-0016`)** plus required cross-volume checkpoints (`AP_CP01` and `AP_CP02` closed; `AP_CP03` triggered immediately after `V12`; `AP_CP04` scheduled at `V16`). **Exclusions:** `AP-ZH-HANS-V15` (`AP-WV-ZH15`) is strictly `NOT_ADMITTED` and excluded from this run and from any comparison; anime/manga adaptations, web-novel versions, translations, outside summaries, external historical/pharmacological/medical claims, and future-volume previews/advertisements remain excluded. No extension beyond `V16`, no separate monograph/synthesis/model publication run, and no reconstruction readiness or PACTRIH grading are authorized by this run.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Explicit owner authorization (2026-12-26 direct orchestration assignment, governed receipt archived in the private evidence plane) governs continuous sequential run **`AP-RUN-20261226-V01-V16`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V16`, `confirmation_between_units: false`, `run_state: active`, `committed_high_water_mark: V12`, `next_permitted_operation: V13`, `next_candidate_operation: V13`). Scope is strictly bounded to the **16 original Japanese main light novels (`AP-JP-V01` / `AP-WV-0001` through `AP-JP-V16` / `AP-WV-0016`)** plus required cross-volume checkpoints (`AP_CP01`, `AP_CP02`, and `AP_CP03` [`ACCEPTED_AT_BOUNDARY`] closed across `V01`–`V12`; `AP_CP04` scheduled at `V16`). **Exclusions:** `AP-ZH-HANS-V15` (`AP-WV-ZH15`) is strictly `NOT_ADMITTED` and excluded from this run and from any comparison; anime/manga adaptations, web-novel versions, translations, outside summaries, external historical/pharmacological/medical claims, and future-volume previews/advertisements remain excluded. No extension beyond `V16`, no separate monograph/synthesis/model publication run, and no reconstruction readiness or PACTRIH grading are authorized by this run.
 
 ## First-read route
 
 1. This entrypoint establishes authority and permitted scope.
 2. [Analytical method](AP_ANALYTICAL_METHOD.md) (`v1.3`) governs prose/illustration inspection, evidence discipline, and handoff §15 writing/name standards.
 3. [Synthesis architecture](AP_SYNTHESIS_ARCHITECTURE.md) (`v1.3`) assigns accumulation, standing three-specialist plus two-pass critic volume reading, checkpoints, review gates, reconstruction, and handoff responsibilities.
-4. [Source witness and coverage map](SOURCE_WITNESS_AND_COVERAGE_MAP.md) (`v2.5`) preserves verified witness SHA-256 bindings, V15 non-conflation, and per-volume component coverage (`V01`–`V12` closed and reconciled through `AP-TX-0012` and `AP_CP02`: `AP-COV-0001`–`0096`).
+4. [Source witness and coverage map](SOURCE_WITNESS_AND_COVERAGE_MAP.md) (`v2.6`) preserves verified witness SHA-256 bindings, V15 non-conflation (`AP-SG-002` re-verified `AP_CP03`), and per-volume component coverage (`V01`–`V12` closed and reconciled through `AP-TX-0012` and `AP_CP03`: `AP-COV-0001`–`0096`).
 5. Use the following synchronized state surfaces, then retrieve the full reading and primary witness behind any claim. None is a substitute for those sources.
 
 | Current artifact | Responsibility and current state |
 |---|---|
-| [Claim/evidence/revision ledger](CLAIM_EVIDENCE_AND_REVISION_LEDGER.md) (`v2.5`) | Recoverable evidence routes, rival readings, claim transitions and prospective forecasts; V01–V12 closed (`400` evidence routes `AP-E-0001`–`0400`, `245` revisions `AP-R-0001`–`0244` and `0128a`, `78` active claims [`8` `.v12`, `1` `.v11`, `2` `.v10`, `1` `.v9`, `4` `.v8`, `2` `.v7`, `3` `.v6`, `6` `.v5`, `4` `.v4`, `9` `.v3`, `12` `.v2`, `26` `.v1`], `71` forecasts [`59` closed {`18` confirmed + `37` partial + `4` falsified `AP-P-0029`/`0033`/`0041`/`0046`} + `6` active {`4` partial + `2` open} + `6` sealed pre-V13], `58` disputes `AP-D-0001`–`0058` [`5` closed: `AP-D-0002`, `0012`, `0024`, `0028`, `0045`]); V15 guardrail active (`AP-CA-002`) |
-| [Serial causal/knowledge ledger](SERIAL_CAUSAL_AND_KNOWLEDGE_LEDGER.md) (`v2.4`) | Disclosure, chronology, knowledge, mechanisms and institutions without premature harmonization; V01–V12 closed (`191` timeline nodes, `184` knowledge rows, `134` causal models, `110` institutional rules, `88` serial disputes; `AP-SA-003` due at `AP_CP03`/G5) |
-| [Character/relationship/register ledger](CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md) (`v2.5`) | Distinct subject (§15.2 name evidence), directed relationship, ordinary-life and written-language evidence; V01–V12 closed (`113` §15.2 `AP-SUB` rows [`96` distinct named human/legendary individuals] + unnamed roster, `203` states, `400` relationships + `34` historical `.ab`/`.ba` sub-bindings, `151` register rows, `140` ordinary-life/negative-opportunity controls + V05–V12 watchlist reports, `82` coverage debts, §5.5.1 monograph qualification tables strictly frozen at `AP_CP01` [`25` rows] and `AP_CP02` [`41` rows: `10` `QUALIFIED_PENDING` / `31` `DEFERRED_EVIDENCE`, all `NOT_ASSESSED`], awaiting `AP_CP03` 3rd append-only table) |
-| [Checkpoint/integration ledger](CHECKPOINT_AND_INTEGRATION_LEDGER.md) (`v2.6`) | Atomic reading closeout (`AP-TX-0001`–`0012` accepted), longitudinal checkpoints (`AP-CP-01` `AP_CP01` & `AP-CP-02` `AP_CP02` closed; scheduled **`AP_CP03`** triggered at `V12` prior to `V13`), gate reviews (`AP-GR-0001`, `AP-GR-0002`), role-gap review (`AP-RG-0001`–`0007`), dependencies (`AP-DEP-A001`–`A004`, `0001`–`0045`), and full-output handoff |
+| [Claim/evidence/revision ledger](CLAIM_EVIDENCE_AND_REVISION_LEDGER.md) (`v2.6`) | Recoverable evidence routes, rival readings, claim transitions and prospective forecasts; V01–V12 closed & reconciled at `AP_CP03` (`400` evidence routes `AP-E-0001`–`0400`, `245` revisions `AP-R-0001`–`0244` and `0128a`, `78` active claims stabilized at `AP_CP03` [`31` `HIGH_STABLE`, `34` `ACTIVE_EVOLVING`, `13` `BOUNDED_OPEN_DISPUTE`; `.vN`: `8` `.v12`, `1` `.v11`, `2` `.v10`, `1` `.v9`, `4` `.v8`, `2` `.v7`, `3` `.v6`, `6` `.v5`, `4` `.v4`, `9` `.v3`, `12` `.v2`, `26` `.v1`], `71` forecasts calibrated [`59` closed {`18` confirmed + `37` partial + `4` falsified `AP-P-0029`/`0033`/`0041`/`0046`} + `6` active {`4` partial + `2` open} + `6` sealed pre-V13; `CP03-A02` V09/V10 interim grounds restored], `58` disputes `AP-D-0001`–`0058` [`5` closed, `53` open]); V15 guardrail active (`AP-CA-002`) |
+| [Serial causal/knowledge ledger](SERIAL_CAUSAL_AND_KNOWLEDGE_LEDGER.md) (`v2.5`) | Disclosure, chronology, knowledge, mechanisms and institutions without premature harmonization; V01–V12 closed & reconciled at `AP_CP03` (`191` timeline nodes, `184` knowledge rows, `134` causal models, `110` institutional rules, `88` serial disputes; `AP-SA-003` reassessed at `AP_CP03`, deferred to `AP_CP04`/G5) |
+| [Character/relationship/register ledger](CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md) (`v2.6`) | Distinct subject (§15.2 name evidence), directed relationship, ordinary-life and written-language evidence; V01–V12 closed & reconciled at `AP_CP03` (`113` §15.2 `AP-SUB` rows [`96` distinct named human/legendary individuals] + unnamed roster, `203` states, `400` relationships + `34` historical `.ab`/`.ba` sub-bindings [`27` cumulative T2–T3 lifts; `AP-REL-0339` & deceased archival tags reconciled], `151` register rows, `140` ordinary-life/negative-opportunity controls + V05–V12 watchlist reports, `82` coverage debts reconciled `NOT_ASSESSED`, third append-only §5.5.1 monograph qualification table appended [`57` rows: `13` `QUALIFIED_PENDING` / `44` `DEFERRED_EVIDENCE`, all `NOT_ASSESSED`; `25` `AP_CP01` & `41` `AP_CP02` rows preserved `100%` byte-identical]) |
+| [Checkpoint/integration ledger](CHECKPOINT_AND_INTEGRATION_LEDGER.md) (`v2.7`) | Atomic reading closeout (`AP-TX-0001`–`0012` accepted), longitudinal checkpoints (`AP-CP-01` `AP_CP01`, `AP-CP-02` `AP_CP02`, & `AP-CP-03` `AP_CP03` [`ACCEPTED_AT_BOUNDARY`] closed across `V01`–`V12`; next permitted operation **`V13`**), gate reviews (`AP-GR-0001`, `AP-GR-0002`), role-gap review (`AP-RG-0001`–`0008`), dependencies (`AP-DEP-A001`–`A004`, `0001`–`0045` cleared), and full-output handoff |
 
 ## Accepted sequential readings (`12/16`)
 
@@ -81,14 +81,15 @@ This is the single current retrieval surface for **The Apothecary Diaries / 薬�
 | `V11` | `AP-JP-V11` (`AP-WV-0011`) | `AP-TX-0011` (`2026-12-29`) | `58/58` spines (`4,634` blocks), `21` unique / `21` high-res `STILL_IMAGE` refs (incl. `1` colophon `©` glyph, `0` narrative gaiji) + `8` zoomed crops, `0` excluded | [AP-JP-V11 deep reading](readings/AP_JP_V11_READING.md) |
 | `V12` | `AP-JP-V12` (`AP-WV-0012`) | `AP-TX-0012` (`2026-12-30`) | `69/69` spines (`5,005` blocks), `32` unique / `71` high-res `STILL_IMAGE` refs (incl. `10` unique PNG gaiji across `49` refs) + `16` zoomed crops, `0` excluded | [AP-JP-V12 deep reading](readings/AP_JP_V12_READING.md) |
 
-## Accepted longitudinal checkpoints (`2/4`)
+## Accepted longitudinal checkpoints (`3/4`)
 
 | Checkpoint | Boundary | Record & date | Scope & evidence firewall | Canonical checkpoint |
 |---|---|---|---|---|
 | `AP_CP01` | `V01`–`V04` | `AP-CP-01` (`2026-12-29`) | Five-clock chronology, contradiction audit, claim/forecast calibration, `34` `.ab`/`.ba` directional sub-bindings, `25`-subject §5.5.1 monograph qualification (`6` `QUALIFIED_PENDING` / `19` `DEFERRED_EVIDENCE`, all `NOT_ASSESSED`), `AP-RG-0001`–`0006`, & `AP-DEP` clearance (`do_not_use_as_literary_evidence: true`) | [AP_CP01 longitudinal checkpoint](checkpoints/AP_CP01.md) |
 | `AP_CP02` | `V01`–`V08` | `AP-CP-02` (`2026-12-29`) | Halfway arithmetic/Pass B crosswalk, Year-1→Year-3 chronology & unsmoothed contradiction audit (`AP-SD-0028` [A], `V06 S19 P0078` married-`Baryou`, `V06`→`V07` summer rollback), `16`-actor epistemic matrix, `54`-claim stabilization (`22`/`24`/`8`) & `47`-forecast calibration (`AP-P-0029` falsified), `8` channel lifts & `4` remaining composites, append-only `41`-subject §5.5.1 reassessment (`10` `QUALIFIED_PENDING` / `31` `DEFERRED_EVIDENCE`, all `NOT_ASSESSED`), `AP-RG-0001`–`0007`, `AP-SA-003` deferral, & `33`-row `AP-DEP` clearance (`do_not_use_as_literary_evidence: true`) | [AP_CP02 longitudinal checkpoint](checkpoints/AP_CP02.md) |
+| `AP_CP03` | `V01`–`V12` | `AP-CP-03` (`2026-12-30`, `ACCEPTED_AT_BOUNDARY`) | Three-quarter arithmetic/Pass B/errata crosswalk (`AP-INT-H012a`/`H013a`/`H015a`/`H016a`, `CP03-A01`–`A10`), Year-1→Year-5 chronology & unsmoothed contradiction audit (`AP-SD-0062`/`0070`/`0081`/`0082`/`0083`, `Lishu` overdue clock), `28`-actor (+ `Reader`) epistemic matrix, `78`-claim stabilization (`31`/`34`/`13`) & `71`-forecast calibration (`4` falsified; interim grounds restored), `27` cumulative T2–T3 channel lifts & mortal-termination/composite sync, third append-only `57`-subject §5.5.1 reassessment (`13` `QUALIFIED_PENDING` / `44` `DEFERRED_EVIDENCE`, all `NOT_ASSESSED`), `AP-RG-0001`–`0008` (incl. hard pre-`V15` SHA-256 lock), `AP-SA-003` deferral to `AP_CP04`, & `49`-row `AP-DEP` clearance (`do_not_use_as_literary_evidence: true`) | [AP_CP03 longitudinal checkpoint](checkpoints/AP_CP03.md) |
 
-No archived generation, character monograph, or standalone specialist synthesis exists yet; closing `AP-TX-0012` (`V12`) completes Tranche 3 (`V09`–`V12`) and triggers scheduled longitudinal checkpoint **`AP_CP03` (`V01`–`V12`)** immediately prior to sequential admission of **`V13` (`AP-JP-V13` / `AP-WV-0013`)**. Future artifacts obtain a current route here only after their scope and authority are reviewed.
+No archived generation, character monograph, or standalone specialist synthesis exists yet; closing longitudinal checkpoint **`AP_CP03` (`V01`–`V12`)** reconciles Tranches 1–3 and opens Tranche 4 sequential admission starting with **`V13` (`AP-JP-V13` / `AP-WV-0013`)** through terminal checkpoint **`AP_CP04` (`V16`)**. Future artifacts obtain a current route here only after their scope and authority are reviewed.
 
 ## Actual source boundary
 
