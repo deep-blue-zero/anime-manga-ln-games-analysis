@@ -355,7 +355,7 @@ Witness for bare locators in this section: HNL-JP-V15-W01. Locators of other vol
 | Forecasts | 43, closed |
 | Volumes entered | 5 of 5 |
 | Intertext claims accepted | 0 |
-| Next free IDs | HNL-C0026, HNL-R0103, HNL-Q0019, HNL-CH-026 |
+| Next free IDs | HNL-C0026, HNL-R0103, HNL-Q0019, HNL-CH-027 |
 
 ### V15 tests
 
@@ -483,3 +483,4 @@ No claim is changed by a study or a portrait. What each of them adds to the stat
 |---|---|---|---|
 | HNL-Q0016, what has changed on each side when a person or place returns | 2026-12-30 | ANSWERED for Hiroshi and Kawaguchi. Of what the two keep from each other, only the anger over the bowl of 13 is shown to outlive its chapter (130, 135). The insight of 78, that Hiroshi had himself raised Kawaguchi's spirits too far, leads back to 72 and is missing when he remembers both journeys in 134; that his memory spares him is possible there and LOW. Three of the four links stand in V15, so that the return may be a habit of the last volume | [Study, sections 3, 4 and 7](studies/HNL_HIROSHI_KAWAGUCHI_RELATIONSHIP_STUDY.md) |
 | HNL-CH-025 | 2026-12-30 | First two products of the closeout accepted: the study of Hiroshi and Kawaguchi and the portrait of Haruka. No claim, count or falsifier changes | [Acceptance record](audits/HNL_ACCEPTANCE_RECORD.md) |
+| HNL-CH-026 | 2026-12-30 | Analysis of Japanese expression and page form accepted. It uses HNL-Q0010 and HNL-Q0011 as closed. Beside HNL-C0003 it finds that in sixteen of the twenty chapters Hiroshi speaks to the misjudged person again, among them 112, so that want of an occasion does not explain the silence; and that approval reaches others more often than his printed enthusiasm suggests. That he also tends not to say what others have done to him was not counted (LOW to MODERATE; against it 32, 71, 107, 112, 135). No claim, count or falsifier changes | [Analysis, sections 3, 7 and 10](studies/HNL_JAPANESE_EXPRESSION_AND_PAGE_FORM_ANALYSIS.md) |

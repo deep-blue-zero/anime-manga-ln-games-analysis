@@ -32,6 +32,7 @@ All these contexts belong to one model family. No person who reads Japanese has 
 | Product | First round | Final result | Pages opened: author, reviewer |
 |---|---|---|---|
 | [Study of Hiroshi Nohara and Kawaguchi](#study-of-hiroshi-nohara-and-kawaguchi) | Not accepted: 3 blocking, 13 material, 11 minor items | Accepted after twelve listed changes, all entered | 14, 14 |
+| [Analysis of Japanese expression and page form](#analysis-of-japanese-expression-and-page-form) | To be revised: 1 blocking, 15 material, 17 minor items | Accepted after fourteen listed changes, all entered | 14, 14 |
 | [Portrait of Shisugi Haruka](#portrait-of-shisugi-haruka) | SELF-CONTAINMENT PASS with three gaps; FIDELITY FAIL: 2 blocking, 14 material, 11 minor items | SELF-CONTAINMENT PASS; FIDELITY PASS after fifteen listed changes, all entered | 14, 14 |
 
 ## Study of Hiroshi Nohara and Kawaguchi
@@ -39,6 +40,12 @@ All these contexts belong to one model family. No person who reads Japanese has 
 [Document](../studies/HNL_HIROSHI_KAWAGUCHI_RELATIONSHIP_STUDY.md). The first version held that two matters return because Hiroshi remembers them, and that both have changed in his memory in his own favour. In 135 it is Kawaguchi who remembers; in 130 the thing left out would have done Hiroshi credit; only 134 fits, and it now stands as one case at LOW. A vow of Kawaguchi's had been cut to a cheer and is now quoted in full. The author then compared every shortened quotation with its page or reading: in five the cut had changed the sense and in five more it had dropped something of weight, and all ten are corrected. Six chapters in which something is kept back without any consequence were added to the table (19, 31, 33, 47, 49, 92). Of the twenty-seven items twenty-two were adopted and five qualified.
 
 **Not covered.** The list of Kawaguchi's unanswered questions is one analyst's, and so is the choice of the chapters in the table.
+
+## Analysis of Japanese expression and page form
+
+[Document](../studies/HNL_JAPANESE_EXPRESSION_AND_PAGE_FORM_ANALYSIS.md). The first version concluded that Hiroshi lacks an occasion more than a voice. Its own scenes and the twenty chapters of misjudgement contradict this, since he speaks to the person again in sixteen of them, and the conclusion was withdrawn; the reason of his silence is now called unresolved. The spoken approval of 45, the cry of 133, the plain words of 69 and the whole of 131 had been left out and are now part of the argument. Several remarks on Japanese were corrected (よかったな, だろ, 実は, the trailing が, 帰っていただける), and no drawn sign is given a fixed meaning any longer. Of the thirty-three items thirty-one were adopted and two qualified.
+
+**Not covered.** The second half of the thesis, that he does not say what others have done to him, was not counted. The remarks on Japanese were checked by a second reader of the same kind and by no person. The type inside two balloons and the owner of two balloons in 69 rest on one look at the page.
 
 ## Portrait of Shisugi Haruka
 
