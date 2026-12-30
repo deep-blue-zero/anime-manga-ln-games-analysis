@@ -120,10 +120,18 @@ function hover(el) {
   return $('tooltip').querySelector('b')?.textContent;
 }
 function findMarker(name) { return markers().find(el => hover(el) === name); }
+// The plot drops a trailing scope from a label unless two subjects would then share it.
+const cut = name => name.replace(/ \([^()]*\)$/, '');
+const short = name => csv.filter(d => cut(d.Character) === cut(name)).length > 1 ? name : cut(name);
+function showUnits(unit) {
+  all('[data-unit]').forEach(b => {
+    if ((b.getAttribute('aria-pressed') === 'true') !== (unit === 'All' || b.dataset.unit === unit)) click(b);
+  });
+}
 function reset() {
-  click($('clearSelection'));
+  click($('resetMap'));
   change('projection', 'ethics'); change('colorBy', 'R'); change('clusterK', '10');
-  change('unitFilter', 'All'); change('labelsMode', 'selected');
+  showUnits('All'); change('labelsMode', 'selected');
 }
 function test(name, fn) {
   const before = checks;
@@ -162,7 +170,7 @@ function expectRadar(names) {
 }
 
 test('Offline unmodified source initialization and canonical payload parity', () => {
-  check(doc.title, 'PACTRIH Interactive Ethical Atlas v4', 'Version title');
+  check(doc.title, 'PACTRIH Interactive Ethical Atlas v5', 'Version title');
   check(all('script').length, 1, 'Single inline script');
   check(all('script[src], link[rel="stylesheet"], img[src], iframe[src]').length, 0, 'No external document subresources');
   check(csv.length, manifest.subject_count, 'Canonical row count'); check(raw.length, csv.length, 'Payload row count');
@@ -177,10 +185,12 @@ test('Offline unmodified source initialization and canonical payload parity', ()
     near(csv[i]['Moral Structure'], (csv[i].C + csv[i].T) / 2, 'CSV structure mean');
     ok([r[9], r[10]].every(Number.isFinite), 'Finite embedded PCA scores');
   });
-  check($('mCount').textContent, String(csv.length), 'Total count');
+  check($('mCount').textContent, `${unitCounts['Historical Agent']} / ${csv.length}`, 'Opening count');
   check(all('#subjectList option').map(e => e.value), csv.map(d => d.Character), 'Full searchable inventory');
-  check(markers().length, csv.length, 'Initial scatter marker count');
-  check(primary(), null, 'No initial primary'); check(labels(), [], 'No initial selected labels');
+  const figures = csv.filter(d => d.Unit === 'Historical Agent').map(d => d.Character);
+  check(markers().map(hover), figures, 'The map opens with the historical figures only');
+  check(primary(), null, 'No initial primary'); check(labels(), figures.map(short), 'Opening figures are labeled');
+  check(new Set(markers().map(el => el.getAttribute('points'))).size, figures.length, 'No figure hides another');
   expectRadar([]);
   check($('mProjection').textContent, 'Ethics map', 'Default projection');
   check($('mCluster').textContent, 'k = 10', 'Default cluster count');
@@ -190,11 +200,11 @@ for (const projection of ['ethics', 'pca']) {
   for (const k of ['8', '10', '12']) {
     for (const unit of ['All', 'Character', 'Faction', 'Historical Agent']) {
       test(`Control matrix: ${projection}, k=${k}, unit=${unit}`, () => {
-        reset(); change('projection', projection); change('colorBy', 'cluster'); change('clusterK', k); change('unitFilter', unit);
+        reset(); change('projection', projection); change('colorBy', 'cluster'); change('clusterK', k); showUnits(unit);
         const shown = current.filter(d => unit === 'All' || d.Unit === unit);
         const points = markers(), clusterFills = new Map();
         check(points.length, unitCounts[unit], 'Filtered marker count');
-        check($('mCount').textContent, String(csv.length), 'Dataset counter remains total');
+        check($('mCount').textContent, `${unitCounts[unit]} / ${csv.length}`, 'Map and dataset counters');
         check($('mProjection').textContent, projection === 'ethics' ? 'Ethics map' : 'PCA', 'Projection metric');
         check($('mCluster').textContent, `k = ${k}`, 'Cluster metric');
         ok($('plotLegend').textContent.includes(`(${k}-cluster solution)`), 'Active cluster legend');
@@ -217,7 +227,7 @@ for (const projection of ['ethics', 'pca']) {
             ok(['cx','cy','r'].every(a => Number.isFinite(Number(el.getAttribute(a)))), 'Finite character coordinates');
             if (projection === 'ethics') {
               near(Number(el.getAttribute('cx')), 70 + d['Humane Regard'] / 10 * 726, 'Ethics X coordinate');
-              near(Number(el.getAttribute('cy')), 524 - d['Moral Structure'] / 10 * 496, 'Ethics Y coordinate');
+              near(Number(el.getAttribute('cy')), 524 - d['Moral Structure'] / 10 * 484, 'Ethics Y coordinate');
             }
           } else {
             check(el.tagName, 'polygon', 'Non-character polygon');
@@ -231,7 +241,7 @@ for (const projection of ['ethics', 'pca']) {
         const ref = shown.find(d => d.Unit === 'Character');
         if (ref && projection === 'pca') {
           const el = points[shown.indexOf(ref)];
-          ok(Math.abs(Number(el.getAttribute('cx')) - (70 + ref['Humane Regard'] / 10 * 726)) > 1e-6 || Math.abs(Number(el.getAttribute('cy')) - (524 - ref['Moral Structure'] / 10 * 496)) > 1e-6, 'PCA changes sample point position');
+          ok(Math.abs(Number(el.getAttribute('cx')) - (70 + ref['Humane Regard'] / 10 * 726)) > 1e-6 || Math.abs(Number(el.getAttribute('cy')) - (524 - ref['Moral Structure'] / 10 * 484)) > 1e-6, 'PCA changes sample point position');
         }
       });
     }
@@ -263,20 +273,20 @@ test('Reflexivity color handler and tooltip event lifecycle', () => {
 test('All label modes and unit-filter interaction', () => {
   reset();
   for (const unit of ['All','Character','Faction','Historical Agent']) {
-    change('unitFilter', unit);
+    showUnits(unit);
     const names = csv.filter(d => unit === 'All' || d.Unit === unit).map(d => d.Character);
-    change('labelsMode', 'all'); check(labels(), names, 'All labels for current unit');
-    change('labelsMode', 'priority'); check(labels(), names.filter(n => !!payload.get(n)[15]), 'Priority labels for current unit');
+    change('labelsMode', 'all'); check(labels(), names.map(short), 'All labels for current unit');
+    change('labelsMode', 'priority'); check(labels(), names.filter(n => !!payload.get(n)[15]).map(short), 'Priority labels for current unit');
     change('labelsMode', 'none'); check(labels(), [], 'No labels');
     change('labelsMode', 'selected'); check(labels(), [], 'No selected labels before selection');
   }
-  change('unitFilter', 'All');
+  showUnits('All');
   const character = newNames[0], faction = csv.find(d => d.Unit === 'Faction').Character;
   search(character); search(faction);
-  check(labels(), csv.filter(d => [character, faction].includes(d.Character)).map(d => d.Character), 'Selected labels preserve source order');
-  change('unitFilter', 'Historical Agent'); check(labels(), [], 'Hidden selections have no visible labels');
-  expectRadar([character, faction]); check(primary(), faction, 'Filter retains primary');
-  change('unitFilter', 'Character'); check(labels(), [character], 'Only visible selected character labeled');
+  check(labels(), csv.filter(d => [character, faction].includes(d.Character)).map(d => short(d.Character)), 'Selected labels preserve source order');
+  showUnits('Character'); check(labels(), [short(character)], 'Taking a group off the map drops its selections');
+  expectRadar([character]); check(primary(), character, 'Primary falls back to a remaining selection');
+  showUnits('Historical Agent'); expectRadar([]); check(primary(), null, 'No selection left on the map');
 });
 
 test('Search normalization, Enter, unknown/empty queries and non-Enter key', () => {
@@ -327,7 +337,7 @@ for (const [i, name] of newNames.entries()) {
     check(primary(), name, 'Full scoped primary name'); check($('primaryType').textContent, d.Type, 'Full type');
     check(all('#primaryScores .score span').map(e => e.textContent), AX, 'Axis order');
     check(all('#primaryScores .score b').map(e => Number(e.textContent)), AX.map(k => d[k]), 'Sidebar canonical seven scores');
-    check(labels(), [name], 'Full scoped scatter label'); expectRadar([name]);
+    check(labels(), [short(name)], 'Scatter label'); expectRadar([name]);
     const r = payload.get(name);
     check($('primaryMeta').textContent, `Humane ${mean(d['Humane Regard'])} · Structure ${mean(d['Moral Structure'])} · k8 C${r[11]} · k10 C${r[12]} · k12 C${r[13]}`, 'Primary means and all cluster memberships');
     const lines = all('#radar .radar-title tspan').map(e => e.textContent);
@@ -367,7 +377,8 @@ test('Four longest new labels retain scopes in simultaneous radar legends', () =
 });
 
 test('Seven-axis nearest-neighbor values and buttons across scoped and reassessed subjects', () => {
-  reset(); change('unitFilter', 'Historical Agent');
+  reset(); showUnits('Historical Agent');
+  const onMap = new Set(csv.filter(d => d.Unit === 'Historical Agent').map(d => d.Character));
   for (const name of [...newNames, ...history.keys()]) {
     search(name); const d = byName.get(name);
     const expected = current.filter(n => n.Character !== name).map(n => ({name:n.Character, squared:AX.map(k => (n[k] - d[k]) ** 2).reduce((a,b) => a+b, 0)})).sort((a,b) => a.squared - b.squared).slice(0,5).map(n => ({...n,distance:Math.sqrt(n.squared)}));
@@ -379,8 +390,21 @@ test('Seven-axis nearest-neighbor values and buttons across scoped and reassesse
     ok(selected().includes(expected[0].name), 'Neighbor added to comparison');
     ok(selected().length <= 4, 'Nearest-neighbor selection respects comparison cap');
     expectRadar(selected());
-    check(markers().length, 8, 'Neighbor pool is full dataset while visible historical filter persists');
+    onMap.add(name).add(expected[0].name);
+    check(markers().length, onMap.size, 'Neighbors come from the full dataset; only chosen subjects join the map');
   }
+});
+
+test('Series menu, removable additions and map reset', () => {
+  click($('resetMap')); const figures = unitCounts['Historical Agent'];
+  const options = all('#seriesAdd option').filter(o => o.value);
+  check(options.reduce((sum, o) => sum + Number(o.textContent.match(/\((\d+)\)$/)[1]), 0), csv.length - figures, 'Every other subject belongs to one series');
+  change('seriesAdd', 'NANA');
+  check(markers().map(hover).filter(n => byName.get(n).Unit !== 'Historical Agent').sort(), ['Komatsu Nana / Hachi', 'Nobuo Terashima', 'Osaki Nana', 'Reira Serizawa', 'Ren Honjo', 'Shinichi Okazaki', 'Takumi Ichinose', 'Yasushi Takagi / Yasu'], 'NANA joins the figures');
+  search('Osaki Nana'); check(all('#mapChips .chip').length, 1, 'A subject already on the map is not added twice');
+  search(newNames[0]); check(markers().length, figures + 9, 'Search adds one subject');
+  click(all('#mapChips .chip')[0]); check(markers().length, figures + 1, 'Removing a series'); expectRadar([newNames[0]]);
+  click($('resetMap')); check(markers().length, figures, 'Reset map'); expectRadar([]); check(all('#mapChips .chip').length, 0, 'No additions left');
 });
 
 test('Clear button resets primary, neighbors, labels and radar selection', () => {
