@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ETZ-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL manga method for one source lane; no narrative findings"
 source_boundary: "Japanese manga volumes 01-05 metadata verified; no narrative admission or inspection"
@@ -19,7 +19,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Read the supplied edition
 
-The source is the Japanese manga edition of 永遠の0, volumes 1–5, creator metadata 百田尚樹/須本壮一. [The source inventory](ETZ_SOURCE_INVENTORY.md) separates what is listed from what has been inspected; nothing has been inspected. The metadata gives one creator string and no roles. Which name is credited for the original story and which for the art is read from the volumes' own credits on first inspection; until then the attribution of roles is outside knowledge.
+The source is the Japanese manga edition of 永遠の0, volumes 1–5, creator metadata 百田尚樹/須本壮一. [The source inventory](ETZ_SOURCE_INVENTORY.md) separates what is listed from what has been inspected. When the run opens, only covers, contents pages, credits and colophons have been inspected, for the edition check, and a few pages of volume 01 for legibility. The metadata gives one creator string and no roles; the roles recorded in the inventory come from the volumes' own credits.
 
 This method analyzes the supplied volumes. A prose novel and a film of the same title exist; that is outside knowledge, and neither is supplied. The method does not import the novel, the film, any other adaptation, a translation, magazine serialization, an outside synopsis, a review, a wiki, an interview, the author's public statements or the work's reception. Where an analyst has read the novel, seen the film or met descriptions of the work, its author or the debates about it, they disclose that exposure before each unit and test their reading against it as a contamination risk, not as evidence. The novel is the nearest and strongest risk: it can supply a scene, a line, a motive or an outcome that the manga presents differently or not at all.
 

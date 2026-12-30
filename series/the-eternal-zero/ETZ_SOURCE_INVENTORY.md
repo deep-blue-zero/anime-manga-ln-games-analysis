@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ETZ-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; no narrative admission"
@@ -44,7 +44,7 @@ Volume 05 is the latest supplied volume. Its colophon lists chapters 32 to 40 an
 
 ## Run authorization
 
-Recorded 2026-12-30 from the owner's instruction of that date. Mode `continuous_sequential`; unit one volume; start V01; terminal boundary V05; no confirmation between ordinary units. The owner authorizes independent receiving review of this foundation, source verification, a legitimate opening of the lock, a complete multi-agent reading of the five supplied volumes as the first of two independent crews, the mandatory first-volume review before V02, semantic checkpoints after V03 and V05, longitudinal and account reconciliation for the first crew's scope, a frozen evidence packet and a separate blind-safe packet for the second crew. Final monographs, a definitive synthesis, reconstruction models, scoring and the second crew's work are outside this run, as are the prose novel, the film, translations, other adaptations, outside history and later acquisitions. No reduced reading configuration is approved. The run is not yet active: the lock stays CLOSED until the project-wide evaluation hold is effective on `main`.
+Recorded 2026-12-30 from the owner's instruction of that date. Mode `continuous_sequential`; unit one volume; start V01; terminal boundary V05; no confirmation between ordinary units. The owner authorizes independent receiving review of this foundation, source verification, a legitimate opening of the lock, a complete multi-agent reading of the five supplied volumes as the first of two independent crews, the mandatory first-volume review before V02, semantic checkpoints after V03 and V05, longitudinal and account reconciliation for the first crew's scope, a frozen evidence packet and a separate blind-safe packet for the second crew. Final monographs, a definitive synthesis, reconstruction models, scoring and the second crew's work are outside this run, as are the prose novel, the film, translations, other adaptations, outside history and later acquisitions. No reduced reading configuration is approved. The run `ETZ-RUN-20261230-V01-V05` opened after the project-wide evaluation hold became effective on `main`.
 
 ## Witness binding
 
@@ -62,7 +62,7 @@ Those pages were opened by edition checkers in separate contexts, who do not ser
 
 EDITION finding `ETZ-ED-01` (2026-12-30, HIGH): all five volumes are one print edition, label ACTION COMICS, publisher 株式会社双葉社, serialized in 漫画アクション. The credits read 原作 (“original work”) 百田尚樹 and, for 須本壮一, 作画 (“art”) on cover and title page but 漫画 (“manga”) in the colophon. Colophon ruby gives ひゃくた なおき and すもと そういち, and えいえん and ゼロ for the title. The colophons state that the work is fiction and unconnected with real persons or organizations; that is the edition's own statement. No digital-edition line was found.
 
-STILL_IMAGE and Japanese TEXT capability: colophon print, credits and printed ruby were legible at native size or in an enlarged crop. Story lettering, ruby over dialogue and handwriting are probed on the first pages of volume 01 at activation. OCR is not used as evidence.
+STILL_IMAGE and Japanese TEXT capability: colophon print, credits and printed ruby were legible at native size or in an enlarged crop. Story lettering was probed on 2026-12-30 by two contexts that do not serve as readers: on volume 01 images i0006–i0016 dialogue and captions were legible at native size (720×1024), printed ruby on i0010 was secure at a threefold crop, and small lettering on objects and handwriting needs a crop and may stay unreadable. OCR is not used as evidence.
 
 ## Excluded and related material
 
@@ -83,8 +83,8 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ETZ-SRC-07 | Reading order and facing pages VERIFIED from the packages 2026-12-30; colour pages inside the volumes and drawn spreads unverified | Verify layout, facing pages and colour before any spread, page-turn or colour claim |
 | ETZ-SRC-08 | Novel, film, other adaptations, translations, serialization, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
 | ETZ-SRC-09 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |
-| ETZ-SRC-10 | Print and printed ruby legible 2026-12-30; story lettering and handwriting not yet probed | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and period-vocabulary inspection |
-| ETZ-SRC-11 | Run authorized 2026-12-30, not active; lock CLOSED | Opens once the evaluation hold is effective on `main` |
+| ETZ-SRC-10 | Print, printed ruby and story lettering VERIFIED legible; handwriting judged page by page | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and period-vocabulary inspection |
+| ETZ-SRC-11 | Run active; lock OPEN | Terminal boundary V05; each volume is admitted in order |
 
 ## Update and history
 

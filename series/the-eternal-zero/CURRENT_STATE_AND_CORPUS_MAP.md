@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ETZ-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Single INITIAL one-lane manga route; no narrative or run authority"
 source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; no narrative admission"
@@ -26,8 +26,18 @@ project_initialization:
     - ETZ_PERSON_RELATIONSHIP_LEDGER.md
     - ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md
     - ETZ_CLAIM_REVISION_LEDGER.md
-  sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_EVALUATION_HOLD_ON_MAIN
+  sequential_analysis_lock: open
+  next_permitted_operation: V01
+sequential_execution:
+  run_id: ETZ-RUN-20261230-V01-V05
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V05
+  committed_high_water_mark: NONE
+  next_candidate_operation: V01
+  confirmation_between_units: false
+  run_state: active
 character_evaluation:
   state: HOLD
   reason: 'Two independent Japanese readings of volumes 01-05, their comparison and the final authorship are planned or in progress on branches that this file on main does not show'
@@ -36,11 +46,11 @@ character_evaluation:
 
 # The Eternal Zero — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** The owner authorized a first-crew run of volumes 01–05 on 2026-12-30 ([run authorization](ETZ_SOURCE_INVENTORY.md#run-authorization)). It is not active and no page has been read as a reading: the lock opens only after the evaluation hold above is effective on `main`. Next narrative operation **NONE_AWAITING_EVALUATION_HOLD_ON_MAIN**. No sequential-execution block exists.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `ETZ-RUN-20261230-V01-V05`, authorized by the owner on 2026-12-30 ([run authorization](ETZ_SOURCE_INVENTORY.md#run-authorization)), is active: `continuous_sequential`, V01 to V05, one volume per unit. The committed high-water mark is NONE and the next operation is V01. The evaluation hold is effective on `main` and outlasts this run. When this run completes, both next fields become `NONE_SEQUENTIAL_RUN_COMPLETE` and `evaluation_readiness` records the pending state that is true then; ACCEPTED is recorded only at the accepted closeout of both readings.
 
 Canonical root `series/the-eternal-zero/`; identity The Eternal Zero / 永遠の0, credited 原作 (“original work”) 百田尚樹 and 作画 (“art”) 須本壮一, publisher 双葉社, import medium `manga`. One source lane exists. ETZ-G1 is INITIAL procedural authority only; an [independent foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) accepted it with repairs, which are applied. Canonical metadata is not owner approval or literary analysis.
 
-Five Japanese EPUBs (volumes 01–05) are bound to immutable packages and edition-checked; none is admitted. That the work is set in the Pacific War and concerns naval aviation is outside knowledge, recorded as an expectation for the pages to confirm. What 0 names in the work, who its principal figures are, whether it has one time layer or several, the printed chapter labels and any colour pages inside the volumes are unverified. Story lettering is probed at activation. The edition presents the serialization as finished in volume 05.
+Five Japanese EPUBs (volumes 01–05) are bound to immutable packages and edition-checked; none is admitted. That the work is set in the Pacific War and concerns naval aviation is outside knowledge, recorded as an expectation for the pages to confirm. What 0 names in the work, who its principal figures are, whether it has one time layer or several, the printed chapter labels and any colour pages inside the volumes are unverified. The edition presents the serialization as finished in volume 05.
 
 | Home | Responsibility |
 |---|---|
@@ -57,7 +67,7 @@ Real history, real military units, real places, real equipment and real people n
 
 The prose novel and the film of the same title are not supplied and are excluded; they are the main contamination risks, with general historical knowledge, reception and controversy about the work and its author, and outside summaries. Each is disclosed and tested at every unit and checkpoint. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
-Next work is integration of the evaluation hold into `main`, then activation: a probe of story lettering, consistent OPEN fields and an active run block for V01 to V05. Two [independent readings](ETZ_SYNTHESIS_ARCHITECTURE.md#two-independent-readings) are planned; this run is the first.
+Next work is the volume 01 reading, then the mandatory first-volume review before volume 02. Two [independent readings](ETZ_SYNTHESIS_ARCHITECTURE.md#two-independent-readings) are planned; this run is the first.
 
 For future authorized readings, the [standing configuration](ETZ_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
 
