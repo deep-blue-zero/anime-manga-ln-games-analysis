@@ -77,6 +77,8 @@ Each participant records story knowledge, earlier analysis seen and latent knowl
 
 ### Acceptance
 
+The critical reviewer, not the principal, records acceptance. The principal then posts the study's rows and updates the state table of the entrypoint.
+
 1. The coverage record is complete, and the reviewer has sampled excluded and unresolved material.
 2. The reviewer has read the decisive scenes and at least one adverse case in the source.
 3. Each trait rests on varied occasions and names its strongest rival, including the rival "this is an effect of missing text". The [missing-line test](SVP_ANALYTICAL_METHOD.md) has been applied to the thesis.
