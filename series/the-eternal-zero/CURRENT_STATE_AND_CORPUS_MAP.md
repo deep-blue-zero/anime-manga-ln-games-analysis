@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ETZ-G1
-version: "1.12"
+version: "1.13"
 status: canonical
 authority_scope: "Single one-lane manga route and run state; findings stand in the linked records"
 source_boundary: "Japanese manga volumes 01-05 read and accepted; no unread volume is supplied"
@@ -71,6 +71,8 @@ Five Japanese EPUBs (volumes 01–05) are bound to immutable packages and editio
 | [Volume 05 reading](readings/ETZ_V05_DEEP_READING.md) | First crew's complete reading of volume 05; [entering freeze](checkpoints/ETZ_V05_ENTERING_FREEZE.md) and [transaction record](checkpoints/ETZ_V05_CHECKPOINT.md) |
 | [Semantic checkpoint after volume 05](checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md) | Comparison of the accounts of all five volumes, third review of the design, forecasts and confidence |
 | [Closeout audit](audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md) | Source completion, knowledge at the end, boundary audit, role gaps, register of open questions and evidence for later character work; for the first reading only |
+| [Evidence manifest of the first reading](audits/ETZ_FIRST_CREW_EVIDENCE_MANIFEST.md) | Digests of the five source files and of every project file at the frozen commit; not for the second crew before its own reading is frozen |
+| [Handoff of the first reading](audits/ETZ_FIRST_CREW_HANDOFF.md) | Frozen commit, both packets, standing and weaknesses of the reading, remaining obligations; not for the second crew before its own reading is frozen |
 | [Producer review](ETZ_BOOTSTRAP_REVIEW.md) | Transfer and receiving obligations |
 | [Foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) | Independent receiving review, dispositions and limits |
 | [First-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) | Decisions on every setting-dependent home, the coverage rule, corrections to volume 01 |
