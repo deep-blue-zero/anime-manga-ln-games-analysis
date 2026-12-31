@@ -27,7 +27,7 @@ It specializes the [handoff contract](MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRA
 
 It is not an extraction pipeline or a data schema. A producer keeps its native formats and supplies a short note mapping its fields to the names below. Identity decisions, chronology, disclosure rules, choice of reading unit and narrative importance stay with each project. Everything supplied for Git consists of identifiers, counts, digests and states.
 
-**Terms.** A *container* is one native scene, message thread or profile. A *wrapper* is a quest or menu entry that uses it. A *member* is a container included in a block. A *join* connects a record to its text or speaker. A *mirror* is someone else's published copy of the game's data. A *digest* is a hash that identifies a list or file. The *anchor* is the language whose wording governs. The *evidence plane* is the private store outside Git. The *horizon* is the last point a reader may know about.
+**Terms.** A *container* is one native scene, message thread or profile. A *wrapper* is a quest or menu entry that uses it. A *member* is a container included in a block. A *join* connects a record to its text or speaker. A *mirror* is someone else's published copy of the game's data. A *digest* is a hash that identifies a list or file. The *anchor* is the language whose wording governs. The *evidence plane* is the private store outside Git. The *horizon* is how far a deliverable reaches: either a whole release or a stated point in the story.
 
 ## 2. Acceptance states
 
@@ -90,7 +90,7 @@ Text, joins, speakers, order and release status can each come from a different p
 
 For `EXPLICIT_SEQUENCE` and `DERIVED_GRAPH`, list the number tested and every disagreement. These values describe the kind of link. The `order` layer says whether it was read from the client or a mirror. None of them establishes story-world chronology.
 
-**Release status**, always with its basis: `OBSERVED_REACHABLE`, `RELEASED_BY_NOTICE`, `UNRELEASED`, `TEST`, `CUT_OR_UNUSED` or `UNRESOLVED`. Presence in the data gives `UNRESOLVED`, even in a live client, which can hold scenes not yet open to players. In a `TEST` release every member is `TEST`. Reuse is a separate field, `reuse_of`, because reused material may also be released.
+**Release status**, always with its basis: `OBSERVED_REACHABLE`, `RELEASED_BY_NOTICE`, `UNRELEASED`, `TEST`, `CUT_OR_UNUSED` or `UNRESOLVED`. Presence in the data gives `UNRESOLVED`, even in a live client, which can hold scenes not yet open to players. In a `TEST` release every member is `TEST`. `OBSERVED_REACHABLE` means that recorded play in this region and version shows the member itself, or shows its option on offer or its group being entered, and stored links lead from that point to the member with no disabled, test or later-release mark on the way. Reuse is a separate field, `reuse_of`, because reused material may also be released.
 
 **Identity:** the stored key, the displayed label, the candidates, and one of `RESOLVED`, `AMBIGUOUS`, `COMPOUND`, `GENERIC`, `HIDDEN`, `TEMPLATE_SLOT` or `UNBOUND`. `RESOLVED` names the evidence used. A matching label is not enough.
 
@@ -115,7 +115,7 @@ A corpus-wide rate never stands in for a block's own test. Matching counts do no
 | Kind | Content | Used for |
 |---|---|---|
 | `STORY_BLOCK` | One connected causal block, with recoverable entry and exit | Story readings |
-| `CONTEXT_SET` | Every occurrence found of one identity in the named source classes and within a stated horizon, delivered as whole containers | Character and relationship work |
+| `CONTEXT_SET` | Every occurrence found of one identity in the named source classes and within a stated horizon, delivered as whole containers. Work on a pair uses one set for each person, never a set of their shared scenes alone. Both sets use the same release, horizon and classes, or the difference is named, and a scene in both counts once. The player character, or anyone present in most of the game, needs no full set; the work then makes no general claim about that person | Character and relationship work |
 
 Accepting one says nothing about the other, and a `CONTEXT_SET` never fills a hole in a `STORY_BLOCK`.
 
@@ -125,7 +125,7 @@ A *path offered for reading* is one complete route from entry to exit. The manif
 
 ### 7.1 Tests
 
-The producer runs every test first, and the reviewer then repeats them; "the tester" below is whichever of the two is running it. For a `CONTEXT_SET`, T1, T2, T3 and T5 apply inside each container. A container with no internal order, such as a profile or a set of idle lines, is marked `UNORDERED` and skips entry, exit and T5. Unknown order is not `UNORDERED`.
+The producer runs every test first, and the reviewer then repeats them; "the tester" below is whichever of the two is running it. For a `CONTEXT_SET`, T1, T2, T3 and T5 apply inside each container. A container with no internal order, such as a profile or a set of idle lines, is marked `UNORDERED` and skips entry, exit and T5. Unknown order is not `UNORDERED`. In a `CONTEXT_SET`, a container that fails T1, T2, T3 or T5 is withheld whole, listed with the reason and the number of lines it holds for this identity, and not used as evidence. The set can still be accepted with that gap named. Withholding a container does not cure a failed T6 or T7.
 
 | Test | Passes when | Listed gap allowed? |
 |---|---|---|
@@ -135,7 +135,7 @@ The producer runs every test first, and the reviewer then repeats them; "the tes
 | T4 Duplicates | Each source record is counted once, and every place that uses it is listed | No |
 | T5 Order | Every link on a path offered for reading is `EXPLICIT_GRAPH`, `EXPLICIT_SEQUENCE` inside one container, a tested `DERIVED_GRAPH` with no unexplained disagreement, or `RUNTIME_OBSERVED` for the path recorded | No |
 | T6 Text | Every eligible line has text in the anchor language | Yes, by exact position, up to a share the project fixed for each source class before the block was offered, or none if it fixed no share; none at an entry, an exit, a choice or the first line after a choice |
-| T7 Join | The join rule and its provenance are stated. For each join rule used, the tester draws at least 60 lines at random, or all if there are fewer, adds every choice, and checks each line's text and speaker independently (Section 6). None is wrong. A drawn line that cannot be checked is recorded, not replaced, and that kind of line is named as a gap. Drawing continues until 60 lines have been checked, or every line that can be, and the state gives the number. A rule with no line that can be checked counts as `INFERRED` and fails. After an error the rule is corrected, not just the line, and new lines are drawn. A join by a stored text key, into a text table from the same client or the same mirror revision, needs only its key and table named. This applies to text and speaker separately: a stored text key does not excuse a computed speaker | Only kinds of line that cannot be checked |
+| T7 Join | The join rule and its provenance are stated. For each join rule used, the tester draws at least 60 lines at random, or all if there are fewer, adds every choice, and checks each line's text and speaker independently (Section 6). None is wrong. A drawn line that cannot be checked is recorded, not replaced, and that kind of line is named as a gap. Drawing continues until 60 lines have been checked, or every line that can be, and the state gives the number. A rule with no line that can be checked counts as `INFERRED` and fails. After an error the rule is corrected, not just the line, and new lines are drawn. A join by a stored text key, into a text table from the same client or the same mirror revision, needs only its key and table named. This applies to text and speaker separately: a stored text key does not excuse a computed speaker, while a speaker read from a stored field in the line's own record needs only that field named | Only kinds of line that cannot be checked |
 | T8 Speakers | Every line has an identity status | Yes; `AMBIGUOUS` and `HIDDEN` are valid results |
 | T9 Release | Every member is `OBSERVED_REACHABLE` or `RELEASED_BY_NOTICE`. A notice for a quest, chapter, event or character covers only what it opens in this region on or before `observed_on`, and only members that stored data tie to it. Story members must also be reachable from the entry. Any other member is withheld and counted | No |
 | T10 Without dialogue | Cutscene, timeline and gameplay steps are listed in place. A step whose contents were not extracted is a missing container under T2 | Yes; they become viewing obligations |
@@ -145,17 +145,25 @@ A `CONTEXT_SET` must also pass:
 
 | Test | Passes when |
 |---|---|
-| C1 Class coverage | Every class on the project's own list is marked `SEARCHED`, `ABSENT` or `NOT_EXTRACTED`, and the manifest lists the keys, labels and forms searched for. The acceptance state gives, for each class searched, the lines found and the lines whose speaker is still unresolved, and names the classes not extracted |
+| C1 Class coverage | Every class on the project's own list is marked `SEARCHED`, `ABSENT` or `NOT_EXTRACTED`, and the manifest lists the keys, labels and forms searched for. The acceptance state gives, for each class searched, the lines found, the lines delivered and the lines whose speaker is still unresolved, and names the classes not extracted |
 | C2 Uncertain occurrences | A line that evidence links to this identity without settling it is delivered as a candidate, whatever its status. Other unresolved lines are counted under C1, not delivered |
 | C3 Context | Containers arrive whole, including other speakers' lines |
 | C4 Mentions | Mentions, and scenes where the character is present but silent, are listed separately |
-| C5 Horizon | Occurrences beyond the horizon are counted but withheld. A container whose place before the horizon rests on `STORAGE_ORDER` or `UNKNOWN` is also withheld and listed as unplaced |
+| C5 Horizon | The project chooses the horizon and the manifest states it. For a whole release, every released occurrence is delivered unless its container is withheld under this section. A container whose place in the story rests on `STORAGE_ORDER` or `UNKNOWN` is marked `UNPLACED` and supports no claim about change over time. Such a set never goes to a prospective reader of that release. For a point in the story, an unplaced container is withheld and listed, and later occurrences are counted but withheld |
 
 Sixty checked lines without an error still leave room for roughly one wrong join in twenty at the usual confidence level. A claim that rests on a single line therefore checks that line itself.
 
 ### 7.2 What a prospective reader receives
 
-The tests expose the text, so nobody who will read the block prospectively runs them. A prospective reader receives the members, the layer table and the position of each gap, but not the reviewer's notes, the contents of withheld routes or the C5 lists. The reader is told at which choice a route was withheld. For unplaced containers, the reader is told only that some were withheld.
+The tests expose the text, so nobody who will read the block prospectively runs them.
+
+For an `ACCEPTED` story block the producer also prepares a *reading copy*, outside Git: the anchor text in order of play, with each offered option under its choice and condition, steps without dialogue in place, speakers named as the game shows them, a neutral locator for each line, and no key or title that reveals the story. Each gap is marked where it occurs, and a withheld route at the choice where it splits off. The copy is generated from the accepted export. The reviewer checks it against that export and records its digest.
+
+Nothing is released until the block is `ADMITTED`. Someone other than the reader sets the stopping points under the project's method. The next part is released only after the reader has frozen the account of the last one.
+
+The prospective reader receives those parts and the layer table, and the member list only after the last part, to complete the coverage record. Until then the manifest stays in the evidence plane, and Git holds only its digest and the state. The reader never receives the reviewer's notes or the contents of withheld routes.
+
+A prospective reader of a `CONTEXT_SET` receives only a set that ends at a point in the story: its containers, the layer table and the position of each gap, but not the C5 lists. For containers withheld as unplaced, the reader is told only that there were some.
 
 ## 8. Changes, gaps and rejection
 
