@@ -34,9 +34,9 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 4 | [Marcus Aurelius](subjects/marcus-aurelius/05_MONOGRAPH.md) | 121-180 | No | Closed | 50 | 109 | 58, none rejected; all answered. Closed after three checks and two readings of the repaired wording | The emperor, 161-180: all seven questions with limits. The Meditations as thought, silent on serious harm |
 | 5 | [Thomas Aquinas](subjects/thomas-aquinas/05_MONOGRAPH.md) | c.1225-1274 | No | Closed | 34 | 109 | 48, none rejected; all answered. Closed after two checks and a reading of the repaired wording | The man: six questions with limits, one without evidence (use of people). The Summa as thought. His other works can be cited one by one |
 | 5 | Ibn Khaldun | 1332-1406 | No | Integrated | 30 | 109 | 38, none rejected; all answered. Two checks done, the second corrected 55 of 109 claims; they are being read once more | — |
-| 5 | Niccolò Machiavelli | 1469-1527 | No | Integrated | 52 | 122 | 39, none rejected; all answered. Closing check done, 36 of 122 claims corrected; they are being read once more | — |
+| 5 | [Niccolò Machiavelli](subjects/niccolo-machiavelli/05_MONOGRAPH.md) | 1469-1527 | No | Closed | 52 | 122 | 39, none rejected; all answered. Closed after a closing check on all claims and two readings of the repaired wording | The two books: thought only, each result to name its book. The chancery and the years after office: with limits; self-examination missing for the first, serious harm for the second |
 | 5 | [Wang Yangming (Wang Shouren)](subjects/wang-yangming/05_MONOGRAPH.md) | 1472-1529 | No | Closed | 36 | 112 | 39, none rejected; all answered. Closed after two checks and a reading of the repaired wording | Official career 1506-1529: three questions supported (promises and duties, use of people, serious harm), four with limits. The Chuanxilu as thought |
-| 6 | Immanuel Kant | 1724-1804 | No | Integrated | 68 | 107 | 36, none rejected; all answered. Closing check done, 46 of 107 claims corrected; they are being read once more | — |
+| 6 | Immanuel Kant | 1724-1804 | No | Integrated | 68 | 107 | 36, none rejected; all answered. Closing check and one reading of the repaired wording done; 25 of 107 claims are being read once more | — |
 | 6 | [Mary Wollstonecraft](subjects/mary-wollstonecraft/05_MONOGRAPH.md) | 1759-1797 | No | Closed | 30 | 108 | 47, none rejected; all answered. Closed after two checks and three readings of the repaired wording | Adult life 1778-1797: two questions supported (persons, promises and duties), three with limits, two without evidence (use of people, serious harm). Two groups of books as thought |
 | 6 | [Friedrich Nietzsche](subjects/friedrich-nietzsche/05_MONOGRAPH.md) | 1844-1900 | No | Closed | 30 | 108 | 38, none rejected; all answered. Closed after a closing check on all claims and two readings of the repaired wording | The person: self-examination supported, the other six questions with limits. The works: thought only |
 | 7 | Hannah Arendt | 1906-1975 | No | Integrated | 98 | 108 | 44, none rejected; 43 answered, one left open. Closing check running | — |
@@ -102,9 +102,9 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Thomas Aquinas | `hist:thomas-aquinas@works-outside-the-summa` | Thought | Address only |
 | Ibn Khaldun | `hist:ibn-khaldun@muqaddima` | Thought | Proposed |
 | Ibn Khaldun | `hist:ibn-khaldun@career-1352-1406` | Agent | Proposed |
-| Niccolò Machiavelli | `hist:niccolo-machiavelli@prince-and-discourses` | Thought | Proposed |
-| Niccolò Machiavelli | `hist:niccolo-machiavelli@chancery-1498-1512` | Phase | Proposed |
-| Niccolò Machiavelli | `hist:niccolo-machiavelli@after-office-1512-1527` | Phase | Proposed |
+| Niccolò Machiavelli | `hist:niccolo-machiavelli@prince-and-discourses` | Thought | Thought only |
+| Niccolò Machiavelli | `hist:niccolo-machiavelli@chancery-1498-1512` | Phase | Supported with limits |
+| Niccolò Machiavelli | `hist:niccolo-machiavelli@after-office-1512-1527` | Phase | Supported with limits |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Thought only |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@official-career-1506-1529` | Agent | Supported with limits |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@teaching-outside-chuanxilu` | Thought | Address only |
