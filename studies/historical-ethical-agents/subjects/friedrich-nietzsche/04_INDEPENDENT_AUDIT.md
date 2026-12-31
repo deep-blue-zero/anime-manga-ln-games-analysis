@@ -708,3 +708,23 @@ Of the eleven claims named in E.4 the three on which the hardest paragraph of fi
 - **C106.** *Beyond Good and Evil* 62, *The Gay Science* 26 and *Zarathustra* I, "Of Free Death", with notebook 5[71] of 10 June 1887 and 14[140] of spring 1888. The clauses that Part E added stand there as quoted. In 5[71] the perishing depends on a condition, that belief in this morality goes under (section 10), and the crisis is valued because it cleanses (section 14). The words "without the comfort of morality" in file 05 carry that condition.
 
 Nothing was changed. Eight of the 108 claims (7 per cent) now carry wording that only its writer has read: C011, C012, C014, C044, C069, C081, C095 and C105.
+
+## Part G. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (328 sentences and 11 table rows) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 15 changes. A second reader, also new to the dossier, judged each at the ledger: eight accepted, seven worded anew, none rejected. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader five sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| NIE-C034 | (NIE-C031, NIE-C032, NIE-C034 and two of the three passages of NIE-C106) | (NIE-C031, NIE-C032, two of the three passages of NIE-C106, and NIE-C034, a sheet whose place there is not settled) |
+| NIE-C094 | He sought the company of women who studied or wrote (NIE-C094) | He sought the company of women who studied or wrote, some of whom he mocked to others (NIE-C094) |
+| NIE-C076 | He dismissed Meysenbug for contradicting him and mocked her to another friend (NIE-C076). | In autumn 1888 he dismissed Meysenbug for contradicting him, half took it back and mocked her to another friend (NIE-C076). |
+| NIE-C076 | He turned the wrong done to Meysenbug into a joke (NIE-C076) | He turned his admission of the wrong done to Meysenbug into a joke (NIE-C076) |
+| NIE-C108 | In the same spring he foresaw misuse of his authority, and in December 1887 | In the same spring he foresaw misuse of his authority and meant at least not to encourage the crudest misunderstandings, and in December 1887 |
+
+The other ten changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+**A small repair before that.** File 05 had told the end of direct contact with Carl von Gersdorff in 1878 as a break. A reader who had written none of the wording opened the letter to Paul Rée of July 1878 (1878,737). It says that direct contact must cease „einstweilen“ ("for the time being"), and letters of 1881 show it taken up again. Two sentences of file 05 and the contrary note of NIE-C080 now say this in the reader's words.
+
+Eight of the 108 claims (7 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

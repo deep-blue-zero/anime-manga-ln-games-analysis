@@ -1095,3 +1095,25 @@ Of the twelve claims named at the end of Part F four were read as they now stand
 - **IBK-C109.** IBK-S03 p. 258: what the later Umayyads did "دعا الناس إلى أن نعوا عليهم أفعالهم" ("moved the people to reproach them for their deeds"), and the people replaced them. Pp. 207-208: Ibn Hud, of an old Arab house that still had a group behind it, led the people of al-Andalus, who were weary of Berber rule, to throw off their oath and drive the Almohads out. Both are told as history. In neither does he say that the wrong gave the people a right to do so, and the claim says no more than that.
 
 Nothing was changed. Eight of the 109 claims (7 per cent) now carry wording that only its writer has read: IBK-C011, IBK-C033, IBK-C039, IBK-C044, IBK-C046, IBK-C052, IBK-C059 and IBK-C063.
+
+## Part H. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (about 350 sentences and table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 18 changes. A second reader, also new to the dossier, judged each at the ledger: twelve accepted, six worded anew, none rejected. Three more changes in this file and one change in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader seven sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| IBK-C051, IBK-C055, IBK-C042 | while a critic has the reverse of that term (IBK-C051). In a later term he refused the testimony of a powerful supporter, which his critic tells as contempt (IBK-C055), and a hostile writer grants his integrity in the term that ended in 1403 (IBK-C042). | while the hostile al-Bishbishi has the reverse of that term (IBK-C051). In a later term he refused the testimony of a powerful supporter, which al-Bishbishi tells as contempt without giving the ground (IBK-C055), and the same man grants his integrity in the term that ended in 1403 (IBK-C042). |
+| IBK-C046 | and he told an emir that whatever he decided would be carried out (IBK-C046) | and he told an emir who wished to spare a condemned man that whatever he decided would be carried out (IBK-C046) |
+| IBK-C026, IBK-C025 | and says nothing of his own part in it (IBK-C026) | and makes no comment on his own part in it (IBK-C026) |
+| IBK-C062 | he claims a merit that his own narrative gives to others (IBK-C062) | he claims a merit that his own narrative gives to others, though two other reports would fit the letter (IBK-C062) |
+| IBK-C018, IBK-C019 | His own two texts, with his brother for 1368. | His own two texts. For 1368 each brother takes the credit (IBK-C018). |
+| IBK-C064 | He calls the burning at Damascus foul (IBK-C064). | He calls the burning of the great mosque at Damascus, and perhaps the whole sack, foul (IBK-C064). |
+| IBK-C015, IBK-C016 | whom he was serving (IBK-C004). In 1370 he encouraged | whom he was serving (IBK-C004). In 1366 he handed Bijaya to the man who had killed his patron and for a time kept his office under him (IBK-C015). Contemporaries suspected him of a part in the fall, rightly or not (IBK-C016). In 1370 he encouraged |
+
+The other 15 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+**The entry IBK-C052, read at source.** Before this reading of file 06, a reader who had written none of the wording opened both reports in the annals of Ibn Hajar. Volume IV, p. 23, has executors and witnesses jailed, and gives the charge that the will was forged. The other report has only al-Tafahni and his companion jailed. The Arabic "ردهم" means that the sultan sent the men back. The statement, two notes and the limits of IBK-C052 now say this in the reader's words, and so does file 06.
+
+Seven of the 109 claims (6 per cent) still carry wording that only its writer has read: IBK-C011, IBK-C033, IBK-C039, IBK-C044, IBK-C046, IBK-C059 and IBK-C063. After Part G there were eight. Every sentence changed in this part has been read by at least one context that did not write it.

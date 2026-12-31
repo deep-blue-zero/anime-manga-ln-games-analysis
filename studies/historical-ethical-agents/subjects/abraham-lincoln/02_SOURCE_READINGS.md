@@ -396,7 +396,7 @@ Five days later he offered the cabinet a plan to pay slave states four hundred m
 
 The material allows a test of the claim that Lincoln was bound by law and that this alone explains his delays. Five results follow.
 
-1. *The restraint was old.* It appears in 1837, 1845, 1854 and 1858, when it won him nothing with abolitionists and he had no power to excuse (LIN-C002, LIN-C009, LIN-C018, LIN-C024).
+1. *The restraint was old.* It appears in 1837, 1845, 1854 and 1858, when he had no power to excuse (LIN-C002, LIN-C009, LIN-C018, LIN-C024).
 2. *It was not uniform.* He waited for Congress or for necessity before freeing people whom loyal owners held. He did not wait for Congress before imprisoning people without charge (LIN-C028, LIN-C030). In both cases he appealed to necessity. In the first he waited more than a year before he judged that it was met. In the second he judged so within two weeks of the fall of Fort Sumter.
 3. *Politics was in it.* The letter to Browning gives law and Kentucky together. The order that the press received gave only the law (LIN-C034, LIN-C035).
 4. *It allowed more than he did.* The Constitution did not oblige him to lecture free Black men on selfishness, to offer apprenticeship, to approve colonization papers in 1863, to delay for Wickliffe, or to leave the retaliation order unused.

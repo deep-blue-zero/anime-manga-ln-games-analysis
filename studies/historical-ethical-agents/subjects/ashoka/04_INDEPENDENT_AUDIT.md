@@ -859,3 +859,26 @@ Norman's article of 1975 beyond its first page and notes; Beckwith's book, known
 - **06:** C and H of the reign, "Against or limiting"; Section 12, on readers and checks.
 - **02:** the same matters in Sections 3.2, 4.4 and 8, and the pointer.
 - **04:** this part.
+
+## Part G. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (241 sentences and 261 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 30 changes. A second reader, also new to the dossier, judged each at the ledger: 22 accepted, eight worded anew, none rejected. Four more changes in this file and four changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader ten sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| ASH-C019 | Barua, who has it go to "the inimical or mischievous neighbours", hears "a veiled threat" in it (ASH-C019). | Barua, who has it go to "the inimical or mischievous neighbours", hears both good will and "a veiled threat" in it (ASH-C019). |
+| ASH-C034 | protected a long list of animals, even those "neither useful nor edible" (ASH-C034) | protected a long list of animals, including all quadrupeds "neither useful nor edible" (ASH-C034) |
+| ASH-C004, ASH-C063 | Even a hundredth part of such losses would now weigh on him (ASH-C004). | Even a hundredth part of such losses, he says, would now weigh on him (ASH-C004). |
+| ASH-C008 | An heir who does like a conquest should take pleasure in mercy and light punishments (ASH-C008) | Heirs should not think of a fresh conquest, but one who likes it should take pleasure in mercy and light punishments (ASH-C008) |
+| ASH-C071, ASH-C070 | who hear the Law (ASH-C052, T 2042 only) | who hear the Law (ASH-C052, T 2042 only). He gives way to his brother, who insists on becoming a monk (ASH-C071), and to monks who refuse to return (ASH-C070) |
+| ASH-C071, ASH-C070 | A refusal that he accepts from someone weaker | A refusal that he accepts from an ordinary subject |
+| ASH-C071 | He asks his son and daughter whether they wish to enter the order (ASH-C073) | He asks his son and daughter whether they wish to enter the order (ASH-C073). He gives way when his brother insists on becoming a monk (ASH-C071) |
+| ASH-C071, ASH-C073 | An answer that he does not want | A refusal by his children |
+| ASH-C071 (file 05) | The brother is crowned, condemned to death, and may reign for seven days (ASH-C071). | The brother is crowned, condemned to death, and may reign for seven days (ASH-C071). When he then wishes to become a monk, the king tries to keep him back and gives way. |
+| ASH-C071 (file 05) | He, too, teaches a brother by a feigned sentence of death (ASH-C071). | He, too, teaches a brother by a feigned sentence of death, and gives way when the brother insists on becoming a monk (ASH-C071). |
+
+The other 28 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+Seven of the 74 claims (9 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

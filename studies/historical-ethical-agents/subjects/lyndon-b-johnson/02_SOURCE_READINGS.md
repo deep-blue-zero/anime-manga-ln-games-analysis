@@ -97,7 +97,7 @@ All entries are LBJ sources; the prefix is left out of the table to save space.
 
 *Argument.* Denial of the vote is a wrong under the Constitution and "deadly wrong" in itself. Local evasion has defeated earlier laws, so federal officers must register voters. The whole nation is at fault, North and South. Voting is only the beginning, because citizens also need education, health and work.
 
-*What is new against 1949.* In 1949 he had set the states' duty against federal power. Now he said, "There is no issue of States rights or national rights. There is only the struggle for human rights." He also named the agents of change: "The real hero of this struggle is the American Negro" (LBJ-C022).
+*What is new against 1949.* In 1949 he had set the states' rights against federal power. Now he said, "There is no issue of States rights or national rights. There is only the struggle for human rights." He also named the agents of change: "The real hero of this struggle is the American Negro" (LBJ-C022).
 
 *Silences.* He says that he "helped to put three of them there", meaning civil rights laws on the books, and does not say that he had opposed such laws for twenty years. As a southerner he says that he knows "how agonizing racial feelings are". That is the nearest the speech comes to self-inclusion (LBJ-C014). It asks for protest within the law and warns against protest that blocks public ways.
 

@@ -816,3 +816,36 @@ Of the twelve claims named in G.4 the four on which most depends were read as th
 - **HIT-C060.** Introduction to the note of 2 May 1941. Arnold and Lübbers, and Hürter too, speak of a calculation and not of a plan.
 
 Nothing was changed. Eight of 123 claims now carry wording that only its writer has read.
+
+## Part I. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (337 sentences and 2 table rows) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 25 changes. A second reader, also new to the dossier, judged each at the ledger: 15 accepted, nine worded anew, one rejected. One more change in this file came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 13 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| HIT-C055 | the date, the words and the form of his consent are open (HIT-C055) | the date, the words and the form of his decision or consent are open (HIT-C055) |
+| HIT-C118 | In 1940 he freed Norwegian and Dutch prisoners because they had fought honestly and had treated German wounded well (HIT-C118). | In 1940 he ordered Norwegian and Dutch prisoners freed, on the ground that they had fought honestly and treated German wounded well (HIT-C118). |
+| HIT-C053, HIT-C059 | Pity was reserved for his own people by an express rule (HIT-C053, HIT-C059). | By Goebbels's diary he expressly reserved pity for his own people (HIT-C053; compare HIT-C059). |
+| HIT-C078 | In March 1933 he offered to put off the boycott on a condition (HIT-C078). | In March 1933 he offered to put off the boycott that he had prompted, if foreign governments met a condition (HIT-C078). |
+| HIT-C027 | and asked for the signature of a president whose country was already being occupied (HIT-C027) | and under threat of brute force sought the consent of a president whose country was already being occupied (HIT-C027) |
+| HIT-C011 | He gave way to President Hindenburg, who stood above him (HIT-C011). | He gave way to President Hindenburg, who stood above him, over a public execution (HIT-C011). |
+| HIT-C066 | He left the Geneva Convention in force (HIT-C066). | In 1945 he considered leaving the Geneva Convention and did not (HIT-C066). |
+| HIT-C011, HIT-C017 | He had killings declared lawful after the deed (HIT-C017), and did not require | He pressed for a death sentence that no law allowed (HIT-C011), had killings declared lawful after the deed (HIT-C017), and did not require |
+| HIT-C051, HIT-C058, HIT-C092, HIT-C123 | his consent or wish in the deportations and the shooting of Jews (HIT-C051, HIT-C092, HIT-C123), and that he was told of results | his wish or order to deport Jews (HIT-C051, HIT-C058), his approval of the shooting of Jews (HIT-C092, HIT-C093), by Goebbels's diary his championing of a radical solution (HIT-C123), and that he was told of results |
+| HIT-C090 | the mildest way if one rejects the physical extermination of a people (HIT-C090) | the mildest way if one rejects the physical extermination of a people as un-Germanic, and that hopes to see the Jews disappear by emigration (HIT-C090) |
+| HIT-C057 | On 16 April 1943 he told Horthy that murder was not necessary, since camps would do. | On 16 April 1943, the day before he told Horthy that Jews unable to work had to perish, he told him that murder was not necessary, since camps would do. |
+| HIT-C055 | on when and in what form he consented to the murder of the Jews (HIT-C055) | on when and in what form he decided on or consented to the murder of the Jews (HIT-C055) |
+| HIT-C037 | in the Rhineland, confirmed after a warning (HIT-C084), | in the Rhineland, confirmed after a warning (HIT-C084), the killing of Poland's leading classes, traced to him by Keitel, Heydrich and Frank (HIT-C037), |
+
+The other twelve changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+**Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found one sentence of file 06 that departed from the ledger, on the talk to journalists of 10 November 1938 (HIT-C028). The integrator reworded it. A reader who had written none of the wording then opened the sources. The new sentence follows the German word for word (*Vierteljahrshefte für Zeitgeschichte* 6, 1958, p. 182). The reader found two more places:
+
+- HIT-C009 in file 06 and in the note on A of the ledger. The notes have „gebeugt“ ("bent"), and nothing in them asks for agreement.
+- HIT-C084 in file 06, twice. The children meant are those whose fathers had been non-European soldiers of the Allied occupation, and not all children of the Rhineland.
+
+The first two of these three sentences now have the reader's words. The reader read the third, which the integrator had written.
+
+Eight of the 123 claims (7 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.

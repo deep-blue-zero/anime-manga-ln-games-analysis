@@ -951,3 +951,33 @@ Made by the context that directs this study. A separate context had tested the s
 - **File 06, Section 7, no. 6.** It said that he "twice changed course without saying that he had been wrong". LBJ-C013 reports, from one witness, that he spoke in private of a regret about civil rights, and file 05, Section 12, limits the silence to what he said in public. The sentence now has the same limit.
 
 Eight of the 100 claims (8 per cent) now carry wording that only its writer has read: LBJ-C013, LBJ-C078 and LBJ-C079, for these two sentences, and LBJ-C029, LBJ-C051, LBJ-C074, LBJ-C086 and LBJ-C098.
+
+## Part M. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (232 sentences and 19 table rows) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 20 changes. A second reader, also new to the dossier, judged each at the ledger: 13 accepted, six worded anew, one rejected. Two more changes in this file and two changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader eleven sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| LBJ-C064 | Aides described rage and bullying (LBJ-C064). | Aides described rage and bullying, together with charm and generosity (LBJ-C064). |
+| LBJ-C054 | He opposed the return of an elected Dominican president (LBJ-C054). | He sent troops partly because he feared that a rising for an elected Dominican president could give Castro control (LBJ-C054). |
+| LBJ-C045, LBJ-C038 | left out what he had been told (LBJ-C038, LBJ-C045). | left out or denied what he had been told (LBJ-C038, LBJ-C045). |
+| LBJ-C090 | He went on looking for foreign causes of dissent after the CIA had written that it found no evidence of such contacts among the chief leaders (LBJ-C090†). | He pressed the FBI and the CIA, by their directors' accounts, for proof of foreign causes of dissent, which the answers did not bear out (LBJ-C090†). |
+| LBJ-C062 | and refused to use the Saigon reports before the vote (LBJ-C062). | and did not publish the Saigon reports before the vote, though he threatened it in private (LBJ-C062). |
+| LBJ-C039, LBJ-C041 | He ordered bombing and ground combat (LBJ-C039, LBJ-C041). | He ordered strikes for a second Tonkin attack wrongly judged real (LBJ-C039), then bombing and ground combat (LBJ-C041). |
+| LBJ-C063, LBJ-C051 | though the number of sorties against the rest of it rose (LBJ-C051). | though the number of sorties against the rest of it rose (LBJ-C051), and in October announced a full halt (LBJ-C063). |
+| LBJ-C049, LBJ-C082 | He did not order the killing of civilians, and no evidence shows | Nothing read shows that he ordered the killing of civilians or |
+| LBJ-C015 | A first civil rights act (LBJ-C015) | Two civil rights acts, kept narrow with his votes (LBJ-C015, LBJ-C016) |
+| LBJ-C061 | He used the FBI for political information (LBJ-C030). | He used the FBI for political information (LBJ-C030). Before the vote of 1968 he had Saigon's embassy watched for contacts with Republicans, whom he suspected of obstructing peace talks (LBJ-C061). |
+| LBJ-C021 | and, by a Black official's account, began another in front of him (LBJ-C025, LBJ-C033). | and, by a Black official's account, began another in front of him (LBJ-C025, LBJ-C033). At Selma he at first refused federal protection (LBJ-C021). |
+
+The other twelve changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+**The two sentences of Part L, read at source.** Before this reading of file 06, a reader who had written none of the wording opened the documents behind Part L. Both repairs stand. *Foreign Relations of the United States*, 1964-1968, volume XXV, documents 288, 389 and 393, has the reasons for holding back grain, and in the film *LBJ*, Part Two, Congressman Pickle reports the private regret. The reader found three places nearby that needed a repair, and they now have the reader's words:
+
+- LBJ-C043 in file 06, Section 2: that he asked for dissent only after he had told the Pentagon that he meant to approve the plan.
+- LBJ-C085† in file 06, Section 2: that a Bureau memorandum is the source for the warning against a newsman.
+- LBJ-C078, note on I in the ledger: that food was held partly to press for reform of farming.
+
+Five of the 100 claims (5 per cent) still carry wording that only its writer has read: LBJ-C029, LBJ-C051, LBJ-C074, LBJ-C086 and LBJ-C098. After Part L there were eight. Every sentence changed in this part has been read by at least one context that did not write it.

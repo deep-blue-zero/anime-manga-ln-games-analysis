@@ -783,3 +783,22 @@ Every page that the changed wording cites was open, as text without page images.
 - *File 01.* The record WOL-S18, and Section 4.
 - *File 02.* Section 1, January 1796. Section 3.2. Section 3.8, twice.
 - *File 06.* The head; Section 2, under A, C and T; Section 8.
+
+## Part I. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (about 347 sentences and table rows) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 31 changes. A second reader, also new to the dossier, judged each at the ledger: 21 accepted, six worded anew, four rejected. One more change in this file and three changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader six sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| WOL-C025, WOL-C003 | the wishes of the other person are known only through her or through Godwin | the wishes of the other person are usually known only through her or through Godwin |
+| WOL-C023 | Two outside witnesses report gentleness towards servants | Godwin and Schweizer report gentleness towards servants |
+| WOL-C023, WOL-C032, WOL-C001, WOL-C008, WOL-C009, WOL-C018, WOL-C041 | The praise is mostly general and the contrary cases are particular. | The praise of her way with servants is mostly general and the contrary cases are particular. |
+| WOL-C026 | Rowan reports a public purpose for the journey to France, and Knowles a private one. | Rowan reports a public purpose for the journey to France, Godwin and Knowles a private one. |
+| WOL-C082 | the victims of the Terror are innocent whatever their party (WOL-C082) | the victims of the Terror are innocent (WOL-C082) |
+| WOL-C082 (file 03) | The victims called innocent, whatever their party | The victims called innocent |
+
+The other 25 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+Eight of the 108 claims (7 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.

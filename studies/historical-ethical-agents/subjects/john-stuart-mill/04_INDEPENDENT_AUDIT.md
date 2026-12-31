@@ -597,3 +597,30 @@ Ten stand as Part I left them (MIL-C003, C038, C039, C044, C046, C053, C059, C06
 | C064 | 05 said that he did not expect "so formal a step" | His own words, "anything so decided" |
 
 These three claims, of 108, now carry a few words that only their writer has read. The statements on the checks in 01, 05 and 06 were brought up to date.
+
+## Part K. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (about 284 sentences) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 19 changes. A second reader, also new to the dossier, judged each at the ledger: 17 accepted, two worded anew, none rejected. One more change in this file and three changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader eight sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| MIL-C087, MIL-C049 | and nursed his dying brother (MIL-C087) | and helped to nurse his dying brother Henry in 1840 (MIL-C087) |
+| MIL-C049 | He wrote with contempt to his brother, and one sister told him | After his marriage he kept his mother's household at a distance and wrote with contempt to his brother George, and one sister told him |
+| MIL-C039 | He asked, expecting the answer no, whether England ought to govern Ireland | Though he opposed Irish separation, he asked, expecting the answer no, whether England ought to govern Ireland |
+| MIL-C017, MIL-C018 | In office he held that Indians were not ripe for a voice and that a practical exclusion must continue (MIL-C017, MIL-C018). | In office he held that Indians were not ripe for representative government and that, while they should fill any post they were fit for, a practical exclusion must continue until they were "very much improved in character" (MIL-C017, MIL-C018). |
+| MIL-C037 | He let habeas corpus be suspended in Ireland (MIL-C037). | He would not vote against suspending habeas corpus in Ireland, though he called the Bill "a cause for shame and humiliation" (MIL-C037). |
+| MIL-C023, MIL-C077 | was defended by his office (MIL-C023) and touched on in his book without a word about his employment (MIL-C077). | was defended by his office, in a paper probably in good part his (MIL-C023), and *On Liberty* counts China's ban on importing opium among interferences with liberty without a word about his employment (MIL-C077). |
+| MIL-C040, MIL-C041 | He helped to turn a crowd away from a clash with troops (MIL-C040) and refused support to a league whose speakers, he said, had threatened force (MIL-C041). | By his own account he helped to persuade the Reform League's leaders to avoid a clash with troops (MIL-C040), and later withdrew an endorsement of the League, whose speakers, he said, had threatened force (MIL-C041). |
+| MIL-C021 | called the killing of Indians a massacre (MIL-C029), and defended women | called the killing of Indians a massacre (MIL-C029), drafted the Company's petition of 1858, which condemned "indiscriminate animosity towards the natives of India" (MIL-C021), and defended women |
+
+The other 15 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+**Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found that one sentence of file 06 took the loyalty of the Indians in 1857 as a fact, where the ledger has it as a statement of the Company's petition (MIL-C022). The integrator reworded it. A reader who had written none of the wording then opened the sources. The repair stands (petition of 1858, p. 117). The reader found three more places in file 06, and they now have the reader's words:
+
+- MIL-C043: the letter is chiefly Helen Taylor's, members were to stay away only if the mover insisted on a division, and the mover was to be told.
+- MIL-C062, twice: Mill copied the letters and sent them as his own. That those who received them were not told is shown only for the letters read here.
+- MIL-C037: the year is 1866.
+
+Three of the 108 claims (3 per cent) still carry wording that only its writer has read, the same as after Part J: MIL-C027, MIL-C041 and MIL-C064. Every sentence changed in this part has been read by at least one context that did not write it.

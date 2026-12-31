@@ -748,3 +748,33 @@ The Library refused nothing. The works named as closed in G.4 were not tried aga
 *Sentences that name no claim.* File 05: item 3 of the list in Section 14, the first sentence of Section 16 and "What he knew" in Section 17. File 06: the end of Section 7. File 02: the opening note. File 01: the opening note, Section 4.9, rows F1 and F7, and the row on Sand Creek in Section 7.
 
 File 05 had 14,184 words and has 14,073. This reader is one more context of the same model family.
+
+## Part I. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (about 235 sentences) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 23 changes. A second reader, also new to the dossier, judged each at the ledger: 17 accepted, five worded anew, one rejected. Two more changes in this file and two changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader nine sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| LIN-C103, LIN-C013 | the antislavery motions that concerned the capital (LIN-C103). | the antislavery motions that concerned the capital, but read out his own plan for gradual emancipation there (LIN-C013, LIN-C103). |
+| LIN-C055 | that the law already gave full pay to a Black chaplain (LIN-C055). | that the law already gave full pay to a Black chaplain; once Congress had acted he helped to bring it to Black soldiers free before the war (LIN-C055). |
+| LIN-C115 | Exchanges of prisoners were held up over the treatment of Black soldiers (LIN-C115). | Exchanges of prisoners were held up, by his officers' account chiefly over the treatment of Black soldiers (LIN-C115). |
+| LIN-C057 | and did not carry them out or explain why. | and did not carry them out, at first for want of certain proof, later without explanation. |
+| LIN-C047 | For most of the war he ranked the Union above the freedom of the enslaved, in words (LIN-C047). | In August 1862 he ranked the Union above the freedom of the enslaved, in words (LIN-C047). |
+| LIN-C065 | and not every man on the list was charged with killing settlers (LIN-C064 | and not every man on the list, headed "convicted of rape and murder", was charged with killing settlers (LIN-C064 |
+| LIN-C086 | He tried to buy an earlier peace (LIN-C086) | He drafted an offer to buy an earlier peace, which his cabinet rejected (LIN-C086) |
+| LIN-C076 | , and limited wanton destruction (LIN-C076). | , and set limits to the harder war on southern property that he had ordered (LIN-C076). |
+| LIN-C016 | He told free Black visitors that their presence was the occasion of the war (LIN-C040). | From 1852 to 1862 he repeatedly recommended settling Black Americans abroad (LIN-C016). He told free Black visitors that their presence was the occasion of the war (LIN-C040). |
+
+The other 17 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+
+**Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found two sentences of file 06 that were stronger than the ledger. One said that he required Black recruits to be willing (LIN-C058). The other said without a limit that he did not say that he had changed (LIN-C046, LIN-C088). The integrator reworded both. A reader who had written none of the wording then opened the sources. They are the telegram to Lieutenant Colonel Glenn of 7 February 1865 (*Collected Works*, VIII, p. 266) and, on colonization, Magness and Eaton. Both repairs stand. The reader found five more places that needed a repair, and they now have the reader's words:
+
+- LIN-C042 in file 06: the refusal of compulsory deportation rests on Welles's diary.
+- LIN-C080 and LIN-C094 in file 06: in the story of 1864 the joke falls on an orator who mocks a Black voter.
+- LIN-C053 in file 06: the defence of lower pay rests on Douglass's later account.
+- The sentence in file 05 on the change since Charleston: it now says that no text was read in which he acknowledges it.
+- LIN-C058, note on A in the ledger: the order forbids forcing Black men any more than white men, who could themselves be drafted.
+
+Eleven of the 122 claims (9 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.
