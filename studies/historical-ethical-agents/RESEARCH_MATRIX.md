@@ -19,17 +19,17 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Tranche | Person | Dates | Inherited row | Stage | Sources read | Claims | Audit findings | What the evidence could support |
 | ---: | --- | --- | --- | --- | ---: | ---: | --- | --- |
 | 1 | [Socrates](subjects/socrates/05_MONOGRAPH.md) | c.470-399 BCE | No | Closed | 66 | 80 | 34, none rejected; all answered. Second check passed | Portraits as portraits. The man on two questions only; no full profile |
-| 1 | John Stuart Mill | 1806-1873 | No | Integrated | 50 | 105 | 24, one rejection; all answered. Reopened after a second check | Agent-level work outside office; years in office cannot be judged; thought separately |
-| 1 | Lyndon B. Johnson | 1908-1973 | Yes | Integrated | 71 | 100 | 33, none rejected; all answered | — |
-| 2 | Abraham Lincoln | 1809-1865 | Yes | Integrated | 46 | 121 | 42, one supporting citation rejected; all answered | — |
-| 2 | Deng Xiaoping | 1904-1997 | Yes | Audited | 73 | 92 | 27 findings; being answered | — |
-| 2 | Margaret Thatcher | 1925-2013 | Yes | Audited | 64 | 72 | 28, none rejected; being answered | — |
-| 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Planned | — | — | — | — |
-| 3 | Fidel Castro | 1926-2016 | Yes | Audited | 52 | 71 | 30; being answered | — |
-| 3 | Idi Amin | c.1925-2003 | Yes | Researched | 28 | 64 | — | — |
-| 3 | Adolf Hitler | 1889-1945 | Yes | Planned | — | — | — | — |
-| 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Planned | — | — | — | — |
-| 4 | Han Fei | c.280-233 BCE | No | Planned | — | — | — | — |
+| 1 | John Stuart Mill | 1806-1873 | No | Integrated | 54 | 108 | 24, one rejection; all answered. Not closed after a third check | Agent-level work outside office; years in office cannot be judged; thought separately |
+| 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/05_MONOGRAPH.md) | 1908-1973 | Yes | Closed | 77 | 100 | 33, none rejected; all answered. Closed after a fifth check | Presidency: six questions supported, self-examination with limits. Career: limited throughout |
+| 2 | Abraham Lincoln | 1809-1865 | Yes | Integrated | 51 | 122 | 42, one supporting citation rejected; all answered. Second check needed | — |
+| 2 | Deng Xiaoping | 1904-1997 | Yes | Integrated | 96 | 107 | 27, none rejected; all answered. Second check needed | — |
+| 2 | Margaret Thatcher | 1925-2013 | Yes | Integrated | 82 | 93 | 28, none rejected; all answered. Second check needed | — |
+| 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Audited | 39 | 98 | 57 findings; being answered | — |
+| 3 | Fidel Castro | 1926-2016 | Yes | Integrated | 73 | 121 | 30, none rejected; all answered | — |
+| 3 | Idi Amin | c.1925-2003 | Yes | Researched | 44 | 278 | — | — |
+| 3 | Adolf Hitler | 1889-1945 | Yes | Audited | 73 | 110 | 46 findings; being answered | — |
+| 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Audited | 32 | 92 | 45 findings; being answered | — |
+| 4 | Han Fei | c.280-233 BCE | No | Researched | 40 | 64 | — | — |
 | 4 | Ashoka | r. c.268-232 BCE | No | Planned | — | — | — | — |
 | 4 | Marcus Aurelius | 121-180 | No | Planned | — | — | — | — |
 | 5 | Thomas Aquinas | c.1225-1274 | No | Planned | — | — | — | — |
@@ -53,8 +53,8 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Socrates | `hist:socrates@recoverable-person` | Agent | Partly supported |
 | John Stuart Mill | `hist:john-stuart-mill@liberty-utilitarianism-representative-government` | Thought | Thought only |
 | John Stuart Mill | `hist:john-stuart-mill@public-life-1823-1873` | Agent | Supported with limits |
-| Lyndon B. Johnson | `hist:lyndon-b-johnson@public-career-1937-1969` | Agent | Proposed |
-| Lyndon B. Johnson | `hist:lyndon-b-johnson@presidency-1963-1969` | Phase | Proposed |
+| Lyndon B. Johnson | `hist:lyndon-b-johnson@public-career-1937-1969` | Agent | Supported with limits |
+| Lyndon B. Johnson | `hist:lyndon-b-johnson@presidency-1963-1969` | Phase | Supported |
 | Abraham Lincoln | `hist:abraham-lincoln@public-life-1832-1865` | Agent | Proposed |
 | Abraham Lincoln | `hist:abraham-lincoln@presidency-1861-1865` | Phase | Proposed |
 | Deng Xiaoping | `hist:deng-xiaoping@party-career-1927-1992` | Agent | Proposed |
@@ -70,9 +70,14 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Confucius (Kongzi) | `hist:confucius@analects` | Representation | Proposed |
 | Confucius (Kongzi) | `hist:confucius@analects-sayings` | Thought | Proposed |
 | Confucius (Kongzi) | `hist:confucius@recoverable-person` | Agent | Proposed |
+| Confucius (Kongzi) | `hist:confucius@zuozhuan` | Representation | Proposed |
+| Confucius (Kongzi) | `hist:confucius@mencius` | Representation | Proposed |
+| Confucius (Kongzi) | `hist:confucius@tan-gong` | Representation | Proposed |
+| Confucius (Kongzi) | `hist:confucius@shiji` | Representation | Proposed |
 | Han Fei | `hist:han-fei@hanfeizi-core-chapters` | Thought | Proposed |
 | Han Fei | `hist:han-fei@shiji-63` | Representation | Proposed |
 | Han Fei | `hist:han-fei@recoverable-person` | Agent | Proposed |
+| Han Fei | `hist:han-fei@hanfeizi-wider-corpus` | Thought | Proposed |
 | Ashoka | `hist:ashoka@edict-policy` | Thought | Proposed |
 | Ashoka | `hist:ashoka@reign-as-inscribed` | Agent | Proposed |
 | Ashoka | `hist:ashoka@asokavadana-and-chronicles` | Representation | Proposed |

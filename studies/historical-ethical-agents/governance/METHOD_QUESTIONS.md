@@ -30,7 +30,7 @@ Historical evidence can expose a gap in the constructs. This register records it
 | MQ-10 | How are conduct toward intimates and toward strangers brought together? | Mill, Johnson | `OPEN` |
 | MQ-11 | What weight can good acts carry when only admirers report them? | Socrates | `OPEN` |
 | MQ-12 | Can people be compared when one was recorded in private and another left only books? | Johnson, Mill | `OPEN` |
-| MQ-13 | When a leader publicly denounces someone and others then kill them, how does that bear on H? | Amin | `OPEN` |
+| MQ-13 | When a leader's public denunciation or known wish is followed by killing that others carry out, how does that bear on H? | Amin, Hitler | `OPEN` |
 
 ## MQ-01. Selective recognition
 
@@ -131,3 +131,5 @@ Historical evidence can expose a gap in the constructs. This register records it
 **Ambiguity.** Under personal rule a public accusation can work as a sentence, and no order need ever be written. The research on Amin found denunciations in his own words, killings by agents of the state, and no order joining them. To count the killing as his would assume the link. To ignore it would reward rulers who avoid paper.
 
 **Proposed next step.** Record the words and the killing as separate claims, each with its own agency. State what the speaker knew about earlier denunciations and their results, and whether he protected those who acted. A pattern that he knew of can show acceptance where a single case cannot.
+
+**Added by the research on Hitler.** Several subordinates traced the murder of the Jews to his wish or his charge to them, and no written order was found. Here the difficulty is not whether he was responsible, on which the historians read agree. It is what form a decision takes under a ruler whose wishes bind. Section 3 of the method now has a rule for coding such wishes. How they weigh on H is still open.
