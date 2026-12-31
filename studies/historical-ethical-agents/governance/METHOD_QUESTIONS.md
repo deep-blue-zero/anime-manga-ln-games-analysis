@@ -154,15 +154,15 @@ Historical evidence can expose a gap in the constructs. This register records it
 
 ## MQ-14. A public end and one's own rule
 
-**Existing rule.** T asks for ends beyond the self and its circle that organize conduct.
+**Existing rule.** T is "morally unsigned". It separates "institutional projects" from "an intense private obsession", and is read "from what consistently organizes a life as well as from choices between ends".
 
 **Ambiguity.** Nasser treated the survival of his government as the condition of everything it stood for. Deng held the country's prosperity and the party's rule to be one end. Castro said that he was only the voice of the people, and also that its leaders need not do what it wants. In each case the end is public and the person is part of it. A ruling party of millions is neither a private circle nor the public.
 
-**Proposed next step.** Dossiers look for occasions on which the end and the hold on power pointed in different directions, and say what the person did. Where none is found, the file on readiness says so.
+**Proposed next step.** Dossiers look for occasions on which the end and the hold on power pointed in different directions, and say what the person did. Such an occasion helps, and the shared rule does not require one: an end can also be read from what organized a life. Where none is found, the file on readiness says so.
 
 ## MQ-15. Why harm was held back
 
-**Existing rule.** H asks how much serious harm someone will "inflict, permit or accept".
+**Existing rule.** H asks how much serious harm someone will "inflict, permit or accept for their ends".
 
 **Ambiguity.** Nasser gave up a plan to kill because it would not serve. Hitler kept a convention in force because an adviser called the breach a mistake. Lincoln did not carry out a threatened reprisal: that was mercy to the captives and a promise not kept to Black soldiers. The harm withheld is the same whatever the reason, and the reason may say more about the person than the restraint does.
 
@@ -170,27 +170,31 @@ Historical evidence can expose a gap in the constructs. This register records it
 
 ## MQ-16. Norms on easy terms
 
-**Existing rule.** C concerns being bound by norms, promises and duties when that costs something.
+**Existing rule.** C asks how reliably norms "bind the character against immediate advantage". "A cruel code can strongly constrain its adherent", and "Rules imposed only on other people do not establish equally strong self-constraint".
 
-**Ambiguity.** Four cases do not fit. A norm may be ordered to be kept while keeping it is cheap, and for some peoples only (Hitler, in the West in 1940). A promise may depend on a condition that only the promiser can declare met (Nasser), or give way to a higher duty that only its bearer defines (Castro). Two norms may conflict, so that keeping one breaks the other (Confucius, on father and law). And holding to a declared policy at great cost may go together with silence about how it is carried out (Thatcher).
+**Ambiguity.** Several cases are hard to read by that rule. A norm may be ordered to be kept while keeping it is cheap, and for some peoples only (Hitler, in the West in 1940). A promise may depend on a condition that only the promiser can declare met (Nasser), or give way to a higher duty that only its bearer defines (Castro). Two norms may conflict, so that keeping one breaks the other (Confucius, on father and law). And holding to a declared policy at great cost may go together with silence about how it is carried out (Thatcher).
 
 **Proposed next step.** For each norm, dossiers state whom it covers, who can say that its condition is met, what keeping it cost, and which other norm it broke.
 
 ## MQ-17. What counts as use
 
-**Existing rule.** I concerns treating people as means or leverage.
+**Existing rule.** I asks how readily people are used "as assets, leverage, resources or replaceable means". Caring for someone "does not rule out instrumental use", and "Benevolent management of people counts".
 
-**Ambiguity.** To destroy people whose labour was wanted is not to use them, although it is far worse. To punish one person as a warning to others uses that person, and may also be meant as defence of a community. Good treatment commended because it makes people easy to employ is use in its reason and care in its effect.
+**Ambiguity.** To destroy people whose labour was wanted is not to use them, although it is far worse. To punish one person as a warning to others uses that person, and may also be meant as defence of a community. Good treatment commended because it makes people easy to employ falls under the existing rule. How much it should count, beside use that injures, is not said.
 
 **Proposed next step.** Record what the person was used for, whether the person could refuse, and whether the same act is already used under H. One act is not counted twice under two descriptions.
 
 ## MQ-18. Harm that those harmed could also have ended
+
+**Existing rule.** H separates harm "knowingly accepted" from "accident, negligence and poor judgment". It says nothing of harm that depends on two parties.
 
 **Ambiguity.** In the hunger strike of 1981 the prisoners could end the danger themselves. The prime minister could have ended it too, in part. To count the deaths wholly as hers ignores a choice that the men claimed as their own. To leave them out ignores what she knew and could have done.
 
 **Proposed next step.** Record what each side could have done at each date, what was offered, and what each knew of the other's position.
 
 ## MQ-19. Threats and advice without effect
+
+**Existing rule.** H reads willingness, which "differs from sadism, capability, victim count and historical scale".
 
 **Ambiguity.** A threat to kill, or advice to use a terrible weapon, shows something about willingness even when nothing followed. It may also be bargaining, anger or display. Amin threatened far more often than he acted, and Castro's advice in October 1962 was not taken.
 

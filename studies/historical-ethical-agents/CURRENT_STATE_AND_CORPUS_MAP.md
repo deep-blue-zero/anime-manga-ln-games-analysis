@@ -75,6 +75,6 @@ The pilot comes first so that faults in the method are found before it is applie
 | Item | State |
 | --- | --- |
 | Method, architecture, registry | Written |
-| Assessment protocol | Draft 0.3, revised after the pilot and a first review; not ready for adoption |
+| Assessment protocol | Draft 0.4, revised after a first review and further dossiers; not ready for adoption |
 | Dossiers | Progress for each person is in the [research matrix](RESEARCH_MATRIX.md). Only a dossier marked `CLOSED` is complete |
 | Next | Owner decisions D6 and D7 for the protocol; research, audit, synthesis and closing check for each remaining tranche |

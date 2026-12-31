@@ -23,12 +23,12 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/05_MONOGRAPH.md) | 1908-1973 | Yes | Closed | 77 | 100 | 33, none rejected; all answered. Closed after a fifth check | Presidency: six questions supported, self-examination with limits. Career: limited throughout |
 | 2 | Abraham Lincoln | 1809-1865 | Yes | Integrated | 53 | 122 | 42, one supporting citation rejected; all answered. Not closed after a second check | — |
 | 2 | [Deng Xiaoping](subjects/deng-xiaoping/05_MONOGRAPH.md) | 1904-1997 | Yes | Closed | 96 | 107 | 27, none rejected; all answered. Closed after a second check | Leadership 1978-1992: five questions supported, self-examination and use of people with limits. Career: limited throughout |
-| 2 | Margaret Thatcher | 1925-2013 | Yes | Integrated | 82 | 93 | 28, none rejected; all answered. Second check needed | — |
+| 2 | [Margaret Thatcher](subjects/margaret-thatcher/05_MONOGRAPH.md) | 1925-2013 | Yes | Closed | 83 | 93 | 28, none rejected; all answered. Closed after a second check | Premiership 1979-1990: three questions supported, four with limits. Career: two supported, use of people not supported, the rest with limits |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 102 | 57, none rejected; all answered. Closing check needed | — |
 | 3 | Fidel Castro | 1926-2016 | Yes | Integrated | 89 | 121 | 30, none rejected; all answered. Second check needed | — |
 | 3 | Idi Amin | c.1925-2003 | Yes | Researched | 44 | 112 | — | — |
 | 3 | Adolf Hitler | 1889-1945 | Yes | Integrated | 93 | 123 | 46, none rejected; all answered. Closing check needed | — |
-| 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Integrated | 44 | 92 | 45, none rejected; all answered | — |
+| 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Integrated | 44 | 92 | 45, none rejected; all answered. Second check needed | — |
 | 4 | Han Fei | c.280-233 BCE | No | Audited | 40 | 64 | 41 findings; being answered | — |
 | 4 | Ashoka | r. c.268-232 BCE | No | Researched | 31 | 65 | — | — |
 | 4 | Marcus Aurelius | 121-180 | No | Planned | — | — | — | — |
@@ -43,6 +43,18 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 7 | Frantz Fanon | 1925-1961 | No | Planned | — | — | — | — |
 
 ## Units
+
+The seven questions are the PACTRIH constructs. A status describes the evidence and not the person.
+
+| Status | Meaning |
+| --- | --- |
+| Supported | The evidence bears on all seven questions, and on at least four of them without a limit |
+| Supported with limits | It bears on most of them, but at least four carry a limit, or one or two cannot be answered |
+| Partly supported | Only a few can be answered about the person |
+| Thought only | The texts support a study of what was argued, and not of conduct |
+| Portrait only | The texts support a description of how they present the person |
+| Too thin | The evidence does not carry a study of this unit |
+| Proposed | Not settled until the dossier is closed |
 
 | Person | Unit | Kind | Status |
 | --- | --- | --- | --- |
@@ -59,8 +71,8 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Abraham Lincoln | `hist:abraham-lincoln@presidency-1861-1865` | Phase | Proposed |
 | Deng Xiaoping | `hist:deng-xiaoping@party-career-1927-1992` | Agent | Supported with limits |
 | Deng Xiaoping | `hist:deng-xiaoping@paramount-leadership-1978-1992` | Phase | Supported |
-| Margaret Thatcher | `hist:margaret-thatcher@public-career-1959-1990` | Agent | Proposed |
-| Margaret Thatcher | `hist:margaret-thatcher@premiership-1979-1990` | Phase | Proposed |
+| Margaret Thatcher | `hist:margaret-thatcher@public-career-1959-1990` | Agent | Supported with limits |
+| Margaret Thatcher | `hist:margaret-thatcher@premiership-1979-1990` | Phase | Supported with limits |
 | Gamal Abdel Nasser | `hist:gamal-abdel-nasser@political-career-1949-1970` | Agent | Proposed |
 | Fidel Castro | `hist:fidel-castro@political-career-1953-2008` | Agent | Proposed |
 | Fidel Castro | `hist:fidel-castro@insurgency-1953-1958` | Phase | Proposed |

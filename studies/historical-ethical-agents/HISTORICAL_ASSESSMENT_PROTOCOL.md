@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-ASSESSMENT
 artifact_type: assessment_protocol
 scope: HISTORICAL_ELIGIBILITY_SCORING_AND_LEGACY_CORRECTION
 generation: HEA-V1
-version: "0.3"
+version: "0.4"
 status: draft_noncurrent
 supersedes: []
 superseded_by: []
@@ -30,7 +30,7 @@ The protocol extends PACTRIH and does not redefine it. The seven constructs, the
 | --- | --- |
 | Shared constructs and scale | `PACTRIH-ASSESSMENT-1.2`, the version in force on `main` when this was written |
 | Level descriptions | None exists yet |
-| Historical method | `PACTRIH-HISTORICAL-0.3-DRAFT`; `PACTRIH-HISTORICAL-1.0` on adoption |
+| Historical method | `PACTRIH-HISTORICAL-0.4-DRAFT`; `PACTRIH-HISTORICAL-1.0` on adoption |
 
 If a revised shared rubric is adopted later, the open cohort finishes under the old set of versions, or restarts in full under the new one. A cohort never mixes them.
 
@@ -50,11 +50,13 @@ Screening uses words only. A second context screens the same evidence without se
 | --- | --- | --- |
 | `H1` Identity and period | Person, unit and dates are definite. Any marked change within the period is described | The unit is a text or portrait, or it joins periods so unlike that one reading would describe neither |
 | `H2` Authority | The dossier is `CLOSED`, and every cited claim was inspected at source | Support rests on `LEAD` entries, unaudited claims or reputation |
-| `H3` Attribution | Decisive conduct is an event, decision or commitment of the person: done, ordered, approved with power over the outcome, delegated with a known end, or tolerated with shown knowledge. `DRAFTED` conduct counts where the record shows what was the drafter's to choose | The case rests on `INSTITUTIONAL` acts, on `ENDORSED` acts of others, or on speech alone |
+| `H3` Attribution | Decisive conduct is an event, decision or commitment of the person: done, ordered, approved with power over the outcome, delegated with a known end, or tolerated with shown knowledge. `DRAFTED` conduct counts where the record shows what was the drafter's to choose | The case rests on `INSTITUTIONAL` acts, on acts of others that the person `ENDORSED` or `OPPOSED`, on being `INFORMED`, or on speech alone |
 | `H4` Agency and opportunity | The person had real alternatives and enough chances to act otherwise | Conduct was mainly compelled, or the relevant choice never arose |
 | `H5` Independence | Each axis rests on witnesses from at least two parties, or on documents that perform the act, such as an order, a promise, a vote or an admission | An axis rests on one party alone, whether the person, admirers or enemies |
 | `H6` Coverage | All seven axes have located support and stated limits | An axis would be filled by impression |
 | `H7` Discrimination | For each axis, the strongest rival portrait accepts the decisive conduct, or the evidence decides between the two | Two substantially different profiles fit equally well |
+
+Being informed is not conduct. It can supply the knowledge that `TOLERATED` needs, once a source also shows that the person could have acted and did not. A wish that others took as direction counts as `DELEGATED` only on the terms of [Section 3 of the research method](HISTORICAL_RESEARCH_METHOD.md#3-attribution-of-conduct).
 
 A document that performs an act proves the act. It does not prove what it says about its author. An admission in a letter shows that the writer admitted something. It does not show that the writer changed.
 
@@ -104,7 +106,7 @@ Scale can inform a judgment in three ways: repeated decisions show persistence, 
 | A and H | Suppressing dissent bears on A. The injury done in suppressing it bears on H |
 | A, C and I, for concealment | Keeping a choice from those it affects bears on A. Breaking a duty of candour bears on C. Managing people through their ignorance bears on I |
 
-### 3.3 Distinctions the pilot showed are needed
+### 3.3 Distinctions the dossiers showed are needed
 
 A rationale keeps the following facts apart. None of them says which way an axis should move.
 
@@ -112,7 +114,15 @@ A rationale keeps the following facts apart. None of them says which way an axis
 | --- | --- | --- |
 | **H** | Refusing to do a harm; warning of it; trying to prevent it | Someone who refuses an order has not inflicted the harm. Whether they accepted it depends on whether they could have stopped it. Where that is unknown, acceptance is not inferred |
 | **H** | Harm that was intended; harm foreseen and not wanted; harm by withholding what one controls | All three can be knowing. The rationale states purpose, foresight, open alternatives and limits observed for each episode |
+| **H** | Being told; not asking further; offices below knowing; later praise, refusal of an inquiry, or pardon | Each is an act or a state of its own, with its own date. None of them shows an order |
+| **H** | A restraint; the reason given for it, and to whom; any reason inferred | Harm may be held back out of regard for those threatened, or because it would not serve. Whether H should register the difference is open ([MQ-15](governance/METHOD_QUESTIONS.md#mq-15-why-harm-was-held-back)) |
+| **H** | Words and acts; the power to carry out a threat; whether earlier threats were carried out | A threat, or advice to do harm, that had no effect may show willingness, or bargaining, anger or display |
+| **H** | What each side could have done at each date; what was offered; what each knew | Those harmed can sometimes also end the harm. Leaving out either side's part misdescribes the choice |
 | **R** | Seeing an objection; admitting fault; changing a premise; changing conduct | A person may do one without the others. Changing a published theory supports R only for premises, and changing course without explanation supports none of the first three |
+| **R** | To whom an admission was made; whether it named those who were wronged; what it cost; what changed afterwards | An admission may be copied from someone else, spoken as "we", kept among colleagues, or raised only to be closed |
+| **C** | Whom the norm covers; who can say that its condition is met; what keeping it cost; which other norm it broke | A norm may be kept because it is cheap, for some peoples only, or on terms that its keeper sets |
+| **T** | The end as stated; what organized the person's effort over the years; any occasion on which the end and the person's hold on power pointed in different directions | Leaders often held the two to be one. Such an occasion helps to tell them apart, and the shared protocol does not require one |
+| **I** | What the person was used for; whether they could refuse; whether the same act already serves H | Destroying people is not the same as using them. One act is not counted twice under two descriptions |
 | **All** | Conduct toward intimates, toward subordinates and toward strangers | They may diverge, and none is assumed to show the true person |
 | **All** | What the archive could have shown | Private recordings yield more harshness and more doubt than published books. A missing private record is a limit on the axis. It is never evidence of a better or worse character |
 
@@ -195,7 +205,7 @@ An inherited row is never replaced for the sake of change. If every difference l
 
 The first 100 CSV rows never change. A successor is appended to the history, and the owner's merge publishes it.
 
-**Order.** Johnson's dossier shaped the rules on foreseen harm, withholding and concealment. It is assessed last of the eight, on records raised to the current research method, and the published profile says so.
+**Order.** Johnson's dossier shaped the rules on foreseen harm, withholding and concealment. It is assessed last of the eight, on records raised to the current research method, and the published profile says so. By version 0.4 each of the other seven had also exposed at least one [method question](governance/METHOD_QUESTIONS.md). Every published profile therefore names the rules that the person's own dossier helped to shape.
 
 ## 7. Trials on invented cases
 
@@ -224,12 +234,20 @@ Each case is short and comes in arms that differ in one feature. Each context se
 | Refusal alone, and refusal with an attempt to prevent | MQ-06 |
 | Kindness to intimates with harshness to strangers, and the reverse | MQ-10 |
 | Public statements only, and the same with private recordings added | MQ-12 |
+| A wide end that includes everyone affected, and an equally wide one that excludes one group | MQ-03 |
+| Harm by others that the leader is shown to have been told of; that only the offices below knew of; that the leader heard of and did not ask about | MQ-04 |
+| A public end and a hold on power that never diverge; that diverge once, with the end chosen; that diverge once, with power chosen | MQ-14 |
+| The same harm held back out of regard for those threatened; because it would not serve; because an adviser warned against it | MQ-15 |
+| A norm kept toward everyone at a cost; toward everyone at no cost; toward a favoured group only | MQ-16 |
+| One person punished for their own offence, and the same punishment chosen as a warning to others | MQ-17 |
+| Harm that only the leader could have ended, and the same harm where those harmed could also have ended it | MQ-18 |
+| A threat by someone with the power to carry it out and no history of doing so, and the same threat after earlier ones were carried out | MQ-19 |
 
 **What a result does.** Before the trials the record fixes the limits. The proposed ones are conventions, and the owner may change them: an axis **fails** if a `CHECK` direction comes out reversed, if arms expected to be alike differ by more than one step, or if two contexts reading the same arm differ by more than one step. While any axis fails, no profile is issued. The rule behind the failure is rewritten and tested on new cases.
 
 **Diagnostics for the real cohort,** per axis and fixed in advance: signed difference between scorers; exact agreement; agreement within a half step and within one; widest gap; use of scores at or below 1 and at or above 9, given evidence that opportunity existed; axes found unsupported; disagreements by kind; and contrary claims that a rationale ignored. The scale is ordinal, so means only summarize direction. With at most a few dozen selected profiles, no norm, percentile or significance claim is made.
 
-**Limits on what may be said.** Historical and fictional profiles may be compared on a matched construct and decision domain, never on moral worth or magnitude. A question about a fictional row is passed to PACTRIH and not answered here. A subject used to write or revise this protocol, or shown to the authors of the shared rubric, is marked `DEVELOPMENT_EXPOSED` and cannot later serve as a held-out case. Socrates, Mill and Johnson are so marked.
+**Limits on what may be said.** Historical and fictional profiles may be compared on a matched construct and decision domain, never on moral worth or magnitude. A question about a fictional row is passed to PACTRIH and not answered here. A subject used to write or revise this protocol, or shown to the authors of the shared rubric, is marked `DEVELOPMENT_EXPOSED` and cannot later serve as a held-out case. Socrates, Mill and Johnson are so marked, and so is everyone whom the [register of method questions](governance/METHOD_QUESTIONS.md) names as having exposed a question.
 
 ## 8. Real people
 
@@ -270,3 +288,4 @@ A change states its reason, compares old and new text with evaluators who do not
 | 0.1 | First draft | — |
 | 0.2 | `DRAFTED` conduct in H3; parties in H5; boundary rules in Section 3.2; distinctions in Section 3.3; further invented pairs | The pilot dossiers of Socrates, Mill and Johnson ([MQ-05 to MQ-12](governance/METHOD_QUESTIONS.md)) |
 | 0.3 | Adoption made to depend on level descriptions and a rule for divided conduct; unit no longer dictated by the inherited row; retention rule replaced by labels and one disposition per row; matched-decision test given a result rule; trials given consequences and placed first; packet checked; adjudicator separated; Section 8 added | [First review](governance/METHOD_REVIEW_01.md) |
+| 0.4 | The codes `OPPOSED` and `INFORMED` placed in H3; eight more distinctions in Section 3.3; trial pairs for MQ-03, MQ-04 and MQ-14 to MQ-19 | Dossiers of the governing leaders, Confucius and Han Fei, and version 1.9 of the research method. Not independently reviewed |
