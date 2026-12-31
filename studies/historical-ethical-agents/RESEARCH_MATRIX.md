@@ -31,7 +31,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 4 | [Confucius (Kongzi)](subjects/confucius/05_MONOGRAPH.md) | 551-479 BCE (traditional) | No | Closed | 44 | 92 | 45, none rejected; all answered. Closed after two checks, two readings of the repaired wording and the integrator's reading of the last changes | The man on two questions only (unwelcome counsel, force for a ruler). Five portraits as portraits. The sayings as thought |
 | 4 | [Han Fei](subjects/han-fei/05_MONOGRAPH.md) | c.280-233 BCE | No | Closed | 47 | 75 | 41, none rejected; all answered. Closed after two checks and a reading of the repaired wording | The man: no agent-level work. Core chapters: articulated thought only. Shiji 63: a portrayal, and a thin one |
 | 4 | [Ashoka](subjects/ashoka/05_MONOGRAPH.md) | r. c.268-232 BCE | No | Closed | 44 | 74 | 48, none rejected; all answered. Closed after two checks and a reading of the repaired wording | The reign as inscribed: five questions with limits, two without evidence (promises kept at a cost, use of people). Edicts as thought. Two legends as portraits |
-| 4 | Marcus Aurelius | 121-180 | No | Integrated | 50 | 109 | 58, none rejected; all answered. Three checks and a reading of the repaired wording; its changes are being read once more | — |
+| 4 | [Marcus Aurelius](subjects/marcus-aurelius/05_MONOGRAPH.md) | 121-180 | No | Closed | 50 | 109 | 58, none rejected; all answered. Closed after three checks and two readings of the repaired wording | The emperor, 161-180: all seven questions with limits. The Meditations as thought, silent on serious harm |
 | 5 | [Thomas Aquinas](subjects/thomas-aquinas/05_MONOGRAPH.md) | c.1225-1274 | No | Closed | 34 | 109 | 48, none rejected; all answered. Closed after two checks and a reading of the repaired wording | The man: six questions with limits, one without evidence (use of people). The Summa as thought. His other works can be cited one by one |
 | 5 | Ibn Khaldun | 1332-1406 | No | Integrated | 29 | 109 | 38, none rejected; all answered. Second check running | — |
 | 5 | Niccolò Machiavelli | 1469-1527 | No | Integrated | 52 | 122 | 39, none rejected; all answered. Closing check running | — |
@@ -95,8 +95,8 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Ashoka | `hist:ashoka@reign-as-inscribed` | Agent | Supported with limits |
 | Ashoka | `hist:ashoka@northern-avadanas` | Representation | Portrait only |
 | Ashoka | `hist:ashoka@pali-chronicles` | Representation | Portrait only |
-| Marcus Aurelius | `hist:marcus-aurelius@meditations` | Thought | Proposed |
-| Marcus Aurelius | `hist:marcus-aurelius@emperor-161-180` | Agent | Proposed |
+| Marcus Aurelius | `hist:marcus-aurelius@meditations` | Thought | Thought only |
+| Marcus Aurelius | `hist:marcus-aurelius@emperor-161-180` | Agent | Supported with limits |
 | Thomas Aquinas | `hist:thomas-aquinas@recoverable-person` | Agent | Supported with limits |
 | Thomas Aquinas | `hist:thomas-aquinas@summa-theologiae` | Thought | Thought only |
 | Thomas Aquinas | `hist:thomas-aquinas@works-outside-the-summa` | Thought | Address only |
