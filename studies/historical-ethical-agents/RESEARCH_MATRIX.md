@@ -21,7 +21,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 1 | [Socrates](subjects/socrates/05_MONOGRAPH.md) | c.470-399 BCE | No | Closed | 66 | 80 | 34, none rejected; all answered. Second check passed | Portraits as portraits. The man on two questions only; no full profile |
 | 1 | [John Stuart Mill](subjects/john-stuart-mill/05_MONOGRAPH.md) | 1806-1873 | No | Closed | 54 | 108 | 24, one rejection; all answered. Closed after a fourth check | Agent-level work outside office; years in office cannot be judged; thought separately |
 | 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/05_MONOGRAPH.md) | 1908-1973 | Yes | Closed | 77 | 100 | 33, none rejected; all answered. Closed after a fifth check | Presidency: six questions supported, self-examination with limits. Career: limited throughout |
-| 2 | Abraham Lincoln | 1809-1865 | Yes | Integrated | 53 | 122 | 42, one supporting citation rejected; all answered. Not closed after a second check | — |
+| 2 | [Abraham Lincoln](subjects/abraham-lincoln/05_MONOGRAPH.md) | 1809-1865 | Yes | Closed | 54 | 122 | 42, one supporting citation rejected; all answered. Closed after a third check | Presidency 1861-1865: four questions supported, three with limits. Public life: one supported, the rest with limits |
 | 2 | [Deng Xiaoping](subjects/deng-xiaoping/05_MONOGRAPH.md) | 1904-1997 | Yes | Closed | 96 | 107 | 27, none rejected; all answered. Closed after a second check | Leadership 1978-1992: five questions supported, self-examination and use of people with limits. Career: limited throughout |
 | 2 | [Margaret Thatcher](subjects/margaret-thatcher/05_MONOGRAPH.md) | 1925-2013 | Yes | Closed | 83 | 93 | 28, none rejected; all answered. Closed after a second check | Premiership 1979-1990: three questions supported, four with limits. Career: two supported, use of people not supported, the rest with limits |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 102 | 57, none rejected; all answered. Closing check needed | — |
@@ -67,8 +67,8 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | John Stuart Mill | `hist:john-stuart-mill@public-life-1823-1873` | Agent | Supported with limits |
 | Lyndon B. Johnson | `hist:lyndon-b-johnson@public-career-1937-1969` | Agent | Supported with limits |
 | Lyndon B. Johnson | `hist:lyndon-b-johnson@presidency-1963-1969` | Phase | Supported |
-| Abraham Lincoln | `hist:abraham-lincoln@public-life-1832-1865` | Agent | Proposed |
-| Abraham Lincoln | `hist:abraham-lincoln@presidency-1861-1865` | Phase | Proposed |
+| Abraham Lincoln | `hist:abraham-lincoln@public-life-1832-1865` | Agent | Supported with limits |
+| Abraham Lincoln | `hist:abraham-lincoln@presidency-1861-1865` | Phase | Supported |
 | Deng Xiaoping | `hist:deng-xiaoping@party-career-1927-1992` | Agent | Supported with limits |
 | Deng Xiaoping | `hist:deng-xiaoping@paramount-leadership-1978-1992` | Phase | Supported |
 | Margaret Thatcher | `hist:margaret-thatcher@public-career-1959-1990` | Agent | Supported with limits |
