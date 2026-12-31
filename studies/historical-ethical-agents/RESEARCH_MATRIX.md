@@ -26,7 +26,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 2 | [Margaret Thatcher](subjects/margaret-thatcher/05_MONOGRAPH.md) | 1925-2013 | Yes | Closed | 83 | 93 | 28, none rejected; all answered. Closed after two checks, three readings of the repaired wording and the integrator's reading of four of the last changes | Premiership 1979-1990: three questions supported, four with limits. Career: two supported, use of people not supported, the rest with limits |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 103 | 57, none rejected; all answered. Second check needed | — |
 | 3 | [Fidel Castro](subjects/fidel-castro/05_MONOGRAPH.md) | 1926-2016 | Yes | Closed | 94 | 120 | 30, none rejected; all answered. Closed after two checks, two source-rights repairs and two readings of the repaired wording | Government 1959-2008: four questions supported, three with limits. Insurgency: two cannot be answered. Career: limited throughout |
-| 3 | Idi Amin | c.1925-2003 | Yes | Integrated | 47 | 133 | 78: two not used and five adopted in part for want of a lawful source, the rest adopted. Closing check and one reading of the repaired wording done; 17 of 133 claims are being read once more | — |
+| 3 | [Idi Amin](subjects/idi-amin/05_MONOGRAPH.md) | c.1925-2003 | Yes | Closed | 47 | 133 | 78: two not used and five adopted in part for want of a lawful source, the rest adopted. Closed after a closing check on all claims and two readings of the repaired wording | Four questions supported; ends, self-examination and use of people with limits |
 | 3 | [Adolf Hitler](subjects/adolf-hitler/05_MONOGRAPH.md) | 1889-1945 | Yes | Closed | 95 | 123 | 46, none rejected; all answered. Closed after two checks, two readings of the repaired wording and the integrator's reading of four of the last changes | Political career 1919-1945: five questions supported, two with limits |
 | 4 | [Confucius (Kongzi)](subjects/confucius/05_MONOGRAPH.md) | 551-479 BCE (traditional) | No | Closed | 44 | 92 | 45, none rejected; all answered. Closed after two checks, two readings of the repaired wording and the integrator's reading of the last changes | The man on two questions only (unwelcome counsel, force for a ruler). Five portraits as portraits. The sayings as thought |
 | 4 | [Han Fei](subjects/han-fei/05_MONOGRAPH.md) | c.280-233 BCE | No | Closed | 47 | 75 | 41, none rejected; all answered. Closed after two checks and a reading of the repaired wording | The man: no agent-level work. Core chapters: articulated thought only. Shiji 63: a portrayal, and a thin one |
@@ -78,7 +78,7 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Fidel Castro | `hist:fidel-castro@political-career-1953-2008` | Agent | Supported with limits |
 | Fidel Castro | `hist:fidel-castro@insurgency-1953-1958` | Phase | Supported with limits |
 | Fidel Castro | `hist:fidel-castro@government-1959-2008` | Phase | Supported |
-| Idi Amin | `hist:idi-amin@rule-1971-1979` | Agent | Proposed |
+| Idi Amin | `hist:idi-amin@rule-1971-1979` | Agent | Supported |
 | Adolf Hitler | `hist:adolf-hitler@political-career-1919-1945` | Agent | Supported |
 | Confucius (Kongzi) | `hist:confucius@analects` | Representation | Portrait only |
 | Confucius (Kongzi) | `hist:confucius@analects-sayings` | Thought | Thought only |
