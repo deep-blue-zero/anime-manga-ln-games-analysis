@@ -693,3 +693,45 @@ Open are above all: why places that had been accepted were attacked; whether the
 A quarter of 26 is 6.5, so seven material corrections would have kept the dossier open. If the two borderline cases among the four were counted as PRECISION, the second figure would be 2 (8 percent). If WYM-C088 were counted as MATERIAL, it would be 5 (19 percent). The verdict does not depend on either. Nearly half of the repaired claims needed another touch all the same, and three of the four material faults lay in the claims with which D.9 had told a later reader to begin. The rates describe how often the wording was wrong at this reading. They are not an estimate of what a specialist would find.
 
 **Verdict: CLOSED.** Fewer than a quarter of the 26 claims needed a material correction. WYM-C026 remains CONTESTED: what Wang meant by the first of the four sentences, and how he judged between the two pupils. Two claims outside the 26 carry the same mark in the ledger and were not tested here: WYM-C065, on the messengers sent out in 1519 to be caught, and WYM-C099, on his last words. The account still has had no human and no specialist reader.
+
+## Part F. Reading of repaired wording, 31 December 2026
+
+A sixth context of the same family of language models read what Part E had changed and what rests on it. It took no part in the earlier work, and it is neither a human nor a specialist reader. It does not sort its corrections by weight.
+
+### What was read
+
+- **The list (14 claims).** WYM-C039, WYM-C043, WYM-C052, WYM-C077, WYM-C088, WYM-C091, WYM-C095, WYM-C101 to WYM-C105, WYM-C110 and WYM-C112. The integrator counted twelve and WYM-C091. WYM-C077 is added, because Part E changed two sentences of file 06 that rest on it.
+- **Opened beside it (11 claims).** Behind other sentences that Part E changed: WYM-C037, WYM-C042, WYM-C044, WYM-C050, WYM-C073, WYM-C074, WYM-C092, WYM-C111. Contested, and named in the task: WYM-C026, WYM-C065, WYM-C099.
+- **Sentences.** All that Part E changed in files 01, 02, 03, 05 and 06, and all in 05 and 06 that cite one of the 25 claims.
+- **Sources.** The *Complete Works* of 1572, with the *Siku* copy for missing characters; Tian Rucheng; *Ming shi* 195 and 317; the gazetteer extract; page images of the emperor's two answers. Read whole: the order of 12 April 1528, the memorial of 3 May, the report of victory, the proclamation of 1517. The dates were calculated again.
+
+### What was changed
+
+| Claim | What was wrong | What stands now | Source; place |
+| --- | --- | --- | --- |
+| WYM-C037 | The irregular demand that he defended seemed still in force | "By then past" | "今急難已過" ("the emergency is now past"; CW 28); 05, 4.2 |
+| WYM-C042 | Of former followers only orders to spare them were named | By his reports several thousand were settled | "俱經審驗安插復業" ("all examined, settled and back at work"; CW 9); 06, 2 H |
+| WYM-C052 | (1) His answer to Gu stopped before it turned. (2) "Old in evil"; "each time". (3) He "decided who was sincere" | (1) He grants that failed government and bad customs led to this and sees no quick cure. Not killing such people but settling them is hard, and keeping to it harder. (2) "Set in evil"; "again and again". (3) "Who was hardened" | "非處之為難而處之者能久於其道之為難也" ("nor is it settling them that is hard, but that whoever settles them can keep to that course for long"; CW 27); 05, 4.3; 03; for (3) 06, 5 |
+| WYM-C065 | The death of the couriers of 1519 stood as a fact | "By one account" | An aide's memory has them killed (CW 38); Huang Wan does not say (CW 37); 01, 3 |
+| WYM-C095 | Tian Rucheng had the south of the gorge calmer "for a time" and the north "worse" | His own words | "自是峽南稍平而峽以北遞起" ("from then on the south of the gorge was somewhat calmer, while north of it one rising followed another"; juan 2); 03; 02, 4.14 |
+| WYM-C102 | What is reported of the third exempted place was left out | A petition names Shima too | "近雖誅剿" ("though lately put to the sword"; CW 18); 05, 4.8 |
+| WYM-C103 | (1) He told the throne that he had sent troops against "the accepted villages". (2) He reported "afterwards", without a date | (1) But not that they had been accepted. (2) "In 1528" | Memorial of 3 May (CW 15); his plan of 1517 went to the throne beforehand (CW 10); (1) 06, 2 C; (2) 05, 7, and 06, 5 |
+| WYM-C104 | (1) Of 1519 the emperor was quoted only from after his "but". (2) The ministries' second reason for leaving Wang his title, and the emperor's reluctance, were left out | (1) The words before it. (2) Both | (1) "功固可錄但" ("the merit may indeed be recorded, but"). (2) "以彰國家之大信" ("to show the great good faith of the state"); "本當追奪" ("ought by rights to be taken back"; *Veritable Records*, juan 98); 03 |
+| WYM-C110 | (1) The governor of Huguang "was to" leave no living mouth, as if ordered. (2) The poem after Litou "celebrates" the victory | (1) Wang asks him. (2) It "opens with" the victory | (1) "合咨貴院煩將" ("I write to ask your office to"; CW 30). (2) One couplet of four (CW 20); 05, 6 |
+| WYM-C112 | The proclamation of 1517 "adds habits hard to change", as if stated of the men | It puts the case, and leaves such men their choice under threat of war | "若習性已成難更改動亦由爾等任意為之" ("if your habits are already formed and hard to change, that too is left to you, to do as you please"; CW 16); 03; 05, 5; 02, 7 |
+
+For WYM-C042 and WYM-C065 only a sentence of file 06 or 01 was at fault. WYM-C037 is now marked CORRECTED in the ledger. Old wording is in `revision`. In the other 15 claims nothing had to change.
+
+File 05 tells both sides of the three contested claims and leaves WYM-C050 open. The sentences that carry its thesis (Sections 1, 5, 6 and 8) say what the ledger now says.
+
+**Seen and not used.** Wang's memorial of 31 May 1520, with the censor Tang Long, says of the two counties at Nanchang "官兵破圍傷殘未蘇" ("the government troops broke through, and the wounds are not yet healed"; CW 13). It expresses no regret, so the negative in file 05, Section 6, stands.
+
+### What could not be opened
+
+Nothing on the list. No new source was fetched. What D.8 names is still unopened.
+
+### Wording that only its writer has read
+
+Ten claims carry it, at the places in the table: WYM-C037, WYM-C042, WYM-C052, WYM-C065, WYM-C095, WYM-C102, WYM-C103, WYM-C104, WYM-C110 and WYM-C112. So do the sentences on checks in file 06 (head and Section 8), ten notes in `revision`, and this part.
+
+File 05 had 12,016 words by `wc -w` before this reading and has 12,103 after it.
