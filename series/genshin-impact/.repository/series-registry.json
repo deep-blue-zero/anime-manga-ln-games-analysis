@@ -1,0 +1,16 @@
+{
+  "series_id": "genshin-impact",
+  "stable_slug": "genshin-impact",
+  "canonical_title": "Genshin Impact",
+  "media": [
+    "GAME"
+  ],
+  "repository_path": "series/genshin-impact/",
+  "canonical_entrypoint": "series/genshin-impact/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "G5_T03_FURINA_MONOGRAPH_V1_COMPLETE",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Versioned Genshin Impact game project with separate story and character missions; it also holds Furina V1, an independent single-character monograph corpus bounded to game version 7.0.0."
+}
