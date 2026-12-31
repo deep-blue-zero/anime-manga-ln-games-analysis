@@ -19,7 +19,7 @@ This file says which later judgements the evidence could bear. It makes none of 
 
 | Unit | Kind | What the evidence supports |
 | --- | --- | --- |
-| `hist:socrates@recoverable-person` | HA | Agent-level work on two questions only: keeping to a duty at a cost, and refusing to carry out two unlawful killings. No general profile |
+| `hist:socrates@recoverable-person` | HA | Agent-level work on two questions only: keeping to a duty at a cost, and refusing to take part in two unlawful killings. No general profile |
 | `hist:socrates@plato-early-dialogues` | HR | A portrayal, with articulated argument inside it. Not the man |
 | `hist:socrates@xenophon-memorabilia` | HR | A portrayal. Not the man |
 | `hist:socrates@aristophanes-clouds` | HR | A portrayal, hostile and comic, usable on a few questions |
@@ -47,7 +47,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 **Witnesses and parties.** Plato and Xenophon are two families and one party. The accusers are known through Xenophon's replies. Comedy, court speakers and Aristotle are outside the circle and support few acts. Thucydides, who tells of the campaigns, does not name him, and the *Constitution of the Athenians*, which tells of the generals' trial, mentions no dissenting president (01, section 5).
 
 **P: NOT_SUPPORTED.**
-- *For.* He warned Xenophon of a danger and advised him (SOC-C029). The rescue of Alcibiades (SOC-C013) is contested, and the ransom of Phaedo (SOC-C028) is late.
+- *For.* He saw a danger to Xenophon and advised him (SOC-C029). The rescue of Alcibiades (SOC-C013) is contested, and the ransom of Phaedo (SOC-C028) is late.
 - *Against.* He said that relatives and friends are valued for the good they do (SOC-C025). No account says that he warned Leon (SOC-C008). A hostile life reports ugly anger (SOC-C027).
 - *Witnesses.* Xenophon alone for the first of each group. One conversation and one reported saying point in different directions.
 - *Room to act otherwise.* Clear with Xenophon. Unknown for Leon, because no source says whether a warning was possible.
@@ -55,7 +55,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 **A: NOT_SUPPORTED.**
 - *For.* After reproving Xenophon he left the matter as the young man had settled it with the god (SOC-C029). He had a reputation for not stating his own answer (SOC-C075).
-- *Against.* He questioned people who had not asked for it (SOC-C016). He criticised the lot (SOC-C024). He turned down the escape that friends had arranged (SOC-C021), though that choice concerned his own life.
+- *Against.* He questioned people who had not asked for it (SOC-C016). He criticised the lot (SOC-C024). He turned down the escape that friends offered (SOC-C021), though that choice concerned his own life.
 - *Witnesses.* Friends, with comedy in support of the public talk.
 - *Room to act otherwise.* Constant, but no particular occasion is recorded.
 - *Untested.* No source outside the dialogues tells of a person who refused him, and of what he then did.
@@ -76,21 +76,21 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* Any public end pursued outside conversation.
 
 **R: NOT_SUPPORTED.**
-- *For.* He had a reputation for asking and not answering, which Xenophon denies (SOC-C075). Aristippus answered a remark of Plato's that he thought too confident by saying that Socrates did nothing of the kind (SOC-C079, weak).
+- *For.* He had a reputation for asking and not answering, which Xenophon denies (SOC-C075). Aristippus answered a remark of Plato's that he thought too confident, with the words "our companion, at any rate, nothing of the kind", meaning Socrates (SOC-C079, weak).
 - *Against.* His defence was proud (SOC-C073). No source read shows him asking what part he had in what Critias and Alcibiades did (SOC-C018).
 - *Witnesses.* Friends, who had reason to leave out an admission.
 - *Room to act otherwise.* The accusation about Critias was an occasion. Plato gives him a denial and a challenge to the accusers (*Apology* 33a-34b). What the man replied is not known.
 - *Untested.* Whether he ever acknowledged a fault toward a particular person (SOC-C078). Silence in defence literature is not evidence that he did not.
 
 **I: NOT_SUPPORTED.**
-- *For.* The saying about useful relatives (SOC-C025). Whether he lived on gifts is disputed (SOC-C015).
-- *Against.* Refusals of fees (SOC-C015, contested), of Archelaus (SOC-C068, weak) and of slaves from Charmides (SOC-C028, weak); a rebuke to Critias for using a boy (SOC-C076, weak).
+- *For.* The saying about useful relatives (SOC-C025). Whether he took fees is disputed (SOC-C015).
+- *Against.* Refusals of fees (SOC-C015, contested), of Archelaus (SOC-C068, weak) and of slaves from Charmides (SOC-C028, weak); a rebuke to Critias for pursuing a boy (SOC-C076, weak).
 - *Witnesses.* Comedy and friends contradict each other on fees.
 - *Room to act otherwise.* Not recorded.
 - *Untested.* Every relation in which he had power over someone.
 
 **H: SUPPORTED_WITH_LIMITS.**
-- *For.* He fought in the city's wars (SOC-C012). He accepted a death that left small children (SOC-C020, SOC-C021). Leon was seized after he had gone home, and no word of protest or warning is reported (SOC-C008).
+- *For.* He fought in the city's wars (SOC-C012). He accepted a death that left small children (SOC-C020, SOC-C021). Leon was seized after he had gone home, and no early account reports a word of protest or warning (SOC-C008).
 - *Against.* He would not help to condemn the generals unlawfully (SOC-C004) or to fetch Leon (SOC-C007).
 - *Witnesses.* One party for the refusals; an outside witness for Leon's death (SOC-C006).
 - *Room to act otherwise.* Real, and shown by what others did.
@@ -108,12 +108,12 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 | Construct | For | Against or limiting | Room to act otherwise | Untested | Support |
 | --- | --- | --- | --- | --- | --- |
 | P | The rule against harm covers every human being (SOC-C030). Crito is a partner in deciding (SOC-C035). An enslaved boy is shown to reason (SOC-C037). Courtesy to the prison attendant (SOC-C047). Women's virtue is argued to be the same (SOC-C045) | The boy is a demonstration (SOC-C037). Xanthippe is sent away (SOC-C038). A hired man's low standing counts (SOC-C046). Slavery is accepted (SOC-C044). Women are a byword for weakness (SOC-C045) | Present in each scene | Help to someone of low standing at a cost to himself | SUPPORTED, if argument and scene are both kept |
-| A | He wants agreement and invites refutation (SOC-C035, SOC-C032) | He will question people whether they wish it or not (SOC-C034). Consent is asked of the owner (SOC-C037). His sons are discussed and not consulted (SOC-C039). He doubts the many as judges (SOC-C042) | Present; others could walk away and some do | What he owes to someone who has clearly refused to be examined | SUPPORTED_WITH_LIMITS |
+| A | He wants agreement and invites refutation (SOC-C035, SOC-C032) | He will not let a person who claims to care for his soul go unexamined (SOC-C034). Consent is asked of the owner (SOC-C037). His sons are discussed and not consulted (SOC-C039). He doubts the many as judges (*Crito* 47a-48a) | Present; others could walk away and some do | What he owes to someone who has clearly refused to be examined | SUPPORTED_WITH_LIMITS |
 | C | He keeps a principle, and stays, at the cost of his life (SOC-C030, SOC-C039) | The *Apology* and the *Crito* pull apart on obedience (SOC-C031). He leaves his household to others (SOC-C039, SOC-C040) | Explicit: escape, silence, exile and pleading are all named | A command to do wrong that comes from a lawful court | SUPPORTED, with the conflict between the two texts left open |
-| T | Service to the city is said to order his life (SOC-C040), and he examines strangers as well as citizens (SOC-C034) | He keeps out of public politics (SOC-C041). His followers are the sons of the rich (*Apology* 23c). Some suspect the motive (SOC-C043) | He explains why he chose private over public action | Whether the service did good in the eyes of those served | SUPPORTED_WITH_LIMITS: he states the purpose himself, in his defence |
+| T | Service to the god and the city is said to order his life (SOC-C040), and he examines strangers as well as citizens (SOC-C034) | He keeps out of public politics (SOC-C041). His followers are the sons of the rich (*Apology* 23c). Some suspect the motive (SOC-C043) | He explains why he chose private over public action | Whether the service did good in the eyes of those served | SUPPORTED_WITH_LIMITS: he states the purpose himself, in his defence |
 | R | He includes himself in the examination and denies knowledge (SOC-C032). He blames himself for the course of some arguments, and he asks Callicles to correct any fault in his life (*Gorgias* 488a; SOC-C033) | He names no fault at his trial, and none to Callicles (SOC-C033). He is sure that examining people benefits them (SOC-C036), and explains the failures of some by their leaving him (*Theaetetus* 150e) | The accusations of 399 are an occasion, and he denies them | A wrong done to a person. The *Phaedrus* has an error against a god (05, section 6.1) | SUPPORTED_WITH_LIMITS: good for beliefs, almost nothing for conduct |
 | I | The slave serves a demonstration for Meno (SOC-C037). He is accused of false love and feigned ignorance (SOC-C043) | He declines what Alcibiades offers (SOC-C043). He takes no fees (*Apology* 31b-c) | Present with Alcibiades and Meno's slave | A case in which using someone would gain him something he needs | SUPPORTED_WITH_LIMITS |
-| H | Distress to those examined is accepted as good for them (SOC-C036). A cost to his sons is accepted (SOC-C039). In *Republic* 5 foreigners may be enslaved (SOC-C044) | Never harm, never return wrong (SOC-C030). Little anger at his judges, beside a harsh prediction (SOC-C047) | Real in the *Crito*, where the rule costs him his life | War and punishment, which the *Crito* leaves unexplained (51b) | SUPPORTED |
+| H | Distress to those examined is accepted as good for them (SOC-C036). A cost to his sons is accepted (SOC-C039). In *Republic* 5 the ban on enslaving covers Greeks only (SOC-C044) | Never harm, never return wrong (SOC-C030). Little anger at his judges, beside a harsh prediction (SOC-C047) | Real in the *Crito*, where the rule costs him his life | War and punishment, which the *Crito* leaves unexplained (51b) | SUPPORTED |
 
 **Groups worth keeping apart.** These are not phases. The defence, prison and death (*Apology*, *Crito*, *Phaedo*) hold nearly all the decisions. The conversations hold nearly all the treatment of other people. Results drawn from one group alone will look different, and a later study should report both.
 
@@ -125,13 +125,13 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 | Construct | For | Against or limiting | Room to act otherwise | Untested | Support |
 | --- | --- | --- | --- | --- | --- |
-| P | Practical help to Aristarchus and Crito (SOC-C053, SOC-C072). A mother's labour is recognized (SOC-C055). A master and a traveller are corrected over slaves (SOC-C052). Theodote answers for herself (SOC-C071) | People are weighed by usefulness (SOC-C053). Workers in the Assembly are scorned (SOC-C050). The beating of slaves passes without comment (SOC-C070) | Present in each conversation | The women, the slaves and the pupils who left are not heard | SUPPORTED_WITH_LIMITS |
+| P | Practical help to Aristarchus and Crito (SOC-C053, SOC-C072). A mother's labour is recognized (SOC-C055). A master is corrected over a slave (SOC-C052). Theodote answers for herself (SOC-C071) | People are weighed by usefulness (SOC-C053). Workers in the Assembly are scorned (SOC-C050). The beating of slaves passes without comment (SOC-C070) | Present in each conversation | The women, the slaves and the pupils who left are not heard | SUPPORTED_WITH_LIMITS |
 | A | The plan is to be proposed to the women (SOC-C053). Theodote chooses (SOC-C071). People could leave, and did (SOC-C056) | The women are to be set to work by authority as well (SOC-C053). Knowledge outranks the people's choice (SOC-C050). The youth in the Critias story is spoken about (SOC-C057) | Present | A person who rejects his advice and is met again | SUPPORTED_WITH_LIMITS |
 | C | Justice is keeping the law, and the refusals show it (SOC-C048). Duty to parents (SOC-C055) | Xenophon tells the refusals in his own voice, and the figure is not shown deciding (SOC-C048) | Stated for the refusals and the prison | A law that he thinks unjust | SUPPORTED |
 | T | Good to all who came, without fee (SOC-C049). He serves the city by training others for politics (SOC-C060) | Most of the help shown goes to friends and well-placed young men. The general claim is Xenophon's summary | He explains why he does not take part himself (SOC-C060) | Service to people who could give nothing back | SUPPORTED_WITH_LIMITS |
-| R | He says that he has always considered right and wrong (SOC-C080, contrary evidence) | He says that he never wronged anyone and that no one has lived better (SOC-C080, SOC-C059). The one concession about his teaching is Xenophon's (SOC-C058) | The trial and the Critias question are occasions | A serious fault put to him by a friend. Three are put lightly in the *Symposium* (2.10, 4.27, 8.5), and he turns each aside with a pleasantry | SUPPORTED_WITH_LIMITS: a defence would omit an admission |
-| I | Usefulness as the measure of ties (SOC-C053). His wife is compared to a horse kept for practice (SOC-C054). A poor man is kept as a guard against lawsuits (SOC-C072). Lovers are to be caught (SOC-C071). Good handling of slaves is good management (SOC-C052) | He objects to the use of a boy for pleasure (SOC-C057). Archedemus is treated well and becomes a friend (SOC-C072) | Present; other advice was possible | Whether he would use someone against that person's interest | SUPPORTED_WITH_LIMITS |
-| H | Harming enemies is praised, and enslaving an unjust city is granted to be just (SOC-C051). Humbling Euthydemus is a stage in teaching (SOC-C056). He foretells the ruin of an enemy's son (SOC-C059) | He refuses unlawful orders (SOC-C048) | Little: the remarks on enemies are made in passing and no enemy is present | An actual enemy in his power | SUPPORTED_WITH_LIMITS: sayings, not decisions |
+| R | He says that he has always considered right and wrong and done what was right (SOC-C080, contrary evidence) | He says that he never wronged anyone and that no one has lived better (SOC-C080, SOC-C059). The one concession about his teaching is Xenophon's (SOC-C058) | The trial and the Critias question are occasions | A serious fault put to him by a friend. Three are put lightly in the *Symposium* (2.10, 4.27, 8.5), and he turns each aside with a pleasantry | SUPPORTED_WITH_LIMITS: a defence would omit an admission |
+| I | Usefulness as the measure of ties (SOC-C053). His wife is compared to a horse kept for practice (SOC-C054). A poor man is kept as a guard against lawsuits (SOC-C072). Lovers are to be caught (SOC-C071). Good handling of slaves is good management (SOC-C052) | He objects to the pursuit of a boy for pleasure, as unworthy of a gentleman (SOC-C057). Archedemus is treated well and becomes a friend (SOC-C072) | Present; other advice was possible | Whether he would use someone against that person's interest | SUPPORTED_WITH_LIMITS |
+| H | Harming enemies is praised, and enslaving an unjust city is called just (SOC-C051). Humbling Euthydemus is a stage in teaching (SOC-C056). He foretells the ruin of an enemy's son (SOC-C059) | He refuses unlawful orders (SOC-C048) | Little: the remarks on enemies are made in passing and no enemy is present | An actual enemy in his power | SUPPORTED_WITH_LIMITS: sayings, not decisions |
 
 **Groups worth keeping apart.** The reply to the accusers (*Memorabilia* 1.1-2 and the *Apology*) and the conversations. The first is argued against known charges. The second is closer to a collection of advice.
 
@@ -170,7 +170,7 @@ All seven constructs are NOT_SUPPORTED. Each has at most one remark, and none sh
 | Construct | What is argued | What limits it | Question left open | Support |
 | --- | --- | --- | --- | --- |
 | P | No human being may be harmed (SOC-C030). Human goodness is one (SOC-C045) | Slavery is not questioned (SOC-C044) | Whether equal virtue brings equal standing | SUPPORTED_WITH_LIMITS |
-| A | Agreement must be sincere (*Crito* 49d). A citizen may persuade or must obey (51b) | Knowledge outranks the opinion of the many (SOC-C042, SOC-C050) | What is owed to a person who refuses and is wrong | SUPPORTED_WITH_LIMITS |
+| A | Agreement must be sincere (*Crito* 49d). A citizen may persuade or must obey (51b) | Knowledge outranks the opinion of the many (*Crito* 47a-48a, SOC-C050) | What is owed to a person who refuses and is wrong | SUPPORTED_WITH_LIMITS |
 | C | What has been justly agreed must be kept (*Crito* 49e). Obey the god before the court (SOC-C031) | The two texts are hard to reconcile (SOC-C031) | Disobedience to a lawful and unjust order | SUPPORTED_WITH_LIMITS |
 | T | Care for the souls of citizens is service to the god and the city (SOC-C040) | It is said by a defendant | Whether private care is enough when a city does wrong | SUPPORTED_WITH_LIMITS |
 | R | One must test one's own beliefs as well as others' (SOC-C032) | Applied to opinions | How a past wrong should be faced | SUPPORTED |
@@ -192,7 +192,7 @@ A later judgement on C or H for the man should be made twice, with and without t
 - An early report of a fault acknowledged to a person: R for the man could be opened.
 - Proof that Xenophon took his account of 406 from Plato: C would lose its second family.
 - Work by a specialist in Greek on the passages where the wording decides the claim: *Crito* 49b-d, *Memorabilia* 1.2.17, 2.3.14 and 4.2.15, *Rhetoric* 1398a24 and *Clouds* 757-773.
-- New evidence on five claims about the man that carry weight in Section 2: SOC-C073, SOC-C074, SOC-C075, SOC-C077 and SOC-C078. They were written after the audit, and the closing check (04, Part D) corrected all five without changing a grade. The second check (04, Part E) corrected four of them again, SOC-C074, SOC-C075, SOC-C077 and SOC-C078, and again no grade changed. Of the 23 claims tested in the second check, 4 needed a material correction (4 of 13 late corrections and none of ten further claims) and 5 a correction of precision (4 of 13 and 1 of ten). The readings of the Greek have still not been seen by a specialist.
+- New evidence on five claims about the man that carry weight in Section 2: SOC-C073, SOC-C074, SOC-C075, SOC-C077 and SOC-C078. They were written after the audit, and the closing check (04, Part D) corrected all five without changing a grade. The second check (04, Part E) corrected four of them again, SOC-C074, SOC-C075, SOC-C077 and SOC-C078, and again no grade changed. Of the 23 claims tested in the second check, 4 needed a material correction (4 of 13 late corrections and none of ten further claims) and 5 a correction of precision (4 of 13 and 1 of ten). A full reading (04, Part F) opened all 80 claims at source, because 11 of a sample of 20 would have misled a reader. It changed the wording of 48, 38 of them in the ledger itself, and no grade changed. The next reading (04, Part G) opened those 48 again and changed the wording of 16, and of two claims beside them, SOC-C008 and SOC-C013. Nine of these 18 were changed in the ledger itself, and no grade changed. A further reading (04, Part H) opened the 18 again and changed the wording of four, SOC-C008, SOC-C042, SOC-C044 and SOC-C046, the last of them in the ledger too. No grade changed. Four of the 80 claims (5 per cent) now carry wording that only its writer has read. The study closes a dossier when no more than one claim in ten does, so this one is closed. The readings of the Greek have still not been seen by a specialist.
 
 ## 10. Questions for the method register
 

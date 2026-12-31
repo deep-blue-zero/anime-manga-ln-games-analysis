@@ -319,3 +319,148 @@ The four material corrections are SOC-C018, SOC-C033, SOC-C075 and SOC-C078. SOC
 The sorting was made by the context that made the corrections. The two closest cases are SOC-C068 and SOC-C077. The result depends on them: if both were counted as material, the share would be 6 of 23, just over a quarter, and a further check would be due.
 
 **Verdict: CLOSED**, with SOC-C022, SOC-C031 and SOC-C063 left in dispute. Four of 23 claims needed a material correction, which is less than a quarter (method, version 1.5, Section 9).
+
+## Part F. Reading of repaired wording, 2026-12-31
+
+The reader took no earlier part in the dossier. The model family is the same as before. Parts A to E are unchanged.
+
+### F.1 What was read
+
+**List.** Part E changed the ledger entry of fifteen claims, or a sentence of 05 or 06 that rests on them. Ten are changed again: SOC-C018, SOC-C022, SOC-C031, SOC-C051, SOC-C063, SOC-C067, SOC-C068, SOC-C077, SOC-C078 and SOC-C079. Five stand: SOC-C008, SOC-C010, SOC-C033, SOC-C074 and SOC-C075. The integrator's twelve lack SOC-C008, SOC-C010 and SOC-C067, which are added because E.4 changed sentences of 05 that rest on them.
+
+**Sample.** Rule, written down first: the other 65 claims in the order of the SHA-256 digest of "socrates:last-reading:" plus the claim ID, first twenty. Eleven would have misled a reader: SOC-C015, SOC-C023, SOC-C036, SOC-C042, SOC-C044, SOC-C046, SOC-C061 and SOC-C070, and, only through a sentence of 05 or 06, SOC-C002, SOC-C021 and SOC-C052. Of the other nine, SOC-C030, SOC-C032, SOC-C039, SOC-C055 and SOC-C059 needed a repair and SOC-C001, SOC-C048, SOC-C049 and SOC-C069 none. The remaining 45 claims were therefore opened too, so that all 80 were read at source.
+
+Each sentence of 05 was also set beside the certainty and limits of the claim that it cites. Fourteen told as fact what the ledger calls a report, an inference or a disputed point.
+
+### F.2 What was changed
+
+The table gives the main points of 79 corrections. Semicolons separate the claims in a row. Earlier ledger wording is in `revision`.
+
+| Claims | Wrong | Now | Source |
+| --- | --- | --- | --- |
+| SOC-C002 | Hansen: politics "weighed heavily" with jurors | Probably raised; many may have been convinced | Cropp (SOC-S54) |
+| SOC-C003, SOC-C063, SOC-C073 | "Wrote no philosophy"; "much" is stock figure; manner of defence "firm" | None is known; how much is disputed; well supported | Diogenes 1.16; ledger limits |
+| SOC-C004, SOC-C006 | Motion to "condemn" all; Leon's identity certain | To "judge"; "usually taken as the same man" | *Hellenica* 1.7.9-10; Andocides 1.94 |
+| SOC-C011 | Gave up only because Theramenes asked | No help came and the threats grew | Diodorus 14.5.2-3 |
+| SOC-C012, SOC-C014 | Speakers' words given to Demochares; to a poet | Given to the speakers | Athenaeus 5.55; Eupolis fr. 352 |
+| SOC-C015, SOC-C017 | "No one ever paid him"; Aeschines cited for Alcibiades too | He exacted no fee, and Aristippus sent money; for Critias only | *Memorabilia* 1.2.60, Diogenes 2.65; Aeschines 1.173 |
+| SOC-C018, SOC-C021, SOC-C029, SOC-C051 | "Predicts", "ruined"; "arranged"; "warned"; "allows", "recognized" | Warns, "turned out ignorant"; offered; suspected; proposes, judged | *Gorgias* 519a, *Theaetetus* 150e; *Crito* 44e-46b; *Anabasis* 3.1.5; *Memorabilia* 4.2.15, 2.6.35 |
+| SOC-C022, SOC-C023, SOC-C041 | A proposal or a reason left out | One mina; loyalty to the laws; the divine sign | *Apology* 38b; *Memorabilia* 4.4.4; *Apology* 31c-d |
+| SOC-C025, SOC-C027 | Words "shocked people"; father "had met" him | His accuser attacked them; the son says so | *Memorabilia* 1.2.51-53; Porphyry in Cyril |
+| SOC-C030, SOC-C031, SOC-C035 | Conditions cut | "Unless he persuades"; "so far as he now believes" (both) | *Crito* 51b-c; 54d |
+| SOC-C032, SOC-C034 | Finishes alone; questions the unwilling | Asked to go on; examines whoever claims to care | *Gorgias* 505d-509c; *Apology* 29d-e |
+| SOC-C036 | No one who left admits a benefit | Alcibiades cannot deny his duty; some return | *Symposium* 216b, *Theaetetus* 151a |
+| SOC-C039, SOC-C045, SOC-C047, SOC-C050, SOC-C059, SOC-C067, SOC-C080 | Passages cut short | Missing halves added | *Phaedo* 116b; *Republic* 455e; *Apology* 41e; *Memorabilia* 3.9.10; Xenophon, *Apology* 30; *Gorgias* 525d; *Memorabilia* 4.8.4 |
+| SOC-C040, SOC-C077 | Service to the city | To the god, for the city | *Apology* 30a-31a |
+| SOC-C042 | *Protagoras* read as criticism | Contrary evidence; argument on Pericles added | *Protagoras* 319b-d, *Gorgias* 515e-516d |
+| SOC-C044 | Foreigners named for enslaving | The ban covers only Greeks | *Republic* 469b-c |
+| SOC-C046 | "He never asks" whether the death was a wrong | He asks, then lets it go | *Euthyphro* 9a-d |
+| SOC-C052, SOC-C070 | Traveller corrected over a slave; slaves locked up | Over his own weakness; stores locked | *Memorabilia* 3.13.6; 2.1.16 |
+| SOC-C055, SOC-C057, SOC-C076 | "Company" speaks; "using" a boy (both) | Antisthenes; pursuing him, unworthy of a gentleman | *Symposium* 2.10; *Memorabilia* 1.2.29 |
+| SOC-C061 | Son left to the two Arguments | Socrates offers to teach him; the speaker is disputed | *Clouds* 1105-1111, Starkie (SOC-S75) |
+| SOC-C064, SOC-C078, SOC-C079 | "Forms"; pardon asked only of Hippias; a verb supplied | Universals; also of Polus and Phaedrus; quoted without one | *Metaphysics* 1078b30; *Gorgias* 465e, *Phaedrus* 230d; *Rhetoric* 1398b31 |
+| SOC-C068 | Invitation told by two late writers | By five | Dio 13.30, Epictetus fr. 11, Libanius, *Declamation* 1.165 |
+| None: 05, sections 1; 5.2; 6.1 | No "particular wrong" named; "Neither writer" on Leon; "One passage" | No particular person; neither reason; "A passage" | *Phaedrus* 242c-243b; *Apology* 32c-d; *Clitophon* 407a |
+| None: 05, sections 6.2; 7; 9; 06, section 1 | "Reconciles", "arrogance"; "enjoying defeat"; "explains"; "carry out" killings | "Tries to", "proud tone"; "asking to be refuted"; "may explain"; "take part in" | *Memorabilia* 2.3, Xenophon, *Apology* 1-2; *Gorgias* 458a; jurors' reasons unrecorded; *Hellenica* 1.7.14-15 |
+
+### F.3 What could not be opened
+
+Beer's study of the speakers in the *Clouds*, known only through Starkie, and one dictionary page at Perseus, replaced by the open LSJ files. Dio's page failed the certificate check and was read over plain http. No specialist has seen the Greek.
+
+### F.4 Wording that only its writer has read
+
+Forty-eight claims. In the ledger (38): SOC-C011, SOC-C012, SOC-C014, SOC-C015, SOC-C017, SOC-C018, SOC-C022, SOC-C023, SOC-C029, SOC-C030, SOC-C031, SOC-C032, SOC-C034, SOC-C035, SOC-C036, SOC-C039, SOC-C040, SOC-C041, SOC-C042, SOC-C044, SOC-C045, SOC-C046, SOC-C047, SOC-C050, SOC-C051, SOC-C052, SOC-C055, SOC-C057, SOC-C059, SOC-C061, SOC-C064, SOC-C067, SOC-C068, SOC-C070, SOC-C077, SOC-C078, SOC-C079 and SOC-C080. In sentences of 01, 02, 05 or 06 only (10): SOC-C002, SOC-C003, SOC-C004, SOC-C006, SOC-C021, SOC-C025, SOC-C027, SOC-C063, SOC-C073 and SOC-C076.
+
+Also the eight sentences in the last two rows of the table and, in 01, the rows SOC-S66, SOC-S68 and SOC-S73 to SOC-S75 with the sentences on them. No grade, unit or date changed. One agency code did: SOC-C061 is now DIRECT.
+
+## Part G. Reading of repaired wording, 2026-12-31
+
+The reader took no earlier part in the dossier. The model family is the same as before. Parts A to F are unchanged.
+
+### G.1 What was read
+
+**List.** The 48 claims of F.4, the eight sentences that rest on no claim, and in 01 the rows SOC-S66, SOC-S68 and SOC-S73 to SOC-S75. The integrator's list is the same. One change of Part F had no line of its own: in 05, section 1, "the god and" was added before "his city". It is right (*Apology* 30a) and belongs with SOC-C040.
+
+**How.** For each claim: the page around every passage in Greek or Latin with the study's English, the modern studies that it cites, and every sentence of 01, 02, 05 and 06 that rests on it. File 05 was also read whole against the certainty and limits of its claims. No sample was asked for.
+
+**What stands.** Of the 48, 32 are unchanged, and so are the eight sentences and the rows SOC-S66, SOC-S68 and SOC-S75. On the integrator's points: the condition in SOC-C034 agrees with *Apology* 30a, 31b and 33a-b. SOC-C022, SOC-C063 and SOC-C073 are told with the certainty of their entries. SOC-C052 and SOC-C070 hold after the whole argument. The code DIRECT of SOC-C061 fits, because the drill (757-773) and the promise to the father (1151-1153) are the stage figure's own acts, whoever speaks 1105-1111.
+
+### G.2 What was changed
+
+| Claims | Wrong | Now | Source |
+| --- | --- | --- | --- |
+| SOC-C002 | Hansen: jurors "convinced", without saying of what | That he was a threat to the democracy | Cropp (SOC-S54) |
+| SOC-C006 | "As you all know" put with the killing | With the arrest | Andocides 1.94 |
+| SOC-C008 | No account has him protest over Leon | No early account; Dio has him openly revile the Thirty | Dio 43.8 |
+| SOC-C012, SOC-C013 | The denial given to Herodicus | To the speaker, who cites him on Delium | Athenaeus 5.55 |
+| SOC-C027 | 01: Spintharus "had met Socrates" | By his son's account | Porphyry in Cyril |
+| SOC-C031 | 05, 02: a citizen "must go" to war | Must persuade the city or go | *Crito* 51b-c |
+| SOC-C032 | "without a claim to knowledge"; "finishes the argument alone" | With little claim; goes on alone for a time | *Apology* 29b; *Gorgias* 505d-509c |
+| SOC-C042 | 05: the open Assembly, without his praise | He calls the Athenians wise | *Protagoras* 319b-d |
+| SOC-C044 | *Republic* 5 "says nothing for foreigners" | It calls them enemies by nature | *Republic* 470c, 471b |
+| SOC-C045 | "No better than women" as his own statement | As what a stranger might suppose | *Apology* 35a-b |
+| SOC-C046 | At 9a he asks about the death only | He asks for proof that all the gods think the death unjust and the son's prosecution right. He does not ask in his own name whether the death was a wrong. He lets Euthyphro off the proof, which would not show what is holy | *Euthyphro* 9a-d |
+| SOC-C051 | The examination goes on "to unsettle these definitions" | It revises only the half about friends; Euthydemus then trusts none of his answers | *Memorabilia* 4.2.17-19 |
+| SOC-C057, SOC-C076 | The insult told as fact, or as partly hearsay | "It is said"; what Xenophon himself tells is a rebuke | *Memorabilia* 1.2.29-30 |
+| SOC-C061 | 05 did not say that the speaker is disputed | It does | *Clouds* 1105-1111, Starkie (SOC-S75) |
+| SOC-C068 | A lost book of Antisthenes breaks the companions' silence | It may | Diogenes 6.18, Athenaeus 5.63 |
+| SOC-C077 | The accuser: he "formed two men who ruined the city" | They kept company with him and did the city the most harm | *Memorabilia* 1.2.12 |
+| None: 05, sections 3 and 7 | Nobody "questioning slavery"; he is "not shown asking" whether he harmed someone | Slavery itself; he never says in earnest that he wronged someone | *Republic* 469b-c; *Meno* 84b |
+| None: 02, section 3.7 | "a man who later said" that no one may be harmed | "Who in Plato later says" it | *Crito* 49c; SOC-C074 |
+| None: 01, rows SOC-S73, SOC-S74 | Two passages now cited were not listed | Dio 43.8 and Epictetus 4.1.160 added | The files named there |
+
+SOC-C008 and SOC-C013 stand beside changed sentences and are not among the 48. No grade, unit, date or agency code changed. Earlier ledger wording is in `revision`.
+
+### G.3 What could not be opened
+
+Nothing that the 48 claims cite was refused. Hansen, Waterfield, Vlastos, Beversluis, Ober, Griswold and Konstan are known through reviews only, Beer through Starkie. No specialist has seen the Greek.
+
+### G.4 Wording that only its writer has read
+
+Eighteen of the 80 claims. In the ledger (9): SOC-C006, SOC-C008, SOC-C013, SOC-C044, SOC-C045, SOC-C046, SOC-C051, SOC-C068 and SOC-C077. In sentences of 01, 02 or 05 only (9): SOC-C002, SOC-C012, SOC-C027, SOC-C031, SOC-C032, SOC-C042, SOC-C057, SOC-C061 and SOC-C076.
+
+Also the three sentences without a claim in the table and, in 01, the rows SOC-S73 and SOC-S74 with the sentence on Dio in section 8.
+
+## Part H. Reading of repaired wording, 2026-12-31
+
+The reader took no earlier part in the dossier. The model family is the same as before. Parts A to G are unchanged.
+
+### H.1 What was read
+
+**List.** The 18 claims of G.4, the three sentences without a claim and, in 01, the rows SOC-S73 and SOC-S74 with the sentence on Dio in section 8. The integrator's list is the same. A word-by-word comparison with the files as they stood before Part G confirms it and adds one thing that G.2 does not mention: the `audit` flag of SOC-C006 and SOC-C008 went from CONFIRMED to CORRECTED.
+
+**How.** For each item: the passage behind the changed wording and the page around it, in Greek and in the translation cited, and every sentence of 01, 02, 05 and 06 that rests on it. For SOC-C002, Cropp's review; for SOC-C061, Starkie's note on *Clouds* 1105-1112; for SOC-C008, also the later notices in Dio, Epictetus, Diogenes and Libanius. In 05 the neighbours of each changed sentence were read, and the sentences on unsettled claims were compared with the ledger. No sample was asked for.
+
+**What stands.** Fourteen of the 18 claims, the three sentences, the two rows and the sentence on Dio are unchanged. On the integrator's points:
+
+- *Crito* 51b-c puts "persuade or obey" over war, court and "everywhere", as 02 and 05 say (SOC-C031).
+- At *Apology* 29b he claims to know that it is bad to do wrong and to disobey a better. At *Gorgias* 509c Callicles answers again, so "for a time" is right (SOC-C032).
+- In Athenaeus 5.55 the denial is the speaker's. Herodicus is named on Delium only (SOC-C012, SOC-C013).
+- *Memorabilia* 4.2.17-18 takes back what was said of friends and not what was said of enemies. At 4.2.19 Euthydemus doubts all his answers (SOC-C051).
+- The accuser's words at *Memorabilia* 1.2.12, "as you all know" in Andocides 1.94 and the stranger at *Apology* 35a-b are given as the texts have them (SOC-C077, SOC-C006, SOC-C045).
+- Each step behind Aristoxenus and behind the insult to Critias is named (SOC-C027, SOC-C057, SOC-C076).
+- At *Meno* 84b he asks whether the slave was harmed, and Meno says no. The sentence in 05, section 7, allows for that.
+
+### H.2 What was changed
+
+| Claims | Wrong | Now | Source |
+| --- | --- | --- | --- |
+| SOC-C046, ledger | He "does not ask in his own name" whether the death was a wrong | He asks to be taught what proof there is that all the gods think so, and gives no view of his own | *Euthyphro* 9a, "δίδαξον καὶ ἐμέ" ("inform me", Fowler); 9c-d |
+| SOC-C046, ledger | "A man" would prosecute his father only for a relative; the death is discussed "without comment on the victim" | He says it of Euthyphro. He does remark on what the dead man was, and gives no view of whether the death was a wrong | *Euthyphro* 4b, 9a, 15d |
+| SOC-C046, 05 | Nothing on his own view of the death; "the man" for Plato's figure | He gives no view of the death itself; "the figure" | The same |
+| SOC-C008, 05 and 02 | Dio has him openly revile the Thirty, without the words | As bad herdsmen, a remark that Xenophon does not connect with Leon | Dio 43.8, which names no source; *Memorabilia* 1.2.32-33 |
+| SOC-C044, 05 and 02 | Only foreigners are called enemies by nature | Greeks and foreigners are | *Republic* 470c; Glaucon agrees at 470d |
+| SOC-C042, 05 | The praise of the Athenians told as meant | "Perhaps ironic", as in the ledger | *Protagoras* 319b-d |
+| None: 05, section 6.4 | How long after the death Seneca wrote, said a second time | Cut; section 4.3 says it | SOC-C068 |
+
+No grade, unit, date, rung or agency code changed. The earlier wording of SOC-C046 is in `revision`. For the other three claims the ledger already said what the sentences now say, and it was not touched. File 05 had 9,541 words and has 9,540. The additions were paid for by cuts in the paragraphs on Leon and on the hired man and by the cut in section 6.4. No fact was cut.
+
+### H.3 What could not be opened
+
+Nothing needed for the changed wording was refused. All of it was in the copies kept from earlier checks. Hansen is known through Cropp only, and Beer through Starkie. No specialist has seen the Greek.
+
+### H.4 Wording that only its writer has read
+
+Four of the 80 claims: SOC-C046 in the ledger and in 05, SOC-C008 and SOC-C044 in 05 and 02, and SOC-C042 in 05.
+
+Without a claim: the closing statement in 06, section 9. The sentence on Seneca in 05 was shortened and has no new words.
