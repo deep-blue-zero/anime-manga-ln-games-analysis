@@ -711,3 +711,105 @@ Borderline cases are KNG-C001 and C058, classed MATERIAL, and KNG-C014, C045, C0
 **Verdict: CLOSED.** Fewer than a quarter of the claims tested needed a material correction. Three claims remain CONTESTED (KNG-C009, C067 and C083) and two UNRESOLVED (KNG-C002 and C011). None is DISPUTED. Ten claims on the man are WEAK (KNG-C007, C008, C019 and C068 to C074).
 
 **Open.** What D11 lists. The last two checks were made by contexts of one model family, which can share blind spots. A specialist in early Chinese should read *Analects* 3.5, 8.9, 13.18, 16.2, 17.25 and 18.6 and *Zuo* Zhao 20 before much is built on them.
+
+## Part F. Reading of repaired wording, 31 December 2026
+
+Made by a sixth context of the same model family, which took no part in the research, the audit, the synthesis or the two checks. Parts A to E stand as they were written. This is not review by a specialist or by a human reader. No published assessment, draft rubric or assessment protocol was opened. Method version 1.9 applied.
+
+### F1. What was read
+
+The list was made by comparing the files before and after Part E. It has the 23 claims of E3: KNG-C001, C008, C014, C019, C024, C029, C032, C038, C042, C045, C050, C053, C058, C066, C068 to C070, C074, C079, C083, C086, C087 and C090. One more changed line, the boundary of the man in 06, Section 2, rests on KNG-C016. The changed sentences that rest on no claim were read as well: those on the officers of the walled cities, the royal dances (3.1) and Chen Duxiu, those of 02 that E3 names, and the places in 05 where closing sentences were cut.
+
+Each item was read in the ledger, in 05 and 06, and in 01 and 02 where it stands there. The Chinese was read with the text around it, and for the *Analects* with He Yan, Huang Kan, Xing Bing and Zhu Xi. On the contested and unresolved claims (KNG-C002, C009, C011, C067, C083) the ledger and 05 give both sides. The sentences that carry the argument of 05 agree with the ledger.
+
+The negative statements were tried with searches in the saved Chinese texts: the soldier who fled three battles, the oath at Pu, the excuse to Ru Bei, Shaozheng Mao in the *Mencius*, the request of 481 in *Shiji* 47, the words of the people of Lu, and rank in the *Analects*. They hold.
+
+Fourteen of the 23 claims stand, with every sentence on them. Nine were changed, and three sentences beside them.
+
+### F2. What was changed
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| KNG-C001 | 01 and 02 told as fact Du Yu's judgement that the day does not fit the month | The day is disputed | Legge: "the 11th day of the 4th month" (KNG-S26, p. 846) |
+| KNG-C019 | 03: Ji Kangzi wants "the men" killed and is told a plain no; the custody is "told as mercy" | He wants to kill one man; "it is not yet right to kill"; the custody is told without comment | *Han shi waizhuan* 3; *Xunzi* 28 |
+| KNG-C024 | 03 and 05, Section 5.1: Ru Bei himself hears the singing | He sings "so as to be heard"; 03 has both readings. In 05, Section 7, he lets the visitor "know" | 17.20, 使之聞之. He Yan, Huang Kan and Xing Bing have the messenger hear |
+| KNG-C029 | 03: "no explanation", said to survive every reading; one page for Eno | The words are cut, and Xing Bing's purpose in the oath is named; two pages | KNG-S39 on 6.26; KNG-S30, pp. 28-29 |
+| KNG-C045 | 03, under A, and 06, Section 4, took one sense of 可 | "Can, or may" | 8.9 |
+| KNG-C054 | 05, Section 5.2: "In the same year", after a sentence on 481 | "Also in 484" | *Zuo*, Ai 11 |
+| KNG-C066, with C024 | 05, Section 9: Legge rests his charge on the excuse and the oath alike | He called the excuse a small matter | KNG-S25, Prolegomena, p. 100 |
+| KNG-C079 | 05, 02 and 06: he tells the others to attack Ran Qiu | He tells them that they may | 11.16, 可也 |
+| KNG-C082, with C045 | 06, Section 4: both hard sayings "have old readings that differ" | Each can be read in two ways | On 16.2 the old glosses agree (KNG-S39 to S41) |
+| KNG-C086 | 05 and 02: he orders his carriage and is about to stay | His host holds him back first | *Zuo*, Ai 11, 文子遽止之 |
+| KNG-C090 | 03: the comparison with "ancient sages" seemed to stand in the *Han shi waizhuan* | It is in *Shiji* 47; the four men are named | *Shiji* 47; *Han shi waizhuan* 9 |
+| None | 02, Section 3.1: the deaths in *Shiji* 47 answer "an insult" | They answer the misleading of the lords | *Shiji* 47, 營惑諸侯 |
+
+The statements on who has checked the dossier were brought up to date. The old wordings on claims stand in `revision`. By `wc -w` 05 had 11,225 words and has 11,245.
+
+KNG-C052 and C087 are still coded `DIRECT`, although version 1.9 has `OPPOSED` for blame without power (06, Section 11). No wording depends on the code, and it was left.
+
+### F3. What could not be opened
+
+Nothing on the list was refused. The sources were read in the copies saved by the earlier contexts. The strips that name Zilu (KNG-C079) are known only from the table of Poli and Li.
+
+### F4. Wording that only its writer has read
+
+- **Eleven claims.** KNG-C001 (01, 02), C019 (03), C024 (03, 05), C029 (03), C045 (03, 06), C054 (05), C066 (05), C079 (02, 05, 06), C082 (06), C086 (02, 05) and C090 (03), with their notes in `revision`.
+- **Sentences without a claim.** The row on knowledge in 02, Section 3.1, and the statements on the checks in 01, 02, 05 (Section 10) and 06 (Sections 10 and 12).
+
+## Part G. Reading of repaired wording, 31 December 2026
+
+Made by a seventh context of the same model family, which took no earlier part in the dossier. Parts A to F stand as they were written. This is not review by a specialist or by a human reader. No published assessment, draft rubric or assessment protocol was opened. Method version 1.9 applied.
+
+### G1. What was read
+
+The files were compared before and after Part F. The changes are those that F4 lists: KNG-C001, C019, C024, C029, C045, C054, C066, C079, C082, C086 and C090, the row on knowledge in 02, Section 3.1, and the statements on the checks. The change list agrees with the files.
+
+Each claim was read in the ledger and wherever another file tells the same thing. The Chinese was read with the text around it: the *Analects* with He Yan, Huang Kan, Xing Bing and Zhu Xi, the *Zuo* with Du Yu and Kong Yingda, and *Xunzi* 28, *Han shi waizhuan* 3 and 9, *Shiji* 47, the *Guliang* and *Xinyu* 5 at the passages used. Legge (Prolegomena, pp. 100-101) and Eno (pp. 28-29) were read on the page. Nanzi, Ru Bei and the forced oath were searched for again in the saved Chinese texts, and the negative statements about them hold.
+
+The entries KNG-C001, C024, C045 and C082 stand, and so does the row in 02. Seven claims were changed, in the ledger or in a sentence that rests on them, and two beside them, KNG-C007 and C013.
+
+### G2. What was changed
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| KNG-C007 | 03, under H: death "for an insult to a ruler", the form that Part F corrected in 02 | "Or, in *Shiji* 47, for misleading the lords" is added | *Shiji* 47, 營惑諸侯; *Guliang*, 笑君者罪當死; *Xinyu* 5, 君辱臣當死 |
+| KNG-C013 | 03: "we wait for you to act" | "We wait for you before we act" | *Zuo*, Ai 11, 待子而行 |
+| KNG-C019 | 03: Ji Kangzi wants to kill one man only | He wishes to have the litigants killed, and, after they drop their suit, one man. He is advised against both | *Han shi waizhuan* 3, 康子欲殺之, then 殺一不義以僇不孝 |
+| KNG-C029 | 05, Section 5.1: he "gives no reason" | The words give no reason | Xing Bing puts one into the oath (KNG-S39 on 6.26) |
+| KNG-C054 | 06, Section 5: he is asked three times "why he will not speak" | He is asked three times, and at last why he does not speak | *Zuo*, Ai 11, 三發, then 若之何子之不言也 |
+| KNG-C066, with C024 | 05, Section 9: the excuse and the oath seem to be all of Legge's grounds, and the charge "does not reach the man" | "Partly because of"; "neither ground reaches the man" | KNG-S25, Prolegomena, p. 100: also the sacrifices to the dead and the praise of Meng Zhifan |
+| KNG-C079 | 03: the *Zuo* "has a dispute" with Ran Qiu over the tax | He brings the Jisun's question | *Zuo*, Ai 11 |
+| KNG-C086 | 03: his host "begged him to stay" | Wenzi stopped him | *Zuo*, Ai 11, 文子遽止之 |
+| KNG-C090 | 03: silent on the physiognomist's own comparison with ancient sages | It is told, with the four names | *Han shi waizhuan* 9 |
+
+F2 says of the comparison with ancient sages: "It is in *Shiji* 47". It is in both texts. Only the setting aside as mere form is not in the *Han shi waizhuan*.
+
+The statements on the checks were brought up to date. By `wc -w` 05 had 11,245 words and has 11,245.
+
+Three points were read and left:
+
+- **11.16.** All files now say that the others may attack Ran Qiu, and none speaks of an order. Zheng Xuan, Xing Bing and Zhu Xi take the attack as open reproof. 05 names Zheng Xuan for this, and 06 says "probably in words".
+- **17.20.** The text does not say who hears the singing, and the ledger gives both readings.
+- **8.9 and 16.2.** On 16.2 the old readers cited agree that no ban is meant. On 8.9 not all do. A gloss of Zheng Xuan, quoted in the Tang commentary on *Hou Han shu* 82A, gives a ruler a reason not to explain: 若皆知其本末，則愚者或輕而不行 (if all knew the grounds, the foolish might make light of the teaching). It is not used here. The dossier leaves both senses open and does not list this source.
+
+### G3. What could not be opened
+
+Nothing on the list was refused. The strips that name Zilu (KNG-C079) are still known only from the table of Poli and Li.
+
+### G4. Wording that only its writer has read
+
+- **Nine claims.** KNG-C007 (03), C013 (03), C019 (03), C029 (05), C054 (06), C066 (05), C079 (03), C086 (03) and C090 (03), with their notes in `revision`.
+- **One claim through a passage.** The passage on Legge in 05, Section 9, also rests on KNG-C024. If C024 is counted, there are ten.
+- **Sentences without a claim.** The statements on the checks in 01, 02, 05 (Section 10) and 06 (Sections 10 and 12).
+
+Nine of the 92 claims are 9.8 per cent, and ten are 10.9. The verdict is left to the integrator.
+
+## Part H. The integrator's reading of the last changes, 31 December 2026
+
+Made by the context that directs this study. It wrote none of the wording read here. It did set the rule for closing, and so has an interest in the result.
+
+The ten claims that Part G names (KNG-C007, C013, C019, C024, C029, C054, C066, C079, C086 and C090) were read as they now stand in 03, 05 and 06, each beside its source: *Zuo*, Ai 11; *Han shi waizhuan* 3 and 9; the meeting at Jiagu and the scene in Zheng in *Shiji* 47; *Guliang*, Ding 10; *Analects* 6.26; and Legge, Prolegomena, pp. 99-101, on the page.
+
+Nothing was changed. Each new sentence says what its source says. Legge comes to "the charge of insincerity" from the sacrifices to the dead, gives the praise of Meng Zhifan and the excuse to Ru Bei as "small matters", and sets the broken oath above both. "Partly because of" and "neither ground reaches the man" are therefore right.
+
+No claim now carries wording that only its writer has read. The statements on the checks in 01, 02, 05 and 06 were compared with Parts D to G.

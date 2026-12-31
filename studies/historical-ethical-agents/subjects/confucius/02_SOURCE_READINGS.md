@@ -13,7 +13,7 @@ canonical_home: studies/historical-ethical-agents/subjects/confucius/02_SOURCE_R
 
 # Confucius: source readings
 
-Source records, parties and access limits are in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md). Numbered claims are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). In Section 2 "he" is always the figure in the text under discussion. The man is discussed in Sections 3 and 6. *Analects* 16 to 20 are late as books (01, Section 4); this file does not mark each passage from them. The synthesis and the two checks after it corrected this file; Parts C, D and E of [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md) say what was changed.
+Source records, parties and access limits are in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md). Numbered claims are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). In Section 2 "he" is always the figure in the text under discussion. The man is discussed in Sections 3 and 6. *Analects* 16 to 20 are late as books (01, Section 4); this file does not mark each passage from them. The synthesis and the checks after it corrected this file; Parts C to G of [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md) say what was changed.
 
 ## 1. Chronology
 
@@ -27,7 +27,7 @@ Source records, parties and access limits are in [01_SOURCE_BASIS.md](01_SOURCE_
 | c. 497-484 | In Wei, Chen and elsewhere; danger at Kuang and from Huan Tui; hunger near Chen and Cai | KNG-S01, S02, S06, S07, S10 | Outline well supported; order and dates not (KNG-C012) |
 | 484 | Recalled to Lu; consulted by the Jisun on a land tax | KNG-S02 Ai 11; S05 | Well supported (KNG-C013) |
 | 481 | Asks for war on Qi after its ruler is killed | KNG-S01 14.22; S02 Ai 14 | Well supported (KNG-C014) |
-| 479 | Dies; Duke Ai's eulogy | KNG-S02 Ai 16; S13, S14 | Year well supported; the day does not fit the month (KNG-C001) |
+| 479 | Dies; Duke Ai's eulogy | KNG-S02 Ai 16; S13, S14 | Year well supported; the day is disputed (KNG-C001) |
 | c. 300 | Oldest manuscripts of sayings now known | KNG-S29 | Dated by tomb and by comparison |
 
 The execution of Shaozheng Mao is left out of the table because only later stories tell it, and they are weak evidence (Section 3.3).
@@ -44,7 +44,7 @@ He is a teacher among disciples, usually out of power. Five groups of passages m
 
 **Correction.** The text keeps scenes in which disciples correct him. Ziyou quotes his own teaching and is told before the rest that he is right (KNG-C031). A foreign officer catches him praising a ruler who had broken the marriage rules, and he answers "丘也幸，苟有過，人必知之" ("I am fortunate! If I have any errors, people are sure to know them", Legge; KNG-C032). Kong Anguo took this as a deliberate shielding of his former ruler: "諱國惡，禮也" ("to keep silent about the faults of one's state is ritual", study's rendering; KNG-S39). If so, the graceful admission covers a chosen untruth. The passage leaves this open. Zilu is the usual objector: over Nanzi (KNG-C029), over both invitations from rebels (KNG-C030), and over names at 13.3, where he is called boorish for it. The disclaimers of sagehood (KNG-C033) are heard by disciples as modesty, which weakens them as evidence of doubt.
 
-**Severity.** He strikes Yuan Rang on the shin and calls him a pest (KNG-C026). He compares a sleeping disciple to rotten wood (5.10). He disowns Ran Qiu and tells the others to beat the drum against him for increasing the Jisun's revenue (KNG-C079). In the last case the harsh word is on behalf of those who pay. When he is offered the death of a slanderer he does not take it up, but the ground he gives is the Mandate and not the wrong of killing (KNG-C028).
+**Severity.** He strikes Yuan Rang on the shin and calls him a pest (KNG-C026). He compares a sleeping disciple to rotten wood (5.10). He disowns Ran Qiu and tells the others that they may beat the drum against him for increasing the Jisun's revenue (KNG-C079). In the last case the harsh word is on behalf of those who pay. When he is offered the death of a slanderer he does not take it up, but the ground he gives is the Mandate and not the wrong of killing (KNG-C028).
 
 **Purpose.** Recluses advise Zilu to leave a hopeless age, and Zilu reports it. He says "吾非斯人之徒與而誰與？" ("if I am not to be with these people, with whom shall I be?", study's rendering) and, on Zhu Xi's reading, that he would not try to change the world if it had the Way. The older glosses hear only a refusal to exchange his way for that of others (KNG-C038). When the disciples pose as retainers during his illness, he refuses the false honour and would rather die among them (KNG-C034).
 
@@ -78,7 +78,7 @@ He is a teacher among disciples, usually out of power. Five groups of passages m
 
 He acts in public affairs and passes judgement on events. The judgements are harder than those of the *Analects*. After the robbers of Zheng have all been killed he says "善哉" and explains that leniency and severity must correct each other (KNG-C051). He condemns Jin for casting its penal code on a tripod: "民在鼎矣，何以尊貴？" ("the people will study the tripods, and not care to honour their men of rank", Legge; KNG-C052). The complaint is that written law gives the ruled something to appeal to. It is also that these were bad laws from a time of disorder, a second reason that is easily dropped in quotation. He is made to praise Zichan as humane for leaving open the schools where people criticized the government (KNG-C056).
 
-As an actor he orders armed men forward at Jiagu and against the men of Bi (KNG-C055). Consulted on a land tax, he first says that he knows nothing of it, "丘．不識也", and then will not answer the Jisun's messenger. In private he tells Ran You that levies should be light and that greed will not be satisfied by this one either (KNG-C054). Ran You was the Jisun's officer. The private answer was a way of speaking without making an official statement. In the same year he refuses to advise a noble of Wei on an attack against another, saying that he has never heard of matters of arms, and has his carriage made ready. He is about to stay when Lu recalls him. The same entry says that he stopped this noble from attacking the same man, perhaps on this occasion (KNG-C086). Of two men punished for speaking out, he says that they had shown no prudence (KNG-C087).
+As an actor he orders armed men forward at Jiagu and against the men of Bi (KNG-C055). Consulted on a land tax, he first says that he knows nothing of it, "丘．不識也", and then will not answer the Jisun's messenger. In private he tells Ran You that levies should be light and that greed will not be satisfied by this one either (KNG-C054). Ran You was the Jisun's officer. The private answer was a way of speaking without making an official statement. In the same year he refuses to advise a noble of Wei on an attack against another, saying that he has never heard of matters of arms, and has his carriage made ready. His host holds him back, and he is about to stay when Lu recalls him. The same entry says that he stopped this noble from attacking the same man, perhaps on this occasion (KNG-C086). Of two men punished for speaking out, he says that they had shown no prudence (KNG-C087).
 
 ### 2.4 The figure in the *Mencius*
 
@@ -119,7 +119,7 @@ Each is told as a report. The heading "man" says what survives for the person.
 | Point | Finding |
 | --- | --- |
 | Agency | He attends the duke. He orders soldiers against armed men of Lai (*Zuo*). In the *Guliang* he orders the death of a jester; in *Shiji* 47, of several entertainers; in *Shiji* 32, of the men of Lai |
-| Knowledge | In the *Zuo* he sees an armed threat to his ruler. So he does at first in the *Guliang*; the deaths there and in *Shiji* 47 answer an insult |
+| Knowledge | In the *Zuo* he sees an armed threat to his ruler. So he does at first in the *Guliang*; the death there answers an insult, and those in *Shiji* 47 the misleading of the lords (營惑諸侯) |
 | Alternatives | Withdrawal with the duke, which the *Zuo* also reports; protest, which works in every version |
 | Constraint and opportunity | A small state facing a large one, at a covenant |
 | Cost | None recorded for him. In the *Zuo* Lu binds itself to follow Qi's armies with three hundred chariots. In the later versions entertainers, or the men of Lai, lose their lives |

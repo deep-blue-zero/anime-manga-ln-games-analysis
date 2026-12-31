@@ -13,11 +13,11 @@ canonical_home: studies/historical-ethical-agents/subjects/confucius/01_SOURCE_B
 
 # Confucius: source basis
 
-This file states through whom Confucius is known, when each text took shape, and what weight it can bear. The readings are in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md) and the claims in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). The governing rules are in the [research method](../../HISTORICAL_RESEARCH_METHOD.md), version 1.8 and, for the second check, version 1.9. The synthesis and the two checks after it corrected this file; see [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md).
+This file states through whom Confucius is known, when each text took shape, and what weight it can bear. The readings are in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md) and the claims in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). The governing rules are in the [research method](../../HISTORICAL_RESEARCH_METHOD.md), version 1.8 and, for the second check and the readings after it, version 1.9. The synthesis and the checks after it corrected this file; see [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md).
 
 ## 1. Identity and scope
 
-Kong Qiu 孔丘, courtesy name Zhongni 仲尼, was a man of Lu. Later texts call him Kongzi or Kong Fuzi, whence the Latin "Confucius". His death is dated to 479 BCE; the month and the day in the record do not agree (KNG-C001). His birth is put in 552 or 551 BCE, and the sources read do not settle which (KNG-C002). The registry's "551-479 BCE (traditional)" follows the *Shiji*.
+Kong Qiu 孔丘, courtesy name Zhongni 仲尼, was a man of Lu. Later texts call him Kongzi or Kong Fuzi, whence the Latin "Confucius". His death is dated to 479 BCE; whether the day in the record fits its month is disputed (KNG-C001). His birth is put in 552 or 551 BCE, and the sources read do not settle which (KNG-C002). The registry's "551-479 BCE (traditional)" follows the *Shiji*.
 
 No text securely by him is available (KNG-C016). The oldest known manuscripts of sayings under his name were copied about 300 BCE, some 180 years after his death (KNG-S29). The dossier therefore keeps two questions apart: what each text makes of him, and what can be said about the man.
 
