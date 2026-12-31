@@ -14,6 +14,10 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
+character_evaluation:
+  state: HOLD
+  reason: 'Analysis still in progress, with no final analytical products, as the owner said on 2026-12-15'
+  release_when: 'The BW-ASTRA-63 reconciliation is accepted and merged as current, and this entrypoint names it as the current generation'
 ---
 
 # Birdie Wing — Current State and Corpus Map
