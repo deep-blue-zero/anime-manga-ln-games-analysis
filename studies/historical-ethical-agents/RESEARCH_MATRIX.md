@@ -31,16 +31,16 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 4 | [Confucius (Kongzi)](subjects/confucius/05_MONOGRAPH.md) | 551-479 BCE (traditional) | No | Closed | 44 | 92 | 45, none rejected; all answered. Closed after a second check | The man on two questions only (unwelcome counsel, force for a ruler). Five portraits as portraits. The sayings as thought |
 | 4 | [Han Fei](subjects/han-fei/05_MONOGRAPH.md) | c.280-233 BCE | No | Closed | 47 | 75 | 41, none rejected; all answered. Closed after a second check | The man: no agent-level work. Core chapters: articulated thought only. Shiji 63: a portrayal, and a thin one |
 | 4 | [Ashoka](subjects/ashoka/05_MONOGRAPH.md) | r. c.268-232 BCE | No | Closed | 44 | 74 | 48, none rejected; all answered. Closed after a second check | The reign as inscribed: five questions with limits, two without evidence (promises kept at a cost, use of people). Edicts as thought. Two legends as portraits |
-| 4 | Marcus Aurelius | 121-180 | No | Integrated | 49 | 109 | 58, none rejected; all answered. Second check needed | — |
-| 5 | Thomas Aquinas | c.1225-1274 | No | Integrated | 34 | 109 | 48, none rejected; all answered. Closing check needed | — |
+| 4 | Marcus Aurelius | 121-180 | No | Integrated | 50 | 109 | 58, none rejected; all answered. Third check of the law table running | — |
+| 5 | Thomas Aquinas | c.1225-1274 | No | Integrated | 34 | 109 | 48, none rejected; all answered. Second check running | — |
 | 5 | Ibn Khaldun | 1332-1406 | No | Integrated | 29 | 109 | 38, none rejected; all answered. Second check running | — |
-| 5 | Niccolò Machiavelli | 1469-1527 | No | Audited | 40 | 116 | 39 findings; being answered | — |
+| 5 | Niccolò Machiavelli | 1469-1527 | No | Audited | 40 | 122 | 39 findings; being answered | — |
 | 5 | [Wang Yangming (Wang Shouren)](subjects/wang-yangming/05_MONOGRAPH.md) | 1472-1529 | No | Closed | 36 | 112 | 39, none rejected; all answered. Closed after a check of the repaired wording | Official career 1506-1529: three questions supported (promises and duties, use of people, serious harm), four with limits. The Chuanxilu as thought |
 | 6 | Immanuel Kant | 1724-1804 | No | Integrated | 65 | 107 | 36, none rejected; all answered. Closing check running | — |
 | 6 | [Mary Wollstonecraft](subjects/mary-wollstonecraft/05_MONOGRAPH.md) | 1759-1797 | No | Closed | 29 | 108 | 47, none rejected; all answered. Closed after a second check | Adult life 1778-1797: two questions supported (persons, promises and duties), three with limits, two without evidence (use of people, serious harm). Two groups of books as thought |
 | 6 | Friedrich Nietzsche | 1844-1900 | No | Integrated | 30 | 108 | 38, none rejected; all answered. Closing check needed | — |
-| 7 | Hannah Arendt | 1906-1975 | No | Researched | 76 | 100 | — | — |
-| 7 | Frantz Fanon | 1925-1961 | No | Integrated | 27 | 107 | 27, none rejected; all answered. Second check running | — |
+| 7 | Hannah Arendt | 1906-1975 | No | Audited | 76 | 100 | 44 findings; being answered | — |
+| 7 | [Frantz Fanon](subjects/frantz-fanon/05_MONOGRAPH.md) | 1925-1961 | No | Closed | 27 | 107 | 27, none rejected; all answered. Closed after two checks and a reading of the repaired wording | Career 1943-1961: one question supported (ends beyond himself), six with limits. The books as thought |
 
 ## Units
 
@@ -117,5 +117,8 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Friedrich Nietzsche | `hist:friedrich-nietzsche@adult-life-1869-1889` | Agent | Proposed |
 | Hannah Arendt | `hist:hannah-arendt@published-political-thought` | Thought | Proposed |
 | Hannah Arendt | `hist:hannah-arendt@public-life-1933-1975` | Agent | Proposed |
-| Frantz Fanon | `hist:frantz-fanon@published-works-1952-1961` | Thought | Proposed |
-| Frantz Fanon | `hist:frantz-fanon@clinical-and-political-career-1943-1961` | Agent | Proposed |
+| Hannah Arendt | `hist:hannah-arendt@life-1933-1975` | Agent | Proposed |
+| Hannah Arendt | `hist:hannah-arendt@eichmann-report-and-answers-1963-1966` | Thought | Proposed |
+| Hannah Arendt | `hist:hannah-arendt@other-published-texts-1941-1977` | Thought | Proposed |
+| Frantz Fanon | `hist:frantz-fanon@published-works-1952-1961` | Thought | Thought only |
+| Frantz Fanon | `hist:frantz-fanon@clinical-and-political-career-1943-1961` | Agent | Supported with limits |
