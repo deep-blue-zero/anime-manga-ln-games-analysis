@@ -645,3 +645,141 @@ Nobody else has checked the wording that this lane gave to the 25 claims, to the
 **Still open.** Eliza's own view of 1784, the maid's fate, what was said to Sophia Fuseli (C025), how the history would have gone on, Imlay's side of the quarrel, and what the editors cut.
 
 **Verdict: CLOSED.** C025 is left CONTESTED. C003, C026 and C053 stay UNRESOLVED, and C039 and C106 stay WEAK.
+
+## Part F. Reading of repaired wording, 2026-12-31
+
+Written by a further lane that took no part in the earlier work. It is one more context of the same model family, not a specialist or a human. It took the wording that Part E had changed back to the sources. Parts A to E are unchanged. WOL- is left out of claim numbers, and KP and PW stand for the same books as before. How weighty a change is, is left to others.
+
+### F1. What was read
+
+A comparison with the files as they were before Part E gives the 25 claims of E3. C091 was added, because a new sentence in the opening of file 05 rests on it. The sentences of E4 and E5 were read too. Of the 26 claims 13 were changed. These stand: C001, C041, C043, C056, C058, C061, C068, C070, C072, C073, C076, C083 and C101.
+
+Opened again, with the pages around each passage:
+
+- *Memoirs*, pp. 1-172; KP, pp. 163-198 and 204-232; PW i, pp. ix-xvii; ii, pp. 36-46; iii, pp. 94-136 and 160-192; iv, pp. 1-51 and 61-76
+- *Rights of Men*, pp. 7-35, 50-70 and 115-158; *Rights of Woman*, pp. v-xii, 17-27, 131-137, 150-159, 320-342, 383-403 and 432-451; *French Revolution*, about 130 pages in thirteen places; *Short Residence*, pp. 26-30, 212-218 and 238-244
+- Rowan, pp. 234-271; Knowles, pp. 158-171; Durant, pp. 181-192; Farington, pp. 170-171; Hays, pp. 413-420 and 436-441; Schlabrendorf, pp. 193-198
+
+### F2. What was changed
+
+| Claim, files | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| C091; 02, 03, 05, 06 | Only "patiently" was given of the sentence of 1793, and liberty and virtue "had come of" the killings | Could she report them rising, she would hear of the barbarities "patiently, and bless the firm hand that lopt off the rotten limbs" | PW iv, p. 43 |
+| C040; 02, 03, 05 | She "twice tried to end her life", and October was attested "by what others heard at the time" | She "twice resolved" to. Of May, Godwin "does not say whether she acted". October rests on her letters | *Memoirs*, pp. 127-128, 146; Farington, p. 171, of November 1796 |
+| C012; 03, 05, 06 | The liberty of the pupils was told as fact, without her own letters. Margaret's attachment "lost her the post" | "By Godwin's account". She was "obliged to continue so wrong a system" and "counteracted". The attachment was the "pretext" | *Memoirs*, pp. 56-57; KP, pp. 187, 191; PW iv, pp. 61-62 |
+| C045; 02, 03, 05, 06 | The offer to live in one house stood without its alternative | Otherwise they were to "part for ever" | *Memoirs*, pp. 137-138 |
+| C034; 02, 03, 05, 06 | "ever" was missing from the promise of 1787 | "ever in sickness have a home, and a refuge" | KP, p. 191 |
+| C009; 03, 05 | She offered the house "When Rowan waited at Havre". The story of the ship was "told by Godwin alone" | She offered it before he came. Hays also tells the story | Rowan, pp. 241, 247, 249; PW iii, p. 117; Hays, p. 417 |
+| C025; 02, 03 | Her letter to Fuseli from Paris was given without its sequel | He did not answer, and she wrote no more | Knowles, p. 168 |
+| C026; 01, 02, 03 | The letters to Fuseli "have not been traced since 1884" | Durant found this by 1927. Knowles printed scraps of them | Durant, pp. 185-187 |
+| C003; 05 | Eliza's wishes "are known only from her sister's letters" | "known here only" | 01, Section 6 |
+| C017; 05 | "most of her father's support" | "almost all of" | *Memoirs*, p. 70 |
+| C020; 03 | "Repayment promised" | "resolved on" | PW iv, pp. 71-73 |
+| C060; 03 | The words on the poor man with vices stopped at "weak beings" | "who ought to forgive, because they expect to be forgiven" | *Rights of Men*, pp. 12-13 |
+| C063; 03 | "snatched, perhaps, from innocent hands" was said of how the church got the land | It is said of the seizure from the present holders | *Rights of Men*, p. 121 |
+| No claim; 06, grade C, later writings | Necker "fled without warning them" | He had been dismissed, with orders to leave in silence | *French Revolution*, p. 154 |
+
+File 05 had 10,996 words by `wc -w` and now has 11,079.
+
+### F3. What could not be opened
+
+Every page that the changed wording cites was open. The lists in D9 and E8 stand. Here they matter for Eliza's own words of 1784 (C003), Margaret King's memoir (C012) and any search for the letters to Fuseli after Durant's (C026). The books were read as text files, without images of the pages.
+
+### F4. Wording that only its writer has read
+
+- *Claims (13).* C003, C009, C012, C017, C020, C025, C026, C034, C040, C045, C060, C063 and C091.
+- *File 05.* The status paragraph. Section 1: Eliza's wishes, the letter of 1793, the pupils. Section 2: Godwin. Section 6: her father's support, the promise of 1787, the Kingsborough household, the offers to Rowan and to Imlay, May and October 1795, the first words on the journey. Section 7: the pupils, twice.
+- *File 01.* Section 1, on the letters to Fuseli.
+- *File 02.* May and October 1795 in the chronology, and Sections 2.4, 3.4, 3.7 and 3.8.
+- *File 06.* The pupils, twice, the offer to Imlay, the promise of 1787, the letter of 1793, Necker, and the words on the checks at the head and in Section 8.
+
+## Part G. Reading of repaired wording, 2026-12-31
+
+Written by a further lane that took no part in the earlier work. It is one more context of the same model family, not a specialist or a human. It took the wording that Part F had changed back to the sources, and set each sentence of file 05 beside the certainty and the limits of the ledger entries that it cites. Parts A to F are unchanged. Short forms are those of Part F. How weighty a change is, is left to others.
+
+### G1. What was read
+
+A comparison with the files as they were before Part F gives the 13 claims of F4 and the sentence on Necker. File 05 cites 106 claims, all but C022 and C092. The comparison with their entries sent 16 more back to the sources: C001, C006, C007, C008, C016, C018, C028, C033, C042, C043, C044, C047, C048, C053, C103 and C105. Of these 29 claims 17 were changed. These stand: C008, C009, C016, C020, C025, C028, C033, C034, C060, C063, C091 and C105. So does the sentence on Necker.
+
+Opened again, with the pages around each passage:
+
+- *Memoirs*, pp. 23-30 and 36-150; 2nd ed., pp. 41-43 and 125-126; KP, pp. 163-174, 176-198, 201-212, 217-237 and 243; PW iii, pp. 98-136, 158-164 and 172-192; iv, pp. 1-52 and 59-80
+- *Rights of Men*, pp. 7-16, 49-53 and 114-158; *French Revolution*, pp. 150-158
+- Rowan, pp. 239-272; Knowles, pp. 158-172 and 383; Durant, pp. 182-193, 225-237 and 298-303; Hays, pp. 412-422, 434-441 and 448-454; Farington, pp. 168-172; Schlabrendorf, pp. 192-199; Alderson, pp. 60-62; Pennell, p. 94; *Analytical Review*, pp. 27-28
+
+### G2. What was changed
+
+| Claim, files | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| C043; 01, 02, 03, 05, 06 | "Only her side was found". Files 05 and 06 did not say, where they judge her letters, that his are missing | His answers "were not found". Godwin says that he defended his conduct as "reconcilable to the strictest rectitude" | *Memoirs*, p. 121; PW iv, pp. 22-35 |
+| C001, C018, C044, C103; 01, 02, 03, 05, 06 | Her mother's illness, the motherless girl, the meeting of 1796 and the comedy were told as fact. The ledger called Godwin the only witness | "says Godwin". Hays tells all four after him | *Memoirs*, pp. 26-28, 70-71, 139-141, 146-147; Hays, pp. 415, 420, 450, 452 |
+| C003, C007; 02, 05, 06 | She "had done something close to this for Eliza and for Fanny". The pressure on Fanny was told as fact. Eliza's words were "reported only" by her sister | "may have done". "By Godwin's account". "reported here only" | KP, pp. 167-172; *Memoirs*, pp. 38-40 |
+| C006; 02, 03, 05, 06 | A friend "might have advised a reconciliation if she had seen the husband" | Wollstonecraft wrote that she "might advise" it if she saw him | KP, p. 171 |
+| C045; 05, 06 | Imlay's first consent was left out. File 06 told the offer as fact | "He accepted, then withdrew". "By Godwin's account" | *Memoirs*, p. 138; Farington, p. 171 |
+| C040; 05 | She twice resolved to die "When Imlay had turned to another woman" | "As Imlay turned from her". In May she knew of no other woman | PW iii, pp. 121, 180; iv, p. 7 |
+| C042; 05 | "From then on" she named her daughter as her reason for living | "Afterwards she again" did. She had done so before October | PW iii, pp. 161, 188 |
+| C047; 05 | She refused his money "when he wished to part". The unpaid bond was told as fact | The clause is cut. "says Kegan Paul" | PW iv, pp. 1-7; KP, p. 229 |
+| C012; 05 | Margaret's "attachment" was the "pretext" for the dismissal | It came of "frequent quarrels". The pretext was Margaret's regret at her absence | KP, p. 191 |
+| C048; 05 | Ladies at Havre "called her an unnatural mother" | "Schlabrendorf remembered" | Schlabrendorf, p. 197 |
+| C053; 05 | "Most of her reviews are unsigned" | "Elizabeth Pennell thought" | Pennell, p. 94 |
+| C017; 02 | Her father "lived largely on what she sent" | "by Godwin's account", "almost wholly" | *Memoirs*, p. 70 |
+| C026; 01 | Knowles printed "a few phrases" of the other letters | "scraps", some of them whole sentences | Knowles, pp. 163-168 |
+| No claim; 01, 05 | In print Imlay "had attacked slavery" | "later attacked". The letter on the girl is of 1785, his first book of 1792 | Durant, pp. 230-232 |
+
+File 05 had 11,079 words by `wc -w` and has as many now.
+
+### G3. What could not be opened
+
+Every page that the changed wording cites was open, as text without page images. The lists in D9, E8 and F3 stand. Imlay's letters to her (C043) and Eliza's own words of 1784 (C003) were not found.
+
+### G4. Wording that only its writer has read
+
+- *Claims (17 of 108, 15.7 per cent).* C001, C003, C006, C007, C012, C017, C018, C026, C040, C042, C043, C044, C045, C047, C048, C053 and C103.
+- *File 05.* The status paragraph. Section 2: the reviews. Section 6: the friend of 1784, the dying mother, the motherless girl, the dismissal, the ladies at Havre, the money and the bond, Imlay's answers, consent and refusal, the comedy, Imlay on slavery, and May and October 1795, twice. Section 7: Eliza and Fanny. Section 10: Imlay's answers.
+- *File 01.* Sections 1, 4 and 6, and the record WOL-S06.
+- *File 02.* Sections 3.1, 3.2, 3.3, 3.8 and 4.
+- *File 06.* The head; Section 1, on Eliza; Section 2, under P, A, C, I and H; Section 8.
+
+## Part H. Reading of repaired wording, 2026-12-31
+
+Written by a further lane that took no part in the earlier work. It is one more context of the same model family, not a specialist or a human. It took the wording that Part G had changed back to the sources. Parts A to G are unchanged. Short forms are those of Part F. How weighty a change is, is left to others.
+
+### H1. What was read
+
+A comparison with the files as they were before Part G gives the 17 claims of G4 and the sentence on Imlay and slavery, and no change that Part G does not name. Seven of the 17 were changed: C007, C026, C040, C043, C044, C047 and C103. C046 was changed beside them, because it rests on the same page as C103. The other ten and the sentence on slavery stand.
+
+Hays repeats Godwin for C001, C018 and C103. For C007, C026 and C044 she has words of her own. "Says Godwin" makes no episode more doubtful than it is. "May have done" and "reported here only" (C003) hold in both directions: by her sister's report Eliza "had rather be a teacher than stay here" (KP, p. 167), and on the day "would have done anything" (p. 170). The offer of C045 was "at first accepted", and Imlay then "retracted" (*Memoirs*, p. 138). Only Pennell says that "most" of the reviews are unsigned (C053; p. 94).
+
+Opened again, with the pages around each passage:
+
+- *Memoirs*, pp. 1-6, 22-72, 95-100 and 104-160; 2nd ed., pp. 30-46 and 121-154; KP, pp. 163-195, 205-208 and 221-244; PW iii, pp. 98-192; iv, pp. 1-36 and 59-80
+- Hays, pp. 412-458; Durant, pp. 95-97, 182-188, 225-230 and 232; Farington, pp. 170-171; Schlabrendorf, pp. 195-198; Pennell, pp. 91-94; Knowles, pp. 160-171 and 383
+
+### H2. What was changed
+
+| Claim, files | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| C103, C046; 01, 02, 03, 05, 06 | The comedy "was offered to two theatres". Nothing said that Godwin's second edition, "corrected", leaves this out | "Only his first edition says that it was offered to two theatres" | *Memoirs*, pp. 146-147; 2nd ed., p. 152; Durant, p. 96, note 4 |
+| C103; 01 | The comedy stood among the things that Godwin had "principally" from her | He "had the manuscript" | *Memoirs*, p. 147 |
+| C043; 02, 03, 05 | Godwin's report of Imlay's defence stopped before the words "but undoubtedly Mary was of a different opinion". The letters were told as answers to her | Imlay "undertook to prove" it; "she disagreed". Godwin names no addressee. Her replies show that Imlay defended himself to her too | *Memoirs*, p. 121; PW iv, pp. 23-35 |
+| C044; 03 | "Mary Hays tells it after him" | She tells it "partly in his words", adds particulars, and does not say how she knew | Hays, pp. 450-451; *Memoirs*, pp. 140-142 |
+| C007; 02, 03, 06 | She "pressed" Fanny about a house and about a marriage | Fanny had wished for a house, and objected when it was ready. Godwin tells of no pressure there. The marriage Wollstonecraft "urged" | *Memoirs*, pp. 38-40 |
+| C007; 02, 03 | She hoped "that a warm climate would save her" | It "might alleviate, if it could not cure" | *Memoirs*, p. 40; KP, p. 176 |
+| C007; 03 | "Nothing read here says that Fanny did not want to marry". What Hays says was not reported | By Hays's account she "suffered herself to be prevailed upon" | Hays, p. 416 |
+| C026; 03, 06 | "She is not quoted on the choice of December itself" | She went "to lose in public happiness the sense of private misery", as she told a friend | Hays, p. 424 |
+| C040; 03, 05 | With the other woman, rightly taken out of May 1795, the occasion of October was lost | "In October, on learning of another woman" | *Memoirs*, pp. 131-132; PW iv, p. 11 |
+| C047; 03, 05 | The clause that was cut had held the occasion of the refusal. The page cited for her debts does not speak of them | She refused when she felt "thrown off". A page on the debts is added | PW iv, pp. 2-4, 30 |
+
+File 05 had 11,079 words by `wc -w` and has as many now. Five passages were shortened only to make room, with no fault found at the source: in Section 6 the burning of the comedy, the travel letters and the words of despair, and in Section 10 the comedy again and "in print and beyond doubt".
+
+### H3. What could not be opened
+
+Every page that the changed wording cites was open, as text without page images. The scan of Hays lacks pp. 426-427 and 436-437, which no claim cites. The lists in D9, E8 and F3 stand. Imlay's letters to her (C043) and Eliza's own words of 1784 (C003) were not found.
+
+### H4. Wording that only its writer has read
+
+- *Claims (8 of 108, 7.4 per cent).* C007, C026, C040, C043, C044, C046, C047 and C103.
+- *File 05.* The status paragraph. Section 6: the refusal of money, Imlay's letters after the parting, the comedy and the travel letters, October 1795 and the words of despair. Section 10: the end of the first paragraph and the first sentence of the last.
+- *File 01.* The record WOL-S18, and Section 4.
+- *File 02.* Section 1, January 1796. Section 3.2. Section 3.8, twice.
+- *File 06.* The head; Section 2, under A, C and T; Section 8.

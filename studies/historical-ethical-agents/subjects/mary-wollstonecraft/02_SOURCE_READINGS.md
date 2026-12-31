@@ -44,11 +44,11 @@ Pages of the *Rights of Woman* are those of the London edition of 1792, and page
 | 14 May 1794 | Her daughter Frances is born at Havre | WOL-S17, p. 117 |
 | September 1794 | Imlay leaves for London. She returns to Paris with the child | WOL-S17, p. 118; WOL-S06, 3, pp. 65-67 |
 | April 1795 | Returns to London. Tells Eliza that they cannot live together | WOL-S17, p. 123; WOL-S12, pp. 222-226 |
-| May 1795 | First attempt on her own life, by Godwin's account | WOL-S17, pp. 127 and 146 |
+| May 1795 | Purpose of ending her own life, by Godwin's account; he does not say whether she acted | WOL-S17, pp. 127-128 and 146 |
 | June to September 1795 | Travels in Sweden, Norway and Denmark on Imlay's business, with her child and the maid Marguerite | WOL-S12, p. 227; WOL-S04 |
-| October 1795 | Second attempt on her own life | WOL-S06, 4, pp. 10-14; WOL-S23, p. 171 |
+| October 1795 | Attempt on her own life | WOL-S06, 4, pp. 10-14; WOL-S23, p. 171 |
 | Winter 1795-96 | *Letters Written during a Short Residence* | WOL-S04, title page; WOL-S17, p. 146 |
-| January 1796 | Finishes the sketch of a comedy that draws on her own story. It was offered to two theatres | WOL-S17, pp. 146-147 |
+| January 1796 | Finishes the sketch of a comedy that draws on her own story. By Godwin's first edition it was offered to two theatres; the second leaves this out | WOL-S17, pp. 146-147; WOL-S18, p. 152 |
 | March 1796 | Last break with Imlay | WOL-S17, p. 145 |
 | August 1796 | She and William Godwin become lovers and keep separate lodgings | WOL-S17, pp. 151-155 |
 | 29 March 1797 | Marries Godwin at Old St Pancras. The marriage is at first kept quiet | WOL-S12, pp. 234 and 236 |
@@ -89,7 +89,7 @@ Most of her reviews cannot be identified. The notice of Olaudah Equiano's *Narra
 
 ### 2.4 The letter on the French nation, February 1793
 
-This short letter was meant to open a series, which she dropped. It records a shock. She had believed that civilization and strong virtue could advance together, and Paris made her doubt it (WOL-C090). She judges the French severely and at once reminds the reader that all belong to "the same stock" (WOL-C088). One sentence deserves special care. She writes that she could have heard of the killings "patiently" if liberty and virtue had been seen to rise from them, and adds that they have not (WOL-C091). The next page grieves for the blood shed. The passage shows that she weighed killing by what came of it, at least in one mood. It does not show that she approved of any particular killing.
+This short letter was meant to open a series, which she dropped. It records a shock. She had believed that civilization and strong virtue could advance together, and Paris made her doubt it (WOL-C090). She judges the French severely and at once reminds the reader that all belong to "the same stock" (WOL-C088). One sentence deserves special care. She writes that, could she report liberty and virtue rising, she would hear of the killings "patiently, and bless the firm hand that lopt off the rotten limbs", but that she cannot report it (WOL-C091). The next page grieves for the blood shed. The passage shows that she weighed killing by what came of it, at least in one mood. It does not show that she approved of any particular killing.
 
 ### 2.5 *An Historical and Moral View of the French Revolution*, 1794
 
@@ -151,7 +151,7 @@ Some things stay the same: the appeal to God and reason, the attack on hereditar
 
 **Consent.** Eliza is reported as saying that she would rather teach than stay, and afterwards as resolved not to return. In the last letter before the escape "she grows better, and of course more sad" (WOL-S12, p. 168). On the day itself she "would have done anything", and in the coach her sister feared "one of her flights, for she bit her wedding-ring to pieces" (WOL-S12, pp. 169-170). Soon afterwards, by the same letters, she wrote a few lines to her husband, which were not found, and spoke of earning her bread. Wollstonecraft herself doubted that the resolve would have lasted: "if we had stayed a day or two longer, I believe it would never have been effected" (WOL-S12, p. 170). Every one of these reports comes from the sister who arranged the escape. How far it was Eliza's own choice cannot be settled (WOL-C003).
 
-**Alternatives.** A reconciliation was the course that Mrs Clare might have advised (WOL-S12, p. 171). Staying to nurse Eliza was another. The letters read do not say whether taking the child was considered.
+**Alternatives.** A reconciliation was the course that Mrs Clare, Wollstonecraft wrote, "might advise" if she saw the husband (WOL-S12, p. 171). Staying to nurse Eliza was another. The letters read do not say whether taking the child was considered.
 
 **Constraint.** They had little money and no home of their own to go to. She did not know whether the husband could "force" Eliza to return (WOL-S12, p. 169). By William Blackstone's textbook of the law, the courts would "still permit a husband to restrain a wife of her liberty, in case of any gross misbehaviour", and a mother was entitled "to no power, but only to reverence and respect" (WOL-S38, pp. 433 and 441). A wife was in law, as Wollstonecraft later wrote, "a mere cypher" (WOL-S02, p. 331).
 
@@ -161,7 +161,7 @@ Some things stay the same: the appeal to God and reason, the attack on hereditar
 
 ### 3.2 Fanny Blood, the school and Lisbon, 1784-1785
 
-**Agency.** She pressed Fanny to leave her parents and later to accept Hugh Skeys, in the hope that a warm climate would save her (WOL-C007). Fanny had herself wished for a home of her own. The one letter of hers that was found, of February 1784, shows her first proposing a common household and then fearing to be "a burthen" in it (WOL-S12, p. 172). It may be about another plan. When Fanny was to give birth, she left the school in Eliza's charge and went to her (WOL-C008).
+**Agency.** By Godwin's account she prepared a house for Fanny, who had wished for a home of her own and then objected to leaving her family. Later she "urged her speedy acceptance" of Hugh Skeys, because nothing should be left untried that "might alleviate, if it could not cure" (WOL-C007). The one letter of Fanny's that was found, of February 1784, shows her first proposing a common household and then fearing to be "a burthen" in it (WOL-S12, p. 172). It may be about another plan. When Fanny was to give birth, she left the school in Eliza's charge and went to her (WOL-C008).
 
 **Knowledge and alternatives.** She knew that Fanny was gravely ill and that the school depended on her own presence. Friends advised against the journey and then lent the money for it.
 
@@ -175,15 +175,15 @@ Some things stay the same: the appeal to God and reason, the attack on hereditar
 
 **Opportunity.** Johnson offered constant work, found her a house and gave her credit.
 
-**Effect on others.** Her house became a home for her brothers and sisters, whom she trained and placed (WOL-C016), and her father lived largely on what she sent (WOL-C017). Godwin came to think that she had managed her relatives too closely, and had been too much struck by any seeming want of honourable feeling in them. While we care for others, he wrote, "we should leave scope for the display of their own prudence and reason" (WOL-S18, pp. 32-33). Eliza wrote of her sister's motives with irony, and of "her Great Soul" with respect (WOL-S12, p. 205). At the start of these years she wrote that she lived "to be useful" (WOL-C015).
+**Effect on others.** Her house became a home for her brothers and sisters, whom she trained and placed (WOL-C016), and her father, by Godwin's account, lived almost wholly on what she sent (WOL-C017). Godwin came to think that she had managed her relatives too closely, and had been too much struck by any seeming want of honourable feeling in them. While we care for others, he wrote, "we should leave scope for the display of their own prudence and reason" (WOL-S18, pp. 32-33). Eliza wrote of her sister's motives with irony, and of "her Great Soul" with respect (WOL-S12, p. 205). At the start of these years she wrote that she lived "to be useful" (WOL-C015).
 
 **Concealment.** She hid the plan from her father and her elder brother, and bound Everina to silence (WOL-C014).
 
 ### 3.4 The Fuselis and the journey to Paris, 1792
 
-**The conflict.** By Godwin's account she loved Fuseli, meant the attachment to stay "Platonic", found that she could not bear it, and left. By Knowles's account she asked Sophia Fuseli for a place in the household and was refused (WOL-C025). Knowles spoke for the Fuselis and held her letters, of which one is printed whole and the rest have not been traced since 1884 (WOL-S14, pp. 186-187). Godwin spoke for her. Kegan Paul dismisses the whole story, but he also wished to defend her.
+**The conflict.** By Godwin's account she loved Fuseli, meant the attachment to stay "Platonic", found that she could not bear it, and left. By Knowles's account she asked Sophia Fuseli for a place in the household and was refused (WOL-C025). Knowles spoke for the Fuselis and held her letters, of which one is printed whole and the rest, by 1927, had not been traced since 1884 (WOL-S14, pp. 186-187). Godwin spoke for her. Kegan Paul dismisses the whole story, but he also wished to defend her.
 
-**What can be said.** An attachment of some kind is reported by both sides. The request to the wife rests on one partisan witness. He gives the words spoken and says that he takes his quotations from her letters to Fuseli, but not from which one (WOL-S20, note to p. 163). If the story is true, her visits ended with Sophia Fuseli's refusal, though by the same account she still wrote to Fuseli from Paris. In the letter of 1795 that survives she asks him to return her letters (WOL-C105). Knowles still had them when he wrote.
+**What can be said.** An attachment of some kind is reported by both sides. The request to the wife rests on one partisan witness. He gives the words spoken and says that he takes his quotations from her letters to Fuseli, but not from which one (WOL-S20, note to p. 163). If the story is true, her visits ended with Sophia Fuseli's refusal, though by the same account she still wrote to Fuseli from Paris, and stopped when he did not answer. In the letter of 1795 that survives she asks him to return her letters (WOL-C105). Knowles still had them when he wrote.
 
 **Reasons for Paris.** Fuseli, the wish to judge the Revolution for herself, better French and a post for Eliza are all attested. The witnesses disagree, and Godwin does not agree with himself. Nothing found allows the reasons to be ranked (WOL-C026).
 
@@ -203,7 +203,7 @@ In autumn 1794, alone in Paris with an infant, she sent back a maid whose pregna
 
 **Agency and knowledge.** Back in London in April 1795, she wrote to Eliza that she could not have a third person in the house, and offered money when Imlay should have it. She added that it would give her "the sincerest pleasure to be situated near" Eliza (WOL-C034). The letter survives in the copy that Eliza sent to Everina. She knew that Eliza was unhappy in her post in Wales and that the letter would seem unkind.
 
-**The earlier promise.** In 1787 she had promised her sisters, if her writing succeeded, a home in sickness and "for a few months in the year", and a bed for as long as she had a house (WOL-S12, pp. 191-193). In April 1795 she had none of her own. Imlay had provided the furnished house in which she lived (WOL-S17, p. 125).
+**The earlier promise.** In 1787 she had promised her sisters, if her writing succeeded, a home "ever in sickness" and "for a few months in the year", and a bed for as long as she had a house (WOL-S12, pp. 191-193). In April 1795 she had none of her own. Imlay had provided the furnished house in which she lived (WOL-S17, p. 125).
 
 **What she did not say.** She had feared since February that Imlay had left her. The domestic happiness that Eliza would disturb was therefore more a hope than a fact. She wrote that she could not yet say where she would live, and did not say why (WOL-S12, p. 223). It cannot be known whether shame, pride or hope kept her from saying so.
 
@@ -211,11 +211,11 @@ In autumn 1794, alone in Paris with an infant, she sent back a maid whose pregna
 
 ### 3.8 The end with Imlay, 1795-1796
 
-**Pressure and release.** Her letters both press him and let him go. She tells him that remorse will follow him (WOL-C043). She also tells him to be happy and that she ought not to live with him if he loves another. By Godwin's account she offered, for the present, to live in one house with him and his new companion, for their child's sake (WOL-C045). A different version, in which the proposal was his, reached Farington. Early in 1796 she led the child to him in company although he had refused a meeting (WOL-C044).
+**Pressure and release.** Her letters both press him and let him go. She tells him that remorse will follow him (WOL-C043). She also tells him to be happy and that she ought not to live with him if he loves another. By Godwin's account she offered, for the present, to live in one house with him and his new companion, for their child's sake, or else to "part for ever" (WOL-C045). A different version, in which the proposal was his, reached Farington. Early in 1796, by Godwin's account, she led the child to him in company although he had refused a meeting (WOL-C044).
 
-**Constraint.** She was unwell, short of money and abroad for much of the time. By Godwin's account Imlay kept her hopes alive.
+**Constraint.** She was unwell, short of money and abroad for much of the time. By Godwin's account Imlay kept her hopes alive. His letters to her were not found. In letters written after the separation, says Godwin, he "undertook to prove" that his conduct "was reconcilable to the strictest rectitude"; "but undoubtedly Mary was of a different opinion" (WOL-S17, p. 121).
 
-**Commitments kept.** In July 1794 she had written to Ruth Barlow that "the fulfilling of engagements appears to me of more importance than the making of a fortune" (WOL-S14, pp. 262-263). In 1795 she carried out his business in Scandinavia (WOL-C036), promised not to complain in public (WOL-C046), refused his money for herself (WOL-C047) and brought up the child (WOL-C048). Two things stand against this list. In October 1795 he still found her a lodging (WOL-S17, p. 131). And in January 1796, some weeks after the promise of silence, she finished the sketch of a comedy that drew on her own story, and it was offered to two theatres (WOL-C103). Godwin burned it, and what it said of Imlay is not known.
+**Commitments kept.** In July 1794 she had written to Ruth Barlow that "the fulfilling of engagements appears to me of more importance than the making of a fortune" (WOL-S14, pp. 262-263). In 1795 she carried out his business in Scandinavia (WOL-C036), promised not to complain in public (WOL-C046), refused his money for herself (WOL-C047) and brought up the child (WOL-C048). Two things stand against this list. In October 1795 he still found her a lodging (WOL-S17, p. 131). And in January 1796, some weeks after the promise of silence, she finished, by Godwin's account, the sketch of a comedy that drew on her own story (WOL-C103). That it was offered to two theatres stands in his first edition and is left out of the second (WOL-S18, p. 152). Godwin burned it, and what it said of Imlay is not known.
 
 **October 1795.** She tried to end her life (WOL-C040). About six weeks before, she had promised to do her duty to her daughter. Her farewell letter provided for the child, the maid and the cook (WOL-C041). Afterwards she named the child as her reason for living (WOL-C042). A hostile reviewer called this the desertion of a child. She herself, in the first letter afterwards, called it "one of the calmest acts of reason" (WOL-S06, 4, p. 13). The letters of these weeks show a person in despair, and despair limits what the act can show about her choices.
 
@@ -237,7 +237,7 @@ In autumn 1794, alone in Paris with an infant, she sent back a maid whose pregna
 
 **Servants.** Godwin, Madeleine Schweizer and her own letters agree on kindness. The maid of 1794 and the "forced" confession of the cook are the exceptions recorded. No servant's own words were found.
 
-**Pupils and children.** Margaret King kept a lifelong attachment and later took the name Mrs Mason from *Original Stories* (WOL-C012). Another of the Kingsborough children cried herself sick at being parted from her governess, as Kegan Paul reports from a letter (WOL-S12, p. 190). She took in a motherless girl, of whom nothing more was found (WOL-C018).
+**Pupils and children.** Margaret King kept a lifelong attachment and later took the name Mrs Mason from *Original Stories* (WOL-C012). Another of the Kingsborough children cried herself sick at being parted from her governess, as Kegan Paul reports from a letter (WOL-S12, p. 190). By Godwin's account she took in a motherless girl, of whom nothing more was found (WOL-C018).
 
 **Equals.** Godwin and Schweizer, independently, describe severity (WOL-C024). Elizabeth Inchbald's complaint that she had been judged harshly rests on what Godwin told her. Schweizer adds that women who would not accept her lead were driven off. Her own letter to Alderson shows that she could be sorry for it.
 
