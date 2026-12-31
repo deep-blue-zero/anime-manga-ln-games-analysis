@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Independent audit, final portfolio and pu
 artifact_id: AFS_INDEPENDENT_AUDIT_AND_FINAL_HANDOFF
 artifact_type: handoff
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight admitted Japanese books ending at AFS-JP-TWILIGHT-W01"
 basis_commit: "e90c64366bb1539f45783dfef0eea8d9f3e43c45"
 canonical_home: series/agents-of-the-four-seasons/audits/AFS_INDEPENDENT_AUDIT_AND_FINAL_HANDOFF.md
 created: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -64,7 +64,9 @@ One full-source principal personally inspected the Japanese narrative and requir
 
 A prospective participant reported possible familiarity and was replaced before reading. The Spring I recovery specialist saw limited descriptions before a retrospective image inspection. In Spring II the institution specialist saw ahead inside one long text member and received no prospective credit for that interval. In Dawn the principal saw one illustration after the following text, while the form specialist inspected it in sequence. Parts of two Twilight specialist notebooks were reconstructed after an interruption. The lead saw portions of its own crew’s Summer, Dawn and Twilight work before finishing some checks. The private record preserves these exceptions and the original observations. A later rereading cannot restore original ignorance.
 
-After the freeze separate reviewers verified source bindings and forecast history, adjudicated chronology and visual form, and inspected character, relationship and model evidence. A fresh adversarial reviewer tested all 23 cumulative claims and sampled evidence beyond the disagreements. A separate portrait reader investigated the new subjects and challenged a shared omission. The integration lead was the sole author on the publication branch. For Evan Bell, a masked model author worked from a packet selected in a different context. The validator recorded the author’s responses before checking the reserved audience. A further reviewer tested all four rules and their propagation to the qualification records.
+After the freeze separate reviewers verified source bindings and forecast history, adjudicated chronology and visual form, and inspected character, relationship and model evidence. A fresh adversarial reviewer tested all 23 cumulative claims and sampled evidence beyond the disagreements. A separate portrait reader investigated the new subjects and challenged a shared omission. The integration lead was the sole author on the publication branch. For Evan Bell, a masked model author worked from a packet selected in a different context. The validator applied the four frozen rules to the description of the reserved audience and recorded four abstentions before rechecking the scene. A further reviewer tested all four rules and their propagation to the qualification records.
+
+**Second-crew execution record, 2026-12-30.** Session records identify AgentSpaces Desktop as the working environment, with separate Codex contexts running on Amazon Bedrock. The observed analytical participants used GPT-6.2 Astra at Ultra High effort (`ultra`). The initial GPT-6.3 setting preceded the first recorded tool use or delegation. The sealed provenance note counted 194 GPT-5.6 Luna responses for automatic tool-permission reviews in its historical sample and left their effort setting unknown. A later inspection found `low` in the available review-turn metadata. Model and effort settings outside the inspected records remain unknown.
 
 ## Immutable first candidate and drift
 

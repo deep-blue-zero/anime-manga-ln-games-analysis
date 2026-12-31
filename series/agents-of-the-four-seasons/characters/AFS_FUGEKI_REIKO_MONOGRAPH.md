@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — A mother who asks Kaya to raise her head"
 artifact_id: AFS_FUGEKI_REIKO_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,13 +14,15 @@ source_boundary: "Eight admitted Japanese Dengeki Bunko books through AFS-JP-TWI
 basis_commit: "e90c64366bb1539f45783dfef0eea8d9f3e43c45"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_FUGEKI_REIKO_MONOGRAPH.md
 created: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
 # Fugeki Reiko (巫覡禮子)
 
-When the Dawn Archer Kaya’s guardian Yuzuru lies injured, his mother Reiko encounters the girl whose life he has been charged to protect. At their first meeting, Kaya apologized while Reiko glared at her through tears. The later scene at the hospital changes the evidence available to a reader. Reiko identifies herself by name and asks to hear Kaya’s voice. The girl has reason to be wary. Once they meet she explains why she holds herself responsible. Her account of what Yuzuru might tell a more mature partner remains Kaya’s judgment of herself. Reiko’s sorrowful reaction does not verify it. (DAWN:s023:p0082–0103, s033:p0207–0218, p0241–0273.)
+When the Dawn Archer Kaya’s guardian Yuzuru lies injured, his mother Reiko encounters the girl whose life he has been charged to protect. At their first meeting, Kaya apologized while Reiko glared at her through tears. That night Reiko waits for Kaya at the hospital’s back entrance. She gives her name and asks to hear Kaya’s voice. Surprised that the Archer sounds like an ordinary girl, she helps Kaya to her feet, notices her cold hand and lets her inside. (DAWN:s023:p0082–0103, s033:p0207–0234.)
+
+When Reiko first apologizes, she addresses Kaya as the person who brings the morning. If Kaya is going to punish anyone, Reiko asks, let her spare Yuzuru and punish his mother. Kaya denies having any such power. It is Kaya who wonders whether Reiko imagines her as a tyrant. Reiko has another answer when Kaya blames herself for putting Yuzuru in danger. Protecting Kaya was his duty, she says. A girl of Kaya’s size could scarcely have carried him down the slope, and he was right to send her for help. Kaya still believes he might have confided in a more mature partner. Reiko’s words challenge Kaya’s judgment of what she could have done that day. (DAWN:s033:p0247–0273.)
 
 「頭をお上げください」 (“please raise your head”), Reiko asks when Kaya has bowed low. After the girl says there is nothing else she can do, the mother repeats the request in a breaking voice (DAWN:s033:p0273–0277). Reiko now supplies an account of her own earlier behavior. Kaya also suffered in the landslide, did not choose to become an Archer, and has tried to save her protector despite uncertainty about her own position. Reiko credits her husband Sōshi, Yuzuru’s father, with reminding her that Kaya had no choice in becoming an Archer. She says she did not know who else she could take her distress out on. When Kaya apologized, Reiko ignored her; she can now name both that act and the hurt it caused. She can accept that argument, apologize and still weep for her son. Kaya thinks being made the villain would have been easier than seeing this woman cry. That thought expresses the girl’s distress at the encounter. It need not be assigned to Reiko as the reason for her earlier silence. (DAWN:s033:p0273–0303.)
 
