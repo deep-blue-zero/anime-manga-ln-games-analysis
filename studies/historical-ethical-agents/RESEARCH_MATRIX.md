@@ -26,21 +26,21 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 2 | [Margaret Thatcher](subjects/margaret-thatcher/05_MONOGRAPH.md) | 1925-2013 | Yes | Closed | 83 | 93 | 28, none rejected; all answered. Closed after a second check | Premiership 1979-1990: three questions supported, four with limits. Career: two supported, use of people not supported, the rest with limits |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 103 | 57, none rejected; all answered. Second check needed | — |
 | 3 | [Fidel Castro](subjects/fidel-castro/05_MONOGRAPH.md) | 1926-2016 | Yes | Closed | 89 | 121 | 30, none rejected; all answered. Closed after a second check | Government 1959-2008: four questions supported, three with limits. Insurgency: two cannot be answered. Career: limited throughout |
-| 3 | Idi Amin | c.1925-2003 | Yes | Audited | 43 | 132 | 78 findings; being answered | — |
+| 3 | Idi Amin | c.1925-2003 | Yes | Audited | 43 | 133 | 78 findings; being answered | — |
 | 3 | [Adolf Hitler](subjects/adolf-hitler/05_MONOGRAPH.md) | 1889-1945 | Yes | Closed | 95 | 123 | 46, none rejected; all answered. Closed after a second check | Political career 1919-1945: five questions supported, two with limits |
 | 4 | [Confucius (Kongzi)](subjects/confucius/05_MONOGRAPH.md) | 551-479 BCE (traditional) | No | Closed | 44 | 92 | 45, none rejected; all answered. Closed after a second check | The man on two questions only (unwelcome counsel, force for a ruler). Five portraits as portraits. The sayings as thought |
 | 4 | [Han Fei](subjects/han-fei/05_MONOGRAPH.md) | c.280-233 BCE | No | Closed | 47 | 75 | 41, none rejected; all answered. Closed after a second check | The man: no agent-level work. Core chapters: articulated thought only. Shiji 63: a portrayal, and a thin one |
 | 4 | Ashoka | r. c.268-232 BCE | No | Integrated | 44 | 74 | 48, none rejected; all answered. Closing check needed | — |
-| 4 | Marcus Aurelius | 121-180 | No | Audited | 39 | 100 | 58 findings; being answered | — |
-| 5 | Thomas Aquinas | c.1225-1274 | No | Researched | 34 | 100 | — | — |
-| 5 | Ibn Khaldun | 1332-1406 | No | Researched | 28 | 100 | — | — |
-| 5 | Niccolò Machiavelli | 1469-1527 | No | Planned | — | — | — | — |
-| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Audited | 30 | 100 | 39 findings; being answered | — |
-| 6 | Immanuel Kant | 1724-1804 | No | Researched | 58 | 100 | — | — |
-| 6 | Mary Wollstonecraft | 1759-1797 | No | Audited | 29 | 100 | 47 findings; being answered | — |
-| 6 | Friedrich Nietzsche | 1844-1900 | No | Researched | 27 | 100 | — | — |
-| 7 | Hannah Arendt | 1906-1975 | No | Planned | — | — | — | — |
-| 7 | Frantz Fanon | 1925-1961 | No | Researched | 28 | 100 | — | — |
+| 4 | Marcus Aurelius | 121-180 | No | Integrated | 49 | 109 | 58, none rejected; all answered. Closing check needed | — |
+| 5 | Thomas Aquinas | c.1225-1274 | No | Audited | 34 | 100 | 48 findings; being answered | — |
+| 5 | Ibn Khaldun | 1332-1406 | No | Audited | 28 | 108 | 38 findings; being answered | — |
+| 5 | Niccolò Machiavelli | 1469-1527 | No | Researched | 40 | 116 | — | — |
+| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Integrated | 36 | 112 | 39, none rejected; all answered. Closing check needed | — |
+| 6 | Immanuel Kant | 1724-1804 | No | Audited | 58 | 100 | 36 findings; being answered | — |
+| 6 | Mary Wollstonecraft | 1759-1797 | No | Integrated | 29 | 108 | 47, none rejected; all answered. Closing check needed | — |
+| 6 | Friedrich Nietzsche | 1844-1900 | No | Audited | 27 | 100 | 38 findings; being answered | — |
+| 7 | Hannah Arendt | 1906-1975 | No | Researched | 76 | 100 | — | — |
+| 7 | Frantz Fanon | 1925-1961 | No | Audited | 24 | 106 | 27 findings; being answered | — |
 
 ## Units
 
@@ -100,11 +100,14 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Thomas Aquinas | `hist:thomas-aquinas@summa-theologiae-moral-part` | Thought | Proposed |
 | Thomas Aquinas | `hist:thomas-aquinas@recoverable-person` | Agent | Proposed |
 | Thomas Aquinas | `hist:thomas-aquinas@moral-and-political-thought` | Thought | Proposed |
+| Thomas Aquinas | `hist:thomas-aquinas@summa-theologiae` | Thought | Proposed |
+| Thomas Aquinas | `hist:thomas-aquinas@works-outside-the-summa` | Thought | Address only |
 | Ibn Khaldun | `hist:ibn-khaldun@muqaddima` | Thought | Proposed |
 | Ibn Khaldun | `hist:ibn-khaldun@career-1352-1406` | Agent | Proposed |
 | Ibn Khaldun | `hist:ibn-khaldun@cairo-judge-1384-1406` | Phase | Proposed |
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@prince-and-discourses` | Thought | Proposed |
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@chancery-1498-1512` | Agent | Proposed |
+| Niccolò Machiavelli | `hist:niccolo-machiavelli@after-office-1512-1527` | Agent | Proposed |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Proposed |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@official-career-1506-1529` | Agent | Proposed |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@teaching-outside-chuanxilu` | Thought | Address only |

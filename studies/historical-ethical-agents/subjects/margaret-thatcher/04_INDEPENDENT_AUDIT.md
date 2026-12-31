@@ -625,3 +625,91 @@ No withheld file was opened or listed, and no earlier assessment of this person 
 **CLOSED.** Twelve of the 93 claims tested needed a material correction, 13 per cent, which is below a quarter. C048 (what she knew of the Westland leak) and C070 (whether she sought the contract in Oman for her son's firm) are left DISPUTED. C092 is retired.
 
 The verdict rests on all claims together. Of the five claims that the closing check had added, four were materially at fault, and a reader should give the corrected wording of C090, C091 and C093 the care that new claims need. The ledger now has 93 claims: 84 CORRECTED, among them the retired one, 7 CONFIRMED and 2 DISPUTED.
+
+## Part F. Source-rights repair, 2026-12-31
+
+The commission allows public and authorized sources only. A review found that the interview of January 1978 (THA-S15) had been read in two private uploads on the Internet Archive. Both are given up. They were not opened again, and the saved copies were deleted.
+
+The transcript is on the site of the Margaret Thatcher Foundation, which refuses automated readers. That was respected. An open-access study, a historian's own site and a newspaper print the sentence on being "swamped" in the same words, and the statement of C008 stands. They also give the question put to her and what she said next, and the claim now notes both. The day of broadcast was read in the few lines that a library's lending copy shows to everyone. The book was not borrowed.
+
+File 02 said that she calls for the fear to be met. The second check had cut a similar comment from the monograph, because the old carriers did not print such words (E4, C008). Evan Smith prints them, and file 02 now quotes them. The monograph is unchanged.
+
+*What remains.* None of these writers prints the whole interview. Quotation sites and encyclopedias carry more of it and were not used, because the method does not admit them.
+
+| Source | What was wrong | What replaced it | Claims changed | Kind of change |
+| --- | --- | --- | --- | --- |
+| THA-S15, interview for *World in Action* | Read in private uploads of a book of 1990 and a magazine of 2017 | Debra Thompson's open-access chapter of 2015; the site of the historian Evan Smith, 1 November 2022; *The Guardian*, 27 October 2014; for the day, Zig Layton-Henry's book of 1992 | C008 | REPLACED. The statement is unchanged |
+
+## Part G. Check of the source-rights repair, 2026-12-31
+
+Part G was written by a context that had taken no part in the research, the audit, the synthesis, the two checks or the repair. It tested only what the repair had changed: C008, the record of S15 in file 01, and the changed lines of file 02. It followed version 1.9 of the method. The two private uploads were not opened or searched for. No published PACTRIH assessment, description or draft rubric was opened or seen. The prefix THA- is left out of claim numbers here.
+
+### G1. What was opened
+
+- Debra Thompson's open-access chapter, pp. 119-120 and note 24.
+- Evan Smith's page of 1 November 2022, and Stuart Jeffries's article in *The Guardian* of 27 October 2014, both whole.
+- The few lines of Zig Layton-Henry's book that the public search of a library's copy shows. They give the day, Monday 30 January 1978, and the company, Granada. The book was not borrowed.
+- *Hansard*, 31 January 1978, vol. 943, cols. 241 and 244-245 (S03).
+
+Every quotation was compared letter by letter, and what stands before and after it was read. Thompson and Smith cite the same transcript, and the newspaper names no source. That they agree is therefore no independent confirmation.
+
+### G2. The claim tested
+
+| Claim | Result | What was wrong | What was changed |
+| --- | --- | --- | --- |
+| C008 | Corrected, MATERIAL | One sentence of hers had been cut in half. The note on S15 and file 02 gave "you have got to allay peoples' fears on numbers" and left out the words before it, "So, if you want good race relations". The entry then showed that aim as James Callaghan's alone, and file 05 named it for neither of them. A reader would have been wrong about the reason that she gave | The sentence is whole in the ledger and in file 02. The entry says that both leaders wished to limit numbers and gave good race relations as the reason, and section 5 of file 05 says the same in one short sentence |
+
+Two smaller faults in the same entry were put right. That all three writers print "the sentence" alike was too wide, because *The Guardian* stops after "culture" and Smith alone prints her conclusion. That she had been asked how her party would cut immigration is now credited to Smith and *The Guardian*. A claim counts once, in the graver class.
+
+The statement, the date, the code and the grade of certainty hold and are unchanged. The record of S15 in file 01 is right as it stands.
+
+### G3. The other files
+
+*File 05.* Two sentences were changed. The opening no longer calls Part E the last part of this file. In section 5 the words "though he too held to limits on immigration" gave way to the sentence on both leaders. The length is the same in bytes, and by `wc -w` one word less (13,773).
+
+*Files 02 and 06.* Two paragraphs of section 2.3 of file 02 were changed. File 06 has one new passage, on this check.
+
+### G4. What could not be opened
+
+The full transcript stands on a site that refuses automated readers, and this was respected. None of the three writers prints the whole. What else she said about numbers is known only as far as Smith quotes it.
+
+### G5. Noticed and not used
+
+Smith prints more of the interview. "We are not in politics to ignore peoples' worries: we are in politics to deal with them." He also reports her view that fear of a growing minority was one reason why people supported the National Front. Both bear on the question, left open under I, whether the fear was being used to win votes.
+
+### G6. Count and verdict
+
+| | Tested | Material | Precision | Confirmed |
+| --- | --- | --- | --- | --- |
+| Claims that the repair had touched | 1 | 1 | 0 | 0 |
+
+By the letter of the method more than a quarter of the claims tested needed a material correction, so a further check is due. A rate drawn from one claim says little. It says nothing about the other 92, which the repair did not touch and which stand as Part E left them. The further check can be short: the wording of C008, the two paragraphs of file 02, and the sentence on both leaders in section 5 of file 05, against Smith, Thompson and *Hansard*, with the sample of claims confirmed earlier that the method asks for.
+
+*Borderline.* The fault could also be called one of precision, because file 02 had said that she gave the fear a reason and called for it to be met. The class was given when the correction was made and was not changed.
+
+This context belongs to the same model family as the others and can share their blind spots. The check was not human review, specialist review or cross-model validation. Its new wording has been read by nobody but its author.
+
+**Verdict: a further check of C008 is due. The rest of the dossier stands as Part E closed it. C048 and C070 remain DISPUTED, and C092 is retired.**
+
+## Part H. Second check of the source-rights repair, 2026-12-31
+
+Part H was written by a context that had taken no part in the earlier work. It tested what Part G had written, and eight claims confirmed earlier. The sample was fixed before any of them was read: the claims whose numbers give the lowest SHA-256 values after "repair check THA 2026-12-31 ", C008 left out. It followed version 1.9 of the method. The private uploads were not opened or searched for. No PACTRIH assessment, description or draft rubric was seen. The prefix THA- is left out.
+
+*Opened.* For C008: Smith's page, the *Guardian* article and *Hansard* of 31 January 1978, vol. 943, cols. 239-245, whole, and Thompson, pp. 119-120 with note 24. For the sample: every page that the eight claims cite. Nothing was blocked. Quotations were compared letter by letter.
+
+| Claim | Result | Reason |
+| --- | --- | --- |
+| C008 | Corrected, MATERIAL | In section 5 of file 05 Part G's sentence "Both tied limits on immigration to good race relations" followed two sentences on Bidwell and Callaghan. It hid her reason and gave Bidwell a view that *Hansard* does not record. The ledger and file 02 left out that Callaghan, in the same exchange, called control "rigid" already and said that more would take rights from families. The correction had tipped the balance the other way. File 02 also said that the people meant "were largely citizens or settled residents", which no source cited says. This is cut |
+| C014 | Corrected, PRECISION | Her reason stopped before the words that say what "the real task" was |
+| C016 | Corrected, PRECISION | Professor Tonge's sentence had lost its first half, that a Labour government could not have halted the decline either. File 02 said more than he does |
+| C055 | Corrected, PRECISION | One letter disputes the defence about councils. Its writer does not say that the law had touched him, so "people affected" was too wide |
+| C060 | Corrected, PRECISION | Two columns were missing, and so was the report that she repeated her wish for an end to apartheid |
+| C001, C064, C068, C089 | Stood | |
+
+The rest of C008 holds: the quotations, the day, the carriers and the record of S15. Outside the count, file 02 had called Howe's resignation speech his last.
+
+*Count.* Nine claims were tested. One needed a material correction, four a correction of precision, and four stood. One in nine is less than a quarter. None of the sample needed a material correction, so the older claims need not be opened again. File 05 is seven words shorter.
+
+*Open.* The full transcript stands on a site that refuses automated readers. This context belongs to the same model family as the others, and nobody but its author has read its new wording.
+
+**Verdict: CLOSED. C048 and C070 remain DISPUTED, and C092 is retired.**
