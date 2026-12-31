@@ -558,3 +558,150 @@ What this check wrote is new wording that nobody else has read. A later reader s
 Sixteen of 84 claims needed a material correction. That is below a quarter, so the dossier closes. The checker reports no hard error.
 
 **Verdict: CLOSED. DEN-C043 and DEN-C073 remain DISPUTED.**
+
+## Part F. Source-rights repair, 2026-12-31
+
+The commission allows public and authorized sources only. A review found that three texts about 1989 had been read in private uploads on the Internet Archive. The copy of the diary was not read again, and its saved files were deleted.
+
+*The diary attributed to Li Peng.* Its supposed author never released it, so that copy is given up. The dossier now uses only what writers and news organizations quote from it. Most of them are critics of the crackdown, and they chose the passages. What no lawful source quotes has been dropped, whether it spoke for Deng or against him: the wish of 25 April to avoid bloodshed, the naming of Fang Lizhi, and the ban on two federations. These are gaps in access and no findings about him.
+
+*Zhao Ziyang's defence* is a party document, whose text may be read in any copy. No copy at a library, an archive or a newspaper was found. The address is kept, and file 01 says who issued the text.
+
+*Other copies.* The pamphlet of 1957 under R03 in Part A (`report-on-the-rectification-campaign-t`) is a state publication, and the claims use the print in the *People's Daily* (DEN-S01). Of the other items on the Internet Archive, DEN-S24 holds American state papers and DEN-S39 comes from Columbia University Libraries. The English *Selected Works* read at marxists.org were compared with the official edition.
+
+No claim was added or rejected. File 05 has not grown.
+
+| Source | What was wrong | What replaced it | Claims changed | Kind of change |
+| --- | --- | --- | --- | --- |
+| DEN-S82, diary attributed to Li Peng | Read in a private upload; never released by its supposed author | Quotations by others (DEN-S104, new, and DEN-S100) | DEN-C087 | NARROWED |
+| DEN-S82 | The same | The same; for DEN-C090 an essay by Bao Tong (DEN-S47) | DEN-C088, DEN-C090; the limits of DEN-C091 and DEN-C100 | REPLACED. The statements are unchanged |
+| DEN-S82, cited against the claim | The same | Nothing. The limits say that the diary exists and why it is not used | DEN-C107 | ACCESS. The statement is unchanged |
+| DEN-S21, Chen Xitong's report | English pamphlet read in a private upload | Chinese text in the *Gazette of the State Council*, 1989, no. 11 | DEN-C064, DEN-C066, DEN-C067, DEN-C070, DEN-C101 | ACCESS |
+| DEN-S83, Zhao Ziyang's defence | Read in a private upload of a magazine's pages | Nothing better was found, and the copy is kept | None | None |
+| DEN-S05, *Selected Works*, vol. 1 | One spelling differed from the print | Official edition at Theory China, used for comparison | DEN-C001 | ACCESS |
+
+## Part G. Check of the source-rights repair, 2026-12-31
+
+Part G was written by a context that had taken no part in the research, the audit, the synthesis, the two checks or the repair. It tested only what the repair had changed: the twelve claims named in Part F, the records of seven sources (DEN-S05, DEN-S21, DEN-S47, DEN-S82, DEN-S83, DEN-S100 and DEN-S104), and every changed sentence of files 02, 05 and 06. It followed version 1.9 of the method. No published PACTRIH assessment, description or draft rubric was opened or seen.
+
+### G.1 What was opened
+
+- *Those who quote the diary.* Hu Ping, both interviews with Gao Yu, the interview with Yan Jiaqi, the two reports of the Voice of America, Deutsche Welle, and the Associated Press in the *Guardian* (all DEN-S104) and on the site of Fox News (DEN-S75).
+- *Dai Qing's* account of 4 June 2014 (DEN-S100), and both essays by *Bao Tong* (DEN-S47).
+- *Zhao Ziyang's defence*, points 2, 8 and 9, in the copy that file 01 names (DEN-S83).
+- *Chen Xitong's report*, pp. 460, 472 and 475 of the *Gazette*, read on the images of the printed pages (DEN-S21). A text at Wikisource served only to find the passages.
+- *Selected Works*, vol. 1, pp. 103, 110, 117, 120 and 129, in the official edition at Theory China (DEN-S05).
+
+Each passage was read with what stands before and after it. The letters of every quotation, the date, the speaker and the person who quotes the words were compared. A program then looked for each quotation of the changed text in the saved pages. It found all the Chinese ones. The English words of the official pamphlet could be compared only with the Chinese, because the copy of the pamphlet has been given up.
+
+### G.2 Material corrections (3)
+
+| Claim | What was wrong | What was changed |
+| --- | --- | --- |
+| DEN-C066 | The entry and file 05 stopped at the words that the troops were "forced to fire in the air". The sentence in the *Gazette* goes on. They struck back and shot some of the "rioters" dead (p. 475). The official report therefore admits the shooting, and half a quotation hid it. By the same report the Military Commission, with the party centre and the State Council, ordered the troops to force their way in (p. 472). The entry had not said so | Both points are in the entry and in section 13.3 of file 05. The restraint of the troops is dated from the declaration of martial law |
+| DEN-C087 | Yan Jiaqi was cited for the larger part of the diary, which was written later. He was not cited for the rest. By the diary's own account it was written at the time, and it covers the meeting of 17 May. There, he finds, it agrees in the main with Zhao's memoir. The central passage therefore looked less certain than this witness makes it | What Yan says of both parts is given, with his doubt about two missing names. A summary by the magazine that held the interviews with Gao Yu is no longer given as her report. The publisher's second statement is added, and the limits say that a milder passage is missing |
+| DEN-C088 | That only Zhao disagreed on 17 May was given as Gao Yu's account. It stands in the magazine's unsigned summary. Dai Qing, whom the entry already cited, writes that the five members were divided two against two, with one neutral (E.9 had listed this as not used). Hu Ping warns that the diary says little about those who objected. The old wording leaned towards a majority that Deng only supported, and that is the point in dispute | All three are given. So is Hu Ping's remark that by the diary Yang Shangkun raised martial law first. Sections 13.2 and 18 of file 05 were changed with the entry |
+
+The statements of the three claims, their codes and their grades of certainty are unchanged.
+
+### G.3 Corrections of precision (5)
+
+| Claim | What was wrong or missing |
+| --- | --- |
+| DEN-C064 | The official report gives one sentence of the talk of 25 April (p. 460), and the entry had passed over it. That Deng had been briefed first stands in the magazine's summary and is not Gao Yu's own statement |
+| DEN-C090 | Dai Qing puts Zhao's talk with Deng on 19 April, outside the dates given. A quotation from the memoir had lost its second half, “但事情奇怪得很” ("but the matter is very strange"). The limits did not say that Zhao and Bao Tong differ on how Deng agreed, or that Bao Tong speaks of police as well as troops |
+| DEN-C091 | The call for a list of people stands in the magazine's summary and is not Gao Yu's own statement |
+| DEN-C101 | The report dates the restraint of the troops from the declaration of martial law and not from the night of 3 June |
+| DEN-C107 | The limits passed over the sentence of 25 April in the official report |
+
+### G.4 Confirmed (4)
+
+*DEN-C001.* Every quotation agrees with the official edition, and so does the sentence of file 05. *DEN-C067 and DEN-C070.* The *Gazette* has the government's promise to deal with the cases of people hurt by accident (p. 475). *DEN-C100.* Dai Qing and the magazine's summary give the order about Bao Tong in the same words.
+
+*The field `audit`* was changed only where this check corrected something. DEN-C090 and DEN-C107 had been `CONFIRMED` and are now `CORRECTED`. The four claims named here keep the value that the second check gave them.
+
+### G.5 The points of special care
+
+1. *Three texts on 1989.* Zhao's defence, his memoir and the diary are kept apart. File 01 now counts the later part of Bao Tong's essay of 2022 with the diary, because it draws on it.
+2. *What Bao Tong knew.* He vouches for Zhao's three points as something that he lived through. He does not say whether he heard Deng himself, and he puts the end of the memorial service on 19 April, three days too early. The entry says all of this.
+3. *The weekly of 2004.* It is known only through later reports. The text that it described was twice as long as the publisher's. The ledger and files 02 and 05 now give this difference.
+4. *The order of the General Staff.* Deutsche Welle has a meeting at four in the afternoon, Yang Shangkun's report to Deng, Deng's approval and then the order. It gives no hour for the order. The wording in the dossier is exact, and the entry says that the extract speaks of Li Peng in the third person.
+5. *The milder passage of 25 April.* Files 02 and 05 and the limits of DEN-C087 now say, in one sentence each, that it stood in the copy that was given up and is not used as evidence. The integrator decided this.
+6. *Chen Xitong's report.* The passages in the *Gazette* say what the claims say, and the words of the pamphlet fit the Chinese. The Chinese adds that the troops fired and struck back “奉命” ("on orders"). It does not say whose.
+
+### G.6 The other files
+
+*File 05.* Eleven paragraphs were changed, in the opening and in sections 2, 13.2, 13.3, 13.4 and 18. `wc -w` gives 11,093 words before this check and 11,112 after it. The sentence on 25 April has 25 of them, so the rest is shorter by six words. The additions were paid for by shortening phrases and by cutting two statements about the text itself: how many claims the second check had tested, which stands in E.11, and that remarks resting on Zhao alone are marked. No witness, no hard case and no evidence on either side was cut.
+
+*Files 01, 02 and 06.* File 01 names the magazine's summary in the record of DEN-S104 and was changed in five other places. File 02 was changed in four paragraphs on 1989. Among the evidence under H, file 06 now sets the wish to keep harm small beside the readiness for some bloodshed. The records of DEN-S05, DEN-S21, DEN-S47, DEN-S82, DEN-S83 and DEN-S100 were right as they stood.
+
+### G.7 What could not be opened
+
+- An authorized text of the diary, because none was issued, and Zhao's memoir in full.
+- The report in *Yazhou Zhoukan* of 2004, which is known only through later reports.
+- A copy of Zhao's defence at a library, an archive or a newspaper. An archived page of the site 64memo, which might have carried one, was refused because of too many requests, and the refusal was respected.
+
+A lawful copy of the English pamphlet was not looked for, because the Chinese text carries the claims. Two interviews with Dai Qing of September 2024 (DEN-C107) and the other sources of the twelve claims were not opened again, because the repair had not touched them.
+
+### G.8 Noticed and not used
+
+- *Who moved first in April.* Hu Ping reports an inference of Wu Guoguang's, which Bao Tong and Dai Qing also draw: that Deng let Li Peng know his wish on the evening of 23 April, before the committee met. They argue from a line of the diary and a gap in the official chronology. None of them gives a document, and Hu Ping has a doubt of his own. If it were confirmed, it would change whose act the finding of 24 April was (DEN-C064). It is the best lead for a later reader.
+- *Gao Yu on the diary.* She accepts in the main that it can bear Li Peng's name, though the share that was recalled or added later is, she says, obvious.
+- *Dai Qing, without a source.* That Deng presided on 2 June over a meeting of elders which decided to clear the Square.
+- *From the diary, as Dai Qing and the magazine's summary quote it.* The reason for not ruling out lethal weapons, “那等于捆住了自己的手足” ("that would amount to tying our own hands and feet"; study's rendering).
+- *Yan Jiaqi.* A count of 727 dead by an official of the Red Cross, fourteen of them soldiers, from a book of 2009 by Zhang Wanshu. He also says that in the diary Zhao's three points include the avoidance of bloodshed. The entry that the repair took out of DEN-C090 had read the diary otherwise, and this cannot be settled without an authorized text.
+
+### G.9 Borderline cases
+
+*Classed as material, and arguably of precision.* DEN-C087 and DEN-C088, whose statements stand and had already said that the matter is doubtful or disputed.
+
+*Classed as precision, and arguably material.* DEN-C064 and DEN-C090.
+
+The classes were given when the corrections were made and were not changed. The verdict depends on them. If the first two were moved, the rate would be one in twelve. If the other two were, it would be five in twelve, and another check would be due.
+
+### G.10 Rates and verdict
+
+| | Tested | Material | Precision | Confirmed | Share material | Share corrected |
+| --- | --- | --- | --- | --- | --- | --- |
+| Claims that the repair had touched | 12 | 3 | 5 | 4 | 25 per cent | 67 per cent |
+
+The method asks for another check if more than a quarter of the claims tested needed a material correction. Three of twelve is exactly a quarter, so the limit is reached and not passed.
+
+The rates describe these twelve claims and are no estimate for the whole dossier. This context belongs to the same model family as the others and can share their blind spots. The check was not human review, specialist review or cross-model validation. Its new wording has been read by nobody but its author. A later reader should begin with DEN-C066, DEN-C087 and DEN-C088 and with sections 13.2 and 13.3 of file 05.
+
+*One slip.* The first run of the program that compares quotations read every saved text file of the private folder. Two of them are copies of the pamphlet from the private upload that has been given up. No passage of theirs was displayed or used, and the run was repeated without them. The integrator may wish to delete them.
+
+**Verdict: the dossier may stay CLOSED. DEN-C043 and DEN-C073 remain DISPUTED.**
+
+## Part H. Second check of the source-rights repair, 2026-12-31
+
+This context took no part in the earlier work. It tested eight claims and every sentence that Part G had changed, under version 1.9 of the method. The given-up copies were not opened or searched for, and no PACTRIH assessment, description or draft rubric was seen. The prefix DEN- is left out.
+
+*Opened.* The *Gazette*, pp. 460-461 and 471-476, on page images, and every other source of the eight claims except S103, whose site refused. All Chinese quotations agree. The English of the given-up pamphlet could be compared only in sense.
+
+| Claim | Result | Reason |
+| --- | --- | --- |
+| C064 | MATERIAL | The official account, that the committee met first and Deng confirmed a line of others, stood as fact. Dai Qing, Bao Tong and, through Hu Ping, Wu Guoguang infer, without a document, that Li Peng had known Deng's wish since 23 April. Part G had noticed this (G.8) and left it out of the entry |
+| C088 | MATERIAL | Part G took from Hu Ping that by the diary Yang Shangkun raised martial law first. It left out that Yang wavers in Zhao's memoir, and that Hu Ping suspects a purpose. This tipped the balance the other way |
+| C066 | PRECISION | File 05 had "lost many men" for heavy casualties and left out the warnings that the report claims. Half a sentence of Black and Munro was missing: that these victims were, in their view, the government's intended target |
+| C087 | PRECISION | Yan suspects that two names were cut later, if the bold text is contemporary. File 02 had dropped the condition, and file 05 the suspicion |
+| C090 | PRECISION | Bao Tong speaks of troops and police, file 05 of troops |
+| C101 | PRECISION | The troops were to avoid conflict only "as far as possible" |
+| C107 | PRECISION | The limits said that the diary's other words for 25 April stood only in the given-up copy. Dai Qing quotes some |
+| C091 | Stood | |
+
+The other changed sentences agree with their sources. File 05 is twenty words shorter. Two remarks were cut: that the words to Lee were Deng's "best defence", and that the diary is "quoted as what a text says".
+
+*Count.* Two of eight claims needed a material correction, five one of precision, and one stood. A quarter reaches the limit and does not pass it. C066 is borderline. Classed as material, it would have made another check due.
+
+*Open.* That an unauthorized copy had Deng ask on 25 April to avoid bloodshed (files 02 and 05, limits of C087) could not be tested. The repair's rules speak against keeping this, and the integrator decided to keep it (G.5). Nobody but its author has read the new wording.
+
+**Verdict: the dossier may stay CLOSED. C043 and C073 remain DISPUTED.**
+
+## Part I. Integrator's note, 2026-12-31
+
+The integrator had decided that files 01, 02 and 05 and the limits of DEN-C087 should tell what the given-up copy of the diary has for 25 April 1989 (G.5, point 5). Part H found that this could not be tested and that the rules of the repair speak against it. The decision is withdrawn, and the passages are cut or shortened. A copy that may support no claim should not be reported in the argument either. The dossier still says that those who quote the diary chose the passages and that milder ones may be missing. What the repair had to drop, on either side, is listed in Part F.
+
+A short search for a lawful text of the talk of 25 April failed. The page of the project *The Gate of Heavenly Peace* on the editorial, and the April 2009 page of a documentary site about 1989, do not have it. The Internet Archive refused a search inside the library copy of *Beijing Spring, 1989*, and this was respected. That book, pp. 204-205, and the *South China Morning Post* of 31 May 1989 remain the best leads.
+
+No statement, code or grade was changed, and nothing was added to the argument. File 05 is twenty-five words shorter. The verdict of Part H stands.
