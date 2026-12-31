@@ -4,10 +4,10 @@ series: the-eternal-zero
 artifact_id: ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER
 artifact_type: historical_context_and_visual_form_ledger
 generation: ETZ-G1
-version: "1.7"
+version: "1.8"
 status: canonical
 authority_scope: "Depicted-history, outside-context, time-layer, account, contested-event, action, framing, term, disclosure, page-form, rendering-register, lettering and pattern schemas, with the accepted records of volumes 01 to 03; no accuracy finding"
-source_boundary: "ETZ-JP-V01-W01 to ETZ-JP-V04-W01 read in full; volume 05 bound, not admitted"
+source_boundary: "ETZ-JP-V01-W01 to ETZ-JP-V05-W01 read in full; no unread volume is supplied"
 canonical_home: series/the-eternal-zero/ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -20,22 +20,22 @@ do_not_use_as_current_authority: false
 
 | Control | Current state | Limit |
 |---|---|---|
-| Setting and time-layer structure verified | Volume 01: a present-day search, a teller's wartime account set at Rabaul and on a cruiser, and two scenes without a teller. Volume 02: a present-day search with a second witness heard in two sittings, his wartime account set on an aircraft carrier, one teller's account inside another's, a dated summary by the searcher, and pictures without a teller. Volume 03: a present-day search with a reporter's argument drawn over other times and places, a third witness heard in a sickroom, his wartime account at two island bases and in the air, background told from what he learned after the war, and one scene without a teller. Volume 04: the present-day search in a hospital, two cities, a hotel, a restaurant and a mah-jong parlour; the end of the third witness's account, a fourth told at second hand, a fifth man who speaks of the special attack and not of Miyabe, and the beginning of a sixth; a survey of the war in captions without an owner, and three scenes without a teller | Later volumes unread |
-| Referent of 0 established | NONE; ETZ-Q0001 open | One printed use of ゼロ in the story of volume 01, many of 零 in volume 02, three in volume 03, always inside the name of an aircraft or its units; volume 04 adds 零 as a number in 十死零生 (ten deaths, zero lives) and ゼロ in "zero risk"; none is linked to the title |
-| Depicted-history records | 146 | Page evidence of the depiction only |
-| Outside-context notes | 7 | Prior exposure disclosed; supports no claim |
-| Time-layer records | 139 | Volumes 01 to 04 |
-| Account records | 114, in 48 sittings | Four long testimonies, one of them unfinished, one told at second hand, accounts told inside others, and shorter family and present-day accounts |
-| Contested events | 10 (ETZ-EV-0001 to ETZ-EV-0010) | Versions stand side by side; none is chosen |
-| Action records | 58 | As drawn or told |
-| Framing records | 269; volume 01 indexed by subject, later rows carry the tag | Views kept with their holders; work-level patterns are candidates |
-| Terms with one fixed gloss | 171 | Volumes 01 to 04; a gloss is a project aid, not an explanation by the work |
-| Running list of ゼロ, 零, 0 and 永遠 | Volumes 01 to 04 entered | One line or more for every volume, zero included |
-| Disclosure records | 102 | No clue had prospective credit |
-| Page layout, reading order and colour verified | Volumes 01 to 04: right to left, facing pairs even then odd; colour on the covers only | Edition-specific; later volumes unread |
-| Inspected form instances | 138 form, 41 rendering, 123 lettering | Volumes 01 to 04 |
-| Motif or imagery patterns | 43 | Volumes 01 to 04 |
-| Correction rows | 33 in both ledgers | One series for both ledgers; a change of a claim stands in the claim ledger |
+| Setting and time-layer structure verified | Volume 01: a present-day search, a teller's wartime account set at Rabaul and on a cruiser, and two scenes without a teller. Volume 02: a present-day search with a second witness heard in two sittings, his wartime account set on an aircraft carrier, one teller's account inside another's, a dated summary by the searcher, and pictures without a teller. Volume 03: a present-day search with a reporter's argument drawn over other times and places, a third witness heard in a sickroom, his wartime account at two island bases and in the air, background told from what he learned after the war, and one scene without a teller. Volume 04: the present-day search in a hospital, two cities, a hotel, a restaurant and a mah-jong parlour; the end of the third witness's account, a fourth told at second hand, a fifth man who speaks of the special attack and not of Miyabe, and the beginning of a sixth; a survey of the war in captions without an owner, and three scenes without a teller. Volume 05: the end of Kageura's account; the account of a former radio operator, Onishi Yasuhiko (大西保彦), at a base from which special attack aircraft leave; the grandfather Oishi Kenichiro (大石賢一郎), who tells the grandchildren of the war and of the years of want after it, with 松乃's own telling inside his; a last flight and scenes on a ship without a teller; the present of the family | No unread volume is supplied |
+| Referent of 0 established | NONE; ETZ-Q0001 unresolved at the end of the supplied volumes | One printed use of ゼロ in the story of volume 01, many of 零 in volume 02, three in volume 03, always inside the name of an aircraft or its units; volume 04 adds 零 as a number in 十死零生 (ten deaths, zero lives) and ゼロ in "zero risk"; volume 05 has ゼロ of the view through a windscreen (i0176) and, from men of the ship, of the aircraft (i0232), and 永遠 of a forgetting that failed (i0069); no page links any of them to the title |
+| Depicted-history records | 183 | Page evidence of the depiction only |
+| Outside-context notes | 9 | Prior exposure disclosed; supports no claim |
+| Time-layer records | 181 | Volumes 01 to 05 |
+| Account records | 153, in 62 sittings | Long testimonies of old servicemen and of the grandfather, one told at second hand, accounts told inside others, and shorter family and present-day accounts |
+| Contested events | 13 (ETZ-EV-0001 to ETZ-EV-0013) | Versions stand side by side; none is chosen |
+| Action records | 76 | As drawn or told |
+| Framing records | 410; volume 01 indexed by subject, later rows carry the tag | Views kept with their holders; work-level patterns are candidates |
+| Terms with one fixed gloss | 235 | Volumes 01 to 05; a gloss is a project aid, not an explanation by the work |
+| Running list of ゼロ, 零, 0 and 永遠 | Volumes 01 to 05 entered | One line or more for every volume, zero included |
+| Disclosure records | 150 | No clue had prospective credit |
+| Page layout, reading order and colour verified | Volumes 01 to 05: right to left, facing pairs even then odd; colour on the covers only | Edition-specific |
+| Inspected form instances | 191 form, 50 rendering, 150 lettering | Volumes 01 to 05 |
+| Motif or imagery patterns | 50 | Volumes 01 to 05 |
+| Correction rows | 38 in both ledgers | One series for both ledgers; a change of a claim stands in the claim ledger |
 | Historical accuracy | OUT_OF_SCOPE | No accuracy finding is ever made |
 | Novel, film, reception or summary comparison | OUT_OF_SCOPE | No external event, line, motive, outcome or stance claim |
 
@@ -76,10 +76,10 @@ Append consequential records within the accepted volume transaction. Reclassify 
 
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
-| ETZ-HA-001 | Pages inspected: volumes 01 to 04 whole; volume 05 edition pages only | IN_PROGRESS | Actual mapped STILL_IMAGE inspection |
+| ETZ-HA-001 | Pages inspected: volumes 01 to 05 whole; no volume is unread | CLOSED | Actual mapped STILL_IMAGE inspection |
 | ETZ-HA-002 | Volume 01 shows a present-day frame, one long wartime testimony, scenes without a teller and depicted sorties | CLOSED | The review of 2026-12-30 confirms the time-layer and account schemas in full and narrows action and framing |
 | ETZ-HA-003 | Referent of 0 unknown | OPEN_QUESTION | Established from inspected pages only, or recorded UNRESOLVED_AT_BOUNDARY |
-| ETZ-HA-004 | Volumes 01 to 04 verified: right to left, facing pairs (even, next odd), colour on the covers only | IN_PROGRESS | Verify in each later volume before any spread, page-turn or colour claim |
+| ETZ-HA-004 | Volumes 01 to 05 verified: right to left, facing pairs (even, next odd), colour on the covers only | CLOSED | Verify in each later volume before any spread, page-turn or colour claim |
 | ETZ-HA-005 | Historical accuracy | OUT_OF_SCOPE | Never assessed inside the project |
 | ETZ-HA-006 | Novel, film, general history, reception and summaries not admitted | SOURCE_SCOPE_LIMIT | No external event, line, motive, outcome, stance or correction; a novel lane would be separately governed |
 
@@ -93,6 +93,7 @@ Append consequential records within the accepted volume transaction. Reclassify 
 | ETZ-HH-006 | 2026-12-30 | Added the volume 03 records with the accepted reading | Earlier rows unchanged |
 | ETZ-HH-007 | 2026-12-30 | Amended after the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md): kinds of contested record, who could hear a sitting and what the teller had been told, second framing tag and printed answer; added two contested records, links between time layers, a pattern, terms, corrections and a cross-index of framing rows. From volume 04 the records stand in a file for each volume | Earlier rows unchanged |
 | ETZ-HH-008 | 2026-12-30 | Opened the file of [volume 04 records](ledgers/ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_V04.md) with the accepted reading; the totals above count every file | Earlier rows unchanged |
+| ETZ-HH-009 | 2026-12-31 | Opened the file of [volume 05 records](ledgers/ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_V05.md) with the accepted reading; the totals above count every file | Earlier rows unchanged |
 
 ## Volume 01 records
 
