@@ -3,7 +3,7 @@ series: WUWA
 artifact_type: character_reconstruction_protocol
 scope: CHARACTER_ANALYSIS_AND_SIMULATION
 source_boundary: "Versioned semantic, textual, voice, message, and audiovisual evidence routed from the WUWA Drive evidence plane"
-generation: V0.3
+generation: V0.4
 status: canonical
 release_state: mutable_active
 supersedes: []
@@ -36,6 +36,9 @@ Generate substantial accepted pre-AV packets with the complete authority quartet
 3. Record the pinned source generation, languages, materialized modalities, missing surfaces, and future-version exclusion.
 4. Decide whether the operation is a new reconstruction, update, reread, or model-only compilation.
 5. Record which audiovisual surfaces are already materialized and which remain references only.
+6. Record what the operator has already seen. A packet, its indexes, the title ledgers and the corpus map all contain knowledge up to 3.6.0. Anyone who has read them can do retrospective character work. They cannot supply a prospective account of a story block inside that horizon.
+
+Character work at a stated horizon does not wait for a sequential reading of the whole story. It needs the story sequences that its own claims cover, verified and read in context. An account of development needs every main-story sequence of that person in the horizon; the [folder contract](WUWA_CHARACTER_FOLDER_CONTRACT.md#bounded-character-and-relationship-studies) gives the conditions for any claim that someone changed.
 
 ## Phase 1 — identity and occurrence adjudication
 
@@ -228,28 +231,49 @@ The monograph must include rival readings rather than merely presenting the most
 
 A character may receive and use a current bounded textual/audio reconstruction while AV is unavailable, uncollected, or awaiting review. State those different limits accurately and retain a claim-driven hardening plan; current authority never implies `audiovisually_hardened`.
 
-## Phase 12 — compiled model
+**Qualification.** Record each assessed person in the [qualification section of the character index](../07%20Evidence%20and%20Indexes/WUWA_CHARACTER_INDEX.md#qualification-and-currentness), with an outcome from section 5.5.1 of the [project initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md). List an unassessed person as unassessed.
 
-Compile a machine-readable model from accepted current analysis, preserving whether its basis is textual/audio or fully multimodal. AV-pending work may support a current model within its declared scope. The model must select a state before predicting and carry mandatory abstentions; compilation remains a separate completed operation.
+**The portrait.** The deep dive named by the packet router is this project's established equivalent of a character monograph until an integrated monograph replaces it. Each packet has one current portrait. Adoption as current authority is not `COMPLETE_AT_BOUNDARY`. That outcome needs two separate reviews: whether the portrait can be used on its own, and whether it is faithful to the source. A reviewer other than the author is preferred.
+
+## Phase 12 — operational model
+
+A model may be based on text and audio alone or on fully multimodal analysis; state which. Work that awaits audiovisual review may support a current model within its declared scope. A model needs accepted analysis. It does not need an integrated monograph first.
+
+**12a. Readable model.** State the model for a human reader in `WUWA_<CHARACTER>_RECONSTRUCTIVE_PROFILE_PRE_AV.md`, or in its successor when a later evidence generation renames it. A new model has `artifact_type: character_reconstruction_model`; existing files keep their types. New and generally revised models follow the thirteen headings of the [Character Reconstruction Editorial Standard](../../../governance/analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md), or its short outline where coverage is limited. Each rule states when it applies, its trigger, how the character appraises the situation, the expected behavior, exceptions, evidence and alternatives, what would disconfirm it, and its status. Accept a new interpretation in the evidence matrix, claim ledger or portrait first. The model follows.
+
+**12b. Compiled package.** Compile the JSON package from the readable model when a consumer needs one. Some earlier packages were compiled directly from the accepted analysis, and three packets have no readable model yet. A package compiled from a readable model keeps its rule IDs. Every package selects a state before predicting and carries the abstentions. A packet without a JSON package is not incomplete for that reason. Compilation remains a separate completed operation.
 
 Do not include generated scenes as evidence.
 
 Do not encode a localization-specific or promotional-only performance feature as a universal character trait without support.
 
-## Phase 13 — fidelity and prospective testing
+## Phase 13 — checking and testing
 
-Test the model on:
+Several different activities have been called tests. Keep them apart. Name the class in every result, and record the three exposure facts of the [reconstruction pass protocol, section 10.3](../../../governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md#103-exposure).
 
-- ordinary unstructured time;
-- praise, embarrassment, minor failure, boredom, shopping, meals, gifts;
-- unfamiliar public social settings;
-- relationship-sensitive disagreement;
-- crisis choices that expose contradictions;
-- ambiguous romance cues;
-- language/dub transfer traps;
-- visual-presentation traps where promotional framing could be mistaken for habitual behavior.
+| Class | What was done | Outcome exposure | What it can show |
+|---|---|---|---|
+| `integrity_check` | A script verified IDs, counts, joins and authority fields | Not applicable | The files agree with each other and with the source index |
+| `constraint_probe` | A reader checked that the model contains the limit a scenario needs, and recorded a verdict. No answer was generated | `NO_GROUND_TRUTH` | Known risks are covered |
+| `generated_answer_probe` | A separate respondent answered from the model alone, and a separate judge assessed the answer | `NO_GROUND_TRUTH` | Usability, individuality, abstention |
+| `retrospective_encounter` | The model was compared with a scene its author knew | `SOURCE_KNOWN_RETROSPECTIVE` | Internal consistency |
+| `masked_encounter` | The respondent had not seen the outcome, but the model was built with it | `MASKED` | The model can be used to recover known conduct |
+| `withheld_encounter` | A whole scene was kept from the model, its authors and the respondent, by a recorded design | `HELD_OUT` | Limited predictive evidence |
+| `prospective_prediction` | The answer was frozen before anyone on the run had read the material | `PROSPECTIVE` | Predictive evidence |
 
-A good answer is not necessarily decisive. Correct abstention is a pass condition.
+Score a comparison with a source scene by the outcomes in [section 14 of the generic character method](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md#14-prospective-freeze), and an answered scenario as section 10.4 of the pass protocol directs. Report counts and failures, never a percentage. Correct abstention counts as a success and needless abstention as a failure. A result belongs to the model version that was tested. Changing a rule because of a result makes that result retrospective for the new version. Check every new or generally revised model with at least a constraint probe across the applicable topics in the [folder contract](WUWA_CHARACTER_FOLDER_CONTRACT.md#model-checks-and-tests). Scenarios without a recorded verdict are probes written, not probes run.
+
+**What is possible for the current packets.** Their authors read each character's selected 3.6.0 collection, so those scenes can never be withheld for these packets. Three routes remain, and each needs its own authorization.
+
+| Route | Design | Class it can earn |
+|---|---|---|
+| Unread scenes in the pinned `flowState` | A custodian who writes no model lists the subject's occurrences in the named source classes; removes everything in the packet's Drive collection, cited in any project document or covered by the Chapter II pass; and seals the remaining whole scenes by digest. A scene is used once and then becomes ordinary evidence | `HELD_OUT` only if the packet's collection manifest shows that the scene was not supplied to the author, and the author or the record confirms that it was not read. If either is unknown, `MASKED` |
+| Content after 3.6.0 | Model version, state, situation and expected behavior are frozen before the new release is taken in. Such content may already be public, so latent knowledge is recorded | `PROSPECTIVE` |
+| A prospective story run | A packet-only story reader freezes expectations about people before each block. After the reading is accepted, the integrator compares them with packet claims. The reader never sees a packet | `HELD_OUT` for the reader's own expectations, because others on the run have read the block. For a packet it is an independent reading of the same scenes, not new evidence |
+
+**Record of a withheld test.** `WUWA_<CHARACTER>_WITHHELD_TEST_<nn>.md` in the packet's `04 Validation and Readiness/`, with `artifact_type: model_withheld_test`. It holds the design, the digest of the sealed set, the custodian's role, the frozen answers, the control and the adjudication. The sealed scenes stay outside Git. The custodian writes no model and does not judge. Commit the design and the frozen answers before any sealed scene is opened. Until the result is accepted, the file stands beside the packet folders as a draft, like a [bounded study](WUWA_CHARACTER_FOLDER_CONTRACT.md#bounded-character-and-relationship-studies). If the owner has authorized a prospective story reading of the same scenes, the test waits until that reading is frozen.
+
+Each withheld test has a control: the same question answered from a generic sketch or from no model. Without one, success may show only that the respondent already knows the game.
 
 ## Phase 14 — integrated revision and hardening
 
@@ -257,7 +281,13 @@ Revise the monograph, specialist profiles, and compiled model in response to fid
 
 Preserve earlier measurements and provenance. Revision should state whether a prior claim was preserved, strengthened, qualified, scope-limited, contradicted, rejected, or left open.
 
+When a story reading and a packet disagree, use the [reconciliation](WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#reconciliation-between-the-missions) in the longitudinal architecture. Neither a packet's authority state nor a reading's recency settles the question.
+
 A reconstruction may be considered fully integrated across the materially available mandatory modalities after this phase even if no human perceptual listening addendum has been performed.
+
+## Register, quotation and translation
+
+Write analytical prose in English, in the register set by [section 15 of the handoff contract](../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md), and run its section 15.6 check before acceptance. Quote the zh-Hans anchor and follow it at once with an English translation in parentheses. Mark the translation as working or official. Quote ja, ko or en only when that witness is the point, and name it. When a claim depends on a choice of wording, give the alternative and say what changes. A difference between official versions is a finding about localization, not a change in the character. Written register is not performed voice. Earlier accepted packets are not converted; apply this to new text and to passages under revision.
 
 ## Optional addendum — human listening and performance annotation
 
@@ -308,7 +338,11 @@ Core reconstruction states:
 - `audiovisually_hardened`
 - `integrated_reconstruction_completed`
 - `model_compiled`
-- `fidelity_checked`
+- `fidelity_checked`, always with a class from Phase 13, for example `fidelity_checked: constraint_probe`
+- `withheld_tested`
+- `prospectively_tested`
+
+A packet that recorded `fidelity_checked` without a class before V0.4 of this protocol is read as `constraint_probe` if its file records results, and otherwise as probes written. `withheld_tested` and `prospectively_tested` are separate states, and no current packet holds either.
 
 Optional human-performance enrichment states:
 
@@ -318,3 +352,7 @@ Optional human-performance enrichment states:
 These are independent dimensions, not a single false "complete" flag. None is a substitute for the separate current-authority quartet. An accepted pre-AV packet may be `active_provisional` and current before `machine_voice_profiled`, `audiovisually_hardened`, or `integrated_reconstruction_completed` is achieved, provided its actual evidence scope and incomplete responsibilities are explicit.
 
 A character can legitimately be `integrated_reconstruction_completed` without either human-performance state. Conversely, human-performance review does not substitute for missing textual, identity, or materially available audiovisual evidence.
+
+## Revision history
+
+- 2026-12-31: V0.4. Added the exposure record in Phase 0, qualification and the portrait in Phase 11, the readable model in Phase 12, named classes of checks and tests in Phase 13, the link to reconciliation in Phase 14, and the section on register and quotation. The former Phase 13 topic list moved to the folder contract with its dub-transfer and promotional-framing items. Phases 1 to 10 are unchanged. No packet was changed.

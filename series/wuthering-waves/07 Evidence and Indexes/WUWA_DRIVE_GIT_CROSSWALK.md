@@ -30,6 +30,8 @@ This is a semantic route map, not an exhaustive per-file inventory.
 
 ## Character routes
 
+The three routes below are the ones first recorded here, not a complete list. For the other packets, use each packet's `CURRENT_STATE` router and the [evidence release pointer](../01%20Source%20Lock%20and%20Inventory/WUWA_DRIVE_EVIDENCE_RELEASE_POINTER.md).
+
 ### Cartethyia
 
 Git: `04 Character Analysis/Cartethyia/`  

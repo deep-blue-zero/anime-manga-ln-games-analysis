@@ -3,7 +3,7 @@ series: WUWA
 artifact_type: claim_evidence_index
 scope: TITLE_WIDE
 source_boundary: "Current WUWA Git analytical corpus and Drive evidence routes"
-generation: V0.1
+generation: V0.2
 status: active_provisional
 release_state: mutable_active
 supersedes: []
@@ -59,9 +59,9 @@ The historical [Chapter II shared AV reconciliation audit](../08%20Audits%20and%
   - [Augusta](../04%20Character%20Analysis/Augusta/WUWA_AUGUSTA_CURRENT_STATE.md): `AUG-E01`–`E44`, `AUG-C01`–`C40`, `AUG-R01`–`R21`; `19/32` Chapter II scene targets, `8/605` solo lines calibrated across four dubs (`32` renders), bounded Act XI `Galbrena` and `8416` EN runtime revisions (`597/605` lines and `13/32` targets open).
   - [Iuno](../04%20Character%20Analysis/Iuno/WUWA_IUNO_CURRENT_STATE.md): `IUN-E01`–`E47`, `IUN-C01`–`C42`, `IUN-R01`–`R24`; `21/39` Chapter II scene targets, `8/540` solo lines calibrated across four dubs (`32` renders), bounded `350_14` four-dub cough and `7764/3` bandpass vs dry Chaos-remnant revisions (`532/540` lines and `18/39` targets open).
 - **Six `active_provisional` partial-AV Chapter II packets (`do_not_use_as_current_authority: false`)**:
-  - [Brant](../04%20Character%20Analysis/Brant/WUWA_BRANT_CURRENT_STATE.md): `BRA-E01`–`E46`, `BRA-C01`–`C43`, `BRA-R01`–`R21`; `5/38` Chapter II scene targets, `6/606` four-dub solo lines (`24` renders).
-  - [Cantarella](../04%20Character%20Analysis/Cantarella/WUWA_CANTARELLA_CURRENT_STATE.md): `CAN-E01`–`E46`, `CAN-C01`–`C44`, `CAN-R01`–`R21`; `4/36` Chapter II scene targets, `6/845` four-dub solo lines (`24` renders).
-  - [Phoebe](../04%20Character%20Analysis/Phoebe/WUWA_PHOEBE_CURRENT_STATE.md): `PHO-E01`–`E42`, `PHO-C01`–`C36`, `PHO-R01`–`R20`; `7/24` Chapter II scene targets, `6/476` four-dub solo lines (`24` renders; EN spoken sour-berry coda and harbor blessing revisions).
+  - [Brant](../04%20Character%20Analysis/Brant/WUWA_BRANT_CURRENT_STATE.md): `BRA-E01`–`E46`, `BRA-C01`–`C42`, `BRA-R01`–`R21`; `5/38` Chapter II scene targets, `6/606` four-dub solo lines (`24` renders).
+  - [Cantarella](../04%20Character%20Analysis/Cantarella/WUWA_CANTARELLA_CURRENT_STATE.md): `CAN-E01`–`E46`, `CAN-C01`–`C43`, `CAN-R01`–`R21`; `4/36` Chapter II scene targets, `6/845` four-dub solo lines (`24` renders).
+  - [Phoebe](../04%20Character%20Analysis/Phoebe/WUWA_PHOEBE_CURRENT_STATE.md): `PHO-E01`–`E42`, `PHO-C01`–`C39`, `PHO-R01`–`R20`; `7/24` Chapter II scene targets, `6/476` four-dub solo lines (`24` renders; EN spoken sour-berry coda and harbor blessing revisions).
   - [Qiuyuan](../04%20Character%20Analysis/Qiuyuan/WUWA_QIUYUAN_CURRENT_STATE.md): `QIU-E01`–`E38`, `QIU-C01`–`C36`, `QIU-R01`–`R16`; `5/27` Chapter II Act XI scene targets, `5/255` four-dub solo lines (`20` renders).
   - [Shorekeeper](../04%20Character%20Analysis/Shorekeeper/WUWA_SHOREKEEPER_CURRENT_STATE.md): `SHK-E01`–`E39`, `SHK-C01`–`C39`, `SHK-R01`–`R24`; `2/14` Chapter II Prologue scene targets, `4/543` four-dub solo lines (`16` renders).
   - [Zani](../04%20Character%20Analysis/Zani/WUWA_ZANI_CURRENT_STATE.md): `ZAN-E01`–`E44`, `ZAN-C01`–`C43`, `ZAN-R01`–`R21`; `2/12` Chapter II Act I scene targets, `5/912` four-dub solo lines (`20` renders).
@@ -74,3 +74,41 @@ Under [WUWA_CH2_AV_CHARACTER_PACKET_ADOPTION_2026_11_18.md](../08%20Audits%20and
 - [Jinhsi](../04%20Character%20Analysis/Jinhsi/WUWA_JINHSI_CURRENT_STATE.md): `JIN-E01`–`E43`, `JIN-C01`–`C42`, `JIN-R01`–`R17` in `01 Evidence and Source-Facing/WUWA_JINHSI_EVIDENCE_AND_FALSIFICATION_MATRIX.md` and `02 Reconstruction/WUWA_JINHSI_CHARACTER_MODEL_PACKAGE.json` (`0/35` spoken Chapter II targets in scope; `8` `flow#/3722/0` narration lines `runtime_dispatch_unsupported`; scene AV and human listening open).
 - [Luuk Herssen](../04%20Character%20Analysis/Luuk%20Herssen/WUWA_LUUK_HERSSEN_CURRENT_STATE.md): `LUK-E01`–`E41`, `LUK-C01`–`C40`, `LUK-R01`–`R19` in `01 Evidence and Source-Facing/WUWA_LUUK_HERSSEN_EVIDENCE_AND_FALSIFICATION_MATRIX.md` and `02 Reconstruction/WUWA_LUUK_HERSSEN_CHARACTER_MODEL_PACKAGE.json` (`0/31` Chapter II targets in scope; `719/719` semantic lines decoded; `3.x` scene AV and human listening open).
 - [Yinlin](../04%20Character%20Analysis/Yinlin/WUWA_YINLIN_CURRENT_STATE.md): `YIN-E01`–`E42`, `YIN-C01`–`C40`, `YIN-R01`–`R21` in `01 Evidence and Source-Facing/WUWA_YINLIN_EVIDENCE_AND_FALSIFICATION_MATRIX.md` and `02 Reconstruction/WUWA_YINLIN_CHARACTER_MODEL_PACKAGE.json` (`0/33` Chapter II targets in scope; `439/439` semantic lines decoded; Companion Story scene AV and human listening open).
+
+## Reconciliation between story and character findings
+
+This section compares an accepted story reading with a character packet or study where both touch the same evidence. **Rows recorded: 0**, because no story block has been accepted. The steps are in the [longitudinal architecture](../00%20Frameworks%20and%20Methods/WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#reconciliation-between-the-missions).
+
+What is written here quotes what a packet knows, often from a later point in the story. It therefore stands here and not in the reading or the [story ledger](../03%20Longitudinal%20Ledgers/WUWA_STORY_LEDGER.md), and this file stays [closed to the reading team](../00%20Frameworks%20and%20Methods/WUWA_NARRATIVE_DEEP_READING_PROTOCOL.md#withheld-material-and-exposure). The integrator writes it after the reading is accepted.
+
+**Where the accounts agree**, one short row is enough: block, packet, the claim IDs left unchanged, the passages, `PRESERVE`, reviewer. **A full row** is written where the accounts differ, the horizon matters or the support of a claim changes, and for every story claim whose `depends_on_character` is `YES`.
+
+Full rows have the ID `WUWA-X-<nnn>`, in order of entry. IDs are never reused.
+
+| Field | Content |
+|---|---|
+| Direction | Story to character, or character to story |
+| Story side | Block ID, passage of the reading, story-ledger row and horizon |
+| Character side | Packet or study, claim ID, rule IDs and horizon |
+| Passage | Flow row, state key, item and text key that both sides rest on |
+| Difference | What each account supports, in one sentence each |
+| Cause | Source revision, identity or join error, chronology, branch or unlock condition, perspective, localization or real disagreement |
+| Return to source | Who read the decisive passage and the adverse case again, and when |
+| Outcome | `PRESERVE`, `STRENGTHEN`, `REVISE`, `DOWNGRADE`, `REJECT` or `OPEN`, with the reason. For `OPEN`, the observation that would decide |
+| Surviving rival | The account that was not adopted, or `NONE` |
+| Applied in | Queue row and currentness mark at once; claim-revision ledger, portrait, model or story row changed, with the checkpoint |
+| Marked stale | Tests, currentness fields, later readings and assessments affected |
+| Withheld from | Horizon before which the outcome is not disclosed |
+| Owner; reviewer; status | The reviewer did not make the decision. Status is `OPEN`, `DECIDED`, `APPLIED` or `CLOSED` |
+
+### Rows carried into the title ledgers
+
+At each story checkpoint the integrator lists here the story-ledger rows that were carried into the five title ledgers: checkpoint, row, title ledger and entry. **Entries: 0.**
+
+### Accidental exposure
+
+When a member of the reading team meets later material by accident, the attached record of the block says only that it happened and which forecasts lose credit. What was seen is recorded here: date, role, block, file or passage, and what it disclosed. **Entries: 0.**
+
+## Revision history
+
+- 2026-12-31: V0.2. Added the reconciliation section with its row contract, the list of rows carried at checkpoints and the record of accidental exposure, all without entries. Corrected three claim ranges to match the matrices: Brant `C42`, Cantarella `C43`, Phoebe `C39`. Other claim routes are unchanged.
