@@ -705,3 +705,167 @@ The integrator had decided that files 01, 02 and 05 and the limits of DEN-C087 s
 A short search for a lawful text of the talk of 25 April failed. The page of the project *The Gate of Heavenly Peace* on the editorial, and the April 2009 page of a documentary site about 1989, do not have it. The Internet Archive refused a search inside the library copy of *Beijing Spring, 1989*, and this was respected. That book, pp. 204-205, and the *South China Morning Post* of 31 May 1989 remain the best leads.
 
 No statement, code or grade was changed, and nothing was added to the argument. File 05 is twenty-five words shorter. The verdict of Part H stands.
+
+## Part J. Reading of repaired wording, 2026-12-31
+
+This context took no part in the earlier work and followed version 1.9 of the method. The given-up copies were not opened, and no PACTRIH assessment, description or draft rubric was seen. The prefix DEN- is left out.
+
+### J.1 What was read
+
+The 63 claims whose entry or sentence Parts E to I had changed: C001-C003, C005-C009, C013, C015, C017-C019, C021, C025-C027, C029, C030, C042, C044, C047, C049, C051-C054, C056-C059, C062-C064, C066, C067, C070, C071, C073, C074, C076, C077, C080, C082, C083, C087-C093, C095-C098, C100-C103 and C105-C107. The integrator counted 59. C054 and C092 come from E.5, C090 and C107 from later parts.
+
+With them were read the sentences of files 05 and 06 that rest on them, and all 213 sentences of file 05 that are new since Part E began. The sources were opened again, mostly in saved copies, with about a page around each passage.
+
+### J.2 What was changed
+
+Twenty-two of the 63 claims, two others (C033, C060) and three sentences that name no claim. The statements of C001, C070 and C107 changed. No date, agency or grade did, and C043 and C073 remain DISPUTED.
+
+| Claim and files | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C001 (03, 05) | One reason as the only one; a report "to front committees" | The main reason, with the second quoted; "front and rear committees" | S05, 6 June 1948, point 7; 25 April 1948, closing note |
+| C002 (05) | The chiefs' last word without its limit in time | "for now" | S05, 21 July 1950 |
+| C003 (03) | Half of Yang's reason missing | The killing of landlords had only just begun | S51, spread of the campaign |
+| C005 (03) | "not excessive" stood alone | Nor "boundless" leniency | S01, section 2 |
+| C007 (05) | "seriously studied" | "and dealt with" added | S01, section 2 |
+| C009 (05) | Attacked again "in the 1960s" | "in the Cultural Revolution" | S27, after the talk of 1958 |
+| C018 (05) | An admission without its first half | "had followed the mass line but" | S06, 27 December 1961 |
+| C033 (05) | The whole article to go; "taken as a whole" left out | Posters and debates struck from it; the words added | S07, 16 January and 29 February 1980 |
+| C044 (05) | The general direction left out | It was still the collective economy | S07, 31 May 1980 |
+| C052 (05) | "a planning office" | The State Council's birth-planning group | S85, origin of the policy |
+| C053 (05) | A quotation cut before the abortion campaigns | Quoted to its end | S72, background section |
+| C056 (03, 05) | His call for care left out; one rendering without an author | Both added | S10, 17 January 1986 |
+| C059 (05) | Restraint without the call to use dictatorship; later without "as far as possible" | Both added | S10, 30 December 1986 |
+| C060 (05, 06) | A scholar's judgment told as fact | Given as Torigian's | S60, passage on 1987 |
+| C062 (05) | All papers of a wrong direction to close | "some papers" | S18, section 6 |
+| C064 (01, 03) | English of the given-up pamphlet; a remark on the diary that went further than Part I | The study's rendering; milder passages "may be missing" | S21, p. 460 |
+| C066 (03, 05) | English of the pamphlet; the report's claim that "armed thugs" shot people left out | The study's renderings; the thugs added | S21, pp. 472, 475 |
+| C067 (03) | "governments abroad" | America alone | S10, 9 June 1989 |
+| C070 (03, 05) | Two of the mothers' demands | The third added, punishment | S36, 27 February 2009 |
+| C073 (03, 05) | A flat warning that cheap goods may have run out | The authors' condition and their answer to it | S80 |
+| C083 (05) | "No source shows" | "No source read shows" | Search in C055 and C083 |
+| C096 (02, 03, 05, 06) | A mistake "in education"; all texts called talks with foreigners | "mainly ideological and political"; only some were | S10, 9 June 1989 |
+| C101 (03, 05) | An instruction dated "late May" | No date | S101, on Li Xiaoming |
+| C107 (03, 05, 06) | "out of the constitution"; "No text of his" | "into the party's charter"; "read here" added | S100, 15 April 1989 |
+| None (05, section 1) | Proof that others overruled him "has been claimed" | Evidence "near" it | Section 18 |
+| None (05, section 6) | Army guns taken, cited to S91 alone | S87 added | S87, section 2, end |
+| None (05, section 11) | The Anhui official's condition cut | "If it goes on like this" | S58, October 1983 |
+
+### J.3 What could not be opened
+
+An authorized text of the diary (none was issued). Zhao's memoir in full. MacFarquhar and Schoenhals, p. 388. S54 and S95 beyond their abstracts. A lawful text of the whole talk of 25 April 1989. Volume 1 of the *Selected Works* was read in the official English only.
+
+Older text in some `revision` fields, C087 and C088 above all, keeps wording taken from the two given-up copies. It was not touched. The integrator may wish to decide about it.
+
+### Wording that only its writer has read
+
+- *Claims (24).* C001-C003, C005, C007, C009, C018, C033, C044, C052, C053, C056, C059, C060, C062, C064, C066, C067, C070, C073, C083, C096, C101 and C107, with the sentences that rest on them.
+- *Sentences without a claim.* The last three rows of the table, the record of S21 in file 01, and the remarks on this reading in files 01 and 06.
+
+File 05 had 11,067 words by `wc -w` and has 11,152. This was not human or specialist review.
+
+## Part K. Reading of repaired wording, 2026-12-31
+
+This context took no part in the earlier work and followed version 1.9 of the method. The given-up copies were not opened, and no PACTRIH assessment, description or draft rubric was seen. The prefix DEN- is left out.
+
+### K.1 What was read
+
+The 24 claims that Part J changed, with the sentences of files 05 and 06 that rest on them, its three sentences without a claim, the record of S21 and the remarks in files 01 and 06. A comparison of the files before and after Part J gave the same list. The sources were opened again in saved copies, with about a page around each passage. Paraphrases were tested first.
+
+A test was added during the work. Every sentence of file 05 was compared with the certainty and the limits of the claim that it cites, and so were the sentences of file 06 that rest on a claim called WEAK, CONTESTED or UNRESOLVED. A sentence that tells as fact what one late or partial witness says counted as a fault. Most rows below that are not on Part J's list come from this test.
+
+Fourteen of the 24 claims stand without change: C001, C003, C005, C018, C044, C052, C056, C060, C067, C070, C073, C083, C096 and C107. So do the sentences of sections 1 and 6.
+
+### K.2 What was changed
+
+Ten of the 24 claims, seven others and two sentences of file 05 that name no claim. The statements of C007, C011, C062, C064 and C106 changed. No date, agency or grade did, and C043 and C073 remain DISPUTED.
+
+| Claim and files | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C002 (05) | The rule of 1950 given as one for every reform | Sentence cut | S05, 21 July 1950 |
+| C007 (03, 05) | A safeguard without its limit | "among the people" | S01, section 8 |
+| C009 (05) | One man's memory told as fact | Guo "wrote fifty years later" | S27, January 1957 |
+| C011 (03, 05) | An undated remark put in 1957 | The punishment was in 1957 | S52, on Guangxi; S55, note 20 |
+| C033 (02, 05) | A proposal told as its result; two of four rights | The legislature would be asked; free airing of views added | S07, 16 January 1980 |
+| C037 (02, 05) | One critic's report told as fact | "Gao Yu writes" | S62, on late 1980 |
+| C040 (05, 06) | One biographer's report told as fact | "her biographer says" | S28, section 6 |
+| C047 (05) | A survivor's memory told as fact | "remembers" | S40 |
+| C053 (02, 03, 05) | Measures of 1980-1983 put in 1983; a judgment of scholars missing | "from 1980"; forced abortion "prevalent" | S72, background; S71, introduction |
+| C059 (05) | Violence to be avoided | Bloodshed | S10, 30 December 1986 |
+| C061 (02, 03, 05) | One witness told as fact, and cut before Hu's refusal | Hu's secretary named; "then declined" | S43, on bridge |
+| C062 (02, 03, 05) | One of two marks of the papers to be closed | "and low quality" | S18, section 6 |
+| C064 (03) | The editorial based on Deng's talk alone; wrong paragraph | On the committee's decision too; sixth paragraph | S20; S21, p. 460; S19 |
+| C066 (03, 05) | Shots into the air without their purpose; "doctors"; "ten thousand" | "to clear the way"; medical staff; "at least" | S21, pp. 472, 475; S26 |
+| C076 (05) | Wang Hongwen's threat told as fact | "Zhou Kang writes" | S87; S88 differs |
+| C101 (05) | An arrest told as fact beside a third-hand report | Placed under the report | S100, 29 May 1989 |
+| C106 (01, 02, 03, 05, 06) | The generals' letter told as fact, and said to be known through one writer; the diary's next day left out | Dai Qing named; Hu Ping's report and quotation added | S100, 21 May 1989; S104, Hu Ping |
+| None (05, section 11) | What Deng heard in Wuxi told as fact | "Cui Min writes" | S57, February 1983 |
+| None (02; 05, section 11) | The Anhui protest told as fact | "Yin writes" | S58, October 1983 |
+| None (01) | Guo and Chen "some forty years later"; S40 read for three things only | Fifty years, and undated; a survivor's memory added | S27, S29, S40 |
+
+Thirteen small cuts in file 05 correct nothing and pay for the additions. The change list names them. Four touch sentences that rest on claims not in the table: C051, C071, C084 and C107.
+
+### K.3 What could not be opened
+
+Nothing new was fetched. The gaps are those of J.3, and the book by Zhang Wanshu (张万舒) that Hu Ping cites for the generals.
+
+### Wording that only its writer has read
+
+- *Claims (17).* C002, C007, C009, C011, C033, C037, C040, C047, C053, C059, C061, C062, C064, C066, C076, C101 and C106, with the sentences that rest on them. For C002 a sentence was cut and nothing was written.
+- *Sentences without a claim.* The last three rows of the table, and the remarks on this reading in files 01 and 06.
+
+File 05 had 11,152 words by `wc -w` and still has. This was not human or specialist review.
+
+## Part L. Reading of repaired wording, 2026-12-31
+
+This context took no part in the earlier work and followed version 1.9 of the method. The given-up copies were not opened, and no PACTRIH assessment, description or draft rubric was seen. At the start, before the common brief had been read, the file names of the study's main folder were listed, which that brief forbids. The assessment protocol was among them and was not opened. The prefix DEN- is left out.
+
+### L.1 What was read
+
+- The 17 claims that Part K changed, with the sentences of files 02, 05 and 06 that rest on them.
+- Its sentences without a claim: Wuxi (S57), the Anhui protest (S58), and in file 01 those on Guo, Chen and S40.
+- The places of its thirteen cuts in file 05. Four touch sentences that rest on C051, C071, C084 and C107, and these were compared with the ledger.
+- The sentences of files 05 and 06 that rest on the ten claims called WEAK, CONTESTED or UNRESOLVED.
+
+A comparison of the files before and after Part K gave the same 17 claims. It also showed two small changes in file 05 that Part K did not list: "Cui Min's account" became "Cui's account" (C054), and "relied on" became "invoked" (C033). The sense is the same.
+
+The sources were opened again in saved copies and read beyond the passage quoted, the Chinese ones in Chinese. Four page images of S21 were viewed.
+
+Twelve of the 17 claims stand without change: C002, C007, C040, C047, C053, C059, C061, C062, C066, C076, C101 and C106. So do the sentences on Wuxi, Anhui and S40. The text connects at every cut.
+
+### L.2 What was changed
+
+Five of the 17 claims, one other (C012), and two sentences of file 01 that name no claim. The statement of C033 changed. No other statement did, and no date, agency or grade.
+
+| Claim and files | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C033 (01, 03, 05) | The proposal without its result, and one reason of two | "calling for stability"; "The legislature did so that year" | S07, 16 January and 29 February 1980; S10, 20 May 1985 and 28 September 1986 |
+| C033 (03) | The limits said that the sentence quoted does not name Democracy Wall, and not that its section does | The section's words on the wall | S07, 16 January 1980, on stability |
+| C009 (05) | "wrote", of a remark that Guo heard himself | "recalled" | S27, on January 1957 |
+| C009 (01, 03) | The talk of 1958 given as memory only | Guo points to a record that he had kept | S27, on February 1958 |
+| C011 (03) | Nothing dated what Deng knew, since his remark has no date | The Secretariat, the office under Deng, took up Guangxi on 16 and 20 May 1957 | S52, section “中国饥荒常态化的影响” ("effects of famine as a normal state"; study's rendering) |
+| C011 (03) | Yang's own reading of the leaders' anger missing | Chiefly at concealment and disobedience, he writes, and not at the number of dead | S52, the same paragraph |
+| C012 (03) | Deng said to have condemned concealment in 1957 | The party had punished it | S52; S55, note 20 |
+| C037 (02) | "He therefore knew the objections", inferred from one critic's report | He had read some of the bulletins, and opinions differed widely | S07, 25 October 1980 |
+| C064 (03) | The wrong paragraph of the editorial | The fifth, in both languages | S19 |
+| None (01, section 4.5) | Chen's text said to bear no date | December 1998 | S29, last line |
+
+Six short trims in the paragraph on Guo in file 05 (section 5.1) correct nothing and pay for the additions. The change list names them.
+
+### L.3 What could not be opened
+
+Nothing that was tried refused to open. The legislature's own resolution of 1980 was not looked for, since this reading adds no source, and its passing is known here from Deng's later words. S83 was not read again, because Part K had changed no sentence that rests on it. The other gaps are those of K.3. One page was fetched, to test the address of the talk of 28 September 1986.
+
+### Wording that only its writer has read
+
+*Claims (6).*
+
+- C009: in file 05 the paragraph of section 5.1 from "In January 1957" on; in file 03 the limits and the note on February 1958.
+- C011: in file 03 one support and one contrary note.
+- C012: in file 03 the note on consistency.
+- C033: in file 05 the first two sentences on January 1980 (section 7.2); in file 03 the statement, the limits and two supports.
+- C037: in file 02 the last sentence on what he knew (section 3.8).
+- C064: in file 03 the locator of S19.
+
+*Sentences without a claim.* In file 01 the sentence on when Guo and Chen wrote and the one on Guo's record (section 4.5), and the remarks on this reading in files 01 and 06.
+
+File 05 had 11,152 words by `wc -w` and still has. This was not human or specialist review.
