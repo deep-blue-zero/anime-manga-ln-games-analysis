@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-RESEARCH
 artifact_type: analytical_method
 scope: SOURCE_CRITICAL_HISTORICAL_RESEARCH
 generation: HEA-V1
-version: "1.8"
+version: "1.9"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -93,6 +93,8 @@ Later works often repeat one testimony. Sources that depend on the same account 
 
 Side is judged for the point at issue. Two officials of one regime are one party where both gain by the same story. A diary that one of them kept at the time and a defence that the other made at a trial serve opposite interests, and they are two.
 
+The cap applies to each claim. Where many records of one party come from different people on different days and agree with events that outsiders attest, the monograph may say in words that the pattern is firmer than any single claim. The grades stay as they are.
+
 ### 2.5 What a record can establish
 
 State which of these a source supports. Moving to a later row needs further evidence, and the dossier shows it.
@@ -115,11 +117,15 @@ State which of these a source supports. Moving to a later row needs further evid
 
 For each consequential decision, record five things.
 
-**Agency.** One of `DIRECT` (did it), `ORDERED`, `APPROVED`, `DELEGATED` (set the end and left the means), `TOLERATED` (knew, could have acted, did not), `DRAFTED` (wrote what another authority decided and issued), `ENDORSED` (praised or defended what others did, without power over the outcome), `INSTITUTIONAL` (done by a body the person led, with no located personal act), `REPORTED` (a witness names the person and does not show what their part was).
+**Agency.** One of `DIRECT` (did it), `ORDERED`, `APPROVED`, `DELEGATED` (set the end and left the means), `TOLERATED` (knew, could have acted, did not), `DRAFTED` (wrote what another authority decided and issued), `ENDORSED` (praised or defended what others did, without power over the outcome), `OPPOSED` (blamed or argued against what others did, again without that power), `INFORMED` (was told of something or had it put before them, where that is the whole content of the claim), `INSTITUTIONAL` (done by a body the person led, with no located personal act), `REPORTED` (a witness names the person and does not show what their part was).
 
 The code says what the person's part was. How well that is confirmed belongs in `certainty`. If a single witness says that someone ordered an execution, the code is `ORDERED` and the certainty is low. An ancient person is otherwise marked down twice for one weakness. `APPROVED` needs power over the outcome. Without it, approval shows an attitude and is `ENDORSED`.
 
 **Wishes.** A ruler whose wishes are treated as orders may never need to give one. A wish is `DELEGATED` if one source shows the wish and a source shows that others took it as direction. If only the second is shown, the code is `REPORTED`, and `limits` states what is missing.
+
+**Acts of a body.** An announcement on state radio, or a decision of a council that the person led, is `DIRECT` where it gives the person's own words or records their own part. Otherwise it is `INSTITUTIONAL`. Where such an act could hardly have happened without the person's consent, the code does not change: `limits` gives the ground for inferring consent, and the monograph calls it an inference. Where several leaders approved together, the code is `APPROVED`, and `limits` names the others and says whether the person's weight among them is known.
+
+**Order and effect.** A certain order proves that it was given. It does not prove that anyone obeyed. What followed is a claim of its own, or `limits` says that nothing found shows it. A pardon or an amnesty is coded as the act that it is. It shows what the person was willing to leave unpunished, and does not show that they had ordered the deed or known of it beforehand.
 
 **Knowledge.** What the person demonstrably knew at the time, and how that is known. Hindsight goes in a separate sentence.
 
@@ -129,7 +135,7 @@ The code says what the person's part was. How well that is confirmed belongs in 
 
 **Cost.** What keeping or breaking the commitment cost the person, and what it cost others.
 
-Keep these questions separate: whether the person was sincere, whether the policy worked, and what the conduct shows about ethical orientation. A failed policy is not evidence of indifference, and a successful one is not evidence of care.
+Keep these questions separate: whether the person was sincere, whether the policy worked, and what the conduct shows about ethical orientation. A failed policy is not evidence of indifference, and a successful one is not evidence of care. Benefits are attributed with the same care as harm: the record has to show the person's own part in either.
 
 ## 4. Whose evidence survives
 
@@ -182,11 +188,17 @@ Certainty grades the statement as worded. "Mill told the Lords that Indians were
 
 A claim about motive is never `ESTABLISHED` from the person's own later account.
 
+**Two kinds of `WEAK`.** `WEAK` means that the evidence is slight. One early or close witness whom nobody contradicts is one case. A late story, or one that better evidence contradicts, is another. `limits` says which it is, and so does the monograph.
+
+**Disputed meaning.** Where serious readers differ about what a passage means and the claim depends on the choice, the statement names the reading that it follows, `contrary` gives the strongest rival, and `certainty` is at most `CONTESTED`. A claim that holds on every serious reading says so and keeps its grade. A claim that only repeats an ambiguous line names its possible senses in `limits`.
+
 **Claims about portraits.** In a claim whose unit is an `HR`, `certainty` grades only whether the text presents the figure this way. The statement names the text ("Plato's Socrates tells Crito..."), and `agency` codes what the figure does in the scene. Such a claim never carries over to the person. If the same thing is asserted of the person, that is a second claim on the `HA` unit, with its own certainty, its own witnesses and its own limits. Wherever such a grade is quoted, in prose or in a table, its object is named: "established for the *Analects*", never "established" alone.
 
 **Claims about texts.** In a claim whose unit is an `AT`, `certainty` grades only whether the text says or argues this. Who wrote the text is a separate question, and it gets a claim of its own. The source basis sorts the texts of the unit into undisputed, disputed and generally rejected ones, and says where a text survives only in notes taken by hearers or in papers that the author did not publish. A claim that rests on anything but an undisputed text says so in `limits`, and the monograph says so in the sentence.
 
 **Who is speaking inside a text.** Words given to a character in a story, to an objector or to a quoted authority belong to that speaker, whom the statement names. They become the author's own view only where the text adopts them.
+
+**Later use.** What later people made of a text is told in file 02 and in the monograph. It is not a claim about the author. If a claim is needed, its unit is the text that was used, its agency is `NA`, and the statement names the later reader.
 
 **Negative claims.** "No source says" is a claim about a search. Its `limits` name the texts searched, the language, how they were searched, and any whole kind of record left out, such as a parliament's written answers. The monograph says "in the sources read here", and names them where the point carries weight.
 
@@ -256,3 +268,4 @@ Substantial prose follows [Section 15 of the handoff contract](../../governance/
 | 1.6 | Corrections classed before rates are worked out; scope of a further check stated; a wrong sentence in the monograph counts against the claim it rests on; sides judged for the point at issue; a code for wishes taken as orders; the object of a portrait grade always named, and a place for slight witnesses; sourced articles by research institutions admitted as scholarship; rules for copied notes and for one person's conflicting statements | The third check of Johnson passed the limit by one claim, after one correction had been reclassed with the count in view. It also found sentences of the monograph that were wrong where the claim was right. The research on Hitler showed that the rules on parties and agency did not fit a regime in which every insider served one man and a wish could set killing in motion. The audit of Nasser found that private notes read as his own principle followed a speech by Mao, and that he had given detention figures six times apart | All |
 | 1.7 | A check narrows or cuts before it adds, opens no new themes and leaves the monograph no longer than it was; a sample may stand for claims not opened since the audit, and all of them are opened if it fails. The limit of a quarter is unchanged | The fourth check of Johnson corrected 29 of 50 claims, 14 of them materially, mostly by adding to them. The monograph grew by about 1,950 words that nobody else had read, so the next check would have had as much to do. Three of ten older claims in its sample misled. In the second check of Socrates none of ten did | All that are not closed. Socrates stands: ten older claims were tested, although they were chosen for their weight and not by a fixed rule |
 | 1.8 | In a claim about a text, `certainty` grades what the text says; authorship gets its own claim and is named in `limits`; words are given to the speaker inside the text | The research on Han Fei could not show in one grade both that a chapter teaches something and that he wrote it, and many of its lines are spoken by characters in anecdotes. The same problem will arise with objections in Aquinas, lecture notes in Kant, notebooks in Nietzsche and unsigned articles in Fanon | From Han Fei on. Earlier dossiers already grade texts this way where authorship is doubtful |
+| 1.9 | Codes for opposing what others did and for being informed; acts of a body and inferred consent; an order kept apart from its effect; pardons; benefits attributed as carefully as harm; what many records of one party show together; two kinds of `WEAK`; disputed meanings; later use of a text | Each gap was reported by at least one dossier. Confucius had no code for blame, no rule for sayings that can be read in two ways, and one grade for two kinds of slight evidence. Amin's radio announcements, Nasser's detention of another state's ministers and Deng's decisions among four leaders fitted no code. In Ashoka an order was certain and its effect unknown. In the dossier on Hitler, claims consist wholly of what he was told, and many notes by men of one side agree. Han Fei's book was used by an emperor | All that are not closed, from their next stage on. Codes already given stay valid. The draft assessment protocol does not name the two new codes; both record words or knowledge and are not conduct |

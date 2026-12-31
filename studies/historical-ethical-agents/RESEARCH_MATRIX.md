@@ -22,15 +22,15 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 1 | [John Stuart Mill](subjects/john-stuart-mill/05_MONOGRAPH.md) | 1806-1873 | No | Closed | 54 | 108 | 24, one rejection; all answered. Closed after a fourth check | Agent-level work outside office; years in office cannot be judged; thought separately |
 | 1 | [Lyndon B. Johnson](subjects/lyndon-b-johnson/05_MONOGRAPH.md) | 1908-1973 | Yes | Closed | 77 | 100 | 33, none rejected; all answered. Closed after a fifth check | Presidency: six questions supported, self-examination with limits. Career: limited throughout |
 | 2 | Abraham Lincoln | 1809-1865 | Yes | Integrated | 53 | 122 | 42, one supporting citation rejected; all answered. Not closed after a second check | — |
-| 2 | Deng Xiaoping | 1904-1997 | Yes | Integrated | 96 | 107 | 27, none rejected; all answered. Second check needed | — |
+| 2 | [Deng Xiaoping](subjects/deng-xiaoping/05_MONOGRAPH.md) | 1904-1997 | Yes | Closed | 96 | 107 | 27, none rejected; all answered. Closed after a second check | Leadership 1978-1992: five questions supported, self-examination and use of people with limits. Career: limited throughout |
 | 2 | Margaret Thatcher | 1925-2013 | Yes | Integrated | 82 | 93 | 28, none rejected; all answered. Second check needed | — |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 102 | 57, none rejected; all answered. Closing check needed | — |
 | 3 | Fidel Castro | 1926-2016 | Yes | Integrated | 89 | 121 | 30, none rejected; all answered. Second check needed | — |
 | 3 | Idi Amin | c.1925-2003 | Yes | Researched | 44 | 112 | — | — |
-| 3 | Adolf Hitler | 1889-1945 | Yes | Audited | 73 | 123 | 46 findings; being answered | — |
+| 3 | Adolf Hitler | 1889-1945 | Yes | Integrated | 93 | 123 | 46, none rejected; all answered. Closing check needed | — |
 | 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Integrated | 44 | 92 | 45, none rejected; all answered | — |
-| 4 | Han Fei | c.280-233 BCE | No | Researched | 40 | 64 | — | — |
-| 4 | Ashoka | r. c.268-232 BCE | No | Planned | — | — | — | — |
+| 4 | Han Fei | c.280-233 BCE | No | Audited | 40 | 64 | 41 findings; being answered | — |
+| 4 | Ashoka | r. c.268-232 BCE | No | Researched | 31 | 65 | — | — |
 | 4 | Marcus Aurelius | 121-180 | No | Planned | — | — | — | — |
 | 5 | Thomas Aquinas | c.1225-1274 | No | Planned | — | — | — | — |
 | 5 | Ibn Khaldun | 1332-1406 | No | Planned | — | — | — | — |
@@ -57,8 +57,8 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | Lyndon B. Johnson | `hist:lyndon-b-johnson@presidency-1963-1969` | Phase | Supported |
 | Abraham Lincoln | `hist:abraham-lincoln@public-life-1832-1865` | Agent | Proposed |
 | Abraham Lincoln | `hist:abraham-lincoln@presidency-1861-1865` | Phase | Proposed |
-| Deng Xiaoping | `hist:deng-xiaoping@party-career-1927-1992` | Agent | Proposed |
-| Deng Xiaoping | `hist:deng-xiaoping@paramount-leadership-1978-1992` | Phase | Proposed |
+| Deng Xiaoping | `hist:deng-xiaoping@party-career-1927-1992` | Agent | Supported with limits |
+| Deng Xiaoping | `hist:deng-xiaoping@paramount-leadership-1978-1992` | Phase | Supported |
 | Margaret Thatcher | `hist:margaret-thatcher@public-career-1959-1990` | Agent | Proposed |
 | Margaret Thatcher | `hist:margaret-thatcher@premiership-1979-1990` | Phase | Proposed |
 | Gamal Abdel Nasser | `hist:gamal-abdel-nasser@political-career-1949-1970` | Agent | Proposed |
