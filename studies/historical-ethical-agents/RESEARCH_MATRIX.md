@@ -35,7 +35,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 5 | Thomas Aquinas | c.1225-1274 | No | Integrated | 34 | 109 | 48, none rejected; all answered. Closing check needed | — |
 | 5 | Ibn Khaldun | 1332-1406 | No | Integrated | 28 | 109 | 38, none rejected; all answered. Closing check needed | — |
 | 5 | Niccolò Machiavelli | 1469-1527 | No | Audited | 40 | 116 | 39 findings; being answered | — |
-| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Integrated | 36 | 112 | 39, none rejected; all answered. Repaired wording being checked | — |
+| 5 | [Wang Yangming (Wang Shouren)](subjects/wang-yangming/05_MONOGRAPH.md) | 1472-1529 | No | Closed | 36 | 112 | 39, none rejected; all answered. Closed after a check of the repaired wording | Official career 1506-1529: three questions supported (promises and duties, use of people, serious harm), four with limits. The Chuanxilu as thought |
 | 6 | Immanuel Kant | 1724-1804 | No | Integrated | 65 | 107 | 36, none rejected; all answered. Closing check running | — |
 | 6 | Mary Wollstonecraft | 1759-1797 | No | Integrated | 29 | 108 | 47, none rejected; all answered. Second check needed | — |
 | 6 | Friedrich Nietzsche | 1844-1900 | No | Integrated | 30 | 108 | 38, none rejected; all answered. Closing check needed | — |
@@ -105,8 +105,8 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@prince-and-discourses` | Thought | Proposed |
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@chancery-1498-1512` | Phase | Proposed |
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@after-office-1512-1527` | Phase | Proposed |
-| Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Proposed |
-| Wang Yangming (Wang Shouren) | `hist:wang-yangming@official-career-1506-1529` | Agent | Proposed |
+| Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Thought only |
+| Wang Yangming (Wang Shouren) | `hist:wang-yangming@official-career-1506-1529` | Agent | Supported with limits |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@teaching-outside-chuanxilu` | Thought | Address only |
 | Immanuel Kant | `hist:immanuel-kant@critical-moral-philosophy` | Thought | Proposed |
 | Immanuel Kant | `hist:immanuel-kant@recoverable-person` | Agent | Proposed |
