@@ -2,7 +2,7 @@
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: method_design_report
 scope: SEVEN_AXIS_RATING_CRITERIA
-generation: V2.0
+generation: V2.1
 status: draft_noncurrent
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ do_not_use_as_current_authority: true
 
 This report explains why the [candidate rating criteria](PACTRIH_CANDIDATE_RATING_CRITERIA.md) were written, how they relate to the rules now in force, and what the owner would have to decide before they could be used. The candidate has no authority. No blind comparison has tested it, and nothing here shows that it gives better scores.
 
-"1.2" means the rules in force, `PACTRIH-ASSESSMENT-1.2`. "Candidate" means the draft criteria. There have been two drafts: draft 1.0 of 2026-12-30, in commit `5d157f46`, and draft 2.0 of 2026-12-31, which this report accompanies. Where a statement holds for one of them only, it says which.
+"1.2" means the rules in force, `PACTRIH-ASSESSMENT-1.2`. "Candidate" means the draft criteria. There have been two drafts: draft 1.0 of 2026-12-30, in commit `5d157f46`, and draft 2.0 of 2026-12-31, which this report accompanies. Where a statement holds for one of them only, it says which. After a third review, only the study design and this report were revised again. Both now carry the number 2.1.
 
 ## 1. Main points
 
@@ -39,7 +39,7 @@ The work started from `main` at `0190d9c4474ffa45a2a9d188f9bac4060d59f2c2` (2026
 | [Study entrypoint](../../README.md) | In force | `96c333e62a07` |
 | [Anchor bank](../../maintenance/calibration/anchor_bank.json) | In force | `ba6581c6f238` |
 
-Draft 2.0 was written at `main` `79654e7d471ccf86339e1f8d6ffb5f3f3cbe25e6`. None of these files had changed by then, nor had any other file of the study. The two reviews that it answers are comments on the pull request: the [automated review](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1280#issuecomment-8237136068) and the [independent comparison](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1280#issuecomment-8238302490). Section 12 says what became of each finding.
+Draft 2.0 was written at `main` `79654e7d471ccf86339e1f8d6ffb5f3f3cbe25e6`. None of these files had changed by then, nor had any other file of the study. The two reviews that it answers are comments on the pull request: the [automated review](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1280#issuecomment-8237136068) and the [independent comparison](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1280#issuecomment-8238302490). A [third review](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1280#issuecomment-8245703227) examined draft 2.0 in commit `e76c6268` and named three gaps in the study design. Section 12 says what became of each finding.
 
 The changelog, data guide, release manifest, maintenance records, three calibration exercises, 68 assessments and the method reviews of 2026-12-14 and 2026-12-22 were also read.
 
@@ -215,6 +215,7 @@ The order was chosen to keep known scores from shaping the anchors.
 | 4 | A fresh context examined the study design and named 40 points. The design was rewritten. Another one compared the new design and this report with the criteria and named 49. These were worked in as well, and the decision rules were simulated again |
 | 5 | The casebook and this report were revised to match. The last two readers then checked the corrections. They named 27 further points, and these were worked in |
 | 6 | Two more fresh contexts placed a larger set of cases with the corrected text. The text was corrected once more. Both checked the result, and the points that they still found were worked in (section 12) |
+| 7 | The third review was answered in the study design and in this report. A fresh context checked the answers and the code of the rules and named 36 points. It then checked the corrections twice and named 17 more points and after that another 16. All were worked in. The criteria and the casebook stayed as they were |
 
 **How to recognize each draft.** The fingerprint covers the evaluator text only: all bytes between the line `<!-- BEGIN EVALUATOR TEXT -->` and the line `<!-- END EVALUATOR TEXT -->`, without those two lines, without blank lines at either end, and with one line feed after the last character. The file is UTF-8 with line feeds.
 
@@ -411,14 +412,14 @@ Nothing in this list has been done. Each item would need its own approval.
 
 ### What became of the review findings
 
-Both reviews examined draft 1.0 in commit `5d157f46`. "Rules" is the [candidate text](PACTRIH_CANDIDATE_RATING_CRITERIA.md), "casebook" the [illustrative casebook](PACTRIH_ILLUSTRATIVE_CASEBOOK.md) and "handoff" the [study design](PACTRIH_CROSS_MODEL_CALIBRATION_HANDOFF.md). A decision number means that the draft contains a working answer and the owner has not decided.
+The first two reviews examined draft 1.0 in commit `5d157f46`, and the third examined draft 2.0 in commit `e76c6268`. "Rules" is the [candidate text](PACTRIH_CANDIDATE_RATING_CRITERIA.md), "casebook" the [illustrative casebook](PACTRIH_ILLUSTRATIVE_CASEBOOK.md) and "handoff" the [study design](PACTRIH_CROSS_MODEL_CALIBRATION_HANDOFF.md). A decision number means that the draft contains a working answer and the owner has not decided.
 
 **Automated review**
 
 | Finding | What was done | Where | How it was checked | Open for the owner |
 | --- | --- | --- | --- | --- |
 | Minor hurts lowered H 0, although 1.2 is about serious harm. The change had no decision of its own | Lesser hurts no longer count on H, by accident or on purpose. 0 to 2 are rebuilt around refusing serious harm and real risks of it | Rules, H. Handoff, section 5: a pair that differs only in small, deliberate disappointments | Invented cases. Small promises broken on purpose left 0 at 0. Giving something up to spare someone a small hurt supported no score alone, and 0 once serious harm had been refused as well | 13, independent of 5 |
-| D1 and D7 could be passed by giving no endpoint. No minimum, no measure of missed endpoints, two different standards | One panel is the reference for all texts. Endpoints found and wrong endpoints each have limits, minimum numbers of cases and a rule for empty denominators. Compliance with a text's own rule is reported apart. D7 divides its work between new invented packets and the reserve. Too little evidence gives *cannot tell* | Handoff, sections 3, 9 and 10 | 27 edge cases on paper (section 11 of the handoff). In 2,000 simulated studies a text without endpoints was never referred to the owner | The limits themselves |
+| D1 and D7 could be passed by giving no endpoint. No minimum, no measure of missed endpoints, two different standards | One panel is the reference for all texts. Endpoints found and wrong endpoints each have limits, minimum numbers of cases and a rule for empty denominators. Compliance with a text's own rule is reported apart. D7 divides its work between new invented packets and the reserve. Too little evidence gives *cannot tell* | Handoff, sections 3, 9 and 10 | 37 edge cases on paper (section 11 of the handoff). In 2,000 simulated studies a text without endpoints was never referred to the owner | The limits themselves |
 | Sparing a beneficiary never counted as a line | It counts if an effective way was known, open and declined because of the harm. It does not count if the harm would have gained nothing or defeated the aim | Rules, H, "What counts as a line". Casebook, John Paul. Handoff, section 5, "Beneficiary" | Invented cases. Sparing a disciple who would have served as well was a line. Sparing the people whose deaths would have ended the cause was none | 6 |
 
 **Independent comparison**
@@ -430,7 +431,7 @@ Both reviews examined draft 1.0 in commit `5d157f46`. "Rules" is the [candidate 
 | Measure direction and compression apart | Direction, movement relative to 5, dispersion, noise, and each of 0, 0.5, 1, 9, 9.5 and 10 by itself | Handoff, section 9 | Reading | None |
 | Test both ends of every axis, with stable controls, missed and unsupported endpoints, minimum numbers and separate confirmation | One story for each of the 14 ends in the pilot, three in the main study and two in the confirmation. Further pairs of packets differ in one thing. In the main study 38 such pairs count for both new texts: 18 should move the score and 20 should not. Another 18 rest on the candidate's own rules and count for it alone | Handoff, sections 5, 6 and 10 | A script counts the packets. In a simulation with one story for each end, a text that finds 80% of the shown endpoints failed D1 in a third of the studies. With three stories it almost never did | The size of the study |
 | Vary the amount of evidence apart from its content | Two series of 3, 10 and 30 entries, and ten entries that retell three events | Handoff, section 5 | Reading. The stories stop short of the ends. At an end, a score could only move one way | None |
-| Declining hard cases could buy agreement | Keeping supported axes scored is a condition. Thin records are included. Agreement is compared on cases that both texts scored, and a gain must survive putting the dropped cases back | Handoff, section 9, and D2, D3 and "Two ways to show a gain" in section 10 | Three edge cases. Simulation of the retention rule | The limits |
+| Declining hard cases could buy agreement | Keeping supported axes scored is a condition. Thin records are included. Agreement is compared on matched units, and a gain has to hold once more with the dropped ones counted as no change | Handoff, section 9, and D2, D3 and "Two ways to show a gain" in section 10 | Six edge cases. Simulation of the retention rule and of selective refusals | The limits |
 | The fallback gave 1 and 9 to narrow records | Removed. Every value needs a feature that is shown. The study tests whether 1 and 9 are still used as a refuge | Rules, section 2. Handoff, D1 | Invented cases. Narrow records were placed between 2 and 8 or left unscored, and never at 1 or 9. R is the exception, because it counts depth | 1 |
 | Record contradicted or not shown, opportunities, quality and uncertainty in structured form | The rules ask for them. In the study, readers code them afterwards for all arms, because a field would teach 1.2's evaluators the candidate's rule. No production schema is changed | Rules, section 5. Handoff, section 3 | Reading | 10 |
 | R: depth apart from frequency, access and reform. Coherent periods where change is lasting | Depth alone decides. A lasting, tested change is reported so that the packet can be divided. **One departure:** until it is divided, the state that governed most of the located choices and most of the time is still scored, because an evaluator who picks the period can pick the score. If none did, the axis is `INSUFFICIENT`. The alternative is to divide the packet before anyone scores it. The handoff has the packet builder do that in the study, on the strength of 1.2's own rule about changed characters | Rules, R and "Conduct that varies or changes". Casebook, Hachiman and John Paul. Handoff, sections 3 and 5 | Invented cases. The same night of self-examination was placed at 9 with and without reform. Two states of equal weight gave `INSUFFICIENT` and a flag | 2, 11 |
@@ -441,6 +442,18 @@ Both reviews examined draft 1.0 in commit `5d157f46`. "Rules" is the [candidate 
 | I: a trivial lapse is not a failed serious manipulation | An attempt is judged by what it was meant to get and would have taken | Rules, I, "Attempts and trifles" | Invented cases. Flattery for a trifle left 0 at 0. A threat for a great gain that failed by chance was placed at 5 | 4 |
 | Hayato meets Obata as well | Corrected. The limit is now that others are met only in dealings about Saki or his debt | Casebook, Hayato | Chapter 4, lines 2978 to 2986, was read again | None |
 | No published score follows from the comparison | None was changed or proposed | — | The change set holds four files | None |
+
+**Third review, of the study design**
+
+It found the three points of the automated review addressed in principle and named three new ones. All three are right. None of them concerns the criteria.
+
+| Finding | What was done | Where | How it was checked | Open for the owner |
+| --- | --- | --- | --- | --- |
+| Giving the opposite end where an endpoint is shown was a miss and nothing more. Where an exception is located, any answer short of the end passed | An answer on the other side of 5 from the end to which all readers point is now an error of its own, whether it is an endpoint or not. The limit is 5% of the answers. On packets with a shown endpoint, the low ends, the high ends, each single end and each model family have limits of their own, and the opposite end is reported by itself. Where an exception is located, at least 70% of the answers have to lie where the readers put the record: up to two steps from the end, or further in | Handoff, section 9 and D1 in section 10 | The review's example of 100 right and 26 opposite answers passed every earlier part of D1. It is now rejected, and so is the same example with the 26 half a step short of the opposite end. Three new edge cases and two new lines in the simulation | The limits |
+| The check without the reader of the same family could not change a verdict, because the reference takes three equal readings | The check is gone. No model on the panel may come from a family that scores. A new check puts back the packets on which two of three readers agree. It covers the new texts, A and the gain on endpoints. It can change a verdict, but it can never help a text to a gain. An error that all readers share stays invisible, and the handoff says so | Handoff, sections 3 and 8 | One new edge case, in which the verdict changes. The code tests the rule for A in both directions | Whether to add a second panel made up of people alone |
+| Agreement was compared on axes that both texts had scored. These could rest on different families or runs | Every comparison uses one unit: an axis of a profile, a pair of families and one run of each. All four scores have to exist. Coverage is reported in the same units, and below two thirds the verdict is *cannot tell*. A gain is computed again with lost units counted as no change, and that figure is kept apart. A comparison of B with C follows the same rules. In every other comparison, too, the same family has to have answered the same packet under both texts | Handoff, section 9, and D3, D6, D7 and the gains in section 10 | Three new edge cases and one new line in the simulation. In one of the cases, refusing the hard axes makes families look closer, 0.6 steps apart and not 0.8. On matched units nothing changes | The minimum for coverage |
+
+The review also asked that A, B and C be read as a comparison and not as the isolation of each change. Section 2 of the handoff now says this outright.
 
 ### Checks on draft 2.0
 
@@ -457,12 +470,17 @@ In the one case that is missing in the second round the reader could not choose 
 
 **This agreement is weak evidence.** It shows that the text can be read as it was meant. It does not show that the rules are right or that evaluators would agree on real records. The readers belong to the author's model family, the cases are one line long, and whoever wrote them knew the text. Each round still found contradictions that the round before had missed, so others may remain.
 
-**Can the study design be carried out, and could the candidate fail?** Two fresh contexts that had written no part of the design checked it in turn.
+**Can the study design be carried out, and could the candidate fail?** Three fresh contexts that had written no part of the design checked it in turn.
 
 - *The first* read it against both reviews and recomputed its figures. It named 40 points: 18 errors, 17 gaps and 5 unclear passages. Among them were situations with two answers, a proven failure that could end as *no decision*, expected directions that came from the candidate and not from 1.2, and steps that would have broken the blinding.
 - *The second* compared the rewritten design and this report with the criteria, the reviews and the rules in force, and ran the printed comparison of section 3 again. It named 49 points: 23 errors, 14 gaps and 12 unclear passages. The gravest concerned the study. The outcome *not needed* could never have occurred. The pairs of S and N were counted under two conditions. The limit for pairs that should stay ignored how far two runs differ by themselves. And the readers of the reference panel would have known after the first packet what the second step asks.
+- *The third* checked design 2.1, which answers the third review, against that review and against the code. It made up its own examples and ran them. It named 36 points: 16 errors, 12 gaps and 8 unclear passages. Four were grave. An answer half a step short of the opposite end still passed as an ordinary miss. A gain that consisted of fewer wrong endpoints was confirmed by the wrong figure, so that a good text would seldom have been referred. The minimum numbers could not bear as many disputed packets as the text promised. And all wrong answers could come from one model family without any condition noticing.
 
-All points led to changes, some of them in another form than proposed. Two changes go further than the findings: the main study now has two stories for each contrast that counts for both new texts, and *Access* and *Reform* are judged by the direction of a shift. The decision rules exist as code. It reproduces 24 of the 27 lines in section 11 of the handoff. The lines on the reserve, on the ambiguous packet and on the shift of R were checked by reading. The simulation in section 10 of the handoff uses the same code.
+The third reader then checked what had become of the 36 points (table below) and named 17 more. The gravest concerned missing answers. With 2% of the answers missing, a very good text would have met all conditions in 14% of the simulated studies, against 72% with nothing missing. One family that refuses violent packets under every text would have ended every study without a decision. A text could also be wrong throughout at one end of one axis, or in one model family, and still be referred. The rule for missing answers was rewritten, and single ends, axes and families now have limits of their own. Working with the code at the same time, the author had found two of these faults as well, and one more: a text could erase the only contrast on an axis and still be referred in about six of ten studies.
+
+The same reader checked these corrections too and named 16 more points: 8 errors, 3 gaps and 5 unclear passages. In four of them a text with a serious fault still reached the owner in 40 to 62% of the simulated studies, for example one with which a single family never gives a low end. The four are closed, and where the code was changed, the reader's example is now a test. The author then put 49 local faults into a text that is otherwise very good and ran 2,000 studies with each. 36 of these faults never led to a referral. Among them are all those in which a text fails completely at one end, misses every contrast of one kind on one axis, or fails completely with one family on one kind of packet. The others hold for about half of the answers or rest on very few. Some of these still pass, and section 10 of the handoff says which.
+
+All points led to changes, some of them in another form than proposed. Two changes go further than the findings: the main study now has two stories for each contrast that counts for both new texts, and *Access* and *Reform* are judged by the direction of a shift. The decision rules exist as code. It reproduces 34 of the 37 lines in section 11 of the handoff. The lines on the reserve, on the ambiguous packet and on the shift of R were checked by reading. The simulation in section 10 of the handoff uses the same code.
 
 **Did the corrections hold?** Whoever had named a point also checked what had become of it.
 
@@ -472,12 +490,14 @@ All points led to changes, some of them in another form than proposed. Two chang
 | The same reader, casebook | 32 of 32 | 0 | 0 | 0 |
 | Second reader of the design, handoff and this report | 43 of 49 | 6 | 0 | 14 |
 | Both readers of the fourth round | 37 of 39 | 2 | 0 | 18 |
+| Third reader of the design, handoff, code and this report | 32 of 36 | 4 | 0 | 17 |
+| The same reader, second check | 16 of 17 | 1 | 0 | 16 |
 
 Most of the new points came from the corrections themselves, and all were worked in. The readers of the fourth round also placed their 158 cases again with the corrected text, and every case stood where it was meant to stand.
 
 **One intended place changed on the way.** A landowner asks himself one night whether he may own people, answers that someone must, and never comes back to it. The author had meant this to be a 7 on R, because nobody had pushed him. The reader showed that the text also allowed a 2. Restating a belief to close a question is not an examination, so the text was corrected toward 2, and the case now stands there. The table of the four rounds counts the place that was first meant.
 
-**The last corrections have been checked by the author alone.** They answer the 18 points from the fourth round and the 14 on the handoff and this report. Going by the earlier rounds, a few of them will have brought new conflicts at the edges.
+**The last corrections have been checked by the author alone.** In the criteria they answer the 18 points from the fourth round, and in the study design the 16 that its third reader named last. That reader had tried seven of these changes in a copy of the code before proposing them. Going by the earlier rounds, a few of the corrections will have brought new conflicts at the edges.
 
 **Text and figures.** Scripts counted 77 anchors and 70 boundary rules and compared the metadata, tables and links of all four files. They searched the evaluator text for names, version labels and published values and found none. They also recounted the packets, pairs and contexts of the study. The printed comparison in section 3 and the fingerprint command in section 5 were run as they stand in this file.
 
@@ -551,7 +571,7 @@ The checklist is for draft 2.0.
 | --- | --- | --- |
 | Source basis, authority limits and method version established | Met. Basis `0190d9c4` for draft 1.0 and `79654e7d` for draft 2.0, method 1.2, dataset v38 | Section 2 |
 | The paired comparison reproduced, with its basis named and its limits stated | Met | Section 3 |
-| Every finding of both reviews answered with an edit or a reasoned departure | Met. There is one departure, on characters who change | Section 12 |
+| Every finding of the three reviews answered with an edit or a reasoned departure | Met. There is one departure, on characters who change | Section 12 |
 | The draft identified, and its author's knowledge disclosed | Met. Nothing is claimed about writing it before the scores were known | Section 5 |
 | The seven constructs preserved, or any change of meaning isolated | Met, with four differences that can be read as changes. The lower end of H is back at the construct in force | Section 6; decisions 2 to 5, 7 and 13 |
 | All 77 anchors present, neighbours explained, uncertain boundaries flagged | Met. A script counted 77 anchors and 70 boundary rules | Criteria, section 3; section 9 here |
