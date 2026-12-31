@@ -813,3 +813,49 @@ Three entries of D8 are now used, because the sentences misled without them: Blo
 - Whether RE XIII stood at Sannati, and whether the king was a lay follower before the war (ASH-C067).
 - The arguments of Norman and Beckwith in their own words.
 - The wording of this check. Nobody else has read it.
+
+## Part F. Reading of repaired wording, 2026-12-31
+
+A sixth context of the same model family read what Part E had changed, with the sources. It had no part in the earlier stages and is not specialist or human review. Parts A to E are unchanged. No claim was added, and no statement or grade changed.
+
+### F1. What was read
+
+**Thirty claims.** The integrator counted fourteen, those of E2 and E3. A word-by-word comparison of the files adds fifteen. ASH-C011 and ASH-C048 had new English in their notes. For thirteen others a sentence of 05 had been shortened (E4): ASH-C007, ASH-C012, ASH-C021, ASH-C023, ASH-C030, ASH-C032 to ASH-C034, ASH-C036, ASH-C037, ASH-C046, ASH-C055 and ASH-C071. ASH-C072 was read because its sentence follows that of ASH-C071.
+
+**Sentences without a claim.** All that Part E had changed in 01, 02, 05 and 06.
+
+**Sources, opened again**
+
+- Hultzsch, whole: RE I, II, V, VI and VIII to XIV, PE I to VII, both Separate Edicts at both sites, the queen's edict. For RE V and XIII, the pillar edicts and the Separate Edicts, Sircar (1957) and Dhammika as well.
+- Bloch, in 14 page images: pp. 37, 39, 91, 94, 104-105, 112, 119, 124-126, 129, 133-134, 136-139, 141-143, 152, 162, 165 and 170.
+- Fussman, pp. 627-641; Barua, pp. 117, 161-163, 200-204 and 222, and part 2, pp. 12 and 24; Strauch, pp. 138 and 156; Tieken, pp. 16 and 30-41; Guruge, pp. 53, 61, 63 and 80; Thapar, pp. 26-27 and 31-33; Norman's open page and notes; Kielhorn, p. 47.
+- The scenes behind ASH-C055, ASH-C071 and ASH-C072.
+
+### F2. What was changed
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| ASH-C013 | 02, 05: "on fixed days, even by a single person" | "on fixed days, and between them even by a single person" | SE I V-W and SE II N-O, Dhauli (Hultzsch, pp. 97 and 100): "between (the days of) Tishya". So too Bloch, pp. 139 and 143 |
+| ASH-C014 | 02, 03, 05: the edict "offers nothing" to those already wronged | It names no redress. 03 adds L | SE I L: the judges are to "deal (with all of them) impartially" where others go on suffering |
+| ASH-C015, ASH-C016 | On "the boon of life" (PE II E). Fussman's pardons lacked his note (02, 03, 05, 06), Bloch's view its condition (02, 05, ASH-C016). Hultzsch was missing (05, 06, ASH-C016) | The pardons are implied in PE IV. Bloch counts the three days if PE IV is rightly understood. Hultzsch refers the words to PE V, on animals | Fussman, n. 68: "Sous-entendue dans PE IV" (implied in PE IV). Bloch, p. 162 n. 7: "si l'on interprète bien l'édit 4" (if edict 4 is rightly interpreted). Hultzsch, p. 121 n. 6 |
+| ASH-C019 | 05, 06: Barua hears "a veiled threat". The neighbours he has in mind were left out | "the inimical or mischievous neighbours", now also in 03 | Barua, p. 222; p. 162 has "those Antas who showed the least tendency to aggression" |
+| ASH-C063 | 02, 05: Fussman "calls it absurd to doubt" the king. E3 had kept this shorter form in 05 | He calls it absurd to suppose that the king himself left the edict out in Kalinga, which would make his sincerity doubtful | Fussman, p. 637, on "Si c'est Asoka" (if it is Ashoka): "Rien ne permet de faire cette supposition, absurde lorsque l'on considère l'ensemble des écrits d'Asoka" (nothing allows this supposition, absurd when one considers all of Ashoka's writings) |
+| ASH-C072 | 05, Section 12.1: "He bows to monks", after a sentence on the brother | "The king bows" | *Aśokāvadāna*, before a-av 72 |
+| None | 05, Section 2.3: on a disputed word the text "says so and names the rival" | It "says so" | 05 itself: "on most readings" (Sections 4.5 and 7.2) names no rival |
+| None | 05, Section 12.3: what a king does "with his guilt" | "with guilt" | RE XIII D and N speak of repentance. The *Mahāvaṃsa* acquits him (V.264) |
+
+The English of the French is the study's. The accounts of the checks in 05 and 06 were brought up to date, and so was the pointer in 02. ASH-C072 is now marked `CORRECTED`. File 05 went from 9,993 to 10,066 words.
+
+**Seen and left.** Barua is surer than "suggest" (05, Section 4.5): "certainly due to an error of judgement" (part 2, p. 24). Guruge's view that futility and not remorse turned the king from war (p. 80) is in 02 and 03, not in 05, Section 4.7.
+
+### F3. What could not be opened
+
+Norman's article of 1975 beyond its first page and notes; Beckwith's book, known only through a reviewer; Tieken's of 2023; the works of Lüders, and those that Strauch cites for changes in the texts (p. 138 n. 17), except through others.
+
+### F4. Wording that only its writer has read
+
+- **Claims:** ASH-C013 to ASH-C016, ASH-C019, ASH-C063 and ASH-C072. In ASH-C013, ASH-C063 and ASH-C072 only `revision` is new in 03.
+- **05:** the account of the checks, and the sentences on disputed words (2.3), Barua (4.4), Fussman (4.7), the listening days and the missing redress (6.1), "the boon of life" (6.2), the king who bows (12.1) and guilt (12.3).
+- **06:** C and H of the reign, "Against or limiting"; Section 12, on readers and checks.
+- **02:** the same matters in Sections 3.2, 4.4 and 8, and the pointer.
+- **04:** this part.

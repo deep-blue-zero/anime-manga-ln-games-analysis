@@ -34,7 +34,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 4 | Marcus Aurelius | 121-180 | No | Integrated | 50 | 109 | 58, none rejected; all answered. Third check of the law table running | — |
 | 5 | Thomas Aquinas | c.1225-1274 | No | Integrated | 34 | 109 | 48, none rejected; all answered. Second check running | — |
 | 5 | Ibn Khaldun | 1332-1406 | No | Integrated | 29 | 109 | 38, none rejected; all answered. Second check running | — |
-| 5 | Niccolò Machiavelli | 1469-1527 | No | Audited | 40 | 122 | 39 findings; being answered | — |
+| 5 | Niccolò Machiavelli | 1469-1527 | No | Integrated | 52 | 122 | 39, none rejected; all answered. Closing check running | — |
 | 5 | [Wang Yangming (Wang Shouren)](subjects/wang-yangming/05_MONOGRAPH.md) | 1472-1529 | No | Closed | 36 | 112 | 39, none rejected; all answered. Closed after a check of the repaired wording | Official career 1506-1529: three questions supported (promises and duties, use of people, serious harm), four with limits. The Chuanxilu as thought |
 | 6 | Immanuel Kant | 1724-1804 | No | Integrated | 65 | 107 | 36, none rejected; all answered. Closing check running | — |
 | 6 | [Mary Wollstonecraft](subjects/mary-wollstonecraft/05_MONOGRAPH.md) | 1759-1797 | No | Closed | 29 | 108 | 47, none rejected; all answered. Closed after a second check | Adult life 1778-1797: two questions supported (persons, promises and duties), three with limits, two without evidence (use of people, serious harm). Two groups of books as thought |
