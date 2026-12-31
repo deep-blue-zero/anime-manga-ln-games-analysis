@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V04_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 04; not the final integrated authority"
 source_boundary: "ETZ-JP-V04-W01, 198 of 198 images; unit-end spoilers; no later volume"
@@ -1330,3 +1330,13 @@ Whether 永井 stayed at Rabaul after the flying crews had gone, and what became
 **0.** 零 for the first time as a number, that of the men who come back alive (i0141); ゼロ as a word for the risk of a plan (i0135); 零 otherwise only in the aircraft's name; 永遠 (eternity) in this volume only in the title.
 
 **Uncertainty that matters most.** Whether the two shootings are one. What standing the scene of the refusal has, and what followed on it. What 自ら means in the mouth of a man who hates him. Whether Miyabe suffered over the shots or Izaki wished it for a guest. Whether 武田 spoke of him at all. And, for the volume as a whole, whether the things that it leaves unanswered are left so on purpose; the thesis needs that and holds it at 0.5, and as a whole it stands at 0.55 (ETZ-C0116).
+
+## Errata
+
+Added 2026-12-31 with the [closeout audit of the first reading](../audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md). The text above stands as accepted.
+
+- **Governing thesis.** Old: “the victim turns out to have lived” Read: “the victim, by his own word in Izaki's telling, turns out to have lived”.
+- **Sequence 6.** Old: “He had been wrong about their outcome, and chance corrected him” Read: “By Bailey's word he had been wrong about their outcome, and a chance meeting corrected him”.
+- **People, Izaki Genjiro.** Old: “his wrong belief of twenty-eight years that the American was dead” Read: “his belief of twenty-eight years that the American was dead, which Bailey's word overturned”.
+- **Depicted history and action.** Old: “three voices who do not know of each other” Read: “three voices, none of whom is shown being told of another”.
+- **Counterreadings and limits.** Old: “took the man for dead, and only a chance meeting after the war corrected him (i0052–i0058).” Read: “took the man for dead, and only Bailey's word, at a chance meeting after the war, overturned that belief (i0052–i0058).”

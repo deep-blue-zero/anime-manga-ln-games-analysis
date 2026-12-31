@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V05_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 05; not the final integrated authority"
 source_boundary: "ETZ-JP-V05-W01, 258 of 258 images; unit-end spoilers; no unread volume is supplied"
@@ -2374,3 +2374,17 @@ Smaller points stay with the reading: to whom the business trips were pretended;
 **0.** ゼロ is for the first time in the story the name of the aircraft, in the mouth of an opponent (i0232), and once the view through an oiled windscreen (i0176). 永遠 is said a second time in the story (first V03 c16 i0011), by Kageura, of a forgetting that failed (i0069). No page explains the title. The aircraft stands at 0.5, the man or what remains of him at 0.3, the number of those who come back at 0.25; the figures are not to be added up.
 
 **Uncertainty that matters most.** Whether the last flight is the volume's showing or Kentaro's. Whether Miyabe gave the aircraft away because he knew, or knew and found his reason afterwards. Who put him on the list and what he answered. Whether the two tellings of the exchange are two, and from whom Onishi has the words. How Kageura learned of the death. Whether 松乃 was ever told that Miyabe could have been the one to live. And, for the volume as a whole, whether his own reckoning and the cost of his gift are left open on purpose, which is held at 0.3 and which the thesis does not need (ETZ-C0149).
+
+## Errata
+
+Added 2026-12-31 with the [semantic checkpoint after volume 05](../checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md). The text above stands as accepted.
+
+- **Layers.** Old: “For Miyabe's own story there are 昭和二十年八月 (August of Showa 20), read from Onishi's notebook (i0124, i0130) and set over the burial (i0250), and the anniversary in August of Showa 29 (i0203–i0204).” Read: “For Miyabe's own story there are 昭和二十年八月 (August of Showa 20), read from Onishi's notebook for the forced landing of 大石 (i0124, i0130), which by both their tellings belongs to the same sortie, and set over the burial (i0250), and the anniversary in August of Showa 29 (i0203–i0204).”
+- **How the page passes from one layer to another.** Old: “Four against none among the pages in question makes a habit more likely (0.65), and volume 04 has not been counted for it.” Read: “Four against none among the pages in question makes a habit of this volume possible (0.35). Volumes 01 to 04 have the way in across the fold as well, at eleven openings by one count of the margins, nine of them confirmed by a second.”
+- **Page turns.** Old: “those that carry something are listed by what they do.” Read: “a selection of those that carry something is listed by what they do.”
+
+Added 2026-12-31 with the [closeout audit of the first reading](../audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md). The text above stands as accepted.
+
+- **Governing thesis.** Old: “the men who reckon in this way are treated with respect” Read: “the men who reckon in this way are drawn and spoken of with respect, which is not the same as approval of the reckoning”.
+- **Sequence 21.** Old: “The cruelty of the arrangement and the fineness of those who carried it out stand in two successive balloons without a connecting word.” Read: “His word for the arrangement, 非情 (without feeling), and his praise of those who carried it out stand in two successive balloons without a connecting word.”
+- **Words that carry the volume.** Old: “Neither man knows of the other.” Read: “Neither man is shown being told of the other.”

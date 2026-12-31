@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V03_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 03; not the final integrated authority"
 source_boundary: "ETZ-JP-V03-W01, 198 of 198 images; unit-end spoilers; no later volume"
@@ -711,3 +711,8 @@ Added 2026-12-30 with the [semantic checkpoint after volume 03](../checkpoints/E
 - **Exit state.** Old: “The three witnesses do not know of each other.” Read: “As far as is shown, no witness has been told of another; whether Izaki and Hasegawa met at Rabaul is not asked”.
 - **Exit state.** Old: “Izaki does not know of the reporter. The reporter does not know of any witness.” Read: “Izaki is not shown being told of the reporter, nor the reporter of any witness”.
 - **Exit state.** Old: “Kentaro is the only person who has everything” Read: “Kentaro is the only person who has heard all three witnesses”.
+
+Added 2026-12-31 with the [closeout audit of the first reading](../audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md). The text above stands as accepted.
+
+- **Sequence 12.** Old: “The guess was low, the truth is respectable, and the peeping man is ashamed.” Read: “The guess was a low one, what he finds is a man training with a gun barrel, and the peeping man is ashamed.”
+- **Framing of war.** Old: “The volume wants its reader to admire flying and to dread it. As far as can be seen it does not regard the two as being in conflict.” Read: “These drawings invite admiration of flying in a volume that also counts its dangers (ETZ-FR-0151). No passage was found that sets the two against each other in words. Whether the volume means both is open.”

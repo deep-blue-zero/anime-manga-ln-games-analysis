@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V03_CHECKPOINT
 artifact_type: checkpoint
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 checkpoint_state: frozen
 authority_scope: "First crew's participation, coverage, adjudication and exit state for volume 03"
@@ -24,7 +24,7 @@ Run `ETZ-RUN-20261230-V01-V05`, first crew. The argument is in the [deep reading
 
 The principal is one accountable reader spread over contexts, as in the volumes before: eighteen page contexts read the volume strictly in order, each knowing the entry packets, the entering freeze and the handover of the range before; one integrating context wrote the draft from their frozen notes; one adjudicating context settled the findings and wrote the final reading. The assignments of twelve specialists (A to I, K, L and M; there is no J) were drawn from the neutral table of all scenes before any of them started, under the coverage rule of the architecture. They and the closing specialist never opened the principal's notes, handovers or draft; the closing specialist read the specialists' files and opened twelve pages, all but two of which none of them had seen. Each of the three reviewers froze observations from the pages before opening the draft, and pages opened afterwards are marked in their files. Seven contexts each wrote one kind of ledger row, one context joined the tables, and three closing checkers wrote none of the reading or the rows. All contexts ran in one product on one model; they were separate in working state, not in training, and shared the general prior knowledge disclosed in the freeze.
 
-Coverage: 198 of 198 images opened by the principal, each with one review state. i0001 (cover) and i0002 (blank) are NO_MATERIAL_ADDITION, i0003 is DUPLICATE (the cover drawing without colour), and the rest are REVIEWED_MATERIAL. The contents page i0004 was opened last. No run of pages opened by one context alone is longer than three. The table lists what each context opened, taken from the record of its own calls; a call that failed and showed no image is not counted.
+Coverage: 198 of 198 images opened by the principal, each with one review state. i0001 (cover) is REVIEWED_MATERIAL in the page notes and in the reading and adds nothing to the story (corrected 2026-12-31), i0002 (blank) is NO_MATERIAL_ADDITION, i0003 is DUPLICATE (the cover drawing without colour), and the rest are REVIEWED_MATERIAL. The contents page i0004 was opened last. No run of pages opened by one context alone is longer than three. The table lists what each context opened, taken from the record of its own calls; a call that failed and showed no image is not counted.
 
 | Context | Pages opened | Pages | Crops |
 |---|---|---|---|

@@ -4,9 +4,9 @@ series: the-eternal-zero
 artifact_id: ETZ_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ETZ-G1
-version: "1.3"
+version: "1.4"
 status: canonical
-authority_scope: "One-lane manga longitudinal architecture and derived-use contract, reviewed after volume 01 and after volume 03"
+authority_scope: "One-lane manga longitudinal architecture and derived-use contract, reviewed after volume 01, after volume 03 and after volume 05"
 source_boundary: "Japanese manga volumes 01-05 bound; reading state in the entrypoint"
 canonical_home: series/the-eternal-zero/ETZ_SYNTHESIS_ARCHITECTURE.md
 supersedes: []
@@ -91,9 +91,9 @@ The depicted history, accounts and page-form ledger exists because four things c
 | Japanese speech/thought/register, script and ruby | Source-verified expression samples; lettering records | Military and period register across ranks and time layers; no performed voice | initialized |
 | Page form, combat rendering, time-layer markers and page turns | Page-form ledger plus full prose | Edition-qualified formal account mandatory | initialized |
 | Letters, diaries, orders and photographs within the story | Lettering and account records | Written records as channels with their own authors and limits | initialized |
-| Recurring motifs and imagery | Linked exact instances and counterexamples | Patterns justified, not assumed | deferred to recurrence |
-| Families, civilians and generations | Edges; vital-status events; framing records with the consequence and who bears it; INSTITUTION claims | Costs to civilians and families recorded from the first instance; a specialist only if independent recurring work emerges | initialized; specialist deferred to recurrence |
-| Death, violence, coercion and other harm | Material ETHICS claims and framing records | Minimal description; specialist only if independent recurring work emerges | deferred |
+| Recurring motifs and imagery | Linked exact instances and counterexamples | Patterns justified, not assumed | recurrence established; 51 patterns after volume 05 |
+| Families, civilians and generations | Edges; vital-status events; framing records with the consequence and who bears it; INSTITUTION claims | Costs to civilians and families recorded from the first instance; a specialist only if independent recurring work emerges | initialized; recurrence established in all five volumes, so that a study or a bounded section is due |
+| Death, violence, coercion and other harm | Material ETHICS claims and framing records | Minimal description; specialist only if independent recurring work emerges | recurrence established in 14 claims on depicted reasoning; a specialist only if the framing study cannot carry it |
 | Historical, political and reception context | CONTEXT claims with external basis | May frame questions; never substitutes for page evidence, assesses accuracy or settles the work's stance | deferred |
 | Reconstruction | Prospective coverage plus §7 | Derived models only when evidence is adequate | NOT_READY |
 | Novel, film, adaptation, translation, summary claims | Excluded | Not applicable without a separate source lane and assignment | N/A |
@@ -134,7 +134,7 @@ At character and specialist readiness, record each assessed person as a Qualific
 
 Check witness and edition basis before interpreting a discrepancy. Then verify source layer (speech, thought, caption, account, letter, diary, order or other document, ruby), teller, wording, attribution, time layer and frame. Distinguish heightened rendering, different context, a teller's partial, mistaken or self-serving account, deception, a difference between accounts that the work leaves standing, reader disclosure, self-presentation and genuine inconsistency. Never "correct" manga analysis from the novel, the film, general history, outside summaries or general knowledge of the work, and never resolve a conflict between accounts by appeal to any of them.
 
-Production order: source binding and authorized OPEN run → volume 01 reading with synchronized person, history/account/page-form and claim state → first-volume architecture review → ordered readings of volumes 02–05 → semantic checkpoints after volume 03 and at the end of the supplied volumes → source completion audit → longitudinal reconciliation, including an account and disclosure audit that rereads knowledge, affiliation, vital-status, time-layer, account and question states at their own horizons → boundary audit → role-gap and specialist readiness → studies → convergence → declared-scope synthesis → validation → freeze.
+Production order: source binding and authorized OPEN run → volume 01 reading with synchronized person, history/account/page-form and claim state → first-volume architecture review → ordered readings of volumes 02–05 → semantic checkpoints after volume 03 and at the end of the supplied volumes → source completion audit → longitudinal reconciliation, including an account and disclosure audit that rereads knowledge, affiliation, vital-status, time-layer, account and question states at their own horizons → boundary audit → role-gap review → freeze of the first reading → second independent reading and its freeze → comparison of the two readings → qualification records and specialist readiness → studies → convergence → declared-scope synthesis → validation → freeze.
 
 | Gate | Acceptance condition |
 |---|---|
@@ -146,7 +146,8 @@ Production order: source binding and authorized OPEN run → volume 01 reading w
 | Account and disclosure reconciliation | Knowledge, affiliation, vital-status, time-layer, account and question records and REVEALED_NOT_NEW tags checked against later disclosures without hindsight rewriting; conflicting accounts preserved; prospective clue credit audited |
 | Boundary audit | Every depicted-history, action, framing and context claim checked for imported novel, film, history, reception or summary content, for any accuracy judgment, and for analyst evaluation presented as description; outside-context notes confirmed as labelled and non-evidential |
 | Longitudinal reconciliation | Person, knowledge, affiliation, edges, expression, history, account, framing and page-form patterns and claims align to one horizon |
-| Specialist readiness | Role-gap and evidence audit; ordinary-context and channel limits stated |
+| Comparison of the two readings | Both readings frozen before either is seen by the other; every difference settled from the pages or kept open; both records preserved; prior exposure of each crew stated beside what it could have touched |
+| Specialist readiness | Role-gap and evidence audit; ordinary-context and channel limits stated; every ledger row and every sentence about an earlier volume on which a thesis of the study rests compared with its page again |
 | Specialist convergence | Conflicting person/relationship/account/framing/formal claims compared; absent specialists explained |
 | Integrated-synthesis readiness | Required arguments complete; open questions resolved or legitimately bounded as unresolved; stance claims carry their rival readings |
 | Final validation | Witness, causal/counterreading, novel/film/history/reception contamination, neutrality, edition, referential and repository checks |
@@ -171,7 +172,7 @@ Generated dialogue, scenes and predictions remain synthetic outputs, never sourc
 
 ## 8. Lifecycle and preserved history
 
-EVOLVING since the mandatory [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) of 2026-12-30, which confirmed or revised the setting-dependent homes (affiliation, time layer, account, action), the chapter grammar of the locator, the credited roles, the military and period register controls, the 0 question and the specialist default. Changes apply from volume 02; volume 01 rows stay as accepted, and its additions stand in a section of their own. The [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md) reviewed the design again; the changes of version 1.3 apply from volume 04. Review again at source-earned structural boundaries, on any new source or edition (including a supplied novel lane), at sequential completion, before specialists and synthesis, and before release.
+EVOLVING since the mandatory [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) of 2026-12-30, which confirmed or revised the setting-dependent homes (affiliation, time layer, account, action), the chapter grammar of the locator, the credited roles, the military and period register controls, the 0 question and the specialist default. Changes apply from volume 02; volume 01 rows stay as accepted, and its additions stand in a section of their own. The [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md) reviewed the design again; the changes of version 1.3 apply from volume 04. The [semantic checkpoint after volume 05](checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md) and the [closeout audit](audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md) reviewed it once more, at the end of the supplied volumes; version 1.4 applies to the work after the first reading. Review again at source-earned structural boundaries, on any new source or edition (including a supplied novel lane), at sequential completion, before specialists and synthesis, and before release.
 
 Role-gap results use SATISFIED/PARTIALLY_SATISFIED/MISSING/MISROUTED/TOO_THIN/NOT_APPLICABLE with exact home, evidence, impact and repair owner. Extend only for independent recurring evidence or retrieval need; backfill material gaps, not cosmetic symmetry.
 
@@ -187,6 +188,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.1 | 2026-12-30 | Repairs from the [independent foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md): reading in several contexts, costs to civilians and families, neutral wording on narrative structure, two independent readings; no page finding |
 | 1.2 | 2026-12-30 | EVOLVING, from the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md): teller kept apart from time layer, sittings and contested events, manner of entry, term table and list of the title's words, narrowed action and framing rows, one home row per fact with a current index, specialist coverage drawn from a table of all scenes |
 | 1.3 | 2026-12-30 | From the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md): integration of a volume divided over several contexts with a limit on the load of each, a history file for each volume from volume 04; no requirement lowered |
+| 1.4 | 2026-12-31 | From the [semantic checkpoint after volume 05](checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md) and the [closeout audit](audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md): the second reading and the comparison of the two named in the order of production and among the gates, rows on which a study rests compared with their pages again, three lines of the matrix brought up to date; no requirement lowered |
 
 ## 9. Execution and retrieval
 

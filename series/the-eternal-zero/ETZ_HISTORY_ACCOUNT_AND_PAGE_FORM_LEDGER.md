@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER
 artifact_type: historical_context_and_visual_form_ledger
 generation: ETZ-G1
-version: "1.8"
+version: "1.9"
 status: canonical
 authority_scope: "Depicted-history, outside-context, time-layer, account, contested-event, action, framing, term, disclosure, page-form, rendering-register, lettering and pattern schemas, with the accepted records of volumes 01 to 03; no accuracy finding"
 source_boundary: "ETZ-JP-V01-W01 to ETZ-JP-V05-W01 read in full; no unread volume is supplied"
@@ -26,16 +26,16 @@ do_not_use_as_current_authority: false
 | Outside-context notes | 9 | Prior exposure disclosed; supports no claim |
 | Time-layer records | 181 | Volumes 01 to 05 |
 | Account records | 153, in 62 sittings | Long testimonies of old servicemen and of the grandfather, one told at second hand, accounts told inside others, and shorter family and present-day accounts |
-| Contested events | 13 (ETZ-EV-0001 to ETZ-EV-0013) | Versions stand side by side; none is chosen |
+| Contested events | 14 (ETZ-EV-0001 to ETZ-EV-0014) | Versions stand side by side; none is chosen |
 | Action records | 76 | As drawn or told |
-| Framing records | 410; volume 01 indexed by subject, later rows carry the tag | Views kept with their holders; work-level patterns are candidates |
-| Terms with one fixed gloss | 235 | Volumes 01 to 05; a gloss is a project aid, not an explanation by the work |
+| Framing records | 410; volume 01 indexed by subject, later rows carry the tag | Views kept with their holders; work-level patterns are candidates. The rows grow in length and number from volume to volume, so that counts by volume measure the recording and not the subject. The rows of volume 01 carry neither chapter nor tag, and volumes 01 to 03 have no fixed place for the answer; the answers to their main views stand in the semantic checkpoint after volume 05. Nineteen numbers were never used (ETZ-FR-0203 to ETZ-FR-0209, ETZ-FR-0247 to ETZ-FR-0249, ETZ-FR-0314 to ETZ-FR-0319, ETZ-FR-0357 to ETZ-FR-0359), and no row is lost. One cross-index for all volumes stands with the rows of that checkpoint |
+| Terms with one fixed gloss | 239 | Volumes 01 to 05; a gloss is a project aid, not an explanation by the work |
 | Running list of ゼロ, 零, 0 and 永遠 | Volumes 01 to 05 entered | One line or more for every volume, zero included |
 | Disclosure records | 150 | No clue had prospective credit |
 | Page layout, reading order and colour verified | Volumes 01 to 05: right to left, facing pairs even then odd; colour on the covers only | Edition-specific |
 | Inspected form instances | 191 form, 50 rendering, 150 lettering | Volumes 01 to 05 |
-| Motif or imagery patterns | 50 | Volumes 01 to 05 |
-| Correction rows | 38 in both ledgers | One series for both ledgers; a change of a claim stands in the claim ledger |
+| Motif or imagery patterns | 51 | Volumes 01 to 05 |
+| Correction rows | 67 in both ledgers | One series for both ledgers; a change of a claim stands in the claim ledger |
 | Historical accuracy | OUT_OF_SCOPE | No accuracy finding is ever made |
 | Novel, film, reception or summary comparison | OUT_OF_SCOPE | No external event, line, motive, outcome or stance claim |
 
@@ -94,6 +94,7 @@ Append consequential records within the accepted volume transaction. Reclassify 
 | ETZ-HH-007 | 2026-12-30 | Amended after the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md): kinds of contested record, who could hear a sitting and what the teller had been told, second framing tag and printed answer; added two contested records, links between time layers, a pattern, terms, corrections and a cross-index of framing rows. From volume 04 the records stand in a file for each volume | Earlier rows unchanged |
 | ETZ-HH-008 | 2026-12-30 | Opened the file of [volume 04 records](ledgers/ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_V04.md) with the accepted reading; the totals above count every file | Earlier rows unchanged |
 | ETZ-HH-009 | 2026-12-31 | Opened the file of [volume 05 records](ledgers/ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_V05.md) with the accepted reading; the totals above count every file | Earlier rows unchanged |
+| ETZ-HH-010 | 2026-12-31 | Added what the [semantic checkpoint after volume 05](checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md) and the [closeout audit of the first reading](audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md) record: a contested event, patterns, terms, corrections, cross-indexes of framing rows, patterns, sittings, terms and layer keys | Earlier rows unchanged |
 
 ## Volume 01 records
 
@@ -1950,3 +1951,667 @@ Each framing row keeps its one subject tag. This table answers questions that cu
 | DUTY_AND_ORDERS | Two standards for a soldier: ETZ-C0029 |
 | OPPONENTS | The fighting in China in one clause: ETZ-C0021. The man under the parachute: ETZ-C0005, ETZ-EV-0001 |
 | MEMORY | A daughter's death told once: ETZ-C0032. Shame before a witness: ETZ-C0019 |
+
+## Semantic checkpoint after volume 05: additions
+
+Accepted 2026-12-31 with the [semantic checkpoint after volume 05](checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md).
+
+**Conventions for the semantic checkpoint after volume 05.** These rows come from a comparison of the five accepted volumes with one another. They add to earlier records and rewrite none. Every locator carries its volume; several images after one volume mark belong to that volume. The horizon is the end of V05, the last supplied volume. Names in capitals are the layer keys of the time-layer tables. "Said" gives the teller's words, "Drawn" what the page shows inside his telling, which is no second witness. "As shown" marks a scene without a teller, which is no testimony. The corrections go on in the series of the person ledger; ETZ-HR-0041 to ETZ-HR-0050 concern this ledger, its files of volumes 04 and 05 included. The two last tables are lists for retrieval; they open no record, and a number of rows measures the recording and not the subject. No row says which version happened, and none judges historical accuracy.
+
+### Contested events: new record
+
+| Event | Handle | Why it is open | Same event? confidence and why | What differs | Open questions; claims |
+|---|---|---|---|---|---|
+| ETZ-EV-0014 | EVENT. Whether Miyabe ever met his daughter | The statements do not agree, and nobody on the pages notices | HIGH that all concern one man and one child: the wife and the daughter are named alike by Izaki and by the living grandfather (V03 c21 i0138; V02 c8 i0011). The statements have different dates behind them, so that most can hold together: not yet met in the summer of Showa 17, met on a later leave, not remembered by the child. The flat sentence of V01 alone does not fit the drawing of V05 | Never met; no memories of him; not yet met; carried on his shoulders, in the drawing only. That the work means him to have met her stands at 0.85; the 0.95 in ETZ-K0134 is for his having held her, taken from the thought as shown; the rival is that the pictures fill out a leave in the usual way | None opened; ETZ-C0173; ETZ-K0053, ETZ-K0072, ETZ-K0134; ETZ-D-0140 |
+
+### Contested events: lines of the new record
+
+| Event | Teller; sitting | Account | Basis | Said | Drawn | Date as given |
+|---|---|---|---|---|---|---|
+| ETZ-EV-0014 | Kentaro to Keiko, by telephone | None; ETZ-HR-0034 gives the sentence to him | UNSTATED | 母さんも会ったコトのない本物のジイさん (the real grandpa, whom Mother has never met either; V01 c1 i0015 panel 5) | He drinks from a bottle; no picture of the past | None |
+| ETZ-EV-0014 | Kentaro to Ito; ETZ-SIT-0018 | ETZ-A-0035 | HEARD: そうです (I am told); from whom is not said | 母にも祖父の思い出が何もないそうです (my mother too, I am told, has no memories of my grandfather; V02 c9 i0033 panel 3) | A small girl looks up (panel 3); in the panel before, she stands at a woman's hand, both without features | Her childhood |
+| ETZ-EV-0014 | Miyabe, through Izaki; ETZ-SIT-0035 | ETZ-A-0078 | WITNESSED for himself | He has got no leave and has not yet met her (V03 c21 i0139) | The photograph of wife and child | Summer of Showa 17; the child born in June, right after Midway |
+| ETZ-EV-0014 | 松乃, through 大石; ETZ-SIT-0060 | ETZ-A-0150 | WITNESSED | A leave of a few days in 横浜 and the parting. The child is not mentioned | The child on his shoulders, her hands over his eyes; later asleep on a dark coat and on her mother's back (V05 c40 i0208 panels 2–4 and 6, i0209 panel 1) | None; after a return from the south |
+| ETZ-EV-0014 | NONE; as shown | None; ETZ-FR-0413 | A scene without a teller | He thinks that he might have touched the child's soft cheek and warm body もう一度 (once more; V05 final chapter i0226 panel 1) | The wife with the child on her back | None |
+
+Beside these lines, and not one of them: as a small girl 清子 asks what kind of person her father was (V05 c39 i0194), which fits a child who does not remember him and decides nothing more.
+
+### Contested events: additions to earlier records
+
+| Event | Teller; sitting | Account | Basis | Said | Drawn | Date as given |
+|---|---|---|---|---|---|---|
+| ETZ-EV-0001 | No new line; the tellings of Hasegawa and Izaki compared page by page | ETZ-A-0023; ETZ-A-0086 | — | The words share a parachute, Miyabe's shots, disgust, and 武士の情け (a warrior's mercy). On the words alone one event stands at 0.6 | The drawing shares the course and four pictures: the American behind an aircraft with discs, the smiling profile of a flyer, the American who grips the straps with both hands, the flyer's cry (V01 c6 i0161, i0163, i0164 with V04 c25 i0035 to i0037). With the drawing one event stands at 0.9. What differs is the face of Miyabe, level and dry with Hasegawa, strained and sweating with Izaki, and the result of the shots: a man struck, or three holes in a cloth (V01 c6 i0165; V04 c25 i0037). Each set of pictures follows its teller. ETZ-CR0184 to ETZ-CR0186 | None in V01; September 20 of Showa 17 in V04 |
+| ETZ-EV-0011 | No new line; the tellings of Onishi and 大石 compared | ETZ-A-0132, ETZ-A-0141, ETZ-A-0143 | — | The notebook has 帰投 (returned to base) beside the forced landing of 大石 (V05 c37 i0131), so that somebody in the signals service knew of his return. One talk at the base could have given Onishi the words at the aircraft and 大石 the fate of the others. That at least one of the two reports came in this way stands at 0.55 | Kageura's sight of an old type 21 under Miyabe (V05 c34 i0059) rests on neither; it attests the result and not the asking. ETZ-CR0190 | — |
+
+### Patterns
+
+| Key | Proposed relation | Witness scope | Occurrences | Counter-instances checked | Variation | Competing account | Effect or OPEN | Related claims |
+|---|---|---|---|---|---|---|---|---|
+| ETZ-FP-0051 | One phrase of exclusion, 風上にも置けない (not fit to be named with), is used of Miyabe twice and of a dead trainee once, and Miyabe denies it of the trainee. No page joins the places | V01, V04, V05 | V01 c6 i0168 panel 1, Hasegawa of Miyabe, 帝国海軍軍人 (servicemen of the Imperial Navy); V04 c25 i0041 panel 1, 小山 of Miyabe's shots as the talk of the unit, 男 (men); V05 c37 i0140 panel 1, the officer of 伊藤, 軍人 (servicemen); the same page, panel 7, Miyabe in denial | None in V02 or V03, by a search of the readings and page notes | The measure: the navy, men, servicemen. The occasion: shots at a man under a parachute twice, a death in training once | A common phrase of contempt, natural in the mouth of any serviceman | HIGH for the uses. 0.45 that the return is meant. If the two shootings are one, Hasegawa may have the phrase from the talk at the base (0.4), so that his judgement and that of 小山 would not be two. That Miyabe defends a dead man with the words that had been used of himself is seen by the reader alone | ETZ-C0122; ETZ-FR-0069, ETZ-FR-0183, ETZ-FR-0363, ETZ-FR-0364 |
+
+### Patterns: additions to earlier records
+
+| Key | What the comparison adds | Locator | Effect on the pattern |
+|---|---|---|---|
+| ETZ-FP-0008 | By the rule of the checkpoint after V03, V04 has 31 disclosures in 88 story turns and V05 24 in 115; the five volumes have 129 in 473 (27 percent), with 13 left open, 91 that change place or time only, and 240 that withhold nothing. Turns with a disclosure, left-hand images. V04: 11, 13, 19, 21, 27, 35, 37, 41, 57, 67, 71, 87, 95, 99, 115, 117, 121, 131, 135, 139, 141, 145, 147, 157, 159, 163, 169, 177, 185, 187, 189. V05: 11, 25, 31, 35, 37, 39, 55, 61, 91, 141, 165, 177, 179, 185, 187, 205, 207, 211, 215, 217, 219, 227, 243, 245 | V04; V05 | A minority habit in every volume, without growth. The turns were sorted from page notes, V01 to V03 in one pass and V04 and V05 in another; about ten in each volume could go either way. HIGH for a minority, MODERATE for the figures |
+| ETZ-FP-0009 | The title leaf is the cover picture in all five volumes | i0001 and i0003 of each | Holds |
+| ETZ-FP-0044 | V01 to V04 have the reverse, a white right-hand page that faces a black one: V01 i0142, i0144; V02 i0034, i0042, i0062, i0096, i0116; V03 i0178; V04 i0038, i0112, i0184. A second and coarser measure of the margins confirms nine of the eleven and finds V02 i0062 and V04 i0184 of mixed ground at one side. The way out across the fold stands at thirteen openings, four of them in V05 | Right-hand images | "And never into it" is true of V05 alone and false of the work. 0.35 for a habit of V05, from 0.65 |
+| ETZ-FP-0046 | Flight, fight or violent death in full silence: V01 i0020–i0021, i0197–i0198; V02 i0072, i0074; V03 i0120–i0121; V04 i0016–i0017 | As given | A habit of V05 and no rule of the work |
+| ETZ-FP-0047 | Large or many black faces where no man is taken for another: V01 c1 i0010 panel 1, Miyabe under his printed name; V02 c15 i0186, a group photograph of trainees and its enlargement; V03 c17 i0037 panel 4, a flyer who salutes | As given | 0.3 for a design, from 0.45 (ETZ-CR0199); the four places of V05 stand |
+| ETZ-FP-0048 | A fourth place, and the earliest: V02 c8 i0009 panel 2, Hasegawa's words as Kentaro remembers them. Against it: V03 c20 i0126, Miyabe's words in the type of the balloons, and V01 c5 i0149, the like in type of even stroke | As given | OPEN, 0.45, from 0.5. V01 to V03 were searched at three pages only |
+| ETZ-FP-0050 | Slanting strips in the same sense: V01 i0163, i0166, i0197. Against it: V02 i0072, a salute | As given | OPEN, 0.5, for V01 and V05 |
+
+### Terms
+
+| term_id | Printed form | Ruby | First locator | Explained | Project gloss | Users | Later explanation, with horizon |
+|---|---|---|---|---|---|---|---|
+| ETZ-T-0236 | 風上にも置けない; in dialect 風上にもおけん | none | V01 c6 i0168 panel 1 | BY_CHARACTERS | not fit to be named with (servicemen, men) | Hasegawa; 小山, for the unit; the officer at 筑波; Miyabe, in denial | None at V05. The glosses of ETZ-FR-0069, ETZ-FR-0183, ETZ-FR-0363 and ETZ-FR-0364 stay as they are and are read with this one |
+| ETZ-T-0237 | 国民 | none | V01 c2 i0082 | BY_CHARACTERS | the people (of the country) | Hasegawa, Takayama, 武田 | — |
+| ETZ-T-0238 | 祖国 | none | V05 c37 i0137 | BY_CHARACTERS | homeland | The grandfather | — |
+| ETZ-T-0239 | 新聞社 | none | V01 c1 i0029 | BY_CHARACTERS | newspaper company | Keiko, 武田 | — |
+
+The first locators of 国民, 祖国 and 新聞社 are the first found by a search of the readings and page notes, and earlier printings may exist.
+
+### Corrections to earlier records
+
+| revision_id | prior_record | date | old | new | reason | affected claims |
+|---|---|---|---|---|---|---|
+| ETZ-HR-0041 | ETZ-D-0140 | 2026-12-31 | "Miyabe did meet his daughter and carried her on his shoulders" | "In the pictures inside 松乃's telling Miyabe carries his daughter on his shoulders; her words, as 大石 gives them, do not mention the child" | A drawing inside a telling stays the teller's version. V05 c40 i0208 and i0209 | ETZ-C0173; ETZ-EV-0014 |
+| ETZ-HR-0042 | ETZ-H-0075, the row in the file of volume 05 | 2026-12-31 | "August of Showa 20 for the last sortie by Onishi with his notebook" | "August of Showa 20 by Onishi with his notebook, for the forced landing of 大石 on 喜界島; for Miyabe the month follows from the word of Onishi and of 大石 that both flew in one sortie" | V05 c36 i0124 panel 3: 昭和二十年八月… 喜界島に不時着したのは… (August of Showa 20... the one who made a forced landing on 喜界島 was...). The notebook, as far as it is seen, has nothing on Miyabe | ETZ-C0014, ETZ-C0065; ETZ-CR0187, ETZ-CR0188; ETZ-W0117 and ETZ-TL-0157, whose month rests on the notebook, are read with this row |
+| ETZ-HR-0043 | ETZ-A-0010 | 2026-12-31 | Omissions marked by the page: "Neither listener asks how he knows" | Add: "In all that Hasegawa tells he mentions no wife and no child of Miyabe's; nobody asks him" | The other man who held the wish to live most against Miyabe, Kageura, makes wife and child the ground of his hatred (V04 c31 i0187–i0188). Whether Hasegawa knew that Miyabe was married is not shown | None |
+| ETZ-HR-0044 | ETZ-A-0055 | 2026-12-31 | "the length is his alone" | Add: "Later: Izaki has Miyabe at Rabaul from the middle of July of Showa 17 (V03 c18 i0061), Kageura from the autumn of Showa 18 (V04 c31 i0180), some fourteen months or more; neither is shown being told of Ito" | Hearsay of one teller borne out by two others. At its own horizon the row stands | None |
+| ETZ-HR-0045 | ETZ-A-0113 | 2026-12-31 | "SHOWN_AS_TOLD" | Add: "DRAWN_BEYOND_WORDS: Miyabe folds a wide pale cloth on the ground beside the wheels of an aircraft (V04 c31 i0188 panel 6). A parachute at 0.8, from 0.55 in ETZ-S0143, by V01 c5 i0151; no cord is drawn, and Kageura does not speak of it" | The page and V01 c5 i0151 compared. Hasegawa drew the word coward from this habit; Kageura draws nothing from it. Rival: another cloth, and one manner of drawing a man at work | None |
+| ETZ-HR-0046 | ETZ-FR-0252 | 2026-12-31 | Contrary evidence: "Takayama answers that the paper corrected 誤った愛国心 (mistaken love of country) 平和のために (for the sake of peace, i0154 panel 5)" | The same, then: "; 武田 replies 軽々しく平和という言葉を持ち出さないでもらいたい (I would ask you not to bring out the word peace so lightly, i0154 panel 6)" | The row cites the panel and leaves out its words | None |
+| ETZ-HR-0047 | ETZ-FR-0116 | 2026-12-31 | "People in the water and in a boat, drawn; crews and townspeople, not mentioned" | "People in the water and in a boat, drawn (i0105 panel 5); low buildings among trees and a row of tanks behind the quay, drawn without a person who can be made out (i0105 panel 4); crews and townspeople, not mentioned" | V02 c12 i0105, page and enlargement. Whether anybody lives in the buildings cannot be seen | ETZ-C0062, wording only |
+| ETZ-HR-0048 | ETZ-FR-0192; ETZ-FR-0241 | 2026-12-31 | The field for contrary evidence opens without the spoken answer | ETZ-FR-0241, to stand first: "NO ANSWER PRINTED (a caption)." ETZ-FR-0192, to stand first: "Bailey's praise is itself the answer to the word of Miyabe that Izaki has reported; no answer to Bailey's own is recorded." | The field opens with the answer or with its absence in every row from V04 on. MODERATE for ETZ-FR-0192, whose page was not reopened | None |
+| ETZ-HR-0049 | ETZ-FR-0401 | 2026-12-31 | Contrary evidence: "nobody joins the two" | Add: "Young Izaki carries his brother of five in the same way, also in the drawing only (V04 c26 i0072 panels 3–4). To Ito Kentaro says less than in V01: she has no memories of her father (V02 c9 i0033 panel 3; ETZ-EV-0014)" | One gesture in two tellings, both times beyond the words; 0.5 that the likeness is meant | None |
+| ETZ-HR-0050 | ETZ-L-0040; the lines for ゼロ, 0 and 永遠 of V02 in the running list of the title's words | 2026-12-31 | "i0001, i0003, i0200" | "i0001, i0003, i0004, i0200; at i0004, the contents page, without ruby" | The contents page of V02 has the title too, as in the other volumes | None; ETZ-Q0001 |
+
+### Cross-index of framing records, volumes 01 to 05
+
+Each framing row keeps its one subject tag. This table joins the partial cross-indexes of the volumes, which stay where they are, and adds six questions. For what families bear, the field of the bearer is the better entrance: by a search for words of kinship 92 rows name kin there, under seven of the eight tags, and 36 of these stand under the tag for families in the subject indexes. Rows named as candidates were not tested one by one.
+
+| Question | Framing rows | Rows |
+|---|---|---|
+| Views held by women, alone or with a man, and women drawn or asked about | ETZ-FR-0004, ETZ-FR-0006 to ETZ-FR-0008, ETZ-FR-0018, ETZ-FR-0024, ETZ-FR-0031, ETZ-FR-0033, ETZ-FR-0053, ETZ-FR-0054, ETZ-FR-0079 to ETZ-FR-0081, ETZ-FR-0095, ETZ-FR-0101, ETZ-FR-0117, ETZ-FR-0127, ETZ-FR-0129, ETZ-FR-0133, ETZ-FR-0140, ETZ-FR-0143, ETZ-FR-0188, ETZ-FR-0217, ETZ-FR-0221 to ETZ-FR-0223, ETZ-FR-0226, ETZ-FR-0229, ETZ-FR-0265, ETZ-FR-0266, ETZ-FR-0270, ETZ-FR-0300, ETZ-FR-0304, ETZ-FR-0310, ETZ-FR-0320 to ETZ-FR-0322, ETZ-FR-0326, ETZ-FR-0351, ETZ-FR-0355, ETZ-FR-0370, ETZ-FR-0373, ETZ-FR-0388, ETZ-FR-0393, ETZ-FR-0395, ETZ-FR-0396, ETZ-FR-0398 to ETZ-FR-0400, ETZ-FR-0402, ETZ-FR-0407, ETZ-FR-0408, ETZ-FR-0415, ETZ-FR-0418 | 54 |
+| People who live where the war is fought | ETZ-FR-0036, ETZ-FR-0056, ETZ-FR-0098, ETZ-FR-0116, ETZ-FR-0128, ETZ-FR-0135, ETZ-FR-0147, ETZ-FR-0156, ETZ-FR-0157, ETZ-FR-0174, ETZ-FR-0210, ETZ-FR-0234, ETZ-FR-0235, ETZ-FR-0259, ETZ-FR-0271, ETZ-FR-0295, ETZ-FR-0328, ETZ-FR-0362, ETZ-FR-0374, ETZ-FR-0391, ETZ-FR-0401 | 21 |
+| Ground crews, builders, signals staff and other workers | ETZ-FR-0019, ETZ-FR-0020, ETZ-FR-0039, ETZ-FR-0040, ETZ-FR-0075, ETZ-FR-0104, ETZ-FR-0122, ETZ-FR-0156, ETZ-FR-0157, ETZ-FR-0173, ETZ-FR-0174, ETZ-FR-0224, ETZ-FR-0225, ETZ-FR-0232, ETZ-FR-0234, ETZ-FR-0238, ETZ-FR-0274, ETZ-FR-0276, ETZ-FR-0280, ETZ-FR-0281, ETZ-FR-0287, ETZ-FR-0289, ETZ-FR-0298, ETZ-FR-0302, ETZ-FR-0337, ETZ-FR-0339, ETZ-FR-0340, ETZ-FR-0343, ETZ-FR-0344, ETZ-FR-0346, ETZ-FR-0369, ETZ-FR-0377, ETZ-FR-0381, ETZ-FR-0391, ETZ-FR-0419, ETZ-FR-0427 | 36 |
+| Decisions of superiors objected to; objections from below, or punished | ETZ-FR-0107, ETZ-FR-0119, ETZ-FR-0141, ETZ-FR-0158 to ETZ-FR-0161, ETZ-FR-0196, ETZ-FR-0199, ETZ-FR-0202, ETZ-FR-0243 to ETZ-FR-0246, ETZ-FR-0251, ETZ-FR-0260, ETZ-FR-0289, ETZ-FR-0328, ETZ-FR-0329, ETZ-FR-0333, ETZ-FR-0334, ETZ-FR-0364 to ETZ-FR-0366, ETZ-FR-0378 | 25 |
+| Decisions and orders without a named giver | ETZ-FR-0212, ETZ-FR-0234, ETZ-FR-0239, ETZ-FR-0241, ETZ-FR-0293, ETZ-FR-0296 to ETZ-FR-0298, ETZ-FR-0335, ETZ-FR-0337, ETZ-FR-0338, ETZ-FR-0340, ETZ-FR-0347, ETZ-FR-0348, ETZ-FR-0371, ETZ-FR-0374, ETZ-FR-0378, ETZ-FR-0385, ETZ-FR-0417, ETZ-FR-0425, ETZ-FR-0427. Volumes 01 to 03 were never searched for this line; candidates ETZ-FR-0021, ETZ-FR-0099, ETZ-FR-0158 | 21 |
+| The comparison of the special attack with terror, and the answers to it | ETZ-FR-0005, ETZ-FR-0006, ETZ-FR-0008, ETZ-FR-0011, ETZ-FR-0025, ETZ-FR-0134, ETZ-FR-0135, ETZ-FR-0139, ETZ-FR-0253 to ETZ-FR-0259, ETZ-FR-0263, ETZ-FR-0264, ETZ-FR-0267, ETZ-FR-0362, ETZ-FR-0375, ETZ-FR-0383, ETZ-FR-0409, ETZ-FR-0423 | 23 |
+| Where the right to kill an opponent ends; whom killing counts as people | ETZ-FR-0070, ETZ-FR-0181 to ETZ-FR-0183, ETZ-FR-0190, ETZ-FR-0283, ETZ-FR-0286, ETZ-FR-0307 | 8 |
+| What war is, in a sentence | ETZ-FR-0035, ETZ-FR-0185, ETZ-FR-0187, ETZ-FR-0190, ETZ-FR-0193 | 5 |
+| When a death is for something, and when for nothing | ETZ-FR-0197, ETZ-FR-0199, ETZ-FR-0288, ETZ-FR-0290, ETZ-FR-0305; candidates ETZ-FR-0393, ETZ-FR-0394, ETZ-FR-0415, ETZ-FR-0416 | 5 |
+| One man weighed against country or service | ETZ-FR-0273, ETZ-FR-0281, ETZ-FR-0301, ETZ-FR-0303 | 4 |
+| Losses that words or pictures leave without a person | ETZ-FR-0237, ETZ-FR-0282, ETZ-FR-0293 to ETZ-FR-0295 | 5 |
+| A document or a thing that keeps the past | ETZ-FR-0321, ETZ-FR-0325, ETZ-FR-0336, ETZ-FR-0353, ETZ-FR-0354; candidate ETZ-FR-0390 | 5 |
+| Opponents who are given a face or a number | ETZ-FR-0152, ETZ-FR-0274, ETZ-FR-0341, ETZ-FR-0369, ETZ-FR-0383, ETZ-FR-0384, ETZ-FR-0420 to ETZ-FR-0424; candidates ETZ-FR-0071, ETZ-FR-0121, ETZ-FR-0178, ETZ-FR-0179, ETZ-FR-0190 | 11 |
+| Words used for Miyabe's death | ETZ-FR-0387, ETZ-FR-0393, ETZ-FR-0394, ETZ-FR-0418, ETZ-FR-0424, ETZ-FR-0426 | 6 |
+| Newspapers and journalists | ETZ-FR-0004, ETZ-FR-0005, ETZ-FR-0137, ETZ-FR-0250, ETZ-FR-0252, ETZ-FR-0261, ETZ-FR-0263, ETZ-FR-0264, ETZ-FR-0320; the reporter as speaker ETZ-FR-0134, ETZ-FR-0136, ETZ-FR-0140, ETZ-FR-0253, ETZ-FR-0254 | 14 |
+| Offered or ordered | ETZ-FR-0041, ETZ-FR-0045, ETZ-FR-0088, ETZ-FR-0089, ETZ-FR-0125, ETZ-FR-0140, ETZ-FR-0229, ETZ-FR-0239, ETZ-FR-0240, ETZ-FR-0243 to ETZ-FR-0246, ETZ-FR-0251, ETZ-FR-0268, ETZ-FR-0298, ETZ-FR-0371, ETZ-FR-0372, ETZ-FR-0378; with ETZ-EV-0004, ETZ-C0165 | 19 |
+| The Emperor, invoked or absent | ETZ-FR-0136 to ETZ-FR-0138, ETZ-FR-0261 (absent), ETZ-FR-0273, ETZ-FR-0300, ETZ-FR-0304; with ETZ-H-0004 | 7 |
+| The country and the people, as what is served, misled or robbed | ETZ-FR-0006, ETZ-FR-0032, ETZ-FR-0136, ETZ-FR-0137, ETZ-FR-0231, ETZ-FR-0250, ETZ-FR-0252, ETZ-FR-0253, ETZ-FR-0261, ETZ-FR-0263, ETZ-FR-0273, ETZ-FR-0303, ETZ-FR-0362, ETZ-FR-0372, ETZ-FR-0375, ETZ-FR-0376, ETZ-FR-0393 | 17 |
+| The phrase 風上にも置けない | ETZ-FR-0069, ETZ-FR-0183, ETZ-FR-0363, ETZ-FR-0364 | 4 |
+| Readiness to die, said or thought in the first person | ETZ-FR-0040, ETZ-FR-0088, ETZ-FR-0197, ETZ-FR-0199, ETZ-FR-0272, ETZ-FR-0284, ETZ-FR-0367, ETZ-FR-0376, ETZ-FR-0379 | 9 |
+
+The last six questions were made by search and by a look at the rows, and other rows may belong to them.
+
+### Holders of framing records
+
+The number counts the rows in which the person is the first holder named in the field for the view. It is a guide to the rows and no measure of weight. Whether a view was held in the war years or sixty years later, and by whose telling it is known, is to be read from the row and from this table; the subject tag does not show it.
+
+| Holder | Position, as the pages give it | Held when | V01 | V02 | V03 | V04 | V05 |
+|---|---|---|---:|---:|---:|---:|---:|
+| Hasegawa | Flyer, lost an arm | Then and now | 43 | 0 | 0 | 0 | 0 |
+| Ito | Carrier flyer, later instructor | Then and now | 0 | 12 | 1 | 0 | 0 |
+| Izaki | Flyer, Miyabe's wingman | Then and now | 0 | 0 | 15 | 24 | 0 |
+| 永井 | Maintenance | Then and now, through Kentaro | 0 | 0 | 0 | 4 | 0 |
+| 武田 | Designated for the special attack | Now | 0 | 0 | 0 | 9 | 0 |
+| Kageura | Flyer, escort of the last sortie | Then and now | 0 | 0 | 0 | 9 | 21 |
+| Onishi | Signals staff | Then and now | 0 | 0 | 0 | 0 | 14 |
+| 大石 | Reserve officer, the living grandfather | Then and now | 2 | 1 | 0 | 0 | 32 |
+| Miyabe | Flyer; by others' report, by one note, or as shown without a teller | Then | 2 | 0 | 7 | 15 | 21 |
+| 松乃 | Miyabe's widow, through 大石 | After the war | 0 | 0 | 0 | 0 | 8 |
+| 清子 | Daughter | Now; as a child through 大石 | 0 | 0 | 1 | 0 | 1 |
+| Takayama | Reporter | Now | 0 | 0 | 4 | 3 | 0 |
+| Kentaro | Grandson | Now | 12 | 3 | 5 | 10 | 11 |
+| Keiko | Granddaughter | Now | 8 | 1 | 1 | 3 | 5 |
+| Kaiha | Student | Now | 0 | 2 | 0 | 3 | 0 |
+
+## Closeout of the first reading: additions
+
+Accepted 2026-12-31 with the [closeout audit of the first reading](audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md).
+
+**Conventions for the closeout of the first reading.** These rows come from the audit of the five accepted volumes and not from a new reading. They add to earlier records and rewrite none. Every locator carries its volume, and the horizon is the end of V05, the last supplied volume. A correction quotes the words that it replaces, or names the cell to which it adds, and the rest of the row stands. The corrections go on in the series ETZ-HR, whose first rows of the closeout stand in the person ledger. The four tables of the cumulative index were made by program from the history ledger and the files of volumes 04 and 05. They point to rows and hold no finding; the files named there stay the authority. "First row" is the volume whose tables open the record, "Additions" are later tables that say more about it. What the semantic checkpoint after volume 05 adds to patterns and terms stands in its own section, and the index names it as "checkpoint after V05". No contested event, pattern, term or framing row is opened here.
+
+### Corrections to earlier records
+
+| revision_id | prior_record | date | old | new | reason | affected claims |
+|---|---|---|---|---|---|---|
+| ETZ-HR-0061 | ETZ-A-0002 | 2026-12-31 | Basis: "UNSTATED; first-hand for the later years, by inference" | Add: "Seen from V05 he had flown in the last sortie himself until his engine failed, and had the losses from a signals man of the base (V05 c39 i0179; ETZ-A-0143, ETZ-W0119). At the horizon of V01 the cell stands" | The first report of the death has found its ground. ETZ-SIT-0002 already has the silence | ETZ-C0014 |
+| ETZ-HR-0062 | ETZ-A-0125 | 2026-12-31 | "That he ever met her he denies: ない! (No!)" | Add: "In the same panel he goes on: 奴の家族にはなんの興味もない (I have no interest whatever in his family), a few lines after he had asked of his own accord whether her life had been happy and had called the answer good" | V05 c34 i0071. The second half favours that he keeps something back and does not show what. Rival: gruffness after a soft moment | ETZ-C0159; ETZ-Q0058 |
+| ETZ-HR-0063 | ETZ-TL-0128 | 2026-12-31 | The row names no place in the order of the layers | Add: "Before 筑波-TRAINING (ETZ-TL-0161) at 0.7, by the ranks. If so, his staying at the wall is no statement on the last morning" | The relation stands at ETZ-TL-0161 and in the text below the time layers of V05. Nothing at the older row, or in the lines of the questions that rest on it, led there. Rival: the rank is one of several slips (ETZ-Q0053) | ETZ-C0135; ETZ-Q0004, ETZ-Q0018, ETZ-Q0044 |
+| ETZ-HR-0064 | ETZ-SIT-0025 | 2026-12-31 | "c16 i0007–i0011" | "c16 i0008–i0013" | The son gives his name at V03 c16 i0008 panel 1, and her last words stand at i0013 panel 1 | None |
+| ETZ-HR-0065 | ETZ-FR-0001 | 2026-12-31 | "Airmen drawn with dignity, large and upright, while faces or eyes are left out" | "Airmen drawn large and upright, while faces or eyes are left out" | "With dignity" praises in the cell that describes. That the pages may revere them stays where it stood, among the readings | None |
+| ETZ-HR-0066 | ETZ-FR-0262 | 2026-12-31 | "Period print behind a speech on an earlier event" | "Print set behind a speech on an earlier event" | That the drawn notice reproduces print of the time could only be known from outside | None |
+| ETZ-HR-0067 | ETZ-EV-0001, the line of Izaki in the file of volume 04 | 2026-12-31 | "the outcome he had wrong until Showa 45" | "the outcome, by Bailey's word, he had wrong until Showa 45" | That the man lived rests on Bailey's word as Izaki retells it, and on the drawing of that retelling | ETZ-C0121 |
+
+### Cumulative index: patterns
+
+The relation is that of the first row; what later rows did to it stands in the additions, and only a withdrawal is named here.
+
+| Pattern | Relation as first worded | First row | Additions | State |
+|---|---|---|---|---|
+| ETZ-FP-0001 | The stem 逃げる (run, get away) serves accusation, a plea for mercy and conscience | V01 | V02, V03, V04, V05 | — |
+| ETZ-FP-0002 | The argument about life runs through verbs of keeping and giving: 惜しむ, 預ける, 捨てる, 賭す, 捧げる, 大切にする, 大事にする | V01 | V02, V03, V04, V05 | — |
+| ETZ-FP-0003 | A sentence about a fine or glad death stands near something that it leaves out | V01 | V05 | — |
+| ETZ-FP-0004 | The same fact, an aircraft without a mark, is given three values | V01 | none | — |
+| ETZ-FP-0005 | Black page ground and gutters go with Hasegawa's telling | V01 | V02, V03, checkpoint after V03, V04, V05 | — |
+| ETZ-FP-0006 | The way back from a told past is marked by a visible device | V01 | V02, V03, V04, V05 | — |
+| ETZ-FP-0007 | A face is withheld and later given | V01 | V03, V04, V05 | — |
+| ETZ-FP-0008 | A question or cry closes a left-hand page and is met by a picture overleaf | V01 | V02, V03, checkpoint after V03, V04, V05; checkpoint after V05 | — |
+| ETZ-FP-0009 | A drawing is printed again in another place | V01 | V02, V03, V04, V05; checkpoint after V05 | — |
+| ETZ-FP-0010 | Parents of a lost only child are drawn by shared means | V01 | none | — |
+| ETZ-FP-0011 | The one who beats names a benefit for the one who is beaten | V01 | V03 | — |
+| ETZ-FP-0012 | A careful or hurt body is taken as proof of character | V01 | V03 | — |
+| ETZ-FP-0013 | 間に合う (to be in time) and its near relations measure whether the dead can still be asked or met | V01 | V02, V04 | — |
+| ETZ-FP-0014 | Kentaro's imagining is called up and then found too short | V01 | V02, V03, V04, V05 | — |
+| ETZ-FP-0015 | Kentaro's names for Miyabe come nearer | V01 | V02, V03, V04, V05 | — |
+| ETZ-FP-0016 | "Like a man", "a woman's feeling", "for a man": the ideal of a fine death is given to one sex | V01 | none | — |
+| ETZ-FP-0017 | Flights and 特攻 sorties have rules and tasks and no one who gives them | V01 | V02, V03, V04, V05 | — |
+| ETZ-FP-0018 | Two faces or figures in matching strips or side by side invite comparison | V01 | V02, V03, V05 | — |
+| ETZ-FP-0019 | 悔しい (bitter regret) is handed from man to man: over a battle missed, then over a man lost | V02 | V03, V04, V05 | — |
+| ETZ-FP-0020 | 驕り (arrogance) and 愚か (foolish) are used by the teller of himself and his side | V02 | V03 | — |
+| ETZ-FP-0021 | Miyabe is drawn silent or a step aside while other men shout or celebrate | V02 | V03, V04, V05 | — |
+| ETZ-FP-0022 | A picture over a whole opening goes to ships and their decks, at rest, under way or burning | V02 | V03, V04, V05 | — |
+| ETZ-FP-0023 | Where Ito's knowledge of Miyabe ends, a picture of a flyer with Miyabe's face goes on without a teller | V02 | V03, checkpoint after V03, V04, V05 | — |
+| ETZ-FP-0024 | A person of the present and machines or people of the war share one picture | V02 | V03, V04, V05 | — |
+| ETZ-FP-0025 | A blank or blacked face marks a man as a type or a function | V02 | V03, V04 | WITHDRAWN (ETZ-CR0111) |
+| ETZ-FP-0026 | The same duty, guard over the ships, is a slight, the most important task, dull, an order obeyed, a fatal gap and a waste of skill unused | V02 | V03 | — |
+| ETZ-FP-0027 | Ships, aircraft, hits and years are counted in words; the men who die are not | V02 | V03, V04, V05 | — |
+| ETZ-FP-0028 | Marks of hearsay and surmise are frequent, so that their absence can be seen | V02 | V03, V04, V05 | — |
+| ETZ-FP-0029 | Everyday needs break into the telling or start it | V02 | V03, V04 | — |
+| ETZ-FP-0030 | Neither a box nor black ground says whose voice it is | V03 | checkpoint after V03, V04, V05 | — |
+| ETZ-FP-0031 | A hand, a fist or a gun is seen before the person it belongs to | V03 | V04, V05 | — |
+| ETZ-FP-0032 | Miyabe is upside down by choice, Izaki by mishap | V03 | V04, V05 | — |
+| ETZ-FP-0033 | A doubt about Miyabe is followed by a scene that weakens it | V03 | V04 | — |
+| ETZ-FP-0034 | A saying or an event stands twice in different words | V03 | V04, V05 | — |
+| ETZ-FP-0035 | A flyer smiles just before a hit or a loss | V03 | V04, V05 | — |
+| ETZ-FP-0036 | The reader sees a danger before the person in the picture does | V03 | V05 | — |
+| ETZ-FP-0037 | Type of even stroke in running captions and unspoken thoughts belongs to Kentaro; the type of the balloons, whose kana swell and thin, belongs to nobody in particular | checkpoint after V03 | V04, V05 | WITHDRAWN in its proposed relation (ETZ-CR0130); narrower rule in ETZ-C0147 |
+| ETZ-FP-0038 | A turn that arouses an expectation is met by something quieter than was expected | V04 | V05 | — |
+| ETZ-FP-0039 | White light that branches like cracks or lightning stands behind a face or an eye at the shots, at the talk about killing and at a sentence that strikes home | V04 | V05 | — |
+| ETZ-FP-0040 | A question stands before a turn or a gap and is not taken up by the one to whom it was put | V04 | V05 | — |
+| ETZ-FP-0041 | An earlier sequence of pictures comes back with one thing changed | V04 | V05 | — |
+| ETZ-FP-0042 | The drawing inside a telling or beside a caption holds something that the words pass over, or that weakens them | V04 | V05 | — |
+| ETZ-FP-0043 | A narrow separate strip of graded grey with pale round lights stands between two places | V04 | V05 | — |
+| ETZ-FP-0044 | The fold leads out of the past and never into it: a black right-hand page of the told past can face a white page of the present, and the reverse does not occur | V05 | checkpoint after V05 | — |
+| ETZ-FP-0045 | The teller's boxes stop where a talk or an act decides something, and the passage is given as a scene | V05 | none | — |
+| ETZ-FP-0046 | Pages without words are silent altogether where people stand and look, and have sound where men fly and fight | V05 | checkpoint after V05 | — |
+| ETZ-FP-0047 | A black surface stands for a face where one man can be taken for another | V05 | checkpoint after V05 | — |
+| ETZ-FP-0048 | A type of its own, modelled in characters and kana alike, gives the voice of somebody who is not in the scene | V05 | checkpoint after V05 | — |
+| ETZ-FP-0049 | A left-hand page undoes, explains or answers the right-hand page that it faces | V05 | none | — |
+| ETZ-FP-0050 | Tall slanting strips serve moments that are settled faster than they can be told; upright strips serve arrival, waiting and the blind landing | V05 | checkpoint after V05 | — |
+| ETZ-FP-0051 | One phrase of exclusion, 風上にも置けない (not fit to be named with), is used of Miyabe twice and of a dead trainee once, and Miyabe denies it of the trainee. No page joins the places | Checkpoint after V05 | none | — |
+
+### Cumulative index: sittings
+
+The last column names the place where a row says who could hear and what the teller had been asked or told; "no" means that no row says it, and "what was known only" that a later row says what speaker or hearer knew and not who could hear.
+
+| Sitting | Teller and audience | First row | Additions | Hearers and what was asked |
+|---|---|---|---|---|
+| ETZ-SIT-0001 | Kentaro to the reader | V01 | V03 | no |
+| ETZ-SIT-0002 | The living grandfather to Keiko and Kentaro | V01 | V05 | what was known only: V05 |
+| ETZ-SIT-0003 | Keiko to Kentaro, quoting their mother | V01 | none | no |
+| ETZ-SIT-0004 | Keiko to Kentaro, with the newspaper person quoted inside | V01 | none | no |
+| ETZ-SIT-0005 | The flyer to the old couple | V01 | none | no |
+| ETZ-SIT-0006 | The old man to the flyers | V01 | none | no |
+| ETZ-SIT-0007 | Hasegawa to Keiko and Kentaro | V01 | checkpoint after V03 | checkpoint after V03 |
+| ETZ-SIT-0008 | Hasegawa to Keiko alone, who passes it on in one sentence | V01 | none | no |
+| ETZ-SIT-0009 | Unseen men to each other, overheard by Ishioka | V01 | none | no |
+| ETZ-SIT-0010 | The bearded veteran to men in the quarters, overheard by Ishioka | V01 | none | no |
+| ETZ-SIT-0011 | Hasegawa to Kentaro alone | V01 | checkpoint after V03 | checkpoint after V03 |
+| ETZ-SIT-0012 | 麻衣子 to Kentaro | V01 | none | no |
+| ETZ-SIT-0013 | Kentaro to 麻衣子 | V01 | none | no |
+| ETZ-SIT-0014 | Keiko to Kentaro | V02 | none | no |
+| ETZ-SIT-0015 | Kentaro to the living grandfather | V02 | V05 | what was known only: V05 |
+| ETZ-SIT-0016 | The living grandfather to Kentaro | V02 | V05 | what was known only: V05 |
+| ETZ-SIT-0017 | Ito to Kentaro; Kaiha joins at c11 i0086, when the talk of the war is over | V02 | checkpoint after V03 | checkpoint after V03 |
+| ETZ-SIT-0018 | Kentaro to Ito | V02 | none | no |
+| ETZ-SIT-0019 | Miyabe to young Ito | V02 | none | no |
+| ETZ-SIT-0020 | Miyabe to young Ito | V02 | none | no |
+| ETZ-SIT-0021 | Miyabe to about a dozen men in a ring | V02 | none | no |
+| ETZ-SIT-0022 | Kentaro to Ito, with Kaiha present | V02 | none | no |
+| ETZ-SIT-0023 | Ito to Kentaro and Kaiha, before her video camera | V02 | checkpoint after V03 | checkpoint after V03 |
+| ETZ-SIT-0024 | Kaiha to Kentaro | V02 | none | no |
+| ETZ-SIT-0025 | The mother to Kentaro | V03 | none | no |
+| ETZ-SIT-0026 | Ito to Kentaro, Kaiha beside him | V03 | checkpoint after V03 | checkpoint after V03 |
+| ETZ-SIT-0027 | Kentaro to Keiko | V03 | none | no |
+| ETZ-SIT-0028 | Takayama to Kentaro and Keiko | V03 | none | no |
+| ETZ-SIT-0029 | Kentaro to Takayama, Keiko present | V03 | none | no |
+| ETZ-SIT-0030 | Suzuko to Kentaro and Keiko, 誠一 with them | V03 | none | no |
+| ETZ-SIT-0031 | Izaki to Kentaro, Keiko, Suzuko and 誠一 | V03 | checkpoint after V03, V04 | checkpoint after V03, V04 |
+| ETZ-SIT-0032 | Young Izaki to Miyabe | V03 | none | no |
+| ETZ-SIT-0033 | Miyabe to young Izaki | V03 | none | no |
+| ETZ-SIT-0034 | Miyabe to young Izaki | V03 | none | no |
+| ETZ-SIT-0035 | Miyabe to young Izaki | V03 | none | no |
+| ETZ-SIT-0036 | Miyabe to young Izaki; received inside ETZ-SIT-0031 | V04 | none | V04 |
+| ETZ-SIT-0037 | 小山 and young Izaki to each other; received inside ETZ-SIT-0031 | V04 | none | V04 |
+| ETZ-SIT-0038 | Bailey and Izaki to each other, probably through an interpreter (0.85); received inside ETZ-SIT-0031 | V04 | none | V04 |
+| ETZ-SIT-0039 | Miyabe and young Izaki to each other; received inside ETZ-SIT-0031 | V04 | none | V04 |
+| ETZ-SIT-0040 | Miyabe and young Izaki to each other; received inside ETZ-SIT-0031 | V04 | none | V04 |
+| ETZ-SIT-0041 | 永井 to Kentaro; received inside ETZ-SIT-0043 | V04 | none | V04 |
+| ETZ-SIT-0042 | Miyabe to 永井; received inside ETZ-SIT-0041 | V04 | none | V04 |
+| ETZ-SIT-0043 | Kentaro to Kaiha | V04 | none | V04 |
+| ETZ-SIT-0044 | 武田 and Takayama to each other, before the others | V04 | none | V04 |
+| ETZ-SIT-0045 | 武田 to Kentaro and Keiko; before it Kentaro to him | V04 | none | V04 |
+| ETZ-SIT-0046 | Kageura to Kentaro | V04 | V05 | V04, V05 |
+| ETZ-SIT-0047 | Miyabe to Kageura; received inside ETZ-SIT-0046 | V04 | none | V04 |
+| ETZ-SIT-0048 | Kentaro and Keiko to each other | V04 | none | V04 |
+| ETZ-SIT-0049 | Miyabe and young Kageura to each other; received inside ETZ-SIT-0046 | V05 | none | V05 |
+| ETZ-SIT-0050 | Miyabe and young Kageura to each other; received inside ETZ-SIT-0046 | V05 | none | V05 |
+| ETZ-SIT-0051 | A mourner, a child of Izaki, probably Suzuko (0.6), to the siblings | V05 | none | V05 |
+| ETZ-SIT-0052 | Onishi to the siblings | V05 | none | V05 |
+| ETZ-SIT-0053 | Miyabe to 村田; received inside ETZ-SIT-0052 | V05 | none | V05 |
+| ETZ-SIT-0054 | 大石 to the siblings | V05 | none | V05 |
+| ETZ-SIT-0055 | An officer, then Miyabe, to the trainees; received inside ETZ-SIT-0054 | V05 | none | V05 |
+| ETZ-SIT-0056 | Miyabe and young 大石 to each other, on four occasions; received inside ETZ-SIT-0054 | V05 | none | V05 |
+| ETZ-SIT-0057 | A signals man of the base to young 大石; received inside ETZ-SIT-0054 | V05 | none | V05 |
+| ETZ-SIT-0058 | Young 大石 and 松乃 to each other; received inside ETZ-SIT-0054 | V05 | none | V05 |
+| ETZ-SIT-0059 | Young 大石 and 松乃 to each other; received inside ETZ-SIT-0054 | V05 | none | V05 |
+| ETZ-SIT-0060 | 松乃 to young 大石; received inside ETZ-SIT-0054 | V05 | none | V05 |
+| ETZ-SIT-0061 | 松乃 to 大石; received inside ETZ-SIT-0054 | V05 | none | V05 |
+| ETZ-SIT-0062 | Miyabe to 松乃; received inside ETZ-SIT-0060 | V05 | none | V05 |
+
+### Cumulative index: terms
+
+| Term | Printed form | First row | Additions |
+|---|---|---|---|
+| ETZ-T-0001 | 特攻 | V01 | V02, V03, V04, V05 |
+| ETZ-T-0002 | 特攻隊 | V01 | V02, V03, V04, V05 |
+| ETZ-T-0003 | 神風 | V01 | V03, V04, V05 |
+| ETZ-T-0004 | 戦死 | V01 | V03, V04, V05 |
+| ETZ-T-0005 | 出撃 | V01 | V02, checkpoint after V03, V04, V05 |
+| ETZ-T-0006 | 遺書 | V01 | V04 |
+| ETZ-T-0007 | 戦友 | V01 | none |
+| ETZ-T-0008 | 戦友会 | V01 | none |
+| ETZ-T-0009 | 臆病者 | V01 | V02, V03, V04, V05 |
+| ETZ-T-0010 | 命を惜しむ | V01 | V04, V05 |
+| ETZ-T-0011 | 命を国に預ける | V01 | none |
+| ETZ-T-0012 | 飛行機乗り | V01 | none |
+| ETZ-T-0013 | 覚悟 | V01 | V04, V05 |
+| ETZ-T-0014 | 志願 | V01 | V03, V04, V05 |
+| ETZ-T-0015 | 赤紙 | V01 | V03, V04 |
+| ETZ-T-0016 | 少尉 | V01 | V05 |
+| ETZ-T-0017 | 「ポツダム少尉」 | V01 | none |
+| ETZ-T-0018 | 一飛曹 | V01 | V02, V04 |
+| ETZ-T-0019 | 三飛曹 | V01 | none |
+| ETZ-T-0020 | 整備兵長 | V01 | V04 |
+| ETZ-T-0021 | 操縦練習生, short 操練 | V01 | none |
+| ETZ-T-0022 | 三空 | V01 | none |
+| ETZ-T-0023 | 列機 | V01 | V03 |
+| ETZ-T-0024 | 小隊 | V01 | V03 |
+| ETZ-T-0025 | 待避 | V01 | checkpoint after V03 |
+| ETZ-T-0026 | 未帰還 | V01 | V02, V05 |
+| ETZ-T-0027 | 弾痕, 機銃痕 | V01 | none |
+| ETZ-T-0028 | 生きて帰る | V01 | V02, V04 |
+| ETZ-T-0029 | グラマン | V01 | none |
+| ETZ-T-0030 | 撃墜 | V01 | V03 |
+| ETZ-T-0031 | 武士の情け | V01 | none |
+| ETZ-T-0032 | 直掩隊 | V01 | V02, V03, V04, V05 |
+| ETZ-T-0033 | 中型攻撃機, short 中攻 | V01 | V03 |
+| ETZ-T-0034 | 散る | V01 | V02, V03, V04, V05 |
+| ETZ-T-0035 | 司法浪人 | V01 | none |
+| ETZ-T-0036 | 零戦; 三菱零式艦上戦闘機 | V02 | V04, V05 |
+| ETZ-T-0037 | 空母; 母艦 | V02 | none |
+| ETZ-T-0038 | 搭乗員 | V02 | V04 |
+| ETZ-T-0039 | 中尉 | V02 | V05 |
+| ETZ-T-0040 | 着艦; 三点着陸 | V02 | none |
+| ETZ-T-0041 | トンボ釣り | V02 | none |
+| ETZ-T-0042 | 制止索; 制動板 | V02 | none |
+| ETZ-T-0043 | 先任搭乗員 | V02 | V03 |
+| ETZ-T-0044 | 月月火水木金金; 模擬空戦 | V02 | V04, V05 |
+| ETZ-T-0045 | 機動部隊; 連合艦隊 | V02 | V03, V04, V05 |
+| ETZ-T-0046 | 飛行隊長; 飛行長 | V02 | none |
+| ETZ-T-0047 | 直衛隊; 空母直衛; 上空直衛; 母艦直衛 | V02 | none |
+| ETZ-T-0048 | 制空隊 | V02 | V03 |
+| ETZ-T-0049 | 不思議 | V02 | V03 |
+| ETZ-T-0050 | 悔しい, 悔しさ; 悔い; 心残り; 無念 | V02 | V03 |
+| ETZ-T-0051 | 艦攻; 艦爆 | V02 | V04 |
+| ETZ-T-0052 | 自爆 | V02 | V04 |
+| ETZ-T-0053 | 雷撃; 雷撃機; 急降下爆撃機 | V02 | none |
+| ETZ-T-0054 | 恥さらし | V02 | V05 |
+| ETZ-T-0055 | 対艦兵装, 対地兵装; 兵装転換, 換装; 雷装, 爆装 | V02 | none |
+| ETZ-T-0056 | 驕り; 驕っていました | V02 | none |
+| ETZ-T-0057 | 長官; 司令官; 二航戦 | V02 | none |
+| ETZ-T-0058 | 意見具申; 正攻法; 犬死に | V02 | none |
+| ETZ-T-0059 | 運命の五分間 | V02 | none |
+| ETZ-T-0060 | 誘爆 | V02 | none |
+| ETZ-T-0061 | 退艦命令; 司令部; 将旗 | V02 | V05 |
+| ETZ-T-0062 | 捨て身; 囮 | V02 | none |
+| ETZ-T-0063 | アメ公 | V02 | V03 |
+| ETZ-T-0064 | 内地; 本土防空, 本土防衛 | V02 | V03 |
+| ETZ-T-0065 | 臆病 | V02 | V03, V04 |
+| ETZ-T-0066 | 予備学生; 予科練; 教員 | V02 | V03, V04, V05 |
+| ETZ-T-0067 | 特攻機; 特攻用; 体当たり | V02 | V04, V05 |
+| ETZ-T-0068 | 国家; 国家の兵隊 | V02 | V03, V04 |
+| ETZ-T-0069 | 掩蔽壕 | V02 | none |
+| ETZ-T-0070 | カミカゼアタック, カミカゼ; 自爆テロ, 自爆攻撃 | V03 | V04, V05 |
+| ETZ-T-0071 | 殉教精神; 狂信的; 洗脳 | V03 | V04 |
+| ETZ-T-0072 | 軍部; 海軍部 | V03 | V04, V05 |
+| ETZ-T-0073 | 現人神 | V03 | none |
+| ETZ-T-0074 | 徴兵; 少年飛行兵 | V03 | V04 |
+| ETZ-T-0075 | 使命; 英霊 | V03 | V04 |
+| ETZ-T-0076 | 大本営発表 | V03 | none |
+| ETZ-T-0077 | 軟禁 | V03 | none |
+| ETZ-T-0078 | 飛行兵曹長; 一等飛行兵 | V03 | none |
+| ETZ-T-0079 | 台南空; 第三四三海軍航空隊 | V03 | none |
+| ETZ-T-0080 | 小隊長 | V03 | none |
+| ETZ-T-0081 | 死の篩 | V03 | none |
+| ETZ-T-0082 | 撃墜王; 猛者 | V03 | none |
+| ETZ-T-0083 | 用心深い, 用心深さ; 慎重; 度を越している | V03 | none |
+| ETZ-T-0084 | 深追い | V03 | none |
+| ETZ-T-0085 | 離脱; 空戦域 | V03 | none |
+| ETZ-T-0086 | 喰う, 喰われる | V03 | V04 |
+| ETZ-T-0087 | 生き延びる; 生き残る | V03 | V04, V05 |
+| ETZ-T-0088 | ひとつめの命; 二つめの命 | V03 | none |
+| ETZ-T-0089 | 勝手な | V03 | none |
+| ETZ-T-0090 | 秘密; 鍛錬 | V03 | none |
+| ETZ-T-0091 | 死ねない | V03 | none |
+| ETZ-T-0092 | 運; 運命 | V03 | V04, V05 |
+| ETZ-T-0093 | 設営隊; 警備隊; 守備隊; 軍人軍属 | V03 | none |
+| ETZ-T-0094 | 浬 | V03 | V04 |
+| ETZ-T-0095 | MO作戦; FS作戦 | V03 | none |
+| ETZ-T-0096 | 不沈空母 | V03 | none |
+| ETZ-T-0097 | 玉砕; 全滅; 武運長久 | V03 | V05 |
+| ETZ-T-0098 | 弔い合戦 | V03 | none |
+| ETZ-T-0099 | 臆病風 | V03 | none |
+| ETZ-T-0100 | 戦えない | V03 | none |
+| ETZ-T-0101 | 搭乗割 | V03 | V05 |
+| ETZ-T-0102 | 帰還; 帰投 | V03 | V05 |
+| ETZ-T-0103 | 青年 | V03 | none |
+| ETZ-T-0104 | 飛行長 | checkpoint after V03 | none |
+| ETZ-T-0105 | 悔い | checkpoint after V03 | none |
+| ETZ-T-0106 | 心残り | checkpoint after V03 | none |
+| ETZ-T-0107 | 無念 | checkpoint after V03 | none |
+| ETZ-T-0108 | 海軍部 | checkpoint after V03 | none |
+| ETZ-T-0109 | 空戦域 | checkpoint after V03 | none |
+| ETZ-T-0110 | 特別攻撃 | V04 | none |
+| ETZ-T-0111 | 必殺 | V04 | none |
+| ETZ-T-0112 | 十死零生 | V04 | none |
+| ETZ-T-0113 | 九死に一生 | V04 | none |
+| ETZ-T-0114 | 起死回生 | V04 | none |
+| ETZ-T-0115 | 特攻要員 | V04 | V05 |
+| ETZ-T-0116 | 志望 | V04 | none |
+| ETZ-T-0117 | 検閲 | V04 | none |
+| ETZ-T-0118 | 行間 | V04 | none |
+| ETZ-T-0119 | 報国 | V04 | none |
+| ETZ-T-0120 | 忠孝 | V04 | none |
+| ETZ-T-0121 | 愛国者 | V04 | none |
+| ETZ-T-0122 | 愛国心 | V04 | none |
+| ETZ-T-0123 | テロリスト | V04 | none |
+| ETZ-T-0124 | 無辜の民 | V04 | none |
+| ETZ-T-0125 | 一般市民 | V04 | none |
+| ETZ-T-0126 | 殺戮 | V04 | none |
+| ETZ-T-0127 | 変節 | V04 | none |
+| ETZ-T-0128 | 侵略 | V04 | none |
+| ETZ-T-0129 | 売国奴 | V04 | none |
+| ETZ-T-0130 | 人殺し | V04 | none |
+| ETZ-T-0131 | 本質 | V04 | none |
+| ETZ-T-0132 | 復讐 | V04 | none |
+| ETZ-T-0133 | サムライ | V04 | none |
+| ETZ-T-0134 | 道連れ | V04 | none |
+| ETZ-T-0135 | 天涯孤独 | V04 | none |
+| ETZ-T-0136 | 身寄り | V04 | V05 |
+| ETZ-T-0137 | 生きてやる | V04 | none |
+| ETZ-T-0138 | 生かされる | V04 | none |
+| ETZ-T-0139 | 帰らぬ人 | V04 | none |
+| ETZ-T-0140 | 名誉の戦死 | V04 | none |
+| ETZ-T-0141 | 犠牲 | V04 | V05 |
+| ETZ-T-0142 | 夢 | V04 | V05 |
+| ETZ-T-0143 | 弱虫 | V04 | none |
+| ETZ-T-0144 | 凄腕 | V04 | none |
+| ETZ-T-0145 | 嗤う | V04 | none |
+| ETZ-T-0146 | 剣禅一如 | V04 | none |
+| ETZ-T-0147 | お守り | V04 | none |
+| ETZ-T-0148 | 邀撃戦 | V04 | V05 |
+| ETZ-T-0149 | 物量 | V04 | none |
+| ETZ-T-0150 | 「い」号作戦 | V04 | none |
+| ETZ-T-0151 | 「あ」号作戦 | V04 | none |
+| ETZ-T-0152 | 絶対国防圏 | V04 | none |
+| ETZ-T-0153 | 乾坤一擲 | V04 | none |
+| ETZ-T-0154 | アウトレンジ | V04 | none |
+| ETZ-T-0155 | リスクゼロ | V04 | none |
+| ETZ-T-0156 | 近接信管 | V04 | V05 |
+| ETZ-T-0157 | 軍上層部 | V04 | none |
+| ETZ-T-0158 | 引き揚げ | V04 | none |
+| ETZ-T-0159 | 司令 | V04 | none |
+| ETZ-T-0160 | 一飛兵 | V04 | none |
+| ETZ-T-0161 | 二飛曹 | V04 | none |
+| ETZ-T-0162 | 飛曹長 | V04 | V05 |
+| ETZ-T-0163 | 上等飛行兵曹 | V04 | none |
+| ETZ-T-0164 | 整備兵曹長 | V04 | none |
+| ETZ-T-0165 | 少佐 | V04 | none |
+| ETZ-T-0166 | 主任 | V04 | none |
+| ETZ-T-0167 | 相場 | V04 | none |
+| ETZ-T-0168 | 烹炊員 | V04 | none |
+| ETZ-T-0169 | 大福 | V04 | none |
+| ETZ-T-0170 | 官軍 | V04 | none |
+| ETZ-T-0171 | 彰義隊 | V04 | none |
+| ETZ-T-0172 | 巴戦 | V05 | none |
+| ETZ-T-0173 | 左捻り込み | V05 | none |
+| ETZ-T-0174 | 曳痕弾 | V05 | none |
+| ETZ-T-0175 | 卑怯者 | V05 | none |
+| ETZ-T-0176 | 魔物 | V05 | none |
+| ETZ-T-0177 | 無駄死に | V05 | none |
+| ETZ-T-0178 | 腹を切る | V05 | none |
+| ETZ-T-0179 | 握られる | V05 | none |
+| ETZ-T-0180 | 海上特攻作戦 | V05 | none |
+| ETZ-T-0181 | 新型爆弾 | V05 | none |
+| ETZ-T-0182 | 爆戦 | V05 | none |
+| ETZ-T-0183 | 守る | V05 | none |
+| ETZ-T-0184 | 許して下さい | V05 | none |
+| ETZ-T-0185 | 玉音放送 | V05 | none |
+| ETZ-T-0186 | 助かる | V05 | none |
+| ETZ-T-0187 | ヤクザ | V05 | none |
+| ETZ-T-0188 | 美化する | V05 | none |
+| ETZ-T-0189 | 通信員 | V05 | none |
+| ETZ-T-0190 | 一等兵曹 | V05 | none |
+| ETZ-T-0191 | 掩体壕 | V05 | none |
+| ETZ-T-0192 | 桜花 | V05 | none |
+| ETZ-T-0193 | 電探 | V05 | none |
+| ETZ-T-0194 | 突入 | V05 | none |
+| ETZ-T-0195 | 教官 | V05 | none |
+| ETZ-T-0196 | 見殺し | V05 | none |
+| ETZ-T-0197 | 安心 | V05 | none |
+| ETZ-T-0198 | 短符連送 | V05 | none |
+| ETZ-T-0199 | 超長符 | V05 | none |
+| ETZ-T-0200 | 立派 | V05 | none |
+| ETZ-T-0201 | 予備士官 | V05 | none |
+| ETZ-T-0202 | 意地 | V05 | none |
+| ETZ-T-0203 | 爆装 | V05 | none |
+| ETZ-T-0204 | 不時着 | V05 | none |
+| ETZ-T-0205 | 自ら | V05 | none |
+| ETZ-T-0206 | 選ぶ | V05 | none |
+| ETZ-T-0207 | 偶然 | V05 | none |
+| ETZ-T-0208 | 大尉 | V05 | none |
+| ETZ-T-0209 | 惻隠の情 | V05 | none |
+| ETZ-T-0210 | 特務士官 | V05 | none |
+| ETZ-T-0211 | 不覚 | V05 | none |
+| ETZ-T-0212 | 許嫁 | V05 | none |
+| ETZ-T-0213 | 逝く | V05 | none |
+| ETZ-T-0214 | 特攻命令 | V05 | none |
+| ETZ-T-0215 | 断ち切る | V05 | none |
+| ETZ-T-0216 | 生まれかわる | V05 | none |
+| ETZ-T-0217 | 鬼 | V05 | none |
+| ETZ-T-0218 | クジ | V05 | none |
+| ETZ-T-0219 | 託す | V05 | none |
+| ETZ-T-0220 | 復員局 | V05 | none |
+| ETZ-T-0221 | 遺族年金 | V05 | none |
+| ETZ-T-0222 | 奇跡 | V05 | none |
+| ETZ-T-0223 | 身代り | V05 | none |
+| ETZ-T-0224 | ウソ | V05 | none |
+| ETZ-T-0225 | 約束 | V05 | none |
+| ETZ-T-0226 | 優しい | V05 | none |
+| ETZ-T-0227 | 勇敢 | V05 | none |
+| ETZ-T-0228 | 恩返し | V05 | none |
+| ETZ-T-0229 | 汚い男 | V05 | none |
+| ETZ-T-0230 | 囲い者 | V05 | none |
+| ETZ-T-0231 | 生きろ | V05 | none |
+| ETZ-T-0232 | 資格 | V05 | none |
+| ETZ-T-0233 | 悪魔 | V05 | none |
+| ETZ-T-0234 | ガキ | V05 | none |
+| ETZ-T-0235 | 永眠 | V05 | none |
+| ETZ-T-0236 | 風上にも置けない; in dialect 風上にもおけん | Checkpoint after V05 | none |
+| ETZ-T-0237 | 国民 | Checkpoint after V05 | none |
+| ETZ-T-0238 | 祖国 | Checkpoint after V05 | none |
+| ETZ-T-0239 | 新聞社 | Checkpoint after V05 | none |
+
+### Cumulative index: layer keys
+
+A key holds time and place only and may have several rows; the teller stands in the rows. Rows of volume 01, and rows of volume 02 in the person ledger, name older labels, such as HAS-RABAUL and 赤城-EVE. Their keys stand in the table of layer keys that the first-volume review added to the history ledger, and in the list of time-layer labels for volume 02 in the person ledger.
+
+| Layer key | Time-layer rows | First volume |
+|---|---|---|
+| PRESENT-DAY | ETZ-TL-0003, ETZ-TL-0005, ETZ-TL-0011, ETZ-TL-0014, ETZ-TL-0015, ETZ-TL-0022, ETZ-TL-0029, ETZ-TL-0030, ETZ-TL-0035 | V01 |
+| LIFE-TAISHO-8-TO-SHOWA-20 | ETZ-TL-0001 | V01 |
+| ROOM-WITH-ALTAR-SIX-YEARS-BEFORE | ETZ-TL-0012 | V01 |
+| FIRST-MARRIAGE-AND-PARTING | ETZ-TL-0013 | V01 |
+| WIDOW-AND-CHILD-AFTER-THE-WAR | ETZ-TL-0013 | V01 |
+| SAITAMA-FARM-AND-OSAKA-SHOP | ETZ-TL-0019 | V01 |
+| CRUISER-FROM-SHOWA-11 | ETZ-TL-0020 | V01 |
+| 霞ヶ浦-TRAINING | ETZ-TL-0021 | V01 |
+| AIRFIELD-WITH-BIPLANES | ETZ-TL-0016 | V01 |
+| RABAUL-SHOWA-17-AUTUMN | ETZ-TL-0017 | V01 |
+| RABAUL-UNDATED | ETZ-TL-0023, ETZ-TL-0024, ETZ-TL-0026 | V01 |
+| AIRFIELD-WITH-TURNING-PROPELLERS | ETZ-TL-0018 | V01 |
+| AIR-FIGHT-32-TO-9 | ETZ-TL-0025 | V01 |
+| AIR-FIGHT-WITH-PARACHUTE | ETZ-TL-0027 | V01 |
+| GUADALCANAL-ESCORT-DAY | ETZ-TL-0028 | V01 |
+| FOOD-LINE-AND-FARM-AFTER-THE-WAR | ETZ-TL-0031 | V01 |
+| DAUGHTER-TEN-YEARS | ETZ-TL-0032 | V01 |
+| ROAD-OF-THE-ACCIDENT | ETZ-TL-0033 | V01 |
+| AIRFIELD-GATE | ETZ-TL-0008 | V01 |
+| SEND-OFF-AND-CHILDHOOD | ETZ-TL-0009 | V01 |
+| AIRFIELD-DEPARTURE | ETZ-TL-0010 | V01 |
+| AIR-FIGHT-ABOVE-CLOUD | ETZ-TL-0004 | V01 |
+| ATTACK-ON-A-SHIP | ETZ-TL-0006 | V01 |
+| AIRFIELD-ONE-AIRCRAFT-IN-THE-AIR | ETZ-TL-0007 | V01 |
+| PRESENT-JOURNEY | ETZ-TL-0037 | V02 |
+| LAW-OFFICE-VISIT | ETZ-TL-0038 | V02 |
+| MOTHER-NIGHT-WORK | ETZ-TL-0039 | V02 |
+| CARRIER-ARRIVAL-DAY | ETZ-TL-0040 | V02 |
+| ITO-HOUSE-DAY-1 | ETZ-TL-0041 | V02 |
+| POSTWAR-GRANDMOTHER | ETZ-TL-0042 | V02 |
+| CARRIER-TRAINING-MONTHS | ETZ-TL-0044 | V02 |
+| NORTHWARD-NOVEMBER | ETZ-TL-0045 | V02 |
+| ANNOUNCEMENT-SHOWA-17-11-26 | ETZ-TL-0046 | V02 |
+| EVE-OF-ATTACK | ETZ-TL-0047 | V02 |
+| MARRIAGE-WEEK | ETZ-TL-0048 | V02 |
+| ATTACK-DAY | ETZ-TL-0049 | V02 |
+| ATTACK-NIGHT | ETZ-TL-0050 | V02 |
+| ATTACK-DAY-AT-SEA | ETZ-TL-0051 | V02 |
+| PRESENT-WALK-DAY-1 | ETZ-TL-0052 | V02 |
+| CARRIER-RING-OF-MEN | ETZ-TL-0053 | V02 |
+| ITO-HOUSE-DAY-2 | ETZ-TL-0055 | V02 |
+| DEC-SHOWA-16-TO-APR-SHOWA-17 | ETZ-TL-0056 | V02 |
+| CORAL-SEA-BATTLE | ETZ-TL-0057 | V02 |
+| MIDWAY-BATTLE-DAY | ETZ-TL-0058 to ETZ-TL-0060 | V02 |
+| SUPPOSED-END-OF-BATTLE-DAY | ETZ-TL-0063 | V02 |
+| RABAUL-AFTER-MIDWAY | ETZ-TL-0064 | V02 |
+| HOME-TRAINING-UNIT | ETZ-TL-0065 | V02 |
+| SORTIE-ORDER-AUGUST | ETZ-TL-0066 | V02 |
+| PRESENT-WALK-DAY-2 | ETZ-TL-0067 | V02 |
+| SHELTER-DEPARTURE | ETZ-TL-0068 | V02 |
+| PRESENT-LODGING-EVENING | ETZ-TL-0070 | V03 |
+| QUESTION-IN-HER-TEENS | ETZ-TL-0071 | V03 |
+| PRESENT-DEPARTURE-DAY | ETZ-TL-0073 | V03 |
+| DECK-EDGE-EVENING | ETZ-TL-0074 | V03 |
+| MATSUYAMA-BASE-LATE-WAR | ETZ-TL-0075 | V03 |
+| PRESENT-DINNER-WITH-REPORTER | ETZ-TL-0076 | V03 |
+| PRESENT-AGE-ATTACKS | ETZ-TL-0078 | V03 |
+| PREWAR-AND-WAR-CROWDS | ETZ-TL-0079 | V03 |
+| WARD-AFTER-MIDWAY | ETZ-TL-0080 | V03 |
+| PRESENT-HOSPITAL-VISIT | ETZ-TL-0081, ETZ-TL-0100 | V03 |
+| RABAUL-SHOWA-17-JULY | ETZ-TL-0082 | V03 |
+| ADVANCE-IN-THE-SOUTH | ETZ-TL-0084 | V03 |
+| PORT-MORESBY-SORTIE-JULY | ETZ-TL-0085 | V03 |
+| AWNING-TALK | ETZ-TL-0086 | V03 |
+| FLIGHT-UNDER-MIYABE | ETZ-TL-0087 | V03 |
+| SECOND-RESCUE-DAY | ETZ-TL-0088 | V03 |
+| LAE-WOOD-DAYS | ETZ-TL-0089 | V03 |
+| BIRTH-IN-JUNE | ETZ-TL-0090 | V03 |
+| SORTIES-FROM-THAT-DAY-ON | ETZ-TL-0091 | V03 |
+| MIDWAY-LOSS-OF-FOUR-CARRIERS | ETZ-TL-0092 | V03 |
+| PLANS-FOR-AUSTRALIA-AND-ISLANDS | ETZ-TL-0093 | V03 |
+| GUADALCANAL-AIRFIELD-BUILDING | ETZ-TL-0094 | V03 |
+| GUADALCANAL-TULAGI-SHOWA-17-08-07 | ETZ-TL-0095 | V03 |
+| RABAUL-SHOWA-17-08-07 | ETZ-TL-0096 | V03 |
+| GUADALCANAL-FLIGHT-NEXT-DAY | ETZ-TL-0097 | V03 |
+| GUADALCANAL-WEEKS-RAIN-DAY | ETZ-TL-0102 | V04 |
+| GUADALCANAL-WEEKS-FIELD-REFILLED | ETZ-TL-0103 | V04 |
+| GUADALCANAL-RETURN-SHOWA-17-09-20 | ETZ-TL-0104, ETZ-TL-0108 | V04 |
+| RABAUL-AFTER-THE-SHOTS | ETZ-TL-0105 | V04 |
+| WOOD-TALK-AFTER-THE-SHOTS | ETZ-TL-0106 | V04 |
+| ST-LOUIS-SHOWA-45 | ETZ-TL-0107 | V04 |
+| DAY-OF-小山'S-DEATH | ETZ-TL-0109 | V04 |
+| END-OF-GUADALCANAL-SHOWA-18-02 | ETZ-TL-0110 | V04 |
+| RABAUL-PARTING-SHOWA-18 | ETZ-TL-0111 | V04 |
+| UENO-AND-EDO-TALES | ETZ-TL-0112 | V04 |
+| NIGHT-IN-THE-WATER | ETZ-TL-0113 | V04 |
+| PRESENT-EVENING-AFTER-HOSPITAL | ETZ-TL-0114 | V04 |
+| PRESENT-KOBE-DAY | ETZ-TL-0115 | V04 |
+| PRESENT-粉河-VISIT | ETZ-TL-0116 | V04 |
+| RABAUL-MAINTENANCE-GROUND | ETZ-TL-0117 | V04 |
+| RABAUL-NIGHT-OF-THE-GAME | ETZ-TL-0118 | V04 |
+| MIYABE-YOUTH-BEFORE-THE-NAVY | ETZ-TL-0119, ETZ-TL-0181 | V04 |
+| 永井-AFTER-THE-WAR | ETZ-TL-0120 | V04 |
+| RABAUL-FROM-SUMMER-SHOWA-18 | ETZ-TL-0121 | V04 |
+| CARRIER-FORCE-BEFORE-SAIPAN | ETZ-TL-0122 | V04 |
+| MARIANAS-BATTLE-SHOWA-19-06-19 | ETZ-TL-0123 | V04 |
+| PHILIPPINES-PLAN-AFTER-SAIPAN | ETZ-TL-0124 | V04 |
+| NIGHT-HALL | ETZ-TL-0125 | V04 |
+| START-OF-THE-特攻 | ETZ-TL-0126 | V04 |
+| PRESENT-TRAIN-DAY | ETZ-TL-0127 | V04 |
+| HALL-IN-THE-RAIN | ETZ-TL-0128 | V04 |
+| PRESENT-HOTEL-LOUNGE | ETZ-TL-0129 | V04 |
+| LETTERS-OF-THE-WAR-YEARS | ETZ-TL-0130 | V04 |
+| RAID-ON-THE-HOMELAND | ETZ-TL-0131 | V04 |
+| AFTER-PORTSMOUTH-TO-二・二六 | ETZ-TL-0132 | V04 |
+| PRESENT-RESTAURANT | ETZ-TL-0133 | V04 |
+| PRESENT-MAH-JONG-PARLOUR | ETZ-TL-0134, ETZ-TL-0140 | V04 |
+| LAST-SORTIE-OF-MIYABE | ETZ-TL-0135, ETZ-TL-0147, ETZ-TL-0157, ETZ-TL-0167 | V04 |
+| RABAUL-SHOWA-18-AUTUMN | ETZ-TL-0136 | V04 |
+| RABAUL-DUSK-OF-THE-COUNT | ETZ-TL-0137 | V04 |
+| RABAUL-AFTER-THE-SCARF | ETZ-TL-0138 | V04 |
+| RABAUL-REQUEST-ON-THE-GROUND | ETZ-TL-0141 | V05 |
+| RABAUL-DAY-OF-THE-ALARM | ETZ-TL-0142 | V05 |
+| RABAUL-PARTING-OF-THE-TWO | ETZ-TL-0143 | V05 |
+| 岩国-TEACHING | ETZ-TL-0144 | V05 |
+| WAR-SHOWA-19-07-TO-SHOWA-20-08 | ETZ-TL-0145 | V05 |
+| 鹿屋-RAIN-OF-KAGEURA | ETZ-TL-0146 | V05 |
+| END-OF-THE-WAR | ETZ-TL-0148, ETZ-TL-0171 | V05 |
+| KAGEURA-AFTER-THE-WAR | ETZ-TL-0149 | V05 |
+| PRESENT-FERRY-AND-ROAD | ETZ-TL-0152 | V05 |
+| PRESENT-FUNERAL-OF-IZAKI | ETZ-TL-0153 | V05 |
+| PRESENT-鹿屋-VISIT | ETZ-TL-0154 | V05 |
+| 鹿屋-NIGHT-IN-THE-GRASS | ETZ-TL-0155 | V05 |
+| DAY-OF-THE-SIX-中攻 | ETZ-TL-0156 | V05 |
+| SIGNALS-ROOM-FROM-SPRING-OF-SHOWA-20 | ETZ-TL-0159 | V05 |
+| PRESENT-HOUSE-OF-大石 | ETZ-TL-0160 | V05 |
+| 筑波-TRAINING | ETZ-TL-0161 | V05 |
+| 筑波-AIR-FIGHT | ETZ-TL-0162 | V05 |
+| HOSPITAL-AND-ORDERS-SHOWA-20 | ETZ-TL-0163 | V05 |
+| COCKPIT-ON-喜界島 | ETZ-TL-0164 | V05 |
+| REPORT-OF-THE-LOSSES | ETZ-TL-0165 | V05 |
+| 鹿屋-RAIN-OF-大石 | ETZ-TL-0166 | V05 |
+| SEARCH-AFTER-THE-WAR | ETZ-TL-0168 | V05 |
+| 大阪-HUT-FIRST-VISIT | ETZ-TL-0169, ETZ-TL-0174 | V05 |
+| 大阪-VISITS-OF-FIVE-YEARS | ETZ-TL-0170 | V05 |
+| GRAVEYARD-SHOWA-29-08 | ETZ-TL-0172 | V05 |
+| 横浜-LAST-LEAVE | ETZ-TL-0173 | V05 |
+| 松乃-YEARS-AFTER-THE-WAR | ETZ-TL-0175 | V05 |
+| DEATH-OF-松乃-SIX-YEARS-BEFORE | ETZ-TL-0176 | V05 |
+| PRESENT-CHERRY-TREE | ETZ-TL-0177 | V05 |
+| LAST-FLIGHT-AS-SHOWN | ETZ-TL-0178 | V05 |
+| no key | ETZ-TL-0002, ETZ-TL-0034, ETZ-TL-0036, ETZ-TL-0043, ETZ-TL-0054, ETZ-TL-0061, ETZ-TL-0062, ETZ-TL-0069, ETZ-TL-0072, ETZ-TL-0077, ETZ-TL-0083, ETZ-TL-0098, ETZ-TL-0099, ETZ-TL-0101, ETZ-TL-0139, ETZ-TL-0150, ETZ-TL-0151, ETZ-TL-0158, ETZ-TL-0179, ETZ-TL-0180 | V01 |

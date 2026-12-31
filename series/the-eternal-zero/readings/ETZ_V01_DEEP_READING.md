@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V01_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 01; not the final integrated authority"
 source_boundary: "ETZ-JP-V01-W01, 208 of 208 images; unit-end spoilers; no later volume"
@@ -564,3 +564,13 @@ Added 2026-12-30 with the [semantic checkpoint after volume 03](../checkpoints/E
 
 - **Page form.** Old: “The turn of the page does a good part of the volume's argument.” Read: “About one story turn in four carries a disclosure (22 of 93)”.
 - **Page form.** Old: “In the gate scene nearly every left-hand page closes on a face, and the next page gives what belongs to it; the exception is i0051, where the couple walk away.” Read: “In the gate scene three of six turns, after i0043, i0045 and i0049, give overleaf what the left-hand page looks at”.
+
+Added 2026-12-31 with the [semantic checkpoint after volume 05](../checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md). The text above stands as accepted.
+
+- **Current-unit story synopsis.** Old: “Their mother has never met him and has lately said that she wonders what kind of man her real father was (i0017).” Read: “By Kentaro's word their mother has never met him (i0015 panel 5); by Keiko's she has lately said that she wonders what kind of man her real father was (i0017).”
+- **Sequence 1.** Old: “Keiko knows what he knows: a man existed, he died in the 特攻隊, their mother never met him.” Read: “Keiko knows what he knows: a man existed, and he died in the 特攻隊. That their mother never met him is what Kentaro says to her on the telephone (i0015 panel 5); she neither confirms nor corrects it.”
+
+Added 2026-12-31 with the [closeout audit of the first reading](../audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md). The text above stands as accepted.
+
+- **People, Keiko.** Old: “Her pacifist argument is general” Read: “Her argument against war is general”.
+- **Framing of war.** Old: “The opening pages draw saluting flyers with open admiration (i0005–i0011), 出征軍人 and headbands are drawn with dignity, and Hasegawa's ideal is never answered to his face.” Read: “The opening pages draw saluting flyers large and upright (i0005–i0011), 出征軍人 (a serviceman leaving for the front) and headbands are drawn without mockery, and Hasegawa's ideal is never answered to his face.”

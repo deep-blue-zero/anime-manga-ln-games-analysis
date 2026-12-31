@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ETZ-G1
-version: "1.8"
+version: "1.9"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Japanese manga volumes 01-05 bound and edition-checked; volumes 01-05 admitted and read"
@@ -40,7 +40,7 @@ The equal spine and image counts suggest fixed-layout comic volumes, but page co
 | ETZ-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | INSPECTED_FOR_DECLARED_SCOPE | Admitted 2026-12-30 / 198 of 198 images |
 | ETZ-JP-V05-W01 | Main | V05 | Japanese collected-volume EPUB | INSPECTED_FOR_DECLARED_SCOPE | Admitted 2026-12-31 / 258 of 258 images |
 
-Volume 05 is the latest supplied volume. Its colophon lists chapters 32 to 40 and a 最終話 (“final chapter”), and an end card reads 完 (“end”), so the edition itself presents the serialization as finished in five volumes. Completeness of the page sequence is still checked volume by volume.
+Volume 05 is the latest supplied volume. Its colophon lists chapters 32 to 40 and a 最終話 (“final chapter”), and an end card reads 完 (“end”), so the edition itself presents the serialization as finished in five volumes. The page sequence was found complete in all five volumes.
 
 ## Run authorization
 
@@ -75,11 +75,11 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
 | ETZ-SRC-01 | Five packages bound; volumes 01 to 05 read | No narrative claim beyond volume 05 |
-| ETZ-SRC-02 | Witness binding and image order VERIFIED 2026-12-30; chapter starts mapped by position, labels sealed | Confirm printed chapter labels as each volume is read |
+| ETZ-SRC-02 | Witness binding and image order VERIFIED 2026-12-30; chapter starts mapped by position; printed chapter labels confirmed in all five volumes (ETZ-SRC-E04 to ETZ-SRC-E08) | Met for the five supplied volumes; applies to any further witness |
 | ETZ-SRC-03 | Credited roles, publisher and first printings VERIFIED 2026-12-30 from title pages and colophons (`ETZ-ED-01`) | Read from each volume's credits and colophon on first inspection |
 | ETZ-SRC-04 | CLOSED 2026-12-30: volume 01 shows a wartime setting with naval aviation, several time layers and one long account; the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed the homes that serve them | Later volumes are read for what they add or change |
 | ETZ-SRC-05 | What 0 names stays unexplained through volume 05: one printed use of ゼロ in the story of volume 01, many of 零 in volume 02, three in volume 03, always inside the name of an aircraft or its units; volume 04 adds 零 as a number in 十死零生 (ten deaths, zero lives) and ゼロ in "zero risk"; volume 05 has ゼロ of the view through a windscreen (i0176) and, from men of the ship, of the aircraft (i0232), and 永遠 of a forgetting that failed (i0069); no page links any of them to the title | Establish its referent, if any, from inspected pages; never from the outside association |
-| ETZ-SRC-06 | Covers, title pages and end matter classified 2026-12-30; volume 05's count explained by its ten chapters; other apparatus unclassified | Separate covers, colour inserts, tables of contents, maps, diagrams, character introductions, epigraphs, notes, afterwords, source credits, bonus pages and previews, with spoiler horizons |
+| ETZ-SRC-06 | Covers, title pages and end matter classified 2026-12-30; volume 05's count explained by its ten chapters; all other apparatus classified in the coverage sections of the five readings | Separate covers, colour inserts, tables of contents, maps, diagrams, character introductions, epigraphs, notes, afterwords, source credits, bonus pages and previews, with spoiler horizons |
 | ETZ-SRC-07 | Reading order and facing pages VERIFIED from the packages 2026-12-30; a pixel measurement finds colour only on the five covers; drawn spreads confirmed for volumes 01 to 05 | Verify drawn spreads volume by volume before any spread or page-turn claim |
 | ETZ-SRC-08 | Novel, film, other adaptations, translations, serialization, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
 | ETZ-SRC-09 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |

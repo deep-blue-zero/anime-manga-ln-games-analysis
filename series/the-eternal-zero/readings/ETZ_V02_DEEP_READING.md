@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V02_DEEP_READING
 artifact_type: deep_reading
 generation: ETZ-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "First crew's complete sequential reading of volume 02; not the final integrated authority"
 source_boundary: "ETZ-JP-V02-W01, 200 of 200 images; unit-end spoilers; no later volume"
@@ -615,3 +615,8 @@ Added 2026-12-30 with the [semantic checkpoint after volume 03](../checkpoints/E
 - **People, Miyabe Kyuzo.** Old: “come from two witnesses who do not know of each other” Read: “come from two witnesses, neither of whom is shown being told of the other”.
 - **Sequence 4.** Old: “The two witnesses remain unknown to one another through the whole volume (ETZ-C0064).” Read: “Neither witness is shown being told of the other in this volume (ETZ-C0064, ETZ-CR0073).”
 - **Who knows what at the end.** Old: “He does not know of Hasegawa, of the mother's wish or of the comparison with terrorists.” Read: “He is not shown being told of Hasegawa, of the mother's wish or of the comparison with terrorists.”
+
+Added 2026-12-31 with the [closeout audit of the first reading](../audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md). The text above stands as accepted.
+
+- **Current-unit story synopsis, Chapter 11.** Old: “In truth he has never been in the sky over Hawaii” Read: “By his own admission he has never been in the sky over Hawaii”.
+- **Sequence 2.** Old: “its details agree with what is known” Read: “its details agree with what the pages have told so far”.
