@@ -651,3 +651,100 @@ Closed does not mean free of error. The wording of the 60 corrected claims is ne
 One slip is recorded. The first command of this lane, sent before it had read the rules of the commission, listed the folder of the study and counted words with a wildcard in this dossier. It showed names of files and nothing else, and no withheld file was opened.
 
 This check was made by a separate context of the same model family. It is not human, specialist or cross-model review.
+
+## Part G. Reading of repaired wording, 31 December 2026
+
+This reader had no part in the earlier work. It compared the wording that Part F had written with the sources and repaired files 01, 02, 03, 05 and 06. Sources LIN-S56 and LIN-S57 were added. Old wording is in the `revision` fields. How serious each fault was is left to others.
+
+### G.1 What was read
+
+*First half.* C003, C005, C016, C018, C022, C026, C038, C039, C041, C046, C049, C052, C056, C060, C071, C074, C077, C082, C089, C092 to C095, C102, C105, C107, C110, C113, C117 and C121, with the sentences of file 05 that Part F had changed outside its list of claims.
+
+*Second half.* The other thirty claims of F.3 and F.4 were read by two other readers, who gave 25 points. This reader tested each point at its source.
+
+In both halves each sentence of file 05 was compared with the certainty and limits of the entry that it cites. The 21 of the 60 claims not named in G.5 were left unchanged.
+
+### G.2 What was changed
+
+| Claims | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| C005, C030, C040, C052, C057, C060, C061, C077, C083 | Words that limit or turn a quotation were missing | They are given | S05, vol. II, p. 282; S02, p. 429; S05, vol. VIII, pp. 4 and 7; S04, p. 402; S03, p. 328; S05, vol. VIII, pp. 41, 313 and 200; S04, p. 149 |
+| C016 | A text that asks for removal and states no condition was not named | The message of December 1861, on newly freed people | S05, vol. VII, pp. 49-50 |
+| C022 | Charleston in southern Illinois; he told its crowd that exclusion "was right" | East central Illinois; he said that he too did not favour such rights | S30, vol. 1, ch. 13, p. 1423; S05, vol. IV, pp. 89-91 |
+| C026, C084, C094, C105 | Slavery protected "for ever"; a note that "served to save a vote"; Guelzo's "from the start"; the new place as a "necessity" | From Congress; meant to save it; cut; the removal | S02, p. 270; S04, p. 248; S33; S41, p. 306 |
+| C027, C039, C056, C095, C112 | Letters misdated; a ground missing; "do it at once" tied to the wrong request; a witness and an address missing | March 1861; harm feared from Hunter's order; fair treatment; the cabinet's written replies; the Creek address of September 1861 | S02, pp. 277, 284-285 and 288; S05, vol. VII, pp. 272-273; S08; S43, n. 489 |
+| C033, C059, C062, C071, C102 | "Civilians"; gifts of money; another Constitution; treaties as "a means"; a plain admission | "Persons"; "contributions"; "different in its application"; "stipulations"; "possibly", "to some extent" | S02, p. 507, n. 2; S26, p. 116; S05, vol. IX, pp. 2 and 243; S02, pp. 350-351 |
+| C044, C097 | Letters on Ile a Vache were unopened | A consul's report of June 1863 on the dead lies in his papers, with a letter marked "Send to President" | S56 |
+| C049 | Tennessee and "for the present" were missing | Both are named | S05, vol. VIII, pp. 161-164 |
+| C050, C081, C087, C088, C115 | A wrong speaker or hearer, or a name that the print does not give | Initials in Hay's diary; the President with three ministers, and advice against one clause only; a remark to Usher; "By direction of the President" | S16, vol. I, pp. 138 and 250-251; S03, pp. 501-502 and 518, notes; S30, vol. 2, ch. 32, p. 3536; S46, vol. VII, p. 924 |
+| C066 | Riggs as interpreter, with one of his two reasons; an argument credited to Chomsky | Riggs as source of the charges, with both reasons; her abstract gives numbers only | S21, pp. 251-252; S40, p. 181; S36 |
+| C069, C107 | The settlers' threats as the reason for removal; goods that never came | The act of Congress; goods that the agent withheld | S41, pp. 305-306; S42, p. 417 |
+| C070, C109, C110 | What he was told of the deaths among the Dakota was called unknown | In April 1864 a letter told him that 67 of the condemned and more than a fourth of their families had died. Three days later he pardoned twenty-five men | S56 |
+| C074, C082, C117 | Six hours over death sentences; all advice before 23 August 1864; a plea | Courts-martial; "in August"; an inquiry | S16, vol. I, p. 88; S03, pp. 514-518, notes, and p. 111, note |
+| C091 | Unprinted papers were called closed | Open, but not searched for regret | S56 |
+| C116 | Yocum's end was called unknown, and an unsent defence of him was quoted as sent | He was released in November 1864 without a pardon | S04, p. 119; S03, pp. 187 and 254-257, notes |
+
+### G.3 Points not followed
+
+Point 8 is no fault: Linder's page is open and says that the only request for counsel was refused (address in file 01). In point 3 "congressmen" was cut, but whether Samuel Casey had left the House was not tested.
+
+### G.4 What could not be opened
+
+Basler, volumes II, III, V and VI; Bennett's book; Chomsky's article beyond its abstract; Douglass's letter to Tilton, except in Burlingame. The Lincoln Papers, listed as unopened in E.8 and F.9, can be read at the Library of Congress. Only the items named in file 01, Section 4.9, were read.
+
+### G.5 Wording that only its writer has read
+
+*Claims, 44 of 122.* C005, C016, C022, C026, C027, C030, C033, C039, C040, C044, C049, C050, C052, C056, C057, C059 to C062, C066, C069 to C071, C074, C077, C081 to C084, C087, C088, C091, C094, C095, C097, C102, C105, C107, C109, C110, C112 and C115 to C117. Of these C033, C059, C070, C091 and C097 were not among the 60. In twelve the entry stands and only sentences of files 02, 05 or 06 were changed.
+
+*Sentences that name no claim.* File 05: the note on sources at its head, and Section 17 on the closed volumes. File 06: items 1 and 3 of Section 5 and the end of Section 7. File 02: the opening note and items 2 and 10 of Section 11. File 01: the opening note, Section 4.9, the criticism of LIN-S40, six rows of the tables and two leads in Section 8.
+
+File 05 had 14,043 words and has 14,184. This reader is one more context of the same model family.
+
+## Part H. Reading of repaired wording, 31 December 2026
+
+This reader had no part in the earlier work. It tested the wording of Part G at the sources and repaired files 01, 02, 03, 05 and 06. How serious each fault was is left to others.
+
+### H.1 What was read
+
+The 44 claims of G.5, its sentences that name no claim, and the sentences of files 02, 05 and 06 that rest on those claims. Part G had changed nothing outside its list. Every item of LIN-S56 and LIN-S57 that a claim uses was opened, and dates, writers, addressees, endorsements and quotations agree. File 01, Section 4.9, states the searches of the Lincoln Papers.
+
+### H.2 What was changed
+
+| Claim | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| C066 | What letters had told him of the trials was left open | Riggs wrote of testimony taken while one prisoner was absent; Holt suggested that the Attorney General determine the "regularity" of the proceedings; no sign was found that he did | S56, 17 November and 1 December 1862 |
+| C069 | A count sent to him was missing; an order to disarm the tribe was told as done | Of fourteen Winnebago tried, thirteen had been acquitted; "It ordered" | S56, 7 January 1863; S41, p. 306 |
+| C105 | The message to the chiefs stopped at the excuse | The promise to "promote their welfare and happiness" is added | S41, pp. 306-307 |
+| C109 | More than a fourth was given for the prisoners' families alone, without time or place | Families and others who surrendered with them, since November 1862, over two hundred at Fort Snelling | S56, 27 April 1864 |
+| C070 | The pardons followed straight on the number of deaths, as if that explained them | Dole's support and Usher's "twenty five" are named; "perhaps" in Section 14 | S56, 28 and 30 April 1864 |
+| C073 | The report naming the Navajo removal was not identified as the one that Lincoln sent to Congress | It is identified | S04, p. 146; S52, extract, p. 2 |
+| C116 | File 06 called Yocum "another such man"; file 05 gave one page | A man convicted of helping to kidnap another; pp. 159-161 and 1151 | S03, p. 256, n. 4; S46, vol. VII |
+| C081 | One sentence of file 05 still had Dole and Randall warn against softer words | Their names are cut | S03, pp. 501-502, note |
+| C026, C102, C107 | Slavery protected "from Congress"; a warship "sent to the wrong place"; a treaty "with the Commissioner" | "From the federal government"; "the loss of a warship to another mission"; "a treaty" | S02, pp. 270 and 350; S57 |
+
+File 05 was cut where it repeated itself: in the note on sources, in Sections 2, 6.3, 11.2, 11.3 and 14 to 17, and in the closing paragraph.
+
+### H.3 What stands
+
+The other 34 claims stand. On the points of doubt:
+
+- *Williamson.* "67 have died" is said of the condemned men. Dole answered the letter on 28 April, so Lincoln had it before the pardons. No text read gives his reason.
+- *C044 and C097.* The pencilled "Send to Presid[ent]" shows that the State Department meant him to see the report of June 1863. When he had it, and whether he read it, is not shown, and the files say so.
+- *"Not known".* The search covers the text of all items online. Nothing found told Lincoln of the losses of the Ho-Chunk, of Crow Creek by name, of how the Navajo were removed, or of the attack at Sand Creek.
+- *C069 and C105.* The letter of 10 April 1863 gives the settlers' hostility as the reason for disarming the tribe, and the act as what made its removal the president's duty. He chose the region; Superintendent Thompson was to choose the place.
+- *C116.* The essay concludes only that two requests had different results.
+- *C016, C022, C082, C084 and C094* say what their sources say. Bennett is given through two reviews, as the entry states.
+
+One lead, used by no claim, bears on C111. On 14 December 1863 Governor Evans wrote to Stanton of a coming war in Colorado, and Lincoln marked the letter "Gov. Evans."
+
+### H.4 What could not be opened
+
+The Library refused nothing. The works named as closed in G.4 were not tried again.
+
+### H.5 Wording that only its writer has read
+
+*Claims, 11 of 122.* C026, C066, C069, C070, C073, C081, C102, C105, C107, C109 and C116. C073 was not among the 44. In C026, C070, C081, C102, C107 and C116 only sentences of files 02, 05 or 06 were changed.
+
+*Sentences that name no claim.* File 05: item 3 of the list in Section 14, the first sentence of Section 16 and "What he knew" in Section 17. File 06: the end of Section 7. File 02: the opening note. File 01: the opening note, Section 4.9, rows F1 and F7, and the row on Sand Creek in Section 7.
+
+File 05 had 14,184 words and has 14,073. This reader is one more context of the same model family.
