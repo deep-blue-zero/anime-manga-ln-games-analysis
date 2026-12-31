@@ -86,7 +86,7 @@ Links to Greek and English texts go to the Perseus Digital Library's files at on
 
 *Author, date and genre.* Plato was an Athenian of a wealthy and politically prominent family, related to Critias and Charmides. He was in his twenties when Socrates died. The works were written over the following decades. The *Apology* is in the form of a court speech and the rest are dialogues, for readers who knew the characters. *Distance.* He names himself as present at the trial (34a, 38b) and as absent from the death (*Phaedo* 59b). Most scenes are set in his childhood or before his birth. *Interests.* Devotion to Socrates, defence of the circle, and his own philosophical purposes. *Disputes.* Whether the *Apology* is closer to fact than the dialogues is an old question: Dorion (SOC-S45, pp. 14-18) argues against the exemption, and Kapellos (SOC-S49, pp. 33-34) for its value on Arginusae. *Letter* 7 may not be by Plato. It is never used alone.
 
-*Translation faults noticed.* In the Perseus text, Fowler's version of *Apology* 32b leaves out "καὶ ἐναντία ἐψηφισάμην" ("and I voted against it", study's rendering), and at 38b it prints Aristobulus where the Greek has Critobulus.
+*Translation faults noticed.* In the Perseus text, Fowler's version of *Apology* 32b leaves out "καὶ ἐναντία ἐψηφισάμην" ("and I voted against it", study's rendering), and at 38b it prints Aristobulus where the Greek has Apollodorus.
 
 The *Clitophon* is a short complaint addressed to Socrates by a man who admires his exhortations and cannot find out what follows from them. Whoever wrote it, it is an early reader's criticism from close to the circle.
 
@@ -156,7 +156,7 @@ Polycrates's *Accusation of Socrates* is lost. What was read about it is a few l
 | ID | Work | Class | Access | Edition, translation and link | Family |
 | --- | --- | --- | --- | --- | --- |
 | SOC-S37 | Aeschines of Sphettus, *Alcibiades* | P1 for that portrait; R1/R2 for the man | VIA Aelius Aristides, *To Plato: In Defence of Oratory* | Dindorf 1829, vol. 2, marked pages 17-21. [Greek, grc2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg045/tlg0284.tlg045.perseus-grc2.xml) | W8 Other Socratics |
-| SOC-S38 | Diogenes Laertius 1.16; 2.18-47; 2.60-61; 2.105; 3.34-36 | R2 | ORIGINAL and TRANSLATION | Hicks, Loeb 1925. [Greek, grc2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml), [English, eng2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml) | W9 Late compilers |
+| SOC-S38 | Diogenes Laertius 1.16; 2.18-47; 2.60-61; 2.65; 2.105; 3.34-36; 6.18 | R2 | ORIGINAL and TRANSLATION | Hicks, Loeb 1925. [Greek, grc2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0004/tlg001/tlg0004.tlg001.perseus-grc2.xml), [English, eng2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml) | W9 Late compilers |
 | SOC-S39 | Plutarch, *Aristides* 1 and 27, and *Alcibiades* 1-7 | R2 | ORIGINAL and TRANSLATION | Perrin, Loeb 1914 and 1916. [Greek, grc2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg024/tlg0007.tlg024.perseus-grc2.xml), [English, eng2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg024/tlg0007.tlg024.perseus-eng2.xml); [Greek, grc2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg015/tlg0007.tlg015.perseus-grc2.xml), [English, eng2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg015/tlg0007.tlg015.perseus-eng2.xml) | W9 Late compilers |
 | SOC-S40 | Athenaeus 5.55-62; 13.2 (Herodicus; a fragment of Antisthenes) | R2; carrier for W8 | ORIGINAL and TRANSLATION | Gulick, Loeb 1927-41 (Greek); Yonge 1854 (English). [Greek, grc4](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0008/tlg001/tlg0008.tlg001.perseus-grc4.xml), [English, eng2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0008/tlg001/tlg0008.tlg001.perseus-eng2.xml) | W9 Late compilers |
 | SOC-S41 | Diodorus Siculus 14.5.1-3 | R2 | ORIGINAL and TRANSLATION | Oldfather, Loeb. [Greek, grc4](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc4.xml), [English](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=14:chapter=5) | W9 Late compilers |
@@ -164,6 +164,8 @@ Polycrates's *Accusation of Socrates* is lost. What was read about it is a few l
 | SOC-S43 | Aristoxenus, *Life of Socrates*, frr. 25-31 Müller | R2; names his father Spintharus as informant | VIA Porphyry in Cyril and Theodoret, in Müller's Latin and Greek | Müller, *Fragmenta Historicorum Graecorum* II. [archive.org text](https://archive.org/download/fragmentahistori02mueluoft/fragmentahistori02mueluoft_djvu.txt) | W10 Aristoxenus |
 | SOC-S68 | Libanius, *Declamation* 1, *Apology of Socrates* (17) | R2; a school exercise of the fourth century CE | ORIGINAL | Foerster 1909. [Greek](https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00501/tlg2200.tlg00501.opp-grc1.xml) | W9 Late compilers |
 | SOC-S69 | Cicero, *Tusculan Disputations* 4.80 | R2; carrier for the Zopyrus story | ORIGINAL (Latin) | Pohlenz 1918. [Latin](https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi049/phi0474.phi049.perseus-lat2.xml) | W9 Late compilers |
+| SOC-S71 | Seneca, *De beneficiis* 5.6 | R2; reports a tradition without naming its source | ORIGINAL (Latin) and TRANSLATION | Latin from a site that does not name its edition; Stewart 1887. [Latin](https://la.wikisource.org/wiki/De_beneficiis/Liber_V), [English](https://en.wikisource.org/wiki/On_Benefits/Book_V) | W9 Late compilers |
+| SOC-S72 | Aelius Aristides, *To Plato: In Defence of Oratory*, speaking for himself (marked page 56) | R2 | ORIGINAL | Dindorf 1829, vol. 2. Same file as SOC-S37: [Greek, grc2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg045/tlg0284.tlg045.perseus-grc2.xml) | W9 Late compilers |
 
 *Aeschines of Sphettus* was a companion of Socrates. A few sentences of his *Alcibiades* are quoted by the orator Aristides about five centuries later, in a polemic against Plato. The quotations are presented as exact. *Antisthenes* survives here in one line carried by Athenaeus.
 
@@ -171,7 +173,7 @@ Polycrates's *Accusation of Socrates* is lost. What was read about it is a few l
 
 *Diogenes Laertius* compiled his *Lives* some six centuries after the trial. He names many earlier authors, and his worth is that of the author named. He is used for the text of the indictment, which he takes from Favorinus, for Demetrius of Byzantium, Idomeneus and Aristoxenus, and as evidence of how the legend grew. Unsourced sayings are not used for conduct.
 
-*Diodorus* alone tells that Socrates tried to stop the arrest of Theramenes. *Plutarch*, *Athenaeus* and *Cicero* carry the stories about Myrto, the doubts about the campaigns, and the tale of the physiognomist Zopyrus. Cicero tells that tale twice. In *De fato* 10 Alcibiades laughs at the reading of faults in Socrates's face. In the *Tusculans* 4.80 Socrates answers that the faults were born in him and that reason cast them out. *Libanius* wrote a defence of Socrates as a rhetorical exercise about 750 years after the trial, and it is evidence for the legend only.
+*Diodorus* alone tells that Socrates tried to stop the arrest of Theramenes. *Plutarch*, *Athenaeus* and *Cicero* carry the stories about Myrto, the doubts about the campaigns, and the tale of the physiognomist Zopyrus. Cicero tells that tale twice. In *De fato* 10 Alcibiades laughs at the reading of faults in Socrates's face. In the *Tusculans* 4.80 Socrates answers that the faults were born in him and that reason cast them out. *Libanius* wrote a defence of Socrates as a rhetorical exercise about 750 years after the trial, and it is evidence for the legend only. *Seneca*, in the first century CE, and *Aristides*, in the second, both say that King Archelaus invited Socrates. Seneca introduces the reply with "traditur" ("is reported"), and neither names a source.
 
 ### 4.7 Modern scholarship
 
@@ -213,7 +215,7 @@ Families share a source. Parties share a side. Both are needed here, because thr
 | W6 Polycrates and replies | SOC-S34, perhaps the accuser in SOC-S15 1.2 | The debate after 399 | Accusers, seen through their opponents |
 | W7 Thucydides | SOC-S36 | Own inquiry | None. Silent on Socrates |
 | W8 Other Socratics | SOC-S37, Antisthenes in SOC-S40 | Own acquaintance; also rivals and readers of one another | Devoted companions |
-| W9 Late compilers | SOC-S38-SOC-S42, SOC-S68, SOC-S69 | Everything above and lost works | That of the author whom each repeats |
+| W9 Late compilers | SOC-S38-SOC-S42, SOC-S68, SOC-S69, SOC-S71, SOC-S72 | Everything above and lost works | That of the author whom each repeats |
 | W10 Aristoxenus | SOC-S43, SOC-S38 2.19-20 | Spintharus | Hostile biographer |
 | W11 Constitutional history | SOC-S64 | Athenian chronicles | None. Silent on Socrates |
 
@@ -235,18 +237,18 @@ An event and his part in it must be asked about separately.
 | Leon's death | Andocides, Xenophon's *Hellenica*, Plato | More than one party | Certain (SOC-C006) |
 | His refusal to arrest Leon | Plato, Xenophon, *Letter* 7 | One party. Andocides and the *Hellenica* mention Leon without Socrates | Well supported (SOC-C007) |
 | Proud manner of the defence | Plato, Xenophon, and by Xenophon's report all who wrote on it | One party. Both writers explain it, and Xenophon is embarrassed by it | Well supported. The reason is unknown (SOC-C073, SOC-C023) |
-| Asking without stating his own answer | Plato and Xenophon in nearly the same words, Aristotle; Aeschines of Sphettus on having no subject to teach | One party, perhaps one source, with Aristotle probably dependent | Well supported as a reputation. Xenophon denies it, and the reason is disputed (SOC-C075) |
+| Asking without stating his own answer | Plato and Xenophon in similar words but with different reasons, Aristotle; Aeschines of Sphettus on having no subject to teach | One party, perhaps one source, with Aristotle probably dependent | Well supported as a reputation. Xenophon denies it, and the reason is disputed (SOC-C075) |
 | Military service | Plato; Antisthenes on one battle; Xenophon in general terms only | One party. Xenophon never names the battles for him | Service well supported; places unequally (SOC-C012); the rescue and the prize contested (SOC-C013) |
 | Refusal to escape | Plato and Xenophon; Idomeneus on who urged it | Xenophon may depend on Plato | Well supported as an outcome; reasons not recoverable (SOC-C021) |
 | Penalty proposed at the trial | Plato and Xenophon | They contradict each other | Contested (SOC-C022) |
-| Refusal of Archelaus | Aristotle; later Diogenes | No early companion mentions it, so far as read | Weak (SOC-C068) |
+| Refusal of Archelaus | Aristotle; later Seneca, Aristides and Diogenes | No early companion mentions it in the texts read. The *Archelaus* of Antisthenes is lost | Weak (SOC-C068) |
 | Ban on talking with the young | Xenophon alone | None | Weak (SOC-C010) |
 | Rebuke of Critias | Xenophon alone | None | Weak (SOC-C076) |
 | Attempt to save Theramenes | Diodorus alone | None, and Xenophon is silent where he had reason to speak | Weak (SOC-C011) |
 
 ## 7. Language limits
 
-Greek passages that carry an argument were read in the editions listed, with a published translation beside them. The Latin of Cicero and Müller's Latin and Greek for Aristoxenus were read directly. The *Sophistical Refutations* was read in English only. For parts of Diogenes Laertius and Athenaeus the translation carried the reading. Readings of the Greek are those of the analyst. They are not verified philology, and no apparatus criticus or commentary was available. Renderings marked "study's rendering" have not been checked by a specialist.
+Greek passages that carry an argument were read in the editions listed, with a published translation beside them. The Latin of Cicero and Seneca and Müller's Latin and Greek for Aristoxenus were read directly. The *Sophistical Refutations* was read in English only. For parts of Diogenes Laertius and Athenaeus the translation carried the reading. Readings of the Greek are those of the analyst. They are not verified philology, and no apparatus criticus or commentary was available. Renderings marked "study's rendering" have not been checked by a specialist.
 
 Four words need care.
 

@@ -18,15 +18,15 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 
 | Tranche | Person | Dates | Inherited row | Stage | Sources read | Claims | Audit findings | What the evidence could support |
 | ---: | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| 1 | [Socrates](subjects/socrates/05_MONOGRAPH.md) | c.470-399 BCE | No | Closed | 64 | 80 | 34, none rejected; all answered | Portraits as portraits. The man on two questions only; no full profile |
-| 1 | [John Stuart Mill](subjects/john-stuart-mill/05_MONOGRAPH.md) | 1806-1873 | No | Closed | 50 | 105 | 24, one rejection; all answered | Agent-level work outside office; years in office cannot be judged; thought separately |
+| 1 | [Socrates](subjects/socrates/05_MONOGRAPH.md) | c.470-399 BCE | No | Closed | 66 | 80 | 34, none rejected; all answered. Second check passed | Portraits as portraits. The man on two questions only; no full profile |
+| 1 | John Stuart Mill | 1806-1873 | No | Integrated | 50 | 105 | 24, one rejection; all answered. Reopened after a second check | Agent-level work outside office; years in office cannot be judged; thought separately |
 | 1 | Lyndon B. Johnson | 1908-1973 | Yes | Integrated | 71 | 100 | 33, none rejected; all answered | — |
-| 2 | Abraham Lincoln | 1809-1865 | Yes | Audited | 34 | 96 | 42, one supporting citation rejected; being answered | — |
-| 2 | Deng Xiaoping | 1904-1997 | Yes | Researched | 73 | 74 | — | — |
-| 2 | Margaret Thatcher | 1925-2013 | Yes | Researched | 64 | 72 | — | — |
+| 2 | Abraham Lincoln | 1809-1865 | Yes | Integrated | 46 | 121 | 42, one supporting citation rejected; all answered | — |
+| 2 | Deng Xiaoping | 1904-1997 | Yes | Audited | 73 | 92 | 27 findings; being answered | — |
+| 2 | Margaret Thatcher | 1925-2013 | Yes | Audited | 64 | 72 | 28, none rejected; being answered | — |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Planned | — | — | — | — |
-| 3 | Fidel Castro | 1926-2016 | Yes | Researched | 52 | 71 | — | — |
-| 3 | Idi Amin | c.1925-2003 | Yes | Planned | — | — | — | — |
+| 3 | Fidel Castro | 1926-2016 | Yes | Audited | 52 | 71 | 30; being answered | — |
+| 3 | Idi Amin | c.1925-2003 | Yes | Researched | 28 | 64 | — | — |
 | 3 | Adolf Hitler | 1889-1945 | Yes | Planned | — | — | — | — |
 | 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Planned | — | — | — | — |
 | 4 | Han Fei | c.280-233 BCE | No | Planned | — | — | — | — |

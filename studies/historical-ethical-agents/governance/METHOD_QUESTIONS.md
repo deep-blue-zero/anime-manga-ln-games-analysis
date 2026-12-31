@@ -30,6 +30,7 @@ Historical evidence can expose a gap in the constructs. This register records it
 | MQ-10 | How are conduct toward intimates and toward strangers brought together? | Mill, Johnson | `OPEN` |
 | MQ-11 | What weight can good acts carry when only admirers report them? | Socrates | `OPEN` |
 | MQ-12 | Can people be compared when one was recorded in private and another left only books? | Johnson, Mill | `OPEN` |
+| MQ-13 | When a leader publicly denounces someone and others then kill them, how does that bear on H? | Amin | `OPEN` |
 
 ## MQ-01. Selective recognition
 
@@ -122,3 +123,11 @@ Historical evidence can expose a gap in the constructs. This register records it
 **Ambiguity.** Johnson was recorded in private for hundreds of hours. Few people on the roster left anything like it. Recording yields more harshness and more doubt, so a difference between archives may look like a difference between persons. The opposite problem is a dark centre: Mill's 35 years in office, when he had most power over others, are nearly undocumented as conduct.
 
 **Proposed next step.** State the kind of record beside every comparison. Never compare R or I between a person with private recordings and one without, unless the claim uses only the kind of evidence that both have.
+
+## MQ-13. Denunciation followed by killing
+
+**Existing rule.** H covers harm that someone will "inflict, permit or accept".
+
+**Ambiguity.** Under personal rule a public accusation can work as a sentence, and no order need ever be written. The research on Amin found denunciations in his own words, killings by agents of the state, and no order joining them. To count the killing as his would assume the link. To ignore it would reward rulers who avoid paper.
+
+**Proposed next step.** Record the words and the killing as separate claims, each with its own agency. State what the speaker knew about earlier denunciations and their results, and whether he protected those who acted. A pattern that he knew of can show acceptance where a single case cannot.

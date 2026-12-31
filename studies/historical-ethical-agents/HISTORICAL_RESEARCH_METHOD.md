@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-RESEARCH
 artifact_type: analytical_method
 scope: SOURCE_CRITICAL_HISTORICAL_RESEARCH
 generation: HEA-V1
-version: "1.4"
+version: "1.5"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -176,7 +176,7 @@ A claim about motive is never `ESTABLISHED` from the person's own later account.
 
 **Claims about portraits.** In a claim whose unit is an `HR`, `certainty` grades only whether the text presents the figure this way. The statement names the text ("Plato's Socrates tells Crito..."), and `agency` codes what the figure does in the scene. Such a claim never carries over to the person. If the same thing is asserted of the person, that is a second claim on the `HA` unit, with its own certainty, its own witnesses and its own limits.
 
-**Negative claims.** "No source says" is a claim about a search. Its `limits` name the texts searched, the language, and how they were searched. The monograph says "in the sources read here", and names them where the point carries weight.
+**Negative claims.** "No source says" is a claim about a search. Its `limits` name the texts searched, the language, how they were searched, and any whole kind of record left out, such as a parliament's written answers. The monograph says "in the sources read here", and names them where the point carries weight.
 
 **No numbers.** Nothing in a dossier proposes, hints at or ranks a score. Phrases such as "very high instrumentality" are scores in words and are not used.
 
@@ -193,7 +193,9 @@ Every dossier is audited by a separate context that did not do the research. It 
 
 The synthesis must adopt each finding or answer it in writing. It may also add or reword claims, and nobody has yet checked those.
 
-**Closing check.** A further context, which took no part in the dossier, therefore tests every claim added or reworded after the audit, and every load-bearing sentence of the monograph, against the sources. It also asks whether a reader with the monograph alone would come away with a true picture. Until this is done the dossier is *integrated* and not *closed*. The closing context corrects what it finds. If it had to correct more than a quarter of the claims it tested, another context checks the new wording at source before the dossier closes, since wording written at that rate of error should not go unread. Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
+**Closing check.** A further context, which took no part in the dossier, therefore tests every claim added or reworded after the audit, and every load-bearing sentence of the monograph, against the sources. It also asks whether a reader with the monograph alone would come away with a true picture. Until this is done the dossier is *integrated* and not *closed*. The closing context corrects what it finds. If it had to correct more than a quarter of the claims it tested, another context makes a **second check** before the dossier closes. It opens the sources again for the new wording and for every claim that has not been opened since the audit.
+
+**When checking stops.** A careful reader can nearly always make a sentence more exact, so a count of corrections alone would never let a dossier close. The second check therefore sorts its corrections. A correction is **material** if the old wording would have misled a reader about what the person did, said, knew or was told, about whose act it was, about how certain it is, or about which way the evidence points. Anything else is a matter of **precision**. If more than a quarter of the claims tested needed a material correction, there is a further check. Otherwise the dossier closes. A dossier marked closed is reopened if a later reading finds that it does not meet this rule. Part E states both rates, and the readiness file repeats them, so that a later reader knows how often the wording was still wrong at the last reading. Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
 
 ## 10. Blinding
 
@@ -234,3 +236,4 @@ Substantial prose follows [Section 15 of the handoff contract](../../governance/
 | 1.2 | Closing check added to Section 9; agency of defended policies and the form of negative claims settled in Section 8 | The Socrates synthesis added 14 claims that no one had audited; the Mill audit found that one agency field was carrying two facts; the closing check of Socrates found negative statements wider than the search behind them | All |
 | 1.3 | `DRAFTED` agency; search extent in source records; wording rule for utterances | Mill drafted despatches that others issued; the audit could not tell how far long volumes had been searched | From tranche 2. Pilot dossiers keep their records and note the difference |
 | 1.4 | `ENDORSED` agency; `REPORTED` limited to an unclear part; second check after many late corrections; constructs linked and double use limited | [First review](governance/METHOD_REVIEW_01.md), findings 09 and 11 and its note on the Mill closing check | Agency codes: from the dossiers begun after this version. Second check: all, including Mill |
+| 1.5 | Second check covers every claim not opened since the audit; material corrections told apart from precision, with a rule for when checking stops; negative claims name whole kinds of record left out | Second checks of the pilot. Material faults: Socrates 4 of 23 claims, Johnson 11 of 31, Mill 16 of 46. In Johnson and Mill the faults reached claims that nobody had reworded. The Thatcher audit found that written answers had gone unsearched | All. Mill, closed under 1.3, is reopened |

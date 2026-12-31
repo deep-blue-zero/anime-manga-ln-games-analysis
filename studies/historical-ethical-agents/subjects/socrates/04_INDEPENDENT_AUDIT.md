@@ -254,3 +254,68 @@ Five earlier claims were touched. SOC-C059 cited words spoken to Hermogenes as i
 **Not checked.** The modern studies were not reread, except Filonik pp. 55-56. The search for admissions of fault was made in the English translations. No specialist in Greek has seen the readings. Whether Xenophon drew on the *Theaetetus* or Plato on Xenophon was not pursued in the scholarship. A command that counted the lines of files in the study folder also returned the line, word and byte count of a file that this lane may not read. The file was not opened.
 
 **Verdict: CLOSED**, with SOC-C022, SOC-C031 and SOC-C063 left in dispute.
+
+## Part E. Second check
+
+This check was made on 2026-12-31 by a context that had taken no part in the dossier. It read the late corrections once more at source. Parts A to D are unchanged. The model family is the same as that of the researcher, the auditor and the closing check.
+
+**Scope.** Two groups of claims were tested, thirteen and ten. The first is every claim that the closing check corrected or touched. The second was chosen here from claims that carry weight in the monograph and that the closing check left alone. Each ancient passage was read in context in English, with the Greek beside it where the wording carries the claim. The monograph sentences listed in Part D were checked in the same way.
+
+### E.1 The thirteen late corrections
+
+Five are confirmed: SOC-C008, SOC-C024, SOC-C059, SOC-C067 and SOC-C073. Eight needed a further correction. No grade of certainty changed. The corrections are sorted by the test in Section 9 of the method, version 1.5: four are MATERIAL and four are PRECISION.
+
+| Claim | Correction | Reason | Kind, and why |
+| --- | --- | --- | --- |
+| SOC-C018 | *Gorgias* 519a-b now quoted as "not the authors, except perhaps part-authors", with the older statesmen named | The shortened quotation made Socrates harsher on Alcibiades than the text is | MATERIAL. It misreported what Plato has him say. A reader would have thought that he held Alcibiades partly to blame, when he mainly clears him |
+| SOC-C033 | *Gorgias* 488a and *Charmides* 175a added | He asks Callicles to correct any fault in his way of life. The claim said that outside the *Phaedrus* he blames himself only for arguments | MATERIAL. A reader would have thought that in Plato he never offers his way of life for correction. The monograph drew that conclusion |
+| SOC-C068 | Seneca, *De beneficiis* 5.6, and Aelius Aristides (Dindorf p. 56) added as SOC-S71 and SOC-S72; the search behind the silence of the companions is named | Aristotle and Diogenes mention no invitation, as Part D says, but two later writers do. The refusal stays WEAK | PRECISION. What the old wording said of its sources was true. The refusal, its grade and the direction of the evidence stand. The new witnesses are more than four centuries late |
+| SOC-C074 | Notes on *Memorabilia* 4.8.11 and 3.3.7 reworded; the Greek words for "enemy" and Seneca's version added | Xenophon makes harmlessness the mark of Socrates's justice. At 3.3.7 he speaks of rousing cavalrymen's anger in war, not of hatred | PRECISION. The old notes already gave the fact at 4.8.11 as contrary evidence, and "hatred" at 3.3.7 is Marchant's word. The new notes are closer to the Greek |
+| SOC-C075 | *Theaetetus* 150c quoted to the end | The quotation stopped before "because I have no wisdom in me". Hippias complains of something else, unwillingness and mockery | MATERIAL. The cut removed the reason that he gives. A reader would have thought that he admits to the unwillingness of which Hippias complains |
+| SOC-C077 | Limits reworded | The claim is about purpose, and *Clitophon* 408c-410e and *Memorabilia* 1.4.1 are mainly about effect. Progress in the *Theaetetus* is for those "to whom the god is gracious" | PRECISION. The old notes reported the two complaints correctly, and the claim stays contested on other evidence. The condition in the *Theaetetus* narrows a promise and does not reverse it |
+| SOC-C078 | *Gorgias* 488a, *Charmides* 175a-b and *Meno* 71b added; the words searched are named | The search was repeated in the Greek as well as the English of the works of Plato and Xenophon named there. It found no serious admission that he had wronged a particular person | MATERIAL. The one passage found in which he offers his conduct for correction was missing from the claim on that very question |
+| SOC-C079 | Statement and limits reworded | The reply of Aristippus has no verb. It does not say whether the content or the tone was unlike Socrates | PRECISION. The old wording followed Freese's translation, which remains a possible reading |
+
+### E.2 Ten further claims
+
+SOC-C004, SOC-C007, SOC-C010, SOC-C019, SOC-C030, SOC-C037, SOC-C038, SOC-C046 and SOC-C053 are confirmed. SOC-C051 is corrected. Its note on *Memorabilia* 2.6.35 now says that Socrates would recommend Critobulus as one who has recognized the rule about friends and enemies, and its limits report that the Greek uses words for enemies in war and for personal enemies. This is a matter of PRECISION. The old note already gave the content of the saying, and the monograph already said whom he would recommend. None of the ten needed a material correction.
+
+### E.3 The disputed claims
+
+SOC-C022, SOC-C031 and SOC-C063 stay DISPUTED. No new evidence settles them. Each gained a sentence for fairness. Xenophon's informant at the trial is named in SOC-C022. SOC-C031 now says that Crito accepts what the Laws say and that Socrates acts on it. SOC-C063 now says that Alcibiades is the speaker at *Symposium* 221b.
+
+### E.4 Sentences changed
+
+- 05, section 4.2: the full reproach, and the difference between Plato's reason and that of Hippias.
+- 05, sections 4.3 and 6.4: the later reports about Archelaus.
+- 05, section 5.2: "straight" removed from the account of the four men. Plato does not say it.
+- 05, section 5.3: the *Gorgias* quotation.
+- 05, section 5.7: the ban on talking with the young is named. The text had said that no other order to do wrong is recorded, and *Memorabilia* 4.4.3 records one.
+- 05, sections 6.1 and 7: *Gorgias* 488a and *Charmides* 175a.
+- 05, section 6.2: *Memorabilia* 4.8.11, and the words for enemies.
+- 06, sections 2, 3, 4, 9 and 10: the same points. Section 4 counted two light complaints by friends in Xenophon's *Symposium*. A third is at 8.5.
+- 02, sections 2.1, 2.4, 3.3 and 7, and 01, sections 4, 5, 6 and 7. In 01 the note on Fowler's text at *Apology* 38b named the wrong man: the Greek has Apollodorus where Fowler has Aristobulus.
+
+The other sentences listed in Part D match their sources. They rest on *Gorgias* 515e, *Rhetoric* 1390b, *Anabasis* 3.1.4-7, *Memorabilia* 1.2.56 and 1.3.8-13, *Busiris* 1-6, Diogenes Laertius 2.105, *Tusculans* 4.80, *Clouds* 757-773, 887 and 1150-1153, and Filonik pp. 54-56.
+
+### E.5 Limits of this check
+
+- The Latin text of Seneca comes from a site that does not name its edition.
+- The *Archelaus* of Antisthenes is lost, so the silence of the companions about the king is not complete.
+- Of the modern studies, only the passages cited for the claims tested here were read again: Gera, Guimarães and others, Kapellos and Filonik.
+- No specialist in Greek has seen the readings.
+- The wording written in this check has been compared with the sources by its author only.
+
+### E.6 Error rates and verdict
+
+| Group | Tested | Material | Precision | Confirmed |
+| --- | --- | --- | --- | --- |
+| Late corrections | 13 | 4 (31%) | 4 (31%) | 5 |
+| Further claims | 10 | 0 | 1 (10%) | 9 |
+| All | 23 | 4 (17%) | 5 (22%) | 14 |
+
+The four material corrections are SOC-C018, SOC-C033, SOC-C075 and SOC-C078. SOC-C033 and SOC-C078 lacked the same passage, *Gorgias* 488a. None of the nine corrections changes a grade, a unit or a level of support in 06.
+
+The sorting was made by the context that made the corrections. The two closest cases are SOC-C068 and SOC-C077. The result depends on them: if both were counted as material, the share would be 6 of 23, just over a quarter, and a further check would be due.
+
+**Verdict: CLOSED**, with SOC-C022, SOC-C031 and SOC-C063 left in dispute. Four of 23 claims needed a material correction, which is less than a quarter (method, version 1.5, Section 9).

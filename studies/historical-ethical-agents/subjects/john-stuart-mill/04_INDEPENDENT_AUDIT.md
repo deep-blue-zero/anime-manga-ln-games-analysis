@@ -242,3 +242,52 @@ The rival had not been given its best case. Its best text, the second letter to 
 **Not checked.** The volumes of the *Collected Works* and the despatches could not be opened, as before. The French words were searched in the two volumes of 1910 only. The modern studies were not reread, except for the passages cited. The report of the Jamaica Commission was used through the sources already listed. Division lists print names for few of the sittings of February 1866. No specialist has seen the readings.
 
 **Verdict: CLOSED**, with MIL-C034 left in dispute. What Mill did in office is still unknown, and the verdict does not cover it.
+
+## Part E. Second check
+
+This check was made under version 1.5 of the method, Section 9, by a context that had written none of the dossier. Parts A to D are unchanged. The model family is the same as that of the researcher, the auditor and the closing check, so shared blind spots remain possible.
+
+**What was checked.** The sixteen claims that the closing check corrected, and the monograph sentences that it changed or added, were read against the cited passages with a page around each. So were the three earlier claims that had gained evidence (MIL-C017, C021, C030). Ten further claims were chosen: MIL-C020, C023, C024, C025, C034, C037, C050, C069, C079 and C091. They were chosen because they carry weight and looked exposed, on office, Jamaica, family and authorship. They are not a random sample, and their rate of error should not be read as that of the whole ledger. Seventeen more claims were opened where a passage led to them: MIL-C018, C029, C031 to C033, C035, C036, C049, C051, C057, C064, C065, C071, C074, C082, C083 and C089.
+
+A correction is called material if the old wording would have misled a reader about what Mill did, said, knew or was told, about whose act it was, about how certain it is, or about which way the evidence points. Anything else is precision.
+
+| Group | Tested | Material | Precision | Unchanged |
+| --- | --- | --- | --- | --- |
+| Late corrections | 16 | 6 (38%): MIL-C068, C072, C075, C093, C094, C096 | 3 (19%): MIL-C080, C092, C097 | 7: MIL-C070, C081, C084, C085, C090, C101, C105 |
+| The ten | 10 | 7 (70%): MIL-C020, C023, C024, C025, C034, C079, C091 | 1 (10%): MIL-C050 | 2: MIL-C037, C069 |
+| Earlier claims that had gained evidence | 3 | 0 | 2: MIL-C017, C021 | 1: MIL-C030 |
+| Opened besides | 17 | 3: MIL-C029, C051, C064 | 2: MIL-C035, C049 | 12 |
+| All | 46 | 16 (35%) | 8 (17%) | 22 (48%) |
+
+In the first two groups together, 13 of 26 needed a material correction. Three classifications are open to argument: MIL-C024 (a third reported reason), MIL-C029 (an addressee described wrongly) and MIL-C075 (the same fault as in MIL-C023, counted twice). If all three were called precision, the rate would be 11 of 26, or 13 of all 46, and still above a quarter.
+
+**Material corrections.**
+
+| Claim | Old wording | What the source says |
+| --- | --- | --- |
+| MIL-C020, C068 | Mill used the case of Satara as an example of review; the family's complaints were ignored; the widow's paper gave up the claim | The Lords named Satara (Q2920). The complaints were the agent's own. The paper was said to bar the widow from joining the petition, and the agent held that it could not bind the child whether or not it was extorted. The despatch of 10 July 1850 has two named signers |
+| MIL-C023, C075 | No witness says that Mill wrote the Memorandum | Bain says that he drew up "several other documents" for the Directors at the time, Mill says that he had been no stranger to the Company's papers, and Lederman cites it as his. No first-hand witness names it. His authorship is probable and not shown |
+| MIL-C024 | Two reasons for declining a seat on the Council | Three. Bain says that he gave Lord Stanley "failing health". A letter of July 1858 shows him disinclined before his wife died |
+| MIL-C025 | He approved all the annexations "except that of Kerauli" | Kerauli "never took effect". He had approved every annexation that was carried out |
+| MIL-C029 | A letter of 1867 answered a critic | Dr. Ireland had written to thank him. The speech also calls the feelings of civilians at home "far more culpable" |
+| MIL-C034 | Mill described the campaign as a defence of law, to "a Tory ally" | He described one speech, to a former diplomat who supported the prosecution. No source read here calls Urquhart a Tory |
+| MIL-C051 | "John Taylor left no complaint in what was read" | His letter of 3 April 1848 objecting to the dedication is in a volume used throughout (MIL-S04, pp. 120-122) |
+| MIL-C064 | Mill did not expect success over Captain Taylor | He did not expect a formal order. He did expect the plan to "blow over" and Taylor to stay |
+| MIL-C072 | Indians could not make their grievances "known" | The sentence goes on "and intelligible to people so different and so unacquainted with India as the people, and even the Parliament, of this country". Asked whether the Directors represented the people of India, he said "Certainly not" (Q3000) |
+| MIL-C079 | He rested his case on personal liberty | That was the first of two objections. The second, to the State's providing for "certain indulgences with safety", stood even with consent. The rule about abuse answered a question on arrest by suspicion |
+| MIL-C091 | The Directors had fought "many a battle" for India's money | He added that they "still oftener failed" |
+| MIL-C093 | Chapter 18 does not apply the rule that power will be abused | It offers a reason: such a body has "a singularly small amount" to gain from misrule |
+| MIL-C094 | The Assembly was not unwilling to end | The correction had gone too far the other way. Stephen Cave, who supported the Bill, said that the island "had been terrified into unprecedented unanimity" (c1176). Connolly also reports that Mill had foreseen the change in November 1865 |
+| MIL-C096 | He spoke "on behalf of Indians" and denied a breach in Awadh | He reported what he believed Indians thought. The letter gives his ground, fifty years of broken engagements, which is that of the essay of 1859 |
+
+**Precision.** MIL-C080: the "other ways" were "the application of military discipline", and he held to his answer when asked about girls under fifteen (Q20,059-20,061). MIL-C092: the second cause, fear in a privileged class. MIL-C097: a later use of the same phrase. MIL-C050: a second reason for refusing the inheritance. MIL-C017: the passage of 1861 on "the Hindoos". MIL-C021: the private praise repeats the petition. MIL-C035: a second carrier of the letter to Hazard. MIL-C049: a third sister, Bain on both sides, and Mill's denial to his mother.
+
+**Statements that nothing was found.** Five in the monograph were wrong or too strong. They said that no witness connects Mill with the Memorandum; that nothing shows him tracing the condition of Indians to how they had been ruled (he does so in part in *Representative Government*, ch. 1); that chapter 18 does not say why abuse need not be assumed; that he does not argue for the difference he made between Indians and others; and that he said nothing of what the living in Jamaica might claim (he signed the address of July 1868 on "a system of misrule"). Each is replaced by what the text says and a narrower statement of what is missing. These stand: Hansard has no word from him at any stage of the Jamaica Bill, no proposal by him for a vote in Jamaica was found, and he quotes no Indian in the letters of 1858.
+
+**MIL-C034.** The dispute is now stated more fairly to both sides and is not settled. Connolly does not say that Mill missed the grievances of Jamaicans. He says that "his attention shifted" (p. 209). Both scholars cite the letter to Hazard. Richards quotes the letter to W. S. Pratten of June 1868 as Mill's; Elliot marks it "By Helen Taylor". It helps both readings.
+
+**Sentences changed.** 05: Sections 3, 4.3, 5.1 to 5.5, 6.1, 6.2, 7.1, 8.1, 8.2 (a new paragraph on John Taylor), 9, 10, 11 and 12. 01: Sections 3.2, 4, 7 and 9. 02: Sections 3.3, 4.1 to 4.4, 4.7, 5 and 7. 06: under P, T, R and H, in Section 3 under R, and in Section 8. No grade of certainty and no grade in 06 was changed. The argument of the monograph stands. Its account of what Mill said about India is less one-sided than it was, in both directions.
+
+**Not opened.** The *Collected Works*, the despatches and the India Office Records, Dalkin's thesis, the letter to Rowland Hazard itself, and the family papers behind Hayek's selection. The claims not named above were not reread. The wording written in this check has been compared with the sources by its author only.
+
+**Verdict: NOT CLOSED: ANOTHER CHECK NEEDED.** More than a quarter of the claims tested needed a material correction. What is missing is a further reading, by a context that has taken no part, of the wording introduced here and of the load-bearing claims that no check since the audit has opened in full. MIL-C034 stays in dispute.

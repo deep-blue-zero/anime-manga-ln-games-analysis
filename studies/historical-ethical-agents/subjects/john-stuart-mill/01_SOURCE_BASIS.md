@@ -91,7 +91,7 @@ Each record gives class, access grade, edition and address, witness family (Sect
 
 **MIL-S15.** House of Lords Select Committee on Indian Territories, *Report and Minutes of Evidence*, session 1852; Mill's evidence of 21 and 22 June, questions 2912 to 3176. P2. ORIGINAL. https://archive.org/details/dli.csl.7143. Family F2. Oral answers taken down at the time. The print says that he was "called in, and examined" and does not say that he was sworn. Mill was a company official speaking for the renewal of his employer's charter. The print is damaged at question 3116, which S50 prints in full.
 
-**MIL-S16.** East India Company, *Memorandum of the Improvements in the Administration of India during the Last Thirty Years, and the Petition of the East-India Company to Parliament* (London: W. H. Allen, 1858). P2. ORIGINAL. https://archive.org/details/memorandumimpro00compgoog. Family F2. The petition was Mill's draft by the testimony of Thornton and Bain. No opened source says who wrote the Memorandum, and it is treated here as the work of the office Mill headed. Both are advocacy.
+**MIL-S16.** East India Company, *Memorandum of the Improvements in the Administration of India during the Last Thirty Years, and the Petition of the East-India Company to Parliament* (London: W. H. Allen, 1858). P2. ORIGINAL. https://archive.org/details/memorandumimpro00compgoog. Family F2. The petition was Mill's draft by the testimony of Thornton and Bain. The Memorandum is anonymous. Bain says that Mill drew up "several other documents" for the Directors at this time (S21, p. 101), Mill told Villari that he had been no stranger to the Company's papers (S02, vol. I, p. 207), and Lederman cites the Memorandum as his (S36, p. 935). No first-hand witness names it, so it is treated here as the work of the office Mill headed, with his authorship of some or all of it probable (C023, C075). Both are advocacy.
 
 **MIL-S17.** Hansard, House of Commons, speeches and questions by Mill. P2. ORIGINAL. https://api.parliament.uk/historic-hansard/. Family F3. Many speeches are reported in the third person, so exact wording is the reporter's. Parts of the later prepared speeches were Helen Taylor's by Mill's own account, and he does not say which. The debates read closely are:
 
@@ -222,7 +222,7 @@ Families say who drew on whom. Parties say who had the same reason to praise or 
 | Indian petitioners and writers | S24, S29, S46 | Restoration, office or redress; mostly propertied and educated men |
 | Critics of his doctrine | S28, S30 | Opposed arguments, no private grievance |
 
-Two kinds of claim need a note. Where a claim states what Mill wrote or said, his own letter, book or the official record settles it, and the grade is `ESTABLISHED` even though one party speaks. Where a claim states what happened, one party is not enough. For that reason the drafting of the petition of 1858 (C021) is `WELL_SUPPORTED`: Thornton, Bain and Mill all belong to one circle. Other claims that rest on one party for an event are C024 (the seat on the Council of India, with two witnesses who give different reasons), C040 for the private argument with the Reform League, C053 (help to Thornton), C056 (the letters to Comte), C060 (the crisis of 1826), C066 (the list of despatches, apart from a note by Philips), C087 (Henry Mill's death) and C088 (Helen Taylor's part in the speeches).
+Two kinds of claim need a note. Where a claim states what Mill wrote or said, his own letter, book or the official record settles it, and the grade is `ESTABLISHED` even though one party speaks. Where a claim states what happened, one party is not enough. For that reason the drafting of the petition of 1858 (C021) is `WELL_SUPPORTED`: Thornton, Bain and Mill all belong to one circle. Other claims that rest on one party for an event are C024 (the seat on the Council of India, with three witnesses who give different reasons), C040 for the private argument with the Reform League, C053 (help to Thornton), C056 (the letters to Comte), C060 (the crisis of 1826), C066 (the list of despatches, apart from a note by Philips), C087 (Henry Mill's death) and C088 (Helen Taylor's part in the speeches).
 
 ## 5. Language
 
@@ -238,7 +238,7 @@ For the letters, Elliot's second volume was searched by correspondent and topic,
 
 | People | Sought | Result |
 | --- | --- | --- |
-| Indian rulers, claimants and petitioners | Petitions, agents' accounts, Indian writers | The petition for the claimant to Satara, a case Mill cited in 1852, and the petitions of three Indian associations (S46). Mandlik and Naoroji later. None speaks of Mill by name |
+| Indian rulers, claimants and petitioners | Petitions, agents' accounts, Indian writers | The petition for the claimant to Satara, a case on which the Lords questioned Mill in 1852, and the petitions of three Indian associations (S46). Mandlik and Naoroji later. None speaks of Mill by name |
 | Indian cultivators | Any direct voice | None found in English. The Madras Native Association complains on their behalf |
 | Jamaican survivors | Testimony to the Royal Commission | Some, through Bleby. No Jamaican comment on Mill or the Committee was found. A petition from Mrs. Gordon reached the House through Mill |
 | Irish tenants and nationalists | Speeches, press | Dillon in the Commons quoted Mill with approval. No Irish press was opened. Mill's statement that his pamphlet pleased Ireland is unconfirmed |
@@ -247,7 +247,7 @@ For the letters, Elliot's second volume was searched by correspondent and topic,
 | Paupers in workhouses | Testimony | None found |
 | Subordinates at the India House | Memoirs | Thornton only, who was an equal in education and a friend |
 | Domestic servants | Household letters | Almost nothing. Hayek reports that letters about servants exist and leaves them out |
-| Family | Letters | Good evidence from two sisters and a brother |
+| Family | Letters | Good evidence from three sisters and a brother |
 
 Where nothing was found, the matter is recorded as untested. Servants, clerks and petitioners seldom left records that would have survived, so silence about how Mill treated them proves nothing.
 
@@ -265,7 +265,7 @@ Where nothing was found, the matter is recorded as untested. Servants, clerks an
 
 ## 9. Where the evidence is thin
 
-The ledger holds 105 claims. Of these, 42 were added at synthesis and were tested in the closing check (04, Part D). Respect for persons and for their own choices is well covered. Three questions have less behind them.
+The ledger holds 105 claims. Of these, 42 were added at synthesis and were tested in the closing check (04, Part D). A second check read the sixteen that it corrected once more, with ten others, and corrected further wording in both groups (04, Part E). Respect for persons and for their own choices is well covered. Three questions have less behind them.
 
 - **Self-examination.** Mill changed his mind in public about wages and in practice about Ireland and hanging. In 1871 he accepted a correction on the law. No text was found in which he examines his service to the Company or his conduct toward his family as possible faults. The *Autobiography* was the natural place for both, so its silence is worth noting, but it is a selective text and he may have written elsewhere.
 - **Use of people as means.** The evidence is mostly institutional: a petition, a revenue, a tactic in a campaign. Few personal cases were found, and none has been stretched to fill the gap.
