@@ -28,10 +28,10 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 3 | [Fidel Castro](subjects/fidel-castro/05_MONOGRAPH.md) | 1926-2016 | Yes | Closed | 89 | 121 | 30, none rejected; all answered. Closed after a second check | Government 1959-2008: four questions supported, three with limits. Insurgency: two cannot be answered. Career: limited throughout |
 | 3 | Idi Amin | c.1925-2003 | Yes | Researched | 44 | 112 | — | — |
 | 3 | Adolf Hitler | 1889-1945 | Yes | Integrated | 93 | 123 | 46, none rejected; all answered. Closing check needed | — |
-| 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Integrated | 44 | 92 | 45, none rejected; all answered. Second check needed | — |
+| 4 | [Confucius (Kongzi)](subjects/confucius/05_MONOGRAPH.md) | 551-479 BCE (traditional) | No | Closed | 44 | 92 | 45, none rejected; all answered. Closed after a second check | The man on two questions only (unwelcome counsel, force for a ruler). Five portraits as portraits. The sayings as thought |
 | 4 | Han Fei | c.280-233 BCE | No | Audited | 40 | 75 | 41 findings; being answered | — |
 | 4 | Ashoka | r. c.268-232 BCE | No | Researched | 31 | 65 | — | — |
-| 4 | Marcus Aurelius | 121-180 | No | Planned | — | — | — | — |
+| 4 | Marcus Aurelius | 121-180 | No | Researched | 39 | 100 | — | — |
 | 5 | Thomas Aquinas | c.1225-1274 | No | Planned | — | — | — | — |
 | 5 | Ibn Khaldun | 1332-1406 | No | Planned | — | — | — | — |
 | 5 | Niccolò Machiavelli | 1469-1527 | No | Planned | — | — | — | — |
@@ -79,13 +79,13 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Fidel Castro | `hist:fidel-castro@government-1959-2008` | Phase | Supported |
 | Idi Amin | `hist:idi-amin@rule-1971-1979` | Agent | Proposed |
 | Adolf Hitler | `hist:adolf-hitler@political-career-1919-1945` | Agent | Proposed |
-| Confucius (Kongzi) | `hist:confucius@analects` | Representation | Proposed |
-| Confucius (Kongzi) | `hist:confucius@analects-sayings` | Thought | Proposed |
-| Confucius (Kongzi) | `hist:confucius@recoverable-person` | Agent | Proposed |
-| Confucius (Kongzi) | `hist:confucius@zuozhuan` | Representation | Proposed |
-| Confucius (Kongzi) | `hist:confucius@mencius` | Representation | Proposed |
-| Confucius (Kongzi) | `hist:confucius@tan-gong` | Representation | Proposed |
-| Confucius (Kongzi) | `hist:confucius@shiji` | Representation | Proposed |
+| Confucius (Kongzi) | `hist:confucius@analects` | Representation | Portrait only |
+| Confucius (Kongzi) | `hist:confucius@analects-sayings` | Thought | Thought only |
+| Confucius (Kongzi) | `hist:confucius@recoverable-person` | Agent | Partly supported |
+| Confucius (Kongzi) | `hist:confucius@zuozhuan` | Representation | Portrait only |
+| Confucius (Kongzi) | `hist:confucius@mencius` | Representation | Portrait only |
+| Confucius (Kongzi) | `hist:confucius@tan-gong` | Representation | Portrait only |
+| Confucius (Kongzi) | `hist:confucius@shiji` | Representation | Portrait only |
 | Han Fei | `hist:han-fei@hanfeizi-core-chapters` | Thought | Proposed |
 | Han Fei | `hist:han-fei@shiji-63` | Representation | Proposed |
 | Han Fei | `hist:han-fei@recoverable-person` | Agent | Proposed |
