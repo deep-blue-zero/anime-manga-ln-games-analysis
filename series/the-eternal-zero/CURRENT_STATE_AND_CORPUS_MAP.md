@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ETZ-G1
-version: "1.10"
+version: "1.11"
 status: canonical
 authority_scope: "Single one-lane manga route and run state; findings stand in the linked records"
 source_boundary: "Japanese manga volumes 01-05 read and accepted; no unread volume is supplied"
@@ -27,7 +27,7 @@ project_initialization:
     - ETZ_HISTORY_ACCOUNT_AND_PAGE_FORM_LEDGER.md
     - ETZ_CLAIM_REVISION_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: FIRST_CREW_RUN_COMPLETION
+  next_permitted_operation: NONE_SEQUENTIAL_RUN_COMPLETE
 sequential_execution:
   run_id: ETZ-RUN-20261230-V01-V05
   mode: continuous_sequential
@@ -35,9 +35,10 @@ sequential_execution:
   authorized_start: V01
   terminal_boundary: V05
   committed_high_water_mark: V05
-  next_candidate_operation: FIRST_CREW_RUN_COMPLETION
+  next_candidate_operation: NONE_SEQUENTIAL_RUN_COMPLETE
   confirmation_between_units: false
-  run_state: active
+  run_state: complete
+  evaluation_readiness: PENDING_AUDIT
 character_evaluation:
   state: HOLD
   reason: 'Two independent Japanese readings of volumes 01-05, their comparison and the final authorship are planned or in progress on branches that this file on main does not show'
@@ -46,7 +47,7 @@ character_evaluation:
 
 # The Eternal Zero — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `ETZ-RUN-20261230-V01-V05`, authorized by the owner on 2026-12-30 ([run authorization](ETZ_SOURCE_INVENTORY.md#run-authorization)), is active: `continuous_sequential`, V01 to V05, one volume per unit. The committed high-water mark is V05. The mandatory [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) and the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md) are accepted. Every supplied volume is read. The [semantic checkpoint after volume 05](checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md) compares the accounts of the five volumes, and the [closeout audit of the first reading](audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md) closes the first reading for its declared scope; the run ends with the next record. The evaluation hold is effective on `main` and outlasts this run. When this run completes, both next fields become `NONE_SEQUENTIAL_RUN_COMPLETE` and `evaluation_readiness` records the pending state that is true then; ACCEPTED is recorded only at the accepted closeout of both readings.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `ETZ-RUN-20261230-V01-V05`, authorized by the owner on 2026-12-30 ([run authorization](ETZ_SOURCE_INVENTORY.md#run-authorization)), is complete: `continuous_sequential`, V01 to V05, one volume per unit, the first of two independent readings. The committed high-water mark is V05, the terminal boundary. No source unit is authorized next; the open lock is a state and no permission. The mandatory [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) and the [semantic checkpoint after volume 03](checkpoints/ETZ_V03_SEMANTIC_CHECKPOINT.md) are accepted. Every supplied volume is read. The [semantic checkpoint after volume 05](checkpoints/ETZ_V05_SEMANTIC_CHECKPOINT.md) compares the accounts of the five volumes, and the [closeout audit of the first reading](audits/ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md) closes the first reading for its declared scope. `evaluation_readiness` is `PENDING_AUDIT`: the first reading is accepted by its own crew and is not the final integrated authority. The evaluation hold is effective on `main` and outlasts this run. ACCEPTED is recorded only at the accepted closeout of both readings.
 
 Canonical root `series/the-eternal-zero/`; identity The Eternal Zero / 永遠の0, credited 原作 (“original work”) 百田尚樹 and 作画 (“art”) 須本壮一, publisher 双葉社, import medium `manga`. One source lane exists. ETZ-G1 is procedural authority only. An [independent foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) accepted it with repairs, which are applied; the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed its homes and prepared them for further tellers, and the checkpoint after volume 03 changed how tellers, framing and claims are recorded. The checkpoint after volume 05 and the closeout audit reviewed the design once more. Canonical metadata is not owner approval or literary analysis.
 
@@ -78,7 +79,7 @@ Real history, real military units, real places, real equipment and real people n
 
 The prose novel and the film of the same title are not supplied and are excluded; they are the main contamination risks, with general historical knowledge, reception and controversy about the work and its author, and outside summaries. Each is disclosed and tested at every unit and checkpoint. Five readings exist. No dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
-Next comes the end of this run; the evaluation hold stays. Two [independent readings](ETZ_SYNTHESIS_ARCHITECTURE.md#two-independent-readings) are planned; this run is the first.
+Next comes the second independent reading, which the owner assigns; the evaluation hold stays until both are compared and accepted. Two [independent readings](ETZ_SYNTHESIS_ARCHITECTURE.md#two-independent-readings) are planned; the first is complete. Its records are not for the second crew before that crew has frozen its own reading.
 
 For future authorized readings, the [standing configuration](ETZ_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
 
