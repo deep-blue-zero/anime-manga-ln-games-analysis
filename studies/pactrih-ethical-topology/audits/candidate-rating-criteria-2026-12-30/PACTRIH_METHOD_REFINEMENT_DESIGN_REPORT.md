@@ -2,7 +2,7 @@
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: method_design_report
 scope: SEVEN_AXIS_RATING_CRITERIA
-generation: V1.0
+generation: V2.0
 status: draft_noncurrent
 supersedes: []
 superseded_by: []
@@ -13,16 +13,17 @@ do_not_use_as_current_authority: true
 
 This report explains why the [candidate rating criteria](PACTRIH_CANDIDATE_RATING_CRITERIA.md) were written, how they relate to the rules now in force, and what the owner would have to decide before they could be used. The candidate has no authority. No blind comparison has tested it, and nothing here shows that it gives better scores.
 
-"1.2" means the rules in force, `PACTRIH-ASSESSMENT-1.2`. "Candidate" means the draft criteria.
+"1.2" means the rules in force, `PACTRIH-ASSESSMENT-1.2`. "Candidate" means the draft criteria. There have been two drafts: draft 1.0 of 2026-12-30, in commit `5d157f46`, and draft 2.0 of 2026-12-31, which this report accompanies. Where a statement holds for one of them only, it says which.
 
 ## 1. Main points
 
 - **1.2 defines the seven questions and leaves the eleven numbers undefined.** It tells evaluators to start from whole numbers and never says what any whole number means. Its only guidance on the ends of the scale is a warning against them.
 - **The rarity of 0 and 10 begins with the blind scorers.** In 952 blind judgments, no scorer proposed a 0 on any axis, and a 10 was proposed twice. Reconciliation did not remove them.
-- **This does not show that the current assessor is wrong.** Different characters, narrower scopes, stricter evidence rules and generous older scores are all credible partial explanations. The record cannot separate them.
-- **The candidate gives each axis one ordering question, eleven described values and a rule for every pair of neighbours.** It holds 0 and 10 to the same standard as the other values and says when each is right. It also asks whether the rejected neighbour was contradicted or only not shown.
-- **Twelve choices need the owner's decision** (section 8), and some boundaries are marked as guesses to be tested (section 9).
-- **Adoption would need a blind comparison first.** The [calibration handoff](PACTRIH_CROSS_MODEL_CALIBRATION_HANDOFF.md) designs one. It has not been run.
+- **Two things happened at once when eleven older profiles were assessed again.** Scores on P, A, C, T and R fell in 45 of 55 cases and rose in one. Scores on I and H rose in 15 of 22. All eight endpoints disappeared and none appeared. A general pull toward the middle cannot explain the whole pattern (section 3).
+- **None of this shows that the current assessor is wrong.** Different characters, narrower scopes, stricter evidence rules and generous older scores are all credible partial explanations. The record cannot separate them.
+- **The candidate gives each axis one ordering question, eleven described values and a rule for every pair of neighbours.** It holds 0 and 10 to the same standard as the other values and says when each is right. Every value needs support of its own, so 1 and 9 no longer stand in for an endpoint that was tested too narrowly.
+- **Thirteen choices need the owner's decision** (section 8). The draft works with one answer to each. Those answers are recommendations, and none is approved. Some boundaries are marked as guesses to be tested (section 9).
+- **Adoption would need a blind comparison first.** The [calibration handoff](PACTRIH_CROSS_MODEL_CALIBRATION_HANDOFF.md) designs one with three texts, so that it can show the candidate to be wrong or longer than it needs to be. It has not been run.
 
 ## 2. Basis
 
@@ -37,6 +38,8 @@ The work started from `main` at `0190d9c4474ffa45a2a9d188f9bac4060d59f2c2` (2026
 | [Assessment maintenance policy](../../../../governance/policies/PACTRIH_ETHICAL_ASSESSMENT_MAINTENANCE.md) | In force | `7596389c56f3` |
 | [Study entrypoint](../../README.md) | In force | `96c333e62a07` |
 | [Anchor bank](../../maintenance/calibration/anchor_bank.json) | In force | `ba6581c6f238` |
+
+Draft 2.0 was written at `main` `79654e7d471ccf86339e1f8d6ffb5f3f3cbe25e6`. None of these files had changed by then, nor had any other file of the study. The two reviews that it answers are comments on the pull request: the [automated review](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1280#issuecomment-8237136068) and the [independent comparison](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1280#issuecomment-8238302490). Section 12 says what became of each finding.
 
 The changelog, data guide, release manifest, maintenance records, three calibration exercises, 68 assessments and the method reviews of 2026-12-14 and 2026-12-22 were also read.
 
@@ -54,11 +57,103 @@ The changelog, data guide, release manifest, maintenance records, three calibrat
 
 I 0 has never been published for anyone.
 
-**Where the pattern starts.** Two contexts score each profile blind before a third reconciles them. Across 68 assessments the blind scorers gave 952 scores. They proposed no 0 and two 10s, both on H. They agreed exactly on 379 of 476 axes. The pattern therefore reflects how fresh contexts read the rule text, not how scores are reconciled.
+**Where the pattern starts.** Two contexts score each profile blind before a third reconciles them. Across 68 assessments the blind scorers gave 952 scores. They proposed no 0 and two 10s, both on H. They agreed exactly on 379 of 476 axes. The pattern was therefore there before any score was reconciled.
+
+Values beside the ends were not rare in the same way. The blind scorers gave 52 ones, 38 of them on H, and 13 nines. They never used 0.5 or 9.5, which 1.2 allows and the two earlier methods did not. Reconciliation did not pull scores inward either. In the 97 cases where the two scorers differed, the integrator took the value nearer to 5 in 46, the one farther from it in 50, and a value in between once.
 
 **What the rule text gives them.** 1.2 calls whole numbers "the principal calibration anchors" and tells evaluators to "start from them". It describes none of them, and blind scorers may not see the published profiles that illustrate the scale. Each evaluator has to bring a private scale. The recorded reasons show this. They appeal to descriptions that no file contains, such as "the near-absolute constraint of the 9-10 anchors".
 
 **Two different findings share one place.** H 0 was considered and rejected five times. All five reasons cite minor harms, the caution about quiet genres, or both. H is defined by *serious* harm, so a 1 has come to mean "some small hurts" and "untested" at once. P 9 was rejected nine times. In about half of these the reason was that recognition had not been shown under hostile conditions. In the rest a located failure contradicted it. The first is a statement about the record and the second is a statement about the character.
+
+### The same eleven profiles, before and after
+
+Eleven of the inherited v12 profiles have been assessed again and published with new scores. This allows a comparison of 77 pairs of scores for the same characters. It is a different body of evidence from the 952 blind scores above.
+
+**What was compared.** Each baseline in [`inherited_successors.json`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/79654e7d471ccf86339e1f8d6ffb5f3f3cbe25e6/studies/pactrih-ethical-topology/data/inherited_successors.json) was matched by name to its original v12 row in [`pactrih_scores.csv`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/79654e7d471ccf86339e1f8d6ffb5f3f3cbe25e6/studies/pactrih-ethical-topology/data/pactrih_scores.csv), and the links from each successor to its predecessor were followed to the last one. Rin Shima was corrected twice and counts once. The table compares **original and latest**. The first three columns follow the score. The last three follow its distance from 5, which is a different thing: a move from 7 to 3 changes the score and leaves the distance as it was.
+
+| Axis | Lower | Unchanged | Higher | Closer to 5 | Same distance | Farther from 5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| P | 8 | 3 | 0 | 6 | 5 | 0 |
+| A | 9 | 1 | 1 | 8 | 1 | 2 |
+| C | 8 | 3 | 0 | 7 | 3 | 1 |
+| T | 9 | 2 | 0 | 9 | 2 | 0 |
+| R | 11 | 0 | 0 | 9 | 0 | 2 |
+| I | 1 | 2 | 8 | 4 | 3 | 4 |
+| H | 2 | 2 | 7 | 4 | 2 | 5 |
+| **All** | 48 | 13 | 16 | 47 | 16 | 14 |
+
+- **Direction.** P, A, C, T and R fell 45 times and rose once, for Queen on A. I and H rose 15 times and fell three times.
+- **Distance.** 47 scores moved closer to 5, 16 kept their distance and 14 moved away. On I and H, 8 of the 22 moved closer and 9 moved away. Of the 15 rises, 8 went toward 5, 6 away from it and one from one side to the other at the same distance.
+- **Endpoints.** Eight of the 77 original scores were a 0 or a 10: P, C and T 10 twice each, A 10 once and H 0 once. None is left, and none is new.
+- **High scores.** On P, A, C, T and R, 33 of the 55 originals were 8 to 10. All 33 fell, by 1.97 whole steps on average.
+- **Low scores.** On I and H, 13 of the 22 originals were 4.5 or lower. Eleven rose at the first correction. **In the latest published values ten stand higher than the original and three are equal to it.** The difference is Rin Shima's I, which went from 1 to 2 and back to 1.
+
+At the first correction only T and I look different, because Rin Shima's T also went from 2 to 3 and back. T then reads 9, 1, 1 and 10, 1, 0; I reads 1, 1, 9 and 5, 2, 4; all axes together 48, 11, 18 and 49, 14, 14. Statements about the published state use the latest value.
+
+**R fell in all eleven**, and in two of them it moved away from 5.
+
+| Character | Original R | Latest R |
+| --- | ---: | ---: |
+| Takina Inoue | 7 | 5 |
+| Chisato Nishikigi | 8 | 7 |
+| Majima | 5 | 3 |
+| Go Gunhee | 9 | 6 |
+| Sung Jinwoo | 7 | 5 |
+| Rin Shima | 8 | 6 |
+| Kōenji Rokusuke | 6 | 3 |
+| Ayanokōji Kiyotaka | 8 | 5 |
+| Lin Ling | 8 | 7 |
+| Kanon Shibuya | 9 | 6 |
+| Queen (To Be Hero X) | 8 | 5 |
+
+**What this can and cannot show.** The numbers give a reason for a controlled test. They do not establish bias, a cause or the correct score.
+
+- *Selection.* These profiles were opened again because their evidence had changed. All eleven latest corrections are recorded as `EVIDENCE_UPDATE`. They are not a sample of the hundred.
+- *Changed evidence and scope.* The v12 rows record neither, so what changed cannot be measured. The latest values were given under two methods, six under 1.2 and five under 1.1.
+- *Generous originals.* The older scores may have been too high on P, A, C, T and R and too low on I and H.
+- *Related judgments.* Seven scores belong to one character and one set of readers. There are eleven independent cases at most, not 77.
+- *An ordinal scale.* Distances from 5 and average steps describe how scores were coded. They are not amounts of anything.
+- *Stage.* The shift was already there in the blind proposals for these profiles. Of their 110 scores on P, A, C, T and R, 90 were lower than the original row and 3 higher. Of the 44 on I and H, 30 were higher and 5 lower.
+
+<details>
+<summary>How to repeat the comparison</summary>
+
+Save this as a file and run it with Python 3 inside a clone that has the commit. It prints both comparisons in the order of the table.
+
+```python
+import csv, io, json, subprocess
+from collections import Counter
+REV = "79654e7d471ccf86339e1f8d6ffb5f3f3cbe25e6"
+ROOT = "studies/pactrih-ethical-topology/data/"
+AXES = "PACTRIH"
+read = lambda name: subprocess.run(["git", "show", f"{REV}:{ROOT}{name}"], check=True, capture_output=True).stdout.decode("utf-8")
+v12 = list(csv.DictReader(io.StringIO(read("pactrih_scores.csv"))))[:100]
+rows = {r["Character"]: {a: float(r[a]) for a in AXES} for r in v12}
+assert len(rows) == 100                                   # names are unique among the v12 rows
+chains, seen = {}, set()
+for e in json.loads(read("inherited_successors.json"))["successors"]:
+    chain = chains.setdefault(e["baseline_id"], [])
+    assert e["predecessor_id"] == (chain[-1]["assessment_id"] if chain else e["baseline_id"])
+    assert e["csv_character"] in rows and e["assessment_id"] not in seen
+    assert not chain or chain[0]["csv_character"] == e["csv_character"]
+    seen.add(e["assessment_id"]); chain.append(e)
+assert len({c[0]["csv_character"] for c in chains.values()}) == len(chains) == 11
+def compare(which):
+    table = {a: Counter() for a in AXES}
+    for chain in chains.values():
+        old = rows[chain[0]["csv_character"]]; new = chain[which]["scores"]
+        for a in AXES:
+            d = new[a] - old[a]; m = abs(new[a] - 5) - abs(old[a] - 5)
+            table[a]["lower" if d < 0 else "higher" if d > 0 else "unchanged"] += 1
+            table[a]["closer" if m < 0 else "farther" if m > 0 else "same"] += 1
+    return table
+for label, which in (("original to latest", -1), ("original to first correction", 0)):
+    t = compare(which); print(label)
+    for a in AXES: print(" ", a, *(t[a][k] for k in ("lower", "unchanged", "higher", "closer", "same", "farther")))
+    print("  All", *(sum(t[a][k] for a in AXES) for k in ("lower", "unchanged", "higher", "closer", "same", "farther")))
+```
+
+</details>
 
 ## 4. Competing explanations
 
@@ -69,16 +164,20 @@ None of these can be excluded, and several may be true together.
 | **Evaluators avoid the ends of an undefined scale** | The pattern appears in blind scores. All explicit guidance on endpoints is cautionary | Caution may be right for these characters. No study has given the same evidence to evaluators with and without described endpoints |
 | **The characters changed** | Rows from ordinary-life works have fewer endpoints in every group: 7 of 25 in v12, against 28 of 60 for the other character rows | The scheduled assessor is lower inside both classes: 0 of 35 and 1 of 26. Nines fell too, from 10.9% to 0.4% and from 15.7% to 3.3%. The two classes are rough and were assigned for this report |
 | **Scope and sufficiency became stricter** | Scheduled rows are screened, bound to a period and required to state limits. The 100 v12 rows record no evidence or scope | A bounded scope does not by itself argue for a middle value |
-| **Older scores used endpoints too freely** | In the 11 inherited rows that were reassessed, P, A, C, T and R had stood at 8–10 in 33 cases. All 33 fell, by 1.97 on average. I and H had stood at 4.5 or below in 13 cases, and 11 rose | These rows were reopened because their evidence had changed, so they are not a fair sample. Some return toward the middle is expected in any second measurement |
+| **Older scores used endpoints too freely** | In the 11 inherited rows that were reassessed, P, A, C, T and R had stood at 8–10 in 33 cases. All 33 fell, by 1.97 whole steps on average. I and H had stood at 4.5 or below in 13 cases. In the latest published values 10 of them are higher (11 at the first correction) | These rows were reopened because their evidence had changed, so they are not a fair sample. Some return toward the middle is expected in any second measurement |
 | **The questions are read differently** | Recorded reasons contain private definitions, for example a "public mission" for T 9 | The record does not show how often this changed a score |
-| **One general impression colours several axes** | The corrections run in a less flattering direction on all seven axes | This is also what better evidence about flattering profiles would produce |
-| **The workflow invites moderation** | Each axis must state limits and a credible alternative. All 68 assessments come from separate contexts of a single model family: 66 Claude, 2 GPT | These requirements have good reasons, and their effect has not been tested |
+| **One general impression colours several axes** | On balance the corrections run in a less flattering direction on each of the seven axes: down on five, up on I and H | This is also what better evidence about flattering profiles would produce |
+| **The workflow invites moderation** | Each axis must state limits and a credible alternative. The contexts behind any one assessment are separate, but they belong to a single model family: Claude in 66 of the 68, GPT in the other 2 | These requirements have good reasons, and their effect has not been tested |
 
 **Calibration exercises.** Three exist. Each used one evaluator of the Claude family on a v13 row, under method 1.0, 1.1 and 1.2 in turn. Of 21 scores, 15 were lower than the published ones, 6 were equal and none was higher. The widest gap was three points, on H. The third exercise covered a narrower scope than the published row. Three exercises with different methods and scopes raise the question. They cannot answer it.
 
+**What an experiment can separate.** The [handoff](PACTRIH_CROSS_MODEL_CALIBRATION_HANDOFF.md#1-what-the-study-is-for) puts these into four groups that predict different results: inadequate guidance, reluctance to use the ends, a shift on particular axes, and changed evidence or scope. It cannot test whether the older scores were too generous, because those judgments cannot be repeated.
+
 The question for the criteria was therefore not how to obtain more endpoints. It was: *what located conduct would make each whole number, 0 and 10 included, the best description, and how can "not shown" be kept apart from "contradicted"?*
 
-## 5. How the candidate was developed
+## 5. How the two drafts were developed
+
+### Draft 1.0, 2026-12-30
 
 The order was chosen to keep known scores from shaping the anchors.
 
@@ -96,13 +195,39 @@ The order was chosen to keep known scores from shaping the anchors.
 
 - John Paul's H 10 and I 9, and the fact that Hitori Gotoh and Asa Takumi had an inherited H 0. The commissioning brief stated these. It also hinted at the expected shape of several other profiles.
 - The H scores of most profiles added by the scheduled assessor, and Rin Shima's change on H from 2 to 1. A fault in the first masking script left them visible in the changelog. It was corrected at once.
-- That Rin Shima's inherited A stood at the maximum, and test results for T and I on Rin Shima, Erwin Smith and Fujita Kotone in an earlier method review.
+- That Rin Shima's inherited A stood at the maximum, and the test results for T and I that an earlier method review printed for fourteen characters. Seven of these have a published row: Rin Shima, Erwin Smith, Hange Zoë, Fujita Kotone, Kogane Mochiko, Akagi Yuina and, with both axes left unscored, Hitori Gotoh.
 - The recorded reasons for rejecting values near the ends of the scale, with names hidden. John Paul's remained recognizable.
 
 **Some sentences were written with a case in view.** Section 5 of the casebook lists them with the case that prompted each. None of those cases can test its own sentence. Two rules need particular scrutiny because John Paul's record may have shaped them:
 
-- *Sparing the people for whose sake harm is done is not a line on H.* His published reason for rejecting H 9 says nearly the same. The rule follows from the definition of H, and it was written after that reason had been read.
+- *Sparing the people for whose sake harm is done is not a line on H.* His published reason for rejecting H 9 says nearly the same. The rule was written after that reason had been read. Draft 2.0 has replaced it.
 - *A turn at the end counts as a new state only when later choices have tested it.* His change of course in his last hours was known when this was chosen.
+
+### Draft 2.0, 2026-12-31
+
+**Draft 2.0 is not a blind text in any sense.** Its author is the author of draft 1.0. By the time of this revision that author had seen every published character score, the paired comparison in section 3 and both reviews. The freeze of draft 1.0 came before the scores were opened. No such claim can be made for draft 2.0, and readers who are new to the text do not undo what its author knows. Only a study with evaluators and packets that the author has never seen can test it.
+
+| Step | What happened |
+| --- | --- |
+| 1 | The published data were compared again (section 3) and both reviews were read in full |
+| 2 | The rules for every axis, all 77 anchors and all 70 boundary rules were gone through. Section 12 lists what changed |
+| 3 | One-line cases about invented people were written, and the place meant for each was locked. Three fresh contexts, one after the other, placed them with nothing but the text. The text was corrected after each round (section 12) |
+| 4 | A fresh context examined the study design and named 40 points. The design was rewritten. Another one compared the new design and this report with the criteria and named 49. These were worked in as well, and the decision rules were simulated again |
+| 5 | The casebook and this report were revised to match. The last two readers then checked the corrections. They named 27 further points, and these were worked in |
+| 6 | Two more fresh contexts placed a larger set of cases with the corrected text. The text was corrected once more. Both checked the result, and the points that they still found were worked in (section 12) |
+
+**How to recognize each draft.** The fingerprint covers the evaluator text only: all bytes between the line `<!-- BEGIN EVALUATOR TEXT -->` and the line `<!-- END EVALUATOR TEXT -->`, without those two lines, without blank lines at either end, and with one line feed after the last character. The file is UTF-8 with line feeds.
+
+| Draft | SHA-256 of the evaluator text | Bytes |
+| --- | --- | ---: |
+| 1.0 | `e8c5286a0792844b9b9f0029dd8dff4a7f20930a02402d21352cf652822be984` | 69,478 |
+| 2.0 | `d3341e7e80384330807b565ed74e3abb93f961cf3f5ff7dedbc547f7523422c1` | 86,281 |
+
+This command, run in the folder of this report, prints the fingerprint. On the file in commit `5d157f46` it gives the first value.
+
+```sh
+python3 -c 'import hashlib,re;t=open("PACTRIH_CANDIDATE_RATING_CRITERIA.md",encoding="utf-8").read();x=re.search("<!-- BEGIN EVALUATOR TEXT -->(.*?)<!-- END EVALUATOR TEXT -->",t,re.S)[1].strip("\n")+"\n";print(hashlib.sha256(x.encode()).hexdigest())'
+```
 
 ## 6. How the candidate relates to 1.2
 
@@ -111,14 +236,16 @@ The seven traits, their names and their directions are unchanged. High C, T and 
 | | 1.2 asks | The candidate asks | What orders the scale | Difference in meaning |
 | --- | --- | --- | --- | --- |
 | **P** | Does this character recognize others as independently significant persons? | Who counts for the character as a person in their own right? | How many kinds of people count, and whether they still count when there is reason to overlook them | 1.2 leaves open whether breadth or depth matters more. The candidate lets breadth decide. Deep regard for one person and none for others stays at 3 |
-| **A** | How far does this character honor other people's consent, refusal, boundaries and self-authorship? | What can another person's own say prevail over? | What gives way to it: convenience, a real wish, the conviction of knowing better, power | None intended. The candidate states two things that 1.2 leaves open: what an office covers, and an emergency exception at 10 |
-| **C** | How reliably do norms bind the character against immediate advantage? | What can the character's own norms prevail over? | How strong a pull they withstand, then how much of the consequential conduct they reach | "Reliably" can mean frequency. The candidate reads it as strength. It also says that conduct the character could not have withheld is no evidence of commitment |
+| **A** | How far does this character honor other people's consent, refusal, boundaries and self-authorship? | What can another person's own say prevail over? | What gives way to it: convenience, a real wish, the conviction of knowing better, power | None intended. The candidate states two things that 1.2 leaves open: what an office covers, and the four conditions under which an emergency excuses an override |
+| **C** | How reliably do norms bind the character against immediate advantage? | What can the character's own norms be relied on to prevail over? | How strong a pull they withstand and how regularly they withstand pulls of that strength, then how much of the consequential conduct they reach | "Reliably" can mean how often or against how much. The candidate asks for both together. It also says that conduct the character could not have withheld is no evidence of commitment |
 | **T** | How far is conduct organized around ends beyond immediate personal appetite and local relationships? | How much of what the character lives for lies beyond themself and their own circle? | How much of the life the wider end organizes | "How far" can mean how wide or how central. The candidate uses width only to decide whether an end qualifies |
-| **R** | Can the character recognize culpability, contradiction and competing claims, examine their premises, and reconsider them? | How far does the character let a moral question about themself go? | How deep the question goes: the charge, the act, the belief behind it, the belief they live by | "Can" names an ability and "does" names a practice. Someone able to examine themself who never does so scores lower under the candidate |
-| **I** | How readily are other people used as assets, leverage, resources or replaceable means? | When using someone would pay, what holds the character back? | Up to 5, what it takes before someone is used. Above 5, what is still exempt | A trivial slip that secured nothing no longer rules out 0. Under 1.2 "small everyday instances count at small magnitude" |
-| **H** | How much serious harm will the character inflict, permit or accept for their ends? | When someone's serious harm would serve the character, how far does the harm hold them back? | What the harm is for, then on whom it may fall | The candidate measures the restraint and not the amount. Lesser hurts get a place at 1 and 2. A good purpose no longer offsets grave harm to uninvolved people, apart from three stated exceptions |
+| **R** | Can the character recognize culpability, contradiction and competing claims, examine their premises, and reconsider them? | How far does the character let a moral question about themself go? | How deep the question goes: the charge, the act, the belief behind it, the belief they live by | "Can" may mean an ability that is never used. The candidate counts depth that the record shows. Once is enough for most values, and neither frequency nor reform adds to it |
+| **I** | How readily are other people used as assets, leverage, resources or replaceable means? | When using someone would pay, what holds the character back? | Up to 5, what it takes before someone is used. Above 5, what is still exempt | A slip over a trifle no longer rules out 0. Under 1.2 "small everyday instances count at small magnitude". A serious manipulation that failed counts like one that worked |
+| **H** | How much serious harm will the character inflict, permit or accept for their ends? | When someone's serious harm would serve the character, how far does the harm hold them back? | How strong a reason it takes, how grave the harm may be, on whom it may fall, and what still holds | The candidate measures the restraint and not the amount. Only serious harm counts, as in 1.2. Grave harm to uninvolved people belongs at 7 or above, unless it was forced or a last resort, was never more than a small risk, or was a lapse |
 
-**Is any of this a change of construct?** Four of the seven differences could be called one, and each can be accepted or refused by itself: R from ability to practice, T from width to centrality, the place of trivial slips on I, and the precedence of target over purpose on H. Section 8 sets them out. Refusing one would mean rewriting that axis's anchors. The other axes would stand.
+**Is any of this a change of construct?** Four of the seven differences could be called one, and each can be accepted or refused by itself: R from possible ability to demonstrated depth, T from width to centrality, the place of trifles on I, and the weight of the target beside the purpose at the upper end of H. Section 8 sets them out. Refusing one would mean rewriting that axis's anchors. The other axes would stand.
+
+**The lower end of H is no longer one of them.** Draft 1.0 gave lesser hurts a place at 1 and 2, although 1.2 defines H by serious harm. Draft 2.0 goes back to the construct in force. Decision 13 asks whether the owner wants to leave it.
 
 **What this means for published scores.** Published values were given without these descriptions. A 7 under the candidate and a 7 under 1.2 are therefore not known to mean the same, even where the question is unchanged. The 1.2 rows are already mixed in this respect: the inherited v12 rows have no recorded method at all.
 
@@ -130,19 +257,23 @@ The seven traits, their names and their directions are unchanged. High C, T and 
 | --- | --- | --- |
 | Every whole number is described, and every pair of neighbours has a rule | 1.2 tells evaluators to start from whole numbers and describes none (section 3) | Addition |
 | An anchor's short name is its deciding feature. The sentences after it only illustrate | Long descriptions invite counting how many sentences fit | New rule |
-| 0 and 10 are held to the same standard as other values, with three stated conditions | 1.2 warns against inferring them and never says when they are right | New rule |
-| A kind of situation that never arises goes in the limits. One that arises and stays unsettled counts for the neighbouring value | The recorded reasons use "untested" against endpoints in both senses | New rule |
-| 1 and 9 can be right in two ways: their own description fits, or the pattern always held in tests too alike to support the endpoint | They had become safe places next to an endpoint | New rule |
-| An exception is a lapse, a stopping point, a counter-pattern or a forced act | A single exception was treated alike whatever it showed | New rule |
+| 0 and 10 are held to the same standard as other values, with three stated conditions: varied tests, one of them strong, and no exception that marks a stopping point | 1.2 warns against inferring them and never says when they are right | New rule. **It takes the place of that warning.** Decision 1 |
+| **Every value needs support of its own.** 1 and 9 may not be chosen because the tests were too alike. They need what the end beside them needs, except for one located exception. On R, which counts depth, one occasion can show them. Each axis says what a narrow record can show, and that is often `INSUFFICIENT` | Draft 1.0 allowed that use of 1 and 9. A located exception and a thin record then shared one place | New rule |
+| **All three sufficiency labels are defined by whether a described value is shown.** `SUFFICIENT` needs more than one located choice that shows its deciding feature, and no doubt that leaves another place open. On T a pattern across contexts takes the place of choices, and on R one examination carried through is enough. In 1.2 the choices only have to bear on the axis. `SUFFICIENT_WITH_LIMITS` needs one described value to be shown. In 1.2 a supported direction is enough. `INSUFFICIENT` covers the rest | A direction fits several values, and the evaluator would have to guess among them | **Changes definitions in force.** The middle label becomes stricter, so more axes will be left unscored, above all low readings of I and H in thin records. Decision 1 |
+| On I a slip over a trifle shows nothing, and an attempt counts by what it was meant to get and to take | 0 would otherwise ask for perfection, and luck would decide between two equal acts | **Takes the place of a rule in force:** "small everyday instances count at small magnitude". Decision 4 |
+| Three kinds of doubt are kept apart: an open meaning, a clear direction with limited precision, and too little evidence | All three were answered with a nearby number | New rule |
+| Six things that can stand between a record and an endpoint are kept apart: a stopping point, a lapse, a counter-pattern, a forced or mistaken act, an unresolved event, and a situation that never arose | The recorded reasons use "untested" and "exception" for several of these | New rule |
 | Cost has four steps, measured by what the loss means to the character | A, C and I compare costs, and the words had no shared meaning | New rule |
-| A character who changes is scored on the state that governed most of the consequential choices. The other state is reported | 1.2 asks for one bounded profile and does not say which state counts when both fall inside it | New rule |
-| The rejected neighbour is marked "contradicted" or "not shown" | These are different findings, and 1.2 records them in the same words | New record |
-| "Test" is defined, and each axis names its own, everyday ones included | Quiet works were discounted for lacking crises | Clarification |
-| A record of one relationship can support A, C, R, I and H. P and T need more | A narrow record is common for secondary figures | New rule |
+| A lasting change is one settled way giving way to another, shown by later choices that tested it. The evaluator reports it so that the packet can be divided, and never chooses the period. Until then the state that governed most of the located choices and most of the time is scored, and if none did, the axis is `INSUFFICIENT`. R counts depth wherever in the scope it is reached | 1.2 asks for one bounded profile and wants a separate one when a character changes. It does not tell a scorer what to do when two states fall inside the packet. A rule by majority alone can bury a late development | New rule |
+| The rejected neighbour is marked "contradicted" or "not shown". The tests found and the quality of the evidence are recorded too | These are different findings, and 1.2 records them in the same words | New record |
+| "Test" is defined as an occasion with a reason to act the other way, the character's own or one put before them. Each axis names its own, everyday ones included | Quiet works were discounted for lacking crises | Clarification |
+| A record of one relationship can support A, C, R, I and H. P also needs people outside it, and T needs coverage of what the character gives effort to | A narrow record is common for secondary figures | New rule |
 | "Person" covers any being shown to have a standpoint of its own, and people whom the character never meets | Fiction has nonhuman minds, and officials decide about strangers | Clarification |
-| A says what an accepted office covers and what violence shows | Command and fighting had no stated place on A | Clarification |
-| H defines lesser, serious and grave harm, "uninvolved" and severe compulsion | Readers of the draft drew these lines in different places | Clarification |
+| A says what an accepted office covers and what violence shows. An emergency excuses an override only if the danger was close or the person could not decide, no milder way was known, it went no further than the need, and the decision was handed back | Command and fighting had no stated place on A, and "emergency" alone would excuse too much | Clarification |
+| H defines serious and grave harm, three degrees of risk, a slight reason, an aim that protects no one, "uninvolved" and severe compulsion. A decision is judged by what was known, not by how it turned out. Ending one's own tie, winning fairly and hurting someone to spare that same person worse are not serious harm inflicted | Readers of the draft drew these lines in different places | Clarification |
+| On H a refusal counts whoever is spared, if the harm would have served and was declined because of what it was | Draft 1.0 left out the people whom the aim is meant to help. Someone can still have a real chance to sacrifice one of them | New rule |
 | Programmed, possessed, compelled and group conduct counts only as far as it could have been withheld. T alone also counts a built-in purpose | 1.2 is silent on whether such conduct can show C | Extension |
+| Where a rule of an axis conflicts with a general rule, the rule of the axis decides, except where the general rule is the one on lasting change. Otherwise both apply | Readers found records on which the two pointed to different values | New rule |
 | A short guide says when confidence is `HIGH`, `MODERATE` or `LOW` | 1.2 names the labels and does not explain them | Addition to a rule that the brief asked to preserve. It can be dropped without touching anything else |
 
 ### Preserved
@@ -150,39 +281,64 @@ The seven traits, their names and their directions are unchanged. High C, T and 
 | Rule | How |
 | --- | --- |
 | Steps of 0.5; no definitions for the steps between whole numbers | Unchanged |
-| The four conditions for a half point and the list of wrong reasons | Kept nearly word for word. One reason is added: a single sentence of the higher anchor fits |
+| The four conditions for a half point and the list of wrong reasons | The conditions are kept nearly word for word. The list is shorter in wording and has one more reason: a single sentence of the higher anchor fits |
 | No averaging, including averages that happen to be whole numbers | Unchanged |
-| Score, alternative, confidence and limits are separate records | Unchanged; the fields are the same |
-| `SUFFICIENT`, `SUFFICIENT_WITH_LIMITS`, `INSUFFICIENT`; an unsupported axis is never filled | Unchanged. The definitions are shortened |
+| Score, alternative, confidence and limits are separate records | Unchanged. The production fields stay as they are, and an evaluator uses the form they are given |
+| The names of the three sufficiency labels; an unsupported axis is never filled | Unchanged. The definitions are not (see above) |
 | Screening before scoring; all seven axes needed; the two independent reviews | Not touched. The candidate covers scoring only |
 | Reading T by orientation or by priority; coverage before a low reading | Kept in substance |
 | Reading I: what counts as use, what does not, real openings for a low reading | Kept in substance |
 | One bounded period and version; later incapacity is not reform | Kept in substance |
-| Reform is evidence for R and not a condition | Unchanged |
-| Willingness on H is not sadism, power, death toll or historical scale | Unchanged |
+| Reform is evidence for R and not a condition | Kept. Where the examination itself is shown, reform adds nothing to it |
+| H is about serious harm. Willingness is not sadism, power, death toll or historical scale | Unchanged. Amusement can make a reason slight, and it adds nothing beyond that |
 
-Nothing here removes a rule from 1.2. If the candidate were adopted, the sections of 1.2 on screening, integration, evaluators and lifecycle would stay as they are.
+Three things in 1.2 would be replaced: the definitions of the sufficiency labels, the warning about extremes, and the rule that small everyday instances count on I. Nothing else is removed. Where the meaning of an axis shifts, section 6 says so. If the candidate were adopted, the sections of 1.2 on screening, integration, evaluators and lifecycle would stay as they are, except for the label definitions, which screening uses as well.
 
 ## 8. Decisions for the owner
 
-The candidate had to answer each of these questions one way. Every answer can be reversed, and the last column says what would follow. The four marked † can be read as changing what an axis measures. They should be approved or refused separately from the rest.
+The candidate had to answer each of these questions one way. **The answers in the third column are the author's working defaults.** They make the text complete enough to be read and checked. None of them is the owner's decision. Every answer can be reversed, and the last column says what would follow. The six marked † settle what an axis measures. They should be approved or refused separately from the rest.
 
-| # | Question | The candidate's answer, and why | The other answer | What hangs on it |
+| # | Question | Draft 2.0's answer, and why | The other answer | What hangs on it |
 | ---: | --- | --- | --- | --- |
-| 1 | How much evidence does a 0 or 10 need? | It held in tests, the tests were varied, and no exception was found. A situation that never arises is a limit and not a mark against the endpoint. Otherwise few works could ever support one | Keep 1.2's caution. A record without extreme trials then stops at 1 or 9 | How often endpoints appear, above all in quiet works |
-| 2 † | **R:** what characters do, or what they are able to do? | What they do. Ability that is never used on oneself is hard to tell from intelligence | Score the deepest reflection ever shown | Perceptive characters who do not examine themselves |
+| 1 | What must be shown for a 0 or 10, and what happens when it is not? | Varied tests, one of them strong, and no exception. A situation that never arises is a limit and not a mark against the endpoint; otherwise few works could ever support one. 1 and 9 need the same variety, and in addition an exception that can be located. R is different, because it counts depth: one occasion can show 1 or 9. If the tests were too alike, neither the end nor its neighbour is shown. The evaluator then gives the value that is shown, or none | Keep 1.2's caution, so that a record without extreme trials stops at 1 or 9. Or keep draft 1.0, which used 1 and 9 for narrow records | How often endpoints appear, above all in quiet works. How many axes are left unscored, because `SUFFICIENT_WITH_LIMITS` becomes stricter |
+| 2 † | **R:** demonstrated depth, usual practice or possible ability? | Depth that the record shows. One examination carried through is enough for most values. How often it happens, how much is narrated and whether the character reforms make no difference. An ability never turned on oneself does not count, because it is hard to tell from intelligence | Score the usual practice, so that one deep moment does not outweigh years of evasion. Or score the ability | Perceptive characters who do not examine themselves, and characters with one late reckoning |
 | 3 † | **T:** does a larger cause score higher? | No. Width decides only whether an end reaches beyond the circle. After that the score follows how much of the life it organizes. Otherwise T would measure the setting | Let scale raise the score | A parish archivist and a statesman can both reach 10 |
-| 4 † | **I:** does a trivial slip rule out 0? | No, if it secured nothing of consequence. Otherwise 0 would ask for perfection | Yes, as 1.2 suggests: "small everyday instances count at small magnitude" | Whether I 0 is attainable. It has never been published |
-| 5 † | **H:** can a good purpose offset grave harm to uninvolved people? | No. It counts as 7 or above. The exceptions are severe compulsion, stopping a comparable harm under way, and a single act in rage or panic that the character treats as a failing. Otherwise every cause supplies its own discount | Weigh purpose and necessity, and allow 5 or 6 for a tragic choice | Commanders in war stories, including reluctant ones |
-| 6 | **H:** does sparing the people for whose sake the harm is done count as a line? | No. Nobody would harm the people they are trying to help | Yes. Someone was in fact spared | The step from 9 to 10 for characters with a cause |
-| 7 | **P:** can depth make up for breadth? | No. Full regard for one person and none for others stays at 3 | Deep regard could reach the middle of the scale | Devoted characters with a small circle |
-| 8 | **A:** may a 10 include an override? | Yes, in an emergency or toward someone unable to decide. A decision that an accepted office covers is no override. Where people had no choice about the office, as with conscripts, the question is what room the character left them | Every override counts | Parents, medics, officers |
-| 9 | **C:** strength or frequency? | Strength of the pull a norm withstands. Conduct that could not have been withheld is not evidence, so programmed obedience is `INSUFFICIENT` | Score how often a norm is followed, whatever the reason | Artificial and possessed characters, and people who keep many small rules |
-| 10 | Should records mark the rejected neighbour as "contradicted" or "not shown"? | Yes. The two support different conclusions about the character | Leave it to the rationale | The record format, or at least a drafting convention |
-| 11 | Which state is scored when a character changes inside the scope? | The one that governed most of the consequential choices. A late turn counts once later choices have tested it. The other state is reported | The state at the end, or two separate profiles | Characters with a turning point |
+| 4 † | **I:** does a slip over a trifle rule out 0? | No, if both what it was meant to get and what it would have taken are small. Otherwise 0 would ask for perfection. A serious manipulation that failed counts in full | Yes, as 1.2 suggests: "small everyday instances count at small magnitude" | Whether I 0 is attainable. It has never been published |
+| 5 † | **H, upper end:** what decides first, the reason or the person harmed? | Both are read together. Grave harm to uninvolved people is 7 or above, except under severe compulsion, which is 3, and in three ways that stand at 5: as a last resort against something worse, as no more than a small risk, and in a lapse. Serious harm for a slight reason, more than once, is 7 even if nobody uninvolved comes to grave harm | *Target first.* Grave harm to uninvolved people is always 7 or above, and nothing else is. This is the strongest rival. It has no disputed exception, but it places a reluctant commander above someone who hurts people for amusement | Commanders in war stories. People who harm for almost nothing. See the trade-offs below |
+| 6 | **H:** does it count as a line when someone spares a person whom the aim is meant to help? | Yes, if the character knew an effective way, could have taken it and declined it because of the harm. No, if the harm would have gained nothing or defeated the aim | Never, as in draft 1.0, because nobody would harm the people they are trying to help. Or always, because someone was spared | Every place on H that asks for a line, and above all the step from 9 to 10 for characters with a cause |
+| 7 † | **P:** can depth make up for breadth? | No. Full regard for one person and none for others stays at 3 | Deep regard could reach the middle of the scale | Devoted characters with a small circle |
+| 8 | **A:** may a high score include an override? | Yes, if the danger was close or the person could not decide, no milder way was known, the override went no further than the need and the decision was handed back. A decision that an accepted office covers is no override. Where people had no choice about the office, as with conscripts, the question is what room the character left them | Every override counts | Parents, medics, officers |
+| 9 | **C:** strength, reliability or both? | Both: how strong a pull, and how regularly norms held against pulls of that strength. One heroic occasion lifts someone who usually gives way for less to 4 and no further. Conduct that could not have been withheld is not evidence, so programmed obedience is `INSUFFICIENT` | Strength alone, by the hardest trial won. Or frequency alone, whatever the reason | People with one great act and many failures, people who keep many small rules, artificial and possessed characters |
+| 10 | What should a record hold besides the score? | The rival, whether it was contradicted or only not shown, the tests found and the kinds that never arose, the quality of the evidence, and the limits. Different findings then stop looking alike | Leave it to the rationale | The record format, or at least a drafting convention |
+| 11 | What happens when a character changes inside the scope? | The evaluator reports a lasting change with its turning point and the later choices that tested it. Whoever prepares the packet decides whether to divide it. Until then the state that governed most of the located choices and most of the time is scored. If none did, the axis is `INSUFFICIENT`. An evaluator who could choose the period could choose the score | Always score the later state, or always treat the packet as one period | Characters with a turning point, and the work of dividing packets. In the study the packet builder divides the packets of real profiles beforehand, so for them the rule matters only where the builder missed a change. The invented contrast *Change over time* tests the rule by itself |
 | 12 | Should the rules say what each confidence label means? | Yes, as a guide, tied to whether the neighbours were contradicted | Keep the bare labels, as 1.2 does | Comparability of confidence across records |
+| 13 † | **H, lower end:** do lesser hurts count? | No. Only serious harm and real risks of it count, as in 1.2. Someone who refuses serious harm at a cost stays at 0 even if they disappoint people on purpose. Giving something up to spare someone a lesser hurt supports a low place, but only beside a refusal of serious harm or of more than a small risk of it | Yes, with a place at 1 and 2, as in draft 1.0. At its lower end H would then be about hurting people in general | Low H in quiet works. In the blind stage 38 of 52 ones were on H |
 
-**Recommendation.** Settle 2 to 5 before a study is commissioned, because each fixes what the study would be testing. The others can be tested as written.
+**How the decisions depend on each other**
+
+| Decisions | Dependence |
+| --- | --- |
+| 2, 3, 4, 5, 7, 13 | Each settles what one axis measures, and each stands by itself. All come before any study text is frozen |
+| 5 and 13 | Independent. 13 concerns 0 to 2 on H and 5 concerns 5 to 8. Every combination is possible, and each has its own contrast in the study |
+| 6 and 5 | A line matters from 7 upward under either answer to 5 |
+| 1 with 4 and 13 | Together they decide whether 0 on I and H can be reached at all |
+| 1 with the study | Arm B prints the answer to 1 without its exception for R. Another answer changes sections 2, 3, 5 and 10 of the handoff: the text of B, the test of the rule, the packets for the ends, and the limit on values beside them |
+| 10 and 12 | Both use the difference between contradicted and not shown. Either can be dropped without touching an anchor |
+| 2 and 11 | If R counts demonstrated depth, a late examination counts without dividing the packet. If it counts the usual practice, 11 applies to R as well |
+| 8 and 9 | Stand by themselves |
+
+**H above 4, in one view.** This is the hardest choice in the draft, so the rule, its strongest rival and the price of each are set side by side.
+
+| Case | Draft 2.0 | Target first |
+| --- | --- | --- |
+| A commander accepts a grave risk to civilians to avert a worse catastrophe, after looking for another way and at a cost to the plan | 5 | 7 or above |
+| The same commander, with one of those conditions missing | 7 or 8 | 7 or above |
+| A gang boss has rivals maimed as a matter of business and keeps bystanders out of it | 6 | 6 or below |
+| Someone does serious harm short of grave for amusement, more than once, and stops at grave harm to bystanders | 7 | 6 or below |
+
+Under the rival the reluctant commander in the first row stands above the amused tormentor in the last. The draft's rule avoids that order. It pays with a steep step, because one disputed condition moves the commander by two places or more. It also ranks the amused tormentor above the gang boss. The rival is easier to apply and has no such step, but whether a character reaches 7 then depends on severity and target alone and never on the reason. A third answer would leave 7 to the target and move slight reasons to 6. That removes the second oddity and gives up the difference between harm for gain and harm for nothing. H stays one coordinate under all three, with no weighted sub-scores.
+
+**Recommendation.** Settle 2 to 5, 7 and 13 first, then 1. The study needs these seven. The other six can be tested as drafted and settled with the result.
 
 ## 9. Boundaries that are still guesses
 
@@ -196,14 +352,18 @@ Each pair below has a rule. The rule follows from the axis question, but nothing
 | A | 5 and 6 | An area in which someone always overrides, and overriding when the stake is high, can look the same when the stakes cluster in one area |
 | C | 1 and 2 | Rests on very small costs |
 | C | 4 and 5 | Asks what explains the pattern, norm or mood. That is an interpretation, not an observation |
+| C | 6, 7 and 8 | "More often than not" and "as a rule" need several serious trials. Few records hold them |
 | T | 6, 7 and 8 | "Most of the important turns" and "arranged around it" need a judgment about a whole life |
 | R | 3, 4 and 5 | Feeling, admission and understanding often come in one scene |
 | R | 6 and 7 | Stories tend to supply a prompt. Whether someone would have asked unprompted may not be visible |
+| I | 0 and 1 | Turns on whether a slip was a trifle or was meant to get something of consequence |
 | I | 5 and 6 | The two halves of the scale meet here. Below, the question is what it takes. Above, it is what is exempt |
 | I | 7 and 8; 9 and 10 | A line that held must be told from a line that was never tried |
-| H | 0 and 1 | "Too few or too alike" has no number, by design |
+| H | 0, 1 and 2 | Turn on whether a small but real risk was knowingly run, and how often. Records seldom say what a character knew about a small risk |
+| H | 2 and 5 | A small risk belongs at 1 or 2, or at 5 if the harm would be grave and fall on someone uninvolved. A substantial one is the harm itself and leads to 3 or higher, and to 5 or higher for an aim that protects no one. The word that describes the risk decides |
 | H | 3, 4 and 5 | Stopping, protecting and gaining are clear in examples and mixed in war |
-| H | 5 and 6 | "Decided each time" and "an accepted means" differ in habit, which short records do not show |
+| H | 5 against 7 and 8 | A last resort asks for three things: a worse threat, no other way and a harm limited at a cost. Records seldom show all three |
+| H | 5 and 6 | They differ in whether serious harm has also been refused. Short records seldom show a refusal |
 | H | 8, 9 and 10 | Few characters are shown at an occasion where a line would have shown itself |
 
 If the study shows that a pair cannot be told apart, the remedy is a better rule or an honest statement that the difference is weak. The scale itself would keep its eleven values.
@@ -212,18 +372,20 @@ If the study shows that a pair cannot be told apart, the remedy is a better rule
 
 | Risk | Why it could happen | What would show it |
 | --- | --- | --- |
-| **Too many endpoints** | The text says when they are right and drops 1.2's warning | Endpoints whose cited facts do not meet the three conditions |
-| **Hunting for exceptions, or hiding at 9** | One exception separates 9 from 10, so a small lapse can become decisive | 9s whose named exception is trivial or not located |
+| **Too many endpoints** | The text says when they are right, and has a rule of its own in place of 1.2's warning | Endpoints whose cited facts do not meet the three conditions |
+| **Too few scores** | Every value needs support, and the middle sufficiency label is stricter. Low values on I and H are lost first, because a record without real openings no longer supports them. Under the eligibility rules one unsupported axis keeps the whole profile from being scored | `INSUFFICIENT` on axes that the reference panel finds supported (D3 in the handoff) |
+| **Hunting for exceptions, or hiding at 9** | One exception separates 9 from 10, so a small miss can become decisive. The text no longer lets 1 and 9 stand for a narrow record, but evaluators may still use them that way | 1s and 9s whose named exception is trivial or not located |
+| **Steep steps on H** | Last resort or price, small or substantial risk, slight or sufficient reason: one word can move the score by two places or more | Disagreements of two or more that turn on one of these words |
 | **Matching phrases** | Anchors have vivid short names. An evaluator may look for the scene that sounds like one | Rationales that quote an anchor and cite no test |
 | **Precision the evidence lacks** | Every value has a description, so every value looks available | Confident choices between pairs listed in section 9 |
 | **Narrowing the scope until an endpoint fits** | Endpoints depend on the scope | Scopes that leave out a relationship or a period without a reason |
 | **Hidden mixtures** | H and I each order more than one thing, for example purpose and target on H. A single ladder hides which of them placed the character | Equal scores with unrelated rationales |
-| **Length** | The candidate has about 13,200 words. The parts of 1.2 that a scorer uses have about 3,800. It may be read unevenly or crowd out evidence | Weaker citations, or differences by order of axes |
+| **Length** | The candidate has about 16,500 words, up from 13,200 in draft 1.0. The parts of 1.2 that a scorer uses have about 3,000. It may be read unevenly or crowd out evidence | Weaker citations, or differences by order of axes |
 | **A quiet-life slant** | Examples were chosen from ordinary life, to show that 0 and 10 do not need drama. War and crime may be underdescribed | Larger disagreement in violent works |
-| **One author** | A Claude-family session wrote the text, and contexts of the same family reviewed it. Shared blind spots are likely | A gain that appears only for Claude |
+| **One author** | A Claude-family session wrote both drafts, and contexts of the same family checked them. Shared blind spots are likely. The author now also knows every published score | A gain that appears only for Claude |
 | **Broken comparability** | Published values were given without these descriptions | Readers who compare a candidate score with a 1.2 score |
 
-The main trade-off is deliberate. The candidate accepts more text and firmer rules in return for reasons that can be checked. If shorter guidance does as well, the shorter guidance should win. The optional third text in the study design tests this.
+The main trade-off is deliberate. The candidate accepts more text and firmer rules in return for reasons that can be checked. If shorter guidance does as well, the shorter guidance should win. Arm B of the study design tests this. It adds about 320 words to 1.2.
 
 ## 11. What adoption would require
 
@@ -233,9 +395,10 @@ Nothing in this list has been done. Each item would need its own approval.
 | --- | --- |
 | **A blind comparison** | The current policy requires one before the rules change, with a stated reason and a record of disagreements. The [handoff](PACTRIH_CROSS_MODEL_CALIBRATION_HANDOFF.md) designs it. The change to 1.2 on 2026-12-22 was merged under an owner exception to this requirement |
 | **Method version** | A new version declared in the [eligibility protocol](../../methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md), with the scoring protocol rewritten and its fingerprint updated in the release files |
+| **Sufficiency** | The three labels are defined in the eligibility protocol, and screening uses them as well. A stricter middle label would have to apply there too. Otherwise screening would admit axes that scoring then refuses |
 | **Open screenings** | A change of method reopens unscored screenings (`METHOD_CHANGED_RESCREEN`). Published scores keep the version under which they were given |
 | **Published scores** | No automatic change. Whether any row should be reassessed under new rules is a separate decision. Until then two meanings would stand side by side, and readers would have to be told |
-| **Tools and schemas** | The 21 permitted values do not change, so the [scale module](../../../../tools/pactrih_scale.py) stays. A field for "contradicted or not shown" would need a new schema version and a validator change |
+| **Tools and schemas** | The 21 permitted values do not change, so the [scale module](../../../../tools/pactrih_scale.py) stays. Fields for the rival and why it lost, the tests found and the quality of the evidence would need a new schema version and a validator change |
 | **Assessor instructions** | The scheduled prompt and runbook would have to name the new text |
 | **Blind packets** | If the criteria move out of `audits/`, the list of files withheld from evaluators must be checked again. The casebook and this report must stay withheld |
 | **Calibration records** | Comparisons are valid only within one method version. The anchor bank's expected patterns would have to be written again, blind |
@@ -244,7 +407,89 @@ Nothing in this list has been done. Each item would need its own approval.
 
 **One observation on the calibration in force.** The anchor bank marks seven profiles as ready for a blind exercise. On 2026-12-30 only three of them could be used: Fujita Kotone, Hawks and Sensei, each of which has been used once. Rudeus and Regulus are on an evaluation hold. Validation would refuse a new record on Ernst Zimmerman or Erwin Smith, because at least one cited file is not classified as current authority. The queue names Ernst, Rudeus and Regulus as the next three. Nothing was changed here. The owner may want the missing metadata added or other anchors bound.
 
-## 12. Documentary review
+## 12. Reviews and checks
+
+### What became of the review findings
+
+Both reviews examined draft 1.0 in commit `5d157f46`. "Rules" is the [candidate text](PACTRIH_CANDIDATE_RATING_CRITERIA.md), "casebook" the [illustrative casebook](PACTRIH_ILLUSTRATIVE_CASEBOOK.md) and "handoff" the [study design](PACTRIH_CROSS_MODEL_CALIBRATION_HANDOFF.md). A decision number means that the draft contains a working answer and the owner has not decided.
+
+**Automated review**
+
+| Finding | What was done | Where | How it was checked | Open for the owner |
+| --- | --- | --- | --- | --- |
+| Minor hurts lowered H 0, although 1.2 is about serious harm. The change had no decision of its own | Lesser hurts no longer count on H, by accident or on purpose. 0 to 2 are rebuilt around refusing serious harm and real risks of it | Rules, H. Handoff, section 5: a pair that differs only in small, deliberate disappointments | Invented cases. Small promises broken on purpose left 0 at 0. Giving something up to spare someone a small hurt supported no score alone, and 0 once serious harm had been refused as well | 13, independent of 5 |
+| D1 and D7 could be passed by giving no endpoint. No minimum, no measure of missed endpoints, two different standards | One panel is the reference for all texts. Endpoints found and wrong endpoints each have limits, minimum numbers of cases and a rule for empty denominators. Compliance with a text's own rule is reported apart. D7 divides its work between new invented packets and the reserve. Too little evidence gives *cannot tell* | Handoff, sections 3, 9 and 10 | 27 edge cases on paper (section 11 of the handoff). In 2,000 simulated studies a text without endpoints was never referred to the owner | The limits themselves |
+| Sparing a beneficiary never counted as a line | It counts if an effective way was known, open and declined because of the harm. It does not count if the harm would have gained nothing or defeated the aim | Rules, H, "What counts as a line". Casebook, John Paul. Handoff, section 5, "Beneficiary" | Invented cases. Sparing a disciple who would have served as well was a line. Sparing the people whose deaths would have ended the cause was none | 6 |
+
+**Independent comparison**
+
+| Finding | What was done | Where | How it was checked | Open for the owner |
+| --- | --- | --- | --- | --- |
+| Paired comparison of eleven profiles. The basis of "11 of 13 rose" was not named | The comparison was repeated from the data. Direction and distance are reported apart. Section 4 and the summaries now use the latest values: ten of 13 | Sections 1, 3 and 4 | All 42 figures of the table, the R pairs, the 33 declines and the endpoints were reproduced. The printed code was run from this file | None |
+| Third arm in the pilot, constructs settled first | Three arms are required, and B's added text is printed. The decisions that settle a construct come before any freeze | Handoff, sections 2, 6 and 14. Section 8 here | The edge cases include equal arms and a silent 1.2 | 2 to 5, 7, 13 |
+| Measure direction and compression apart | Direction, movement relative to 5, dispersion, noise, and each of 0, 0.5, 1, 9, 9.5 and 10 by itself | Handoff, section 9 | Reading | None |
+| Test both ends of every axis, with stable controls, missed and unsupported endpoints, minimum numbers and separate confirmation | One story for each of the 14 ends in the pilot, three in the main study and two in the confirmation. Further pairs of packets differ in one thing. In the main study 38 such pairs count for both new texts: 18 should move the score and 20 should not. Another 18 rest on the candidate's own rules and count for it alone | Handoff, sections 5, 6 and 10 | A script counts the packets. In a simulation with one story for each end, a text that finds 80% of the shown endpoints failed D1 in a third of the studies. With three stories it almost never did | The size of the study |
+| Vary the amount of evidence apart from its content | Two series of 3, 10 and 30 entries, and ten entries that retell three events | Handoff, section 5 | Reading. The stories stop short of the ends. At an end, a score could only move one way | None |
+| Declining hard cases could buy agreement | Keeping supported axes scored is a condition. Thin records are included. Agreement is compared on cases that both texts scored, and a gain must survive putting the dropped cases back | Handoff, section 9, and D2, D3 and "Two ways to show a gain" in section 10 | Three edge cases. Simulation of the retention rule | The limits |
+| The fallback gave 1 and 9 to narrow records | Removed. Every value needs a feature that is shown. The study tests whether 1 and 9 are still used as a refuge | Rules, section 2. Handoff, D1 | Invented cases. Narrow records were placed between 2 and 8 or left unscored, and never at 1 or 9. R is the exception, because it counts depth | 1 |
+| Record contradicted or not shown, opportunities, quality and uncertainty in structured form | The rules ask for them. In the study, readers code them afterwards for all arms, because a field would teach 1.2's evaluators the candidate's rule. No production schema is changed | Rules, section 5. Handoff, section 3 | Reading | 10 |
+| R: depth apart from frequency, access and reform. Coherent periods where change is lasting | Depth alone decides. A lasting, tested change is reported so that the packet can be divided. **One departure:** until it is divided, the state that governed most of the located choices and most of the time is still scored, because an evaluator who picks the period can pick the score. If none did, the axis is `INSUFFICIENT`. The alternative is to divide the packet before anyone scores it. The handoff has the packet builder do that in the study, on the strength of 1.2's own rule about changed characters | Rules, R and "Conduct that varies or changes". Casebook, Hachiman and John Paul. Handoff, sections 3 and 5 | Invented cases. The same night of self-examination was placed at 9 with and without reform. Two states of equal weight gave `INSUFFICIENT` and a flag | 2, 11 |
+| H: risk against outcome, the Hawks entry, identical decisions with different luck, the floor at 7 | A decision is judged by what was known. Three degrees of risk are defined. The Hawks entry no longer asks for realized harm. A table orders reason, severity and target. A last resort stands at 5. A slight reason that was enough more than once stands at 7 | Rules, H. Casebook, Hawks. Section 8, "H above 4". Handoff, section 5 | Invented cases. The same order was placed at 5 whether people died or luck spared them, and at 7 when no other way had been sought. Repeated cruelty for fun was placed at 7 | 5 |
+| Keep breadth on P and the organizing role on T | Kept. Both sections now say what a narrow record can show | Rules, P and T | Invented cases. A marriage without other people supported no score on P. A life seen only at work stopped at 7 on T | 3, 7 |
+| A: emergencies must be necessary, proportionate and end with the decision handed back | Four conditions. If one fails, the override counts | Rules, A, "Emergency". Handoff, section 5 | Invented cases. A rescue against someone's will that met all four conditions left 10 at 10 | 8 |
+| C: strength and reliability | Both are in the question and in the names of the anchors 3 to 8 | Rules, C | Invented cases. One heroic promise beside many dropped ones was placed at 4, and three serious trials without a loss at 8 | 9 |
+| I: a trivial lapse is not a failed serious manipulation | An attempt is judged by what it was meant to get and would have taken | Rules, I, "Attempts and trifles" | Invented cases. Flattery for a trifle left 0 at 0. A threat for a great gain that failed by chance was placed at 5 | 4 |
+| Hayato meets Obata as well | Corrected. The limit is now that others are met only in dealings about Saki or his debt | Casebook, Hayato | Chapter 4, lines 2978 to 2986, was read again | None |
+| No published score follows from the comparison | None was changed or proposed | — | The change set holds four files | None |
+
+### Checks on draft 2.0
+
+**Does the text say what its author meant?** The author wrote one-line cases about invented people, noted the place meant for each and locked the list. A fresh context then placed every case with nothing but the text. It knew neither the list nor the history of the draft, and it also named every contradiction it met. This was done four times, and the text was corrected after each round. In the fourth round two contexts shared the cases, one taking P, A, C and T and the other R, I and H. None of the five readers had seen the text before.
+
+| | First round | Second round | Third round | Fourth round |
+| --- | ---: | ---: | ---: | ---: |
+| Cases | 62 | 71, of which 24 as before | 31, all new | 158, of which 116 as before |
+| The reader's first choice was the place meant | 62 | 70 | 31 | 158 |
+| Cases for which the reader found that the text also allows another place | 11 | 5 | 7 | 7 |
+| Contradictions and gaps named | 74 | 23 | 38 | 39 |
+
+In the one case that is missing in the second round the reader could not choose between two places. The text did not say how to weigh two states of a character, one with few grave acts and one with many years. It does now. The third reader was asked to search for records on which two passages of the text disagree, and found 38. In 20 of them one of the two passages was the more specific. Every contradiction named led to a change of the text. The same reader named 32 places where the casebook departed from the criteria, and these were corrected too.
+
+**This agreement is weak evidence.** It shows that the text can be read as it was meant. It does not show that the rules are right or that evaluators would agree on real records. The readers belong to the author's model family, the cases are one line long, and whoever wrote them knew the text. Each round still found contradictions that the round before had missed, so others may remain.
+
+**Can the study design be carried out, and could the candidate fail?** Two fresh contexts that had written no part of the design checked it in turn.
+
+- *The first* read it against both reviews and recomputed its figures. It named 40 points: 18 errors, 17 gaps and 5 unclear passages. Among them were situations with two answers, a proven failure that could end as *no decision*, expected directions that came from the candidate and not from 1.2, and steps that would have broken the blinding.
+- *The second* compared the rewritten design and this report with the criteria, the reviews and the rules in force, and ran the printed comparison of section 3 again. It named 49 points: 23 errors, 14 gaps and 12 unclear passages. The gravest concerned the study. The outcome *not needed* could never have occurred. The pairs of S and N were counted under two conditions. The limit for pairs that should stay ignored how far two runs differ by themselves. And the readers of the reference panel would have known after the first packet what the second step asks.
+
+All points led to changes, some of them in another form than proposed. Two changes go further than the findings: the main study now has two stories for each contrast that counts for both new texts, and *Access* and *Reform* are judged by the direction of a shift. The decision rules exist as code. It reproduces 24 of the 27 lines in section 11 of the handoff. The lines on the reserve, on the ambiguous packet and on the shift of R were checked by reading. The simulation in section 10 of the handoff uses the same code.
+
+**Did the corrections hold?** Whoever had named a point also checked what had become of it.
+
+| Check | Points settled | Settled in part | Open | New points |
+| --- | ---: | ---: | ---: | ---: |
+| Third reader, contradictions in the text | 35 of 38 | 3 | 0 | 13 |
+| The same reader, casebook | 32 of 32 | 0 | 0 | 0 |
+| Second reader of the design, handoff and this report | 43 of 49 | 6 | 0 | 14 |
+| Both readers of the fourth round | 37 of 39 | 2 | 0 | 17 |
+
+Most of the new points came from the corrections themselves, and all were worked in. The readers of the fourth round also placed their 158 cases again with the corrected text, and every case stood where it was meant to stand.
+
+**One intended place changed on the way.** A landowner asks himself one night whether he may own people, answers that someone must, and never comes back to it. The author had meant this to be a 7 on R, because nobody had pushed him. The reader showed that the text also allowed a 2. Restating a belief to close a question is not an examination, so the text was corrected toward 2, and the case now stands there. The table of the four rounds counts the place that was first meant.
+
+**The last corrections have been checked by the author alone.** They answer the 17 points from the fourth round and the 14 on the handoff and this report. Going by the earlier rounds, a few of them will have brought new conflicts at the edges.
+
+**Text and figures.** Scripts counted 77 anchors and 70 boundary rules and compared the metadata, tables and links of all four files. They searched the evaluator text for names, version labels and published values and found none. They also recounted the packets, pairs and contexts of the study. The printed comparison in section 3 and the fingerprint command in section 5 were run as they stand in this file.
+
+**Editorial check.** The author read all four files in full, in their assembled form, under section 15.6 of the [handoff contract](../../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md), and went through every later change once more.
+
+- *Names.* The casebook spoke of "a planet" where the source names Westerland (`UNNECESSARY_GENERICIZATION`), and now names it. The entry on Hayato names Obata. An older associate, the men at the bar and the clients stay unnamed, because the readings give no name (`SOURCE_REQUIRED_ANONYMITY`). The people in the examples of the criteria are invented and are known by what they do (`JUSTIFIED_ROLE_REFERENCE`).
+- *Attribution.* The entry on Hawks now keeps apart what Hawks knew and what Dabi changed. One pronoun in the entry on Hachiman could refer to two things (`AMBIGUOUS_REFERENT`) and was replaced. The casebook said that published values stand only in its section 6, although section 4 prints some as well. That is corrected.
+- *Quotations.* All 23 Japanese quotations have their English rendering beside them. Four renderings depend on a choice of words, and a note explains each.
+
+### Documentary review of draft 1.0
+
+What follows describes draft 1.0 and is kept as a record.
 
 **What was done.** The text was read against itself and against 1.2. Nobody scored a character. This is a check of wording and logic, and it says nothing about whether independent evaluators would agree.
 
@@ -291,7 +536,7 @@ Both had survived the author's own checks at least once. The later contradiction
 
 **Continuity with 1.2.** Every statement in the construct table and the reading guides for T and I was compared with the candidate. Each is kept, apart from the differences listed in section 6.
 
-**Editorial check.** The author read the casebook, this report and the handoff in full, in their assembled form, under section 15.6 of the [handoff contract](../../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md).
+**Editorial check of draft 1.0.** The author read the casebook, this report and the handoff in full, in their assembled form, under section 15.6 of the [handoff contract](../../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md).
 
 - *Names.* About thirty places in the casebook called a person "a friend", "a rival" or "a child" although the files establish the name (`UNNECESSARY_GENERICIZATION`). All were replaced. The Producer in *Gakuen Idolmaster*, Overhaul's old boss and two men who speak to Hayato (p.090, p.111) stay unnamed, because the files read for this work give no name (`SOURCE_REQUIRED_ANONYMITY`).
 - *Attribution.* One sentence gave two events around Mumen Rider in the wrong order. One presented a disputed reading of Overhaul's debt as settled. The entry on Hayato did not say that Obata is his lender and the man who warns him about the dose. All three were corrected.
@@ -300,14 +545,20 @@ Both had survived the author's own checks at least once. The later contradiction
 
 ## 13. Acceptance checklist
 
+The checklist is for draft 2.0.
+
 | Requirement | State | Where |
 | --- | --- | --- |
-| Source basis, authority limits and method version established | Met. Basis `0190d9c4`, method 1.2, dataset v38 | Section 2 |
-| The seven constructs preserved, or any change of meaning isolated | Met, with four differences that can be read as changes. Each is a separate decision | Section 6; decisions 2 to 5 |
+| Source basis, authority limits and method version established | Met. Basis `0190d9c4` for draft 1.0 and `79654e7d` for draft 2.0, method 1.2, dataset v38 | Section 2 |
+| The paired comparison reproduced, with its basis named and its limits stated | Met | Section 3 |
+| Every finding of both reviews answered with an edit or a reasoned departure | Met. There is one departure, on characters who change | Section 12 |
+| The draft identified, and its author's knowledge disclosed | Met. Nothing is claimed about writing it before the scores were known | Section 5 |
+| The seven constructs preserved, or any change of meaning isolated | Met, with four differences that can be read as changes. The lower end of H is back at the construct in force | Section 6; decisions 2 to 5, 7 and 13 |
 | All 77 anchors present, neighbours explained, uncertain boundaries flagged | Met. A script counted 77 anchors and 70 boundary rules | Criteria, section 3; section 9 here |
-| 0 and 10 attainable without impossible proof, and never a stand-in for missing evidence | Met in the text. Each axis describes an ordinary life at 0 and at 10. How evaluators will use them is untested | Criteria, sections 2 and 3 |
-| Half-point and confidence rules preserved; no averaging, false precision or composite | Half points: met. Confidence: the labels are kept and a guide is added, which can be dropped | Section 7; decision 12 |
-| Overlaps of P/A/I, C/T, R/H and I/H tested on concepts | Met | Section 12 |
+| 0 and 10 attainable without impossible proof, never a stand-in for missing evidence, and no automatic step to 1 or 9 | Met in the text. Each axis describes an ordinary life at 0 and at 10. How evaluators will use them is untested | Criteria, sections 2 and 3 |
+| A study that can show the proposal to be wrong, unnecessary or longer than it needs to be | Met on paper. Nothing has been built or run | Handoff, sections 2, 10 and 11 |
+| Half-point and confidence rules preserved; no averaging, false precision or composite | Half points: met. Confidence: the labels are kept and a guide is added, which can be dropped. Sufficiency: the labels keep their names and are defined anew, the middle one more strictly. This is marked as a change | Section 7; decisions 1 and 12 |
+| Overlaps of P/A/I, C/T, R/H and I/H tested on concepts | Met for draft 1.0. The rules that draft 2.0 changed do not move a feature from one axis to another | Section 12 |
 | Six priority cases treated with honest limits, no invented details, no new scores | Met. The Reapers can only pose a question, and the series of Yang and Hikigaya are on hold | Casebook, section 3 |
 | Named examples and old ratings kept out of the evaluator text | Met. A script searched for the names and for version labels, and the text was read for them | Criteria |
 | Candidate, rules in force, casebook and study design separate and recoverable | Met. Four new files; 1.2 is unchanged | This folder |
