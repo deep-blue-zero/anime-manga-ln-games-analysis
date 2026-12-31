@@ -38,7 +38,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 5 | [Wang Yangming (Wang Shouren)](subjects/wang-yangming/05_MONOGRAPH.md) | 1472-1529 | No | Closed | 36 | 112 | 39, none rejected; all answered. Closed after two checks and a reading of the repaired wording | Official career 1506-1529: three questions supported (promises and duties, use of people, serious harm), four with limits. The Chuanxilu as thought |
 | 6 | Immanuel Kant | 1724-1804 | No | Integrated | 68 | 107 | 36, none rejected; all answered. Closing check done, 46 of 107 claims corrected; they are being read once more | — |
 | 6 | [Mary Wollstonecraft](subjects/mary-wollstonecraft/05_MONOGRAPH.md) | 1759-1797 | No | Closed | 30 | 108 | 47, none rejected; all answered. Closed after two checks and three readings of the repaired wording | Adult life 1778-1797: two questions supported (persons, promises and duties), three with limits, two without evidence (use of people, serious harm). Two groups of books as thought |
-| 6 | Friedrich Nietzsche | 1844-1900 | No | Integrated | 30 | 108 | 38, none rejected; all answered. Closing check done, 71 of 108 claims corrected; they are being read once more | — |
+| 6 | [Friedrich Nietzsche](subjects/friedrich-nietzsche/05_MONOGRAPH.md) | 1844-1900 | No | Closed | 30 | 108 | 38, none rejected; all answered. Closed after a closing check on all claims and two readings of the repaired wording | The person: self-examination supported, the other six questions with limits. The works: thought only |
 | 7 | Hannah Arendt | 1906-1975 | No | Integrated | 98 | 108 | 44, none rejected; 43 answered, one left open. Closing check running | — |
 | 7 | [Frantz Fanon](subjects/frantz-fanon/05_MONOGRAPH.md) | 1925-1961 | No | Closed | 27 | 107 | 27, none rejected; all answered. Closed after two checks and a reading of the repaired wording | Career 1943-1961: one question supported (ends beyond himself), six with limits. The books as thought |
 
@@ -113,8 +113,8 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@vindications` | Thought | Thought only |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@adult-life-1778-1797` | Agent | Supported with limits |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@later-writings-1793-1798` | Thought | Thought only |
-| Friedrich Nietzsche | `hist:friedrich-nietzsche@published-works-1878-1888` | Thought | Proposed |
-| Friedrich Nietzsche | `hist:friedrich-nietzsche@adult-life-1869-1889` | Agent | Proposed |
+| Friedrich Nietzsche | `hist:friedrich-nietzsche@published-works-1878-1888` | Thought | Thought only |
+| Friedrich Nietzsche | `hist:friedrich-nietzsche@adult-life-1869-1889` | Agent | Supported with limits |
 | Hannah Arendt | `hist:hannah-arendt@life-1933-1975` | Agent | Proposed |
 | Hannah Arendt | `hist:hannah-arendt@eichmann-report-and-answers-1963-1966` | Thought | Proposed |
 | Hannah Arendt | `hist:hannah-arendt@other-published-texts-1941-1977` | Thought | Proposed |
