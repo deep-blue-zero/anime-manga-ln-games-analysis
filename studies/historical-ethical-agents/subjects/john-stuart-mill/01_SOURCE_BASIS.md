@@ -44,7 +44,7 @@ A phase is separated only if it has its own dated evidence of conduct, if Mill's
 
 | Possible phase | Own dated evidence | Different role | Merging hides something | Result |
 | --- | --- | --- | --- | --- |
-| East India Company, 1823-1858 | Weak at present. The testimony of 1852, the petition of 1858, one letter of 1845 about a despatch and returns he certified were read. The political despatches, which are the main record, were not | Yes | Probably | Not opened. To be reconsidered once the despatches, or the thesis built on them (S33), can be read |
+| East India Company, 1823-1858 | Weak at present. The testimony of 1852, the petition of 1858, one letter of 1845 about a despatch and returns he certified were read. They show what he said and defended as an official. The political despatches, which are the main record of what he did in particular cases, were not read | Yes | Probably | Not opened. To be reconsidered once the despatches, or the thesis built on them (S33), can be read |
 | Parliament, 1865-1868 | Yes, in Hansard and letters | Yes | Little. His positions on women, Ireland and Jamaica run on before and after his term | Rejected |
 | Young Benthamite, 1823-1830 | Thin and mostly retrospective | Partly | Not shown | Rejected |
 | Marriage and household, 1830-1858 | Yes | No, it is a sphere of life and not a period | It would split one person by topic | Rejected |
@@ -65,7 +65,7 @@ Each record gives class, access grade, edition and address, witness family (Sect
 
 **MIL-S04.** F. A. Hayek, *John Stuart Mill and Harriet Taylor* (Chicago and London, 1951). P1 and P3 for the letters printed, SC for the commentary. ORIGINAL. https://archive.org/details/johnstuartmillha00mill. Families F1 and F5. The most important source for the family quarrel, because it prints the sisters' and the brother's side. Hayek leaves out some household letters as unsuitable for print.
 
-**MIL-S05.** *On Liberty* (1859). P1. ORIGINAL. Project Gutenberg 34901, https://www.gutenberg.org/ebooks/34901, from the Walter Scott printing. Family F1. A philosophical essay for general readers. The dedication credits Harriet Taylor with a share in it, and the *Autobiography* (ch. 7) calls it "more directly and literally our joint production than anything else which bears my name".
+**MIL-S05.** *On Liberty* (1859). P1. ORIGINAL. Project Gutenberg 34901, https://www.gutenberg.org/ebooks/34901, from the Walter Scott printing. Family F1. A philosophical essay for general readers. The dedication credits Harriet Taylor with a share in it, and the *Autobiography* (ch. 7) calls it "more directly and literally our joint production than anything else which bears my name". Mill says there that after her death he made "no alteration or addition to it", which bears on the date of its notes. Note 10 to chapter 2, on the English response to the rising of 1857, was missed until the third check (C108).
 
 **MIL-S06.** *Utilitarianism*. P1. ORIGINAL. Project Gutenberg 11224, https://www.gutenberg.org/ebooks/11224, from the seventh edition (Longmans, 1879). Family F1. First printed in *Fraser's Magazine* in 1861 for educated readers.
 
@@ -73,11 +73,11 @@ Each record gives class, access grade, edition and address, witness family (Sect
 
 **MIL-S08.** *The Subjection of Women* (1869). P1. ORIGINAL. Project Gutenberg 27083, https://www.gutenberg.org/ebooks/27083, from the Longmans printing of 1869. Family F1. Mill says that his stepdaughter contributed ideas and passages.
 
-**MIL-S09.** *Principles of Political Economy*, abridged by J. Laurence Laughlin (New York: Appleton, 1885). P1, limited. ORIGINAL. Project Gutenberg 30107, https://www.gutenberg.org/ebooks/30107. Family F1. A college textbook in which an American economist cut and annotated the work. It is used only for passages printed as Mill's, and never to show that Mill left something out.
+**MIL-S09.** *Principles of Political Economy*, abridged by J. Laurence Laughlin (New York: Appleton, 1885). P1, limited. ORIGINAL. Project Gutenberg 30107, https://www.gutenberg.org/ebooks/30107. Family F1. A college textbook in which an American economist cut and annotated the work. It is used only for passages printed as Mill's, and never to show that Mill left something out. Its note 345 prints the remark on the opium revenue (C023), which was missed until the third check. The full text is S55.
 
-**MIL-S10.** *A System of Logic*, eighth edition (New York, 1882). P1. ORIGINAL. Project Gutenberg 27942, https://www.gutenberg.org/ebooks/27942. Family F1. Book VI, chapter 5, on the science of character, was read for background. No claim rests on it.
+**MIL-S10.** *A System of Logic*, eighth edition (New York, 1882). P1. ORIGINAL. Project Gutenberg 27942, https://www.gutenberg.org/ebooks/27942. Family F1. Book VI, chapter 5, on the science of character, was read for background. The third check opened the first edition, printed while Mill was in the Company's service, for Book IV, chapter 5, § 3 (p. 269; C106) and Book VI, chapter 8, § 3 (pp. 553-558; C090): *A System of Logic*, 2 vols. (London: John W. Parker, 1843), vol. II, https://archive.org/details/systemoflogicrat02millrich.
 
-**MIL-S11.** *The Negro Question*, *Fraser's Magazine* 41 (January 1850), pp. 25-31. P1. ORIGINAL. https://archive.org/details/sim_frasers-magazine_1850-01_41_241. Family F1. An unsigned letter to the editor against Carlyle. The first printing was read. Richards (S31) identifies it as Mill's from the *Collected Works*.
+**MIL-S11.** *The Negro Question*, *Fraser's Magazine* 41 (January 1850), pp. 25-31. P1. ORIGINAL. https://archive.org/details/sim_frasers-magazine_1850-01_41_241. Family F1. A letter to the editor against Carlyle, signed "D." The first printing was read. Richards (S31) identifies it as Mill's from the *Collected Works*.
 
 **MIL-S12.** *A Few Words on Non-Intervention* (1859), in *Dissertations and Discussions* III (New York: Holt, 1882). P1. ORIGINAL. https://archive.org/details/dissertationsdis03mill. Family F1. A reprint of the essay in *Fraser's Magazine* for December 1859. Changes between the two printings were not checked.
 
@@ -91,7 +91,7 @@ Each record gives class, access grade, edition and address, witness family (Sect
 
 **MIL-S15.** House of Lords Select Committee on Indian Territories, *Report and Minutes of Evidence*, session 1852; Mill's evidence of 21 and 22 June, questions 2912 to 3176. P2. ORIGINAL. https://archive.org/details/dli.csl.7143. Family F2. Oral answers taken down at the time. The print says that he was "called in, and examined" and does not say that he was sworn. Mill was a company official speaking for the renewal of his employer's charter. The print is damaged at question 3116, which S50 prints in full.
 
-**MIL-S16.** East India Company, *Memorandum of the Improvements in the Administration of India during the Last Thirty Years, and the Petition of the East-India Company to Parliament* (London: W. H. Allen, 1858). P2. ORIGINAL. https://archive.org/details/memorandumimpro00compgoog. Family F2. The petition was Mill's draft by the testimony of Thornton and Bain. The Memorandum is anonymous. Bain says that Mill drew up "several other documents" for the Directors at this time (S21, p. 101), Mill told Villari that he had been no stranger to the Company's papers (S02, vol. I, p. 207), and Lederman cites the Memorandum as his (S36, p. 935). No first-hand witness names it, so it is treated here as the work of the office Mill headed, with his authorship of some or all of it probable (C023, C075). Both are advocacy.
+**MIL-S16.** East India Company, *Memorandum of the Improvements in the Administration of India during the Last Thirty Years, and the Petition of the East-India Company to Parliament* (London: W. H. Allen, 1858). P2. ORIGINAL. https://archive.org/details/memorandumimpro00compgoog. Family F2. The petition was Mill's draft by the testimony of Thornton and Bain. The Memorandum is anonymous. Bain says that Mill drew up "several other documents" for the Directors at this time (S21, p. 101), Mill told Villari that he had been no stranger to the Company's papers (S02, vol. I, p. 207), and Lederman cites the Memorandum as his (S36, p. 935). One sentence, on the man who "will even forswear himself to screen the man who has robbed him" (p. 40), returns almost word for word in *Representative Government*, ch. 1 (S07). Two other parallels carry little weight. The phrase on the lost rights of the Bengal ryots (pp. 5-6) is a quotation both here and in the essay of 1871 (S56, p. 159), and opium sold for "its weight in silver" (p. 22) is hearsay in the *Principles* (S55, vol. II, p. 403 note). No first-hand witness names the paper, so it is treated here as the work of the office Mill headed, with his authorship of a good part of it probable (C023, C075). Both are advocacy.
 
 **MIL-S17.** Hansard, House of Commons, speeches and questions by Mill. P2. ORIGINAL. https://api.parliament.uk/historic-hansard/. Family F3. Many speeches are reported in the third person, so exact wording is the reporter's. Parts of the later prepared speeches were Helen Taylor's by Mill's own account, and he does not say which. The debates read closely are:
 
@@ -108,6 +108,7 @@ Each record gives class, access grade, edition and address, witness family (Sect
 | 20 May 1867, vol. 187 | Women's franchise | `1867/may/20/clauses-3-4-progress-may-17` |
 | 14 June 1867, vol. 187 | Petition on Fenians and Indian reprisals | `1867/jun/14/resolution` |
 | 2 July 1867, vol. 188 | Martial law | `1867/jul/02/martial-law-charge-of-the-lord-chief` |
+| 12 August 1867, vol. 189 | Government of India, councils and written reasons (read at the third check) | `1867/aug/12/committee` |
 | 12 March 1868, vol. 190 | State of Ireland | `1868/mar/12/adjourned-debate` |
 | 21 April 1868, vol. 191 | Capital punishment | `1868/apr/21/committee` |
 | 22 June 1868, vol. 192 | Government of India Bill | `1868/jun/22/government-of-india-act-amendment-bill` |
@@ -148,9 +149,9 @@ Each record gives class, access grade, edition and address, witness family (Sect
 
 **MIL-S32.** J. Connolly, *Re-Reading Morant Bay*, *Law and History Review* 41 (2023), 193-216. SC. ORIGINAL. https://doi.org/10.1017/S0738248022000578. Family F11. Holds that legal argument in Britain pushed Jamaican grievances out of view.
 
-**MIL-S33.** A. Dalkin, *John Stuart Mill and the East India Company 1848 to 1858*, PhD thesis, University of Oxford, 2025. SC. ABSTRACT only. https://doi.org/10.5287/ora-wxo4vzbqe. Family F11. The only work found that rests on Mill's own political despatches of 1848-1858. Its files are not public. It can support nothing beyond what its abstract says.
+**MIL-S33.** A. Dalkin, *John Stuart Mill and the East India Company 1848 to 1858*, PhD thesis, University of Oxford, 2025. SC. ABSTRACT only. https://doi.org/10.5287/ora-wxo4vzbqe. Family F11. The only work found that rests on Mill's own political despatches of 1848-1858. Its files are not public. It can support nothing beyond what its abstract says. The abstract gives these despatches to Mill "with a high degree of certainty" and names lapse among their subjects.
 
-**MIL-S34.** M. Tunick, *Tolerant Imperialism: John Stuart Mill's Defense of British Rule in India*, *Review of Politics* (2006). SC. ABSTRACT only. https://doi.org/10.1017/s0034670506000246. Family F11.
+**MIL-S34.** M. Tunick, *Tolerant Imperialism: John Stuart Mill's Defense of British Rule in India*, *Review of Politics* (2006). SC. ABSTRACT only. https://doi.org/10.1017/s0034670506000246. Family F11. Holds that Mill was a tolerant imperialist and "does not think the principle of liberty is waived for the uncivilized".
 
 **MIL-S35.** K. Smits, *John Stuart Mill on the Antipodes: Settler Violence against Indigenous Peoples and the Legitimacy of Colonial Rule*, *Australian Journal of Politics and History* (2008). SC. ABSTRACT only. https://doi.org/10.1111/j.1467-8497.2008.00480.x. Family F11.
 
@@ -176,7 +177,7 @@ The audit found most of these. All were opened and read at the passages cited.
 
 **MIL-S45.** Mill to Henry Reeve, India House, September 1845, with an extract from a second letter, printed in Reeve's preface to Philip Meadows Taylor, *The Story of My Life*, 3rd ed. (Edinburgh and London: Blackwood, 1878), pp. ix-xi. P1 for the letters, R1 for Reeve's account. ORIGINAL. https://archive.org/details/b28709664. Family F1; Reeve belongs to F4. The day of the first letter is unclear in the scan. It is the only text found in which Mill speaks of a particular political despatch as his own while in office. Reeve printed it to honour Taylor.
 
-**MIL-S46.** House of Lords Select Committee on Indian Territories, session 1852-1853, *Appendix D*, petitions, pp. 178-250. P3. ORIGINAL. https://archive.org/details/indian-territories-report-from-the-select-committees-of-the_1853_2. Family F9 for the Indian petitions; the two European petitioners are independent of it. The petitions used are those of G. J. Gordon (p. 180), C. H. Cameron (pp. 181-182, dated 18 May 1852), the Madras Native Association (pp. 187-188), Rungo Bapojee for the claimant to Satara (pp. 188-191), the Bombay Association (from p. 228) and the British Indian Association of Bengal (from p. 246). A petition is certain evidence for what the petitioners said and one side's evidence for what happened. None names Mill. The list of dates is damaged. As far as it can be matched, the Indian petitions were presented between December 1852 and April 1853, after Mill had given evidence.
+**MIL-S46.** House of Lords Select Committee on Indian Territories, session 1852-1853, *Appendix D*, petitions, pp. 178-250. P3. ORIGINAL. https://archive.org/details/indian-territories-report-from-the-select-committees-of-the_1853_2. Family F9 for the Indian petitions; the two European petitioners are independent of it. The petitions used are those of G. J. Gordon (p. 180), C. H. Cameron (pp. 181-182, dated 18 May 1852), the Madras Native Association (pp. 187-188), Rungo Bapojee for the claimant to Satara (pp. 188-191), the Bombay Association (from p. 228) and the British Indian Association of Bengal (from p. 246). A petition is certain evidence for what the petitioners said and one side's evidence for what happened. None names Mill. The list of petitions (p. 178) gives the dates on which they were presented: Gordon's on 11 May and Cameron's on 21 May 1852, before Mill gave evidence, and the Indian petitions between 2 December 1852 and 7 April 1853, after it.
 
 **MIL-S47.** Royal Commission upon the Administration and Operation of the Contagious Diseases Acts, *Report and Minutes of Evidence* (London, 1871), 45th day, 13 May 1871, questions 19,990 to 20,101, pp. 728-735. P2. ORIGINAL. https://archive.org/details/b21365945. Family F3, as an official shorthand record. Mill's whole evidence was read. It is his own speech under questioning, and so the best evidence for his view of the Acts.
 
@@ -186,7 +187,7 @@ The audit found most of these. All were opened and read at the passages cited.
 
 **MIL-S50.** *Calcutta Review* 18 (December 1852), "The Government of the East India Company: The Lords' Report", pp. 440-486 read in part, unsigned. P3. ORIGINAL. https://archive.org/details/calcuttareview18univ. Family F10. An Anglo-Indian journal that respected Mill's evidence and corrected his low opinion of the press in India. It prints question 3116 undamaged.
 
-**MIL-S51.** Caroline Fox, *Memories of Old Friends* (London: Smith, Elder, 1883), entries of March and April 1840. P3. ORIGINAL. https://archive.org/details/memoriesoldfrie00millgoog. Family F4. The journal of a young Quaker who met the Mill family daily while Henry Mill was dying at Falmouth. She admired Mill. Her entries were edited for print after her death.
+**MIL-S51.** Caroline Fox, *Memories of Old Friends* (London: Smith, Elder, 1883), entries of March and April 1840; appendix, letters from Mill to her brother Robert Barclay Fox, 1840-1843, of which that of 6 May 1841 (p. 426) is used. P3, and P1 for the letters. ORIGINAL. https://archive.org/details/memoriesoldfrie00millgoog. Family F4, and F1 for the letters. The journal of a young Quaker who met the Mill family daily while Henry Mill was dying at Falmouth. She admired Mill. Her entries were edited for print after her death.
 
 **MIL-S52.** *Thoughts on Parliamentary Reform* (1859), in *Dissertations and Discussions* IV (New York: Holt). P1. ORIGINAL. https://archive.org/details/dissertationsdis04mill. Family F1. Used only for the sentence behind the placard of 1865 (p. 48).
 
@@ -194,15 +195,25 @@ The audit found most of these. All were opened and read at the passages cited.
 
 **MIL-S54.** A. W. Humphrey, *Robert Applegarth: Trade Unionist, Educationist, Reformer* (Manchester and London, 1913), pp. 251-254. SC. ORIGINAL. https://archive.org/details/cu31924003755679. Family F11. Used for the proposal by one member of the Commission of 1871 that women subject to the Acts be heard.
 
+### 3.7 Sources added at the third check
+
+**MIL-S55.** *Principles of Political Economy, with Some of Their Applications to Social Philosophy*, first edition, 2 vols. (London: John W. Parker, 1848). P1. ORIGINAL. https://archive.org/details/fp0135_1 and https://archive.org/details/fp0135_2. Family F1. Printed while Mill was in the Company's service. The passages used were compared with the seventh edition (London: Longmans, 1871), https://archive.org/details/principleseconom01milluoft and https://archive.org/details/principleseconom02milluoft, which is named where it is cited. Of the editions between, the first volumes of the second (1849, https://archive.org/details/principlespolit03millgoog), the third (1852, https://archive.org/details/in.ernet.dli.2015.180869) and the fourth (1857, https://archive.org/details/in.ernet.dli.2015.217944) were opened, for the pages on Bengal and Ireland only. The fifth and sixth were not opened. The sentence on "international morality" (vol. II, p. 403) stands in quotation marks because Mill takes it from his own *Essays on Some Unsettled Questions of Political Economy* (1844). It was found there, in Project Gutenberg 12004, https://www.gutenberg.org/ebooks/12004.
+
+**MIL-S56.** *Maine on Village Communities*, *Fortnightly Review*, May 1871, in *Dissertations and Discussions* V (New York: Holt), pp. 143-168. P1. ORIGINAL. https://archive.org/details/dissertationsdis05mill. Family F1. A review of lectures by Henry Maine, to whom Mill had written on the same subject in 1869 (C030, C101). It stands in the same volume as S13. The magazine printing was not compared.
+
+**MIL-S57.** *Dissertations and Discussions* I (London: John W. Parker, 1859): *Bentham* (August 1838; C092) and an Appendix taken from articles of July and October 1835 (pp. 467-474; C090). P1. ORIGINAL. https://archive.org/details/dissertationsand01milluoft. Family F1. First printed in the *London and Westminster Review* and the *London Review*, and read here in his own reprint. Its preface says that he had tried to clear out what he had "altogether ceased to think true" and had otherwise left the papers as they were. The first printings were not compared.
+
+Claims C106 and C107 rest on printed books and an essay and are placed with the historical agent. What makes them relevant is who published them and when: a servant of the Company in 1843 and 1848, and a former one in 1871.
+
 ## 4. Witness families
 
 | Family | Members | What it can and cannot confirm |
 | --- | --- | --- |
-| F1, Mill himself | S01-S14, S42, S44, S52, and his letters in S04 and S45 | Certain for what he wrote. One witness, however many volumes, for what he did and why |
+| F1, Mill himself | S01-S14, S42, S44, S52, S55, S56, S57, and his letters in S04 and S45 | Certain for what he wrote. One witness, however many volumes, for what he did and why |
 | F2, Company and official record | S15, S16, S48 | Independent of the *Autobiography*, but Mill produced or shaped the first two. S48 shows what passed through his office |
 | F3, parliamentary reporters | S17, S18, S19, S47 | Independent record of what was said in the House and before the Commission of 1871 |
 | F4, friends' memorials and diaries | S20, S21, S22, S51, Reeve in S45 | Partly independent. Thornton, Bain and Fox report things they saw. The first two had read or heard Mill's own version of much else |
-| F5, family | Letters of Mary Colman, Clara Mill and George Mill in S04; Mary Taylor's note in S02 | Independent and adverse on the quarrel. Mary Taylor descends from Harriet Taylor and read the papers later |
+| F5, family | Letters in S04 of his sisters Mary Colman, Clara Mill and Harriet Mill and his brother George; Mary Taylor's note in S02 | Independent and adverse on the quarrel. Mary Taylor descends from Harriet Taylor and read the papers later |
 | F6, Eyre's defenders | S25, S26 | Hostile on Jamaica, and so valuable when they agree on facts |
 | F7, Jamaica Royal Commission | S27, and the figures used in S17, S25, S31 and S32 | Every number of dead and flogged goes back to this one inquiry |
 | F8, the quarrel of 1873 | S22, S23, and the obituary studied in S38 and S39 | Every account of the arrest descends from here |
@@ -216,7 +227,7 @@ Families say who drew on whom. Parties say who had the same reason to praise or 
 | --- | --- | --- |
 | Mill and his circle | Mill, Harriet and Helen Taylor, Thornton, Bain, Millicent Fawcett, Holyoake, Christie, Caroline Fox, Reeve | His good name. Bain is the most willing to find fault |
 | The Company | S15, S16, S48 | The renewal and defence of its rule. Mill spoke for it until 1858, so it is not independent of him on Indian policy |
-| His mother's household and Harriet's granddaughter | Mary Colman, Clara and George Mill; Mary Taylor | Injured or adverse on the quarrel of 1851 |
+| His mother's household and Harriet's granddaughter | Mary Colman, his sisters Clara and Harriet, George Mill; Mary Taylor | Injured or adverse on the quarrel of 1851 |
 | Eyre's defenders and the ministers of 1866-1868 | S25, S26, Disraeli and the Attorney General in S18 | The conduct of officials in Jamaica |
 | The Jamaica Committee and its friends | S27, the Committee's address in S25 | The prosecution |
 | Indian petitioners and writers | S24, S29, S46 | Restoration, office or redress; mostly propertied and educated men |
@@ -233,6 +244,8 @@ Nearly all the evidence is in English and was read in English. Marx was read in 
 Passages were chosen because they could change the account of Mill in either direction. The reading followed five questions: who was left outside the principle of liberty; what Mill did in office toward such people; whether he paid any price for his commitments; how he behaved toward those close to him or below him; and whether he ever turned his own arguments on himself.
 
 For the letters, Elliot's second volume was searched by correspondent and topic, and the letters cited were read whole. The first volume and the *Earlier Letters* were sampled more lightly. For Parliament, the pages of 38 debates in which Mill spoke were downloaded, and those in the table above were read closely. Speeches on finance, London government and bankruptcy were passed over. *Examination of Sir William Hamilton's Philosophy*, *Auguste Comte and Positivism*, the inaugural address at St. Andrews and *Three Essays on Religion* were not used.
+
+Statements that nothing was found rest on searches by word, in scans that contain errors. Up to the second check these covered the two volumes of letters of 1910, the letters in Hayek's volume, the *Autobiography* and the debates in the table above. The third check searched the *Logic*, the *Principles*, *On Liberty*, *Utilitarianism*, *Representative Government*, *The Subjection of Women*, *Auguste Comte and Positivism*, the five volumes of *Dissertations and Discussions*, the *Earlier Letters* and the saved speeches for India, Bengal, natives, Jamaica and freed people. It searched the *Principles* also for rulers, wages, Irish land, women, the poor and colonies, and the *Logic* and the first volume of *Dissertations and Discussions* for rulers. It found passages that all earlier readings had missed (C090, C101, C106 to C108). The other works were not searched for those subjects. The fourth check took the statements that nothing was found on other subjects. For each it searched the saved letters and those works, speeches and memoirs of friends that might bear on it. The subjects were hanging, regret and admitted faults, the break with his family, Ireland, the vote in Jamaica, colonial land, clerks and servants, the crisis of 1826 and the letters written by Helen Taylor. Five texts by Mill came to light, in volumes already on the list (C038, C044 with C086, C052, C060, C062).
 
 ## 7. Evidence from people subject to Mill's decisions
 
@@ -265,11 +278,11 @@ Where nothing was found, the matter is recorded as untested. Servants, clerks an
 
 ## 9. Where the evidence is thin
 
-The ledger holds 105 claims. Of these, 42 were added at synthesis and were tested in the closing check (04, Part D). A second check read the sixteen that it corrected once more, with ten others, and corrected further wording in both groups (04, Part E). Respect for persons and for their own choices is well covered. Three questions have less behind them.
+The ledger holds 108 claims. Of these, 42 were added at synthesis and were tested in the closing check (04, Part D). A second check read the sixteen that it corrected once more, with ten others, and corrected further wording in both groups (04, Part E). A third check opened 93 claims at source and added three, C106 to C108 (04, Part F). A fourth opened again the 62 that the third had corrected or added and the twelve that it had left, and closed the dossier (04, Part G). Respect for persons and for their own choices is well covered. Three questions have less behind them.
 
-- **Self-examination.** Mill changed his mind in public about wages and in practice about Ireland and hanging. In 1871 he accepted a correction on the law. No text was found in which he examines his service to the Company or his conduct toward his family as possible faults. The *Autobiography* was the natural place for both, so its silence is worth noting, but it is a selective text and he may have written elsewhere.
+- **Self-examination.** Mill changed his mind in public about wages, though he left his textbook as it was (C015), and in practice about Ireland and hanging. In 1871 he accepted a correction on the law. No text was found in which he examines his service to the Company or his conduct toward his family as possible faults. The *Autobiography* was the natural place for both, so its silence is worth noting, but it is a selective text and he may have written elsewhere. He did name faults of British rule in India, in 1843, 1848, 1859, 1868 and 1871, and put them down to ignorance, to the nation or to the Government (C027, C101, C106, C107).
 - **Use of people as means.** The evidence is mostly institutional: a petition, a revenue, a tactic in a campaign. Few personal cases were found, and none has been stretched to fill the gap.
-- **Harm accepted for an end.** For India the question turns on despatches that were not read. No open source assigns particular political despatches to him, and nothing in this dossier fills that gap by inference from *On Liberty* or *Representative Government*.
+- **Harm accepted for an end.** For what he did in particular cases in India the question turns on despatches that were not read. What he said, defended and later approved can be read. Apart from one of 1845, no open source assigns a particular political despatch to him. The reply of 1850 on Satara is probably his draft, and its text was not read (C068). Nothing in this dossier fills that gap by inference from *On Liberty* or *Representative Government*.
 
 ## 10. Leads not opened
 
@@ -279,7 +292,7 @@ None of these supports any claim. A specialist would probably open the first fou
 2. Dalkin's thesis (S33) in full.
 3. *Collected Works* XXX, *Writings on India*.
 4. L. Zastoupil, *John Stuart Mill and India*; M. Moir, D. Peers and L. Zastoupil, eds., *J. S. Mill's Encounter with India*; R. J. Moore on Mill at the East India House.
-5. Rungo Bapojee's papers and the parliamentary papers on Satara (among them No. 669 of 1850), for the case behind the petition in S46 and the home despatch of 10 July 1850 that it cites.
+5. Rungo Bapojee's papers and the parliamentary papers on Satara (among them No. 669 of 1850), for the case behind the petition in S46 and the home despatch of 10 July 1850 that it cites, which Mill probably drafted.
 6. The report and evidence of the Jamaica Royal Commission, 1866, read directly.
 7. R. W. Kostal, *A Jurisprudence of Power*; B. Semmel, *The Governor Eyre Controversy*; C. Hall, *Civilising Subjects*.
 8. B. Kinzer, A. Robson and J. Robson, *A Moralist In and Out of Parliament*.
