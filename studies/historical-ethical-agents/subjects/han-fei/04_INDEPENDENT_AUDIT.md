@@ -693,3 +693,51 @@ By `wc -w`: file 05 had 10,003 words and has 10,001. File 01 went from 10,540 to
 Borderline cases are HAN-C008, classed as material, and HAN-C012 and HAN-C033, classed as precision. If both of these were counted as material, three of 75 would be. In five of the twenty the ledger entry was right and only the wording of other files had to change. No `statement` of a claim and no grade of certainty was changed.
 
 One claim in 75 needed a material correction, which is less than a quarter. The verdict is **CLOSED**. HAN-C008 and HAN-C019 stay `DISPUTED`. HAN-C003, C006, C007, C009, C010 and C063 are `CONTESTED` as well, and HAN-C015, C017 and C064 are `UNRESOLVED`. Nobody else has checked the corrections made here.
+
+## Part F. Reading of repaired wording, 31 December 2026
+
+This reading was made by a context that took no part in the research, the audit, the synthesis or the two checks. It belongs to the same model family. Parts A to E stand as they were.
+
+### F1. What was read
+
+The files before and after the second check were compared word by word. The list agrees with E3 and E4: HAN-C001, C008, C012, C016, C017, C029, C030, C031, C033, C034, C035, C042, C048, C058, C060, C064, C068, C069, C070 and C074. Sentences reworded in passing rest on five more: HAN-C007, C019, C020, C041 and C066. Two were added: HAN-C056, whose sentence in 05 §7.6 stands beside a changed one, and HAN-C051, which 05 §9 joins to the memorial. That makes 27.
+
+Entry, revision and the sentences of files 05 and 06 were set against the source, opened again with its surroundings: the Chinese reading text beside Harbsmeier's translation, both old editions at 36.45a-47a and 44.11a-12a, every 韓 in the core, *Shiji* 6, 63 and 130, *Fayan* 6, the *Zhanguo ce* (Qin 5), the notice of 1779, and the pages cited from Pines, Goldin, Sarkissian, Graziani, Utaguchi and Emmerich.
+
+### F2. What was changed
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| HAN-C008 | Rong "found others' work in it mixed with Han Fei's own" gives one of two senses of what Takeuchi reports. The entry took it for a judgement on the memorial | Rong "found works by others, connected with Han Fei's own, mixed into it". Which of the three papers is meant is not reported | HAN-S53 pp. 100-101 n. 7: 本人の作品に関連する他人の作品が混入しているもの. Entry; 05 §4.2; 01 §4.3 |
+| HAN-C008 | "He pleaded for his state" gives one of the two readings of the memorial | "He argued against an attack on his state" | 2.1a-12a. Entry; 06 §2; likewise 01 §2 and 02 §11.1 |
+| HAN-C008 | That the reply names him stood as Pines' reason for calling the memorial his | It is his reason for finding clear clues in the chapter | HAN-S34 p. 101. 01 §4.3 |
+| HAN-C012 | "Sneers at a man's birth" is harsher than the tale | He "holds a man's birth against him" | *Zhanguo ce*, Qin 5: to consult such a man is 非所以厲群臣也 ("no way to encourage the ministers"). 05 §4.3 |
+| HAN-C048 | 39.6a was quoted without its speaker | The second speaker of chapter 39 is named, and the dispute about him | 39.6a opens with 或曰 ("someone says"). 06 §4, A |
+| HAN-C048 | Chapters 49 and 50 were said to hold one objection | An opposing case is stated in three places, and each time answered and not granted | 49.20a-22a, 50.11a-12a, 50.42a-44a. Entry; 06 §4, R |
+| HAN-C051 | "Why he should plead for Han at all" gives one of the two readings | "Why he should ask that Han be spared" | 2.1a-12a. Entry; 05 §9 |
+| HAN-C056 | The six ministers of chapter 44 were "ready to die for speaking out". The ground on which the chapter rejects them was missing | They "remonstrated to prevail over their rulers and were ready to die for it" | 44.11a: 疾爭強諫以勝其君, the same in both old editions. Entry; 05 §7.6; 02 §5.3 |
+| HAN-C064 | His repeated remonstrance was set against chapter 44, which "has no use for those who persist" | The chapter has no use for those who, when not heard, 陵其主以語 ("overbear their lord with words"). That is not reported of him | 44.11a; *Shiji* 63: 數以書諫韓王. Entry; 02 §11.1 |
+| HAN-C064 | "Pleads openly for Han" gives one of the two readings | "Asks openly that Han not be attacked" | 2.1a-12a. Entry |
+
+No `statement` and no grade was changed. The sentences on who has checked the dossier were brought up to date in 01 and 02 (introductions) and in 06 (§§6 and 8).
+
+### F3. What stood
+
+The wording of the other 21 claims stood. HAN-C008 and HAN-C019 stay `DISPUTED`, with both readings in their own terms. The sentences of file 05 that carry the thesis (§§1, 7.9, 11 and 12) say what the ledger now says. "The plea" was left as a heading and as a name for the memorial, because 05 §4.2 sets out both readings.
+
+### F4. What could not be opened
+
+Rong's study (韓非著作考, named in HAN-S53 n. 7) was looked for on 31 December 2026 in the Internet Archive, Chinese Wikisource, CiNii, J-STAGE, OpenAlex and Bing. No copy was found, so the sense of Takeuchi's report stays open. DuckDuckGo and a second request to OpenAlex were refused. Kimura, Takeuchi and Lundahl were again read only through others.
+
+### F5. Wording that only its writer has read
+
+*Claims.* Six: HAN-C008, C012, C048, C051, C056 and C064. In the ledger these are the fields named at the end of each `revision`.
+
+*Sentences.*
+
+- 05: §4.2 (Rong), §4.3 (birth), §7.6 (the six ministers), §9 (the plea, end).
+- 06: §2, C, For (the memorial); §4, A, For (the second speaker) and R (chapters 49 and 50 alone); §6, last item; §8, end.
+- 01: introduction, end; §2 (chapters 1 and 2); §4.3, chapter 2.
+- 02: introduction, end; §5.3 (the six ministers); §11.1, first two rows.
+
+By `wc -w`, file 05 had 10,001 words and has 10,012.

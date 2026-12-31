@@ -59,7 +59,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* The whole question.
 
 **C: NOT_SUPPORTED.**
-- *For.* He went to Qin as envoy of the king of Han while Han was under attack (HAN-C065). If the memorial is his, he pleaded for his state at a court that could hold him (HAN-C008). He is said to have advised a king who did not listen, several times (HAN-C005, weak), to have planned with a king of Han against Qin (HAN-C007, contested), and to have refused to give up a dangerous course (HAN-C016, weak).
+- *For.* He went to Qin as envoy of the king of Han while Han was under attack (HAN-C065). If the memorial is his, he argued against an attack on his state at a court that could hold him (HAN-C008). He is said to have advised a king who did not listen, several times (HAN-C005, weak), to have planned with a king of Han against Qin (HAN-C007, contested), and to have refused to give up a dangerous course (HAN-C016, weak).
 - *Against or limiting.* The memorial describes Han as already subject (HAN-C010). An opponent says that it served his own standing as well (HAN-C011). The charge that he offered up his own state rests on a chapter that cannot be assigned to him (HAN-C017).
 - *Witnesses.* One family for the embassy. Everything that would show a motive is disputed or weak.
 - *Room to act otherwise.* Unknown. Many advisers served foreign rulers, so another course was possible in general. No source says whether he could have declined this mission.
@@ -141,7 +141,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Limit.* Reasons of order and reasons of regard for persons are seldom separated in the text. A judgement would have to say how it tells them apart.
 
 **A: SUPPORTED.**
-- *For.* A minister who is not heard may keep at a distance or hold his rank light (36.45a, 36.47a). What a man has first declined is "given by the people" (39.6a). An officer who acts against the law gives way to commoners (HAN-C032, 36.67a). In a tale without comment a man will not vouch for his lord's false tripod, because he values his good faith (23.57a-58a). The second speaker of chapter 39 holds that a deserved penalty may wait without harm if it does not go against people's hearts (39.24a).
+- *For.* A minister who is not heard may keep at a distance or hold his rank light (36.45a, 36.47a). An officer who acts against the law gives way to commoners (HAN-C032, 36.67a). In a tale without comment a man will not vouch for his lord's false tripod, because he values his good faith (23.57a-58a). The second speaker of chapter 39, whose identity is disputed, holds that what a man takes after first declining it is "given by the people" (39.6a) and that a deserved penalty may wait without harm if it does not go against people's hearts (39.24a).
 - *Against.* Men who will not serve deserve punishment or death (HAN-C029, chs 34, 36). The people's objection to ploughing, tax, penalty and drill is a child's (HAN-C030, ch. 50). Teaching, books and speech outside the law are to be stopped (HAN-C031, chs 13, 41, 45, 49, 50). People are tested without being told (HAN-C026, ch. 30). Dependence is created on purpose (HAN-C028, chs 34, 35). A kindness that nobody ordered is punished (HAN-C025, ch. 7). Yao is praised for executing two ministers who objected (HAN-C056, 34.8a, 34.90a-91a).
 - *Other answer in view.* That one should win the people's hearts (50.42a). That worthy men should not be killed for refusing to serve (34.34a, 34.41a).
 - *Left open.* Chapter 36 lets a minister withdraw (36.45a) and condemns a man who hides his ability (36.54a). It does not say where the line runs.
@@ -168,7 +168,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Against.* No fault is confessed and no doubt about the ends admitted (HAN-C061). The self-interest found in ministers is not looked for in the men of law (HAN-C062, chs 7, 11, 17).
 - *Other answer in view.* The objections themselves. In chapters 46 and 50 they are answered and not granted. In chapter 39 two answers stand side by side.
 - *Left open.* Whether the author ever changed his mind. No chapter is dated.
-- *On chapters 49 and 50 alone.* One objection in chapter 50. That is too little.
+- *On chapters 49 and 50 alone.* An opposing case is stated at 49.20a-21a, 50.11a and 50.42a, and each time answered and not granted. That is too little.
 - *Limit.* The evidence bears on how premises are defended. On the author's own faults the chapters are silent, and advice to rulers is a genre that would be silent.
 
 **I: SUPPORTED.**
@@ -226,7 +226,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - A core passage in which a subject's refusal stands against a lawful command: A would need a different account, and so would the thesis of 05.
 - A specialist's reading of the words on which the hardest passages turn: 不仁 in 35.3a, 除 in 34.2a and 49.81a, and the whole of 48.14a-18a. HAN-C029, HAN-C031, HAN-C035 and HAN-C055 depend on them in part.
 - Excavated legal documents of Qin: HAN-C053 and HAN-C070 would gain a measure of what such laws meant for those under them. They would say nothing about the book's author.
-- A check from outside this model family. The closing check (Part D of the audit) tested all 75 claims and corrected 26, five of them materially: HAN-C008, HAN-C021, HAN-C048, HAN-C070 and HAN-C073. The second check (Part E) tested them again and corrected 20, one of them materially: HAN-C008. No grade in Section 1 changed. The portrait's one result (T) leans on HAN-C066, which stood both times. I and H for the core lean in part on HAN-C070 and HAN-C075. The closing check narrowed them, and in the second check both entries stood.
+- A check from outside this model family. The closing check (Part D of the audit) tested all 75 claims and corrected 26, five of them materially: HAN-C008, HAN-C021, HAN-C048, HAN-C070 and HAN-C073. The second check (Part E) tested them again and corrected 20, one of them materially: HAN-C008. A reading of the wording repaired there (Part F) changed the wording of six. No grade in Section 1 changed. The portrait's one result (T) leans on HAN-C066, which stood both times. I and H for the core lean in part on HAN-C070 and HAN-C075. The closing check narrowed them, and in the second check both entries stood.
 
 ## 7. Questions for the method register
 
@@ -256,4 +256,4 @@ The closing check opened the sources of all 75 claims. A claim counts as correct
 
 More than a quarter of the claims had to be corrected, so a second check followed, by a further context of the same family (Part E of the audit). It opened the sources of all 75 claims again and corrected nine of the 26 that the closing check had corrected (35 per cent), one of them materially (4 per cent), and eleven of the other 49 (22 per cent), none of them materially: 20 of 75 in all (27 per cent), one of them materially (1 per cent). The material correction, to HAN-C008, concerns who takes the memorial of chapter 2 for his.
 
-A second check counts material corrections only, and by that rule the dossier is closed. HAN-C008 and HAN-C019 remain disputed. HAN-C003, HAN-C006, HAN-C007, HAN-C009, HAN-C010 and HAN-C063 are contested too, and HAN-C015, HAN-C017 and HAN-C064 are unresolved. Nobody else has checked the corrections made in the second check.
+HAN-C008 and HAN-C019 remain disputed. HAN-C003, HAN-C006, HAN-C007, HAN-C009, HAN-C010 and HAN-C063 are contested too, and HAN-C015, HAN-C017 and HAN-C064 are unresolved. The wording that the second check had repaired was then read against the sources by a further context of the same family (Part F of the audit). It read 27 claims: the 20 that the second check had corrected, five more on which its reworded sentences rest, and HAN-C051 and HAN-C056. Six were changed: HAN-C008, HAN-C012, HAN-C048, HAN-C051, HAN-C056 and HAN-C064. These six (8 per cent of the claims) carry wording that only its writer has read. The study closes a dossier when no more than one claim in ten does, so this one is closed.
