@@ -471,13 +471,13 @@ All points led to changes, some of them in another form than proposed. Two chang
 | Third reader, contradictions in the text | 35 of 38 | 3 | 0 | 13 |
 | The same reader, casebook | 32 of 32 | 0 | 0 | 0 |
 | Second reader of the design, handoff and this report | 43 of 49 | 6 | 0 | 14 |
-| Both readers of the fourth round | 37 of 39 | 2 | 0 | 17 |
+| Both readers of the fourth round | 37 of 39 | 2 | 0 | 18 |
 
 Most of the new points came from the corrections themselves, and all were worked in. The readers of the fourth round also placed their 158 cases again with the corrected text, and every case stood where it was meant to stand.
 
 **One intended place changed on the way.** A landowner asks himself one night whether he may own people, answers that someone must, and never comes back to it. The author had meant this to be a 7 on R, because nobody had pushed him. The reader showed that the text also allowed a 2. Restating a belief to close a question is not an examination, so the text was corrected toward 2, and the case now stands there. The table of the four rounds counts the place that was first meant.
 
-**The last corrections have been checked by the author alone.** They answer the 17 points from the fourth round and the 14 on the handoff and this report. Going by the earlier rounds, a few of them will have brought new conflicts at the edges.
+**The last corrections have been checked by the author alone.** They answer the 18 points from the fourth round and the 14 on the handoff and this report. Going by the earlier rounds, a few of them will have brought new conflicts at the edges.
 
 **Text and figures.** Scripts counted 77 anchors and 70 boundary rules and compared the metadata, tables and links of all four files. They searched the evaluator text for names, version labels and published values and found none. They also recounted the packets, pairs and contexts of the study. The printed comparison in section 3 and the fingerprint command in section 5 were run as they stand in this file.
 
