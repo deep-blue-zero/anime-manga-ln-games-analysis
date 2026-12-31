@@ -74,6 +74,8 @@ Each participant records story knowledge, earlier analysis seen, and latent know
 
 ### Acceptance
 
+The critical reviewer, not the principal, records acceptance. The principal then posts the study's rows and updates the state table of the entrypoint.
+
 1. The coverage record is complete, and the reviewer has sampled the exclusions.
 2. The reviewer has returned to the source for the decisive scenes and at least one adverse case.
 3. Each trait rests on varied occasions and names its strongest rival.
