@@ -702,3 +702,117 @@ C060, on the plan to starve the occupied land, stays contested, and C063, on the
 The new wording of E01 to E32 has been read by nobody but the check that wrote it. The rules ask for no further check, but a later reader should begin there, above all with C048, C057, C064, C080, C084 and the reserve in the thesis.
 
 What stays open is a matter of history and not of wording. No record read here gives the date, the words or the form of Hitler's consent to the murder of all the Jews of Europe, or his consent to the opening of Chelmno and to the killing of women and children. His part in the murder of the Roma and Sinti, what he was told of deaths by hunger, and the reasons for several limits are open as well.
+
+## Part F. Reading of repaired wording, 31 December 2026
+
+The reader had no part in the earlier work but belongs to the same model family. This is not human or specialist review. The method stood at version 1.9. F01 to F26 are HIT-F01 to HIT-F26 in the field `revision`.
+
+### F.1 What was read
+
+- **The 31 claims that Part E corrected:** C006, C008, C016, C019, C027, C032, C039, C042, C048, C049, C053 to C055, C057, C059, C061, C064, C068, C070, C074, C080 to C082, C084, C090, C100, C113, C116, C119, C121 and C123. The number agrees with Part E.
+- **Fourteen more**, whose sentences in file 05 it had changed without an entry in its table: C001, C020 to C022, C028, C040, C056, C063, C071, C072, C108, C115, C120 and C122.
+- **The nine changes in E.4**, and C023, C024, C034 and C088, where words had only been cut, against the ledger alone.
+
+All 45 claims were opened again at source with the text around the passage. Twenty were changed and 25 stand.
+
+### F.2 What was changed
+
+| Claim | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| C008 (F01) | 05: threat of 1930 without its condition | If his movement won its legal struggle, a state court would come | S102, p. 2 |
+| C016 (F02) | Quotation broke off inside his sentence | Two further orders, one to kill mutineers who resisted arrest | S101, p. 30 |
+| C081 (F03) | "Guilt" not fully proved for all | The degree of guilt („Schuldmaß“); in 02, 03, 05 and 06 | S82, vol. I, no. 375, p. 1358 |
+| C113 (F04) | A negative about notes read only in extracts | "As quoted" | S71, p. 202 |
+| C039 (F05) | Decree said to name one means only | Its general power; the one means belongs to the last task | S21, section I |
+| C090 (F06) | "With or without their parents" | Parents had to give the children up or go with them | S87, p. 197 |
+| C048 (F07, F08) | Commissars "who had done nothing hostile" spared at first; one of two clauses of 8 June 1941 noted | Neither guilty nor suspected; both clauses | S36, I.3; S72, pp. 728-730 |
+| C049 (F09) | "Captured" commissars promised their lives "on trial" to encourage desertion | "Commissars"; "as an experiment"; desertion and surrender | S72, p. 738 |
+| C054 (F10) | Himmler's "own decision" stood alone | He also spoke of an order | S68, notes 186-188 |
+| C053 (F11) | Rosenberg's note stopped at the agreement to silence | What Hitler then said of the Jews and the war | S68, note 159 |
+| C055 (F12-F14) | Gerlach's own date missing; "he" could be Lammers; 01: "third hand" | "In his view early in 1941"; "Hitler"; what Lammers was told | S84, p. 42; S69, para. 5.151 |
+| C057 (F15, F16) | Note broke off in Hitler's first answer; Hungarian record "does not mention killing" | The rest of the answer; no mention of the deported Hungarian Jews being killed | S65, p. 773; S69, para. 5.213 |
+| C061 (F17) | Note: Moscow added in spite of doubts | The doubts came later, about refusing a surrender | S86, p. 399 |
+| C080 (F18) | Note: he "trembles" | "Almost trembles" | S82, vol. I, no. 58, p. 206 |
+| C082 (F19) | Question about radiation missing from the steps without a recorded reason | Added in 05, section 11, and 02 | S82, vol. II, item 457* |
+| C071 (F20) | "Works" might be disabled | Industrial and supply works | S83, no. 398 |
+| C119 (F21) | Note: condition for the navy missing | Added | S83, no. 385 |
+| C068 (F22) | "The letter does not name Hitler"; 01: Hoch prints it | The words quoted do not; Hoch quotes three | S75, p. 413 |
+| C122 (F23) | One of two grounds for larger homes | Also births to close the gaps of the war | S83, no. 50 |
+| C020 (F24) | 02: he "let the press print" the clause | He had it given to the press | S90, p. 276 |
+| None (F25) | 05, section 2: letter against Marxists cited for Jews too | C087 cited for the Jews | S68, note 85 |
+| None (F26) | 05, section 7: authors of 1920 argued for "such killing" | At the request of relatives or guardians | S73, p. 235 |
+
+File 05 had 12,126 words and has 12,247.
+
+### F.3 What could not be opened
+
+- Known only through historians' extracts: Keitel's notes of October 1939 (864-PS, no copy found), the police letter on Elser, Goebbels's and Rosenberg's notes of December 1941, the consent of May 1942 on commissars, the minutes of April 1943 and Himmler's speeches.
+- Not opened, as in E.7: the Commando Order, the Hungarian record of April 1943 and Michael Zimmermann's study. S102 and S103 were seen as machine-read text only.
+
+### F.4 Wording that only its writer has read
+
+- **Twenty claims:** C008, C016, C020, C039, C048, C049, C053, C054, C055, C057, C061, C068, C071, C080, C081, C082, C090, C113, C119 and C122. For C057, C061, C080 and C119 it is a note or limit in the ledger, for C020 a sentence in file 02.
+- **Two sentences without a claim** in file 05: on the revolution of 1918 (section 2) and the authors of 1920 (section 7).
+- The sentences on checks in files 01, 02 and 06.
+
+## Part G. Reading of repaired wording, 31 December 2026
+
+The reader had no part in the earlier work but belongs to the same model family. This is not human or specialist review. The method stood at version 1.9. G01 to G19 are HIT-G01 to HIT-G19 in the field `revision`.
+
+### G.1 What was read
+
+- **The twenty claims of F.4,** each opened again at source with the text around the passage. The change list of Part F agrees with the files. Twelve were changed. C008, C055, C057, C080, C081, C082, C113 and C122 stand.
+- **Its two sentences without a claim** in file 05, on the revolution of 1918 and the authors of 1920. Both stand.
+- **Certainty and limits.** Every sentence of files 05 and 06 was compared with the `certainty` and the `limits` of the claims that it cites, and every sentence of file 02 that cites a claim below `ESTABLISHED`. File 05 cites all claims but C065, C077, C083 and C085. Nine claims outside the list were changed, because a sentence told as fact what rests on one person's report, on one historian's reading or on a disputed point, or told an order as its effect. The task had left the contested C060 aside. One phrase of file 05 about it was changed after this comparison. C063 was left as it is.
+
+### G.2 What was changed
+
+| Claim | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| C016 (G01) | 02, 05: two further orders announced, one given | Both orders | S101, p. 30 |
+| C020 (G02) | 02, 05: choice of the mildest draft told as fact | "Reported by Lösener" | S90, p. 276 |
+| C022 (G03) | 05, 06: favours to Dr Bloch told as fact | By his own account | S62, extract of 15 March 1941 |
+| C039 (G04) | 02, 03, 05: condition of the decree left out | "Such" alien parts of the population "as endangered the Reich" | S21, section I |
+| C048 (G05) | 02, 03, 05: the clause on civilian commissars without the sentence after it | The impression of their attitude was to outweigh what could perhaps not be proved | S36, I.3; S72, p. 729 |
+| C049 (G06) | 02, 05: promise of 1942 made to all commissars; twice desertion alone | "In such cases"; desertion and surrender | S72, p. 738 |
+| C053 (G07) | 03: Rosenberg's note dated 14 December; 02: only the agreement to silence | Talk of the 14th; the sentence of 05 | S84, p. 24, note 101; S68, note 159 |
+| C054 (G08) | 02, 03, 05, 06: Himmler's statements without day or words | 6 October 1943 'I decided'; 5 May 1944 'this military order'; 24 May 1944 'by order' (02, 03) | S68, notes 186-188 |
+| C060 (G09) | 05: a disputed plan told as fact | Some historians say 'calculation' | S38, introduction |
+| C061 (G10) | 02, 03: only the welcome gaps | Nobody to be let through the German lines | S86, p. 399 |
+| C068 (G11) | 03: others executed "on the same day", after the date of a letter; by whom left out | On the day of Elser's death; by Hitler, says Hoch | S75, p. 413 |
+| C071 (G12) | 05: works that might be disabled, without the exception | Not transport works | S83, no. 398 |
+| C090 (G13) | 02, 05, 06: rejection of extermination without its context; 02, 03, 05: "un-German", Africa alone; 02, 05: "four years of school" | Taking the children is the mildest way if one rejects it; "un-Germanic"; "or another colony"; no school beyond four classes | S87, p. 197 |
+| C119 (G14) | 05: he "had refugees housed" | He ordered it, for Denmark too | S83, no. 385 |
+| C033, C051, C058 (G15) | 06: Jews held "as a pledge" told as fact; he "had" hostages kept alive | By Longerich's reading; he accepted Himmler's proposal | S68, paras 8.12, 16.5-16.6 and 19.9 |
+| C114 (G16) | 06: Hitler's answer to Greiser told as fact | Greiser reported it | S84, p. 44, note 223 |
+| C007 (G17) | 06: a promise kept "against the law" | By a news report, "at the cost of the law" | S82, vol. I, no. 56, p. 196 |
+| C065 (G18) | 02: the order "had German exiles killed" | What it required, and of whom | S41 |
+| C072 (G19) | 02: words of March 1945 told as fact | By Speer's letter | S48 |
+| None | 06, section 3, H: he "had prisoners fed, laws kept" | He ordered it | C094, C116, C118 |
+
+File 05 had 12,247 words and has 12,247. To make room, twelve sentences or phrases without a claim were cut or shortened in sections 1, 3, 8, 9, 11, 13, 14 and 17. The change list has them.
+
+### G.3 What could not be opened
+
+- Known only through historians' extracts, as in F.3: Keitel's notes of October 1939, the police letter on Elser, Goebbels's and Rosenberg's notes of December 1941, the consent of May 1942, the minutes of April 1943 and Himmler's speeches. The same holds for Jodl's letter of 7 October 1941 on Leningrad.
+- Not opened, as in F.3: the Commando Order, the Hungarian record of April 1943 and Michael Zimmermann's study. S102 was seen as machine-read text only.
+
+### G.4 Wording that only its writer has read
+
+- **Twelve claims of 123:** C020, C022, C033, C039, C048, C049, C051, C054, C060, C068, C071 and C090.
+- **In nine more,** C007, C016, C053, C058, C061, C065, C072, C114 and C119, words that already stood in one place of the dossier were taken over into another.
+- **Without a claim:** the shortened sentences of file 05 and the last row of the table.
+- The sentences on checks in files 01, 02 and 06.
+
+## Part H. The integrator's reading of four claims, 31 December 2026
+
+Made by the context that directs this study. It wrote none of the wording read here. It did set the rule for closing, and so has an interest in the result.
+
+Of the twelve claims named in G.4 the four on which most depends were read as they now stand in 02, 03, 05 and 06, each beside its source.
+
+- **HIT-C039.** Decree of 7 October 1939, section I. The words on alien parts of the population are limited to those „die eine Gefahr für das Reich und die deutsche Volksgemeinschaft bedeuten“ ('that mean a danger for the Reich and the German national community').
+- **HIT-C048.** Guidelines of 6 June 1941, I.3. The clause that spares civilian commissars for the time being and the sentence on the personal impression stand in the same clause, in this order.
+- **HIT-C054.** Longerich, paras 19.14 to 19.18 with notes 186 and 187. Himmler's words of 6 October 1943 concern the women and children, those of 5 May 1944 the whole.
+- **HIT-C060.** Introduction to the note of 2 May 1941. Arnold and Lübbers, and Hürter too, speak of a calculation and not of a plan.
+
+Nothing was changed. Eight of 123 claims now carry wording that only its writer has read.
