@@ -25,11 +25,11 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 2 | [Deng Xiaoping](subjects/deng-xiaoping/05_MONOGRAPH.md) | 1904-1997 | Yes | Closed | 96 | 107 | 27, none rejected; all answered. Closed after a second check | Leadership 1978-1992: five questions supported, self-examination and use of people with limits. Career: limited throughout |
 | 2 | [Margaret Thatcher](subjects/margaret-thatcher/05_MONOGRAPH.md) | 1925-2013 | Yes | Closed | 83 | 93 | 28, none rejected; all answered. Closed after a second check | Premiership 1979-1990: three questions supported, four with limits. Career: two supported, use of people not supported, the rest with limits |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 102 | 57, none rejected; all answered. Closing check needed | — |
-| 3 | Fidel Castro | 1926-2016 | Yes | Integrated | 89 | 121 | 30, none rejected; all answered. Second check needed | — |
+| 3 | [Fidel Castro](subjects/fidel-castro/05_MONOGRAPH.md) | 1926-2016 | Yes | Closed | 89 | 121 | 30, none rejected; all answered. Closed after a second check | Government 1959-2008: four questions supported, three with limits. Insurgency: two cannot be answered. Career: limited throughout |
 | 3 | Idi Amin | c.1925-2003 | Yes | Researched | 44 | 112 | — | — |
 | 3 | Adolf Hitler | 1889-1945 | Yes | Integrated | 93 | 123 | 46, none rejected; all answered. Closing check needed | — |
 | 4 | Confucius (Kongzi) | 551-479 BCE (traditional) | No | Integrated | 44 | 92 | 45, none rejected; all answered. Second check needed | — |
-| 4 | Han Fei | c.280-233 BCE | No | Audited | 40 | 64 | 41 findings; being answered | — |
+| 4 | Han Fei | c.280-233 BCE | No | Audited | 40 | 75 | 41 findings; being answered | — |
 | 4 | Ashoka | r. c.268-232 BCE | No | Researched | 31 | 65 | — | — |
 | 4 | Marcus Aurelius | 121-180 | No | Planned | — | — | — | — |
 | 5 | Thomas Aquinas | c.1225-1274 | No | Planned | — | — | — | — |
@@ -74,9 +74,9 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Margaret Thatcher | `hist:margaret-thatcher@public-career-1959-1990` | Agent | Supported with limits |
 | Margaret Thatcher | `hist:margaret-thatcher@premiership-1979-1990` | Phase | Supported with limits |
 | Gamal Abdel Nasser | `hist:gamal-abdel-nasser@political-career-1949-1970` | Agent | Proposed |
-| Fidel Castro | `hist:fidel-castro@political-career-1953-2008` | Agent | Proposed |
-| Fidel Castro | `hist:fidel-castro@insurgency-1953-1958` | Phase | Proposed |
-| Fidel Castro | `hist:fidel-castro@government-1959-2008` | Phase | Proposed |
+| Fidel Castro | `hist:fidel-castro@political-career-1953-2008` | Agent | Supported with limits |
+| Fidel Castro | `hist:fidel-castro@insurgency-1953-1958` | Phase | Supported with limits |
+| Fidel Castro | `hist:fidel-castro@government-1959-2008` | Phase | Supported |
 | Idi Amin | `hist:idi-amin@rule-1971-1979` | Agent | Proposed |
 | Adolf Hitler | `hist:adolf-hitler@political-career-1919-1945` | Agent | Proposed |
 | Confucius (Kongzi) | `hist:confucius@analects` | Representation | Proposed |
