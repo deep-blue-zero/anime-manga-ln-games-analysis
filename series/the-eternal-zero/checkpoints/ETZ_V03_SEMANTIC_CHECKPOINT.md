@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_V03_SEMANTIC_CHECKPOINT
 artifact_type: checkpoint
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 checkpoint_state: frozen
 authority_scope: "First crew's comparison of all accounts of volumes 01 to 03 and second review of the design; not the final integrated authority"
@@ -175,3 +175,11 @@ The hold on evaluation stands as `HOLD` in the entrypoint and is effective on `m
 Most sentences here rest on the accepted readings and records. Those on counsel, on ranking and on the order were compared again with their pages. The measures of page ground were made by program and checked in part. The independence of the witnesses cannot be tested as long as the siblings' messages are unprinted. No statement here judges the accuracy of any teller about the war, or explains a page by the prose novel, the film or general history. No volume after the third has been consulted.
 
 This record belongs to the first reading crew. The second crew receives it only after its own last volume is frozen. The state of persons and events stands in the [volume 03 checkpoint](ETZ_V03_CHECKPOINT.md).
+
+## Errata
+
+Added 2026-12-31 after the check of language and references in the closeout. The text above stands as accepted.
+
+- **Opening paragraph.** Old: “Their agreement that he died by 特攻 is wide and thin,” Read: “Their agreement that he died by 特攻 (special attack) is wide and thin,”
+- **Changes in one account, first paragraph.** Old: “is first a proof of skill and then a proof of flight (V01 i0145, i0148–i0149)” Read: “is first a proof of skill and then a proof that he runs away from fights (V01 i0145, i0148–i0149)”
+- **People of the present, second paragraph.** Old: “The sentence that the flyers' mental make-up differed from ours belongs to Takayama:” Read: “The sentence that conscripts and volunteers differed from the start in their mental make-up, 精神構造, is Keiko's wording of what Takayama means:” The comparison is not with people of today (V03 c17 i0046 panel 2; ETZ-HR-0026).

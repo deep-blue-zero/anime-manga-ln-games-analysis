@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ETZ-G1
-version: "1.11"
+version: "1.12"
 status: canonical
 authority_scope: "Single one-lane manga route and run state; findings stand in the linked records"
 source_boundary: "Japanese manga volumes 01-05 read and accepted; no unread volume is supplied"
@@ -51,7 +51,7 @@ character_evaluation:
 
 Canonical root `series/the-eternal-zero/`; identity The Eternal Zero / 永遠の0, credited 原作 (“original work”) 百田尚樹 and 作画 (“art”) 須本壮一, publisher 双葉社, import medium `manga`. One source lane exists. ETZ-G1 is procedural authority only. An [independent foundation review](audits/ETZ_FOUNDATION_REVIEW_20261230.md) accepted it with repairs, which are applied; the [first-volume review](audits/ETZ_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261230.md) confirmed its homes and prepared them for further tellers, and the checkpoint after volume 03 changed how tellers, framing and claims are recorded. The checkpoint after volume 05 and the closeout audit reviewed the design once more. Canonical metadata is not owner approval or literary analysis.
 
-Five Japanese EPUBs (volumes 01–05) are bound to immutable packages and edition-checked; volumes 01 to 05 are admitted and read. Volume 01 sets a present-day search by a brother and sister beside a former pilot's testimony about naval aviation in the war, with two scenes that have no teller. In volume 02 the second witness, Ito Kanji (伊藤寛次), tells of a carrier and of the Miyabe he knew there. In volume 03 the third witness, Izaki Genjiro (井崎源次郎), tells of an island base and of the Miyabe who led him in the air. In volume 04 Izaki finishes, and three more old servicemen are heard: 永井清孝, a maintenance man; 武田貴則, once designated for the special attack; and Kageura Kaizan (景浦介山), who hated Miyabe. In volume 05 Kageura finishes; Onishi Yasuhiko (大西保彦), a former radio operator, is heard; and the grandfather of the two searchers, Oishi Kenichiro (大石賢一郎), tells what he had kept back, with the telling of his late wife 松乃 inside his. A last flight and its end are shown without a teller. No page explains what 0 names in the title. The edition presents the serialization as finished in volume 05.
+Five Japanese EPUBs (volumes 01–05) are bound to immutable packages and edition-checked; volumes 01 to 05 are admitted and read. Volume 01 sets a present-day search by a brother and sister beside a former pilot's testimony about naval aviation in the war, with two scenes that have no teller. In volume 02 the second witness, Ito Kanji (伊藤寛次), tells of a carrier and of the Miyabe he knew there. In volume 03 the third witness, Izaki Genjiro (井崎源次郎), tells of an island base and of the Miyabe who led him in the air. In volume 04 Izaki finishes, and three more old servicemen are heard: 永井清孝, a maintenance man; 武田貴則, once designated for the special attack; and Kageura Kaizan (景浦介山), who hated Miyabe. In volume 05 Kageura finishes; Onishi Yasuhiko (大西保彦), a former radio operator, is heard; and the grandfather of the two searchers, 大石賢一郎, tells what he had kept back, with the telling of his late wife 松乃 inside his. A last flight and its end are shown without a teller. No page explains what 0 names in the title. The edition presents the serialization as finished in volume 05.
 
 | Home | Responsibility |
 |---|---|
