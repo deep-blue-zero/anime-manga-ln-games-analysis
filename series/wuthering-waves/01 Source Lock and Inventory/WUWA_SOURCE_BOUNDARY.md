@@ -100,7 +100,7 @@ In the present lock, story structure and text are `MIRROR_PINNED`, a block graph
 | Status | Meaning |
 |---|---|
 | `OBSERVED_REACHABLE` | Recorded play in this region and version shows the member itself, or shows its option on offer or its group being entered, and stored links lead from that point to the member with no disabled, test or later-release mark on the way |
-| `RELEASED_BY_NOTICE` | An official notice opens the quest, chapter, event or thread in the lock's region by the observation date. It covers only what it opens, and only rows and options that stored links tie to it |
+| `RELEASED_BY_NOTICE` | An official notice opens the quest, chapter, event, thread or character in the lock's region by the observation date. It covers only what it opens, and only rows and options that stored links tie to it |
 | `UNRELEASED`, `TEST`, `CUT_OR_UNUSED` | Shown to be so |
 | `UNRESOLVED` | Everything else. Presence in the data gives this value. So does a state label that suggests a test or an earlier version, until the label is explained |
 
