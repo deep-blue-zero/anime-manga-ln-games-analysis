@@ -13,7 +13,7 @@ canonical_home: studies/historical-ethical-agents/subjects/fidel-castro/06_READI
 
 # Fidel Castro: what the evidence can support
 
-This file says which later judgements the evidence could bear. It makes none of them. Claims (`CAS-C`) are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl), sources (`CAS-S`) in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), and the argument in [05_MONOGRAPH.md](05_MONOGRAPH.md). A dagger (†) marks a claim added after the independent audit. All 121 claims have since been tested twice, each time by another context of a language model that had taken no part in the dossier before. The closing check corrected 75 of them (62 per cent): 35 (29 per cent) in a point that would have misled a reader, called material, and 40 (33 per cent) for precision. The second check reopened all 121 and found material errors in 6 of those 75 claims (8.0 per cent) and in 1 of the other 46 (2.2 per cent), together 7 (5.8 per cent), and corrected 27 of the 75 (36.0 per cent) and 11 of the 46 (23.9 per cent), together 38 (31.4 per cent), for precision. The dossier is therefore closed, with CAS-C042 left disputed. The answers to the audit are Part C of [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md), the closing check is Part D, and the second check is Part E.
+This file says which later judgements the evidence could bear. It makes none of them. Claims (`CAS-C`) are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl), sources (`CAS-S`) in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), and the argument in [05_MONOGRAPH.md](05_MONOGRAPH.md). A dagger (†) marks a claim added after the independent audit. The answers to the audit are Part C of [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md). Each later check was made by another context of a language model that had taken no part in the dossier before. The closing check (Part D) and the second check (Part E) each tested all 121 claims that the ledger then held, and corrected 75 and 45 of them. A repair of sources (Part F) touched 25 claims, and a third reader corrected 5 of these (Part G). A second repair (Part H) gave up four books in copyright that had been read on a private site that states no permission. It changed 15 claims and took one out, so the ledger now holds 120. The next reader (Part I) read 43 claims at their sources, the 15 of Part H and 28 that nobody had read since Part E or G changed them, and left 23 claims with wording that only its writer had read. Another reader (Part J) read these 23 at their sources, with the three from which Part I had only cut words. Of these 26 claims nine were changed, and one other (CAS-C084) was changed in passing. Of the 120 claims, ten (8 per cent) now carry wording that only its writer has read, and Part J lists them. CAS-C042 stays disputed, because two scholars differ on the name to be given to the camps. The study closes a dossier when no more than one claim in ten carries wording that only its writer has read, so this one is closed.
 
 ## 1. Result
 
@@ -46,7 +46,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 **Witness families.** His own dated speeches, mostly in Spanish. Officials of the United States, Britain, East Germany and the Soviet Union. Former prisoners and the bereaved, often heard through campaigns. Cubans who stayed and spoke with reserve or late. Commissions and rights bodies. Scholars who disagree with each other.
 
 **P: SUPPORTED.**
-- *For.* He argued for the right of Black Cubans to work as something due to a human being and a member of society, against the feeling of his own followers, though he wanted a campaign and no law (CAS-C029, CAS-C030). He asked for the lives of most of the captives of 1961 and of a man who had plotted to kill him (CAS-C036, CAS-C045). He heard Padilla and let him go (CAS-C097†). He called help to people in need a duty and not a concession (CAS-C048). Large public effort went to reading and health (CAS-C026, CAS-C101†).
+- *For.* He argued for the right of Black Cubans to work as something due to a human being and a member of society, against the feeling of his own followers, though he wanted a campaign and no law (CAS-C029, CAS-C030). He asked for the lives of most of the captives of 1961 and of a man who had plotted to kill him (CAS-C036, CAS-C045). He heard Padilla and let him go (CAS-C097†). He called help to people in need a duty and not a concession (CAS-C048), and belief an inalienable right of the individual, though the rule against believers in the Party stood (CAS-C088†). Large public effort went to reading and health (CAS-C026, CAS-C101†).
 - *Against.* He spoke of those who left as scum without the right blood (CAS-C061), and of homosexual people as degenerate (CAS-C040). He denied in public that prisoners had been tortured or met with physical violence, although his minister of the interior had admitted beatings in 1988 and he himself recalled one case in talks printed in 2006 (CAS-C054, CAS-C109†). He praised the crews after the sinking of the tugboat (CAS-C077†).
 - *Witnesses.* His own words on both sides; prisoners, survivors, volunteers, a sister of a camp inmate.
 - *Room to act otherwise.* Wide. He could pardon, receive, publish or inquire, and at times did.
@@ -54,20 +54,20 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 **A: SUPPORTED.**
 - *For.* He said that elections would be held whenever the people wanted (CAS-S07, 22 March 1959, para 70), that socialism had to be voluntary (CAS-C061), and that the people could replace its leaders (CAS-C050). He upheld a right of the people to elect its rulers (CAS-C014) and a right of opponents to present the petition of 2002 (CAS-C108†). Many of those freed in 1978 could choose where to go (CAS-C056).
-- *Against.* A vote was refused without a date (CAS-C016). A verdict was rejected (CAS-C020, CAS-C072†). Unions were pressed into a single list (CAS-C075†, CAS-C076†) and students, as one witness says, into a single candidate (CAS-C119†). Men were held for faith or for refusing re-education (CAS-C042, CAS-C053). Leaving needed a permit (CAS-C063). Nobody, he said, was obliged to debate the petition of 2002 (CAS-C108†). He named no way in which Cubans had been asked about the advice of October 1962 (CAS-C039).
+- *Against.* A vote was refused without a date (CAS-C016). A verdict was rejected (CAS-C020, CAS-C072†). He asked a divided union congress to let one man name its whole executive (CAS-C075†), and Farber says that he imposed the list (CAS-C076†). Students were urged toward a single candidate (CAS-C119†). Men were held for faith or for refusing re-education (CAS-C042, CAS-C053). Leaving needed a permit (CAS-C063). Nobody, he said, was obliged to debate the petition of 2002 (CAS-C108†). He named no way in which Cubans had been asked about the advice of October 1962 (CAS-C039).
 - *Witnesses.* Mostly his own published words, with prisoners, emigrants and two commissions.
 - *Room to act otherwise.* Clear in 1959 and again after 1970. Narrower in 1961 and 1962.
 - *Untested.* What he would have done after losing a vote. None was held on his leadership.
 
 **C: SUPPORTED.**
 - *For.* He kept the commitment to Angola for some fifteen years at a cost (CAS-C058, CAS-C059). The land law and the reading campaign carried out promises of 1953 and 1960 (CAS-C024, CAS-C026). He asked for restraint toward unarmed crowds as a matter of principle, and also because killing would serve the enemy (CAS-C066).
-- *Against.* The dated promise of elections was dropped (CAS-C017). The appeal by the prosecution went against a code of his own movement (CAS-C073†). The land law departed from the constitutional rule on payment in cash, as his foreign minister granted (CAS-C024). He accepted an invasion that he called illegal (CAS-C049). He upheld death sentences where the ordinary law on the offence had none (CAS-C081†). Some public statements were false (CAS-C089†, CAS-C096†).
+- *Against.* The dated promise of elections was dropped (CAS-C017). He called for an appeal against the airmen's acquittal, although the code of his own movement, as an exile book quotes it, let a court of appeal find no new facts. That article was amended in November 1959, and its wording in March is not known here (CAS-C072†, CAS-C073†). The land law departed from the constitutional rule on payment in cash, as his foreign minister granted (CAS-C024). He accepted an invasion that he called illegal (CAS-C049). He upheld death sentences where the ordinary law on the offence had none (CAS-C081†). Some public statements were false (CAS-C089†, CAS-C096†).
 - *Witnesses.* Texts of both the undertaking and the later act, which is rare.
 - *Room to act otherwise.* Shown by his own remarks that he knew the objection and set it aside.
 - *Untested.* Whether he ever obeyed an institution against his own wish. He said that he would obey without condition if the president forbade him to give interviews or make statements (CAS-S07, 21 January 1959, para 38), and no such case was found.
 
 **T: SUPPORTED_WITH_LIMITS.**
-- *For.* A war for others at risk to his state (CAS-C059), and lasting public work for poor Cubans (CAS-C026, CAS-C028, CAS-C101†). He spoke of all the oppressed as brothers (CAS-C046).
+- *For.* A war for others, by his account at risk to his state (CAS-C059), and lasting public work for poor Cubans (CAS-C026, CAS-C028, CAS-C101†). He spoke of all the oppressed as brothers (CAS-C046).
 - *Against.* The survival of the cause was also the survival of his rule. The person who speaks for the people cannot easily be told apart from the end that he names (CAS-C112†). Power passed to his brother (CAS-C047).
 - *Witnesses.* Beneficiaries and allies, foreign scholars with documents, and critics who grant results.
 - *Limit.* Private papers are closed, so public ends cannot be separated from the wish to rule. His part in national results cannot be measured by a statistic.
@@ -82,7 +82,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 **I: SUPPORTED_WITH_LIMITS.**
 - *For.* Penalties meant for others (CAS-C064, CAS-C080†), captives exchanged for goods (CAS-C036), emigrants used as pressure (CAS-C062), a doctor told by an officer that her brain was national property (CAS-C063), a public given a simplified account of a war (CAS-C096†).
 - *Against.* He rejected exemplary punishment in 1966 (CAS-C045). The exchange also freed the captives. Much of the literacy and health work served those who received it.
-- *Limit.* The evidence for use and the evidence for protection are often one act. His reasons were given in public to persuade. The gravest report, blood taken from condemned men, rests on one witness to a cry and on hearsay from a lawyer in exile, and is not tied to him (CAS-C115†).
+- *Limit.* The evidence for use and the evidence for protection are often one act. His reasons were given in public to persuade. The gravest report, blood taken from condemned men, is hearsay from exiles, in the press and in complaints to the Inter-American Commission, and is not tied to him (CAS-C115†).
 - *Untested.* Private talk about people as instruments.
 
 **H: SUPPORTED.**
@@ -90,7 +90,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Against.* Most of the captives of Girón, though five were shot (CAS-C036), Cubela (CAS-C045), releases in 1978 (CAS-C056), restraint toward rioters (CAS-C066), and by his account almost three years without executions (CAS-C082†).
 - *Witnesses.* His own words, foreign archives, commissions and prisoners. They agree on the main acts and differ on cruelty in custody.
 - *Room to act otherwise.* Shown in several cases by advisers, families or friends who asked for mercy. By his own account one objection in the Council of State could stop an execution (CAS-C064, CAS-C068).
-- *Untested or open.* His part in the Santiago shootings, the removal of peasant families, the founding of the camps and the pursuit of the tugboat. Two reports of violence by his own hand are single and hostile (CAS-C114†, CAS-C120†).
+- *Untested or open.* His part in the Santiago shootings, the removal of peasant families, the founding of the camps and the pursuit of the tugboat. One report of violence by his own hand is single and hostile (CAS-C120†).
 
 ## 3. Insurgency, 26 July 1953 to 31 December 1958
 
@@ -144,8 +144,8 @@ The strongest rival to the monograph is Farber's in substance: control from abov
 - Minutes of the Council of State, and any order that founded or closed the camps.
 - Full private letters and papers, above all on prisoners, on Ochoa and on October 1962.
 - A case in which a person or minority held a right against him and prevailed.
-- The files of Chanes, Yánez Pelletier and Matos, and proof that petitions reached him.
-- A second witness to the acts reported by Gámez and by the lawyer of 1962.
+- The files of Chanes, Yánez Pelletier and Matos, and proof that the appeals for Solares reached him.
+- A witness who saw what the lawyer of 1962 reports, and a lawful copy of the statements of former prisoners printed in 1987 (CAS-S28).
 - Testimony of those not heard: families of the men shot in Santiago and of Batista's victims, families moved from the Escambray, people who learned to read in 1961, passengers of the ferry, Angolans who lived beside the Cuban missions.
 - *Le Monde* of late April 1971 on the arrest of Padilla, and the interview of 2010 in full.
 - The books listed as leads in file 01, Section 6.4.

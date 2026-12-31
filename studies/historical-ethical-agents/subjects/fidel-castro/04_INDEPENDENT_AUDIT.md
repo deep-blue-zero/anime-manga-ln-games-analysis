@@ -647,3 +647,174 @@ The rates describe the claims tested. As all 121 were opened, they cover the who
 **CLOSED**, with CAS-C042 left DISPUTED, because the scholars who write on the camps differ on what to call them, and former inmates and a psychologist on what was done there.
 
 Seven of 121 claims needed a material correction, which is far below the quarter at which Section 9 of the method asks for another check. The last readings still found small faults in two tables, one page number and four sentences that gave one side only (CAS-C029, CAS-C052, CAS-C073, CAS-C082). All were points of precision, and a few more of that kind may remain. The weakest supports are unchanged. CAS-C107 is WEAK, CAS-C114, CAS-C117 and CAS-C120 each rest on one hostile or interested witness, and the archives that could settle who gave the orders are closed.
+
+## Part F. Source-rights repair, 31 December 2026
+
+Every address on archive.org in file 01 was checked in the record of its item. Seven copies were private uploads and are given up. The passages that claims cite were compared again in lawful copies. No theme and no claim was added, and Parts A to E are unchanged. They still cite scan numbers of a copy given up.
+
+No open lawful copy of Betto's book was found. His words now come from the lines that a library's lending copy shows in its public search, and are graded VIA. These lines do not show the sentence on one citizen in a hundred, so it was dropped. They do show the stronger words on a single person.
+
+Serrano's chapter is replaced by two cases of the Inter-American Commission and by an American intelligence study of 1974. The study contradicts the old claim. It says that the students refused Boitel's withdrawal and that Cubela won a counted vote. CAS-C119 now gives both accounts. Hugh Thomas's figure of 1,330 executed was found in no lawful source and was cut from file 02. No claim rested on it.
+
+The site of *The Militant* sets a browser check, which was not attempted, so a sentence on its translation was removed from CAS-S90.
+
+No certainty changed. CAS-S85 and CAS-S88 were already graded VIA. The other copies on archive.org stand in library or newspaper collections.
+
+| Source | What was wrong | What replaced it | Claims changed | Kind |
+| --- | --- | --- | --- | --- |
+| CAS-S80, Ramonet | Private upload | The same text in the file of the Cuban state site, in a web archive | CAS-C018, C023, C032, C036, C043, C049, C064, C068, C077, C080, C082, C088, C089, C108, C109, C114 | ACCESS |
+| CAS-S68, Betto | Private upload | Public search lines of a library's lending copy | CAS-C088, C108 | ACCESS, now VIA |
+| CAS-S83, Guerra Vilaboy | Private upload | The publisher's own free file | CAS-C022, C023, C024, C025, C045, C048, C076, C119 | ACCESS |
+| CAS-S86, *La historia me absolverá* | Private upload | The site of *Granma*, in a web archive, and a lecture that quotes one sentence whole | CAS-C001 | ACCESS |
+| CAS-S87, Rivera Quintana | Private upload | CAS-S92, the Spanish manifesto in a documentation centre | CAS-C004 | REPLACED |
+| CAS-S84, Serrano | Private upload | CAS-S93 and CAS-S94 | CAS-C119 | REPLACED, NARROWED |
+| *The Militant*, named in CAS-S90 | Private upload | Nothing | None | Sentence removed |
+
+## Part G. Check of the source-rights repair, 31 December 2026
+
+A reader who had taken no part in the dossier tested what Part F had changed: 25 claims, the source records that it names, and every changed sentence of files 02, 05 and 06.
+
+**What was opened.** Fresh copies of CAS-S80, CAS-S83, CAS-S86, CAS-S93 and CAS-S94 were identical with those of the repair. In these, and in CAS-S02, CAS-S22, CAS-S26, CAS-S90 and CAS-S92, the passages in question were read with what stands around them. Betto's book (CAS-S68) and Jaime Suchlicki's study of Cuban students (CAS-S95, new) can only be borrowed, which was not done. Only the lines shown by their public search were read.
+
+| Claim | Class | What was wrong | What stands now |
+| --- | --- | --- | --- |
+| CAS-C088 | MATERIAL | The ledger said that the lines of Betto's book do not speak of a right, and the monograph (16.5) that the book, as read, names none. Further lines call belief an inalienable right of the individual | The right, and Castro's "not yet" to admitting believers |
+| CAS-C108 | MATERIAL | The plainest passage against this reading had been listed as naming no right | The right stands in the contrary evidence and in the statement |
+| CAS-C119 | MATERIAL | Castro's part in the student vote was graded WEAK, on one exile and a study of 1974. The study names no source, which the monograph did not say, and follows Suchlicki almost phrase for phrase. Suchlicki quotes Castro's own appeal from the government newspaper | The appeal for one candidate, WELL_SUPPORTED. The visit, the request to Boitel and the outcome are kept apart |
+| CAS-C001 | PRECISION | The note did not say that, by a gap, the newspaper's copy seems to except the power to make law | It says so |
+| CAS-C114 | PRECISION | The note said that Castro gives no date for the prisoners in the pool | He puts it in the 1960s |
+
+**The student vote.** Only the teacher and Suchlicki, with the American study that follows him, bear on whether Castro pressed. Guerra Vilaboy names no part of his, and calls the union congress, where Castro had to step in, a different situation. That the students demanded a vote is evidence about them and about the result. It says nothing on whether he had pressed.
+
+**Confirmed.** CAS-C004, C018, C022 to C025, C032, C036, C043, C045, C048, C049, C064, C068, C076, C077, C080, C082, C089 and C109. No certainty other than that of CAS-C119 had to change. The loss of the sentence on one citizen in a hundred did not tilt the balance, since the stronger words on a single person remain.
+
+**Source records.** CAS-S94 names no author and is now R2. CAS-S92 is a shortened text. CAS-S86 and the annex of CAS-S22 share the same gap. The other records named in Part F stand.
+
+**Counts.** Of 25 claims 20 stood, 3 (12.0 per cent) needed a material correction and 2 (8.0 per cent) one for precision. This is less than a quarter, so the dossier can stay closed. No claim was added. CAS-S95 took the place of CAS-S94 in the monograph, which is no longer than before. To make room, its opening note and some neutral sentences were shortened.
+
+**What remains open**
+
+- The words around the lines from Betto and Suchlicki are unknown. *Revolución* of 17 October 1959 was not found.
+- Part F reviewed only addresses on archive.org. The books read on latinamericanstudies.org (CAS-S22, CAS-S27, CAS-S28, CAS-S54) were not reviewed for rights.
+- Parts A to E still cite page and scan numbers of copies given up.
+- Noticed and not used: in Betto's book Castro speaks of a conflict with Jehovah's Witnesses, which he lays to preaching against military service and not to belief.
+
+## Part H. Second source-rights repair, 31 December 2026
+
+Part G left open that four books in copyright (CAS-S22, CAS-S27, CAS-S28, CAS-S54) had been read on latinamericanstudies.org. That site is private and states no permission, so its copies support no claim. No lawful copy was found, and all four are given up. What they carried was looked for in lawful sources and read there, and the rest was cut. Fifteen claims changed, CAS-C120 only in a reference. One was taken out and none added, which leaves 120. Parts A to G, unchanged, still cite the books.
+
+**Prisoners.** The statements in CAS-S28 were sought in papers of the United Nations, reports of the Inter-American Commission, hearings of the American Congress and newspapers. Nothing shows that they became documents of the United Nations. The Commission names Rigoberto Acosta Díaz and Julia González, and Amnesty International tells of Andrés Solares, but neither gives the statements in the book. Beatings, isolation, mock executions and new terms for refusing rehabilitation still stand, on complaints to the Commission, a letter of twenty-two prisoners to a mission of the United Nations in 1988, and Human Rights Watch.
+
+**Airmen.** *TIME* and an exile book of 1962 give the grounds of the acquittal. The article that barred the prosecutor from appealing and the telegram of the defenders were found nowhere else. The book of 1962 quotes another article, which bound a court of appeal to the facts found.
+
+**Balance.** Taken out were a kick laid to Castro himself, an order on television about the airmen's terms, a condemned man's cry and a prisoner's letter to Castro. What came in also speaks against him: the list of men "resentenced", the letter of the twenty-two, the protest of three bar associations and his sister's testimony. The monograph makes the treatment of prisoners neither milder nor harsher than before. No certainty changed.
+
+**Press articles.** CAS-S29 is now read on the newspaper's own page. The *New York Times* sets a browser check, which was not attempted, and its index shows only the headlines of CAS-S04 and CAS-S77. No publisher's copy of CAS-S03, CAS-S30 or CAS-S31 was found. These five keep the old address, marked as cuttings in a private collection. CAS-S02 and CAS-S06 (Castro's own texts) and CAS-S94 (a state paper) stay.
+
+**In passing.** "In a public dispute" (CAS-C120), which Part D had corrected in the ledger, still stood in file 02.
+
+**Noticed and not used.** The Commission's report of 1979 (CAS-S98, chapters II and III) prints complaints that Castro in 1978 promised exiles relief for the prisoner Tomás Fernández Travieso, who got none until his release in 1979, and that Marta Frayde was told that he had forbidden her to leave.
+
+**Open.** No other reader has tested this part.
+
+| Source | What was wrong | What replaced it | Claims changed | Kind |
+| --- | --- | --- | --- | --- |
+| CAS-S22, Rojas | Private site, no permission stated | CAS-S83, CAS-S86, CAS-S96 | CAS-C002, C003 | REPLACED |
+| CAS-S27, Lazo Cuba | The same | CAS-S97, CAS-S102 and CAS-S26, already cited, in part | CAS-C020, C073 | NARROWED |
+| CAS-S28, *50 testimonios urgentes* | The same | CAS-S83, CAS-S97, CAS-S98, CAS-S99, CAS-S102 | CAS-C054, C072, C109, C111 | REPLACED |
+| CAS-S28 | The same | CAS-S89, CAS-S97, CAS-S98, CAS-S99, CAS-S100, CAS-S102, in part | CAS-C020, C053, C055, C115, C116 | NARROWED |
+| CAS-S28 | The same | Nothing | CAS-C114, and the reference to it in C120 | REJECTED |
+| CAS-S54, Clark | The same | CAS-S101 | CAS-C017 | REPLACED |
+| CAS-S29, Matos in *El País* | Copy on the same site | The newspaper's own page | CAS-C023 | ACCESS |
+| CAS-S03, CAS-S04, CAS-S30, CAS-S31, CAS-S77 | Cuttings on the same site | Nothing, as their entries say | None | None |
+
+### H1. Claim taken out of the ledger
+
+| Claim | Statement in short | Reason |
+| --- | --- | --- |
+| CAS-C114 | Víctor Gámez, a captured rebel, stated in the 1980s that he saw Fidel Castro himself kick a prisoner during an interrogation at Topes de Collantes. The claim was WEAK. | CAS-S28 alone carried the kick, and no lawful copy or second witness was found. That Castro questioned captured rebels stays in CAS-C092. His own account of a commander who frightened prisoners stays in CAS-C109. |
+
+## Part I. Reading of repaired wording, 31 December 2026
+
+This reader is another context of a language model and had no earlier part in the dossier.
+
+**What was read.** 43 of the 120 claims, at their sources. Part H had changed 15: CAS-C002, C003, C017, C020, C023, C053, C054, C055, C072, C073, C109, C111, C115, C116 and C120, read with the records of CAS-S83, S86, S89 and S96 to S102. Part E or G had changed 28, which nobody had read since: CAS-C001, C008, C009, C019, C021, C028, C029, C031, C039, C042, C052, C058, C059, C061, C066, C067, C078, C088, C093, C094, C102, C103, C105, C107, C108, C112, C117 and C119. The reader's own list for Part H agrees with the one received. Each sentence of file 05 on these claims was set against the certainty and limits of its entry.
+
+**Result.** 23 of the 43 changed, C052 and C107 only by a cut in file 05, and 20 stand. C075, C076 and C097 changed in passing. The withdrawal of C114 stands, and nothing in files 01, 02, 05 or 06 rests on it. No certainty changed.
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C001 | Left out: the ground for full powers and, in 05 (16.1), their limit in time | "there being no electoral organization to carry this out"; "for a time" | S01, line 71; S86 |
+| C009 | 05: executions told as fact | As he recalled them in 1989 | S13, 9 July 1989 |
+| C017 | A reason of 1959 was called new in 1961 | Old rulers not to return, in both years | S07, 9 April 1959, para 54 |
+| C019 | 05, 02: bodies "were being taken" from wells | "reportedly" | S24, doc. 225 |
+| C020 | 05, 02: one ground of the acquittal | Also that many villages were military targets | S97; S102, p. 69 |
+| C023 | No source for the years served | The Commission's report | S98, 1979, chapter II |
+| C039 | 05: "the Cubans had known" | "We knew"; the people "fully aware of the risk" | S81, p. 15 |
+| C042 | 05, 02: no systematic deadly torture, as fact. A denial had the last word on treatment by force | On two agents' figures. Cuban journals described the procedure | S47, line 29; S48, line 126 |
+| C052 | 05: "To refuse was to stay" | Cut | S12, 17 June 1965 |
+| C053 | Left out: what the prisoners said of changes before the mission came | Cells altered and beatings forbidden, to hide evidence | S89, para 76; annex XXVII, own pp. 28-29 |
+| C054 | Left out: his ground for "never legal" | Service to "the U.S. Interest Section" | S13, 28 February 1988, lines 1741-1746 |
+| C055 | Left out: the reported ground for the punishment cell | Accused of trying to provoke a riot | S99, p. 6949 |
+| C059 | 05 (16), 06: risk to his state as fact | By his account | S10, 26 July 1991, para 20 |
+| C061 | 05: dots for "mente" and "corazón" | Mind and heart named | S10, 1 May 1980, para 33 |
+| C066 | 05: "he let people go" | To bring Washington to talks, by Human Rights Watch | S40, line 4 |
+| C067 | 05: earlier flights and protests as fact | By his account | S19, line 35 |
+| C073 | An article amended in November 1959 given as the rule of March. His answer on the lawyers stood alone | Its wording in March is not known here. *TIME*: he had their chief brought to Havana | S26, p. 134; S97; S07, 6 March 1959, para 87 |
+| C075, C076 | 06: unions "pressed into a single list" | He asked that one man name the executive. Farber alone has the list | S55, 21 November 1959; S52 |
+| C097 | 05 (1): the poet's memory as fact | Cut | S63 |
+| C102 | 05: "a law but no case" | A complaint names a case of 1963 | S98, 1976, appendix IV |
+| C103 | "The Party had to begin with itself" | The whole of society, and first the Party | S55, 29 November 1974, line 161 |
+| C107 | 05 (7.3): a weak reading as fact | Cut | The entry itself |
+| C116 | 05: no date | A complaint of 1974 | S98, 1976, chapter II |
+| C117 | Left out: a second witness of the meeting | A pilot's wife, who mentions no hearing | S26, p. 181 |
+| C119 | Boitel held "for some months without trial", as fact | The teacher's word. Suchlicki has him sentenced in 1960 | S26, p. 249; S95, search line |
+
+File 02 gave two places of detention visited in 1988, not three (S89, para 69). File 05 lost clauses that repeat others and goes from 15,142 to 15,141 words.
+
+**Not opened.** The procedural law of 1896 was not found. A print of 1897, *Leyes de la República de Cuba*, has the penal law but not this one. The judgment on the airmen is known only through others. CAS-S68 and CAS-S95 show only public search lines. Two searches by pattern also ran over closed copies, since deleted (Betto's book and `closing/raw`). They showed one irrelevant line and two file names, and nothing was used.
+
+### Wording that only its writer has read
+
+23 of the 120 claims (19 per cent): CAS-C001, C009, C017, C019, C020, C023, C039, C042, C053, C054, C055, C059, C061, C066, C067, C073, C075, C076, C102, C103, C116, C117 and C119. For C017, C023, C055 and C119 it stands only in the ledger, for C075 and C076 only in file 06.
+
+- File 05: the sentences that cite these claims in 4.1, 4.2, 5.1, 5.2, 7.2, 7.4, 8.1, 9.3, 10, 11.1, 12.1, 12.2, 14, 16.1 and 16.2, and the opening note.
+- File 06: the opening paragraph, and Section 2 under A, C and T.
+- File 02: 4.4 (who was blamed), 4.5 (knowledge, rule, cost), 7.4, and the mission of 1988.
+
+## Part J. Reading of repaired wording, 31 December 2026
+
+This reader is another context of a language model and had no earlier part in the dossier. No sample was asked for.
+
+**What was read.** 26 of the 120 claims, at their sources: the 23 that carried wording which only the writer of Part I had read, and C052, C097 and C107, from which Part I had only cut words. Files 02, 05 and 06 were read whole, and each sentence that rests on these claims was set against its entry. The reader's own list, made by comparing the files before and after Part I, agrees with the one received. It adds that clauses were also cut in Sections 1, 5.4, 7.1, 7.3, 9.1, 9.2, 12.3, 15 and 16.5 of file 05.
+
+**Result.** Nine of the 26 changed. The other 17 stand: C001, C009, C019, C023, C039, C052, C054, C055, C061, C075, C076, C097, C103, C107, C116, C117 and C119. C084 changed in passing. No certainty changed.
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C017 | 03: reform first "in both years", which could take in 1957 | "In April 1959 and in May 1961" | S02, point 7; S07, 9 April 1959, paras 46-54; S08, 1 May 1961, paras 67-71 |
+| C020 | 05 (5.2): two grounds of the acquittal, as if they were all. 02 (8): one of the two that he left out | Three, "as reported": intent not proved, military targets, no link to any one of the accused. 02 names both | S102, p. 69; S97; S07, 6 March 1959, para 87 |
+| C042 | 05 (8.1): "such a procedure" pointed to the tests, and Cuban journals seemed to refute the denial. 05, 02: Tahbaz without his words on the conditions | The former inmates and the journals first, then the denial. "brutally inhumane" | S48, lines 125-126; S47, line 29 |
+| C053 | Left out: what the mission itself saw | Elsewhere, windowless cells, recently painted, in good condition | S89, paras 71, 77 |
+| C059 | 02: the risk of 1987 as fact | By his account | S10, 26 July 1991, para 20 |
+| C066 | 05 (12.1): for the open coast only the purpose that a critic saw | His own reason too: Washington refused visas and encouraged illegal exits | S13, 6 and 25 August 1994; S40, line 8 |
+| C067 | 05 (12.2): "his account" could be that of Pablo Morales. 02 (4.22): earlier flights and protests as fact | Castro's account | S19, line 35 |
+| C073 | 05, 02: *TIME* on the chief defender, without saying that it names no source. 05: his words of 6 and 11 March as if they answered it. 05 (14): acquittal "for want of proof" | "naming no source". His words stand under their own dates. The last phrase is cut | S97, dated 16 March 1959; S07, 6 March 1959, para 87; S55, 11 March 1959 |
+| C084 | 01, 02: "defectors" | Former Cuban intelligence agents | S47, line 16 |
+| C102 | 05 (7.2): the shooting of 1963 as fact | A complaint says so. The Commission presumed it true, because Cuba did not answer | S98, 1976, appendix IV |
+
+To make room, words on which no claim rests were cut in Sections 1, 7.2, 8.2, 9.1, 9.2, 11.2, 15, 16.2, 16.4 and 17 of file 05. It goes from 15,141 to 15,140 words.
+
+The message also asked whom a "discipline" of November 1974 was meant for. No sentence of the dossier speaks of one. C103 has a task, which he gave to the whole of society and first to the Party (S55, line 161), and this stands.
+
+**Not opened.** The judgment on the airmen is known only through others. The procedural law of 1896 was not found in its wording of March 1959. CAS-S95 shows only public search lines. Nothing new was downloaded.
+
+### Wording that only its writer has read
+
+10 of the 120 claims (8 per cent): CAS-C017, C020, C042, C053, C059, C066, C067, C073, C084 and C102. For C017 it stands only in the ledger, for C059 only in file 02, for C084 only in files 01 and 02.
+
+- File 05: the opening note; the sentences on the judgment and on the chief defender in 5.2, on the complaint of 1974 in 7.2, on what the mission saw in 7.4, on the psychologists and on Tahbaz in 8.1, on the open coast in 12.1, and on the earlier flights in 12.2.
+- File 06: the opening paragraph.
+- File 02: 4.5 (cost), 4.13 (consequence), 4.19 (cost), 4.22 (constraint), 7.2, 7.4, 8 (on C020 and C059), and the mission of 1988.
+- File 01: the entry of CAS-S47.
+- File 03: the statement of C017, the limits of C066, and notes in C020, C042, C053, C066 and C073.
