@@ -24,23 +24,23 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 2 | [Abraham Lincoln](subjects/abraham-lincoln/05_MONOGRAPH.md) | 1809-1865 | Yes | Closed | 54 | 122 | 42, one supporting citation rejected; all answered. Closed after a third check | Presidency 1861-1865: four questions supported, three with limits. Public life: one supported, the rest with limits |
 | 2 | [Deng Xiaoping](subjects/deng-xiaoping/05_MONOGRAPH.md) | 1904-1997 | Yes | Closed | 96 | 107 | 27, none rejected; all answered. Closed after a second check | Leadership 1978-1992: five questions supported, self-examination and use of people with limits. Career: limited throughout |
 | 2 | [Margaret Thatcher](subjects/margaret-thatcher/05_MONOGRAPH.md) | 1925-2013 | Yes | Closed | 83 | 93 | 28, none rejected; all answered. Closed after a second check | Premiership 1979-1990: three questions supported, four with limits. Career: two supported, use of people not supported, the rest with limits |
-| 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 102 | 57, none rejected; all answered. Closing check needed | — |
+| 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 103 | 57, none rejected; all answered. Second check needed | — |
 | 3 | [Fidel Castro](subjects/fidel-castro/05_MONOGRAPH.md) | 1926-2016 | Yes | Closed | 89 | 121 | 30, none rejected; all answered. Closed after a second check | Government 1959-2008: four questions supported, three with limits. Insurgency: two cannot be answered. Career: limited throughout |
-| 3 | Idi Amin | c.1925-2003 | Yes | Researched | 44 | 112 | — | — |
-| 3 | Adolf Hitler | 1889-1945 | Yes | Integrated | 93 | 123 | 46, none rejected; all answered. Closing check needed | — |
+| 3 | Idi Amin | c.1925-2003 | Yes | Audited | 43 | 112 | 78 findings; being answered | — |
+| 3 | [Adolf Hitler](subjects/adolf-hitler/05_MONOGRAPH.md) | 1889-1945 | Yes | Closed | 95 | 123 | 46, none rejected; all answered. Closed after a second check | Political career 1919-1945: five questions supported, two with limits |
 | 4 | [Confucius (Kongzi)](subjects/confucius/05_MONOGRAPH.md) | 551-479 BCE (traditional) | No | Closed | 44 | 92 | 45, none rejected; all answered. Closed after a second check | The man on two questions only (unwelcome counsel, force for a ruler). Five portraits as portraits. The sayings as thought |
-| 4 | Han Fei | c.280-233 BCE | No | Audited | 40 | 75 | 41 findings; being answered | — |
-| 4 | Ashoka | r. c.268-232 BCE | No | Researched | 31 | 65 | — | — |
+| 4 | Han Fei | c.280-233 BCE | No | Integrated | 47 | 75 | 41, none rejected; all answered. Second check needed | — |
+| 4 | Ashoka | r. c.268-232 BCE | No | Audited | 31 | 74 | 48 findings; being answered | — |
 | 4 | Marcus Aurelius | 121-180 | No | Researched | 39 | 100 | — | — |
-| 5 | Thomas Aquinas | c.1225-1274 | No | Planned | — | — | — | — |
-| 5 | Ibn Khaldun | 1332-1406 | No | Planned | — | — | — | — |
+| 5 | Thomas Aquinas | c.1225-1274 | No | Researched | 34 | 100 | — | — |
+| 5 | Ibn Khaldun | 1332-1406 | No | Researched | 28 | 100 | — | — |
 | 5 | Niccolò Machiavelli | 1469-1527 | No | Planned | — | — | — | — |
-| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Planned | — | — | — | — |
-| 6 | Immanuel Kant | 1724-1804 | No | Planned | — | — | — | — |
-| 6 | Mary Wollstonecraft | 1759-1797 | No | Planned | — | — | — | — |
-| 6 | Friedrich Nietzsche | 1844-1900 | No | Planned | — | — | — | — |
+| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Researched | 30 | 100 | — | — |
+| 6 | Immanuel Kant | 1724-1804 | No | Researched | 58 | 100 | — | — |
+| 6 | Mary Wollstonecraft | 1759-1797 | No | Researched | 29 | 100 | — | — |
+| 6 | Friedrich Nietzsche | 1844-1900 | No | Researched | 27 | 100 | — | — |
 | 7 | Hannah Arendt | 1906-1975 | No | Planned | — | — | — | — |
-| 7 | Frantz Fanon | 1925-1961 | No | Planned | — | — | — | — |
+| 7 | Frantz Fanon | 1925-1961 | No | Researched | 28 | 100 | — | — |
 
 ## Units
 
@@ -54,6 +54,7 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Thought only | The texts support a study of what was argued, and not of conduct |
 | Portrait only | The texts support a description of how they present the person |
 | Too thin | The evidence does not carry a study of this unit |
+| Address only | A place for claims about texts that are not one body of thought. No question is judged for it as a whole |
 | Proposed | Not settled until the dossier is closed |
 
 | Person | Unit | Kind | Status |
@@ -78,7 +79,7 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Fidel Castro | `hist:fidel-castro@insurgency-1953-1958` | Phase | Supported with limits |
 | Fidel Castro | `hist:fidel-castro@government-1959-2008` | Phase | Supported |
 | Idi Amin | `hist:idi-amin@rule-1971-1979` | Agent | Proposed |
-| Adolf Hitler | `hist:adolf-hitler@political-career-1919-1945` | Agent | Proposed |
+| Adolf Hitler | `hist:adolf-hitler@political-career-1919-1945` | Agent | Supported |
 | Confucius (Kongzi) | `hist:confucius@analects` | Representation | Portrait only |
 | Confucius (Kongzi) | `hist:confucius@analects-sayings` | Thought | Thought only |
 | Confucius (Kongzi) | `hist:confucius@recoverable-person` | Agent | Partly supported |
@@ -89,16 +90,19 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Han Fei | `hist:han-fei@hanfeizi-core-chapters` | Thought | Proposed |
 | Han Fei | `hist:han-fei@shiji-63` | Representation | Proposed |
 | Han Fei | `hist:han-fei@recoverable-person` | Agent | Proposed |
-| Han Fei | `hist:han-fei@hanfeizi-wider-corpus` | Thought | Proposed |
+| Han Fei | `hist:han-fei@hanfeizi-outside-core` | Thought | Address only |
 | Ashoka | `hist:ashoka@edict-policy` | Thought | Proposed |
 | Ashoka | `hist:ashoka@reign-as-inscribed` | Agent | Proposed |
-| Ashoka | `hist:ashoka@asokavadana-and-chronicles` | Representation | Proposed |
+| Ashoka | `hist:ashoka@northern-avadanas` | Representation | Proposed |
+| Ashoka | `hist:ashoka@pali-chronicles` | Representation | Proposed |
 | Marcus Aurelius | `hist:marcus-aurelius@meditations` | Thought | Proposed |
 | Marcus Aurelius | `hist:marcus-aurelius@emperor-161-180` | Agent | Proposed |
 | Thomas Aquinas | `hist:thomas-aquinas@summa-theologiae-moral-part` | Thought | Proposed |
 | Thomas Aquinas | `hist:thomas-aquinas@recoverable-person` | Agent | Proposed |
+| Thomas Aquinas | `hist:thomas-aquinas@moral-and-political-thought` | Thought | Proposed |
 | Ibn Khaldun | `hist:ibn-khaldun@muqaddima` | Thought | Proposed |
 | Ibn Khaldun | `hist:ibn-khaldun@career-1352-1406` | Agent | Proposed |
+| Ibn Khaldun | `hist:ibn-khaldun@cairo-judge-1384-1406` | Phase | Proposed |
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@prince-and-discourses` | Thought | Proposed |
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@chancery-1498-1512` | Agent | Proposed |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Proposed |
@@ -107,6 +111,7 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Immanuel Kant | `hist:immanuel-kant@recoverable-person` | Agent | Proposed |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@vindications` | Thought | Proposed |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@adult-life-1778-1797` | Agent | Proposed |
+| Mary Wollstonecraft | `hist:mary-wollstonecraft@later-writings-1793-1798` | Thought | Proposed |
 | Friedrich Nietzsche | `hist:friedrich-nietzsche@published-works-1878-1888` | Thought | Proposed |
 | Friedrich Nietzsche | `hist:friedrich-nietzsche@adult-life-1869-1889` | Agent | Proposed |
 | Hannah Arendt | `hist:hannah-arendt@published-political-thought` | Thought | Proposed |
