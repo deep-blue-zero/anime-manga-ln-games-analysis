@@ -713,3 +713,155 @@ The rest of C008 holds: the quotations, the day, the carriers and the record of 
 *Open.* The full transcript stands on a site that refuses automated readers. This context belongs to the same model family as the others, and nobody but its author has read its new wording.
 
 **Verdict: CLOSED. C048 and C070 remain DISPUTED, and C092 is retired.**
+
+## Part I. Reading of repaired wording, 2026-12-31
+
+Part I was written by one more context of the same model family, which had taken no part in the earlier work. It read what Parts E to H had reworded, with the sources opened again and about a page around each passage. It followed version 1.9 of the method. No PACTRIH assessment, description or draft rubric was seen, and no private upload was opened. The prefix THA- is left out.
+
+### I1. What was read
+
+*Claims changed by Parts E to H (60).* C001, C003-C005, C008, C009, C011, C014-C016, C020, C022, C024, C026, C031-C035, C037-C043, C045-C048, C050-C058, C060, C063-C066, C070, C072-C075, C078-C082, C087, C089-C093. The commission counts 59 in Part E and five in Parts F to H; four of the five are among the 59.
+
+*Claims beside them (9).* C010, C012, C013, C027, C029, C071, C084-C086. A sentence resting on them had been reworded or cut, or stands beside a changed one.
+
+*Sentences.* The 180 sentences of file 05 that were new in whole or part, and file 06.
+
+### I2. What was changed
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| None | Section 4 counted "two interviews" | "one interview" | S16 |
+| C004 | The bill of 1968 "kept out" British passport holders | "restricted the entry of" | Commons, 27 and 28 Feb 1968, vol. 759, cols. 1255, 1581 |
+| C005 | Circular withdrawn "in July 1970" | "in June 1970" | Circular 10/70, 30 June 1970 |
+| C010 | One of two duties missing | "and to the colony's prosperity" | 19 Dec 1989, vol. 164, col. 193 |
+| C012 | A negative without its date | "in March 1981" | 21 May 1981, vol. 5, cols. 414-415 |
+| C016 | "not from racial motives" | not "in a racialist fashion" | BBC, 30 Dec 2011 |
+| C034 | Purpose of the letter of 4 May 1982 missing | "asking Reagan to ban Argentine imports" | *FRUS*, vol. XIII, doc. 219 |
+| C038 | "Casualties" told as deaths; an American account told as hers | "civilian casualties, some of them children"; "by their account" | 15 and 16 Apr 1986, vol. 95, cols. 733, 875 |
+| C039 | The House "was not told" what ministers wanted of the police | Told of the Home Secretary's "complete support", not of his dissatisfaction | 15 Mar 1984, vol. 56, cols. 512-518 |
+| C043 | A remark on the ballot given to Kim Howells | Given to the report | BBC, 25 Feb 2024 |
+| C047 | Missing: who authorized the disclosure, her objection to the method, her office's denial to her | "on his authority" (Brittan's); "if not the means"; "had denied disclosing the advice" | 23 and 27 Jan 1986, vol. 90, cols. 450, 657 |
+| C048 | Her words cut before their reason | "given the need to make sure that government statements were not misleading" | *Guardian*, 19 Feb 2016 |
+| C050 | One of Evans's grounds given as the only one | "partly" | *Guardian*, 28 Apr 2015 |
+| C054 | The letter-writer's judgment of her missing | "followed her own prejudices" | *Guardian*, 7 June 2015 |
+| C055 | A critic of Moore placed among people affected | "disputing Moore's defence in a letter of 2020" | *LRB*, 23 Jan 2020 |
+| C056 | Her reason against the leaflet missing | "nothing about danger" | *Guardian*, 30 Dec 2015 |
+| C057 | "held throughout" | "held in 1989 and 1990" | Infected Blood Inquiry, vol. 7, PDF pp. 109, 127 |
+| C063 | "accepting", where she said "support"; two further questions and her words of 30 November missing | "supporting"; both added | 2 Nov 1989, vol. 159, cols. 463-468; 30 Nov, vol. 162, col. 837; 19 July 1990, vol. 176, col. 1167 |
+| C064 | Purpose of the letter to *The Times* missing | "demanding his release" | BBC, 22 Oct 1998 |
+| C065 | "She did not dispute the findings" | "The note does not" | BBC, 12 Sept 2012 |
+| C070 | "Britain's general interest" without its object; a request to Whitmore without its subject | "in the project"; "in oil deals" | 29 Feb 1984, vol. 55, col. 218W; *Guardian*, 5 Oct 2015 |
+| C073 | "were not told", beyond the search | "Nothing read here told" them | Limits of the entry |
+| C075 | Unemployment as the main cause of children's poverty | Of the growing number of claimants | 25 Oct 1984, vol. 65, col. 805 |
+| C079 | Money already announced told as her answer to Corbyn | "the new money that she had just announced" | 8 May 1990, vol. 172, col. 15 |
+| C081 | "at work" and "out of work"; "praises"; the small sum and a further answer missing | "in employment"; "approves of"; both added | 3 July 1980, vol. 987, cols. 1759-1760; *Guardian*, 30 Dec 2015 |
+| C093 | First finding of the Franks report missing | The invasion "could not have been foreseen" | 18 Jan 1983, vol. 35, cols. 173-174 |
+
+Of the 60 claims 23 were changed, and of the nine C010 and C012. File 05 has 13,903 words, against 13,766 before.
+
+### I3. What could not be opened
+
+margaretthatcher.org and hansard.parliament.uk refuse automated readers, and this was respected. The broadcast of May 1983, the whole letter to *The Times* of 1998, the Defence Committee's report and Moore's volumes are still known only through others. *Noticed and not used:* Circular 10/70 itself asks councils to discuss changes with teachers and to hear parents.
+
+### I4. Wording that only its writer has read
+
+Twenty-five claims: C004, C005, C010, C012, C016, C034, C038, C039, C043, C047, C048, C050, C054-C057, C063-C065, C070, C073, C075, C079, C081 and C093. Also the sentence on "one interview" in file 05, the passages of file 02 on C038, C043, C055, C056, C063, C064, C070, C079 and C093, the rows S02, S06 and S08 of file 01, and in file 06 the sentences on C038, C063 and the checks.
+
+This part gives no verdict, because somebody else sorts these corrections. C048 and C070 remain DISPUTED, and C092 is retired.
+
+## Part J. Reading of repaired wording, 2026-12-31
+
+Part J was written by one more context of the same model family, which had taken no part in the earlier work. It read what Part I had reworded, with the sources opened again and about a page around each passage. It followed version 1.9 of the method. No PACTRIH assessment, description or draft rubric was seen, and no private upload was opened. Before the rules had been read, one command listed the names of files outside the dossier; none of those files was opened. The prefix THA- is left out.
+
+### J1. What was read
+
+*Claims changed by Part I (25).* C004, C005, C010, C012, C016, C034, C038, C039, C043, C047, C048, C050, C054-C057, C063-C065, C070, C073, C075, C079, C081 and C093, with the sentence on "one interview", the changed passages of files 02 and 06, and the rows S02, S06 and S08 of file 01. Part I's list agrees with the files.
+
+*File 05 as a whole.* Each sentence was set beside the statement, certainty, limits and notes of the claims that it cites. A sentence that told one late memory, an inference or a disputed report as fact was changed. The ledger calls C044 weak, and C048 and C070 contested.
+
+*Beside them.* File 06, and the passages of file 02 on the claims changed here.
+
+### J2. What was changed
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C012 | "nothing read here shows" that in March 1981 she foresaw the size of the cost | The figure "had been put to her in the House before the budget" | 3 Feb 1981, vol. 998, col. 141; 5 Mar 1981, vol. 1000, col. 414 |
+| C033 | One viewer's report told as fact | "as a viewer wrote" | 22 June 1983, vol. 44, cols. 95-96 |
+| C036 | An aide's memory of 2013 told as fact, and said to be reported by the *Guardian* as well | "remembered"; "grieved" for "wept" in section 15; the BBC the only witness | BBC, 22 Mar 2013, 19 June 2015 |
+| C038 | In files 02 and 03 her answer stopped at "some risks" | Her reason added | 15 Apr 1986, vol. 95, col. 733 |
+| C047 | "if not the means", which has two senses; only one of two disputed readings given | "a different way"; "a slip or an admission is disputed" | 23 Jan 1986, vol. 90, col. 450 |
+| C048 | Half of what Ingham told Bowe | Powell's reported "must be got out" added | *Guardian*, 5 Oct 2015 |
+| C054 | In file 02, "her department" and a "promise" | "the department responsible"; "she answered" | *Guardian*, 7 June 2015 |
+| C056 | Her note without its end; in file 03 "no treatment" | "but wait other comments"; "no effective treatment" | *Guardian*, 30 Dec 2015 |
+| C059 | Her own report of a private talk told as fact | "By her account" | *Guardian*, 3 Jan 2014 |
+| C063 | An answer on the United Nations seat missing; "support" given to Allen Adams; "accepted" left in file 02 | Answer added; his own words; "supported" | 2 Nov 1989, vol. 159, col. 465; 16 May 1985, vol. 79, col. 486 |
+| C064 | "What she owed to Pinochet" | "What Britain owed" | Lords, 6 July 1999, vol. 603, col. 799 |
+| C065 | The BBC's reading of her note missing; one locator with the wrong date | "the government's full backing" withheld; date corrected | BBC, 12 Sept 2012 |
+| C071 | A "habit", where the ledger has an inference from chosen cases | "Cases"; in file 02 a "complaint" | Limits of the entry |
+| C073 | In files 02 and 06, words in Moscow told as fact | "by a Soviet aide's record" | Limits of the entry |
+| C074 | Her account to Reagan told as fact | "she told Reagan that" | *FRUS 1981-1988*, vol. IV, doc. 337 |
+| C079 | Money announced by others told as hers; the first year missing; "families" in file 02 | "extra money that she had just listed"; "since 1979"; "households" | 8 May 1990, vol. 172, col. 15 |
+| C093 | A finding of the Franks report missing | "no reasonable basis" for saying that other decisions would have prevented the invasion | 18 Jan 1983, vol. 35, cols. 173-174 |
+
+Of the 25 claims 12 were changed, and five beside them: C033, C036, C059, C071 and C074. The other 13 stand: C004, C005, C010, C016, C034, C039, C043, C050, C055, C057, C070, C075 and C081. File 05 has 13,903 words, as before. Eleven pointers and connecting phrases were cut or shortened to make room, and the change list names them.
+
+### J3. What could not be opened
+
+margaretthatcher.org and hansard.parliament.uk refuse automated readers, and this was respected. Her television interview of 1 February 1981, the broadcast of May 1983, the whole letter to *The Times* of 1998, the reports of the Franks inquiry and the Defence Committee, and Moore's volumes are still known only through others.
+
+### J4. Wording that only its writer has read
+
+Seventeen claims: C012, C033, C036, C038, C047, C048, C054, C056, C059, C063-C065, C071, C073, C074, C079 and C093. Also the passages of file 02 on C012, C036, C038, C054, C056, C059, C063, C071, C073, C079 and C093, the sentences of file 06 on C036, C073 and the checks, and the shortened sentences of file 05.
+
+This part gives no verdict, because somebody else sorts these corrections. C048 and C070 remain DISPUTED, and C092 is retired.
+
+## Part K. Reading of repaired wording, 2026-12-31
+
+Part K was written by one more context of the same model family, which had taken no part in the earlier work. It read what Part J had reworded, with the sources opened again and about a page around each passage. It followed version 1.9 of the method. No PACTRIH assessment, description or draft rubric was seen, and no private upload was opened. The prefix THA- is left out.
+
+### K1. What was read
+
+*Claims changed by Part J (17).* C012, C033, C036, C038, C047, C048, C054, C056, C059, C063-C065, C071, C073, C074, C079 and C093, with the changed passages of files 02 and 06 and the eleven shortened phrases of file 05. The files were compared as they stood before and after Part J, and the result agrees with its list. One corrected locator is not named there: the note on Allen Adams in C063 now gives cols. 486-487, which is right.
+
+*Beside them.* The neighbouring sentences of file 05, the passages of files 01, 02 and 06 that cite these claims, and every sentence of files 05 and 06 on C044, C048 and C070, which the ledger calls weak or contested.
+
+### K2. What was changed
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C012 | "put to her" gave neither the speaker nor the terms of the question | In file 05 a member's question on what the Confederation of British Industry expected "unless policy changed", and her answer; in files 02 and 03 the question of February as well | 5 Mar 1981, vol. 1000, col. 414; 3 Feb 1981, vol. 998, col. 141 |
+| C036 | File 01 still had the *Guardian* report her grief as well | The BBC alone, as in section 18 of file 05 | BBC, 22 Mar 2013, 19 June 2015; *Guardian*, 18 June 2015 |
+| C048 | "Bowe's own account", without the person who received it; "adding" could be read as Powell's | "by Bowe's account to Moore"; "and added" | *Guardian*, 5 Oct 2015 |
+| C056 | In files 05 and 02 a second note without its end | "preferring notices in doctors' surgeries and public lavatories" | *Guardian*, 30 Dec 2015 |
+| C059 | Her words to the House called true, without the condition that her own report is right | "By that account"; in file 03 "By that report" | *Guardian*, 3 Jan 2014 |
+| C063 | Two answers joined so that they read as a change of subject | "she did not say whether Britain had trained them" | 2 Nov 1989, vol. 159, cols. 465 and 468 |
+| C073 | In the table of dates of file 02, words in Moscow told as fact | "By a Soviet aide's record" | S70, doc. 7 |
+| C074 | In file 05 the Soviet record of 1987 not named; in file 02 it seemed to cover 1984 too | "by the Soviet record"; "of 1987"; "By her account to Reagan" | S70, doc. 1; S71, doc. 337 |
+| C093 | One of three criticisms made by the Franks committee | The first and the third in files 05 and 02, all three in file 03 | 18 Jan 1983, vol. 35, col. 173 |
+
+Of the 17 claims nine were changed. The other eight stand: C033, C038, C047, C054, C064, C065, C071 and C079. The statement of 23 January 1986 was read whole, and both readings of "my consent" are fairly given (C047). In each of the four cases that C071 joins, a lack of consultation was complained of at the time. The two sums in C079 had been announced by the housing minister and the Housing Corporation, and 1979 is the year that the member named.
+
+File 05 has 13,903 words, as before. Nine pointers and connecting phrases were cut or shortened to make room, and the change list names them.
+
+### K3. What could not be opened
+
+margaretthatcher.org and hansard.parliament.uk refuse automated readers, and this was respected. Debates were read in the saved pages of api.parliament.uk. Her television interview of 1 February 1981, the paper of the Confederation of British Industry of March 1981, the broadcast of May 1983, the whole letter to *The Times* of 1998, the reports of the Franks inquiry and the Defence Committee, the British record of the Moscow talk of 1989, and Moore's volumes are still known only through others or not at all.
+
+### K4. Wording that only its writer has read
+
+Nine claims: C012, C036, C048, C056, C059, C063, C073, C074 and C093. Also the sentence of file 01 on C036, the passages of file 02 on C012, C056, C073, C074 and C093, the sentence of file 06 on the checks, and the shortened sentences of file 05.
+
+This part gives no verdict, because somebody else sorts these corrections. C048 and C070 remain DISPUTED, and C092 is retired.
+
+## Part L. The integrator's reading of four claims, 2026-12-31
+
+Made by the context that directs this study. It wrote none of the wording read here. It did set the rule for closing, and so has an interest in the result.
+
+Of the nine claims named in K4 the four on which most depends were read as they now stand in files 02, 03, 05 and 06, each beside its source.
+
+- **C012.** Hansard, 3 February 1981, col. 141, and 5 March 1981, col. 414. Dubs named three million both times. In February he spoke of her words on television, and in March of the report of the Confederation of British Industry. Her two answers are given rightly.
+- **C048.** *Guardian*, 5 October 2015. Bowe says what Ingham told her: Powell had given him the letter and said that it "must be got out". The words about keeping the prime minister "above the fray" are Ingham's.
+- **C056.** *Guardian*, 30 December 2015. Her second note goes on to prefer notices "in doctors' surgeries, public lavatories etc", and only then come the amended advertisements.
+- **C093.** Hansard, 18 January 1983, cols. 173-174. She read out all three criticisms, and then the sentence that there was "no reasonable basis" for saying that this would have prevented the invasion.
+
+Nothing was changed. Five of 93 claims now carry wording that only its writer has read: C036, C059, C063, C073 and C074.
