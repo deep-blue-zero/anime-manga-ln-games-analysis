@@ -4,7 +4,7 @@ series: the-eternal-zero
 artifact_id: ETZ_FIRST_CREW_HANDOFF
 artifact_type: handoff
 generation: ETZ-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Transfer of the frozen first reading of five volumes to the later comparison with an independent second reading; not final integrated authority"
 source_boundary: "Japanese manga volumes 01-05, 1,062 images; no unread volume is supplied"
@@ -50,7 +50,7 @@ owner_authorization:
   terminal_boundary: V05
 base_snapshot:
   repository: deep-blue-zero/anime-manga-ln-games-analysis
-  branch: eternal-zero-analysis (local; not published)
+  branch: eternal-zero-analysis (local working branch; the owner approved its publication on 2026-12-31)
   intended_branch: series/the-eternal-zero
   commit: "33456cc8c669134e273e58072b22da7573c317d3"
   run_completion_commit: "dbb1fbaeb15b10e226b77e4401901f1eca9a5879"
@@ -155,7 +155,8 @@ The [register of open questions](ETZ_FIRST_CREW_CLOSEOUT_AUDIT.md#register-of-op
 | Studies, portraits, synthesis | Yes, after the comparison | Final author | Reviewed under the architecture and accepted by the owner |
 | Whether the second crew also gets working lessons without findings | No | Owner | Decided before the second reading starts; without a decision that crew gets only the blind-safe packet |
 | Release of the evaluation hold | Yes | Owner | The condition in the entrypoint is met |
-| Publication of this branch | Yes | Owner | The commits are on `series/the-eternal-zero` with a successful `Repository integration audit` |
+| Publication of this branch | Yes; approved by the owner on 2026-12-31 | First crew | The commits are on `series/the-eternal-zero` with a successful `Repository integration audit` |
+| Check of official Latin spellings of names (section 15.2 of the handoff contract, version 1.9, in force after this reading was frozen) | Yes; deferred, because this assignment allows no source outside the five volumes | Final author | Each name has a cited official form, or a record of what was searched. Earliest when both readings are frozen. Until then names stand as printed, and Latin forms are project transliterations of the printed ruby |
 | Check of the Japanese by a human reader | Recommended | Owner | – |
 
 **Not to be claimed before that:** that two readings agree, that the work takes a stance, that a person can be modelled, or that anything is historically accurate or inaccurate.
@@ -179,7 +180,7 @@ The blind-safe packet holds the identities and the page order of the source file
 - [x] Open work and its owner are named above.
 - [x] Nothing here claims publication or a result on `main`.
 
-**Repository checks.** On the commit of the semantic checkpoint and the closeout audit, `e995232db`, the author preflight, `prepare_commit.py --check` and the full audit of 667 tests passed. The commit that records the completed run, `dbb1fbaeb`, cannot pass the preflight by itself: the rule asks for a proof that names that commit, and the proof can only be made after it. With the proof, commit `6ee82eada`, and on the frozen commit `33456cc8c` preflight and `prepare_commit.py --check` pass. The commit that adds this page passed both and the full audit before it was made. All of these are local runs. No audit on GitHub has seen any commit of the reading, because the branch is not published.
+**Repository checks.** On the commit of the semantic checkpoint and the closeout audit, `e995232db`, the author preflight, `prepare_commit.py --check` and the full audit of 667 tests passed. The commit that records the completed run, `dbb1fbaeb`, cannot pass the preflight by itself: the rule asks for a proof that names that commit, and the proof can only be made after it. With the proof, commit `6ee82eada`, and on the frozen commit `33456cc8c` preflight and `prepare_commit.py --check` pass. The commit that adds this page passed both and the full audit before it was made. All of these are local runs. When this page was written, no audit on GitHub had seen any commit of the reading.
 
 ## 10. Receiver acceptance and drift check
 
