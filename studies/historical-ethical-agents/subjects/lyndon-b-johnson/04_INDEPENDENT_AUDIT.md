@@ -804,3 +804,141 @@ The shares in the last row are rounded and add up to 101. The rates describe the
 ## H6. Verdict
 
 **CLOSED.** Six of the 52 claims tested needed a material correction, and the limit is a quarter. LBJ-C009, C043 and C070 are left `DISPUTED`. Every claim of LBJ-C001 to C070 has now been opened at source in Part F, G or H. More than half of the claims tested still needed a more exact wording, so a further reader would probably improve more sentences. The dossier is reopened if a later reading finds that it does not meet the rule. This verdict replaces the one in G6.
+
+## Part I. Reading of repaired wording, 2026-12-31
+
+A reader who had taken no part before opened the sources again for the wording that Part H left (method 1.9). The reader belongs to the same model family. This is not human or specialist review.
+
+### What was read
+
+Part H changed 38 entries of file 03, which agrees with the integrator's count: LBJ-C003, C008, C015 to C018, C024, C025, C027 to C030, C036, C038, C039, C043 to C045, C048, C051, C054 to C057, C059, C061 to C064, C066, C067, C069, C079, C080, C085, C093, C095 and C098. Its cuts in file 05 also changed sentences that rest on 23 other claims: LBJ-C009, C037, C042, C046, C047, C049, C050, C052, C053, C058, C060, C070, C075, C076, C078, C081 to C084, C094, C096, C097 and C100. All 61 were read, with two beside them, LBJ-C086 and C087, and the whole of file 06. Forty-two of the 63 stand as they were. LBJ-C009, C043 and C070 stay `DISPUTED`.
+
+### What was changed
+
+| Claim | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| LBJ-C009 | No request tied to "the vote", though Langer had reported requests | "Johnson's vote" | 95 Cong. Rec. 14366-14367 |
+| LBJ-C024 | One reason for stopping the challengers | The witness's other reason, fear of Robert Kennedy | LBJ-S33, Markman |
+| LBJ-C028 | The committee "found it likely" that reports reached Johnson. A historian who says that he ordered the wiretaps was not mentioned | The committee's conclusion in its words. Her statement as a rival | LBJ-S28, pp. 10, 118-119; LBJ-S32, p. 102 |
+| LBJ-C029 | "continued unabated" without the next sentence | "reduced somewhat in 1966 and 1967" | LBJ-S29, p. 172 |
+| LBJ-C030 | Nixon's request set beside Johnson's as if alike | The committee's distinction (file 03) | LBJ-S28, p. 120 |
+| LBJ-C036 | The note ended at "chills" | "I haven't the nerve to do it" added (file 03) | FRUS XXVII, d52 |
+| LBJ-C038 | Johnson's own approval of the programme of raids was missing | Approval of January 1964 | LBJ-S76, pp. 212-213; LBJ-S27 |
+| LBJ-C044 | Wheeler's answer without "accompanying the VC". McConnell's answer missing | Both answers | FRUS III, d76 |
+| LBJ-C045 | Missing: "as requested", the senators' wish to support him, the addressee of the 30,000, the aim of Clifford's advice | All four. In file 03 also "every man who leaves will be announced" | LBJ-S11; FRUS III, d85, d94, d96 |
+| LBJ-C046 | Bundy "noted in 1968" | Notes of 27 July 1965, written out in 1968 | FRUS III, d93, note 9; LBJ-S67, p. 424 |
+| LBJ-C051 | "by the means in use", in no source; "leaned their way"; the exception stated in the address missing | The majority's words; "sided with them"; the exception | FRUS VI, d158; LBJ-S14 |
+| LBJ-C055 | "legitimacy" without the request in the same remark. "Legal cover" in file 06 | Observers or Latin American troops. His own word | FRUS XXXII, d42 |
+| LBJ-C059 | A paper "by" Rusk | "from" Rusk | FRUS XXVI, d215 |
+| LBJ-C063 | Politics in "the timing of" the halt. Rusk on delay | In the halt. On "the charge" of delay | LBJ-S39, II, p. 61; FRUS VII, d123 |
+| LBJ-C066 | "Other witnesses describe the opposite", though Ball says both. "Discouraged unwelcome advice" in file 06 | Ball on both sides. The ledger's words | LBJ-S34, Part Four |
+| LBJ-C070 | Young's opinion told as fact, his second sentence cut | His words | LBJ-S34, Part Two |
+| LBJ-C078 | Words of 27 November 1966 without ground or offer | The deficit, the war, 500,000 tons | FRUS XXV, d393 |
+| LBJ-C082 | Westmoreland's answer missing in file 05, cut short in file 03 | The answer in both | FRUS V, d409 |
+| LBJ-C086 | "One aide arranged" | By his words "he and the President" wanted it | LBJ-S28, p. 229, note |
+| LBJ-C094 | The monk "told" congressmen what is quoted | Said in a released statement | LBJ-S69 |
+| LBJ-C095 | The brief's caution about "armed action" missing | "perhaps in answer to the army's attacks" | LBJ-S66, 27 October 1965 |
+| none | "two Vietnamese voices" in file 06 | "a few" | LBJ-S35, LBJ-S69 |
+
+File 02 was brought into line in sections 4.2, 4.4, 5.2, 5.3, 5.5, 5.6 and 5.7. File 05 had 13,899 words and has 14,033.
+
+### What could not be opened
+
+- The sources that Visser-Maessen cites for the wiretaps, above all the recorded call to DeLoach of 15 August 1964. The presidential library's catalogue refused access, and two subject lists at lbjtapes.org do not show the call.
+- The recordings known only from the editors' accounts in FRUS.
+- Johnson's memoir, the speech of December 1972 and Kearns's book.
+
+### Wording that only its writer has read
+
+Twenty-one claims: LBJ-C009, C024, C028, C029, C030, C036, C038, C044, C045, C046, C051, C055, C059, C063, C066, C070, C078, C082, C086, C094 and C095. In C029, C066, C070, C078, C086, C094 and C095 the entry gained only a note under `revision`; the new wording is in files 05 and 06. The clause on the senators stands in the paragraph on LBJ-C043 (Section 7.4). Also new: the sentences about checks in files 05 and 06, the last row above, and the changed sentences of file 02.
+
+## Part J. Reading of repaired wording, 2026-12-31
+
+A reader who had taken no part before opened the sources again for the wording that Part I left (method 1.9). The reader belongs to the same model family. This is not human or specialist review.
+
+### What was read
+
+Part I's list agrees with the files. Its 21 claims (LBJ-C009, C024, C028, C029, C030, C036, C038, C044, C045, C046, C051, C055, C059, C063, C066, C070, C078, C082, C086, C094 and C095) were read at the source with the paragraphs round them. So were the clause on the senators in the paragraph on LBJ-C043 and the changed sentences of files 02 and 06. LBJ-C037, C039, C054, C056, C096 and C098 were opened beside them. Twelve of the 22 stand as Part I left them: LBJ-C024, C030, C036, C038, C044, C055, C059, C070, C078, C082, C094 and C095.
+
+Every sentence of file 05 was then compared with the certainty and the limits of the claim that it cites, and file 06 was read in full. This brought up eleven claims outside the list. LBJ-C009, C043 and C070 stay `DISPUTED`.
+
+### What was changed
+
+| Claim | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| LBJ-C009 | No request to Johnson, though hundreds of telegrams against Olds reached him | None from gas or power interests | 95 Cong. Rec. 14380 |
+| LBJ-C015 | A bargain of 1957 told as fact ("arranged", "[t]he price") | His votes | LBJ-S34, Part One |
+| LBJ-C019 | Russell's warning told as fact in file 06 | By Valenti's account | LBJ-S34, Part Two |
+| LBJ-C021 | Wallace "asked for help" before the address | "agreed to ask" | LBJ-S34, Part Three |
+| LBJ-C022 | Wilkins's memory of Johnson's anger told as fact | "Wilkins remembered" | LBJ-S34, Part Three |
+| LBJ-C028 | "as well" without the clause that it answers. The committee "could not show" his purpose or knowledge | "may have been implemented to prevent violence". "[N]o clear evidence" of what he had in mind | LBJ-S28, p. 119; p. 234, note |
+| LBJ-C029 | "trying to ruin". A note that stopped before the committee's next sentence | "discredit". That sentence, and the officials' answer (file 03) | LBJ-S29, pp. 147, 152 |
+| LBJ-C033 | One memory told as fact, and an order as its effect | "By his account"; "would protect" | LBJ-S34, Part Four |
+| LBJ-C034 | "whom he had been told could do little for him", of three programmes | Cater's words on the poor, as his memory | LBJ-S34, Part Two |
+| LBJ-C043 | He "settled on" the war between 17 July and 6 August 1965, which takes one side | "approved" | FRUS III, d61, d94; LBJ-S67, pp. 343, 393 |
+| LBJ-C045 | Clifford's advice stood as support for the foreign reason | Moved, with his own reason | FRUS III, d85 |
+| LBJ-C046 | Bundy's feeling given as a record of the meeting | "my own feeling" | FRUS III, d93, note 9 |
+| LBJ-C048 | A film narrator's words without the speaker | The speaker | LBJ-S35 |
+| LBJ-C051 | He told the public that "the southern part was excepted" | "the area north of the demilitarized zone" | LBJ-S14; FRUS VI, d172 |
+| LBJ-C063 | Harlow's answer cut at "I don't know that" | His next sentence (file 03) | LBJ-S39, II, p. 61 |
+| LBJ-C066 | Reedy's memory told as fact. "[H]ard on those who told him" what he did not want to hear, from one incident | "Reedy said"; "could be hard" | LBJ-S34, Part Four |
+| LBJ-C071 | Farmer's memory told as fact | "Farmer recalled" | LBJ-S34, Part Two |
+| LBJ-C074 | "He carried out what he had promised" in file 06 | He said how and when the law would be enforced | LBJ-S56 |
+| LBJ-C086 | An aide's words without the memorandum that reports them. The committee's summary, which names Johnson, missing | Both, and that no personal order for each is shown | LBJ-S28, p. 10; p. 229, note |
+| LBJ-C090 | "He was also convinced" | Hoover's note, which speaks of Communists | LBJ-S29, p. 484 |
+| LBJ-C093 | "Black allies felt" in file 06 | One official | LBJ-S34, Part Three |
+| none | "He believed that he was bound" in file 06, from a public address | "He said" | LBJ-S10 |
+
+File 02 was brought into line in sections 3.3, 4.3, 4.4, 4.5, 5.6 and 7. File 05 had 14,033 words and has 13,925. Fifteen sentences of comment or transition, none with a source of its own, were cut from it.
+
+### What could not be opened
+
+- The sources that Visser-Maessen cites for the wiretaps (see Part I).
+- Recordings known here only from transcripts and editors' accounts.
+- Johnson's memoir, the speech of December 1972 and Kearns's book.
+
+### Wording that only its writer has read
+
+Twenty-one claims: LBJ-C009, C015, C019, C021, C022, C028, C029, C033, C034, C043, C045, C046, C048, C051, C063, C066, C071, C074, C086, C090 and C093. In C015, C019, C022, C028, C033, C034, C043, C045, C048, C066, C071, C074, C090 and C093 the entry gained only a note under `revision`; the new wording is in files 05 and 06. Also new: the sentences about checks in files 02, 05 and 06, the last row above, and the changed sentences of file 02.
+
+## Part K. Reading of repaired wording, 2026-12-31
+
+A reader who had taken no part before opened the sources again for the wording that Part J left (method 1.9). The reader belongs to the same model family. This is not human or specialist review.
+
+### What was read
+
+Part J's list agrees with the files. Its 21 claims (LBJ-C009, C015, C019, C021, C022, C028, C029, C033, C034, C043, C045, C046, C048, C051, C063, C066, C071, C074, C086, C090 and C093) and its sentence from LBJ-S10 were read at the source, with the neighbouring sentences of file 05 and the changed sentences of file 02. LBJ-C098 was opened beside LBJ-C043. Seventeen of the 21 stand as Part J left them: LBJ-C009, C015, C019, C021, C022, C028, C033, C034, C043, C045, C046, C048, C063, C066, C071, C090 and C093. The mark `DISPUTED` on LBJ-C009, C043 and C070 was not changed.
+
+On five points:
+
+- *LBJ-C028.* "No clear evidence" is the committee's own phrase and concerns what Johnson had in mind for the squad at Atlantic City (LBJ-S28, p. 234, note). On his knowledge of the methods the committee makes no finding. File 05 says both.
+- *LBJ-C015.* Nothing that the evidence supports is lost. File 05 still says that Johnson brought the act through the Senate, calls its terms a compromise for which he voted (Section 6.1), and gives the aides' memory of what he told each side (Section 13). His own word on film, "A compromise has been negotiated", is in the ledger.
+- *LBJ-C022, C033, C066 and C071.* The quoted words are the witnesses' own, or Johnson's as the witness gives them.
+- *LBJ-C043.* "Approved" fits the account of every historian cited.
+- *The fifteen cut sentences.* File 05 reads on at every place but one. Section 8 still announced "Three cases" and has four parts.
+
+### What was changed
+
+| Claim | What was wrong | What stands now | Source |
+| --- | --- | --- | --- |
+| LBJ-C029 | The committee's "no evidence" that anyone outside the Bureau had authorized the campaign, without its next sentence (files 02 and 05) | Also that officials responsible for supervising the Bureau had signs of it and "failed to take adequate steps to prevent it" | LBJ-S29, p. 147 |
+| LBJ-C051 | The exception quoted, without saying that the address did not name the line (file 05). "[T]he means could not succeed", without the advisers' condition of time (file 02) | The line was the 20th parallel, some 200 miles north of the zone, made public within days, after a protest in the Senate. "[I]n the time we have left" | LBJ-S14; FRUS VI, d158, d166, d172 |
+| LBJ-C074 | A promise "that others could check", without saying that this study did not check it | "How far these steps were carried out was not studied here" | LBJ-S56; limits of the entry |
+| LBJ-C086 | "[A] personal order for each is not shown", as if one were shown for some. A former official's recollection of Johnson's own calls was missing | The summary names Johnson, the detailed pages name his aides, and Bishop recalled that Johnson had "called over and asked Mr. Hoover for a memo on certain people" | LBJ-S28, pp. 8, 10, 116-117, 228-230; p. 227, note |
+| LBJ-C098 | Cosmas "dates the decision to 27 July". He writes that Johnson announced it then. Vance's own reading of his cable was missing | Vance's letter of 1988: an intention "but not his final decision". Cosmas on a week of debate and the announcement (files 02 and 03) | LBJ-S68, pp. 308-309; LBJ-S67, p. 381, note |
+| none | "The notes read as a real argument", which is the point in dispute | Cut | LBJ-S67, p. 393 and note |
+| none | "Three cases outside Vietnam", followed by four parts | "Cases outside Vietnam" | File 05, Section 8 |
+
+File 05 has 13,925 words, as before. To pay for the additions, three sentences of comment and half of a fourth were cut from Sections 11, 12 and 14. None had a source. The record of LBJ-S67 in file 01 now names Vance's letter.
+
+### What could not be opened
+
+- Hoover's memorandum to Moyers of 27 October 1964, his letter to Watson of 15 July 1966 and Bishop's deposition, which the committee cites.
+- The books of Berman and Kahin, and Vance's letter, which are read through Gibbons.
+- The sources that Visser-Maessen cites for the wiretaps.
+- The two television films, except in transcript.
+- Johnson's memoir, the speech of December 1972 and Kearns's book.
+
+### Wording that only its writer has read
+
+Five claims: LBJ-C029, C051, C074, C086 and C098. In C029 and C074 the entry gained only a note under `revision`; the new wording is in files 02 and 05. Also new: the row on Section 8, the sentences about checks in files 02, 05 and 06, and the changed sentences of file 02.
