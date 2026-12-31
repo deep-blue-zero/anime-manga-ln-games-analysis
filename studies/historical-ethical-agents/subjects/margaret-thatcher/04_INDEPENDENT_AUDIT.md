@@ -865,3 +865,18 @@ Of the nine claims named in K4 the four on which most depends were read as they 
 - **C093.** Hansard, 18 January 1983, cols. 173-174. She read out all three criticisms, and then the sentence that there was "no reasonable basis" for saying that this would have prevented the invasion.
 
 Nothing was changed. Five of 93 claims now carry wording that only its writer has read: C036, C059, C063, C073 and C074.
+
+## Part M. The integrator's repair of one sentence, and one claim taken out, 31 December 2026
+
+Made by the context that directs this study. A separate context had tested the summaries of the whole study against the dossiers, and found two places here where this dossier disagrees with itself.
+
+- **File 06, Section 6, no. 3.** It said that in the hunger strike "the prisoners could end the danger themselves, and so could she in part". The second half gave as a fact what the limits of C027 say cannot be shown. The sentence now says that earlier concessions by her would have saved lives is argued by several witnesses and cannot be shown.
+- **C092.** Part E retired it, and yet it stayed in the ledger with the grade WELL_SUPPORTED. A reader of the ledger alone would have taken it for evidence in use. It is now taken out.
+
+### M1. Claim taken out of the ledger
+
+| Claim | Statement in short | Reason |
+| --- | --- | --- |
+| THA-C092 | In April 1989 she told a member in writing that the government had "not changed their policy on defence sales to Iraq". In February 1996, in the Lords, she differed from the inquiry under Sir Richard Scott, which had concluded that the guidelines were changed in 1988 and 1989 and that Parliament had not been told. She said that she had not been aware of the discussions among junior ministers. | Retired by Part E, for the reason given in E3: the report of the inquiry was not opened, and to repair the claim would have meant building a new one. Nothing in files 02, 05 and 06 rests on it. |
+
+The ledger now has 92 claims. Six of them (7 per cent) carry wording that only its writer has read: C027, for the sentence in file 06, and C036, C059, C063, C073 and C074.

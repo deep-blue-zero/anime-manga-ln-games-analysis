@@ -942,3 +942,12 @@ File 05 has 13,925 words, as before. To pay for the additions, three sentences o
 ### Wording that only its writer has read
 
 Five claims: LBJ-C029, C051, C074, C086 and C098. In C029 and C074 the entry gained only a note under `revision`; the new wording is in files 02 and 05. Also new: the row on Section 8, the sentences about checks in files 02, 05 and 06, and the changed sentences of file 02.
+
+## Part L. The integrator's repair of two sentences, 31 December 2026
+
+Made by the context that directs this study. A separate context had tested the summaries of the whole study against the dossiers, and found two places here where file 06 is stronger than the ledger.
+
+- **File 06, Section 2, I.** It said that he "held food to move a government". The limits of LBJ-C079 say that he gave several reasons to several people and that the record does not rank them. The sentence now names the two of his reasons that concern what he wanted of India.
+- **File 06, Section 7, no. 6.** It said that he "twice changed course without saying that he had been wrong". LBJ-C013 reports, from one witness, that he spoke in private of a regret about civil rights, and file 05, Section 12, limits the silence to what he said in public. The sentence now has the same limit.
+
+Eight of the 100 claims (8 per cent) now carry wording that only its writer has read: LBJ-C013, LBJ-C078 and LBJ-C079, for these two sentences, and LBJ-C029, LBJ-C051, LBJ-C074, LBJ-C086 and LBJ-C098.
