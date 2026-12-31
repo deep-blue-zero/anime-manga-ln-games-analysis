@@ -89,7 +89,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Against.* In four papers he says in advance that there will be nothing to regret (WYM-C110), once by laying the deaths on Heaven (WYM-C045). Two late reports have him sorry after killing, and neither names a wrong done to those who died (WYM-C051, WYM-C100). A search by words through all 38 juan found no regret for the residents of Nanchang, the families burned or sold, the deceiving of Chi, the accepted villages, or the dead of 1528 (05, Section 6).
 - *Witnesses.* Almost only himself, through editors who kept these texts because they admired them.
 - *Room to act otherwise.* The victory reports, the offering of July 1528 and the letters of those months were occasions for a word about the dead.
-- *Untested.* His answer to a direct charge about the people attacked. By the court record the residents of Nanchang blamed him when he rode in (WYM-C068), and no answer is recorded. Pupils who asked about war were met with silence (WYM-C100).
+- *Untested.* His answer to a direct charge about the people attacked. By the court record the residents of Nanchang blamed him when he rode in (WYM-C068), and no answer is recorded. Qian Dehong adds that pupils who asked about war were met with silence (WYM-C100, weak).
 - *Limit.* Some self-accusations belong to forms that required them. The silence rests on a search by words in papers that pupils had chosen, so it is weaker evidence than the admissions.
 
 ### I. Using people as means or leverage: SUPPORTED

@@ -501,3 +501,99 @@ The monograph was read whole after the last change. Its argument stands.
 **Not opened.** The volumes of the *Collected Works*, whose host refuses access, and with them the letter to Rowland Hazard, the letters to Comte and the three letters of 1823. The despatches and the India Office Records, among them the text of the reply of 10 July 1850. Dalkin's thesis and Tunick's article beyond their abstracts. The letter from George Mill that gave the main offence, Mill's reply to his sister Mary, and his letter to his mother's doctor. The first printings of the essays of 1835, 1838 and 1871.
 
 **Verdict: CLOSED.** Five of the 74 claims tested needed a material correction, which is 7 percent: three of 34 in group A (9 percent), two of 28 in group B (7 percent) and none of twelve in group D. With the three claims that the search brought in, it is seven of 77 (9 percent). Both are under a quarter. The rates describe the claims tested, which are the doubtful ones, and are not an estimate for the whole dossier. MIL-C034 stays DISPUTED, because two historians read the Jamaica campaign differently and the texts allow both. MIL-C059 stays UNRESOLVED. What Mill did by despatch is still unknown. A later reading that finds that the dossier does not meet the rule of Section 9 reopens it.
+
+## Part H. Reading of repaired wording, 31 December 2026
+
+This reading was made by a context that had taken no part in the dossier, in the same model family as every earlier stage. It is not human or specialist review. It asked whether the wording that Part G left behind is true to its sources. Its corrections are listed and not sorted by weight.
+
+**What was read.** The 28 claims whose ledger entry, or whose sentence in 05 or 06, Part G changed: MIL-C003, C013, C021, C023, C030, C032, C036, C038, C039, C044, C049, C052, C053, C055, C059 to C062, C065, C068, C071, C074, C075, C077, C083, C086, C092 and C093. With them went the sentences of 05 and 06 that rest on them, the other sentences that Part G changed, the thesis of 05, and MIL-C034, whose two readings are each given in their own terms. The sources were opened again, with about a page around each passage. Thirteen claims were changed and fifteen were not.
+
+**What was changed.** The old wording is in the `revision` field.
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C003 | 05 gave his refusal to civilize the Mormons by force without its condition | It held so long as "the sufferers by the bad law do not invoke assistance from other communities" | S05, ch. 4, lines 3863-3869 |
+| C021 | Hatred of Indians was condemned for one reason of two | Also as "fatal to the possibility of good government in India" | S16, p. 118 |
+| C021 | The petition defended his post; his later word on that was missing (03, 06) | He had considered himself "a gainer" by the change | S01, ch. 7, note 6 |
+| C023 | 05 gave one ground of two for the opium revenue. His own condition on such taxes was cut short | So heavy a tax was not to be blamed for "encouraging the consumption"; "rightly understood and acted upon" | S16, p. 22; S55, II, p. 403 |
+| C030 | 06 made his plea cover any labourer who left a planter | Those "habitually ill-treated" | S02, II, p. 188 |
+| C038 | A ground that he gives for the demand of 1868 was missing (03, 02) | An extreme proposal could help a moderate one | S01, ch. 7, lines 6143-6150 |
+| C039 | He said that Britain could hold Ireland only by just government | He asked whether England ought to govern Ireland if its rule was not "willingly accepted by the Irish people"; now also under A in 06 | S14, pp. 24-25 |
+| Thesis | Section 1 of 05 named no text near to its second kind of counter-evidence | The passage on Ireland "comes near to the second" | S14, pp. 24-25, 36 |
+| C044 | Hanging was defended as mercy, without deterrence. His answer about wrongful hangings was missing. 06 had "murder" | The least cruel way "adequately to deter from the crime"; such mistakes could be made "extremely rare"; "aggravated murder" | S17, 21 April 1868, cc1048, 1053 |
+| C052 | 05 left out that he thought himself "right in the main" | Restored | S03, no. 73, p. 153 |
+| C053 | 06 did not say what became of the gift, and had "against their wish" | It stayed at his house; "only because they do not like to refuse" | S20, lines 909-927 |
+| C059 | 02 had Stack call the arrest a fiction | He says it of the story "as it is now retold" | S38, PDF p. 8 |
+| C060 | No letter from 1826-1827 "was found" | None "that speaks of it" | S03, letters of 1827 |
+| C061 | Half of his sentence to Bain (03). Bain's word that the dissent "could be inferred" was not in 05 | Both added | S02, I, p. 223; S21, p. 157 |
+| C074 | Dalhousie on torture, without the limit that he adds | In British provinces generally only in "police cases" | S48, p. 1 |
+
+**Statements that nothing was found.** The saved letters, works and memoirs were searched again without a limit on the number of hits. One statement was too wide (C060). These stand: no later regret toward his brother or sisters, no mention of his mother in the *Autobiography*, no text that turns the presumption of 1871 on the government of India, no letter that asks for Indians to be consulted, and no second letter that names Helen Taylor as the writer of one sent as his.
+
+**Noticed and not used.** On 23 December 1840 Mill wrote to Robert Barclay Fox that he could not think "without humiliation" of what he had once written of Guizot, and called it "quite contemptible in England" to fear France in the East while "progressively embracing the whole of Asia in her own grasp" (S51, appendix, p. 423). In March 1854 he thought every change of the India Act but open competition "for the worse" (S04, p. 308, note 40). The volume that holds S48 prints a letter of the Directors of 5 May 1858, when he was Examiner, urging "a wise and discriminating generosity" after the rising. It names no drafter.
+
+**Not opened.** The *Collected Works*, whose host refuses automated readers, the India Office Records, and Dalkin's thesis beyond its abstract.
+
+**Wording that only its writer has read.**
+
+- *Claims.* MIL-C003, C021, C023, C030, C038, C039, C044, C052, C053, C059, C060, C061 and C074.
+- *Sentences.* In 05: the opening note and Sections 1, 4.3, 5.5, 7.3, 8.2, 10 and 12. In 06: the opening note, constructs P, A, T, I and H of Section 2, and Section 8. In 02: Sections 3.7, 4.2, 4.5, 4.8, 4.10 and 7. In 01: Section 9.
+
+05 had 13,914 words (`wc -w`) and has 14,048.
+
+## Part I. Reading of repaired wording, 31 December 2026
+
+This reading was made by a context that had taken no part in the dossier, in the same model family as every earlier stage. It is not human or specialist review. It asked whether the wording that Part H left behind is true to its sources, and whether 05 says more than the ledger allows. Its corrections are listed and not sorted by weight.
+
+**What was read.** A comparison of the files before and after Part H agreed with its list. The 13 claims on it were opened again at source, with a page or more around each passage: MIL-C003, C021, C023, C030, C038, C039, C044, C052, C053, C059, C060, C061 and C074. With them went the sentences of 01, 02, 05 and 06 that Part H had changed, and the thesis of 05. Nine claims were changed and four were not (C021, C023, C030 and C052). Every sentence of 05 was then set beside the `certainty` and the `limits` of the entry that it cites, and the source was opened where the two seemed to differ. That changed what 05 says on six more claims.
+
+**What was changed.** The old wording is in the `revision` field.
+
+| Claim | What was wrong | What stands now | Source and place |
+| --- | --- | --- | --- |
+| C003 | The wives' consent was told as fact, and one condition of three was given | He thought them "as willing as any others"; no aggression, freedom to leave, no call for help | S05, ch. 4, lines 3841-3869 |
+| C025 | 05 told as fact what he had approved at the time. That is known from a letter written ten years later | Sentence cut | S02, II, p. 65 |
+| C027 | 05 gave Mill's case against the princes of Awadh in its own voice | "it says"; "he wrote" | S12, pp. 254-255; S02, I, p. 207 |
+| C038 | 03 had one ground of two for the duty to propose, and "something extreme" | "or afford a prospect of conciliating the mass of the Irish people"; "would be called extreme" | S01, ch. 7, lines 6143-6150 |
+| C039 | The question on the right to govern Ireland was given without the answer that it expects | "expecting the answer no"; 03 adds the duty of "withdrawing from the attempt", and that he would not blame putting down "a partial outbreak" | S14, pp. 8, 25, 27 |
+| C041 | What the League's speakers had done was told as fact. Mill describes a newspaper report | "he said" | S02, II, p. 77 |
+| C044 | 05 and 02 gave his confidence about wrongful hangings without its ground and limit | "English courts"; mercy in doubt; 03 adds where the objection is "invincible" | S17, 21 April 1868, cc1053-1054 |
+| C046 | 05 gave only the applause as his own account | The whole scene is given as his account | S01, ch. 7, lines 5929-5937 |
+| C053 | 05, 02 and 06 did not say that the only witness is the man who was helped | Thornton is named as the witness | S20, lines 873-927 |
+| C059 | 03 and 02 said that the arrest has no record, and that no report has been found | Stack's sentence whole; none "was found in what was read"; 03 adds three papers with events that "sounded similar" | S38, PDF pp. 6, 8, 22 |
+| C060 | 06 told the crisis of 1826 as known | "By his own later account" | S01, ch. 5, lines 2832-2860 |
+| C061 | 05 gave one excuse of two | "a livelihood or some special usefulness" | S01, ch. 2, lines 978-982 |
+| C064 | 05 and 02 took one letter as proof of his influence in office | He "claims" it | S45, p. x |
+| C074 | 03 named only Indian subordinates | Two Europeans were implicated | S48, pp. 8, 30 |
+| C098 | 05 used a diary entry of uncertain tone to show where his approval ended | Sentence cut | S02, II, p. 373 |
+
+**The thesis.** It stands. In 1868 Mill makes acceptance by the Irish a test of England's right to rule. He does not say how a refusal would be shown, and he writes that "the democracy of Ireland" has "yet to prove" the qualities that fit a people for self-government (S14, p. 36). "Comes near to", in Section 1 of 05, is therefore the right measure.
+
+**Statements that nothing was found.** C059 went further than the search and is corrected. C060 stands: no letter printed for 1826-1827 speaks of the crisis, and the editor thinks that of April 1829 "the only reference in an extant letter" (S03, p. 29, note 2). The others were not searched again.
+
+**Noticed and left.** Section 6.1 of 05 brings in the letter to Urquhart (C034) as a reason for the whole campaign. The words quoted show that it concerns one speech.
+
+**Not opened.** The *Collected Works*, whose host refuses automated readers, the India Office Records, and Dalkin's thesis beyond its abstract.
+
+**Wording that only its writer has read.**
+
+- *Claims.* MIL-C003, C027, C038, C039, C041, C044, C046, C053, C059, C060, C061, C064 and C074: 13 of 108. For C025 and C098 a sentence of 05 was cut and none was written.
+- *Sentences.* In 05: Sections 4.2, 4.3, 5.1, 5.5, 7.2, 7.3, 8.2, 10 and 12. In 06: the opening note, constructs P, A, C, T, I and H of Section 2, and Section 8. In 02: Sections 3.1, 4.3, 4.5, 4.6, 4.8, 4.10 and 5. In 01: Section 9.
+
+05 had 14,048 words (`wc -w`) and has 14,045.
+
+## Part J. The integrator's reading of the last changes, 31 December 2026
+
+Made by the context that directs this study. It wrote none of the wording read here. It did set the rule for closing, and so has an interest in the result.
+
+The 13 claims that Part I names as read only by their writer were read as they now stand in 03, 05 and 06, each beside its page: *On Liberty*, ch. 4; *A Few Words on Non-Intervention*, pp. 254-256; the letter to Villari of July 1858; *Autobiography*, chs 2, 5 and 7; *England and Ireland*, pp. 8 and 24-27; the letter to Cremer; the speech of 21 April 1868, cc1048-1054; *Thoughts on Parliamentary Reform*, p. 48; Thornton's sketch; Stack, PDF pp. 6, 8 and 22; Reeve's preface, pp. ix-xi; and the return of 1857, pp. 1, 8 and 30.
+
+Ten stand as Part I left them (MIL-C003, C038, C039, C044, C046, C053, C059, C060, C061 and C074). Three were completed.
+
+| Claim | What was wrong | What stands now |
+| --- | --- | --- |
+| C027 | 05, Section 5.5, left out the reason that Mill gave Villari for fifty years of inaction, and the ledger did not name the letter | "out of a false delicacy" ("par une fausse délicatesse"); the letter is a support entry |
+| C041 | The quotation about the League's speakers stopped before its condition | "if any opposition is made" to their demands or their methods |
+| C064 | 05 said that he did not expect "so formal a step" | His own words, "anything so decided" |
+
+These three claims, of 108, now carry a few words that only their writer has read. The statements on the checks in 01, 05 and 06 were brought up to date.
