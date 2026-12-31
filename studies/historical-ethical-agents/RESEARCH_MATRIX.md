@@ -36,7 +36,7 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 5 | [Ibn Khaldun](subjects/ibn-khaldun/05_MONOGRAPH.md) | 1332-1406 | No | Closed | 30 | 109 | 38, none rejected; all answered. Closed after two checks on all claims and two readings of the repaired wording | His career: with limits; most of what he did before 1382 rests on his own word. The Muqaddima: thought only |
 | 5 | [Niccolò Machiavelli](subjects/niccolo-machiavelli/05_MONOGRAPH.md) | 1469-1527 | No | Closed | 52 | 122 | 39, none rejected; all answered. Closed after a closing check on all claims and two readings of the repaired wording | The two books: thought only, each result to name its book. The chancery and the years after office: with limits; self-examination missing for the first, serious harm for the second |
 | 5 | [Wang Yangming (Wang Shouren)](subjects/wang-yangming/05_MONOGRAPH.md) | 1472-1529 | No | Closed | 36 | 112 | 39, none rejected; all answered. Closed after two checks and a reading of the repaired wording | Official career 1506-1529: three questions supported (promises and duties, use of people, serious harm), four with limits. The Chuanxilu as thought |
-| 6 | Immanuel Kant | 1724-1804 | No | Integrated | 68 | 107 | 36, none rejected; all answered. Closing check and one reading of the repaired wording done; 25 of 107 claims are being read once more | — |
+| 6 | [Immanuel Kant](subjects/immanuel-kant/05_MONOGRAPH.md) | 1724-1804 | No | Closed | 68 | 107 | 36, none rejected; all answered. Closed after a closing check on all claims and two readings of the repaired wording | The person: with limits; serious harm missing. The printed works: thought only |
 | 6 | [Mary Wollstonecraft](subjects/mary-wollstonecraft/05_MONOGRAPH.md) | 1759-1797 | No | Closed | 30 | 108 | 47, none rejected; all answered. Closed after two checks and three readings of the repaired wording | Adult life 1778-1797: two questions supported (persons, promises and duties), three with limits, two without evidence (use of people, serious harm). Two groups of books as thought |
 | 6 | [Friedrich Nietzsche](subjects/friedrich-nietzsche/05_MONOGRAPH.md) | 1844-1900 | No | Closed | 30 | 108 | 38, none rejected; all answered. Closed after a closing check on all claims and two readings of the repaired wording | The person: self-examination supported, the other six questions with limits. The works: thought only |
 | 7 | Hannah Arendt | 1906-1975 | No | Integrated | 98 | 108 | 44, none rejected; 43 answered, one left open. Closing check running | — |
@@ -108,8 +108,8 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Thought only |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@official-career-1506-1529` | Agent | Supported with limits |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@teaching-outside-chuanxilu` | Thought | Address only |
-| Immanuel Kant | `hist:immanuel-kant@critical-moral-philosophy` | Thought | Proposed |
-| Immanuel Kant | `hist:immanuel-kant@recoverable-person` | Agent | Proposed |
+| Immanuel Kant | `hist:immanuel-kant@critical-moral-philosophy` | Thought | Thought only |
+| Immanuel Kant | `hist:immanuel-kant@recoverable-person` | Agent | Supported with limits |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@vindications` | Thought | Thought only |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@adult-life-1778-1797` | Agent | Supported with limits |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@later-writings-1793-1798` | Thought | Thought only |
