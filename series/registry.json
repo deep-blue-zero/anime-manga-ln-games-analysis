@@ -160,6 +160,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "arknights-endfield",
+      "stable_slug": "arknights-endfield",
+      "canonical_title": "Arknights: Endfield",
+      "media": [
+        "GAME"
+      ],
+      "repository_path": "series/arknights-endfield/",
+      "canonical_entrypoint": "series/arknights-endfield/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_UNREVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_ARKNIGHTS_ENDFIELD_BOOTSTRAP_20261231",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Independent versioned Arknights: Endfield game project with separate story and character missions; missions and branching message threads are distinct story units, and other Arknights works are outside its evidence and continuity."
+    },
+    {
       "series_id": "artemis-under-the-same-roof",
       "stable_slug": "artemis-under-the-same-roof",
       "canonical_title": "Artemis Under the Same Roof / 屋根の下のアルテミス",
