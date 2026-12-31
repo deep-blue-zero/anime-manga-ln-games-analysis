@@ -26,18 +26,18 @@ One row per person. "Researched", "audited", "integrated" and "closed" are the f
 | 2 | [Margaret Thatcher](subjects/margaret-thatcher/05_MONOGRAPH.md) | 1925-2013 | Yes | Closed | 83 | 93 | 28, none rejected; all answered. Closed after a second check | Premiership 1979-1990: three questions supported, four with limits. Career: two supported, use of people not supported, the rest with limits |
 | 3 | Gamal Abdel Nasser | 1918-1970 | Yes | Integrated | 44 | 103 | 57, none rejected; all answered. Second check needed | — |
 | 3 | [Fidel Castro](subjects/fidel-castro/05_MONOGRAPH.md) | 1926-2016 | Yes | Closed | 89 | 121 | 30, none rejected; all answered. Closed after a second check | Government 1959-2008: four questions supported, three with limits. Insurgency: two cannot be answered. Career: limited throughout |
-| 3 | Idi Amin | c.1925-2003 | Yes | Audited | 43 | 112 | 78 findings; being answered | — |
+| 3 | Idi Amin | c.1925-2003 | Yes | Audited | 43 | 132 | 78 findings; being answered | — |
 | 3 | [Adolf Hitler](subjects/adolf-hitler/05_MONOGRAPH.md) | 1889-1945 | Yes | Closed | 95 | 123 | 46, none rejected; all answered. Closed after a second check | Political career 1919-1945: five questions supported, two with limits |
 | 4 | [Confucius (Kongzi)](subjects/confucius/05_MONOGRAPH.md) | 551-479 BCE (traditional) | No | Closed | 44 | 92 | 45, none rejected; all answered. Closed after a second check | The man on two questions only (unwelcome counsel, force for a ruler). Five portraits as portraits. The sayings as thought |
-| 4 | Han Fei | c.280-233 BCE | No | Integrated | 47 | 75 | 41, none rejected; all answered. Second check needed | — |
-| 4 | Ashoka | r. c.268-232 BCE | No | Audited | 31 | 74 | 48 findings; being answered | — |
-| 4 | Marcus Aurelius | 121-180 | No | Researched | 39 | 100 | — | — |
+| 4 | [Han Fei](subjects/han-fei/05_MONOGRAPH.md) | c.280-233 BCE | No | Closed | 47 | 75 | 41, none rejected; all answered. Closed after a second check | The man: no agent-level work. Core chapters: articulated thought only. Shiji 63: a portrayal, and a thin one |
+| 4 | Ashoka | r. c.268-232 BCE | No | Integrated | 44 | 74 | 48, none rejected; all answered. Closing check needed | — |
+| 4 | Marcus Aurelius | 121-180 | No | Audited | 39 | 100 | 58 findings; being answered | — |
 | 5 | Thomas Aquinas | c.1225-1274 | No | Researched | 34 | 100 | — | — |
 | 5 | Ibn Khaldun | 1332-1406 | No | Researched | 28 | 100 | — | — |
 | 5 | Niccolò Machiavelli | 1469-1527 | No | Planned | — | — | — | — |
-| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Researched | 30 | 100 | — | — |
+| 5 | Wang Yangming (Wang Shouren) | 1472-1529 | No | Audited | 30 | 100 | 39 findings; being answered | — |
 | 6 | Immanuel Kant | 1724-1804 | No | Researched | 58 | 100 | — | — |
-| 6 | Mary Wollstonecraft | 1759-1797 | No | Researched | 29 | 100 | — | — |
+| 6 | Mary Wollstonecraft | 1759-1797 | No | Audited | 29 | 100 | 47 findings; being answered | — |
 | 6 | Friedrich Nietzsche | 1844-1900 | No | Researched | 27 | 100 | — | — |
 | 7 | Hannah Arendt | 1906-1975 | No | Planned | — | — | — | — |
 | 7 | Frantz Fanon | 1925-1961 | No | Researched | 28 | 100 | — | — |
@@ -87,9 +87,9 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Confucius (Kongzi) | `hist:confucius@mencius` | Representation | Portrait only |
 | Confucius (Kongzi) | `hist:confucius@tan-gong` | Representation | Portrait only |
 | Confucius (Kongzi) | `hist:confucius@shiji` | Representation | Portrait only |
-| Han Fei | `hist:han-fei@hanfeizi-core-chapters` | Thought | Proposed |
-| Han Fei | `hist:han-fei@shiji-63` | Representation | Proposed |
-| Han Fei | `hist:han-fei@recoverable-person` | Agent | Proposed |
+| Han Fei | `hist:han-fei@hanfeizi-core-chapters` | Thought | Thought only |
+| Han Fei | `hist:han-fei@shiji-63` | Representation | Portrait only |
+| Han Fei | `hist:han-fei@recoverable-person` | Agent | Too thin |
 | Han Fei | `hist:han-fei@hanfeizi-outside-core` | Thought | Address only |
 | Ashoka | `hist:ashoka@edict-policy` | Thought | Proposed |
 | Ashoka | `hist:ashoka@reign-as-inscribed` | Agent | Proposed |
@@ -107,6 +107,7 @@ The seven questions are the PACTRIH constructs. A status describes the evidence 
 | Niccolò Machiavelli | `hist:niccolo-machiavelli@chancery-1498-1512` | Agent | Proposed |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@chuanxilu` | Thought | Proposed |
 | Wang Yangming (Wang Shouren) | `hist:wang-yangming@official-career-1506-1529` | Agent | Proposed |
+| Wang Yangming (Wang Shouren) | `hist:wang-yangming@teaching-outside-chuanxilu` | Thought | Address only |
 | Immanuel Kant | `hist:immanuel-kant@critical-moral-philosophy` | Thought | Proposed |
 | Immanuel Kant | `hist:immanuel-kant@recoverable-person` | Agent | Proposed |
 | Mary Wollstonecraft | `hist:mary-wollstonecraft@vindications` | Thought | Proposed |
