@@ -913,3 +913,16 @@ The integrator added two short lines that the second reader had left out for len
 A further reader read the integrator's lines at the sources. The line on the memoir stands. The line on the figures was made plainer, and the limits of THA-C084 now say that both newspapers print one and the same Irish note.
 
 Five of the 92 claims (5 per cent) still carry wording that only its writer has read: THA-C036, THA-C059, THA-C063, THA-C073 and THA-C074. After Part M there were six. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part O. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed ten changes. A second reader judged each beside the ledger: seven accepted, three worded anew, no rejected. The context that directs the study entered them by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| THA-C071 | are found in 1970 and 1971, over GCHQ in 1983 and in the Agreement of 1985 | are the schools circular of 1970, school milk in 1971, the union ban at Government Communications Headquarters in 1983 and the Anglo-Irish Agreement of 1985 |
+| THA-C009 | the white citizens of July 1979 | her words of July 1979 on housing for "white citizens" |
+
+The other eight concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

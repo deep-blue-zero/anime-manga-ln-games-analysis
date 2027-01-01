@@ -508,3 +508,17 @@ The other 27 changes concern precision, such as a missing date, a pronoun or a w
 Three grades rested on the three denials: I for the arguments, and A and I for the *Clouds*. All three changed from NOT_SUPPORTED to SUPPORTED_WITH_LIMITS, the grade that the same tables give elsewhere to one argument or one scene with a clear limit. They concern texts and not the man.
 
 The ledger now has 82 claims. Four of them (5 per cent) still carry wording that only its writer has read, the same as after Part H. A second context has read the two new claims at the source. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part J. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 23 changes. A second reader judged each beside the ledger: 19 accepted, four worded anew, no rejected. The context that directs the study entered them by program.
+
+Three passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| SOC-C017 | The accuser's case against him is known from Xenophon's replies to it. | The case of an accuser, whom Xenophon does not name, is known from Xenophon's replies. |
+| SOC-C002 | The indictment of 399 said that Socrates | The indictment of 399, brought by Meletus with Anytus and Lycon, said that Socrates |
+| SOC-C019 | Half a century later Aeschines told a jury | Half a century later the politician Aeschines told a jury |
+
+The other 20 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

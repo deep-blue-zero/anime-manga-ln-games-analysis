@@ -1132,3 +1132,15 @@ The other 31 changes concern precision, such as a missing date, a pronoun or a w
 The integrator worded one sentence of file 06, on the four phases that were considered, after the second reader had seen that it did not agree with file 01. A further reader compared it with the table in file 01, Section 2, and left it.
 
 Six of the 109 claims (6 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part J. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 13 changes. A second reader judged each beside the ledger: six accepted, six worded anew, one rejected. The context that directs the study entered them by program.
+
+One passage could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| MAR-C112, MAR-C024, MAR-C008, MAR-C022, MAR-C025, MAR-C094 | *They stand near each other.* Nothing is useful that would make him break his word; his rulings held heirs and buyers to a freedom that someone else had promised. All rational beings are his kin, and a man who is proud of catching Sarmatians is a robber; his coins announced victory over the Sarmatians (MAR-S16). Obedience without conviction is the slavery of men who pretend; the answer to Lyon freed whoever said the word of denial. He asks how he has behaved to his slaves; his rulings deal with the slaves of others. The arena bores him; | *Neighbouring matters, the note first.* Nothing is useful that would make him break his word (3.7); his rulings held heirs and buyers to a freedom that someone else had promised. All rational beings are his kin, and a man who is proud of catching Sarmatians is a robber (2.1; 10.10); his coins announced victory over the Sarmatians (MAR-S16). Obedience without conviction is the slavery of men who pretend (9.29); the answer to Lyon freed whoever said the word of denial. He asks how he has behaved to his slaves (5.31); his rulings deal with the slaves of others. The arena bores him (6.46); |
+
+The other eleven concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

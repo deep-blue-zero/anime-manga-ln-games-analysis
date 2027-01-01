@@ -802,3 +802,9 @@ By the judgment of the second reader six sentences could have misled a reader:
 The other 25 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 Eight of the 108 claims (7 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part J. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed nine changes. A second reader judged each beside the ledger: four accepted, two worded anew, three rejected. The context that directs the study entered them by program.
+
+No passage was found that could have been misunderstood. The changes concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

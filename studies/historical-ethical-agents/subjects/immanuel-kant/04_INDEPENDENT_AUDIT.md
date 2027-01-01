@@ -740,3 +740,15 @@ The other 16 changes concern precision, such as a missing date, a pronoun or a w
 The second reader noted that KAN-C072, on the brother whose letter waited more than two years, stood on the wrong side under T. The integrator first moved it to the other side. A further reader opened the letter and found neither right: Kant names no end that the work served, only too much work (AA 11:320.20-21). The entry lost its line for T, and the case now stands under P, where the entry has its first line.
 
 Nine of the 107 claims (8 per cent) still carry wording that only its writer has read, the same as after Part G. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part I. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 18 changes. A second reader judged each beside the ledger: eleven accepted, six worded anew, one rejected. The context that directs the study entered them by program.
+
+One passage could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| KAN-C064, KAN-C067, KAN-C070, KAN-C077 | Within it he left the king, by his own later account, without word of a limit to a promise, and readers without the name of a reviewer. A woman once in despair wrote that | Within it he did not tell King Frederick William II that, by his own later account, his promise of public silence on religion had a limit, nor readers that he was Herder's unnamed reviewer. Maria von Herbert, once in despair, wrote that |
+
+The other 16 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

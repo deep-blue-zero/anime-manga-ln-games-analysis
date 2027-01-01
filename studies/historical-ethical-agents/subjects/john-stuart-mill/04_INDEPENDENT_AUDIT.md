@@ -624,3 +624,16 @@ The other 15 changes concern precision, such as a missing date, a pronoun or a w
 - MIL-C037: the year is 1866.
 
 Three of the 108 claims (3 per cent) still carry wording that only its writer has read, the same as after Part J: MIL-C027, MIL-C041 and MIL-C064. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part L. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed twelve changes. A second reader judged each beside the ledger: six accepted, five worded anew, one rejected. The context that directs the study entered them by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| MIL-C014, MIL-C044, MIL-C080, MIL-C025 | The record includes a war, the gallows, continued disease and the ending of states, each defended | The record includes the American Civil War (MIL-C014), hanging for the worst murders (MIL-C044), disease preventable only by the Contagious Diseases Acts (MIL-C080) and the annexation of Indian states (MIL-C025), each defended |
+| MIL-C043, MIL-C062, MIL-C047 | a tactic with other men's votes, letters whose author was not named, a campaign whose cost fell partly on his supporters. | a plan to have friendly members stay away from a vote (MIL-C043), letters by Helen Taylor sent as his own (MIL-C062), his campaign of 1868, whose cost fell partly on his supporters (MIL-C047). |
+
+The other nine concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

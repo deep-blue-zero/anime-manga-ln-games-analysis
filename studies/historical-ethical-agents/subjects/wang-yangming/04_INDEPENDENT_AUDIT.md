@@ -764,3 +764,16 @@ By the judgment of the second reader 16 sentences could have misled a reader:
 The other 26 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 Ten of the 112 claims (9 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part H. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 20 changes. A second reader judged each beside the ledger: eleven accepted, eight worded anew, one rejected. The context that directs the study entered them by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| WYM-C068 | a defender of little more than a hundred | Wang's pupil and defender Lu Cheng of little more than a hundred |
+| WYM-C071 | he explained in 1522 that the guilty might have gone free and the loyal might have been harmed | he explained in 1522 that, had they been kept, the guilty might still have gone free and the loyal might have been harmed |
+
+The other 17 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

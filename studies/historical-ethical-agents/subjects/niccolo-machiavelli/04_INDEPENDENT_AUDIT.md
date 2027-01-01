@@ -801,3 +801,9 @@ In the ledger the integrator changed the access code of one note of MAC-C087 fro
 A further reader checked this change and the one sentence of file 06 that goes with it, and left both.
 
 Eight of the 122 claims (7 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part H. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 20 changes. A second reader judged each beside the ledger: ten accepted, seven worded anew, three rejected. The context that directs the study entered them by program.
+
+No passage was found that could have been misunderstood. The changes concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
