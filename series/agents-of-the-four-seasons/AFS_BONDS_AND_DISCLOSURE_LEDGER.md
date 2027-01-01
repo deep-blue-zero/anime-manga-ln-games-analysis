@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Bonds and disclosure ledger"
 artifact_id: AFS_BONDS_AND_DISCLOSURE_LEDGER
 artifact_type: longitudinal_ledger
 series: agents-of-the-four-seasons
-version: "2.5"
+version: "2.7"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_scope: "Track directed protective bonds, personal cost and discretion,
 source_boundary: "All eight admitted Japanese novel units of the first continuous run, through AFS-JP-TWILIGHT-W01; the series is not complete at this point"
 canonical_home: series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md
 created: 2026-11-15
-last_updated: 2026-12-28
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -391,7 +391,7 @@ Persons without an entry: Noah's parents, who had been good to Jude and call him
 - *Kojirō, shown:* took Kaguya and Eken in, to the annoyance of the clan; brought the tickets without suspecting anything; had talked while drunk and cannot remember it; begs to be let in to Kaguya, and says that it is Eken's anger that he finds hard to bear (TWILIGHT:s033:p0422–0429; AFS-TWILIGHT-E003, E004, E032). Asks whether Kaguya is not settling a good deal by power (TWILIGHT:s033:p0650). *Late, from Kaguya:* he was introduced by the keeper of that time; that adults had told him to be a friend to the little god is what Kaguya takes for granted (TWILIGHT:s033:p0459–0464).
 - *Sawa:* cooks, jokes that Eken ought to be her son (TWILIGHT:s014:p0310–0312), and by his report does not let her own son into the house since then (TWILIGHT:s033:p0446).
 
-**AFS-P-KAGUYA-MOTHER — Kaguya's mother, unnamed.** Known for almost the whole book from her son: the one who asked after him, wept, and fell ill (TWILIGHT:s014:p0019–0029); the one who taught him that a god goes on though those whom he loves should die (TWILIGHT:s033:p0860–0865). *Shown:* travels alone to Ryūgū because she has heard that he was carried off, makes way for a car, and tells him how splendid he has become (AFS-TWILIGHT-E035). *Not known:* why she had not come before. The reasons in the text are his. As far as he has heard, she lives with his father again, in one house with his sister's family (TWILIGHT:s014:p0036). Father, brother and sister are only mentioned.
+**AFS-P-KAGUYA-MOTHER — Kaguya's mother, unnamed.** Known for almost the whole book from her son: the one who asked after him, wept, and fell ill (TWILIGHT:s014:p0019–0029); the one who taught him that a god goes on though those whom he loves should die (TWILIGHT:s033:p0860–0865). *Shown:* comes to Ryūgū, makes way for a car and tells her son how splendid he has become. She says that hearing of his abduction worried her. The scene leaves her travel arrangements open (AFS-TWILIGHT-E035, TWILIGHT:s033:p0873–0911). *Not known:* why she had not come before. The reasons in the text are his. As far as he has heard, she lives with his father again, in one house with his sister's family (TWILIGHT:s014:p0036). Father, brother and sister are only mentioned.
 
 **AFS-P-NAGUMO — Nagumo (南雲, なぐも), bookkeeper of the guardians of Aoino, in his late twenties.** *Shown:* convinced that he alone is on Kaya's side (TWILIGHT:s018:p0399), and dangerous (AFS-TWILIGHT-E011). *Reported on June 5:* embezzlement, gambling, perhaps drugs; borrowed from Taiga, was told an untruth, and had scruples (TWILIGHT:s033:p0121–0148).
 
@@ -600,7 +600,7 @@ Unprefixed evidence keys here belong to `AUT2`.
 | AFS-B-RURI-YIJUN | Takes the blame in advance (E014) | Embarrassment, relief | New entry. A favor received from Kaguya and passed on to strangers |
 | AFS-B-ITECHO-SAKURA | A silence instead of a congratulation; a hand held too long (E028) | Disappointment, then that he is in a bad way | The deception is an act of care. It fails because of the feeling behind it |
 | AFS-B-WINTER-SPRING | Keeps the news from Hinagiku and Sakura (E028) | Sakura is indignant; Hinagiku worries and runs | New entry, for Rōsei and Itechō together. Hinagiku is not asked whether she wishes to be spared |
-| AFS-B-HINAGIKU-DAPHNE | “Shall we do it together?” (E029) | She speaks | New entry |
+| AFS-B-HINAGIKU-DAPHNE | Hinagiku offers joint work and acknowledges her own nervousness (E029). Robert proposes the sequence, brings Daphne forward and whispers encouragement | Daphne states her own willingness (AUT2:s044:p0220–0235). Hinagiku’s invitation helps create the opportunity | New entry, scope clarified in the cross-crew adjudication |
 | AFS-B-YIJUN-HAORAN and AFS-B-HAORAN-YIJUN | Each takes the blame for the other (E014, E018) | — | New entries. The friendship is older than the posts |
 | AFS-B-CHLOE-LOUISE and AFS-B-LOUISE-CHLOE | Protection, flattery, correction, bargains for the other's safety (E018, E019) | — | New entries. Procured by Evan Bell, and real |
 | AFS-B-ZANSETSU-JUDE | Advice without payment (E030) | Jude half believes that he imagined him | New entry, by inference from the name |
@@ -638,7 +638,7 @@ Unprefixed evidence keys here belong to `TWILIGHT`.
 | AFS-B-NADESHIKO-RINDO | An apology, thanks, a sentence broken off (E008) | A polite child who worries | He answers what she says |
 | AFS-B-RINDO-NADESHIKO | A better formula; a day out (E008) | Comfort | Does not notice the hint |
 | AFS-B-ITECHO-SAKURA | Praise (TWILIGHT:s033:p0054–0068) | She takes it for a teacher's | — |
-| AFS-B-TAIGA-NAGUMO | Money and a lie (E030) | — | New entry. Use |
+| AFS-B-TAIGA-NAGUMO | Taiga’s loans. A later account says Nagumo was told a lie and leaves the speaker unnamed (E030) | — | New entry. Use |
 
 ## Knowledge and recall
 
@@ -794,3 +794,22 @@ At the closeout some passages of the claims were corrected where they stand. Thi
 The assessment of every person listed under [People](#people) stands in the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md): the outcome, the state, the largest gap and what would reopen the question. The working table that this section carried up to version 1.9 prepared that assessment and is withdrawn; where the two differed, for instance on Haoran, Ishihara and Nazuna, the register is in force.
 
 *Reassess* with each further book of the series, through the register.
+
+## Cross-crew revisions to knowledge, agency and directed bonds
+
+The numbered claim histories above end with first-pass closeout. For their present interpretation use the [claim crosswalk](audits/AFS_CROSS_CREW_CLAIM_CROSSWALK.md), the [dated corrections](audits/AFS_CROSS_CREW_FINDINGS.md) and the following additions. The two crews’ independent C identifiers are retrieval keys in different registers. Only the fully prefixed AFS-C identifiers name claims in this ledger.
+
+| Event or claim | Person and access | Current interpretation and limit |
+| --- | --- | --- |
+| First Autumn raid and AFS-C012 | Rindō is unconscious below the shutter and does not see Nadeshiko recover. Her nearby protectors have also lost consciousness. Captors see the child’s body draw life. | Rindō later describes silent recorded footage. Hinagiku says she watched it too (SPR2:s029:p0386–0387). Rindō’s thought of the recovery beside Ruri refers back to knowledge available after the event. The independent crew’s terminal synthesis wrongly put him among the witnesses. The child’s own deliberate account beside Ruri belongs to another event. (SPR1:s041:p0179–0198, SPR2:s033:p0497–0517.) |
+| AFS-C009, reported succession | A new bearer can acquire the marks before anyone reports them. Nadeshiko is alone at onset and found after a neighbor reports a disturbance. | Three days without reports is the community’s basis for believing the abducted child still lives in Spring. An apparently absent successor is no universal test of a particular body. The [office ledger](AFS_OFFICE_AND_SEASON_LEDGER.md) distinguishes rule, witnessed changes and inference. (SPR1:s035:p0450–0454, s047:p0003–0011, AUT1:s032:p0551–0558.) |
+| AFS-C013, AFS-C015, AFS-C018, Hazakura parents → twins | The father objects to blaming lifesaving. The mother objects to both daughters being made to hear that blame. Both daughters listen and react. Ayame signals to their parents to stop. | Shared car journeys and a joint petition in childhood do not erase the difference in these adult addresses. Each parent has a separate portrait and family limits. (SUM1:s012:p0166–0185, s034:p0062–0094.) |
+| Robert → Daphne → Chloe or Hinagiku | Robert reports that Daphne ate Chloe’s cookies, supplies thanks Daphne did not speak, then later creates an opportunity for Daphne to answer an invitation to help. | The food was eaten according to him. Taste and forgiveness remain unavailable. His later statement of her reasons is his representation. The narration gives Daphne’s actual spoken undertaking at the rescue. (AUT2:s044:p0116–0134, p0218–0235.) |
+| AFS-C015, Tsukihi’s parentage | Kikka addresses Rindō and Itechō in the reader’s presence. Kaguya thinks about the same parentage by May 31. | The text does not give a learning event for Kaguya. Knowing by a date cannot establish who told him or a previous interval of ignorance. (AUT1:s025:p0325–0328, TWILIGHT:s022:p0141–0147.) |
+| Public memorial and the conditional future | Jude supplies the names on the broadcast, bereaved viewers recognize acquaintances, and Liam is present at the last picture. The later imagined adult conversation leaves Rindō’s reply unavailable. | Public anonymity, recognition by an intimate and private identification by the narrator are distinct. Nadeshiko’s earlier dream cannot give waking Rindō a memory of words he never heard. (AUT2:s033:p0317–0335, p0345–0355, s050:p0079–0090, p0141–0149, p0370–0381.) |
+| AFS-C017, apparent first-person voice | A different agency uses Kaya’s mouth. The likeliest identification as Morning is expressed tentatively. | Words issued from Kaya’s body in this passage are poor evidence for the child’s customary vernacular or voluntary pledge. The public role, the self that speaks and the officeholder who must live with the scene are separately attributable. (DAWN:s014:p0347–0364.) |
+| Care shared between households | Sawa identifies a girl she knows through practical work at the shrine. Kaguya considers romance and then friendship. Eken agrees to share curry with Ichizu and reserves the rare sticker if it appears. The doorbell interrupts them. | Ichizu explicitly qualifies her acceptance by the giver. Her interest in the character at the park and her later response to Eken’s kindness each have independent support. (SUM2:s053:p0027–0036, TWILIGHT:s014:p0823–0835, s033:p0685–0702.) |
+| AFS-P-KAGUYA-MOTHER and AFS-TWILIGHT-E035, 2026-12-30 · REVISE | Kaguya remembers that his mother had never traveled alone. She tells him she came because she was worried after hearing of his abduction. | The earlier entry described this as a solo journey. His surprise and her arrival establish that she came, while the question of a companion on this trip remains open. (TWILIGHT:s033:p0873–0907.) |
+| AFS-B-TAIGA-NAGUMO and AFS-TWILIGHT-E030, 2026-12-30 · REVISE | The June account identifies Taiga as Nagumo’s lender. Nagumo is reported to have balked at the assignment and to have received a false account about Yuzuru’s treatment of Kaya. | The earlier bond entry grouped the money and the lie under Taiga’s name. His financial leverage is attested. The reported story leaves the speaker unnamed. (TWILIGHT:s033:p0119–0121, p0129–0131.) |
+
+The [individual concordance](characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md) identifies 62 complete portraits, 214 evidence-limited appearances and six confirmed aliases. These counts cover the eight authorized witnesses.

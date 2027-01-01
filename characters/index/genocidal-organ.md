@@ -80,6 +80,7 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: OTHER OTHER: John Paul passages in GO-U016, U022, U026 and U027.; continuity `original-novel`
   - `late-novel-comparative-study`: OTHER OTHER: Late Part V confrontation (GO-U027) and the legacy of the withheld English grammar in GO-U028, as interpreted in the two-novel comparative study. This is bounded analysis of protective priorities, admitted tradeoffs, grief and political answerability; not a review of the separate whole-novel monograph or primary witness.; continuity `original-novel`
   - `monograph-and-model-appearances`: OTHER OTHER: Represented appearances from the dossier and Lucia's testimony through his death at the pickup (GO-U006, U009–U010, U013, U016, U021–U022, U026–U027, with the U028 notebook disclosure), in the dedicated G3 monograph; the G5 model covers snapshots J1–J4 (U016, U021–U022, U026–U027-E010) only. No unshown family, discovery or implementation policy is covered.; continuity `original-novel`
 - Reviewed current evidence:
@@ -91,6 +92,10 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
   - [`go-john-paul-model` — Bounded reconstruction model john_paul-v1: snapshots J1–J4 and rules J-R1–J-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_JOHN_PAUL_RECONSTRUCTION_MODEL.md) — **active provisional authority**
   - [`go-john-paul-monograph` — Monograph: protection and the ownership of atrocity](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_JOHN_PAUL_MONOGRAPH.md) — **active provisional authority**
   - [`go-relationships-synthesis` — Relationship synthesis section: John Paul's protective policy and changing relation with Clavis](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#protection-recurs-but-the-people-and-powers-differ) — **active provisional authority**
+  - [`reading-u016` — GO-U016 reading: his account of the grammar of genocide to the captive Clavis](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U016_PART_III_SUBSECTION_6.md) — **active provisional authority**
+  - [`reading-u022` — GO-U022 reading: the argument about responsibility on the return journey](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U022_PART_IV_SUBSECTION_5.md) — **active provisional authority**
+  - [`reading-u026` — GO-U026 reading: confrontation on discovery and responsibility](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U026_PART_V_SUBSECTION_4.md) — **active provisional authority**
+  - [`reading-u027` — GO-U027 reading: partition as prevention, atonement and the ending](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U027_PART_V_SUBSECTION_5.md) — **active provisional authority**
 
 <a id="leland"></a>
 
@@ -214,6 +219,7 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: OTHER OTHER: Williams passages in GO-U002, U005, U006, U020, U021, U023 and U027.; continuity `original-novel`
   - `whole-novel-monograph-and-model`: OTHER OTHER: Represented appearances from the Part I aircraft exchange to the terminal confrontation (GO-U002–GO-U027); his death is only reported.; continuity `original-novel`
 - Reviewed current evidence:
   - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C007 entry: domestic, operational, skeptical and terminal-conflict decisions, countercases and limits](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
@@ -222,3 +228,10 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
   - [`go-relationships-synthesis` — Relationship synthesis section: care, unequal knowledge and terminal rupture with Clavis](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#friendship-supplies-support-without-mutual-transparency) — **active provisional authority**
   - [`go-williams-model` — Conditional reconstruction model v1.0: state envelopes, rules W01–W12, relationships and written register](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_WILLIAMS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
   - [`go-williams-monograph` — Monograph: care and the defended world](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_WILLIAMS_MONOGRAPH.md) — **active provisional authority**
+  - [`reading-u002` — GO-U002 reading: banter and questioning on the aircraft](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U002_PART_I_SUBSECTION_2.md) — **active provisional authority**
+  - [`reading-u005` — GO-U005 reading: jokes, killing and the home visit](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U005_PART_II_SUBSECTION_1.md) — **active provisional authority**
+  - [`reading-u006` — GO-U006 reading: dislike of exposure and response to the captive](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U006_PART_II_SUBSECTION_2.md) — **active provisional authority**
+  - [`reading-u020` — GO-U020 reading: the drive, jokes and challenge to the language-weapon account](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U020_PART_IV_SUBSECTION_3.md) — **active provisional authority**
+  - [`reading-u021` — GO-U021 reading: preparation, combat and arrest announcement](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U021_PART_IV_SUBSECTION_4.md) — **active provisional authority**
+  - [`reading-u023` — GO-U023 reading: coffin detail and anger at the order](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U023_PART_V_HEADING_AND_SUBSECTION_1.md) — **active provisional authority**
+  - [`reading-u027` — GO-U027 reading: bounded love and the terminal confrontation](../../series/genocidal-organ/01%20Sequential%20Readings/GO_U027_PART_V_SUBSECTION_5.md) — **active provisional authority**

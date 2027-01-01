@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Sōshi, former keeper"
 artifact_id: AFS_SOSHI_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_SOSHI_MONOGRAPH.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -74,7 +74,7 @@ To *Kaya's parents* he is courteous and correct. He had explained to them what t
 
 ## How he talks
 
-Sōshi's voice is low and seasoned (寂声), and people listen. The narration compares the effect with that of a sermon by a venerable priest: one straightens one's back. It calls him gentle on the outside and firm within (DAWN:s023:p0099–0107). He says 僕 for himself, a soft and somewhat educated pronoun, and 父さん only to his son. Kaya's mother is 朱里様 even in an argument (DAWN:s031:p0102, p0111), and of Reiko he speaks to others plainly as 妻 ("my wife") (DAWN:s031:p0305). His sentences come slowly and separately, like the first drops of rain (DAWN:s023:p0125). He is polite to Kaya when he pleads and when he is furious; anger is recognizable by volume and by the word 「花矢様っ」 alone.
+Sōshi's voice is low and seasoned (寂声), and people listen. The narration compares the effect with that of a sermon by a venerable priest: one straightens one's back. It calls him gentle on the outside and firm within (DAWN:s023:p0099–0107). He says 僕 for himself, a soft and somewhat educated pronoun, and 父さん only to his son. Kaya's mother is 朱里様 even in an argument (DAWN:s031:p0102, p0111), and of Reiko he speaks to others plainly as 妻 ("my wife") (DAWN:s031:p0305). His sentences come slowly and separately, like the first drops of rain (DAWN:s023:p0125). He is polite to Kaya when he pleads and when he is furious; in his rebuke the volume and the bare exclamation 「花矢様っ」 (“Lady Kaya!”) reveal the anger (DAWN:s031:p0068–0071).
 
 He has a habit of explaining in advance how something is not meant. "This is not said out of resentment, I assure you; please understand that beforehand" (DAWN:s023:p0120). It is the caution of somebody who has seen many misunderstandings, and it does not always prevent them. He says little about himself. When something is asked of him he smiles as if in difficulty, and Kaya learned nothing from this smile as long as she lived with him (DAWN:s012:p0787; DAWN:s031:p0195). Yuzuru, who does not resemble him in the face, has inherited it (DAWN:s012:p0796; DAWN:s023:p0095). His humor, if it is meant as humor, consists in repeating a word in a neutral tone, as when Kaya calls her parents らぶらぶ ("lovey-dovey") and he echoes 「らぶらぶですか……」, which makes her laugh (DAWN:s039:p0070–0072).
 

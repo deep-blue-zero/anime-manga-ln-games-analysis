@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Character qualification register"
 artifact_id: AFS_CHARACTER_QUALIFICATION_REGISTER
 artifact_type: character_qualification_audit
 series: agents-of-the-four-seasons
-version: "1.5"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,27 +13,27 @@ authority_scope: "Which persons of the eight books support a self-contained port
 source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 through AFS-JP-TWILIGHT-W01"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
 # Character qualification register
 
-This register assesses every person listed under [People](../AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people) in the bonds ledger, and the few persons without an entry of their own about whom the books give anything that could be weighed. The assessment was made from the Japanese text by an assessor who had taken no part in the reading, and was then [reviewed](#review). It names scenes from all eight books. A locator gives book, spine member and paragraph, as the [source register](../AFS_SOURCE_REGISTER.md) explains.
+This register assesses every person listed under [People](../AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people) in the bonds ledger, and the few persons without an entry of their own about whom the books give anything that could be weighed. The assessment was made from the Japanese text by an assessor who had taken no part in the reading, and was then [reviewed](#first-pass-review). It names scenes from all eight books. A locator gives book, spine member and paragraph, as the [source register](../AFS_SOURCE_REGISTER.md) explains.
 
-**Counts.** 67 entries: COMPLETE_AT_BOUNDARY 44, DEFERRED_EVIDENCE 23; MODEL 20, MODEL_BOUNDED 6, NO_MODEL 41. The counts are counts of entries and not of heads. Some entries take together persons who appear only as a pair or a family, and the False Rindō is assessed with Raichō, because he is Raichō in disguise.
+**Current scope.** The [individual qualification concordance](AFS_PERSON_QUALIFICATION_CONCORDANCE.md) contains 282 reading keys, including 62 subjects with complete portraits, 214 deferred entries and six confirmed aliases. The original 67 entries remain useful lookup positions. The first crew accepted 44 portraits and deferred 23 entries, some covering more than one relative or colleague. The cross-crew audit retained those 44 subjects and added the 18 portraits linked below. The [model review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) records independent rule-by-rule eligibility, the difference between a documented rule and a successful prediction, and dispositions for all 62 subjects.
 
 ## The measure
 
-The standard is [section 5.5.1 of the initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard): convergent evidence, meaningful variation, and constraints or counterexamples that rule out a generic sketch. It was applied to everyone in the same form. A person qualifies when four things can be shown from the text:
+The standard is [section 5.5.1 of the initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard): convergent evidence, meaningful variation, and constraints or counterexamples that rule out a generic sketch. The first crew applied the following four questions to each of its entries.
 
 1. two independent occasions, and normally three, with conduct or speech of the person's own, or one concentrated sequence with access to the person's thoughts;
 2. a visible difference according to listener or situation;
 3. at least one passage that contradicts the simple label;
 4. enough voice or inner view to say how the person reasons, and not only what the person does.
 
-Rank, fame, length of appearance and praise by others were not counted. `QUALIFIED_PENDING` says that a portrait is warranted and that its document has still to be written and accepted; an accepted portrait changes the entry to `COMPLETE_AT_BOUNDARY`. `DEFERRED_EVIDENCE` is not a judgment on the quality of the figure; it says that a portrait would have to supply what the books do not give.
+The cross-crew review applies section 5.5.1 directly. Differentiated choices in one concentrated sequence can qualify a person when changing circumstances or listeners reveal something about how that individual responds. A contrast between reported motive and observed conduct may constrain the portrait even when no private thoughts are narrated. The review names the source of each inference. In both assessments, rank, fame, length of appearance and praise by others carry no independent weight. `QUALIFIED_PENDING` says that a portrait is warranted and that its document has still to be written and accepted; an accepted portrait changes the entry to `COMPLETE_AT_BOUNDARY`. `DEFERRED_EVIDENCE` is not a judgment on the quality of the figure; it says that a portrait would have to supply what the books do not give.
 
 For a model the text must bear at least four rules on two or more distinct occasions each. An occasion is a scene from its beginning to its end; two moments of one uninterrupted scene count once, and so does a moment that is told twice. `MODEL` and `MODEL_BOUNDED` stand here only for published models that kept four such rules after the audit. `MODEL_BOUNDED` means that one kind of situation or one side of life is missing, or that all the evidence comes from one plan or one journey; such a model says nothing about what is missing. `NO_MODEL` among qualified persons means that a portrait is possible and that rules would claim more regularity than has been shown. The first two versions of this register proposed rules and test scenes for 33 persons. The proposals had been made with the whole text in view, and for most persons a passage of the proposed test scene had also served to find a rule. They have been replaced by the rules of the models, which were written by authors who had seen neither this register nor the reserved scenes, and by the scenes named in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
@@ -80,40 +80,40 @@ The state names the last book in which the person acts, or in which the past sce
 | 35 | Nagatsuki Reiko | COMPLETE_AT_BOUNDARY | NO_MODEL | Nagatsuki@SPR2 | Joking colleague, believer and infiltrator are all shown, and the text does not say how much of her attachment to Autumn was real |
 | 36 | Ishihara | COMPLETE_AT_BOUNDARY | NO_MODEL | Ishihara@SPR2 | The planted agent does her work with sympathy, disobeys her parents and asks to be saved in return |
 | 37 | Kayō Shungetsu | COMPLETE_AT_BOUNDARY | NO_MODEL | Shungetsu@SPR2 | Tender in one sentence to the woman he gives up, unable to look at his child, a curse at a funeral and a telephone call years later do not fit one formula |
-| 38 | Head of the Spring village | DEFERRED_EVIDENCE | NO_MODEL | Head of the Spring village@SPR1 | One conversation with one listener |
+| 38 | Head of the Spring village | COMPLETE_AT_BOUNDARY | NO_MODEL | Head of the Spring village@SPR1 | Kayō chief of the Spring village (C015). Delegates after replacement fails and appeals to the guard she has insulted. The other grandmother raised Hinagiku outside the village. |
 | 39 | Nazuna | COMPLETE_AT_BOUNDARY | NO_MODEL | Nazuna@SPR1 | One long sequence shows her distrust, a grief that she defends as a practical duty, and the change of both |
-| 40 | Unami | DEFERRED_EVIDENCE | NO_MODEL | Unami@SUM2 | One telephone order and one fight |
-| 41 | Fugeki Reiko | DEFERRED_EVIDENCE | NO_MODEL | Reiko@DAWN | One conversation at the back door, preceded by a look |
-| 42 | Evan Bell | COMPLETE_AT_BOUNDARY | NO_MODEL | Evan Bell@AUT2 | He keeps the promises by which he binds children, and wants his own son erased |
+| 40 | Unami | COMPLETE_AT_BOUNDARY | NO_MODEL | Unami@SUM2 | Unami (C096). Earlier recognition, avowed hostility and a surrender under threat distinguish belief, office and self-preservation. |
+| 41 | Fugeki Reiko | COMPLETE_AT_BOUNDARY | NO_MODEL | Reiko@DAWN | Fugeki Reiko (C116). Silence, explanation and apology change what the girl can know about a grieving mother. |
+| 42 | Evan Bell | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Evan Bell@AUT2 | He keeps the promises by which he binds children, and wants his own son erased |
 | 43 | Yijun | COMPLETE_AT_BOUNDARY | NO_MODEL | Yijun@AUT2 | The composed senior who had looked away decides, teaches, and then attacks a man with insects and trembles |
 | 44 | Haoran | COMPLETE_AT_BOUNDARY | NO_MODEL | Haoran@AUT2 | Contemptuous of the powerful, he obeys them for Yijun's sake and says so |
 | 45 | Chloe | COMPLETE_AT_BOUNDARY | NO_MODEL | Chloe@AUT2 | The boastful child contradicts Evan, yields when he names her friend and her duty, and then takes the blame alone |
 | 46 | Louise | COMPLETE_AT_BOUNDARY | NO_MODEL | Louise@AUT2 | She foresees the outcome, calculates, and has no words when it matters |
 | 47 | Leo | COMPLETE_AT_BOUNDARY | NO_MODEL | Leo@AUT2 | He shot Rindō, complains of it at once, and dies shielding the child whom he helped to abduct |
-| 48 | Noah | DEFERRED_EVIDENCE | NO_MODEL | Noah, known until his death, told in AUT2 | A vivid figure, but every trait comes through Jude's grief |
-| 49 | Kaguya's mother | DEFERRED_EVIDENCE | NO_MODEL | Kaguya's mother@TWILIGHT | A few sentences at the end of the book, and otherwise her son's memory |
-| 50 | Kodachi Keito | DEFERRED_EVIDENCE | NO_MODEL | Keito@TWILIGHT | One night, bound and enraged |
-| 51 | Nagumo | DEFERRED_EVIDENCE | NO_MODEL | Nagumo@TWILIGHT | One appearance in delusion, and a report that explains it from outside |
-| 52 | Nagayama Sawa | DEFERRED_EVIDENCE | NO_MODEL | Sawa@TWILIGHT | Kind to the lodgers and strict with her son, in two short household scenes |
-| 53 | Boy from Enishi | DEFERRED_EVIDENCE | NO_MODEL | The boy, one day before the first shot of Kaguya, told in TWILIGHT | One day, seen with a child's eyes |
-| 54 | The twins' parents | DEFERRED_EVIDENCE | NO_MODEL | The twins' parents@SUM2 | They act as a pair; neither has a voice that differs from the other's |
-| 55 | Seiran's father, mother, wife and son | DEFERRED_EVIDENCE | NO_MODEL | Seiran's family@SUM2 | Four outlines in his memory; the son has one conversation |
+| 48 | Noah | COMPLETE_AT_BOUNDARY | NO_MODEL | Noah, known until his death, told in AUT2 | Noah (C159). Repeated invitations vary in response to Jude, who remains the chief witness. |
+| 49 | Kaguya's mother | COMPLETE_AT_BOUNDARY | NO_MODEL | Kaguya's mother@TWILIGHT | Kaguya’s mother (C251). Phone calls, her stated incapacity during illness and the unannounced visit constrain her son’s interpretation of distance. |
+| 50 | Kodachi Keito | COMPLETE_AT_BOUNDARY | NO_MODEL | Keito@TWILIGHT | Kodachi Keito (C264). The father deliberately chooses listeners for a prejudice and later forgives his son one specified injury. |
+| 51 | Nagumo | COMPLETE_AT_BOUNDARY | NO_MODEL | Nagumo@TWILIGHT | Nagumo (C259). His polite claims of protection persist through Kaya’s refusal. Later financial explanations carry different sources. |
+| 52 | Nagayama Sawa | COMPLETE_AT_BOUNDARY | NO_MODEL | Sawa@TWILIGHT | Nagayama Sawa (C106). Speaks and gives differently to her son, lodgers and a young guest in two households. |
+| 53 | Boy from Enishi | COMPLETE_AT_BOUNDARY | NO_MODEL | The boy, one day before the first shot of Kaguya, told in TWILIGHT | The boy from Enishi (C261). His freely offered assistance on Mount Ryūgū varies the meaning of his resentment at unending household care. |
+| 54 | The twins' parents | COMPLETE_AT_BOUNDARY | NO_MODEL | The twins' parents@SUM2 | The Hazakura mother (C056). Objects to her daughters having to hear the accusation and participates in a wedding compromise. The Hazakura father (C057). Usually mild, he challenges the chief to justify condemning lifesaving. |
+| 55 | Seiran's father, mother, wife and son | MIXED_BY_PERSON | NO_MODEL | Seiran's family@SUM2 | Seiran’s father (C089) seeks recognition through his son’s accession. Seiran’s mother (C088) wants the child healthy and repeatedly asks her husband to let him choose his own life. Seiran’s wife and imprisoned son remain separately deferred. |
 | 56 | Yuzuru's two elder brothers | DEFERRED_EVIDENCE | NO_MODEL | Yuzuru's brothers@DAWN | They stand in the sickroom, move the patient and shut the door |
 | 57 | Tōdō Yukimi and Shimotsuki Rintarō | DEFERRED_EVIDENCE | NO_MODEL | Tōdō and Shimotsuki@TWILIGHT | A pleasant contrast in one conversation, repeated in small touches, but no decision of their own |
 | 58 | Nadeshiko's parents | DEFERRED_EVIDENCE | NO_MODEL | Nadeshiko's parents@AUT2 | They are described only by a child who excuses them and by people who are angry at them |
 | 59 | Liam's parents, brothers and sisters | DEFERRED_EVIDENCE | NO_MODEL | Liam's family@AUT1 | A family told in outline, divided into parents who embrace and siblings who are afraid |
-| 60 | Daphne and Robert | DEFERRED_EVIDENCE | NO_MODEL | Daphne and Robert@AUT2 | One day, one silence, one sentence |
+| 60 | Daphne and Robert | COMPLETE_AT_BOUNDARY | NO_MODEL | Daphne and Robert@AUT2 | Daphne (C154). Her own pledge of effort differs from the thanks supplied by her guardian. Robert (C237). Speaks in Daphne’s place, then helps her give her own answer in the rescue. |
 | 61 | Elders of the Fugeki clan | DEFERRED_EVIDENCE | NO_MODEL | Elders of the Fugeki clan@TWILIGHT | A body that decides, not a person who acts |
 | 62 | Former Archer of Dawn | DEFERRED_EVIDENCE | NO_MODEL | Former Archer of Dawn@DAWN | Two reported acts |
 | 63 | Kaguya's first keeper and his predecessor as Archer of Twilight | DEFERRED_EVIDENCE | NO_MODEL | First keeper@TWILIGHT | A good man remembered in a few sentences, and a predecessor whose dream was unclear |
-| 64 | Noah's parents and Jude's mother | DEFERRED_EVIDENCE | NO_MODEL | Noah's parents and Jude's mother@AUT2 | Known through a few remembered sentences each |
+| 64 | Noah's parents and Jude's mother | MIXED_BY_PERSON | NO_MODEL | Noah's parents and Jude's mother@AUT2 | Jude’s mother (C199). Pursues paternity recognition and is remembered both for harm and for specific shared pleasures. Noah’s parents remain deferred. |
 | 65 | Seiwa | DEFERRED_EVIDENCE | NO_MODEL | Seiwa, dead for about 140 years@TWILIGHT | A tradition used by others, not a person who can be observed |
-| 66 | Murata | DEFERRED_EVIDENCE | NO_MODEL | Murata@TWILIGHT | One morning, with one sharp remark that promises more |
-| 67 | Tsukihi's superior | DEFERRED_EVIDENCE | NO_MODEL | Tsukihi's superior@TWILIGHT | One conversation, itself well differentiated |
+| 66 | Murata | COMPLETE_AT_BOUNDARY | NO_MODEL | Murata@TWILIGHT | Murata (C258). Past remedial teaching, current arrangements, planned accommodations and uncertain clan consent differ. |
+| 67 | Tsukihi's superior | COMPLETE_AT_BOUNDARY | NO_MODEL | Tsukihi's superior@TWILIGHT | Tsukihi’s superior (C257). An officer renews a commission, interprets the clients’ motives, and denies the subordinate a veto. |
 
 ## Documents
 
-A path stands here only when the document exists. Self-containment and fidelity are the two separate results of the acceptance review. How the reviews were made, and what they do not show, is in the [acceptance record](../audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md).
+A path stands here only when the document exists. Self-containment and fidelity are the two separate results of the acceptance review. The [first-pass record](../audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md) gives the decisions for the original 44 portraits. The [additional acceptance record](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md) identifies the reviewers, source checks and reviewed versions for the other 18.
 
 | No. | Person | Monograph | Self-containment | Fidelity | Model | Validation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -155,14 +155,35 @@ A path stands here only when the document exists. Self-containment and fidelity 
 | 36 | Ishihara | [AFS_ISHIHARA_MONOGRAPH.md](AFS_ISHIHARA_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 37 | Kayō Shungetsu | [AFS_SHUNGETSU_MONOGRAPH.md](AFS_SHUNGETSU_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 39 | Nazuna | [AFS_NAZUNA_MONOGRAPH.md](AFS_NAZUNA_MONOGRAPH.md) | PASS | PASS | none planned | — |
-| 42 | Evan Bell | [AFS_EVAN_BELL_MONOGRAPH.md](AFS_EVAN_BELL_MONOGRAPH.md) | PASS | PASS | dropped after the audit | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 42 | Evan Bell | [AFS_EVAN_BELL_MONOGRAPH.md](AFS_EVAN_BELL_MONOGRAPH.md) | PASS | PASS | [bounded model](AFS_EVAN_BELL_RECONSTRUCTION_MODEL.md) | [current test record](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md#evan-bell-after-the-independent-test) |
 | 43 | Yijun | [AFS_YIJUN_MONOGRAPH.md](AFS_YIJUN_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 44 | Haoran | [AFS_HAORAN_MONOGRAPH.md](AFS_HAORAN_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 45 | Chloe | [AFS_CHLOE_MONOGRAPH.md](AFS_CHLOE_MONOGRAPH.md) | PASS | PASS | none, see entry | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
 | 46 | Louise | [AFS_LOUISE_MONOGRAPH.md](AFS_LOUISE_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 47 | Leo | [AFS_LEO_MONOGRAPH.md](AFS_LEO_MONOGRAPH.md) | PASS | PASS | none planned | — |
 
-## The five decisions that are least certain
+| Historical entry and individual key | Person | Monograph | Self-containment | Fidelity | Model | Acceptance record |
+| --- | --- | --- | --- | --- | --- | --- |
+| 38 (C015) | Kayō chief of the Spring village | [Portrait](AFS_KAYO_SPRING_CHIEF_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C015](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 40 (C096) | Unami | [Portrait](AFS_UNAMI_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C096](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 41 (C116) | Fugeki Reiko | [Portrait](AFS_FUGEKI_REIKO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C116](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 48 (C159) | Noah | [Portrait](AFS_NOAH_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C159](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 49 (C251) | Kaguya’s mother | [Portrait](AFS_KAGUYA_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C251](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 50 (C264) | Kodachi Keito | [Portrait](AFS_KODACHI_KEITO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C264](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 51 (C259) | Nagumo | [Portrait](AFS_NAGUMO_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C259](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 52 (C106) | Nagayama Sawa | [Portrait](AFS_NAGAYAMA_SAWA_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C106](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 53 (C261) | The boy from Enishi | [Portrait](AFS_ENISHI_BOY_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C261](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 54 (C056) | The Hazakura mother | [Portrait](AFS_HAZAKURA_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C056](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 54 (C057) | The Hazakura father | [Portrait](AFS_HAZAKURA_FATHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [December 30 review, C057](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-seven-revised-portraits) |
+| 55 (C088) | Seiran’s mother | [Portrait](AFS_SEIRAN_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Supplemental review, C088](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#seirans-mother) |
+| 55 (C089) | Seiran’s father | [Portrait](AFS_SEIRAN_FATHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C089](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 60 (C154) | Daphne | [Portrait](AFS_DAPHNE_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C154](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 60 (C237) | Robert | [Portrait](AFS_ROBERT_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C237](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 64 (C199) | Jude’s mother | [Portrait](AFS_JUDE_MOTHER_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C199](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 66 (C258) | Murata | [Portrait](AFS_MURATA_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C258](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+| 67 (C257) | Tsukihi’s superior | [Portrait](AFS_TSUKIHI_SUPERIOR_MONOGRAPH.md) | PASS | PASS | See [rule review](../audits/AFS_CROSS_CREW_MODEL_REVIEW.md) | [Portfolio reader, C257](../audits/AFS_ADDITIONAL_PORTRAIT_ACCEPTANCE.md#the-portfolio-readers-17-decisions) |
+
+## Five contested first-pass decisions
 
 **Nagatsuki Reiko, qualified.** *For:* five occasions with different listeners show enthusiasm, exact reports, earlier warnings to superiors and a performance as bait, and the manner changes when the matter becomes serious (SPR1:s041:p0100–0146; SPR2:s029:p0788–0867; SPR2:s030:p0234–0257). She belongs to Higannishi, the sect that worships Spring, and was placed in the Autumn section, so that her part has at least two sides. She states a creed and a personal exception to it, and the narration twice gives her feelings from within (SPR2:s029:p0859–0867; SPR2:s033:p0745, p0915). *Against:* most of the occasions belong to one emergency, and Rindō himself asks whether all of it was a lie (SPR2:s030:p0157–0163).
 
@@ -172,13 +193,13 @@ A path stands here only when the document exists. Self-containment and fidelity 
 
 **Haoran, qualified.** *For:* on the mountain and in the forest he scolds, hesitates and gives way, explains his caution, attacks Evan and begs Rōsei for mercy toward a girl who had just insulted him (AUT2:s022:p0084–0104; AUT2:s022:p0207–0224; AUT2:s027:p0433–0458; AUT2:s027:p0509–0521). *Against:* both occasions belong to one emergency, he is never seen without Yijun, and much of what he does can be read as the duty of a guard. The working table that the ledger carried up to its version 1.9 placed him among those with little voice of their own.
 
-**Noah, deferred.** *For deferral:* every scene stands in Jude's memory, Jude is the only person with whom he is heard to speak, and the narration, close to Jude, compares him to a star and a light. *Against:* the occasions stretch over about five years, his voice is unmistakable, he notices what family meals do to a jealous boy and changes his invitations (AUT2:s024:p0098–0109), and his cry for help (AUT2:s024:p0206–0209) contradicts the pose of the elder brother. Kōbai, who is likewise dead and remembered, qualifies because the text gives thoughts of her own. Whoever finds this difference too small will qualify him.
+**Noah, deferred by the first crew and qualified after adjudication.** *For deferral:* every scene stands in Jude's memory, Jude is the only person with whom he is heard to speak, and the narration, close to Jude, compares him to a star and a light. *Against:* the occasions stretch over about five years, his voice is unmistakable, he notices what family meals do to a jealous boy and changes his invitations (AUT2:s024:p0098–0109), and his cry for help (AUT2:s024:p0206–0209) contradicts the pose of the elder brother. Kōbai, who is likewise dead and remembered, qualifies because the text gives thoughts of her own. Whoever finds this difference too small will qualify him.
 
-## Review
+## First-pass review
 
 A second assessor, who had taken no part in the reading or in the first assessment, checked twenty-four of the sixty-seven entries against the Japanese text, among them every contested one, and wrote down decisions on ten contested persons before reading their entries. The second assessor agrees with every outcome, *qualified* or *deferred*, that was checked, and with Ishihara, Nazuna, Shungetsu and Haoran only narrowly. The first inclination in the case of Nazuna had been to defer.
 
-The review changed three models from `MODEL` to `MODEL_BOUNDED` (Amane Ichizu, Kodachi Taiga, Evan Bell), corrected the reasons given for Nagatsuki, Evan Bell, Tōko, Kōbai and Shungetsu and three rules proposed for Hinagiku and Sakura, and showed that most of the scenes named as tests had also served to find the rules. The proposed rules have since been replaced by those of the models, whose audit covered every rule; seven persons for whom a model had been proposed have none (Matsukaze Seiran, Fugeki Sōshi, Azami Kikka, Nagayama Kojirō, Fugeki Shuri, Evan Bell and Chloe).
+The review changed three models from `MODEL` to `MODEL_BOUNDED` (Amane Ichizu, Kodachi Taiga, Evan Bell), corrected the reasons given for Nagatsuki, Evan Bell, Tōko, Kōbai and Shungetsu and three rules proposed for Hinagiku and Sakura, and showed that most of the scenes named as tests had also served to find the rules. The proposed rules have since been replaced by those of the models, whose audit covered every rule; the first crew published no model for seven people for whom one had been proposed (Matsukaze Seiran, Fugeki Sōshi, Azami Kikka, Nagayama Kojirō, Fugeki Shuri, Evan Bell and Chloe).
 
 ## Entries
 
@@ -636,13 +657,15 @@ He gives up Kōbai for a marriage that brings him the headship of the house and 
 
 #### 38. Head of the Spring village
 
-`AFS-P-SPRING-HEAD`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Head of the Spring village@SPR1.
+`AFS-P-SPRING-HEAD`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Head of the Spring village@SPR1.
+
+**Cross-crew adjudication.** Kayō chief of the Spring village (C015). Delegates after replacement fails and appeals to the guard she has insulted. The other grandmother raised Hinagiku outside the village. Current portrait of [Kayō chief of the Spring village](AFS_KAYO_SPRING_CHIEF_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 Sakura's audience with her is a well-differentiated scene: the old woman insults her, justifies the end of the search by the purpose of the village, holds her by the arm when she wants to leave, and begs her to save Hinagiku. Everything else, including the later protection of Hinagiku, is reported by persons who were harmed by her or distrust her.
 
 *Passages opened:* SPR1:s035:p0398–0507; SUM1:s036:p0020–0023; SUM1:s039:p0165–0171; SPR2:s013:p0003–0020.
 
-*Missing for a portrait:* A second occasion, another listener, and any sign of how she herself regards the reasons that she gives in the name of the village.
+*First-crew reason for deferral:* A second occasion, another listener, and any sign of how she herself regards the reasons that she gives in the name of the village.
 
 *Largest gaps and what would reopen the question:* Her dealings with her son and her grandson are known from their words only, and no scene shows her with Hinagiku. A scene inside the Spring administration would reopen the question.
 
@@ -662,13 +685,15 @@ One encounter in the snow, told over four chapters, shows a quick, skeptical gir
 
 #### 40. Unami
 
-`AFS-P-UNAMI`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Unami@SUM2.
+`AFS-P-UNAMI`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Unami@SUM2.
+
+**Cross-crew adjudication.** Unami (C096). Earlier recognition, avowed hostility and a surrender under threat distinguish belief, office and self-preservation. Current portrait of [Unami](AFS_UNAMI_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 The commander of Seiran's private force is given a consistent position: he finds the twins uncanny, thinks their death right for the village, and offers his opponent a post. When he is beaten he appeals to law and to his orders. The contrast is telling, but it comes within one encounter, before one opponent who wants to kill him.
 
 *Passages opened:* SUM2:s026:p0226–0233; SUM2:s045:p0400–0470; SUM2:s047:p0103–0154; SUM2:s047:p0261–0280.
 
-*Missing for a portrait:* A second situation, a listener other than Raichō, and any motive beyond loyalty and distaste.
+*First-crew reason for deferral:* A second situation, a listener other than Raichō, and any motive beyond loyalty and distaste.
 
 *Largest gaps and what would reopen the question:* His family, his tie to Seiran and what he says under arrest. A trial would reopen the question.
 
@@ -676,13 +701,15 @@ The commander of Seiran's private force is given a consistent position: he finds
 
 #### 41. Fugeki Reiko
 
-`AFS-P-REIKO`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Reiko@DAWN.
+`AFS-P-REIKO`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Reiko@DAWN.
+
+**Cross-crew adjudication.** Fugeki Reiko (C116). Silence, explanation and apology change what the girl can know about a grieving mother. Current portrait of [Fugeki Reiko](AFS_FUGEKI_REIKO_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 On the day of the accident she weeps, looks at Kaya with resentment and does not answer; that night she waits for her at the back door, is surprised to meet an ordinary girl, says that her son is there for this purpose, and asks for pardon. The change is explained by her own words and by her husband's rebuke. It is one memorable scene with one listener, and before it she is a silent figure.
 
 *Passages opened:* DAWN:s023:p0074–0083; DAWN:s033:p0211–0233; DAWN:s033:p0243–0303; DAWN:s033:p0472; DAWN:s039:p0077–0084.
 
-*Missing for a portrait:* A scene with her son or husband, or a second meeting with Kaya after the danger; the visit announced for the new year is not told.
+*First-crew reason for deferral:* A scene with her son or husband, or a second meeting with Kaya after the danger; the visit announced for the new year is not told.
 
 *Largest gaps and what would reopen the question:* Her life while first her husband and then her son served on the mountain. The announced visit, if it is told in a later book, would trigger a new assessment.
 
@@ -690,7 +717,7 @@ On the day of the accident she weeps, looks at Kaya with resentment and does not
 
 #### 42. Evan Bell
 
-`AFS-P-EVAN-BELL`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Evan Bell@AUT2.
+`AFS-P-EVAN-BELL`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State: Evan Bell@AUT2.
 
 He is shown receiving the visitors in his branch of the church and during the attack on it, at home on the telephone and with his secretary, and in the forest before the village in which Jude's group hides, twice with a view from within. He is unctuous to those he needs, violent to a secretary who cannot answer back, gentle to his dog, and proud of keeping his word to the two girls. No regret is shown. What speaks against the plain villain is narrower. By his own word and Chloe's he keeps his promises and repays obedience (AUT2:s027:p0390, p0399–0401), though the narration calls this a way of binding a child whose innocence he has used (AUT2:s027:p0396–0398), and he explains his hatred by the wife and child who left him, for which he blames Jude alone (AUT2:s027:p0036).
 
@@ -698,7 +725,7 @@ He is shown receiving the visitors in his branch of the church and during the at
 
 *Largest gaps and what would reopen the question:* His beginnings and the first sale of an Agent's route are known from Jude's inquiries only. His conduct as a prisoner is not told; a trial would call for a new assessment.
 
-*Model:* No model is published. One was written and dropped after the audit, because only three rules kept two distinct occasions. Three patterns recur in what is told of him: made answerable, he brings another person into the guilt (AUT1:s036:p0294–0311; AUT2:s027:p0383–0405); he agrees politely with Chloe, whose power he needs, and has his way (AUT2:s022:p0295–0319; AUT2:s027:p0379–0417); and he gave his son two dangerous posts in the hope that he would die (AUT2:s027:p0037–0041; AUT2:s048:p0116–0117). The first two need the same forenoon in the forest, and nothing can be said of an ordinary day, of his conduct toward equals or his former family, or of his behavior as a prisoner.
+*Current model.* The [new construction](AFS_EVAN_BELL_RECONSTRUCTION_MODEL.md) retained four bounded rules. Its reserved audience supplied no opportunity to test any of them. The first crew dropped an earlier model because only three of its rules kept two distinct occasions. The earlier assessment identified three patterns. Made answerable, he brings another person into the guilt (AUT1:s036:p0294–0311; AUT2:s027:p0383–0405); he agrees politely with Chloe, whose power he needs, and has his way (AUT2:s022:p0295–0319; AUT2:s027:p0379–0417); and he gave his son two dangerous posts in the hope that he would die (AUT2:s027:p0037–0041; AUT2:s048:p0116–0117). The first two need the same forenoon in the forest, and nothing can be said of an ordinary day, of his conduct toward equals or his former family, or of his behavior as a prisoner.
 
 #### 43. Yijun
 
@@ -710,7 +737,7 @@ Three connected but separate occasions show her: the meeting with Ruri on the mo
 
 *Largest gaps and what would reopen the question:* Her family, her years of silence and the consequences of the attack are not told. A scene in which she governs without Evan would call for a new assessment.
 
-*Model:* None, though she comes close. Three rules hold on the mountain and in the forest: she takes the responsibility upon herself to shield others (AUT2:s022:p0049–0051; AUT2:s022:p0154; AUT2:s027:p0585–0588); she blames herself for former neglect (AUT2:s022:p0156; AUT2:s027:p0115–0120; AUT2:s027:p0130; AUT2:s027:p0194); she wins Haoran over by an appeal or a plain word (AUT2:s022:p0097–0101; AUT2:s027:p0206–0210). Her teaching by a change of places (AUT2:s027:p0262–0295) and the attack to which she goes when others are used as weapons (AUT2:s027:p0466–0499) have one occasion each, and no ordinary day is shown.
+*Model:* None, though she comes close. Two patterns recur on the mountain and in the forest. She takes the responsibility upon herself to shield others (AUT2:s022:p0049–0051; AUT2:s022:p0154; AUT2:s027:p0585–0588); she blames herself for former neglect (AUT2:s022:p0156; AUT2:s027:p0115–0120; AUT2:s027:p0130; AUT2:s027:p0194); her plea obtains a reluctant disclosure from Haoran on the mountain, whereas in the forest he already shares the judgment that he asks her to state. Only the first exchange shows persuasion against resistance (AUT2:s022:p0097–0101, s027:p0206–0210). Her teaching by a change of places (AUT2:s027:p0262–0295) and the attack to which she goes when others are used as weapons (AUT2:s027:p0466–0499) have one occasion each, and no ordinary day is shown.
 
 #### 44. Haoran
 
@@ -762,13 +789,15 @@ The flight by car, the meeting at the grave, the talk in the hall and the last f
 
 #### 48. Noah
 
-`AFS-P-NOAH`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Noah, known until his death, told in AUT2.
+`AFS-P-NOAH`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Noah, known until his death, told in AUT2.
+
+**Cross-crew adjudication.** Noah (C159). Repeated invitations vary in response to Jude, who remains the chief witness. Current portrait of [Noah](AFS_NOAH_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 The remembered years give him a voice of his own: he complains that the younger boy is taller, wants to show him a calf, insists on celebrating a birthday that has passed, notices that family meals hurt Jude and stops inviting him. This is more than a type. But all of it is one retrospect, Jude is the only person with whom he is heard to speak, and the narration compares him to a star and a light from beside Jude.
 
 *Passages opened:* AUT2:s024:p0056–0084; AUT2:s024:p0098–0109; AUT2:s024:p0132–0169; AUT2:s024:p0173–0190; AUT2:s024:p0206–0209; AUT2:s033:p0349–0355; AUT2:s048:p0011–0019.
 
-*Missing for a portrait:* One scene that is told outside Jude's memory, one listener other than Jude, and one trait that does not serve the picture of the good elder brother. His cry for help in the recording is such a trait, but it was extorted.
+*First-crew reason for deferral:* One scene that is told outside Jude's memory, one listener other than Jude, and one trait that does not serve the picture of the good elder brother. His cry for help in the recording is such a trait, but it was extorted.
 
 *Largest gaps and what would reopen the question:* What he thought of his office after the first attacks is stated in one sentence. A letter, a recording or a memory of his parents would trigger a new assessment. This is one of the least certain decisions.
 
@@ -776,13 +805,15 @@ The remembered years give him a voice of his own: he complains that the younger 
 
 #### 49. Kaguya's mother
 
-`AFS-P-KAGUYA-MOTHER`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Kaguya's mother@TWILIGHT.
+`AFS-P-KAGUYA-MOTHER`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Kaguya's mother@TWILIGHT.
 
-Her son remembers her as the one who asked after him, wept, complained of his father, fell ill and stopped calling, and also as the one who impressed on him that a god goes on whoever may die. When she hears of the abduction she travels alone for the first time and tells him how splendid he has become. The contrast between fear and journey is strong, but it is one scene, and its meaning is supplied by him.
+**Cross-crew adjudication.** Kaguya’s mother (C251). Phone calls, her stated incapacity during illness and the unannounced visit constrain her son’s interpretation of distance. Current portrait of [Kaguya’s mother](AFS_KAGUYA_MOTHER_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
+
+Her son remembers how she asked after him, wept, complained of his father and taught him that a god goes on whoever may die. During her illness she called less often and told him that she lacked the strength for conversation. He stopped phoning to spare her. (TWILIGHT:s014:p0027–0032, s033:p0860–0865.) She tells Kaguya that she came because she heard of his abduction, then tells him what a fine man he has become. His memory of her reluctance to travel explains his surprise. The reunion gives her own reason for coming and leaves open who, if anyone, helped her make the journey. (TWILIGHT:s033:p0886–0911.)
 
 *Passages opened:* TWILIGHT:s014:p0019–0037; TWILIGHT:s014:p0361–0364; TWILIGHT:s033:p0855–0867; TWILIGHT:s033:p0876–0910; TWILIGHT:s022:p0361–0366.
 
-*Missing for a portrait:* Her own reason for the years of silence, a second occasion, and any listener other than her son.
+*First-crew reason for deferral:* Her own reason for the years of silence, a second occasion, and any listener other than her son.
 
 *Largest gaps and what would reopen the question:* The talk that follows the meeting is not told. If a later book gives it, a new assessment is due.
 
@@ -790,13 +821,15 @@ Her son remembers her as the one who asked after him, wept, complained of his fa
 
 #### 50. Kodachi Keito
 
-`AFS-P-KEITO`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Keito@TWILIGHT.
+`AFS-P-KEITO`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Keito@TWILIGHT.
+
+**Cross-crew adjudication.** Kodachi Keito (C264). The father deliberately chooses listeners for a prejudice and later forgives his son one specified injury. Current portrait of [Kodachi Keito](AFS_KODACHI_KEITO_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 Injured and bound, he abuses Ichizu, begs Kaguya's pardon in the same breath and says that his son's guilt is his own. His deference to rank and his contempt for the Amane stand side by side, which is more than a stock tyrant. Yet the whole evidence is one unbroken scene in extreme pain and anger.
 
 *Passages opened:* TWILIGHT:s024:p0382–0396; TWILIGHT:s024:p0443–0453; TWILIGHT:s027:p0154–0155; TWILIGHT:s027:p0172–0193; TWILIGHT:s027:p0633–0636; TWILIGHT:s033:p0638; TWILIGHT:s033:p0516.
 
-*Missing for a portrait:* Any occasion on which he is not a captive, his way of speaking to his son in ordinary life, and his reason for forgiving the blows, which is only reported by Kaguya.
+*First-crew reason for deferral:* Any occasion on which he is not a captive, his way of speaking to his son in ordinary life, and his reason for forgiving the blows, which is only reported by Kaguya.
 
 *Largest gaps and what would reopen the question:* His late fatherhood and his illness are mentioned and not developed. A scene in which he answers the proposal about Ichizu would trigger a new assessment.
 
@@ -804,13 +837,15 @@ Injured and bound, he abuses Ichizu, begs Kaguya's pardon in the same breath and
 
 #### 51. Nagumo
 
-`AFS-P-NAGUMO`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Nagumo@TWILIGHT.
+`AFS-P-NAGUMO`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Nagumo@TWILIGHT.
+
+**Cross-crew adjudication.** Nagumo (C259). His polite claims of protection persist through Kaya’s refusal. Later financial explanations carry different sources. Current portrait of [Nagumo](AFS_NAGUMO_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 He greets Kaya with delight, does not notice her fear, and turns in a moment against Yuzuru, whom he takes for a tormentor. The report of June adds debts, embezzlement, a suspected use of drugs and scruples that had to be overcome by a lie. The scene shows a state and not a person, and the explanation is given by people who caught him.
 
 *Passages opened:* TWILIGHT:s018:p0337–0368; TWILIGHT:s018:p0380–0411; TWILIGHT:s018:p0900–0930; TWILIGHT:s033:p0118–0131; TWILIGHT:s033:p0139–0150.
 
-*Missing for a portrait:* One scene before the affair or after his arrest in which he speaks soberly, and his own account of the loans and of the lie.
+*First-crew reason for deferral:* One scene before the affair or after his arrest in which he speaks soberly, and his own account of the loans and of the lie.
 
 *Largest gaps and what would reopen the question:* What he believed about Kaya, and since when, is not told. An interrogation would trigger a new assessment.
 
@@ -818,13 +853,15 @@ He greets Kaya with delight, does not notice her fear, and turns in a moment aga
 
 #### 52. Nagayama Sawa
 
-`AFS-P-SAWA`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Sawa@TWILIGHT.
+`AFS-P-SAWA`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Sawa@TWILIGHT.
+
+**Cross-crew adjudication.** Nagayama Sawa (C106). Speaks and gives differently to her son, lodgers and a young guest in two households. Current portrait of [Nagayama Sawa](AFS_NAGAYAMA_SAWA_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 She chats in the kitchen in October, serves others and scolds her son at the May dinner, and, as he reports, puts him out of the house in June. The difference between her tone to Kaguya and her tone to Kojirō is clear and stable. It is a household part, however; no scene shows a reason, a doubt or a decision of hers from within.
 
 *Passages opened:* SUM2:s053:p0015–0051; TWILIGHT:s014:p0294–0318; TWILIGHT:s014:p0353–0355; TWILIGHT:s033:p0441–0450.
 
-*Missing for a portrait:* Her own words about the leak, or a scene in which her two attitudes come into conflict.
+*First-crew reason for deferral:* Her own words about the leak, or a scene in which her two attitudes come into conflict.
 
 *Largest gaps and what would reopen the question:* What she thinks of Kaguya's life, beyond encouragement. A scene in which she forgives or refuses her son would trigger a new assessment.
 
@@ -832,13 +869,15 @@ She chats in the kitchen in October, serves others and scolds her son at the May
 
 #### 53. Boy from Enishi
 
-`AFS-P-BOY-FROM-ENISHI`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: The boy, one day before the first shot of Kaguya, told in TWILIGHT.
+`AFS-P-BOY-FROM-ENISHI`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: The boy, one day before the first shot of Kaguya, told in TWILIGHT.
+
+**Cross-crew adjudication.** The boy from Enishi (C261). His freely offered assistance on Mount Ryūgū varies the meaning of his resentment at unending household care. Current portrait of [The boy from Enishi](AFS_ENISHI_BOY_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 He notices the injured smaller child, speaks up to the adults, says that he wants to become the god in order to be rid of the care of his family, and shouts at the men who lead him away. Kindness and bitterness appear together, and the wish is reasonable from his position. All this belongs to a few hours and to one witness.
 
 *Passages opened:* TWILIGHT:s020:p0043–0055; TWILIGHT:s020:p0058–0088; TWILIGHT:s020:p0106–0131; TWILIGHT:s020:p0194–0209.
 
-*Missing for a portrait:* Any second occasion and any later life. His later outcry, that the place of the god was taken from him, is only reported by an adult who despises him.
+*First-crew reason for deferral:* Any second occasion and any later life. His later outcry, that the place of the god was taken from him, is only reported by an adult who despises him.
 
 *Largest gaps and what would reopen the question:* Whether he is met again is not told. An appearance as an adult would trigger a new assessment at once.
 
@@ -848,13 +887,15 @@ He notices the injured smaller child, speaks up to the adults, says that he want
 
 #### 54. The twins' parents
 
-`AFS-P-HAZAKURA-PARENTS`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: The twins' parents@SUM2.
+`AFS-P-HAZAKURA-PARENTS`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: The twins' parents@SUM2.
+
+**Cross-crew adjudication.** The Hazakura mother (C056). Objects to her daughters having to hear the accusation and participates in a wedding compromise. The Hazakura father (C057). Usually mild, he challenges the chief to justify condemning lifesaving. Current portraits of [The Hazakura mother](AFS_HAZAKURA_MOTHER_MONOGRAPH.md) and [The Hazakura father](AFS_HAZAKURA_FATHER_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 They hope that neither child will be chosen, weep when Ruri is, plead that she may live at home, do not ask Ayame to become a guard, and shout at the head of the village in the hearing, to their daughters' surprise. Later they criticize the future husbands and in the end support them.
 
 *Passages opened:* SUM1:s012:p0110–0112; SUM1:s012:p0154; SUM1:s012:p0164–0166; SUM1:s012:p0180–0201; SUM1:s034:p0065–0078; SUM2:s042:p0083–0110; SUM2:s053:p0670–0671.
 
-*Missing for a portrait:* Separate conduct of father and mother, a scene seen from their side, and their reasons for the distance that the daughters felt.
+*First-crew reason for deferral:* Separate conduct of father and mother, a scene seen from their side, and their reasons for the distance that the daughters felt.
 
 *Largest gaps and what would reopen the question:* How they spoke with the daughters after the hearing. A scene at home with only the parents would reopen the question.
 
@@ -862,13 +903,15 @@ They hope that neither child will be chosen, weep when Ruri is, plead that she m
 
 #### 55. Seiran's father, mother, wife and son
 
-`AFS-P-SEIRAN-FAMILY`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Seiran's family@SUM2.
+`AFS-P-SEIRAN-FAMILY`. Portrait: MIXED_BY_PERSON. Model: NO_MODEL. State: Seiran's family@SUM2.
+
+**Cross-crew adjudication.** Seiran’s father (C089) seeks recognition through his son’s accession. Seiran’s mother (C088) wants the child healthy and repeatedly asks her husband to let him choose his own life. Seiran’s wife and imprisoned son remain separately deferred. The portraits of [Seiran’s mother](AFS_SEIRAN_MOTHER_MONOGRAPH.md) and [Seiran’s father](AFS_SEIRAN_FATHER_MONOGRAPH.md) give separate accounts. The child regards his mother’s care as a service owed him, and her objections to his father cannot overcome Seiran’s wish to win his approval (SUM2:s019:p0031–0048,0069–0082,0091–0094). The original objections below continue to bound evidence for new situations.
 
 The father appears as a voice that asks for success, the mother as a voice that asks for less, the wife as the unheard end of a telephone call. The son has one conversation in custody, in which he returns his father's teaching as an excuse. All of it serves the portrait of Seiran.
 
 *Passages opened:* SUM2:s019:p0032–0044; SUM2:s019:p0048–0081; SUM2:s019:p0114–0140; SUM2:s026:p0195; SUM2:s026:p0238–0241.
 
-*Missing for a portrait:* For the son, a second occasion or a listener other than his father; for the others, any scene of their own.
+*First-crew reason for deferral:* For the son, a second occasion or a listener other than his father; for the others, any scene of their own.
 
 *Largest gaps and what would reopen the question:* What the son thinks after his father's fall. His release or trial would reopen the question for him.
 
@@ -932,13 +975,15 @@ The narration tells of a restaurant, a brother with plans, burned parents who ca
 
 #### 60. Daphne and Robert
 
-`AFS-P-DAPHNE`, `AFS-P-ROBERT`. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Daphne and Robert@AUT2.
+`AFS-P-DAPHNE`, `AFS-P-ROBERT`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Daphne and Robert@AUT2.
+
+**Cross-crew adjudication.** Daphne (C154). Her own pledge of effort differs from the thanks supplied by her guardian. Robert (C237). Speaks in Daphne’s place, then helps her give her own answer in the rescue. Current portraits of [Daphne](AFS_DAPHNE_MONOGRAPH.md) and [Robert](AFS_ROBERT_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 Daphne hides behind her guard and does not speak; he supplies thanks that she has not expressed, explains why both came, and encourages her until she says one sentence in public. The sentence is effective because the silence preceded it, but both belong to one day.
 
 *Passages opened:* AUT2:s044:p0100–0122; AUT2:s044:p0128–0134; AUT2:s044:p0145–0147; AUT2:s044:p0220–0235.
 
-*Missing for a portrait:* A second occasion, Daphne in private with Robert, and Robert speaking for himself and not for her.
+*First-crew reason for deferral:* A second occasion, Daphne in private with Robert, and Robert speaking for himself and not for her.
 
 *Largest gaps and what would reopen the question:* Why she does not speak, and how the two live. Any scene of the pair without strangers would reopen the question.
 
@@ -988,13 +1033,15 @@ Kaguya remembers the first keeper as a kind adult who looked up what the distant
 
 #### 64. Noah's parents and Jude's mother
 
-No entry of their own in the ledger. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Noah's parents and Jude's mother@AUT2.
+No entry of their own in the ledger. Portrait: MIXED_BY_PERSON. Model: NO_MODEL. State: Noah's parents and Jude's mother@AUT2.
+
+**Cross-crew adjudication.** Jude’s mother (C199). Pursues paternity recognition and is remembered both for harm and for specific shared pleasures. Noah’s parents remain deferred. Current portrait of [Jude’s mother](AFS_JUDE_MOTHER_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 Noah's parents hesitate when their son is chosen, welcome his guard, and after the death call the guard a murderer. Jude's mother demands his recognition for years, tells him, being harsh when she drinks, that she had not wanted Evan's child, and in his later memory bakes with him, teaches him to ride a bicycle and takes him to eat when wages come in. The last contradiction is the most differentiated trait in this group, and it is told in summary from one side.
 
 *Passages opened:* AUT2:s024:p0083; AUT2:s024:p0088–0092; AUT2:s024:p0118–0123; AUT2:s024:p0198–0201; AUT2:s048:p0004–0008.
 
-*Missing for a portrait:* Scenes with dialogue, and for Jude's mother a memory that is told as an occasion and not as a list.
+*First-crew reason for deferral:* Scenes with dialogue, and for Jude's mother a memory that is told as an occasion and not as a list.
 
 *Largest gaps and what would reopen the question:* How Noah's parents came to speak to Jude as they did, and how his mother lived. A longer memory of Jude's childhood would reopen the question for the mother.
 
@@ -1016,13 +1063,15 @@ The Amane family tells that she was engaged to the Archer who did not return, wa
 
 #### 66. Murata
 
-No entry of her own in the ledger. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Murata@TWILIGHT.
+No entry of her own in the ledger. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Murata@TWILIGHT.
+
+**Cross-crew adjudication.** Murata (C258). Past remedial teaching, current arrangements, planned accommodations and uncertain clan consent differ. Current portrait of [Murata](AFS_MURATA_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 Kaya's teacher walks her to the door, promises to see her through graduation, tells her frankly that the missing days will cost homework, and wishes the unknown caller what he deserves before she composes her face again. She is more than a function, but there is one occasion with one purpose.
 
 *Passages opened:* TWILIGHT:s018:p0036–0061; TWILIGHT:s018:p0080–0095; TWILIGHT:s018:p0119–0130; TWILIGHT:s018:p0131–0136.
 
-*Missing for a portrait:* A second occasion, or conduct toward somebody other than Kaya and Yuzuru.
+*First-crew reason for deferral:* A second occasion, or conduct toward somebody other than Kaya and Yuzuru.
 
 *Largest gaps and what would reopen the question:* Her position in the school and her view of Kaya's office. A scene at graduation or a dispute with the clan would reopen the question.
 
@@ -1030,13 +1079,15 @@ Kaya's teacher walks her to the door, promises to see her through graduation, te
 
 #### 67. Tsukihi's superior
 
-No entry of his own in the ledger. Portrait: DEFERRED_EVIDENCE. Model: NO_MODEL. State: Tsukihi's superior@TWILIGHT.
+No entry of his own in the ledger. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Tsukihi's superior@TWILIGHT.
+
+**Cross-crew adjudication.** Tsukihi’s superior (C257). An officer renews a commission, interprets the clients’ motives, and denies the subordinate a veto. Current portrait of [Tsukihi’s superior](AFS_TSUKIHI_SUPERIOR_MONOGRAPH.md). The original objections below continue to bound evidence for new situations.
 
 He blames her for the abduction in Kashū, enjoys her discomfort about her family, counts on that family, and in the same talk gives advice that the narration calls suitable for survival in this organization. Harshness and usefulness stand side by side, but in one office on one day. Whether he is the superior who supported her earlier (SUM1:s048:p0118) the text does not say.
 
 *Passages opened:* TWILIGHT:s016:p0045–0055; TWILIGHT:s016:p0056–0066; TWILIGHT:s016:p0067–0072; TWILIGHT:s016:p0098–0104.
 
-*Missing for a portrait:* A second occasion, a name, and conduct toward others.
+*First-crew reason for deferral:* A second occasion, a name, and conduct toward others.
 
 *Largest gaps and what would reopen the question:* Whether he protects her when it costs him something. Such a scene would reopen the question.
 

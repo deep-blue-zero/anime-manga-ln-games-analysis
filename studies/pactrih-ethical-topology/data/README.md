@@ -1,5 +1,7 @@
 # Data
 
+[Open the hosted Interactive Ethical Atlas](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/) to explore the published dataset visually. The dataset below remains the numerical authority.
+
 [pactrih_scores.csv](pactrih_scores.csv) and [inherited_successors.json](inherited_successors.json) together publish the scores. The [release manifest](../audits/release_manifest.json) pins both files and gives the dataset version and counts. The CSV preserves the entire v12 header and 100 records byte for byte. New scoped profiles follow them.
 
 To read current scores, start with the CSV in order. For each inherited character with a successor, use the **last** matching entry's seven scores and description in place of the original scores and Type. Keep the identity, unit and position. Compute Humane Regard as (P + A) / 2 and Moral Structure as (C + T) / 2. The study's `validate_scores.apply_successors(root, rows)` returns these rows and their history.

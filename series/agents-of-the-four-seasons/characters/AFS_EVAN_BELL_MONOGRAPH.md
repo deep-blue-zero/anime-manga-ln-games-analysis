@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Evan Bell, acting head of the church in K
 artifact_id: AFS_EVAN_BELL_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_EVAN_BELL_MONOGRAPH.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -94,7 +94,7 @@ He does not develop in these books. What changes is how much of him others can s
 
 ## Conduct to be expected
 
-No model should be used to write new thoughts or speeches for him beyond this narrow frame, which is drawn from a few hours.
+The [bounded model](AFS_EVAN_BELL_RECONSTRUCTION_MODEL.md) treats four specific choices separately. None warrants new thoughts or speech beyond the relationships and circumstances in which Evan was observed.
 
 - Accused by somebody of high rank, he will probably express regret without naming an agent, praise the accuser, speak at length and direct suspicion to an absent subordinate. *Seen in full once, with echoes in the forest.*
 - If a person who depends on him hesitates, he will probably recall past favors, speak of duty and mention, politely, what may happen to somebody that person loves. *Two girls, one scene.*

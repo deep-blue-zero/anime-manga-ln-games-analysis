@@ -521,9 +521,13 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `added-readings`: ANIME EPISODE: Her BW-E19 and BW-E20 reading passages and the named ledger rows, including the BW-E24 missed cut recorded in BW-PS-148.; continuity `birdie-wing-television-anime`
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her on-screen episodes BW-E17, BW-E19, BW-E20 and BW-E24, with BW-E25 narration only. The monograph records her absent from BW-E01–BW-E16, BW-E18 and BW-E21–BW-E23. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Reika Shikishima: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_REIKA_SHIKISHIMA_CHARACTER_MONOGRAPH.md)
+  - [`character-relationship-ledger` — Character and relationship ledger: rows BW-PS-113, -120, -148 and BW-RL-112, -120, -121](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md)
+  - [`reading-bw-e19` — BW-E19 deep reading: endorsement threat, Amane's aunt, offer and confrontation setup](../../series/birdie-wing/episodes/e19/BW_E19_DEEP_READING.md)
+  - [`reading-bw-e20` — BW-E20 deep reading: final round against Aoi, suspension gambit and concession](../../series/birdie-wing/episodes/e20/BW_E20_DEEP_READING.md)
 
 <a id="reiya-amuro"></a>
 

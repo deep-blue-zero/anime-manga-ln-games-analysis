@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Register of unresolved findings"
 artifact_id: AFS_UNRESOLVED_FINDING_REGISTER
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "20fcbe90ceb841c2db730f3e5d4f3e9d48afb8f0"
 canonical_home: series/agents-of-the-four-seasons/audits/AFS_UNRESOLVED_FINDING_REGISTER.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -351,6 +351,7 @@ The following index gives every question of the readings with its state and its 
 
 - *Sources:* AUT1 no. 12 (open); AUT2 no. 13 (open); TWILIGHT no. 14 (open).
 - *Known:* After Kyōkoku the narration near Rindō says that the awkwardness between them has gone (AUT2:s050:p0084). The seventh book tells how he learns it in a later dream, but only under the condition that such dreams are real (AUT2:s050:p0147–0150, p0230–0236). In May of Reimei 21 the narration names the conversation as the source of her fear of being disliked, and Rindō does not understand her embarrassment (TWILIGHT:s016:p0319–0339). In June she remembers it while Rōsei speaks with her; Rōsei is not told, and both answer Rindō that it is a secret (TWILIGHT:s033:p0330–0334, p0402–0403).
+- *Cross-crew correction, 2026-12-29.* Nadeshiko already chose Rōsei as a confidant about one problem and says the exchange helped (TWILIGHT:s033:p0217–0232, p0330–0333, p0386–0403). Whether that contact lasts and whether she tells waking Rindō what she heard remain open. [Finding X36](AFS_CROSS_CREW_FINDINGS.md#x36--what-remains-open-in-nadeshikos-confidences)
 - *Would decide:* Nadeshiko telling him, or Rindō asking about that night.
 - *Concerns:* AFS-C015, AFS-C019; Nadeshiko, Rindō, Rōsei; [AFS-U069](#afs-u069).
 
@@ -431,7 +432,7 @@ The following index gives every question of the readings with its state and its 
 **What did Kaguya's mother know and think in the years of silence?**
 
 - *Sources:* TWILIGHT no. 11 (open).
-- *Known:* He had taken her absence for the end of the relation. She comes alone, although traveling alone is foreign to her, and says that he has become a fine man (TWILIGHT:s033:p0866–0911). The volume ends there.
+- *Known:* He had taken her absence for the end of the relation. She comes to see him and tells him what a fine man he has become. He remembers that she had never taken a trip on her own. The scene leaves her travel arrangements unknown (TWILIGHT:s033:p0866–0911). The volume ends there.
 - *Would decide:* what the two say to each other afterwards.
 - *Concerns:* AFS-C015; Kaguya and his family.
 
@@ -640,7 +641,7 @@ The following index gives every question of the readings with its state and its 
 **What becomes of Taiga, of Nagumo and of the discrimination in Hagata?**
 
 - *Sources:* TWILIGHT no. 6 (open).
-- *Known:* Taiga is in custody for having beaten his father, who has forgiven him; Kaguya hopes to keep the other charges from him because of his age (TWILIGHT:s033:p0638–0643). Nagumo had been made dependent by loans and deceived by Taiga; he had used money of his own community, which he has since paid back with the help of his relatives, and a penalty is not reported (TWILIGHT:s033:p0118–0148). The yearly gathering at which information leaked is abolished (TWILIGHT:s033:p0150–0152). Kaguya had offered a conference on compensation during the siege (TWILIGHT:s027:p0354); it is not mentioned again.
+- *Known:* Taiga is in custody for having beaten his father, who has forgiven him; Kaguya hopes to keep the other charges from him because of his age (TWILIGHT:s033:p0638–0643). Taiga had made Nagumo dependent by lending him money. The account of the abduction says that someone apparently overcame Nagumo’s reluctance with a false story about Kaya’s treatment. The speaker is unidentified. Itechō reports that Nagumo apparently misused the Aoino community’s money and that he heard Nagumo repaid it with help from his relatives. Any penalty remains unknown (TWILIGHT:s033:p0118–0148). The yearly gathering at which information leaked is abolished (TWILIGHT:s033:p0150–0152). Kaguya had offered a conference on compensation during the siege (TWILIGHT:s027:p0354); it is not mentioned again.
 - *Would decide:* a judgment, and a decision on compensation.
 - *Concerns:* AFS-C020; Taiga, Nagumo, Ichizu.
 
