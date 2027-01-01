@@ -329,3 +329,13 @@ The unit readers’ full sequential work, further checking and targeted diagnost
 | Key | Window | Specialist labels | Identity and links |
 |---|---|---|---|
 | N13.28a | S28 P29–95 | A1.70, A3.99, B3.119 | M13.28c · Contact across schools. LK20. |
+
+## Correction at K01.10a · 1 January 2027
+
+**KA09a · Minor, high confidence.** In the K01 index, read the final sentence for K01.10a as *Hachiman puts the rubbish in the entrance. His mother tells him to put it back.* S10 P34–38 and P95–100 establish an intention, a physical transfer to the entrance, a change of plan and a nod. They do not show the bags crossing the outer threshold or reaching the room again. The older wording can be read as a shorthand for the task, but implies performance. Keep the requirement in [K01](K01.md) at L70 and the different choices in [Duties B01](Duties.md). At S22 P28–39 it is a convenience store bag that he sets down. No completion can be inferred from the silence of the house or his mother's absence. A later disposal at the café in K02 S35 P146–147 belongs to Yui. No changed key, range, encounter count, speaker, or judgment about the affection between parent and child. Apply to Alt01, Alt04 and Alt09 before retrieval.
+
+The earlier register is preserved verbatim above, including its final line ending, with SHA-256 `6f68d4ace94abaff9736c8ffcba950ce2fd68d9fb495549c6e47888a90fad9f2`. This corrects a description in the new comparison. The original numbered analysis has no dependency on that description.
+
+### KA09b · Number of bags, 1 January 2027
+
+Read *the bag* for *the bags* in the qualification at KA09a. K01 S10 P34–38 supplies a single object for that move. Minor, high confidence, [FidAlt04](FidAlt04.md) 05–07 and [RivAlt04](RivAlt04.md) 05 with T25if. The disposal instruction and limits on completion stand. SHA-256 before this addition `bd293ede2a6c0745deca1b69cb44472106fbf95aef257642b095b46064bee8c3`.

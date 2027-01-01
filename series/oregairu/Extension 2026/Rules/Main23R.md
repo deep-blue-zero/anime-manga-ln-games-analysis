@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "Parents mentioned from V02 through the homecoming in V14 S30 · separate A03.07 on request"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.5
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -59,7 +59,7 @@ S and P count Japanese spines and raw paragraphs from one. The named next start 
 | i | P495 | j | MAKING. Aprons. First success by S18 P25. Variation P26. Observation by P58. Do not grant exact hearing of the talk about Yukino or any view into the boy's reactions beyond his conduct. |
 | j | S18 P59 | k | EXAMPLE. Hachiman takes by hand P64–65, judgment P68, Yui eats P73, answers P75. Uptake P78. Different understandings of compliment P79–82. |
 | k | P88 | l | SECRET. Appraisal invited, whispers P92, turns to boy P96, narrows P106. He guesses P109. Withhold content from reconstruction even of the mother where the reader cannot recover it. |
-| l | P114 | m | INTERVAL. Cooling and promised call P124. No access to album conversation, subsequent play with Sable or roller established. |
+| l | P114 | m | INTERVAL. Cooling and promised call P124. No access to album conversation, subsequent play with the dog or roller established. |
 | m | P176 | n | DINNER. Knock, reply P179, door P181, invitation P182, refusal P183, meal already made by report P188. Meal reconstructed retrospectively from P194–203. No demonstrated access to concern over husband, transfer of box or subsequent plans. |
 | n | S30 P17 | last sighting P19 | HOMECOMING. Can see daughter reaching to wipe eyes, responds P18. First-person daughter P3–24, distinct from Hachiman S29. No grant of the park exchange, any comprehension of the unvoiced reassurances, later reflection or subsequent choice. V14.5 supplies no further act here. |
 
@@ -237,7 +237,7 @@ At the first door the mother comes in without knocking. At the second she waits.
 
 | Key and start | Occasion and move | Basis, cost and contrary case |
 |---|---|---|
-| A1 P61 | She greeted her husband with Sable in her arms. When a kitchen question went badly she named the activity, turned his inquiry into a request for judgment and relayed approval to Yui. | 23.A1–2. Daughter corrects his assumption. A direct answer from her could remove the opening. Earlier shopping P51 partly imaginary, prior taste P57 by report. |
+| A1 P61 | She greeted her husband with the dog in her arms. When a kitchen question went badly she named the activity, turned his inquiry into a request for judgment and relayed approval to Yui. | 23.A1–2. Daughter corrects his assumption. A direct answer from her could remove the opening. Earlier shopping P51 partly imaginary, prior taste P57 by report. |
 | A2 P98 | She joined in remembering with a show of grief. She broke off a joke after 夏風邪は (as for summer colds…), denied there was anything to hear and rolled away when pursued. | 23.A2. Can irritate or prompt play. Request to stop would test the limit. Preserve the unspoken ending. No proof of having seen the earlier failed photograph. |
 | A3 P115 | At his regret she offered the photograph. She qualified her attribution with たぶん (probably), smiled, credited sincerity and left room for change with まだ (still) inside a further hedge かも (perhaps). | 23.A2–3. Visible discomfort, a retreat from questions. Unknown timing and prior notice of the photograph. A direct identification or denial would narrow. No decision about the friend. |
 | A4 P153 | She explained Papa's usual taste, joined his joke about an offering and applauded his optimism. In answer to a practical concern she showed the site she had consulted and predicted a good reception. | 23.A3–4. He loses standing as a taster, daughter protests again. No verified facts about animal nutrition, actual final product or implied recipient. An explicit serious concern could prolong the practical exchange. |
@@ -256,3 +256,5 @@ OR26.3 · 30 December 2026. [ReadM23](../ReadM23.md) considered the first portra
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54b](../FidEd54b.md) and [RivEd54b](../RivEd54b.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
 
 OR26.5 · 30 December 2026. Separate the visitor's unspoken intention from his later refusal. Keep the offer, the reaction to tasting and the caution about wiping eyes in their own order. Distinguish the family's reports from the father's separate account. See [Judgments](../Judgments.md) at T25ce. This version remains untested.
+
+OR26.6 · 31 December 2026. Use a description for Yui's dog while the Latin spelling is unresolved. See [Judgments](../Judgments.md) at T25dy. This version remains untested.

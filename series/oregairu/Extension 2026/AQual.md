@@ -138,3 +138,20 @@ A02.06 · Main05. The principal withdraws “declining continuing responsibility
 **Major for retrieval, HIGH.** The principal withdraws the winter placement at [A03](A03.md) L548. The cited performance at V14.5 S13 P360–393 is in story 3. S11 P40–43 expressly locates it in spring recess after the joint prom, P91 of S13 recalls the meeting of the juniors there, and S13 P353–359 and S15 P50, 72–78 still anticipate entry to the new year. Stories 1 and 2 alone resume V10's winter. S26 P3–13 distinguishes their origins from that of the rewritten festival story. In story order the comparison therefore runs from V13 S26 and S30 through V14 S12, then V14.5 S13, then the absent girl's supposed tolerance in S21 P254–262. The last two belong to the separately enabled numbered supplement. Neither supplies experience at E.
 
 This is a defect of the new comparison. Retain the earlier reading at its exact head. [XAA](XAA.md) 22 supports the difference between a public invitation and a private acknowledgment in A03.06. Its clean assessment cannot carry the winter phrase forward. The order follows [SU26](SU26.md) SUP-01, [Audit](Audit.md) D16 and [Late](Late.md) L14.5a,c. The guest's medium change, its comparative status and the scope of Yui's numbered evidence stand. The corrected order applies to the comparisons in Main01–05 and the guest study for A03.06. No import to Ketsu or revision of a historical checkpoint.
+
+## Names within contributions · 31 December
+
+The prior assessment with final LF has SHA-256 `b15c13f98150892bc083754c26815b5a96ed8b729d687daf17a8e92b90d4fca4`. Apply [Variants25v](Variants25v.md) and the scope decisions at [Run T25dv](Run.md) to the 85 guest portraits, four family portraits and five design studies. Use only the local name elements established there. The Latin displays for the personal names in the prose and early designs are project transliterations to that extent. A Toki guide heading supplies a spelling in the guide. It cannot complete a reading in an earlier design or a separate story. Keep the original office, kinship or role where there is no secure personal name. Guest303e has an attested Latin surname in the illustration. It supplies no reading for the given name.
+
+Six earlier labels need a smaller claim. In each case use the following display in the new portrait and associated discussion of the guest's text. Keep the same keys and scope decisions. No transfer of a given name from the numbered series, a neighboring contribution, a letterhead or a title.
+
+| Assignment | Local display | Direct surname reading |
+|---|---|---|
+| Guest101c | Yuigahama | A01 S12 P6 |
+| Guest101d | Yukinoshita | A01 S12 P6 |
+| Guest104a | Yuigahama | A01 S21 P18 |
+| Guest303a | Hikigaya | A03 S18 P46 |
+| Guest305b | Hikigaya | A03 S26 P33 |
+| Guest305c | Yukinoshita | A03 S26 P15 |
+
+Main subjects under a separately selected Watari supplement keep their numbered roster identifiers. The label is a means of locating the comparison. Who is actually addressed by which name, and when, must still be established in that contribution. The A02 prose and the page images remain two witnesses to one contribution in each case.

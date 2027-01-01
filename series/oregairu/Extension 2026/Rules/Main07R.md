@@ -16,7 +16,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V01 S10 to the personal leave-taking after the joint prom, with later reports bounded through V14.5"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-model_version: OR26.5
+model_version: OR26.6
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -50,7 +50,7 @@ S and P count Japanese spines and raw paragraphs from one. The named next start 
 | c | V03 S14 P64 | d | KNOWLEDGE. She says she expected action over a week of absence. Three-way change, cooperation possible, then a deadline for a willing member. Birthday story S39 before checkpoint A closes. REVEALED_NOT_NEW for prior experience of similar consolation P1011. Give Yui no certain access at P43, a fresh chance to hear his conjecture at P1006, Hachiman none to corridor thoughts. |
 | d | V07.5 S19 P25 | e | CONTEXT. Follows V03 S39 P1015 in the story. Exclude d at A and B. First available at C. Arcade, Komachi's overture, referee. The final invitation alters after her cue. Do not presume knowledge of what Komachi whispered. |
 | e | V04 S14 P18 | f | ROLE, RESOURCE. Summer, principal's assignment, message and then knowledge of safety through sister. She knows who else was expected. Rumi discussion S24, damaging summary S40 P348, own assessment S43 P12. Do not fill in the chain of information. REVEALED_NOT_NEW prior teaching of Haruno P114. |
-| f | V05 S24 P43 | g | CONTEXT. Relative’s wedding, pressure, escape, missed meal, information from Komachi, lunch. Past of Haruno and student years of the teacher REVEALED_NOT_NEW at P165–188 and S26 P46. No dates for a further meal agreed. |
+| f | V05 S24 P43 | g | CONTEXT. Relative’s wedding, pressure, escape, missed meal, information from Komachi about advice to a prospective junior, lunch. At P148–164 he has no specific plan to attend, she supplies the family lead he very likely uses at S30 P60. That dependency takes precedence over the apparent conflict of P119 with S28 P2–5. No assurance she expected Yukino in particular or knew his change of plan. Past of Haruno and student years of the teacher REVEALED_NOT_NEW at P165–188 and S26 P46. No dates for a further meal agreed. |
 | g | V06 S14 P81 | h | ROLE. A tap, the summons at P82, then an account of the festival appointment already made. At S26 P213–220 survey missing. S28 illness relayed to school. S30 pressure on workers. S37 missing chair then musical support. Assessment and correction S40. Place V07 S41 on the festival evening here. It first enters the frozen record at C. Subsequent private guitar experiment outside access. |
 | h | V06.5 S13 P84 | i | CONTEXT. Sports, prior advice on recruitment, then Sagami proposed and accepted. Commitment renewed across S16–18. Surprise at particulars S27. Treat their plans as unknown until supplied. B ends with the sports material. Exclude d, the party in g and the Christmas coda in n. |
 | i | V07.5 S12 P59 | j | RESOURCE, CONTEXT. Side A in autumn before Kyoto. Short deadline, article for local publication. New information on sampled answers P232–277. Hachiman also attributes the addition of email consultations to her in the separate autumn account S17 P2–7. Keep the exact day and her access to replies open. |
@@ -492,3 +492,5 @@ OR26.3 · 30 December 2026. [ReadM07](../ReadM07.md) considered the first portra
 OR26.4 · 30 December 2026. Decisions on OR26.3 follow [FidEd54e](../FidEd54e.md) and [RivEd54e](../RivEd54e.md). See [Judgments](../Judgments.md) for the scope of the revision. The reviewers saw the preceding text. This version remains untested.
 
 OR26.5 · 30 December 2026. Separate the birthday game and festival evening from the earlier frozen judgments. Distinguish the request before intervention at camp from the allocation of credit afterwards. Keep the promise on the telephone, each detour, the quiet answer on responsibility and the last use of an offered hand within their evidence. See [Judgments](../Judgments.md) at T25cf. This version remains untested.
+
+OR26.6 · 30 December 2026. At f separate the report she receives and the family information she gives from the subsequent use she does not witness. See [Judgments](../Judgments.md) at T25do. This version remains untested.

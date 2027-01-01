@@ -158,3 +158,7 @@ All four reviewed the original 887 positions. F added 93 and R added 100, with 2
 | M14.16d | 16/318–323, 16/345–380 | 33 | 32 | 32 | 31 | Room14 · A troublesome return |
 | M14.18e | 18/117–176 | 34 | 33 | 32 | 31 | + Room14 · Grooming before M14.18b |
 | M14.30a | 30/7–23 | 35 | 34 | 33 | 32 | Room15 · Arrival in Yui’s account |
+
+## The name in Room08–15 and Room21 · 31 December
+
+Read the earlier label for Yui's dog here as an index form only. The copy through the preceding section with final LF has SHA-256 `7f5ae3541313e9cd41f7d066d93d6b557b96f57bf8474ffcf9a9ab3cbe5b7184`. [Further25v](Further25v.md) and [MainQual Dm23](MainQual.md) qualify L66 and L116. The original gives サブレ (Yui's dog), with an explicit correction at V04 S13 P14–16. The Latin equivalents discussed at L116 identify a common referent. No Latin spelling is established here for the novel. The verified mark on the cat's dish has no bearing on this difference. Preserve the distinct observations of the animals and the two previous readers' terminology.

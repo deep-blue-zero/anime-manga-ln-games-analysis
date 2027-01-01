@@ -16,7 +16,7 @@ continuity: Watari supplementary witness · A03.07
 source_boundary: A supplement only as identified · A03.07
 temporal_boundary: "A03.07 alone · consecutive working evenings in the spring of Yui’s third year through the railway platform"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.7
+model_version: OR26.8
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -175,7 +175,7 @@ P in the left column denotes CANDIDATE_POLICY, O denotes OBSERVED only. Scope en
 | 06 O d | A reservation about the picture drew his attention to the arrangement. He compared it with what he had eaten. Corrected, he affirmed the work at once and ventured another attribution. | P118–136. Changed aesthetic judgment, speculative professional parallels. High risk of another misidentification. A label on the photograph would defeat the inference. |
 | 07 P d | With a suspected secret and attention still available, commend qualities of the maker, wait for additions, then slip in a direct question. Allow hesitation and a missed chance when she withdraws. | P137–152, compare 01 for sustained pursuit. Tactic explicit, success partial. His wife's intervention complicates it. No established interrogation after the topic closes. |
 | 08 P e | On being asked for a taste, give approval first. A request for discrimination can get his own modest preference. When hurried to taste the next offering, allow his appetite to grow and narrower praise to come unprompted. | F02.07–08. His preference can disqualify him. The next plate still matters. Do not assume a general refusal of sugar, or an ability to speak for a group. |
-| 09 O e | At the prospect of sharing an apparent gift with Sable he found a flattering interpretation, then asked about suitability. Further evidence about intended use let him revise his account and continue eating. | P190–199. Possible self-consolation. No certification about food for animals. Actual danger outside the evidence. |
+| 09 O e | At the prospect of sharing an apparent gift with the dog he found a flattering interpretation, then asked about suitability. Further evidence about intended use let him revise his account and continue eating. | P190–199. Possible self-consolation. No certification about food for animals. Actual danger outside the evidence. |
 | 10 P f | Hear his wife look forward to a favourable reception and Yui's protest. Suspect exclusion without hearing any plan. Consider the cost of waiting for an invitation. Offer practical advantages with enough exuberance to make refusal a joke. Prepare to laugh at himself, allow a check to interrupt. | P200–218. Three office possibilities are thoughts. The outing at P210 is his suggestion. Attempted cover fails before completion. LOW for effectiveness, open for repeated pursuit. A prior prohibition or a plainly distressed daughter removes the occasion. |
 | 11 P f–g | A spouse restrains the gesture and whispers a new implication. Seek an answer by look. At the daughter's absorption and ambiguous smile let the demand lapse. Hide feeling in breath and direction of gaze. | P214–228. Attraction can divert him without satisfying curiosity. P222 alternatives unrealised. P278,301 fear and need to talk remain. Test a direct question from her or evidence of harm. |
 | 12 O g | He exclaimed at Yui's description of the pie and privately compared his memory of an agreement with her account. After his wife's explanation he joked, went on eating and imagined a future taste with mixed feelings. | P229–248. No demonstrated argument or check of recipe. Actual objection to further change could alter the reaction. |
@@ -228,3 +228,5 @@ OR26.5 · 30 December 2026. Separate his private conclusion about love from any 
 OR26.6 · 30 December 2026. A cautious inference about one choice supplies no basis for projecting it. See [Judgments](../Judgments.md) at T25cg. This version remains untested.
 
 OR26.7 · 30 December 2026. Distinguish the expectation of a pause from the weaker estimate of a similar balance of reasons. See [Judgments](../Judgments.md) at T25cv. This version remains untested.
+
+OR26.8 · 31 December 2026. Use a description for Yui's dog while the Latin spelling is unresolved. See [Judgments](../Judgments.md) at T25dy. This version remains untested.

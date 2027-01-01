@@ -14,7 +14,7 @@ continuity: Watari supplementary witness · A03.07
 source_boundary: A supplement only as identified · A03.07
 temporal_boundary: "A03.07 alone · consecutive working evenings in the spring of Yui’s third year through the railway platform"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.3
+study_version: OR26.4
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -23,7 +23,7 @@ excluded_evidence: All other continuities and unselected supplements, later even
 
 There is an interval in which Yui Yuigahama's father has a piece of very good news. His only child has baked something light and delicate, almost without sweetness. Has she really adjusted the sweetness specially for Papa? She is even offering to make him something better next time. For the moment the answer seems perfectly plain to him. Yui does put in a word about practice. He can hardly believe his good fortune. One question is whether they have a household shrine to which he might present the cookies first (P172–186).
 
-His pleasure in the taste of the first cookie is, he takes pains to assure the reader, quite independent of parental affection. He has reached for two or three by the time Yui decides it's all right to offer one to Sable. A quick comparison of what he has in his hand with what the dog is eating. Perhaps he is as well loved as Sable. His wife applauds this line of reasoning. He does have a practical question about whether the cookies are suitable for the dog. She has the evidence ready to hand on her phone. They appear to have been designed for dogs (P187–198).
+His pleasure in the taste of the first cookie is, he takes pains to assure the reader, quite independent of parental affection. He has reached for two or three by the time Yui decides it's all right to offer one to the family dog. A quick comparison of what he has in his hand with what the dog is eating. Perhaps he is as well loved as the dog. His wife applauds this line of reasoning. He does have a practical question about whether the cookies are suitable for the dog. She has the evidence ready to hand on her phone. They appear to have been designed for dogs (P187–198).
 
 In Wataru Watari's [contribution to Yui Side](../A03.md) much of the pleasure of this man's company comes from the ease with which he can repair an interpretation of what is happening to him. It can take him much longer to recover from learning something he had been trying very hard to find out. The narrative gives him two evenings, a family kitchen in the first and a bar in the second. Between them his claims to a hearing as a father will be more severely tested than his claims as a judge of confectionery. P here counts the paragraphs of S30 in the Japanese [third anthology](../Admission.md).
 
@@ -43,7 +43,7 @@ Overtime, seeing his staff off and the walk through Tokyo Station to the Keiyō 
 
 Where did it come from? No better salary, savings still tied up or untouched, payments outstanding on the flat and the car. They can afford food. Even so he would expect some prompting from an unusually good buy, the sort of thing that might happen with vegetables in summer or sweet potatoes in autumn. He has quite a little performance of his wife's voice ready for such an occasion. The thing that actually turned up in early spring was a peach tart. He remembers thinking peaches came in summer. He ate it all the same. There had been apple pie in the early days of his marriage. Plenty of rum, as a compromise between his own moderate liking for sweets and his wife's very considerable one (P47–58).
 
-He races home. His wife greets him with the dog. There is the very good meal she has made. Sable keeps him company over it and goes to join her on the sofa. The daughter who by his account normally disappears into her room on his return is in an apron in the kitchen. His question gets very little by way of a reply. The women on his staff have prepared him for that. His wife supplies the information that Yui is baking. What he wants is a photograph. He is on his feet with the lens pointing at her. Before he can ask for a smile a single silent glare has him depositing the phone on the floor, raising both hands and retreating to the table. Another time, perhaps, when she's in a better mood (P59–84).
+He races home. His wife greets him with the dog. There is the very good meal she has made. The dog keeps him company over it and goes to join her on the sofa. The daughter who by his account normally disappears into her room on his return is in an apron in the kitchen. His question gets very little by way of a reply. The women on his staff have prepared him for that. His wife supplies the information that Yui is baking. What he wants is a photograph. He is on his feet with the lens pointing at her. Before he can ask for a smile a single silent glare has him depositing the phone on the floor, raising both hands and retreating to the table. Another time, perhaps, when she's in a better mood (P59–84).
 
 ## A photograph of two tarts
 

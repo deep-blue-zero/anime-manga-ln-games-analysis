@@ -1,7 +1,7 @@
 ---
 series: OREGAIRU
 artifact_type: qualification_record
-scope: OR26 · individual studies and review status · first 41 portraits
+scope: OR26 · individual studies and review status · successive deposits
 generation: V2-extension-1
 status: draft_noncurrent
 supersedes: []
@@ -15,34 +15,36 @@ The first 41 portraits include 37 people in the numbered novels and four in sepa
 
 For a first reading, use the portrait. To check a proposed response, select the latest state the character can have reached in the indicated work, check what the character can know and then consult the model and the [ordinary evidence](Ordinary.md). For example, asking permission to rely on another person has different implications depending on whom Yukino asks. See [D04.1](Corrigenda.md) for the speaker and recipient and [CO56](CO56.md) for the scope of direct inspection. Keep each optional story separate. A name that recurs in a column establishes no transfer to another story.
 
+The original table covers the first 41 portraits. The dated additions below continue it. For a consolidated list, use all paper rows here. Each section identifies its own evidence register and draft history.
+
 ## Papers and reviews
 
 The number beside a paper gives its working OR26 version at this cut. The right columns identify the three **original review assignments**, subject to the exact versions and limits recorded in [Drafts](Drafts.md). Read used only the portrait. Fid checked fidelity against Japanese sources. Riv tested alternatives and omissions independently. The reports remain separate even where the same three readers each examined several people. See the corresponding M group in [Judgments](Judgments.md) for the principal's rulings. In particular, M15 includes Main12, with a further decision under M12c. M13 includes Main21 and Main22. Fulfilling one review responsibility cannot establish the others.
 
 | Key | Portrait and version | Model and version | Separate story | Self-containment | Japanese fidelity and challenge |
 |---|---|---|---|---|---|
-| Main02 | [Yukino Yukinoshita](People/Main02.md) · 5 | [Main02R](Rules/Main02R.md) · 7 | A01.06, A02.06, A04.07 | [ReadM02](ReadM02.md) | [FidM02](FidM02.md) · [RivM02](RivM02.md) |
-| Main03 | [Yui Yuigahama](People/Main03.md) · 7 | [Main03R](Rules/Main03R.md) · 8 | A02.06, A03.07, A04.07 | [ReadM03](ReadM03.md) | [FidM03](FidM03.md) · [RivM03](RivM03.md) |
-| Main04 | [Iroha Isshiki](People/Main04.md) · 9 | [Main04R](Rules/Main04R.md) · 5 | A02.06, A04.07 | [ReadM04](ReadM04.md) | [FidM04](FidM04.md) · [RivM04](RivM04.md) |
-| Main05 | [Komachi Hikigaya](People/Main05.md) · 6 | [Main05R](Rules/Main05R.md) · 7 | A02.06, A04.07 | [ReadM05](ReadM05.md) | [FidM05](FidM05.md) · [RivM05](RivM05.md) |
+| Main02 | [Yukino Yukinoshita](People/Main02.md) · 13 | [Main02R](Rules/Main02R.md) · 14 | A01.06, A02.06, A04.07 | [ReadM02](ReadM02.md) | [FidM02](FidM02.md) · [RivM02](RivM02.md) |
+| Main03 | [Yui Yuigahama](People/Main03.md) · 16 | [Main03R](Rules/Main03R.md) · 16 | A02.06, A03.07, A04.07 | [ReadM03](ReadM03.md) | [FidM03](FidM03.md) · [RivM03](RivM03.md) |
+| Main04 | [Iroha Isshiki](People/Main04.md) · 11 | [Main04R](Rules/Main04R.md) · 7 | A02.06, A04.07 | [ReadM04](ReadM04.md) | [FidM04](FidM04.md) · [RivM04](RivM04.md) |
+| Main05 | [Komachi Hikigaya](People/Main05.md) · 10 | [Main05R](Rules/Main05R.md) · 11 | A02.06, A04.07 | [ReadM05](ReadM05.md) | [FidM05](FidM05.md) · [RivM05](RivM05.md) |
 | Main06 | [Haruno Yukinoshita](People/Main06.md) · 4 | [Main06R](Rules/Main06R.md) · 5 | A01.06 | [ReadM06](ReadM06.md) | [FidM06](FidM06.md) · [RivM06](RivM06.md) |
-| Main07 | [Shizuka Hiratsuka](People/Main07.md) · 4 | [Main07R](Rules/Main07R.md) · 5 | — | [ReadM07](ReadM07.md) | [FidM07](FidM07.md) · [RivM07](RivM07.md) |
-| Main08 | [Hayato Hayama](People/Main08.md) · 5 | [Main08R](Rules/Main08R.md) · 8 | — | [ReadM08](ReadM08.md) | [FidM08](FidM08.md) · [RivM08](RivM08.md) |
+| Main07 | [Shizuka Hiratsuka](People/Main07.md) · 6 | [Main07R](Rules/Main07R.md) · 6 | — | [ReadM07](ReadM07.md) | [FidM07](FidM07.md) · [RivM07](RivM07.md) |
+| Main08 | [Hayato Hayama](People/Main08.md) · 10 | [Main08R](Rules/Main08R.md) · 13 | — | [ReadM08](ReadM08.md) | [FidM08](FidM08.md) · [RivM08](RivM08.md) |
 | Main09 | [Saika Totsuka](People/Main09.md) · 4 | [Main09R](Rules/Main09R.md) · 6 | — | [ReadM09](ReadM09.md) | [FidM09](FidM09.md) · [RivM09](RivM09.md) |
-| Main10 | [Yumiko Miura](People/Main10.md) · 4 | [Main10R](Rules/Main10R.md) · 6 | — | [ReadM10](ReadM10.md) | [FidM10](FidM10.md) · [RivM10](RivM10.md) |
-| Main11 | [Yoshiteru Zaimokuza](People/Main11.md) · 3 | [Main11R](Rules/Main11R.md) · 6 | — | [ReadM11](ReadM11.md) | [FidM11](FidM11.md) · [RivM11](RivM11.md) |
+| Main10 | [Yumiko Miura](People/Main10.md) · 5 | [Main10R](Rules/Main10R.md) · 7 | — | [ReadM10](ReadM10.md) | [FidM10](FidM10.md) · [RivM10](RivM10.md) |
+| Main11 | [Yoshiteru Zaimokuza](People/Main11.md) · 4 | [Main11R](Rules/Main11R.md) · 6 | — | [ReadM11](ReadM11.md) | [FidM11](FidM11.md) · [RivM11](RivM11.md) |
 | Main12 | [Hina Ebina](People/Main12.md) · 7 | [Main12R](Rules/Main12R.md) · 8 | — | [ReadM15](ReadM15.md) | [FidM15](FidM15.md) · [RivM15](RivM15.md) |
-| Main13 | [Saki Kawasaki](People/Main13.md) · 4 | [Main13R](Rules/Main13R.md) · 6 | A02.06 | [ReadM13](ReadM13.md) | [FidM13](FidM13.md) · [RivM13](RivM13.md) |
-| Main14 | [Minami Sagami](People/Main14.md) · 4 | [Main14R](Rules/Main14R.md) · 6 | — | [ReadM14](ReadM14.md) | [FidM14](FidM14.md) · [RivM14](RivM14.md) |
-| Main15 | [Kakeru Tobe](People/Main15.md) · 2 | [Main15R](Rules/Main15R.md) · 5 | — | [ReadM15](ReadM15.md) | [FidM15](FidM15.md) · [RivM15](RivM15.md) |
+| Main13 | [Saki Kawasaki](People/Main13.md) · 6 | [Main13R](Rules/Main13R.md) · 6 | A02.06 | [ReadM13](ReadM13.md) | [FidM13](FidM13.md) · [RivM13](RivM13.md) |
+| Main14 | [Minami Sagami](People/Main14.md) · 4 | [Main14R](Rules/Main14R.md) · 7 | — | [ReadM14](ReadM14.md) | [FidM14](FidM14.md) · [RivM14](RivM14.md) |
+| Main15 | [Kakeru Tobe](People/Main15.md) · 3 | [Main15R](Rules/Main15R.md) · 5 | — | [ReadM15](ReadM15.md) | [FidM15](FidM15.md) · [RivM15](RivM15.md) |
 | Main16 | [Meguri Shiromeguri](People/Main16.md) · 4 | [Main16R](Rules/Main16R.md) · 6 | — | [ReadM16](ReadM16.md) | [FidM16](FidM16.md) · [RivM16](RivM16.md) |
 | Main17 | [Yukino’s mother](People/Main17.md) · 2 | [Main17R](Rules/Main17R.md) · 6 | A01.06 | [ReadM17](ReadM17.md) | [FidM17](FidM17.md) · [RivM17](RivM17.md) |
-| Main18 | [Rumi Tsurumi](People/Main18.md) · 4 | [Main18R](Rules/Main18R.md) · 5 | — | [ReadM18](ReadM18.md) | [FidM18](FidM18.md) · [RivM18](RivM18.md) |
+| Main18 | [Rumi Tsurumi](People/Main18.md) · 5 | [Main18R](Rules/Main18R.md) · 6 | — | [ReadM18](ReadM18.md) | [FidM18](FidM18.md) · [RivM18](RivM18.md) |
 | Main19 | [Kaori Orimoto](People/Main19.md) · 2 | [Main19R](Rules/Main19R.md) · 6 | — | [ReadM19](ReadM19.md) | [FidM19](FidM19.md) · [RivM19](RivM19.md) |
 | Main20 | [Tamanawa](People/Main20.md) · 2 | [Main20R](Rules/Main20R.md) · 6 | — | [ReadM20](ReadM20.md) | [FidM20](FidM20.md) · [RivM20](RivM20.md) |
-| Main21 | [Taishi Kawasaki](People/Main21.md) · 3 | [Main21R](Rules/Main21R.md) · 5 | A02.06 | [ReadM13](ReadM13.md) | [FidM13](FidM13.md) · [RivM13](RivM13.md) |
+| Main21 | [Taishi Kawasaki](People/Main21.md) · 4 | [Main21R](Rules/Main21R.md) · 5 | A02.06 | [ReadM13](ReadM13.md) | [FidM13](FidM13.md) · [RivM13](RivM13.md) |
 | Main22 | [Keika Kawasaki](People/Main22.md) · 2 | [Main22R](Rules/Main22R.md) · 5 | A02.06 | [ReadM13](ReadM13.md) | [FidM13](FidM13.md) · [RivM13](RivM13.md) |
-| Main23 | [Yui’s mother](People/Main23.md) · 2 | [Main23R](Rules/Main23R.md) · 5 | A03.07 | [ReadM23](ReadM23.md) | [FidM23](FidM23.md) · [RivM23](RivM23.md) |
+| Main23 | [Yui’s mother](People/Main23.md) · 3 | [Main23R](Rules/Main23R.md) · 6 | A03.07 | [ReadM23](ReadM23.md) | [FidM23](FidM23.md) · [RivM23](RivM23.md) |
 | Main24 | [Makito, council vice president under Iroha](People/Main24.md) · 3 | [Main24R](Rules/Main24R.md) · 6 | A04.07 | [ReadM24](ReadM24.md) | [FidM24](FidM24.md) · [RivM24](RivM24.md) |
 | Main25 | [Council secretary under Iroha](People/Main25.md) · 2 | [Main25R](Rules/Main25R.md) · 6 | A04.07 | [ReadM24](ReadM24.md) | [FidM24](FidM24.md) · [RivM24](RivM24.md) |
 | Main26 | [Hatano](People/Main26.md) · 2 | [Main26R](Rules/Main26R.md) · 6 | — | [ReadM26](ReadM26.md) | [FidM26](FidM26.md) · [RivM26](RivM26.md) |
@@ -57,9 +59,9 @@ The number beside a paper gives its working OR26 version at this cut. The right 
 | Main35 | [Shiroyama](People/Main35.md) · 2 | [Main35R](Rules/Main35R.md) · 5 | — | [ReadM35](ReadM35.md) | [FidM35](FidM35.md) · [RivM35](RivM35.md) |
 | Main36 | [The visiting judo graduate](People/Main36.md) · 2 | [Main36R](Rules/Main36R.md) · 4 | — | [ReadM35](ReadM35.md) | [FidM35](FidM35.md) · [RivM35](RivM35.md) |
 | Main37 | [Atsugi](People/Main37.md) · 2 | [Main37R](Rules/Main37R.md) · 5 | — | [ReadM37](ReadM37.md) | [FidM37](FidM37.md) · [RivM37](RivM37.md) |
-| Main38 | [Class representative of 2-F during the cultural festival](People/Main38.md) · 2 | Portrait only | — | [ReadM37](ReadM37.md) | [FidM37](FidM37.md) · [RivM37](RivM37.md) |
+| Main38 | [Class representative of 2-F during the cultural festival](People/Main38.md) · 3 | Portrait only | — | [ReadM37](ReadM37.md) | [FidM37](FidM37.md) · [RivM37](RivM37.md) |
 | Family01 | [Father of Yukino and Haruno](People/Family01.md) · 2 | [Family01R](Rules/Family01R.md) · 5 | Only A01.06 | [ReadM17](ReadM17.md) | [FidM17](FidM17.md) · [RivM17](RivM17.md) |
-| Family02 | [Yui’s father](People/Family02.md) · 3 | [Family02R](Rules/Family02R.md) · 7 | Only A03.07 | [ReadM23](ReadM23.md) | [FidM23](FidM23.md) · [RivM23](RivM23.md) |
+| Family02 | [Yui’s father](People/Family02.md) · 4 | [Family02R](Rules/Family02R.md) · 8 | Only A03.07 | [ReadM23](ReadM23.md) | [FidM23](FidM23.md) · [RivM23](RivM23.md) |
 | Family03 | [Patron with swept-back hair](People/Family03.md) · 3 | Portrait only | Only A03.07 | [ReadM23](ReadM23.md) | [FidM23](FidM23.md) · [RivM23](RivM23.md) |
 | Family04 | [Bearded patron](People/Family04.md) · 2 | Portrait only | Only A03.07 | [ReadM23](ReadM23.md) | [FidM23](FidM23.md) · [RivM23](RivM23.md) |
 
@@ -160,3 +162,58 @@ At T25bu the [Yukino study](People/Main02.md) and [derivative](Rules/Main02R.md)
 **T25db4 · 30 December.** [Main02](People/Main02.md) advances to version 4 and [Main02R](Rules/Main02R.md) to version 6. At 1712 the request is an observation. The sixteen policies remain proposals. See [Judgments](Judgments.md) on [Scope25n](Scope25n.md), [Act25n](Act25n.md) and [Cafe25n](Cafe25n.md). Comparison with this revision, tests and acceptance are outstanding.
 
 **T25db6 · 30 December.** [Main02](People/Main02.md) advances to version 5 and [Main02R](Rules/Main02R.md) to version 7. The act and wish at 1444 are an observation. See [Judgments](Judgments.md) on [Motion25o](Motion25o.md), [Answer25o](Answer25o.md) and [Turn25o](Turn25o.md). Evaluation and acceptance at the final commit remain outstanding.
+
+**T25de · 30 December.** [Main08](People/Main08.md) version 6 and [Main08R](Rules/Main08R.md) version 9. [Cue25q](Cue25q.md) compared the relevant passages in versions 5 and 8. See [Judgments](Judgments.md) on that scope, [Act25q](Act25q.md), [Cup25q](Cup25q.md) and the revision to [Ordinary](Ordinary.md) 08.03. No first assignment completed or test released. Main01 remains in preparation.
+
+**T25df · 30 December.** [Main02](People/Main02.md) v6, [Main02R](Rules/Main02R.md) v8, [Main03](People/Main03.md) v8, [Main03R](Rules/Main03R.md) v9, [Main04](People/Main04.md) v10, [Main04R](Rules/Main04R.md) v6, [Main05](People/Main05.md) v7 and [Main05R](Rules/Main05R.md) v8. [Roster25r](Roster25r.md), [Tell25r](Tell25r.md) and [Audible25r](Audible25r.md) considered selected uses in the submitted versions, with the exposure limits in [Run](Run.md). See [Judgments](Judgments.md) DF1–13 on the earlier [Voice25p](Voice25p.md) and [Trace25p](Trace25p.md) findings. Four changes to [Ordinary](Ordinary.md). All assignments, authority limits and test holds remain in force.
+
+**T25dh · 30 December.** [Main02](People/Main02.md) version 7 and [Main02R](Rules/Main02R.md) version 9. [Sky25s](Sky25s.md), [Speak25s](Speak25s.md) and [Regard25s](Regard25s.md) on V04. The two reviews reaching the Yukino papers concern selected passages at the previous versions. See [Corrigenda](Corrigenda.md) D23–24, [Run](Run.md) and [Judgments](Judgments.md) T25dh for the separate review of work in progress on Main01. All decisions remain pending.
+
+**T25dl · 30 December.** [Yukino](People/Main02.md) 8, [decisions](Rules/Main02R.md) 10. [Yui](People/Main03.md) 9, [decisions](Rules/Main03R.md) 10. [Rumi](People/Main18.md) 5, [decisions](Rules/Main18R.md) 6. [Cost25t](Cost25t.md), [Heard25t](Heard25t.md) and [Objection25t](Objection25t.md) on the earlier V04 selections and on work in progress for Hachiman. See [Run](Run.md), [Judgments](Judgments.md) T25dk–dl and [Corrigenda](Corrigenda.md) D25–26. No acceptance implied.
+
+**T25do · 30 December.** [Yui](People/Main03.md) 10, [decisions](Rules/Main03R.md) 11. [Komachi](People/Main05.md) 8, [decisions](Rules/Main05R.md) 9. [Hiratsuka](People/Main07.md) 5, [decisions](Rules/Main07R.md) 6. [Saki](People/Main13.md) 5 and [Taishi](People/Main21.md) 4. [Page25u](Page25u.md), [Terms25u](Terms25u.md) and [Time25u](Time25u.md) on the selections at [T25dn](Run.md). [Judgments](Judgments.md) DO1–9 give the limits of application. No whole-paper acceptance or evaluation.
+
+**T25dp · 31 December.** [Yui](People/Main03.md) 11 and [Hiratsuka](People/Main07.md) 6. [DP1](Judgments.md) distinguishes Hiratsuka's example from the generalization in Hachiman's report. Earlier reviews concern their recorded selections only. Unaccepted.
+
+**T25dr · 31 December.** [Yui](People/Main03.md) and [model](Rules/Main03R.md) 12, both. [DR1–4](Judgments.md) correct attribution and distinguish local occurrences from the narrower recurring or explicit choices. Earlier readings keep their own scope. Reassess before use.
+
+**T25dx · 31 December.** [Main38](People/Main38.md) 3, [Main13](People/Main13.md) 6, [Main08](People/Main08.md) 7 and [model](Rules/Main08R.md) 10, [Main02](People/Main02.md) 9 and [model](Rules/Main02R.md) 11, [Main03](People/Main03.md) and [model](Rules/Main03R.md) 13. [DX1–6](Judgments.md) concern V06. Still in review.
+
+**T25dy · 31 December.** [DY1](Judgments.md) and [Dm23](MainQual.md). [Family02](People/Family02.md) 4, [Main02](People/Main02.md) 10, [Main03](People/Main03.md) 14, [Main05](People/Main05.md) 9, [Main23](People/Main23.md) 3, [Family02R](Rules/Family02R.md) 8, [Main02R](Rules/Main02R.md) 12, [Main03R](Rules/Main03R.md) 14, [Main05R](Rules/Main05R.md) 10, [Main23R](Rules/Main23R.md) 6. Name and adjacent English phrasing only. [Ordinary](Ordinary.md) follows the same decision. No tests or acceptance.
+
+**T25ea · 31 December.** [Yukino](People/Main02.md) 11, after [D28](Corrigenda.md) and [EA1](Judgments.md). No new decision or test.
+
+**T25ef · 1 January 2027.** [Yui](People/Main03.md) and [rules](Rules/Main03R.md) 15, [Yukino rules](Rules/Main02R.md) 13. D31, EF1–3. Still untested.
+
+**T25el · 1 January 2027.** [Hayama](People/Main08.md) 8 and [rules](Rules/Main08R.md) 11, [Zaimokuza](People/Main11.md) 4, [Tobe](People/Main15.md) 3 and [Sagami rules](Rules/Main14R.md) 7. EL1–2. Untested.
+
+**T25hq · 1 January 2027.** [Yui Yuigahama](People/Main03.md) 16 and [rules](Rules/Main03R.md) 16, [Yukino Yukinoshita](People/Main02.md) 12 and [rules](Rules/Main02R.md) 14, [Komachi Hikigaya](People/Main05.md) 10 and [rules](Rules/Main05R.md) 11, [Hayato Hayama](People/Main08.md) 9 and [rules](Rules/Main08R.md) 12, [Yumiko Miura](People/Main10.md) 5 and [rules](Rules/Main10R.md) 7, [Iroha Isshiki](People/Main04.md) 11 and [rules](Rules/Main04R.md) 7. HQa–f. Untested.
+
+**T25hr · 1 January 2027.** [Yukino Yukinoshita](People/Main02.md) 13, [Hayato Hayama](People/Main08.md) 10 and [rules](Rules/Main08R.md) 13. HRa–f. Untested.
+
+## Ketsu household and request at the door · 1 January 2027
+
+QUALIFIED_PENDING. Separate alternate continuity through the third book only. The source reviewers each returned first without the proposals, as [A](FidAlt04a.md) and [B](RivAlt04a.md). Each then saw version 1. Read received only the three first portraits. Version 2 incorporates the [principal decisions](Judgments.md) at T25if. See [paper history](Drafts2.md) and [section history](OrdHistory.md). The proposed responses are untested.
+
+| Key | Portrait and version | Model and version | Evidence | Self-containment | Japanese fidelity and challenge |
+|---|---|---|---|---|---|
+| Alt04 | [Komachi Hikigaya](People/Alt04.md) · 2 | [Alt04R](Rules/Alt04R.md) · 2 | [Ordinary2](Ordinary2.md) · 35 | [ReadAlt04](ReadAlt04.md) | [FidAlt04](FidAlt04.md) · [RivAlt04](RivAlt04.md) |
+| Alt06 | [Taishi Kawasaki](People/Alt06.md) · 2 | Portrait only | [Ordinary2](Ordinary2.md) · 11 | [ReadAlt04](ReadAlt04.md) | [FidAlt04](FidAlt04.md) · [RivAlt04](RivAlt04.md) |
+| Alt09 | [Hachiman’s mother](People/Alt09.md) · 2 | Portrait only | [Ordinary2](Ordinary2.md) · 10 | [ReadAlt04](ReadAlt04.md) | [FidAlt04](FidAlt04.md) · [RivAlt04](RivAlt04.md) |
+
+## Ketsu · Two kinds of help · 1 January 2027
+
+QUALIFIED_PENDING. Alternate continuity only. [A](FidAlt05a.md) and [B](RivAlt05a.md) submitted initial assessments on the books before returning to the proposals. The literary reader received the studies alone. See the [principal decisions](Judgments.md) at T25ik, [paper history](Drafts2.md) and [section history](OrdHistory.md) for these revisions. Both derivatives untested.
+
+| Key | Portrait and version | Model and version | Evidence | Self-containment | Japanese fidelity and challenge |
+|---|---|---|---|---|---|
+| Alt05 | [Kaori Orimoto](People/Alt05.md) · 2 | [Alt05R](Rules/Alt05R.md) · 2 | [Ordinary2](Ordinary2.md) · 38 | [ReadAlt05](ReadAlt05.md) | [FidAlt05](FidAlt05.md) · [RivAlt05](RivAlt05.md) |
+| Alt19 | [Yui’s mother](People/Alt19.md) · 2 | [Alt19R](Rules/Alt19R.md) · 2 | [Ordinary2](Ordinary2.md) · 12 | [ReadAlt05](ReadAlt05.md) | [FidAlt05](FidAlt05.md) · [RivAlt05](RivAlt05.md) |
+
+## Hachiman Hikigaya · 1 January 2027
+
+QUALIFIED_PENDING. Numbered novels with two optional, separately selected Watari contributions. For source exposure read [T25im](Run.md) with [Transactions](Transactions.md). For literary and operational judgments see [decisions](Judgments.md), [paper history](Drafts3.md) and [the everyday section history](OrdHistory.md). No test result for this candidate. The first two versions received separate full literary readings. Review of the third covered changes. The fourth implements local qualifications. Read the different Japanese scopes and the prior limits in T25im and T25kc–kcb before use.
+
+| Key | Portrait and version | Model and version | Evidence | Self-containment | Japanese fidelity and challenge |
+|---|---|---|---|---|---|
+| Main01 | [Hachiman Hikigaya](People/Main01.md) · 4 | [Main01R](Rules/Main01R.md) · 4 | [Ordinary](Ordinary.md) · 935 | [ReadM01](ReadM01.md) · [ReadM01b](ReadM01b.md) · [ReadM01c](ReadM01c.md) | [FidM01](FidM01.md) · [RivM01](RivM01.md) · [FidM01b](FidM01b.md) · [FidM01c](FidM01c.md) · [FidM01d](FidM01d.md) · [FidM01e](FidM01e.md) · [RivM01b](RivM01b.md) · [RivM01c](RivM01c.md) · [RivM01d](RivM01d.md) · [RivM01e](RivM01e.md) |

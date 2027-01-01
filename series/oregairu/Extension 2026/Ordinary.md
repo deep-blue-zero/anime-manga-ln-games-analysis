@@ -29,7 +29,7 @@ Use [HAY 001–114](Everyday.md) with [EL26-50–53, 56–57](Choices.md), [MC26
 |---|---|---|
 | 08.01 · early · M01.24a P30–63, M03.12a P57–104 | DS, A. A proposal conflicts with practice. Hayama hesitates, passes and finds a later time. On another free day he proposes a variation and offers to teach. | Social accommodation can also secure his own recreation. Preserve scheduling and an offer, with U on a special passion for the game or instructional success. |
 | 08.02 · early · M02.34a P44–120, V04 S30 P11–37 | DB, S. Hachiman interrupts his reading in the clubroom. Yui had called him there. The later trip finds him with a tablet and, by his account, a study aid. DS, A for trying Yui's plan with Saki after proposing another boy. | Both quiet reading and attention to a request are possible. Neither technical hobby nor favorite genre. His further try after the cool first response ends in a rebuff and an embarrassed joke. |
-| 08.03 · early · M04.18a P263–276, M04.30a P57–103 | DS and DB, A for limited help to children with discretion requested. Under pressure from boys at night he withholds, yields an initial and stops them. S for the way he manages disclosure. | Encouragement has a practical limit. The second exchange offers a real chance for fuller disclosure. It does not identify a beloved, nor does an initial certify the premise of the question. |
+| 08.03 · early · M04.18a P263–276, V04 S24 P13–73, M04.30a P57–103 | DS and DB, A for limited help to children with discretion requested. DB and DS, A for taking over the fan and giving Hachiman most of the credit. S for twice disclaiming a subject, beginning to speak and deferring after an interruption. Under pressure from Tobe in company at night he withholds, yields an initial and stops him. S for the way he manages disclosure. | Encouragement has a practical limit. The changed company at the fire could matter. The topic remains unknown. The night exchange offers a real chance for fuller disclosure. It does not identify a beloved, nor does an initial certify the premise of the question. |
 | 08.04 · festival interval · V06 S23 P30–41, S26 P198, S28 P6,57–91, S30 P137–154 | DB and DS. Hum and silence with Hachiman, S. Recurrent offers of labor around existing work, A. E for his expressed liking for the collective maxim. OS for a tired appearance. | Helping and a quiet interval can coexist. A logistical offer to reach Haruno is his. The phone call to Yui belongs to Hachiman. No decision about fatigue from a smile alone. |
 | 08.05 · sports through pre-graduation · M065.20a P62–88, M105.21f P19–38, M11.19a P247–273, M12.20c P79–114 | DB. At two machines with Hachiman, hesitation and black coffee, then much later a direct selection of black. S then R. In the intervening interview Hachiman buys and throws the can. At the workshop Hayama offers a pause with two cans, checks sweetness and drinks. A for offering, U on his own sweetener here. | Moderate support for a black option in comparable school circumstances. Hachiman has the explicitly black drink at the workshop. Similar motion is weaker evidence about Hayama’s can. A break from pressure is Hachiman’s suggested reason. No favorite brand or aversion to sweets. Compare 08.08. |
 | 08.06 · practice and meetings · V07 S16 P145, M075.28a–b, M09.19d P38–50, M10.30b P373–397, M105.21f | DS and DB. Reminder, a reported demand for the captain, team assignment, declaration of further training and attention to the wind at the interview. S for the assignments and A for suggesting a move. | Regular obligations and investment in the team are well supported. A junior’s account can influence his departure without certifying her grounds. A joke gets a retort in public. Neither the full training program nor a professional aim follows. |
@@ -721,7 +721,7 @@ Use [Visitors A18, B23 and B30](Visitors.md), [Company](Company.md) and [encount
 | 23.01 · V02 S38 P185, V03 S39 P651–657,695–697 | RB Hachiman's instruction by email to Yui to tell her parents. RB parents celebrated previous birthdays. OS impression of affection. | U for contact, decision to permit a stay, exact gifts, story of the name. |
 | 23.02 · V04 S20 P54–69, S24 P114–133 | RB peels pears, leaf in curry. OS daughter's doubt and Yukino's counterhypothesis of bay. | U for teaching, exact ingredient or absent-minded error. Evidence of practice reaching an observer who cannot reproduce it. |
 | 23.03 · V05 S12 P76–80, S36 P209–232 | RB waiting with others, later named caller. DS only Yui's side heard. | U for any particular offer, purpose of call or knowledge of interrupted utterance. Earlier occasion does not establish a pickup routine. |
-| 23.04 · V10 S27 P555–565, V11 S23 P14–24,278–303 | RB housewife, regular complaint about lateness, Sable clings at home. | Reported practice. U for employment history, exact return time, discipline or ranking of dog's attachments. |
+| 23.04 · V10 S27 P555–565, V11 S23 P14–24,278–303 | RB housewife, regular complaint about lateness, dog clings at home. | Reported practice. U for employment history, exact return time, discipline or ranking of dog's attachments. |
 | 23.05 · M11.23d,b S23 P185–244 | DB enters smiling without knocking, tea and snacks, studies boy, protests expulsion. DS claims familiarity, tries nicknames, offers bedding. | S for entry and bid to stay. A for tea, S for further offer. U for advance arrangements, interest in romance or knowledge of circumstances. |
 | 23.06 · V12 S27 P4–17, V13 S22 P379–393, V14 S11 P3–11 | RB cake mentioned to mother, permission and enthusiasm. Initiator of venue open. OS reclining at pool on earlier trip. RB repeated reminders about wrinkling uniform. | S by report for permission. U for preferred destination, responsibility for choosing it or grasp of distress at home. Clothing complaint distinct from timing at 23.04. |
 | 23.07 · V14 S16 P242–255,297–347, M14.16d P348–364 | RB walk, requested teaching. DB appears holding dog, resists pressure to go, takes offered seat. DS objects and asks to plan together. | R for bid to stay. S for new scope, A for seat. No timetable, seating plan or assignment of furnishings to her. |
@@ -740,7 +740,7 @@ Use [Visitors A18, B23 and B30](Visitors.md), [Company](Company.md) and [encount
 
 | Observation and occasion | Choice and opportunity | Reading and ceiling |
 |---|---|---|
-| 23.A1 · P51–69,255–258 | NI hypothetical seasonal shopping, RB past savings, apple pie, love of sweets. DB greets with Sable, sits on sofa. | Reported preference for sweets, S for welcome. U for trip decisions, actual seasonal menus and allocation of labour. |
+| 23.A1 · P51–69,255–258 | NI hypothetical seasonal shopping, RB past savings, apple pie, love of sweets. DB greets with the dog, sits on sofa. | Reported preference for sweets, S for welcome. U for trip decisions, actual seasonal menus and allocation of labour. |
 | 23.A2 · P73–117 | DS supplies topic, draws and passes on praise, recalls child. DB mock crying, tumbles on sofa, summons husband for photograph already taken. | S for intervention, participation and showing. U for completion of joke, prior consent to photograph or initiating contact on sofa. |
 | 23.A3 · P118–171 | DS qualified attribution, another assessment, possible friendship, qualification of Papa's taste. | S for participation with no explicit identification. U for specific second maker, motive, private understanding or approval of a match. |
 | 23.A4 · P172–218 | DS joins joke, praises attitude, claims research and anticipates a reception. DB shows page, catches hand, whispers and cautions. | R for joining play. S for explaining and checking. U for food safety, reader of the page beyond those shown, intended recipient or confirmed date. |
@@ -756,7 +756,7 @@ Use [Visitors A18, B23 and B30](Visitors.md), [Company](Company.md) and [encount
 | F02.01 · P3–35 | DS apparent address to staff, imitates current language and offers refreshments, concedes a wish to leave. | S for pursuit of attention, A for proposing to finish. U for practice of rap, immediate audience, typical working terms or actual approval by juniors. |
 | F02.02 · P39–50 | DB rolls shoulder, sends decorated message, takes train. NI long hours and walk, changed valuation as exercise, calculations on savings and loans. | E for meals and recent pleasure in journey. I for pressures of the hours as reported. U for commuting alternatives and personal wealth. |
 | F02.03 · P51–63 | NI recalls first peach tart and early apple pie. DB hurries and calls out. | E for modest inclination to sweets, S for eating despite an anomaly of season. U for wife’s actual menus on those examples. |
-| F02.04 · P67–84 | DB eats with Sable at his feet, gives thanks, goes to take a picture, disarms himself at a look. | E for meal, A for putting the phone down. U for any picture taken then. The apparent company of the dog arises from late dinner. |
+| F02.04 · P67–84 | DB eats with the dog at his feet, gives thanks, goes to take a picture, disarms himself at a look. | E for meal, A for putting the phone down. U for any picture taken then. The apparent company of the dog arises from late dinner. |
 | F02.05 · P85–114 | DS praises, recalls care of sick child and teases. NI remembers photographs and accumulation of albums. | E for taking pictures of this family, prior habit reported, explicit limit on camera interest. U for proof of skill or what a peach signifies to Yui. |
 | F02.06 · P115–152 | DB joins at phone. DS details of praise, covering error, another round of praise and question. NI professional analogies. | S for particular comments and calculated praise. U for design profession, who made the other tart or actual competence in managing people. |
 | F02.07 · P153–171 | DB tastes peach pie. DS approves, prefers a cleaner taste. NI rum and texture, trying to reconcile two responses to him. | E for enjoyment and reservation. U for representative taste and precise recipe. |
@@ -1069,7 +1069,7 @@ Use [KOM 001–109](Everyday.md), [Occurrences](Occurrences.md), [Office](Office
 | 05.35 · S38 P60–61,221–241, S40 P10–11,24–31,112–125,339,373,382–387, S43 P60–84,121–124 | DB tests paw movements, calls teams, checks time on phone, swings fireworks, salutes. DS cuteness of costume, route inquiry, invitation, resemblance, assent. | E for costume appeal. S for performance, direction and offer. U for choice of role, planning order, tool used to light which firework, response to insult on trail and actual shopping arrangements after intervention. |
 | 05.36 · V05 S10 P5–49, S22 P94–103, S37 P5–10 | DB floor play with paw pads, reads, head still, rolls, stands or sits up, points, grabs, scratches throat, brushes thoroughly humming. DS complains, offers to work, accepts help. RB request to fit in. | S for acceptance, E for objections. A for research allocation in part. U for author of last lines, grade and final hand-in. |
 | 05.37 · S10 P50–86,101–115, S12 P3–16 | DB changed clothes, brings iced barley tea, pats dog, shakes head. DS welcomes, explains books, family trips and question after Yukino. | S for reception, R for book accumulation by report. U for how planned, own preferred beverage here, travel itinerary or source of contact difficulty. |
-| 05.38 · S12 P39–82, S28 P11–23, S30 P51 | DB watches, hits chest, takes dog, accompanies visitor down. DS chance, reassurance, claim to dog. RB former care tentative, sustained contact over three days and customary attention to cat. | R by report for Kamakura. S for Sable. U for regular duties with former dog, walks over all three days or full parental discussion. |
+| 05.38 · S12 P39–82, S28 P11–23, S30 P51 | DB watches, hits chest, takes dog, accompanies visitor down. DS chance, reassurance, claim to dog. RB former care tentative, sustained contact over three days and customary attention to cat. | R by report for Kamakura. S for Yui's dog. U for regular duties with former dog, walks over all three days or full parental discussion. |
 | 05.39 · M05.16d and S16 P248–255, S18 P2, S20 P76, S24 P101–108 | DB waves near drinks, collects vessels humming, goes with Saki, returns with glass, pokes and tilts head. DS school question and goal, assurance and joke. RB childhood cinema, report to teacher. | S for actions. E for aim. U for own drink, motive of trip to counter, exchanging numbers here, film preferences or exact words to teacher. |
 | 05.40 · S28 P35–85,108–118 | DB trials, holds dog, points, pushes, walks holding lead and waits. DS asks for phone and both apps, doubts result, proposes walk, warns and notes time since such a walk. | S for particular requests, U for owning comparable equipment, belief in accuracy, preference across dogs or safety practice outside episode. |
 | 05.41 · S28 P124–196 | DS values greeting, recalls cat, asks about move and raises both sides of separation. DB looks away, hand on chest, kicks pebble with sandal, stops short, takes hand after transfer. | E for welcome and personal feeling in imagined case. R by report for cat at door. U for settled opinion of leaving home, secret plan or actual fatigue. |
@@ -1206,7 +1206,7 @@ Use [KOM 001–109](Everyday.md), [Occurrences](Occurrences.md), [Office](Office
 | 05.172 · P396–416 | DB smiles, pours second helping. DS bright assent. | S refill. U her own cookies, tea or agreement on taste. |
 | 05.173 · V14.5 S21 P407–431 | DB apparent recollection, sober look, nod. DS revived question and assessment of proposed times. | S resumption, U exact forgetting or particular wish for delay. |
 | 05.174 · P432–476 | DB applauds, looks down on him, startles at speed. DS commentary on ease and refusal. | S response to display, agreement to listen and refusal to help. U hearing of whisper. His private reason unavailable. |
-| 05.175 · P483–506,526–553 | DS uncertainty and report of nonattendance, returns comparison, jokes, asks, draws out description and criticizes. DB head shake, flips notebook, strokes unruly lock and claps. | S not attending that kind of briefing by report, U true knowledge of options, event history and personal access to university visit. |
+| 05.175 · P483–506,526–553 | DS uncertainty about prior provision and report of own nonattendance, returns comparison, jokes, asks, draws out description and criticizes. DB head shake, flips notebook, strokes unruly lock and claps. | S her own absence by report. Her brother pleads poor recall. U true knowledge of options, event history and personal access to university visit. |
 | 05.176 · P555–612 | DS reservations and plan to consult. DB scratch, glances, both fists, matching timing and opposite tilt, warm smile. | S response to deadline, E enthusiasm at chance of gathering. U actual suspicion, decree, timetable or commitment from others. |
 | 05.177 · S23 P248–271, S25 P1–15 | OS by Iroha relative quiet. DB nods, leans and whispers, head tilts. DS racing categories and question. | R sharing aside with Iroha. U experience watching any race, gambling, interest in specific courses or actual terms of date. |
 | 05.178 · S25 P25–70 | DB matched thinking posture, groan, fast response, resignation, shared shrug, sigh and laugh. DS reservations, recognition, doubt. | S stated present inclination on recruiting again, E limited confidence, U actual capacity for relations, precise worry or applicant in mind. |
@@ -1556,7 +1556,7 @@ Read with [IRO 001–062](Everyday.md), [Occurrences](Occurrences.md) and [Offic
 | 04.302 · M145.25a V14.5 S25 P86–105 | DB scrutiny, glance, nod, hair, finger to lips and wink. DS recognition, NI expected question. | A for cooperation, S added gesture. U knowledge of full plan or intention to distract him. |
 | 04.303 · P108–145 | DB paper cup supplied, cheek in hand, nod, gentle look and later smile. DS hears reason and two formal turns. | I for service in paper then, U taste, consumption, disappointment or expectation. |
 | 04.304 · P146–162 | DS hesitant thanks, reversal, permission and inquiry. DB receives box, opens neatly, looks and sets out mug, shy smile. | S. U chosen pattern, giver shares, first use or membership. V09 S34 P174 precedent his. |
-| 04.305 · P163–174 | DB blink, posture, pout and tug from junior. DS imitation, comparative protest, reciprocity conventional. | R for imitation with P309 S21. S appeal, A for return. U greeting expected or amount of help. |
+| 04.305 · P163–174 | DB blink, posture, pout. Junior tugs a sleeve, very likely Iroha's. DS imitation, comparative protest, reciprocity conventional. | R for imitation with P309 S21. S appeal, A for return. U greeting expected or amount of help. |
 | 04.306 · P175–189 | DS objection on seriousness, credits heard, repeated complaint and comment on charm. DB tugs, snorts. | R for sleeve appeal with S21 P450–455. S for complaint here. U decision implemented. |
 | 04.307 · P190–206 | DB down on desk during tea instruction to Komachi. NI tiredness. | U cause, vessel use, listening closely or expectation for next year. |
 
@@ -1686,7 +1686,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.207 · P604–611,641,676–719 | DB sits knees up, inches over, takes hand, dashes, back under ten minutes rumpled. DS disgust after talk of slipperiness, surname and role, limit, loan. | S, A. U mechanism of access to gear. |
 | 03.208 · S30 P12–15,74,172–195 | DB leaps on winner, later head down on desk with phone, looks up, taps. DS update. | R phone in club, 016. U message or informant, comparison to dog his. |
 | 03.209 · P200–219 | DB imitative gestures, expressive brows, shakes friend. DS negative evaluation and repeated questions. | S. U friend's pleasure in play or private solution. |
-| 03.65 · V04 S11 P191–210, S13 P1–31 | DB summer clothes, hair up, out with Yumiko, waits through start of call, checks mood. DS dog stretched out, precise birthday source, expectation of summer outings. | S for clothes, S for availability qualification. U frequency, effect of heat on her or usual care of Sable. |
+| 03.65 · V04 S11 P191–210, S13 P1–31 | DB summer clothes, hair up, out with Yumiko, waits through start of call, checks mood. DS dog stretched out, precise birthday source, expectation of summer outings. | S for clothes, S for availability qualification. U frequency, effect of heat on her or usual care of her dog. |
 | 03.66 · S13 P32–49, S42 P11–14 | DS birthday party proposal, group alternative, pair proposal twice, protests enthusiasm for Totsuka. DB fingers together. | E for time with Hachiman, S group roster. U precise label or exclusivity. His choices supply no proxy for hers. |
 | 03.67 · S13 P50–77 | DS display, scares, sea, pool, camp, embarrassment, anger, future contact. DB return to waiting friend, reparative gesture. | S for options. A for changing activities under objection. U favorite or date, no assent to joint swim. |
 | 03.68 · S14 P129–150, S16 P19–40, S18 P9–26,67–76, S21 illustration i-0104-0105 | DS club information, nickname greeting, snacks en route. DB rests against friend, stretches, hands together and apologizes. OS toll on friend. DS in second row on outward journey suggests Australia, reports annual park pass, shares favourite Pan-san, praises look of film, DVD only at home, queries packaging in two formats. | S for food proposal, S for sleeping and morning condition. E park pass report and shared favourite, S home equipment. U menu, regular sleeping practice, passport for travel, viewing date or duration of pass. Compare 03.292. |
@@ -1922,7 +1922,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.319 · P609–621 | DS considers unknown recipient, bakery rendezvous. DB intervenes twice. | S exchange. U separate tastes in model kits. |
 | 03.320 · P657–676 | DS welcomes thought, qualifies for kit, considers taking more care, hopes for return chance. DB handles goods. | E gift criterion and specific hope. U final choice here. |
 | 03.321 · P689–710 | DS checks precedent, asks for shopping company, defers. | E shared errand. U settled time, previous promise cleared. |
-| 03.322 · P739,759–764 | DS estimates Hachiman's habits and imagines Sable bouncing on sofa. | S conjectures. U purchase or actual response. |
+| 03.322 · P739,759–764 | DS estimates Hachiman's habits and imagines her dog bouncing on sofa. | S conjectures. U purchase or actual response. |
 | 03.323 · P838–858,881–942,973–991 | DS explains shopping, suggests discount, comments on fit, traffic and cake. DB steps in with teacher. | S practical aid. U sales expertise. |
 | 03.324 · P1004–1016,1030–1072 | DB guides, arranges plates, eats cake. DS permission to bring cake, noise concerns, question and ceremony. | R karaoke occasion, S choice here. U booking. |
 | 03.325 · P1084–1089,1100–1108,1125–1150 | DS recognition, admiration, bath salts also as scrub, interest in teacher's gift. | S ownership of choice and product knowledge. U use frequency. |
@@ -1957,7 +1957,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.354 · P481–505 | DS late, party request. DB stool and leaning in. NI looks happy in warmth. | E group event. U general thermal needs. |
 | 03.355 · S31 P4–55,78–99 | DB leaves for party, follows after nod, takes friend along without allowing a say. DS excitement about whole roast. | R group celebration. U portion eaten or favorite meat. |
 | 03.356 · V10.5 S9 P22–57,86 | DB slumps, turns, eats rice cracker, handles phone and stops. | R snacks and phone. U activity on screen. |
-| 03.357 · P134–165,191–195 | DS Comiket, own comics, perhaps from Hina, festival distribution. DB eats and confers. | S familiarity. U attendance, purchasing, authorship. |
+| 03.357 · P134–165,191–195 | DS Comiket, own comics, perhaps from Hina, festival distribution. DB eats P156. Probably joins consultation P191. | S familiarity. U attendance, purchasing, authorship. |
 | 03.358 · P234–254, S10 | DB cracker, leans over computer, holds position. NI citrus perfume by her, distinct P27. | R perfume V07 S21 P200 type U, citrus V10 S12 P132 and here. U brand and intention. |
 | 03.359 · S11 P4–73,109–138 | DS objects to length, analogies and second look. DB points out result and looks twice. | S difficulty. U leisure reading from this. |
 | 03.360 · P154–177 | DS poor tests, disappointment. DB hair and glances. OS likely selection. | E low self-estimate. U interview skill or social membership. |
@@ -2019,7 +2019,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.416 · P81–101 | DS wants aquarium, practical conditions and company. | E this day. U rank against theme park. |
 | 03.417 · P108–147 | DB photographs, points and watches, prompts friend. | R snapshots, A excitement. U personal favorite species. |
 | 03.418 · P152–181 | DS gross and maybe cute. DB prolonged attention to nurseryfish. | E mixed. U durable interest or speaker of group food remark. |
-| 03.419 · P195–207 | DB indicates gathering, taps, touches shark. DS Sable likeness. | S novelty. U basis. |
+| 03.419 · P195–207 | DB indicates gathering, taps, touches shark. DS resemblance to her dog. | S novelty. U basis. |
 | 03.420 · P223–234 | DB recoils and withdraws. DS slippery, animals might tire. | S surprise, A welfare. U sustained aversion. |
 | 03.421 · S28 P8–40 | DS cute, like birds. DB takes many pictures. | E, R. U posting and exact prior knowledge. |
 | 03.422 · P41–56,73 | DS intends more photography. DB gazes, no use yet. OS Hachiman reports her taking a photo, beyond his observation. | S delay. U fulfillment. |
@@ -2190,7 +2190,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.587 · P208–220, S28 | DB stretch, feet move on bench. DS likes time here and notices gap without club. | E quiet leisure, U preferred frequency. |
 | 03.588 · S29 P1–8, 52, 67–81, 105 | DB cup aside then gripped, pleats, knees, distance, stands, sits. | S strain and emphasis, U exact resumption of drinking. |
 | 03.589 · P113–123, S30 P3–8 | DB retrieves large bag, keeps waving. RB bulk without great weight, elevator. | R prolonged farewell, S felt heaviness. U separate pack retrieval. |
-| 03.590 · S30 P9–21 | DS greeting, RB crouches, strokes and hugs Sable, mother takes hand and embraces. | R contact, S speech loss. U later disclosure. |
+| 03.590 · S30 P9–21 | DS greeting, RB crouches, strokes and hugs her dog, mother takes hand and embraces. | R contact, S speech loss. U later disclosure. |
 | 03.591 · S31 P47–53 | RB rapid LINE response, dog sticker and glasses emoji in Iroha's account. | S likely hers, R visual messaging. U details known. |
 | 03.592 · S36 P217–233 | DB rushed entrance, raised hand, helps with publicity. NI pack before arrival. | R greeting and work, U exact load and shifts. |
 | 03.593 · P369–374 | DB door with Hina and Saki, reported frequent conversations with Yukino. | R contact, U meal details. |
@@ -2271,7 +2271,7 @@ Use with [YUI 001–060](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 03.H9 · P412–427 | DB carries bag, waves and steps back. DS concern. | S contribution of food. U priority. |
 | 03.H10 · P430–440 | DB nods in support of work and reluctantly in withdrawal. | S offer. U future call. |
 | 03.H11 · P442–458 | DB returns again, smiles and waves to close. Likely DS offers transport of things, later collection if delayed. | R visits within occasion. U new errand done. |
-| 03.H12 · P493–520 | DB searches bag, cheek stiffens before verdicts. DS today's snacks bought. OS hard edge. | S purchased option. U exact buyer, purchase time, price or judgment of taste. |
+| 03.H12 · P493–520 | DB searches bag, cheek stiffens before verdicts. DS today's snacks bought, probably Yui speaking. OS hard edge. | S purchased option. U exact buyer, purchase time, price or judgment of taste. |
 
 ## Main02 · Yukino Yukinoshita · numbered novels
 
@@ -3193,3 +3193,1081 @@ Use with [YUK 001–070](Everyday.md), [Occurrences](Occurrences.md), the [study
 | 02.H12 · P442–457 | DB reappears, smiles, shuts door slowly. DS key offer. | R return visits in short period only. U errands. |
 | 02.H13 · P493–506 | DB serves and apparently joins tilt. DS café objection likely. | R provisioning. U formal expectation. |
 | 02.H14 · P507–516 | DB narrowed eyes, smiling delivery. OS sharp voice. | S. U personal opinion of sweets. |
+
+## Main01 · Hachiman Hikigaya
+
+Read with [the original HAC observations and their assessment](Everyday.md), [Choices](Choices.md), [Occurrences](Occurrences.md), [Pairs](Pairs.md), [the study](People/Main01.md) and [the model](Rules/Main01R.md). Rows report on Hachiman. A person named after the locator is normally his audience or companion. The reader has separate access to his inner judgments. Unless a role is specified, the pupil is speaking or acting for himself. An affected manner, a joke or an assigned act can convey real information without making a reliable profession of taste. Earlier decisions on particular uses stand subject to these limits.
+
+Each row takes its own S or B within the named work. Commas continue the last specification. M03 references carry the same occasion keys as [Occurrences](Occurrences.md), with the additional corridor and game references in [Pairs](Pairs.md). Where judgment is given without evidence of an enduring preference, the ceiling remains local. R names the repeated choice alone. For omitted alternatives the default is U. Compare weights only after selecting the right date.
+
+- A ends with V03. At B use camp, summer, the cultural festival and V06.5 sports. Withhold the intervening V07.5 episodes and V07 evening until C. At C put 075.01–12 after the birthday, 075.13–27 before camp and 07B before the sports close. Use V07.5 Side A before Kyoto. Keep the mail on its own occasions. Finish with the V06.5 Christmas coda after V09.
+- D runs through V11. E runs through V14 S41. Stop at the decision in hand. Even within E the pictures, break and club scene at 14.54, 14.57 and 14.65 come too late to explain what he chose at 14.45–50. Skip 10.07–08 and 10.16 until F. At F insert them after the shrine visit and shopping trip respectively. Insert 145.01–06 between 14.62 and 14.63. From 145.07 the third year is in progress.
+- The two Watari stories W2 and W4 each require separate selection. B with digits there is a page image. Neither supplies missing events for the numbered novels or for the other story.
+
+When Hachiman cannot get his usual coffee, what else is available? In 02.12 he has a kettle and a reason to stay awake. He adjusts instant coffee to his own taste. In 05.18 the aroma and flavor please him before he adds milk and syrup. The bitterness wakes him up. In 07.19 he searches in vain for MAX at a particular machine and buys a milder café au lait. In 08.41 he can enjoy coffee with nothing added. The can at 11.03 has a further use. Distinguish seeking a brand, having it with him, buying it and drinking it.
+
+### Main01 · V01 · The Service Club
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 01.01 · V01 S9, S10 P2–31, S12 P21–25, S14 P197–200, S15 · Teacher, assigned writing and form | I for essay and order to rewrite. S for ostentatious register and conclusion. NI conventional replacement projected. Questionnaire makes a joke out of keeping a creed private. | Values effective expression enough to criticize his own. No actual rewrite shown here. U on sustained interest in authorship. |
+| 01.02 · S12 P48–58 · Teacher, threatened pupil | NI qualified lack of aversion for steady solitary work with a way of disengaging. DS illness claims, S under penalty. | U settled preference for data entry, lifting or book sorting. No verified ailment. |
+| 01.03 · S12 P153–158, S14 P1–28 · Yukino in clubroom | NI RB fewer companions since childhood, confidence about individual games and puzzles, S attempt. | Explicit confidence. U on comparative performance. Two failed guesses and a comic obstacle to forming a quiz team. |
+| 01.04 · S14 P28–37,49–65 · Yukino | DS S rank on one test and recognition of story. NI E liking for Miyazawa's *The Nighthawk Star*. RB confidence in recall with painfully specific example. | Recognition shared with Yukino. Taste and vulnerability private. No general memory score. |
+| 01.05 · S14 P185–196, S16 P33–56 · Teacher in corridor | NI S comic advocacy of watching a band on DVD, RB talk to stuffed toys. DS S guarded admission on manga and anime, favors Higashino and Isaka before they sold well, names Gagaga and Kodansha Box, doubts classification of latter. | The teacher has elicited an example of a posture P49–50. U rank, sincerity of the comparison, default film choice or frequency. See HAC-015. |
+| 01.06 · S16 P79–102,238–251 · Yukino | NI plan to share space as if strangers, DB approach and complaint, S. NI for later comfort in quiet after an exchange. | The book she reads is hers. No performance of his own plan demonstrated. U permanent ranking. Both relief in solitude S12 P114 and interest in company remain available. |
+| 01.07 · S17 P3–31, S19 P73–75,110 · Teacher, then cookery group | DB missed practical. DS RB mother cooks by herself, can make curry. NI recoils from the silence on joining an established group. | S for defense, I for substitute report. U general dislike of cooking, daily cooking by him or wanting to live alone. |
+| 01.08 · S17 P33–70 · Teacher, mock career plan | DS full-time househusband as one possible future, university and attractive competent provider. Endorses male capacity for housework. NI stated attraction of not working. | U actual adult plan and performance. Comic defense depends on assumptions about jobs. Preserve real interest in division of work. |
+| 01.09 · S17 P85–88, S21 P280–287,317 · Yukino in clubroom | DB S takes a seat some distance away and brings out several books. Reading alongside another clear by S21 P284. | Attendance I can host voluntary quiet reading. U precise start. Compare S16 P88 and 01.16. |
+| 01.10 · S19 P34–65, S21 P315 · Yukino and Yui | NI E likes the defiance of a calorie trend, modest praise for taste. DB S carton of Sportop for self, A for Yukino on order, S extra café au lait for Yui. Outlay of 300 yen in all, about half his funds. Declines coin. | Awkwardness one reason to include a third. U preference for Yui's drink or ultimate payment for the second. |
+| 01.11 · S19 P114–116,142–166 · Girls in kitchen | NI claims most things taste good. Warms to domestic scene and aprons over uniforms. DS guarded positive and assumes coffee for drinking. | NI E for apron over uniform, a likely preference within a comic superlative, U aptitude and partner criterion. No independent evidence of coffee preference from guessed use. |
+| 01.12 · S21 P20–28,92–105,118–140,303–321 · Girls in kitchen and clubroom | DB I designated taster, A for help, S for praise and S for repeated eating of Yukino's, NI ordinary acceptability of Yui's second effort. Catches return gift. | One sitting with several cookies. Continued participation supported, no permanent aversion or proof of consuming gift. |
+| 01.13 · S24 P2–10 · Classroom, sister in memory | S for indoor lunch under rain, S convenience store bread, NI RB routine reading impeded by absent book, singing at home interrupted by sister. | U song choice. No class performance. Compare HAC-016 and S26 P21–26. |
+| 01.14 · S24 P15–24 · Classmates at play | NI plays the game, wants to join this session. S for desire here. RB childhood solo baseball, E for liking baseball. | Familiarity distinct from computer skill. No clear opportunity for team play on acceptable terms. HAC-017,074. |
+| 01.15 · S26 P13–26,49–55 · Club companions, own plan | RB by Yui and Yukino, laughter over voluntary reading at school. NI plan to restrict particular fare. R seeking Sportop with S19 P45–49. | He tastes it too. S24 P98 adds no occasion. The accounts of reading add settings, no count of days. |
+| 01.16 · S28 P2–40 · Yui and Yukino | DS S impromptu local quiz. NI E for women’s native Hiroshima speech. Men’s sounds frightening to him. Discount precise ranking. Yui identifies herself with Chiba. DB resumes reading, R with S21 P284. | The invitation to ramen omits him. U endorsement of a particular shop or command of transport. |
+| 01.17 · S28 P44–59,89–102 · Club, earlier pair allocation | RB home cat reaction, recurring assignment to the same partner in PE, I at origin. | No independent confirmation of relative feline affection. Later voluntary talk at S30 P35–46 changes use of assigned time. |
+| 01.18 · S28 P144–177 · Yoshiteru and club | DS claims history selection and game play, NI RB abandoned solitary invention and play using household items. | S defensive account. See HAC-014 for conditional form. U exact childhood frequency and survival of individual practices. |
+| 01.19 · S28 P209–217,237–274, S30 P5–25 · Writer and fellow readers | DB S sorting manuscript, A for staying up to read, NI positive assessment of other light novels, S recommendation begun and agreement to read again. | Sleeps in class afterward. Reading this text does not entail liking. No completed second reading on this evidence. |
+| 01.20 · S32 P2–32,43 · Breakfast, self and Komachi | NI E sweet coffee, condensed milk especially. DB S black then sweetened, DS S brand slogan to self and television imitation. | No evidence of two cups from repeated verb P28,43. Allows black. Report of rerun viewing, U regularity. |
+| 01.21 · S32 P33–62,81–104 · Komachi | RB A recurring bicycle lifts. DB S chooses smoother road, returns with bag. | Initiating emergency, habit developing, agreement about safety. No evidence of daily schedule. |
+| 01.22 · S32 P63–75 · Family in recall | RB hospital, family visits, OS reported dining routine. | U. Neither sushi nor grilled meat established here as his specific preference. Soccer career a joke P67,111. |
+| 01.23 · S32 P108–163 · Teacher and class | DB S tennis selected over soccer within I class, A under pairing instruction. | Training alone a tactic. P127 describes developed repertoire, U frequency of this exact maneuver. |
+| 01.24 · S32 P167–185 · Lunch spot | RB usual lunch spot. NI does not mind time alone in the breeze. DB S sausage roll, tuna rice ball, spaghetti roll and lemon tea. | S location, classroom constraint P183. Compare rain S24. U stable ranking of foods or places. |
+| 01.25 · S32 P201–217 · Yui at lunch | DS S professed dislike of in-group amusement, pleasure in their disputes. OS report of enjoyment in club. | Retort and explicit asymmetry. U general pleasure in hurting people, U frequency of consuming or starting gossip. |
+| 01.26 · S34 P46–53 · Court conversation | DS RB elementary school video game tennis solo. | U present play, no earlier real tennis experience claimed. Yui's account of doubles separate. |
+| 01.27 · S34 P68–101 · Class and Saika | DB S repeated wall rallies under I class instruction, DB S accepts partner and sustains exchanges. | Precise practice in place does not establish tournament level. |
+| 01.28 · S34 P113–132,141–146 · Saika, then Yukino | DS refuses and offers to consider another way. NI resistance to daily and early club exercise, RB first job abandoned after three days. | S reluctance on these terms. Imminent disappointment a consideration. U capacity to sustain preferred activity. |
+| 01.29 · S34 P165–169,231–243,270–282 · Club with Saika | NI pleasure at being relied upon, ranking of dramatic lines. DS S interest in trying one. | First consultation claim personal to this setting. U fixed list across time. |
+| 01.30 · S34 P256–269,333–373 · Practice group | DB I lunchtime attendance, joins exercise after challenge, RB soreness. | No exercise preference, clinical finding or skill gain. |
+| 01.31 · S37 P2–32 · Court sideline, inward list | DB S watching ants, NI enjoyment, S salaried work ranked second after full-time housekeeping with security cited. OS RB father tired after work, NI respect for going in anyway. | Insistent claims of fun and comic third choice of a fire engine. U literal ranking, ambition or regular entomological hobby. |
+| 01.32 · S37 P60–96,131,228–234 · Yui, Saika and challengers | DB S ball retrieval, DS A agreement to relieve and S proposing simplified rules. | Available through boredom. Handoff of balls interrupted. No expertise in rules required. |
+| 01.33 · S39 P5–56 · Yui, playing partner | DB S coverage of rear court and repeated welfare checks. | Acquired precision, considerable effort. Proposal of playing foul in jest insufficient evidence of usual tactics. |
+| 01.34 · S39 P89–95,110–111 · Yui answers, Yukino thinks and later hears about list | NI RB A past changes of cleaning duty under appeal to friendship. NI RB written complaints, DS S name of list. | U other parties' intentions. No proof Yukino saw it. |
+| 01.35 · S41 P130–153,163–187 · Match, Hayama and own account | RB repeated lunch observation, bicycle commute, solitary study and childhood solo baseball with explicit rules, S for maximizing play time. | Pain of weather and exams alongside pride. Other students' mental strategies inferred. Customary play does not ensure a reproducible winning shot. |
+| 01.36 · S41 P234 · After match, private | NI clothing store comparison. | One simile supports unease with staff. U specific transaction, ability to shop alone or response to all adults. |
+| 01.37 · S44 P4–8 · Teacher as reader of essay | RB repeated library visits on days off, long fantasy finished. S praise of night radio voice and moving writing online. | HAC-001–013. Claimed enjoyment in assignment. U recurrence of radio and online discoveries individually. |
+| 01.38 · S44 P18–44,63,109–114 · Yukino and club | DB I rewrite, S move to club to work, S seating, RB further project materials presented by Yoshiteru. | No handover shown of complete novel or final essay. Quiet desired and absence noticed. |
+
+### Main01 · V02 · The accident
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 02.01 · V02 S9 P2–25 · Classroom, private comparisons | NI pleasure in cool quiet, RB thrill of going into station noodle shop alone and buying an adult book farther from home, DB S stacking and removing desks. | Film reference with express disavowal of having seen it then. U general film taste. |
+| 02.02 · S9 P26–33, S13 image, S14 P49–71,159–179 · Teacher, career form | DB I form and sorting, S home as workplace on form, NI opposition to work. | U real career preference. Humor about participation and actual prospect different. Name and two answers legible, small image limits reading reasons. |
+| 02.03 · S14 P99–158 · Yui, then teacher | DS professed dislike of phones, reported inbox partly corroborated by Yui. RB solicitous choices of emoji and cessation after unreturned initiative. DB S gives phone to classmate. | Specific low privacy risk by his own estimate. No established indifference to messages. |
+| 02.04 · S14 P164,193–200 · Club | DB R reading in room with 01.09,16. S shōjo manga borrowed from sister. RB extensive arcade play. | Differentiates games with similar tiles. Mahjong in the rugby club by report. U whether he joined. |
+| 02.05 · S14 P255–286, S16 P1–16,63–75 · Yukino and Yui | DS S says he likes studying, concedes few alternatives, outlines plans and interest in preparatory scholarship. NI E against losing private time. | Possible genuine enjoyment amid defense of standing. Score and economic incentives. U completion. A self-serving assessment of teaching his sister. Invitation joke at S16 P75. |
+| 02.06 · S18 P2–51 · Girls at study table | DB S English copying, demonstration with cola and cocoa, earphones, DS S for music as noise control. | Red sheet check projected. Distinguish from Yukino's criterion of successful concentration. No genre inferred. |
+| 02.07 · S18 P52–85 · Komachi seen, then home | DB S pursuit then U whether accommodating or simply withholding question at home. | Strong diversion from work, uncertainty about motive for silence. No license for following others generally. |
+| 02.08 · S20 P2–21,46–70 · Saika, sleepy joke | RB habit of dozing posture, short talk with Saika since tennis. DS welcome for frequent approach, S address trial. | Soup a proposal as he interprets it. Neither daily meals nor a standing address change. Ramen queue small talk hypothetical. |
+| 02.09 · S22 P19–31,46–75,85–104 · Club, own supper plans | DB R reading shōjo manga in club with 02.04, S packing on closure of Yukino's book. NI E for clear broth at one Niigata ramen shop, S contemplated stop, RB tip from Yoshiteru. | Weighs later dinner. U visit that evening, usual order or invitation. |
+| 02.10 · S24 P114–131,169–206 · Yui and observed group | DB S stays in class, bread and soft drink to hand, earphones without music, attentive listening. | A to assignment. Contrast S18 P30–33. Surface signs do not specify what he can hear. |
+| 02.11 · S24 P274–351 · Saika and Hayama | RB strategy of stillness, DB S feigns sleep under I grouping. DS A leaves destination to another. | Relief, assent and pleasure with two parties. U regular reach of passive strategy. No stable professional interest in selected destination. |
+| 02.12 · S26 P2–20, S28 P6–17,47 · Home, own study | RB family restaurants or libraries, home late under I limits. NI E sweet milky coffee, DB S improvised instant, kettle, four stirs approximately, down in one after first sip. | Caffeine motive, sleep wins. Personification private. With V01 S32 sweet clear, buyer of stock U. |
+| 02.13 · S26 P12–28, S28 P1–6,15–40 · Komachi at home | DB S towel, shirt given after objection, A to shared study. S repeated answer checking and full transcription of errors within session. Japanese history. | U use across all subjects, A tutoring largely unrealized. Physical flick lands. |
+| 02.14 · S28 P61–75 · Home alone | DB fallen asleep working, S talks at absent sister, eats, checks locks. RB mother breakfast, sister dinner usually, parents both work. | Specific note attributable to sister. This meal maker inferred. No proof customary oversleep on exam nights. |
+| 02.15 · S28 P76–104 · En route and in class | RB regular cycling. NI E for passing others, better with challenge. DB S rides quiet route and enjoys that too. Mood drops near school. NI E against silent scrutiny on entering class. RB tardiness. | Accounts 72 last year, eight this year, 200 a joke target. U verification. Contrast gate and class. |
+| 02.16 · S30 P16–52,67 · Girls at café | DB S purchase of light novel, intended café study, spontaneous correction of Chiba claim. NI local affection with comic answer. | Reader hears train correction, listeners peanuts. No title, no specific attribution of actual train performance. |
+| 02.17 · S30 P53–82,141 · Girls and counter staff | DB S blend, price 390 yen, milk added. DS S appeal for help under shortage, DB S takes advance, seeks seats. | No recorded sugar decision or repayment here. P80 advance distinguished from asking for a treat. Does not establish chronic shortfall. |
+| 02.18 · S30 P260–318 · Club and cat | DB S wrong hold, delegation and shared carrying. RB cat's interest in boxes and plastic. DS professed insect aversion. | No bag acquisition shown. Watching ants 01.31 coexists. No standing taste in pets inferred from this transaction alone. |
+| 02.19 · S30 P325–343 · On call for club | DB R buys Sportop again and sips through straw. See 01.10,15. U new verdict on taste. DB S immediate response to unknown number on specific hope. | Intentionally ignores next call at first. |
+| 02.20 · S32 P75–105 · Club on outing | NI dislikes meeting younger children while shopping with mother. DS reports no previous visit to such a café, DS S local pride and criticism. | U frequency of maternal outings and separate cultural activities. Belief about competing businesses via Yoshiteru. |
+| 02.21 · S32 P112–119,145–155,159–170 · Café party | NI anticipation of attention, NI distrust of casual costume play, DB S reads menu and sign during visit. | Wary of price for extras. U prior costume use and regular choice of venues. |
+| 02.22 · S32 P189–205, S34 P1–40 · Saika and server | DS A offer and order for two cappuccinos, declines ornament. NI approval of service, approves discovery despite lost day. | Apology, an order and arrival with a cup. No verified final expenditure or settled favorite, no identification as repayment for 02.17. |
+| 02.23 · S34 P44–49,95–129 · Club and Yoshiteru | RB on two occasional visitors. DB S shared laughter, NI pleasure associated with joining club here. | No customary recreational humiliation inferred. A shared joke with Yoshiteru does not settle friendship. |
+| 02.24 · S34 P133–149,170–200, S36 P4–13 · Komachi, then companions | RB S borrows father's clothes except own jeans, requests sister's help. NI relative indifference to clothes. OS attention to detail. DB S demonstrates jacket. | S age effect sought. No established authorization, dress preference or generalized incompetence. |
+| 02.25 · S36 P4–6,16–36 · Saika and group | NI accessible restaurants in account of peers including self. DS S paired ramen selection with Saika, RB visit. NI reports little television. | U orders, individual expenditure, period of television claim, distinguished from anime as child S38 P248. |
+| 02.26 · S36 P37–55, S38 P1–28 · Companions in lobby | DB S new hotel experience, tests flooring and sofa, NI interest in decoration, intimidated by scale, DB S pace and posture. | No regular taste for luxury, no independent command of conventions. |
+| 02.27 · S38 P36–37,54–70,145–167 · Saki at work, peers present | NI reports no knowledge of Go rules, considers copying drink choice. DS S attempts MAX Coffee, DB receives ginger ale, finishes, pays 1,000 less 60 change. | Assumes difference own drink, much dearer than expected. U itemization, service, general thrift. |
+| 02.28 · S38 P172–185 · Yui by message, family and café | DB S second coffee, no sleep, meeting arrangement by messages. | U sweetening, meal, repeat frequency. Staying out because waking doubtful specifically. P11 music a perception, no enthusiasm for genre established. |
+| 02.29 · S38 P242–268,311–318 · Komachi before others, private correction | RB childhood early return, NI desire to see anime in six o'clock hour. OS Komachi's gratitude. | Her strategic story and his own account conflict on purpose. U precise dates or single cause. |
+| 02.30 · S38 P294–319 · Komachi | DB A wakes, chooses gentler route, slow riding, attention to road, offers bakery and turns. NI thought of shared lateness and comfortable sleep. | No bread purchase or late arrival demonstrated. Riding without adequate sleep exceptional. |
+| 02.31 · S38 P320–337 · Return ride | DB S mechanical pedaling, repeated impacts on shin, bakery plan. | Fatigue and emotional shock matter. No inference of habitual ineptitude. |
+| 02.32 · S40 P2–11 · Private exam assessment | RB retention of third in Japanese and nine points in mathematics. NI discounts immediate effect of joint study. | U verified total or general mathematical ceiling. Independent work by Yui a favorable inference. |
+| 02.33 · S40 P12–32,104 · Class outing | I school visit, DB S positioning, NI E crowd aversion beyond trip, NI interest in mechanical exhibits alone. | Separate from wish for two-person stroll. No occupational preference, demonstrable skill or technical correctness inferred. |
+| 02.34 · S40 P63–75,103–111 · Yui, then private reflection | NI value of inexpensive chain, no visit evidenced. RB pleasures of call record, exchange and greetings. | U for frequency and comparison with other companions. Kindness as category under threat, no count of actual calls or proof of repeated history with this partner. |
+
+### Main01 · V03 · The birthday
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 03.01 · V03 S10 P13–34, S12 P1–25 · Komachi | OS for coffee over tea through Komachi. DB draws condensed milk close and drinks imitation MAX, R for sweetening with 01.20 and 02.12. DS S plays along with points for consideration. | A on her side only. U for relative feelings about tea on other occasions, comment on taste of jam or dissatisfaction with the meal. |
+| 03.02 · S12 P26–46,57–104 · Yui, class | RB for joint walk with Yui, DB S for conventional greeting then deliberately leaving alone in different setting. | His disposition of the problem and her will distinct. U for his choice of activity among class options. |
+| 03.03 · S14 P30–31, S15 P1–10 · Family in memory | RB for childhood arguments, appeal to parent and joint dinner. | U for preferred means of making up. No account of a regular apology, complete settlement or current recourse to parents. |
+| 03.04 · S15 P26–59 · Saika | NI pleasure of listening. NI E enjoys the combination at home. RB books, manga, recorded anime, games and study when bored. DS brief reading answer and declined offer of transport. DB S walk. | At P46–48 the full private list is unavailable to Saika. U for which item usually occupies the most time. |
+| 03.05 · S15 P61–99 · Saika | DS, NI attributed foresight versus private account of a nap, pleasure and limits of diversion. | S for shared outing. U for habitual regulation of sleep by the principle the friend approves. |
+| 03.06 · M03.15a S15 P94–189 · Saika, Yoshiteru and players | OS and DS for judgment of group at games, knowledge of terms and discussion of work. | S in debate. Interest in what play permits. U for his own travel to competitions, training or wish to write professionally. |
+| 03.07 · M03.15b S15 P188–294 · Saika and Yoshiteru | A for photograph, NI particular pleasure in inscription, RB school photograph purchase, DS debate about adaptation and planned exchange. | Occasion supports a difference in taste, no evidence here of completed assignment, preferred booth or usual conduct with a different companion. |
+| 03.08 · M03.19a S19 P4–16 · Home | NI E praises *Kobo-chan*, the only thing he read in the paper. RB checks flyers, circles bargains. Komachi lists them. She or their mother shops. DB for the discovery of the show. | S for this purpose. HAC-058. Habit by report, second voluntary shopping occasion still to test. |
+| 03.09 · S19 P17–56 · Mother and sister | DS and DB S for apology, response about safety, arithmetic and own request. NI for comparing two standards of provision, intent to wake father. | RB for clothing and allowance. No inspection of prior expenses, actual division of lunch money or response by father. |
+| 03.10 · M03.19b S19 P60–83, S21 P10–12 · Komachi | RB repeated family outings and annual visit, DB for holding hands and S for teasing. NI for pleasure of company. | Initiator of touch U. Father's part in obtaining the cat by report. No current shopping for another pet inferred. |
+| 03.11 · S19 P84–106, S21 P1–74 · Yukino at show | DB S for approach to Yukino, company at birds, talk about supervision of Komachi. | Opportunity partly directed by sister. U for actual order he would have chosen, ranking of species or intended date route. |
+| 03.12 · S21 P75–146 · Girls and dog | NI E for the manga evoked by grooming and the four sisters at P117–119 (*Jaja Uma Grooming Up!* by allusion). OS for supposed preference for dogs, DB S catch followed by release. | U on dogs. No safe inference as to species preference or competence from two interventions. Compare his own private comparison at V05 S12 P61–65 only when reached. |
+| 03.13 · M03.22a S22 P1–77 · Komachi and Yukino | RB corn and reading while parents socialized. DS benefit from reading. | S for giving example. Fails as a precedent for a friend's choice. Childhood pleasure, no independent recovery of delivery. |
+| 03.14 · S22 P81–155,170–201 · Yukino, sister by phone | DB S for division proposal, A for following directions, call, message and second call. DS extends request for contact. | No settled interest in exploring mall alone. Sister's departure materially alters feasible choices. |
+| 03.15 · S22 P157–169,207–269 · Yukino and shop staff | DS tests criteria with example. Yukino already considered it. DB S attempt to correct staff, offer to sit out. | S for taking up Yukino's turn toward Yui's tastes. Access conditional. U liking shopping for clothes. |
+| 03.16 · M03.22b S22 P305–314, S24 P1–12 · Yukino | NI E browsing kitchen tools, analogies for gadgets. DS unguarded compliment, A advice on Yui's gift. | Yukino chooses. U his own purchase, use or stable preference for a color. |
+| 03.17 · M03.24a S24 P26–51 · Yukino present | DB S purchase and return. NI reason to start afresh with Yui. | Intended gift for the dog by S36. U for exact response expected, previous pet purchases by himself or stable budget. |
+| 03.18 · M03.24b S24 P52–145 · Yukino and arcade staff | RB prize errands for Komachi, DB S for instruction and intervention through staff. | A in aim alongside impatience and boast. No successful personal operation established, general taste for crane games U. |
+| 03.19 · S24 P145–185 · Yukino | NI E for an unnamed manga in memory and for being able to talk about a cherished interest freely despite social cost. Recognizes another enthusiast's pleasure, DS S inquiry into an original. | HAC-018. U identity with 03.12. U his own acquaintance with this book or agreement with its purported history. |
+| 03.20 · M03.24c S26 P12–66 · Haruno, Yukino nearby | DS objection, DB recoil, DS bodily excuse, OS tea prospect. | S active refusal of immediate handling. U for disposition towards tea, closeness on a different occasion or social contact with this woman in particular. |
+| 03.21 · M03.26a–b S26 P68–123 · Yukino | RB for lesson from father, NI distinction between two smiles, DB shared quiet and turning back. | S for story and response. U for general choice of silence over further talk. |
+| 03.22 · V03 S28 P18–27, S30 P1–43 · Yui and Yukino | DB S opening door, OS for distance and change of routine. | No independent evidence for his companion's reasons for keeping her hands empty. |
+| 03.23 · S30 P129–181,185–232 · Girls and Yoshiteru | DS hypothetical about a late call, DB S for urging movement and offering game information. | No enacted refusal at that hour, actual plan for a relationship or proof of owning the game. |
+| 03.24 · M03.30c S30 P253–331,364–385 · Gaming club and visitors | DB S negotiating, DS local knowledge, I pairing by elimination after another's choice. | Competence with a regional game. U for actual level against practiced opponents, enjoyment of stakes or usual partner. |
+| 03.25 · M03.30a S30 P400–552 · Players and onlookers | I for new rule, DB S pass, DS protest against this kind of amusement, DB penalty and joking. | U for attitude to ordinary games with the same players. Pressure changes, cost remains. |
+| 03.26 · M03.30b S30 P553–735, S32 P1–34, S34 P1–30 · Players and onlookers | DB S retrieves cards and reverses rank. NI envy of avowal and interpretation of error. DS speculation about chance. | U for pleasure in repeating this contest. Same match. |
+| 03.27 · M03.34a S34 P31–70 · Peers in corridor | OS hears others on rights and fees. DB restrains his fist and signals Yoshiteru to go. | S wave answered as farewell. U agreement with the explanation of buyouts or interest in a career. No particular sum. |
+| 03.28 · M03.36a S36 P2–77 · Yui | DB S gift. DS debt calculation. RB disposition of injury. | Explicit purpose attaches to this exchange. U for general difficulty in giving, other reasons still possible. |
+| 03.29 · M03.36b S36 P78–106, S38 P1–6 · Yui | RB earlier birthday errands for Komachi, NI approval of dark leather and silver tag on Yui, DS intended use for dog. | S for Yui's dog, no transfer of preference to gifts for people. U for any human recipient's taste. |
+| 03.30 · V03 S39 P53–114 · Club | DB R reading quietly alongside Yukino with 01.16, S for doing so before the birthday. Welcomes break from club. DS exchange on merits. OS comparison of maths scores. | U book, hours, usual marks and confidence in assessment. Later praise a distinct hearing opportunity. |
+| 03.31 · S39 P118–149,339–342 · Party planners | DB S interest in arrangements, RB prior incoming mail. DS wants to include sister and intends to message her. DS E against the expression for free time, RB discomfort with unstructured group intervals on outings or in swimming, reports swimming two kilometers for lack of an alternative. OS account of rate from five and cake permission. | U completed message here, actual cost or usual knowledge of rate. Yui booking, further local work at reception. |
+| 03.32 · S39 P150–229 · Birthday group | DS for completion of writing, OS birthday seating practice, DB S continuing in company. | U for history of his own birthdays from Yoshiteru's example. |
+| 03.33 · S39 P229–281,293–314 · Invitees | DB S two further invitations and movement to reception. | S for difference in readiness, U usual choice of guest list. Keep two incidents in same group on same day. |
+| 03.34 · V03 S39 P339–413 · Party in karaoke room | DB S in gathering. DS question of procedure, OS toast led by Saika, serving on other occasions by Yui. | U customary frequency and full personal account of past attendance. No claim he wanted cola from Komachi's toast. |
+| 03.35 · S39 P413–469 · Friends at table | DS S readiness for joint service. OS competing volunteers, six equal portions. | A after Yui's role disclosure, U own competence dividing evenly or preferred role with another person. |
+| 03.36 · S39 P527–566 · Saika and party | DS S uses cat in talking of visits, specifies parents out, asks for fork. | Interest in Saika's visit, U later attendance, habitual visitor rules, preference among eating utensils. |
+| 03.37 · S39 P566–591 · Komachi and party | RB for his cooking earlier and sibling's present duties. DS age boundary and boast. OS praise for use of peaches. | I historical household division by report, U proficiency and usual fruit choice. V02 S28 P67–74 for different meal. |
+| 03.38 · S39 P592–617,628–647 · Birthday group | DS anecdote at second remove, OS picture frame, remark on eyes, testimony to school nickname. | S for warning and reception. Strong implied personal history. U current music choice, typical birthday gift or evidence the humiliation was deserved. |
+| 03.39 · S39 P651–681 · Birthday group | DS S cash and naming account, OS shopping, meal and cake for Komachi. | U amounts, preference for cash, exact years and whether any particular relative forgot his day. |
+| 03.40 · V03 S39 P681–748 · Saika and party | DS S compliment to Saika and ranking, RB name used by his classmates. | U complete ranking, frequency of teasing and length of distress from this source. |
+| 03.41 · S39 P825–859,893–922 · Karaoke party | DB S takes orders, fetches drinks. DS confirms cola for Yui, interprets order, explains advantage of errands. | A possible. U own drink, who paid, habitual service or desire to escape this company. |
+| 03.42 · S39 P854–892 · Teacher | OS solo karaoke, DS S offer to include teacher. | U judgment of her skill or previous invitations by him. No warrant her complaints describe his experience of the music. |
+| 03.43 · S39 P920–980 · Yoshiteru and party | DS praise for suggested period of anime songs, resistance over company. OS preparation, negotiation of song and defense of training. | U own set, performance level, selection or usual partner. Compare Choices 79 only after admission. |
+| 03.44 · S39 P984–1017 · Party at parting | OS invitation to come again, reported count of songs, gratitude directed toward him. DS conjecture on another party. | S for explanation. U intention to attend again, exact duration or participation in any other function. |
+
+### Main01 · V07.5 · The second party and Side B
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 075.01 · V07.5 S21 P21–36 · Yui and group | DB S hand raised in farewell, walks slowly and hears fragments. DS alleged curfew immediately contradicted. NI parents busy, not home at this hour. | U exact return time or actual evening responsibilities. No family rule inferred from plea. |
+| 075.02 · S21 P40–48 · Komachi and others | DS cat needs attention. NI desire to be left alone extended to sibling. | S second plea after curfew fails. U urgency, duties of the others, or sister's actual disposition from this alone. |
+| 075.03 · S21 P96–108 · Komachi and others | RB little outdoor play, boxing with light pull, shots at laundry basket. DS partial acknowledgment. NI recent sock pitching as a closer. | S for improvised play. U organized experience, quality of pitch. Sweetness scale comic, judgement of coffee separate from actual consumption. |
+| 075.04 · S21 P112–143 · Saika and group | DB S assent before destination, then choice of arcade at Saika's endorsement. NI hope for another photo together. | U actual photo, time stayed out, exact statutory limit or choice without company. Compare V03 S24. |
+| 075.05 · S21 P147–175 · Sister and arcade companions | RB embarrassing mahjong variant. DS S resistance to disclosure in company. | U frequency, command of ordinary rules, personal instruction to other players. |
+| 075.06 · S21 P219–230,247–291 · Komachi and teacher | DS request of Komachi in play, DB offer from teacher checked, OS supply exhausted. | S asking for a gift after Yui tries borrowing. U apportionment or extension to money management outside game. |
+| 075.07 · S21 P350–370 · Quiz players | NI memory of quiz tactic applied at first opportunity. DB S waits and loses to quicker response. Mascot colour and uncertainty over reason. | U buzz-in ability under pressure. P418 he errs. Narrative credit to entertainment is evidence of recall. |
+| 075.08 · S21 P371–397 · Quiz players | DS right answer on artificial beach and show of ease, NI claimed aptitude, DB eagerness to go on. | S local enthusiasm and competence. U stable speed or exhaustive geography. No visit follows from name. |
+| 075.09 · S21 P416–439 · Quiz players | DS S recognizes the local snack. RB shared consumption and transmission of lore, answer about preparation from sister. | U his own ideal recipe or regular supplier. |
+| 075.10 · S21 P461–506 · Quiz players | NI reasoning about poll. DS S boyfriend's home answer and embarrassment. NI wish to have Saika over. | U own program for a date, expressed invitation, actual visit or preference of the girls present. |
+| 075.11 · S21 P507–545, S23 P1–25 · Yui and group | DB applause. DS S accepts another opportunity for play before others join. OS change to group terms. | U when or whether it happens. The real forfeit gives him a license to accept. |
+| 075.12 · S21 P133–143,350–388,497–502, S23 P9–19 · Saika and others | DB S partiality in choosing activity, encouraging and accepting company. NI response to being classified with another teammate. | Different prompts and failures. U reaction if positions reversed. Single occasion across these comparisons. |
+| 075.13 · S26 P52–58 · Parents by report | NI S PE choice by equipment cost. RB asks parents for the more expensive option. | U amount or outcome. No proof of enthusiasm or actual spending. |
+| 075.14 · S26 P63–76 · Yoshiteru | DS reports partner and practising falls. NI attendance and reliance on others. DB returns with someone following. | S practical arrangement. U care given in detail, record of attendance or actual need for solitary lunch. |
+| 075.15 · S26 P90–176 · Yui and club | NI memory for changes of dress, assessment of new intimacy. DS S jokes about resemblance. | U full history of clothes or earlier opportunities. Two referents for a shared sound established in company. |
+| 075.16 · S26 P187–253 · Judo applicants | NI, DB S memory for faces and practical help without matching names. | Individual attribution of junior answers U even after introductions. |
+| 075.17 · S28 P92–147 · Club | DS S disadvantage of showing up late among accomplished people. OS different assessments. | U degree of personal inhibition here, even less a measured rate of attrition. |
+| 075.18 · S28 P148–182 · Yui and club | NI difficulty with a student's abbreviation and grounds to ask for examples. | S asking, U object of distaste. No record of participation at university. |
+| 075.19 · S28 P245–353 · Team and peers | RB, DB S explaining an event, arranging publicity with friends and negotiating places. | U disclosure to each individual. Role shared. No authority over the university visitor. |
+| 075.20 · S28 P387–415 · Contenders and organizers | NI estimate of audience interest and reason for ending quickly. DB checks chart. DS S fallback. | U actual duration preferred or probability of success. |
+| 075.21 · S28 P431–455,474–522,574–575 · Yoshiteru and competitors | DB S draws a friend into competition with Hayama's aid, later hands over a mop. | U preparation as an athlete beyond class. No plan to control the surface established by this conduct. |
+| 075.22 · S28 P536–575 · Graduate, then Shiroyama | DS S approach to an unnamed senior, request to referee. NI manner of planning play. | U terms agreed beyond consideration by one and acceptance of an office by the other. |
+| 075.23 · S28 P625–728 · Draw and officiating | OS identifies another student, DB reaction to rearrangement and glance. | NI sense of danger, reading a nod. No earlier meeting required, U intentions of claimant and referee. |
+| 075.24 · S30 P60–101 · Opponent, referee and crowd | DS questions a fall and cites a penalty. DB shrug, NI fear, attention to colour and vocal strength. | S intervention under pressure. U validity of point or regulation, exact understanding of the audience. |
+| 075.25 · S30 P150–165,181–185 · Opponent, later club | NI S appeal to physical principles. RB defeated, painful back, I watching PE for now. | U competitive attainment, precise length of injury or diagnosis. No actual ambition to represent Japan. |
+| 075.26 · S30 P186–200 · Yui and Yukino | DS S asks about club. NI acknowledges cost to another, reports lapse in contact. OS returns with qualifications. | Promise, reluctance and consideration can coexist. U eventual contacts and full membership. |
+| 075.27 · S30 P220–232 · Clubroom, private reflection | DB S takes out book, opens at bookmark and closes. NI failure to attend, reflection at window with voices audible. | U title or regularity of such interruption. No resolution of his question about a place to return to. |
+
+### Main01 · V04 · Camp
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 04.01 · V04 S11 P4–18 · Komachi at home | DB pulls back old composition, watches sister work and drinks very cold MAX. NI relishes clinging condensed milk sweetness and recommends with shaved ice before mock advertisement. | S chilled. Compare 01.20, 02.12 for sweetness. U use on ice here or buying stock. |
+| 04.02 · S11 P19–48 · Komachi | DB reads terms, searches box preserved by his mother. RB old work left about. DS alternative. | S for finding an example. U for deliberate preservation on his part or sustained interest in tax. |
+| 04.03 · S11 P49–74 · Komachi | DS joking contrast with her backlog, S for checking intended school, encouragement. NI revises account of her motives at once. | No basis to predict rank, outcome or a standing tutorial. |
+| 04.04 · S11 P75–83 · Sister's project | RB purchase for cover, DB fingers across spines, gets two books, NI absorption in incidental science, S continued looking. | Compare HAC-014–022. Interest can take him well beyond the original object. U for performance of tricks, attendance at office parties or a settled preference for science. |
+| 04.05 · S11 P84–96 · Komachi asleep | DB A fan and blanket, S for taking shopping on himself. Other chores intended. | Protects sleep despite upcoming test. His own reason for visiting the shops can coexist. No usual distribution of all household duties. |
+| 04.06 · S11 P113–132 · Saika in company | DB S turns despite wish to avoid a schoolmate. NI crowd recedes at sight of Saika. Smiles. Another boy arrives and the call dies in his throat. RB for memories of different estimates of friendship. | No rank in Saika's affections established. No offer of a shared destination. |
+| 04.07 · S11 P133–151 · Yoshiteru passing with companions | NI S for trying to understand a group's terms, DB S yawn as cover. | No verified success, spoken translations or settled intention to disclaim acquaintance in company. |
+| 04.08 · S11 P152–169 · Bookshop, Yukino seen | NI detailed mental map of comics, light novels, fiction and paperbacks. DB S searches for science instead of asking. | Familiarity selective, usual lack of reading in this area compatible with 04.04. U titles Yukino wanted. |
+| 04.09 · S11 P174–181 · Shopping, inward list | DB S personal and project purchases, grip adjusted. NI overbuying and recommendations. | S recommendation of getting through long series in holiday time. Four months of private plans cannot supply transactions, journeys or completed work. |
+| 04.10 · S11 P182–189 · Private summer plans | NI E for summer solitude and present ties easily broken. Relief at being dispensable. Reading in a cool room, ice cream, stars, coils and wind chimes offered as pleasures. | A polemical list of possibilities. U frequency, last occasion or a settled ban on festivals. |
+| 04.11 · S11 P191–210, S13 P1–17 · Yui and Miura, then Yui | DS DB brief replies, shopping bag, heat, the name of a dog. NI associates player with a team he follows. | S use of familiar subject in talk, S for the appeal to heat. U for actual medical sensitivity or going to a game. |
+| 04.12 · S13 P18–31 · Yui | DB imitation, DS challenge, RB practice at bath time. OS karaoke recollection from Yui. | S for using an impersonation with a fellow member. U frequency, diary of practice or actual training. |
+| 04.13 · S13 P32–43 · Yui | DS refuses party, asks company. RB past rehearsal of surprise. | Embarrassment, S for choosing which gathering to consider. No actual earlier party on the strength of rehearsal. |
+| 04.14 · S13 P44–62 · Yui | DB turns eyes away. DS enthusiasm for Saika, fireworks visible from home, fear of ghosts. NI RB online reading kept him awake. | S for discussing an outing, S for objections. U timing, favorite display or general veto on company. |
+| 04.15 · S13 P63–81 · Yui | DS swimming embarrassing, strong objection to insects, alternative of doing something ordinary. DB S walks home in the cool. | Heat earlier, no decision about fares. With Yui the change is in the conditions for a possible outing. No chosen activity. |
+| 04.16 · S14 P2–15 · Alone in living room | DB S turns TV off and starts handheld game. NI E for customary summer routine. RB sleeping late, animal program and anime, bookshop, reading or games, study. | Compare 03.04. U exact schedule today. The two uses of being free of duties have opposing values. |
+| 04.17 · S14 P12–15 · Earlier workplaces by report | RB intermittent jobs before club, usually quitting after about three months over fitting in, return of uniform with freight payable by recipient. NI time taken by club. | S where membership fails him. Compare first job at 01.28. U job, skill, income, formal dismissal, ban on working. |
+| 04.18 · S14 P16–30 · Home, teacher by phone | NI shipping notice, bargain, annoyance at excessive features. DB checks sender, picks up game from sleep mode, leaves a call unanswered, reads messages. | S for using the time advantage of the device and screening by expected sender. No confirmed order, purchase or reply. |
+| 04.19 · S14 P32–53 · Komachi | DB switches phone off, offers three drinks and pours the tea from the refrigerator. NI distinction drawn within coffee. | S for serving, U his own drink at the time. P45 offered categories audible, P47–48 explanation private. Compare 04.01. |
+| 04.20 · S14 P54–77 · Komachi | DS acknowledges effort, four hundred yen on hand, agrees to go out, requests change of clothes. RB avoids area of earlier shakedown. | S for planning within limits. U full savings, spending here, whether the old threat persists. Points formula shared, likely value disputed. |
+| 04.21 · S14 P78–98 · Komachi | DB clothing, waiting, carries bag. NI RB sprint, shared reading and a mother's intervention over earphones. | S for easy use of shared material. P97 error and repair. U contents yet, sport now or use of earphones on this walk. |
+| 04.22 · S14 P99–104 · Komachi | DB A guides Komachi, takes in neighborhood, watches children go by with her, walks at her pace, heeds tug. | Adjustment under distraction. U how usual this route is, whether she noticed, whether he would have slowed alone. |
+| 04.23 · S14 P110–134 · Hiratsuka | DS S offers excuse, adds liking the books, asks business. DB takes phone out to check. | U signal fault, reread or current purchase. His respect and fear coexist with a quick return to practical scheduling. |
+| 04.24 · S14 P135–158 · Teacher and club | NI first and revised contact sequence. Watches greetings. DS tries to get credit. | S for claiming credit. Reconstruction private. No proof of how every call went, acknowledgment of the entire joke or gratitude yet. |
+| 04.25 · S16 P1–34 · Departure party | DB looks up, raises hand, checks party. DS welcomes Saika without reserve, asks after Zaimokuza. | S for response to particular arrivals and absences. More effusion in thought. U how private the other travelers meant their welcome to be. |
+| 04.26 · S16 P36–55 · Teacher and passengers | DB starts for back in seven-seater, objects, then takes front, fastens belt. | S for selecting company and changing plan. I for assigned seat. U general preference for back, front or isolation. |
+| 04.27 · S16 P56–65 and S18 P2–18 · Teacher and passengers | NI local route and display, DS destination question and reaction to mountains. RB trades top tens, compares earlier bus rides. | S for comparing anime in company. NI on scenery, U favorite titles, order of ranking, appetite for the entire drive. |
+| 04.28 · S18 P19–42 · Teacher driving | DS questions about attendance and return, technical talk about several forms of storage, appeal to keep control of car. | S for extending the analogy, U personal ownership or date of first use. Differentiates general recognition and knowledge. |
+| 04.29 · S18 P44–63 · Teacher and passengers | DS traffic, getting through trips blankly, surprise at overnight stay and praise of Komachi. RB school photograph. Yukino reports preparations. NI assigns bags. | S for checking provisions. U actual inventory at this point. No secure inference about response of classmates to photograph. |
+| 04.30 · S18 P67–70,89–118 · Camp party | NI notices smell of grass. DS barbecue possibility. DB follows teacher after explanation. | I for proceeding to work. U personal enthusiasm for the assignment, acceptance before departure or desire to camp for its own sake. |
+| 04.31 · S18 P119–153 · Yukino and teacher | NI Yui in middle. DS infers listener from politeness, matches Yukino, sympathizes with teacher, objects. | S for matched formality, U declared wish for a fee or intention to apply for work. Compare 04.17. |
+| 04.32 · S18 P166–193 · Yukino at assembly | NI RB assembly and chorus, approval of Hayama's address. DS suggestion to Yukino. | S for prompting a companion in a familiar routine. U artist's identity, his volunteering to speak, his view of a recording of the day. |
+| 04.33 · S18 P194–220 · Saika and others | DS inventory of his credentials as an adult and imitation on being challenged. OS Saika's account, Yui's assessment. | S for teasing performance with peers, U private acceptance of their judgments. |
+| 04.34 · S18 P221–247 · Sister and Ebina | DB observes Komachi step back, notices look toward Yukino. DS objection to comparison and guarded response to Ebina. | S for speech to sister. First conversation on his account, U later avoidance. |
+| 04.35 · S18 P248–268 · Camp group | DB heads for finish, NI urgency, RB earlier quiz effort, NI little memory for individual children, no conversation with them in this interval. | I for walk, U interest in competitive orienteering or sustained pace. |
+| 04.36 · S18 P269–289 · Pupils in view | NI estimates distance and age, notices camera, RB disposable cameras, spare film, sister and dog as subjects. | S for earlier subjects by report. U present equipment, camera hobby or testimony about this child's home. |
+| 04.37 · S18 P290–310 and S20 P1–24 · Yukino | DS praise and exchange of observations with Yukino. DB looks back after group has helped. | S for attending even after a decision not to intervene. U individual discovery of the sign or personal solution of the quiz. |
+| 04.38 · S20 P28–54 · Service group | DB unloading by boys, retrieves pears with Yui, takes arranging and toothpicks with two others. DS asks Yui about a different assignment. | I for task, S for checking. U personal choice of dessert for the company or reputation of either group. |
+| 04.39 · S20 P55–79 · Yui, Saika and Komachi | DS time pressure and substitution. DB passes pear, relieves Yui, peels with extra care. NI assessment of skill. | A for taking responsibility, S for changing jobs. Local competence, U preferred fruit or claim to all cooking. |
+| 04.40 · S20 P80–95 · Service group | OS three assessments. DS prefers easier eating, concedes. NI recognition of another's pleasure and quicker progress. | S for evaluating quality in several ways. U customary decorative cutting, frequency of praise. |
+| 04.41 · S20 P96–126 · Service group | DS quiz responses, nickname and school lore, NI considers further supervision, DB serves with others. | A for service, S for local detail. U actual ranking, sanctions or new tutoring schedule. |
+| 04.42 · S22 P2–9, S24 P1–17 · Boys on cooking duty | NI E for Sitar curry. DB puts gloves on and fans fire, sole job left. | I for job within camp duty. Could leave it to Hayama and Tobe, restrained with Saika watching. U visit to Sitar here or demonstration by him. |
+| 04.43 · S24 P18–39 · Hayama | DB keeps fanning, lifts face to wipe, looks up repeatedly. NI for change in coals. DS short question. | S for continued effort after audience changes. U disclosed subject from Hayama. |
+| 04.44 · S24 P40–53 · Saika and Hayama | DB hands over fan, removes gloves, takes cold tea, rests in sun, observes. DS thanks and further question. | S for taking break, NI image of retirement. U usual duration, favorite drink or full conversation. |
+| 04.45 · S24 P54–73 · Yui and camp companions | NI possible blame after glance, OS credit and testimony, NI recognition of dirt. DB accepts wipe. DS short thanks. | S for accepting practical help. U intended distribution of credit or actual use of wipe within these lines. |
+| 04.46 · S24 P77–99 · Komachi and Hiratsuka | DS asks Komachi, DB attempts flick, takes basket, leads. OS teacher's report. | S for redirecting a dispute to food preparation. U contents actually disclosed. |
+| 04.47 · S24 P100–116 · Companions including Tobe | DS household ingredients, minimal reply to Tobe. NI supply of possible explanation. | S for discussing food, U stable avoidance of Tobe or reliable account of another household's recipe. |
+| 04.48 · S24 P137–158 · Cooking party and teacher | DB shared preparation and cooking. NI appreciation of flavor, DS offer to stay, DB attempted withdrawal. | I for work, S for invoking an existing duty. U individual handling of each step, leisure visit sought or uninterrupted attendance at pot. |
+| 04.49 · S24 P166–217 · Rumi near Yukino | DB observes Rumi moving out, DS quip, answer, repartee with Yukino and clarification to Rumi. | S for talk across a permeable edge of the party. U prior plan or the intention of anyone who looks. |
+| 04.50 · S24 P218–249 · Rumi and Yukino | DS school nickname and present introductions, NI likely referents, hope ascribed. | S for averting a new misidentification. The prior name is his memory, U who first used it. |
+| 04.51 · S24 P250–297 · Rumi and Yukino | DB listens, NI recalls a passage of his own reading and pain over private matters, watches her go. | Private literary analogy with a remembered threat. U the actual confidence or its release in her case. |
+| 04.52 · S24 P299–313 · Dinner group | DS says any seat will do, plans to take the last one. NI recurrent last place with almost no will or principle involved. | S for waiting and explaining it. U preferred seat. No completed choice until 04.53. |
+| 04.53 · S24 P314–331 · Saika at dinner | DS asks. Saika wants to sit beside him. DB pushes him along, receives beckoning gesture, takes neighboring place and hides pleasure in mock yawn. Teacher sits last beside Hachiman. DS responds to low comment. | S for concealing pleasure, U actual duration since every comparable meal. |
+| 04.54 · S24 P332–342 · Dinner group | Yui generalizes. P337 likely his own DS recalling one incident in remarkable detail. OS sister on stain, NI sense of sympathy. | S if his, for reminiscence at dinner. U sole culprit for spill or complete record of earlier abuse. |
+| 04.55 · S24 P343–359 · Hayama and others | Hayama generalizes about curry and reports regional limit on malt jelly. NI E for malt jelly. DS counterclaim for local fare. NI reports infrequent miso peanuts at home, lack of contact elsewhere. | S competing on local knowledge. U actual distribution, ordinary menu or satisfaction of others. |
+| 04.56 · S24 P366–388 · Group after dinner | NI expectations of trips and recall of consideration shown. DS objects to a peer, allows a restatement. | S for drawing a parallel, U sleep schedule or verified account of others' intentions. |
+| 04.57 · S24 P389–437 · Group after dinner | DB stays quiet, watches the two, NI compares charitable feeling at dinner and recalls club visit, OS on case. | Self-suspicion, U actual donation or origin of the quarrel. |
+| 04.58 · S24 P438–473 · Group after dinner | DS suggests reason, DB joins in lack of audible dissent, NI reassesses two girls and an approach to a third. | S for indirect inquiry, U individual affirmative vote, certainty about what a friend would do or explicit consent of child. |
+| 04.59 · S24 P474–480 · Saika in group | OS Saika's response and spelling, NI registers Hina's name. | Correction offered, U routine practice in using a given name. |
+| 04.60 · S26 P3–21 · Committee discussion | NI recalls class meeting, DB laughs and holds gaze. | Disagreement visible, intent U. U full private argument heard. |
+| 04.61 · S26 P26–53 · Peers at meeting | DS tea and absent classmate, NI assessment of distance, OS forecasts and restraint. | S for attempted diversion, U usual beverage or preferred table arrangement. |
+| 04.62 · S28 P2–12 · Bath in turn | NI hears familiar noise, RB arrangements. DB washes and takes a short bath after the others. | S for order, private exception for a different order, U independent preference for springs. |
+| 04.63 · S28 P13–33, S30 P1–7 · Saika | DS apology, DB dresses quickly, DS signals readiness and then withdraws when asked. | S quick departure amid embarrassment, U precise elapsed time. |
+| 04.64 · S30 P11–16,45 · Other boys in bungalow | DB takes far end, lays out bedding before time, checks bag and uses phone intermittently. | S for occupying time. U availability of partners for cards or deliberate exclusion. |
+| 04.65 · S30 P17–38 · Hayama and Tobe | OS digital guide, NI weight and forgetting a volume. DS comment about intelligence. NI deduction about rank. | S comment, convenience seen in another's device, U own use of digital copy, precise standings, independent knowledge of Hayama's grades. |
+| 04.66 · S30 P39–50 · Saika | DB watches boy with dryer, DS assents to sleeping arrangement. | S for proximity, NI earlier embarrassment, U shared assessment. |
+| 04.67 · S30 P51–77 · Boys after lights out | NI wrong expectation, DS surprise, OS mistaken for asleep, NI identification with difficulty in approaching a girl. | S brief interjection amid listening. U interest in hearing every detail. |
+| 04.68 · S30 P78–91 · Boys after lights out | NI dual assessment and agitation, DB quiet sigh, OS skipped over. | Disturbance, U singled out by Tobe for exclusion or invited on individual terms. |
+| 04.69 · S30 P92–114 · Boys after lights out | OS withheld answer and attempted relief, NI several names, DB turns over and hears regular breathing. | U habitual insomnia or hearing the missing name. |
+| 04.70 · S30 P116–123 · Boys asleep, then outdoors | DB checks phone, gets up quietly, DS reported exclamation, NI time and fear. | S for seeking relief in the air. U route intended or reliable identification of night sounds. |
+| 04.71 · S30 P124–141 · Yukino | DB watches, listens, turns away and discloses presence accidentally. DS identifies self, objects to joke. | A for effort to leave her in peace. U how long he watched or how welcome he was. |
+| 04.72 · S30 P142–154 · Yukino | DB follows gaze, DS asks about stars, checks explanation of departure. NI corrects view of quarrel. | S company out of doors. RB tears and comfort, U earlier events at first hand. |
+| 04.73 · S30 P155–163, S32 P1–8 · Yukino | DS expresses doubt and partial agreement on different comparisons. NI imagines one person's past, another's dispositions. | S partial assent, limits of immediate understanding. U causes assigned in thought. |
+| 04.74 · S32 P9–24 · Yukino | DS asks about connection, comments on likely burden, RB relatives' work. NI compares household advantages. | S for curiosity. U full division of duties, origin or extent of current difficulty. |
+| 04.75 · S32 P25–41 · Yukino | DS asks why and later parts, DB turns, waits and watches her go, looks at the same sky. NI values comfort possible without full disclosure. | S for restraint after a question. U shared reason, duration beyond the brief pause, unspoken cause. |
+| 04.76 · S34 P7–23 · Saika | DB follows Saika in folding up the bedding, DS asks and apologizes after RB of delay. | A effort to catch up, NI denial of such guilt over other lateness. U frequency. |
+| 04.77 · S34 P24–37 · Saika | DS acknowledges schedule, explains inactivity, accepts invitation, leaves arrangements to Saika. DB checks, NI alarm subsides. | S tennis here. U actual arrangement, sustained exercise. |
+| 04.78 · S34 P38–40 · Prior invitation recalled | NI room in schedule and reluctance to invite, RB rejected proposal. | U other accounts and exact excuse. Compare own invitations at V03 S39 P257,270. |
+| 04.79 · V04 S34 P41–58 · Saika | DS breakfast, excuse, thanks. DB shows address and watches entry. | S for exchange. U broader phone habits beyond NI account. |
+| 04.80 · S34 P59–76 · Saika | DB opens mail, coughs, smiles, pushes companion along. DS reassurance and renewed proposal. | S renewed invitation, NI intended preservation. U completion. |
+| 04.81 · S34 P80–100 · Saika and breakfast group | DB sits with Saika and puts hands together after him. DS replies, thanks, formula before meal. NI register play. | S for reciprocity, S meal ritual. U recognition of imitation. |
+| 04.82 · S34 P101–115 · Komachi and Yui | NI calculations, DS accepts offer, DB holds out bowl and eats. DS thanks Yui. | S for another helping. U total or typical portion, motives of server. |
+| 04.83 · S34 P116–135 · Teacher and group | DS joke, RB memory in defense. I duty. DB clears away with others. | S defense after rebuke. U another dancer's account. |
+| 04.84 · S34 P139–153 · Camp workers | DB fits timbers, wipes sweat, accepts drink. DS comparison and talk about heat. | I work, S opening. U his independent choice of game or drink. |
+| 04.85 · S34 P154–167 · Hayama | DS starts to agree then claims a stop. DB waits for departure, walks on. | S for delay. NI estimate of company. U destination and Hayama's view. |
+| 04.86 · S34 P168–192 · Self, then Yui | S seizing chance to cool off, DS to self, DB run within limits, glare. DS reason given to Yui. | NI intention predates the girls. U full reasons for haste. |
+| 04.87 · S34 P193–215 · Girls at river | DS two appraisals. DB directs gaze up with effort, washes face. NI delight in cold water. | S for selection of words under pressure. U how far Yui welcomes being put forward. |
+| 04.88 · S34 P216–256 · Girls at river | DS S joke, compliment, encouragement. DB kneels after blow, averts gaze under reproach. | NI tactile alternative rejected. U awareness of the added injury. |
+| 04.89 · S34 P258–275, S36 P17–24 · River party | DS question by implication, caution. DB watches, NI worries about cold. | S for speaking, U practical arrangements, frequency of joining games. |
+| 04.90 · S36 P25–49 · Rumi, Yui and Yukino | DB watches, DS S greets, explains, asks. NI recalls school and evaluates offers. | U reasons for disappearance. RB no swimwear and empty room belong to different speakers. |
+| 04.91 · S36 P50–67 · Rumi in company | DS protest, concession and advice. NI exception, evaluation of listener. | S for advice after a personal question. U number of school acquaintances. |
+| 04.92 · S36 P68–92 · Rumi and club | DS asks and calculates, accepts help in effect by using answer, defends idea. NI estimate of uptake. | S for trying to persuade. U statistical or academic ability. |
+| 04.93 · S36 P93–109 · Rumi and club | DS S argues from Christmas, cleaning and books. NI further details. DB witnesses apology. | RB household privacy and criticism. U general law of parenting. |
+| 04.94 · S36 P110–126 · Rumi and club | DS offers a subject, accepts refusal, proposes waiting. NI minor hurt. | S for changing subject. U whether this caused her smile. |
+| 04.95 · S36 P127–145 · Rumi | NI theory of adjustment, DS checks feeling and expresses hope, DB rises. | S for acting after inquiry. U what method the child would accept. |
+| 04.96 · S38 P5–16 · Camp team | I inspection, NI mapping and analysis. DB no contribution to route talk by report. | Attention without speech. U assignment of preparation details. |
+| 04.97 · S38 P17–38 · Group including Saika | DB hears alternatives. DS asserts an idea, protests and tries to explain. | S for taking the floor and special effort for Saika. U success. |
+| 04.98 · S38 P39–65 · Camp team | DS S rebuts example and supplies one. NI memory of seeking a ghost photograph, being chased. | RB single outing. U sustained interest or external verification. |
+| 04.99 · S38 P66–84 · Camp team | DS expounds amid silence. NI remembers being blamed for animals, registers relief. | S for persistence. U responsibility for deaths. |
+| 04.100 · S38 P85–105 · Girls and Hayama | DB glances away, DS answer then assent, NI views clash. | S for accepting responsibility. U consent beyond each stated role. |
+| 04.101 · S38 P110–124 · Staff and volunteers | DB volunteers, yields first place by look. NI judges risk of failure. | S for offering. I audition. U effect before children. |
+| 04.102 · S38 P125–156 · Story audience | NI critique, DB candle, pause, DS story and question within story. | S for performance. U reach beyond RB limits on camp memory. |
+| 04.103 · S38 P157–179 · Teacher and volunteers | DS objection, inference on work and explanation. DB listens and joins vote. | S for a shared substitute. U future workplace reception. |
+| 04.104 · S38 P183–192 · Fellow planners | DS order, acceptance and route. NI favorable comparison. | S for changing means. U what would happen under his first suggestion. |
+| 04.105 · S38 P193–203 · Fellow planners | DS proposes phones, accepts relay. NI ease of task conversation. | S for division of work. U reliability of cueing. |
+| 04.106 · S38 P204–220 · Saika | DB looks over supplies, DS reassurance, NI placement. | S reassurance with equipment supplied. U general preference for staged entertainment. |
+| 04.107 · S38 P221–247 · Komachi and companions | DS query, praise, retort. DB watches inspection and looks away after glare. | S for jest under prompting. U full distribution of costumes. |
+| 04.108 · S40 P27–80 · Helpers on course | DB makes rounds, DS question and estimate. DB fails to hide in time. | I task. U time remaining or intent behind contact. |
+| 04.109 · S40 P81–107 · Course performers | DB sees children flee, hurries to end, leaves after exchange. DS protest, greeting and reply. | S for a brief visit, NI reaction to an unfamiliar interest. U actual reason for her interest. |
+| 04.110 · S40 P111–138 · Other volunteers | DS accepts handoff and gives cue. DB times movement, takes cover, moves marker and checks others. | S as to method. U timing instrument or outside approval. |
+| 04.111 · S40 P139–152 · Yui and Yukino | DB listens, checks by sight, returns nod. DS reports movement and asks. | S for opening choice of company. U reach of their previous agreement. |
+| 04.112 · S40 P153–215 · Yui and Yukino | DB observes, DS confirms and qualifies. NI contrasts reactions. | S for answering each girl. U extent of shared knowledge. |
+| 04.113 · S40 P216–265 · Hidden from pupils | DB listens, follows looks. NI identification, estimate of pressure and moral objection. | U identities in several turns and exact point of personal decision. |
+| 04.114 · S40 P266–276 · Yui and Yukino | DB starts up and sits again, DS question. NI proposed explanation and expectation of blame. | S interrupted. U acceptance or effect if carried through. |
+| 04.115 · S40 P277–289 · Yui and Yukino | DB sees movement, loses sight, hears direction and running, rubs eyes. DS probable identification of flash. | U exact use of device, operator by direct sight or identities by footsteps. |
+| 04.116 · S40 P290–306 · Yui and Yukino | DS refusal, second thought and disclaimer. NI continuing uncertainty. | S for offering a qualification. U judgment on the actor's motives. |
+| 04.117 · S40 P307–318 · Yui and Yukino | DS recites, inverts and alludes. NI searches for better ending. | S literary play. U preparation or ability to reproduce at will. |
+| 04.118 · S40 P319–334 · Other volunteers | DS acknowledgment and handoff, DB goes alone. NI appreciation of spirit and effort. | A remainder accepted. U quantity completed. |
+| 04.119 · S40 P338–354 · Teacher and Yukino | DB watches from outside, looks for teacher. DS evades assessment, protests. NI recognizes force. | S for attention to an event he dreaded. U voluntary participation if offered. |
+| 04.120 · S40 P355–372 · Yukino | DB shrug, watches child and companion. DS S names one, disclaims credit, hears another view. | U gratitude, relief and private alternative referents. |
+| 04.121 · S40 P373–390 · Fireworks group | Yukino sits out. NI praises green flame from handheld firework, uncertain how to play, considers danger. DB shields a fine sparkler. Yui follows suit. | S protecting flame. Rockets imagined. U skills or wish to repeat. Compare 04.10. |
+| 04.122 · S40 P391–397, S42 P1–10 · Yui | DS objection, clarification and small concession. DB activity alongside Yui. NI judges the source. | S selective credit to testimony. U reassurance received. |
+| 04.123 · S42 P11–14 against S13 P44–50,72–76 · Yui | DS defers after explicit reminder of the outing for two. At P76 he was answering her promise of contact. DB exchange of looks. | S almost identical turn under changed wording. U schedule or exclusive motive. |
+| 04.124 · S42 P18–29 · Hayama | DB clears up, bathes, turns over in bed. DS asks, apologizes. NI suspects distress. Hayama qualifies this. | S accepting the conversation. U who actually laid the bedding. |
+| 04.125 · S42 P30–50 · Hayama | DS jokes about a common acquaintance, rejects the scope of a hypothetical, complains and returns a farewell. NI makes much of sound alone. | S capacity for a light turn even on a difficult subject. U reach of recognition. |
+| 04.126 · S43 P2–10 · Hiratsuka driving | NI drowsiness, consideration for driver, time estimate. DS accepts a convenient drop. | S specific courtesy. U staying awake by choice for hours. |
+| 04.127 · S43 P11–32 · Hiratsuka | DS apology, protest, claim and revision. NI no recollection of report and doubts about benefit. | S readiness to argue for credit. U settled scale or appetite for victory at any cost. |
+| 04.128 · S43 P33–54 · Hiratsuka | DS asks for release and starts a joke. DB roused. DS renewed apology. NI refreshed. | S apology after sleep. U voluntary onset or cause as known to him. |
+| 04.129 · S43 P55–69 · Komachi and friends | DB unloading with company. DS gives route and suggestion. RB hears Komachi invite Yukino. | S combining rail, bus and shopping in a proposal. U execution. |
+| 04.130 · S43 P71–90 · Haruno and others | DB stares. DS asks how they were found, rejects explanation of company as dating. NI attraction and irritation. | S denial. Obvious displeasure can be ineffectual. U source of location. |
+| 04.131 · S43 P91–117 · Haruno and teacher | DS synchronized rejection then independent inquiry, broken off. NI registers a change of tone. | S speaking before further provocation in company. U agreements among listeners. |
+| 04.132 · S43 P118–141 · Yui | NI revises an attribution, imagines a posture. DS denies remembering. NI corrects for reader. | S concealment from this listener. U inference by any other witness. |
+
+### Main01 · V05 · The summer break
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 05.01 · V05 S10 P2–38 · Komachi | DB types prone, saves, shows. DS asks for review, argues, offers help. NI remembers shortcut in mathematics. | A for sister. More work for sister than self on this comparison. U final authorship. |
+| 05.02 · S10 P39–85 · Komachi, then Yui | DS calls for relief, imitates, asks. DB offers seat. RB book buying explained by Komachi. | S economical coordination and difficulty hosting. U settled formula. |
+| 05.03 · S10 P86–113 · Yui and Komachi | DB lifts and releases dog. DS checks coat, explains exclusion from travel. | S checking after noticing difference. U stable refusal of travel. |
+| 05.04 · S12 P1–38 · Yui | DS question, encouragement and disclaimer. NI withholds interpretation, returns to memory. | S encouragement in light of perceived pattern. U cause or recipient's own reading. |
+| 05.05 · S12 P39–84 · Yui with dog | DS accepts conditionally, speculates over products, confirms past ownership, plays down ability. DB rubs dog, inspects kit. | A care. NI E for both at P63–64, qualified for dogs and emphatic for cats. Rejects cruelty. U division of care. |
+| 05.06 · S14 P2–25, S16 P1–19 · Saki in class | DB takes seat, feigns neck exercise. DS credits Saki. RB her progress. | S chooses for visibility and peace. U change in her manner. |
+| 05.07 · S16 P23–50 · Between classes | DB buys and sips MAX. NI E for efficient lack of interference here. RB quieter classes as he advanced earlier. Considers future stops. | S purchase, NI comparison with earlier work. U peers' stasis. |
+| 05.08 · S16 P50–82 · Saki | DS excuse, question, haste and claim about locations. DB leaves ahead. | S excuse under invitation. A habit by his account. U extent of local knowledge. |
+| 05.09 · S16 P83–118 · Saki | DS reaction, rebuff, agreement and objection. NI defends distance. | S acknowledgment without clear undertaking. U delivery. |
+| 05.10 · S16 P119–148 · Kawasaki siblings and Komachi | DB sits, orders drink bar access for two and sips coffee. DS questions, defers, compares. | S ordering in company. U additions. Limited independent grounds on the comparison. U systematic comparison. |
+| 05.11 · S16 P149–196 · Taishi, with and without sisters | DS warns, entertains, lowers hopes. NI qualifies impressions. | S cautions under two conditions. U sole effect of privacy. |
+| 05.12 · S16 P197–220 · Kawasaki siblings and Komachi | DS taunts. Komachi intervenes and Saki replies. DS inquiry and example. NI excuse and competing sympathies. | S tells Taishi he worked hard to avoid middle school acquaintances. U boy's intention toward sister. |
+| 05.13 · S16 P221–255 and S18 P1–6 · Two sibling pairs | DS offers consideration, encouragement, threat and objection. DB leaves payment. | S encouragement at a serious decision. U division of bill. |
+| 05.14 · S20 P11–23 · Saika by message | RB his reply format. NI pleasure and rationale. | S marked deviation. U full wording. |
+| 05.15 · S20 P28–60 · Saika | DS reassurance and proposal. NI earlier arrival, routine, speculation. | S willingness to decide together, routine by report. U own lack of interests. |
+| 05.16 · S20 P61–86 · Saika | DB visits arcade. DS backs film. NI family memory. | S chosen occasion. U favored genre. |
+| 05.17 · S20 P87–128, S22 P1–12 · Saika at cinema | DB withdraws, shares, looks round, stays. DS explains. NI distraction. | S staying in particular company. U habit. |
+| 05.18 · S22 P13–41 · Saika, then Yoshiteru | DS agrees on thirst, suggests café and orders iced coffee first. Saika supplies movie verdict. Yoshiteru orders before Hachiman acknowledges him. DB drinks black, adds milk and syrup. | NI enjoys aroma and flavor, bitterness wakes him. Welcomes sweetness. R sweetening with 02.12. S sequence. U need for company. |
+| 05.19 · S22 P42–79 · Saika and Yoshiteru | DS challenges reversal, judges, agrees on comparison. NI constructs analogy. | S points of difference despite common features. U how much seen. |
+| 05.20 · S22 P80–103 · Saika and Yoshiteru | DS asks, doubts, reports work, qualifies. NI remembers terms and exposure. | S public limits. U output of either author. |
+| 05.21 · S22 P104–132 · Saika and Yoshiteru | DS raises ingenuity, reminisces and submits. NI admits regret. | S concession under specific concern. U change of practice. |
+| 05.22 · S22 P133–150 · Saika and Yoshiteru | DS technical challenge, retort and exclamation. NI failed tests and continuing play. | S challenges in enthusiastic play. U speed or frequency. |
+| 05.23 · S24 P2–38 · Own lunch plan | NI E for ramen. Opposes lingering conversation at a counter on grounds of queue, heat and texture. Praises Ichiran partitions. RB scholarship proceeds. DB bus. | R choosing ramen with 02.25. S tries near home where he seldom explores, free to experiment alone. U absolute rank. See 02.09, 05.28–30. |
+| 05.24 · S24 P49–98 · Hiratsuka | DB looks away, bows and accompanies. DS wedding questions, destination and assent. | S accepts company. U identification of relatives. |
+| 05.25 · S24 P101–114 · Hiratsuka | DS objects, asks, jokes, apologizes. DB prepares for blow. | S response to stated distress. U restraint on later occasions. |
+| 05.26 · S24 P119–164 · Hiratsuka in line | DB waits, turns away, seeks explanation by look. DS distinguishes disorder, rejects label, checks plans. NI messy room. Enjoys quiet reading and home games. | DS and NI E against disorderly crowds, encroachment and loud displays. S in line, passes time observing and imagining. U pleasure in queues. Compare 02.33 and, only at F, 145.02–03a. |
+| 05.27 · S24 P165–207 · Hiratsuka | DS asks, supplies omitted idea, challenges assessment. NI modifies earlier view. | S exchanges jokes while embarrassed. U agreement. |
+| 05.28 · S24 P212–241 · Hiratsuka and shop | DS declines payment, NI questions teacher treating one pupil. DB follows her in pork broth, DS orders a different firmness. NI appreciates balance. Requests refill. | S particular order. Same meal as 05.23. U standard order. |
+| 05.29 · S26 P1–35 · Hiratsuka | DB adds raw garlic. DS age remark. DS and NI E against cucumber especially slices flavoring other foods. NI likely likes Pepsi Cucumber amid wordplay. DS and NI E for pickles, privately with white rice. | Separate cucumber avoidable. U blanket rejection of tomato here. Teacher declares first. He finds pulp a little grotesque. U who adds greens. |
+| 05.30 · S26 P36–56 · Hiratsuka | DS exchange, age advice, request and change. DB rubs head. NI enjoyment. | S for changing the terms of a second invitation. S for shared lunch. U actual second outing. |
+| 05.31 · S28 P7–34 · Komachi with pets | DB strokes, presses and plays. DS argues for seniority and affinity. NI recalls words to child. | S play and local comparison. U assent by animal. |
+| 05.32 · S28 P35–68 · Komachi | DB downloads, gives phone and tests. DS checks purpose and answers about equipment. | A for testing, low use by claim. U reliability of translator. |
+| 05.33 · S28 P69–85 · Komachi | DS endorses, agrees, checks and objects. DB fetches, attaches, sighs. | A for walk. U fixed assignments. |
+| 05.34 · S28 P89–123 · Komachi outdoors | DB looks, waits and follows. RB earlier landscape. NI childhood image and argument. | NI preference for home in this comparison. S following. U conduct of earlier walk. |
+| 05.35 · S28 P124–141 · Komachi | DS qualifies and plays down his welcome. DB passes to hide smile at her appreciation, turns, goes ahead again after her joke. | S concealed pleasure, then deflation. U reaction to a direct request to stay. |
+| 05.36 · S28 P142–161 · Komachi | DS reports cat, objects, advises detachment and names exception. DB taps head. | S insistence on remaining at home. U time of leaving. |
+| 05.37 · S28 P162–180 · Komachi | NI travel estimates, family assessment and inference. DS costs and protest. | NI values time alone. S practical defense of staying. U other household. |
+| 05.38 · S28 P181–196 · Komachi | DB takes over. DS offers relief and jokes. NI tears imagined, return considered. | A practical help. U actual tiredness and future emotions. |
+| 05.39 · S28 P200–201, S30 P1–16 · Yui back from travel | DB answers door, checks gift. NI sizes it up, imagines other souvenirs. DS denies aversion. | S practical appraisal. U lasting preference for a particular gift. |
+| 05.40 · S30 P17–25 · Yui | RB rubbish, DS accusation and agreement. NI low estimate of consolation, relief. | S values obscurity here. U identity or later treatment. |
+| 05.41 · S30 P26–46 · Yui and animals | DS reports and explains. DB launches app, catches animal, packs and hands over. | A gentle handling follows firm catch. U animal recognition. |
+| 05.42 · S30 P47–62 · Yui, Komachi | DS farewell, remembered lead. NI moved. DB present for renewed invitation. | S separation and help. U exact addressee at P48. |
+| 05.43 · S30 P63–85 · Yui | DS includes sister, stalls and requests contact. NI weighs free time and pressure. | S qualified assent to two-person outing. U if timing or task were different. |
+| 05.44 · S30 P89–104 · Komachi | DB water off, pours and hands over tea. DS acknowledgment and puzzled objection. | S response to signs of trouble. U exact chore and Komachi's meaning. |
+| 05.45 · S30 P105–116 · Komachi and cat | DB provides application again. NI reads loss and assesses display. | A repeated from 05.32. U cat's mental state. |
+| 05.46 · S30 P117–130 · Komachi | DB takes back phone, checks, seeks charger and laughs. DS directs and agrees. | S timing and use. U completion of charge or content of last display. |
+| 05.47 · S32 P2–14 · Crowded train | RB community service. DB walks, stands with earphones, gets off. NI welcomes mood, resents second trip. | S travel. Earlier service by report. U usual service work or music. |
+| 05.48 · S32 P15–25, S34 P1–7 · Yui | DB waits by pillar, moves toward Yui. DS excuses, praises, proposes starting. | S approach. U efficiency of arrangement or precise understanding. |
+| 05.49 · S34 P8–39 · Yui aboard | DS asks, objects, resumes, gives family experience. DB looks away, checks time. | S maintenance of talk. U prior use of phone here. |
+| 05.50 · S34 P40–59 · Yui aboard | DB receives falling weight, averts face. DS crowd explanation. NI sweat, attraction risk and excitement. | I proximity in crush. U either person's intention to initiate more. |
+| 05.51 · S34 P64–96 · Yui at festival | DS suggests home then shopping. DB examines list, sighs. NI aversion to decoration. | S proposal and reported tendency to think of return. U precise schedule. |
+| 05.52 · S34 P95–116 · Yui at stalls | NI interest despite estimate of taste. DS selection, warning and objection. DB moves away. | S sequence by how well food keeps. Unease at glare. U actual game. |
+| 05.53 · S34 P117–128 · Yui at stalls | DS judges contents and orders. DB points, pays. NI nostalgia and elaborate distinction between bags. | S choice. U favorite or full expenditure. |
+| 05.54 · S34 P128–171 · Yui and classmates | DB acknowledges, looks and leaves. DS names errand. NI rank and risk. | S withdrawal. U cost to companion. |
+| 05.55 · S34 P172–186 · Yui | DB locates, pays, receives. DS prompts, refuses. NI terms of division. | A in view of her wish. U consumption. |
+| 05.56 · S34 P190–203 · Yui | NI insufficient equipment, alternatives for one and two. DS omission, apology. | S apology in company. U independent familiarity with this venue now. |
+| 05.57 · S34 P204–223 · Yui | NI imagined preparations. DS self-defense, exaggeration and proposal. | S response to praise. U actual messaging frequency from this argument. |
+| 05.58 · S34 P224–243 · Yui | DB advances, checks, changes estimate and moves on. DS proposes search. | A checks on Yui after getting ahead. S continues search along rope after discovering her facility in crowd. U unaided access. |
+| 05.59 · S34 P245–264 · Haruno with Yui | DB enters by introduction. DS echoes office. NI admires sightline, imagines blow. | S acceptance of privilege. U ordinary access or action against noise. |
+| 05.60 · S34 P265–282 · Haruno and party | DS question about work, denials. DB bows, sits and escapes. NI electoral and wedding associations. | S acceptance of seat. U ability to relax or basis of invitation. |
+| 05.61 · S34 P283–296 · Yui and Haruno | NI reflection and sound play. DB looks closely in conversation. | S attention to spectacle. U later recall of particular displays. |
+| 05.62 · S34 P297–337 · Haruno and Yui | DS compares, teases and disavows interest in place. RB household duties, lodging and jokes. | S use of geographical knowledge. U actual travel or familiarity. |
+| 05.63 · S34 P338–376 · Haruno and others | DB observes, laughs. DS surname and school. NI age distance. | S use of surname in company. U amount others heard. |
+| 05.64 · S34 P377–379, S36 P1–16 · Spectators | NI unfamiliar songs, taste of sauce, place in group. DB eats. | S eating as a means of occupying time. U frequency or meal source. |
+| 05.65 · S36 P17–62 · Yui and Haruno | DB watches, turns. DS short assent and joke. NI memory of earlier error. | S reticence on liking. U instruction at home beyond his report. |
+| 05.66 · S36 P65–81 · Haruno and Yui | DS agrees to leave. DB uses path. NI fear of crowd and guesses at service. | S early departure. U instruction to driver. |
+| 05.67 · S36 P83–104 · Yui | DB silent at joke, tries new tone. DS limited assent. NI senses approach and failure of adjustment. | S deliberate lift. U precise effect. |
+| 05.68 · S36 P105–129 · Yui on train | DS announces exit and denies hearing. DB stands and leaves train early. | S allowing time for conversation. U further plans. |
+| 05.69 · S36 P130–148 · Yui on foot | DS offers escort and returns question. DB walks slowly. NI considers delay. | A to circumstances. U exact remaining distance. |
+| 05.70 · S36 P149–184 · Yui on foot | DS advises, jokes and doubts. DB stops, follows one step behind. NI sorts claims. | S maintenance of distance. U Yui's interpretation. |
+| 05.71 · S36 P185–209 · Yui on foot | DS rejects, objects to premise. DB nearly pitches forward. NI possibility for three. | S objection amid changing distance. U exact cause of prior interval. |
+| 05.72 · S36 P210–232 · Yui at parting | DB raises eyes, stays for call, waves and watches. DS asks about phone and answers farewell. | A escort stopped at her request. U hearing by caller. |
+| 05.73 · S36 P233–237 · Passing groups | DB walks at edge, turns away from headlights and stops. | S avoidance of groups. U time of arrival. |
+| 05.74 · S37 P2–12 · School preparations | DB packs and browses. NI recollection of work and reasoning from color. | S spontaneous use of a familiar subject. U final hand or completed submission. |
+| 05.75 · S37 P14–51 · Private reflection | NI returns to others' impressions and turns question on himself. | Private differentiation and aggregation. U independent endorsement by named speakers. |
+| 05.76 · S38 P2–16 · Other pupils | DB cycles, observes others on foot and remains silent. NI distances. | NI disapproval of show. S cycling. U terms in private company. |
+| 05.77 · S38 P17–36 · Yukino | NI self-entertainment. DS reply to greeting. DB climbs, answers name by motion. | S minimal return after recognition. U visibility of motion. |
+| 05.78 · S38 P37–54 · Yukino | DS confirms, asks schedule and says farewell. DB passes, continues and enters class. | S return to business. U attendance from intention alone. |
+
+### Main01 · V06 · The festival
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 06.01 · V06 S10 P14–55 · Classroom | DB puts paper away. NI staging, audience, memory of timing departure. | S practical judgment despite distaste, U actual walk with classmate. |
+| 06.02 · S11 P2–22 · Club | RB regular attendance and seats. DB stops turning pages, glares, looks up. | R reading alongside the others. Customary seat away from the sun and window. Resists moving despite curtain. Yui shuts window. |
+| 06.03 · S11 P23–52 · Yui and Yukino | DS explanation, analogy, acknowledgment. DB back to pages. | Same reading as 06.02. S failed exchange, U deliberate mishearing by either. |
+| 06.04 · S11 P54–86 · Yui and Yukino | DS correction about vitamin, cites research and myth. NI unspoken joke. | S lookup after earlier advice. U habitual study. |
+| 06.05 · S11 P93–105, S13 P3–19 · Club and teacher | RB recent effort to talk. DS E rejects Yui’s bus suggestion on grounds of crowding. NI has umbrella, worries about discomfort to classmates and being seen with her. | Difficult days, S route choice, U regular weather provision. |
+| 06.06 · S13 P21–42 · Yui | DB departure and cycling. DS reason for parting. NI city bicycle in use over a year. | R cycling with V02 S28, choice despite headwind and despite bus alternative here. S for this departure after instruction. U ordinary travel time. |
+| 06.07 · S14 P2–14 · Classroom | RB stays up, sometimes sleeps or feigns at break. DB tries positions in class. | S trying to rest, neck discomfort. U general sleep quality. |
+| 06.08 · S14 P24–39,72–80 · Saika and class | DS accepts leftovers. NI recalls minor jobs, describes waiting to be asked. | S waiting. Marginal position by report, U range of effort once asked. |
+| 06.09 · S14 P45–68 · School nurse | DB knocks, uses blanket, dozes. DS complaint and response. | S performance amid real discomfort. U staff assessment. |
+| 06.10 · S16 P44–56,85–100 · Committee papers | DB skims minutes, stretches. NI uses local stations and possible meeting to value publicity. | S skimming, conditional appeal of promotional work. U ordinary listening, visits or actual uptake. |
+| 06.11 · S18 P53–68 · Saika | DS recommends *The Little Prince* over distorted plot, offers loan. NI liking with reservations, glad of hobby. | E qualified. S offer. U when delivered. |
+| 06.12 · S18 P69–75,118–135 · Class and club | DB slows then prepares to leave. DS plans absence, hedges on class. NI nearly empty bag seems heavy. | S conflict over work. U medical cause. |
+| 06.13 · S18 P219–254, S20 P5–18 · Yui | DS asks, declines, reassures, retracts. NI gratitude for restraint, admits frequent looks. | Repeated looking by report. S denial. U occasions. |
+| 06.14 · S20 P74–113 · Yoshiteru | DB tries to pass, laughs, looks up. DS answers jibe, rules out reading, warns. NI memory of scripts. | S exchange under time pressure. S private resolve P113. U actual compliance. |
+| 06.15 · S20 P116–134 · Yoshiteru | DS cites Black’s prominence, favors Cure White, announces Blu-ray plan. NI watches for pleasure, doubts expertise. | E for enjoying *Pretty Cure* and likely for White despite argument. Yoshiteru imputes impatience and expertise. U attendance or purchase. See HAC-027. |
+| 06.16 · S21 P89–110 · Class preparations | DB watches makeup. NI acknowledges time and hopes for a result. | NI welcomes prospect of Totsuka looking even cuter. U his own willingness to be made up. |
+| 06.17 · S21 P127–164, S23 P1–12 · Saki and class | DB stands by window, recruits, leaves. NI notices hair ties. | S intervention. U skill at sewing, reliability of identification before P140. |
+| 06.18 · S23 P21–53 · Hayama | DS brief agreement. DB shared walk, opens door. NI thinks looking quicker. | S company, S shortcut. U stable preference for this companion. |
+| 06.19 · S25 P4–11,76–108 · Haruno and company | DB looks between speakers, laughs, falls silent. NI compares siblings. | S objection to use of given name from Haruno. U parents' actual usage here. |
+| 06.20 · S25 P187–216 · Haruno at committee | DB pours tea. DS weak objection. NI regrets lost opportunity for time off. | A tea, I volume of work. U enthusiasm for service or specific blend. |
+| 06.21 · S26 P75–104 · Applicants and committee | DB takes applicants, DS limits staffing answer, NI registers who gets tea. | I queue, U precise workload or tea preference. |
+| 06.22 · S26 P193–205 · Yukino | DB checks progress, accepts half hour and works. NI values a clear job. | S agreement, NI approves terms of assignment. U ideal career. |
+| 06.23 · S26 P250–292 · Committee and class | DB starts form, goes to class. NI plans rag. | S paperwork. S plan, U disposal. |
+| 06.24 · S26 P295–323 · Saika | RB many readings of *The Little Prince*. DB worn copy offered back. DS likes sweets. NI examples include MAX Coffee, miso peanuts, malt jelly, Mother Farm soft serve and Orandaya peanut pie. | E sweets. Hesitation concerns Saika. NI balks at being supported by him. U rank, gift or regular consumption of each. Wear supports the report, no separate date for a rereading. |
+| 06.25 · S26 P328–355,379–406 · Yui | DS asks, protests, thanks. DB writes under supervision, loses track. NI favors dubbing in a joke. | S seeking instruction. U actual choice of film track. |
+| 06.26 · S26 P426–458 · Sagami and committee | DB leaves. DS declines dinner. NI avoids an afterthought and further obligation. Subtitles for Sagami are his. | S refusal after work. U answer to an unequivocal personal invitation. |
+| 06.27 · S28 P63–90 · Yui | DB packs, calls on the move. DS arranges meeting by gate. | S coordination. U routine tolerance for delay. |
+| 06.28 · S28 P112–135, S30 P1–7,70–77 · Yui and Yukino | DB waits on sofa, follows, sits, drinks and rises. NI notes furnishings. | S timing and seat, S tea. U personal taste in furniture or tea. |
+| 06.29 · S30 P166–172 · Peers and committee | RB feigning sleep, looking reluctant and sighing as means of communicating. | S examples of nonverbal signaling, compare S14 P8–13. U count of independent performances or their success. |
+| 06.30 · S30 P269–288 · Yukino | DS trades insults and adds second goodbye. NI listens for her steps. | S return. U whether he turned. |
+| 06.31 · S30 P298–326,370–397 · Committee | DB types minutes in Word, DS objects to more work, NI E for *Chiba Ondo* at P303 despite doubts about slogan. | I duties. U listening habits, completion, own software choice. |
+| 06.32 · S32 P11–26,86–97 · Festival staff | DS accounts for lag, signals with arm, interrupts. | I job, S timing. U training. |
+| 06.33 · S32 P121–132 · Class | DB shakes head against performing. Ebina assigns reception. DS objection, DB chooses to set up, RB dismantling and assembling pens. | E things that transform and taking things apart. S furniture. U mechanical expertise. |
+| 06.34 · S32 P150–165,205–240 · Class and audience | DB watches from door, DS approves, NI casting and appeal. | S watching huddle from outside, NI Totsuka's appeal. S table barrier. I post. |
+| 06.35 · S32 P314–343 · Yui | DS rare karaoke. DB eats serving, NI finds bread hard. | S lunch, NI reservations about this loaf. U authentic article or dislike of karaoke. |
+| 06.36 · S32 P344–386, S33 right opening, left closing · Yui, then Komachi | DB offers payment. Yui suggests honey toast at Pasela in Chiba. NI sought her for paperwork, fears dependence. DS asks about substitution and for time. At home sounds out Komachi. She suggests Ostrich Kingdom, he mentions Andersen Park and apparently an elephant park. | S joke about charity, delay and exchange over Chiba. She cheers monorail, he cites its length. U booking, intended companion or final preference. Small lettering. |
+| 06.37 · S34 P10–31 · Komachi on public day | DB works with camera, removes sister, NI likes embrace. | I task, S response. U portrait hobby. |
+| 06.38 · S34 P50–79 · Komachi | RB quitting jobs, NI asserts having sung. | U independent history, favorite school activities. |
+| 06.39 · S36 P30–63 · Yukino | NI knows cat names. DS recommends shop. DB takes pictures. | I photography, S recommendation of shop. U frequency of his visits. |
+| 06.40 · S36 P64–127 · Yukino in hall | DB listens from back. NI recognition, conductor's power, imagined disapproval. | S position, U preference for this music or solo attendance. |
+| 06.41 · S37 P17–22,121–129,230–240 · Stage team | DB arranges headsets, NI estimates usable minutes, DB signals with hand, DS gives no odds. | I duty, S signaling, U speed over distance. |
+| 06.42 · S39 P31–52 · Yoshiteru by phone | RB truancy, NI wish to be seen. DB uses recent incoming number. | S call, U habitual truancy or esteem implied by order of contacts. |
+| 06.43 · S39 P70–102 · Saki | DB runs, exhales, speaks and runs. | S hurry and repair. U endurance over further distances. |
+| 06.44 · S39 P133–148,269–286 · Task group | DB tests access, sits down and sends the result. | S verification and notification. U routine correspondence. |
+| 06.45 · S39 P290–328 · Stage audience | DB watches at the back. NI attention to equipment and cooperation, purpose of remembering it. | S vantage and intention, U camera habit or general taste. |
+| 06.46 · S40 P1–34 · Committee | NI appreciates response, DB smiles and helps clear up. | S response here, I work in role, U general appetite for applause. |
+| 06.47 · S40 P43–50,132–137 · Committee and class | DB bow, slow walk, rapid departure preparations. NI fatigue and expectation of awkwardness. | I group farewell, S withdrawal, U actual class response to a refusal. |
+| 06.48 · S42 P1–13,32–40 · Yukino | DB takes notes to club, opens after hesitation, sorts and writes. NI method and alternatives, DS purpose. | I report, NI quiet for concentration, S location, U routine productivity at home. |
+| 06.49 · S44 P25–52 · Club visitors | DS protests and declines. DB writes conclusion P52. NI excuse and anticipation of loss. | S resistance to apparent pity invitation, S resumption, U eventual attendance. |
+
+### Main01 · V07 · The evening out
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 07B.01 · V07 S41 P13–16,25–42,49–65,96–131 · Yui, Yukino and teacher | DB writes and leaves. DS objections to costs and a memory of being sprayed. | I assignment, S against large party here, U extent of earlier incident. |
+| 07B.02 · S41 P142–182 · Komachi | DS reports direct returns, offers labor and names preferred cook. NI corroborates wish to rest and spontaneity of answer at P177. | S bid to stay home, E for sister's cooking as reward here, U culinary ability from offer. |
+| 07B.03 · S41 P186–249 · Komachi, then companions | DB goes out, DS offers meal options and questions gathering. | A going out, U preference between ramen and curry. |
+| 07B.04 · S41 P215–224,250–279,421–429 · Party companions | DS regrets, then approves, missing party. Answers about food. | S against awkward proximity here, S carbohydrates, U taste for dancing. |
+| 07B.05 · S41 P382–416 · Haruno and party | DB toast and eating. NI technique and taste. DS pace. | NI flavor and S request to eat independently here, U role in cooking. |
+| 07B.06 · S41 P539–578,598–630,655–672 · After-party players | DS doubts railway familiarity, tries without understanding, gives and defends an answer. NI hopes for shared activity. | S answer, U ranked pastime. |
+| 07B.07 · S41 P695–725 · Komachi and company | RB Komachi on anime after school, study, games, books, viewing on days off and crying. DS hedges to Saika, tries to stop Komachi then defends enjoyment and singles out *Wataru*. | S defense in public. E for enjoyment, supported by 03.04 and 04.16. U frequencies and causes of tears. |
+| 07B.08 · S41 P754–844 · Party companions | DS chooses Saika then rabbit under pressure, concedes staying in. | S answer, U pet ranking or date. |
+| 07B.09 · S41 P848–890,999–1005 · Party, later Komachi at home | DS reports lack of license and past difficulty with guitar. DB playing after objections. | S use, U regular practice or enduring dislike. |
+| 07B.10 · S41 P900,945–995 · Party audience, Yui | DS viewing custom. DB leans on wall and watches. | S back here, compare V06 S36 P64–112 and S39 P316–328, S assurance to Yui, U films beyond report. |
+
+### Main01 · V06.5 · Sports
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 06S.01 · V06.5 S9 P2–33,148 · Club | DB adds layer, takes usual seat and produces MAX from bag in absence of tea. NI remembers day-paid concert work and missing chopsticks. | NI pleasant taste, S lukewarm drink with comic claim about connoisseurs, S self provision, compare 05.07, U how often employed. |
+| 06S.02 · S9 P34–64,117–148 · Club and correspondent | DS about mail, DB sends reply, NI rank and speed. | I first assignment, S method, U routine exchanges and actual class rankings beyond his account. |
+| 06S.03 · S9 P149–197 · Club and correspondent | DB reads, moderates reply and sends with addition. | S joint handling, U general authorization to write for Yukino. |
+| 06S.04 · S9 P198–232,304–322 · Club | DS explains risk, DB packs with others. | S explanation, I check of class under collective decision, U delivery of a third reply. |
+| 06S.05 · S10 P14–34 · Class | DB delayed exit, NI compares departures. | S watching, U own usual choice of door. |
+| 06S.06 · S10 P40–59 · Club | DB drinks hot MAX bought before arrival, enjoys damp rice cracker. Tea appears absent again. NI praises also ice cold in heat. | E MAX all year with seasonal distinctions, R own supply with S9 P30–31, U pairing. |
+| 06S.07 · S10 P68–91, S12 P7–20 · Club | DS remembers school sports but lacks event name. NI parents' reaction. | I earlier pairing with teacher as reported, U race speed and reason for forgetting. |
+| 06S.08 · S12 P188–206 · Meguri and Yui | DB small fist raised with classmate. NI embarrassment. | A response to repeat, U desire to win. |
+| 06S.09 · S13 P2–23,58–64 · Clubroom watch | DB finishes paperback in cool quiet, yawns with satisfaction and pleasant fatigue. Leaves with colleagues. NI absorption and dislike of meetings. | R reading with 06.02, S on watch, I attendance. U pace beyond part of one book. |
+| 06S.10 · S13 P217–245 · Event planning group | DB looks out window, NI no contribution. | Silence under many objections, U ability to devise an event. |
+| 06S.11 · S13 P255–267 · Teacher and group | NI store advertising remembered, DS S objections to overuse. | U his duties in that store and sincerity of resolve to support teacher. |
+| 06S.12 · S16 P2–8,21–26,47–62 · Committee | DB part of setup team, runs slides. NI refers to cooking manga. | I assigned presentation, U who connected projector, U readership by title. |
+| 06S.13 · S16 P142–180,309–315 · Committee | DB checks sheet. Headquarters assignment displaces choice. Grabs bag, sits again on teacher’s order. | I waiting, S attempt to leave, U preferred committee post. |
+| 06S.14 · S18 P29–62 · Club | DS proposes manual work, agrees to consult Yoshiteru then volunteers to contact Saika for Yui. She declines and thanks him. NI loses pretext. | U true vocational preference. I assignment. E dislikes initiating mail given risk of no reply. Low stakes with Yoshiteru. S unasked offer despite that risk. U sending. |
+| 06S.15 · S18 P84–99,142–148 · Home | DB footwear changed, book interrupted, fills kettle. | S movements, S plans to read late with day off, U actual wake time. |
+| 06S.16 · S18 P161–174,232,248,270–284 · Komachi | DB starts instant before Komachi appears, offers and delivers hers. Drinks, raises mug, leaves it in sink. Prepares second as study supplants planned reading. | A family service with milk and sugar, R chooses coffee with S9–10, U contents of own first cup beyond coffee. |
+| 06S.17 · S18 P187–207,216–241,249–269 · Komachi | DS difficulties, NI reading history and calculation about marks. | NI argument for efficiency of short intensive preparation relative to recommendation, S reported change of study priorities. U objective equity of grades. |
+| 06S.18 · S18 P291–342 · Komachi | DB opens book, DS association, NI his recommendation. | NI technical recommendation, S personification here, A staying late, U historical frequency of using this analogy. |
+| 06S.19 · S18 P363–381 · Komachi | DB drinks, looks down and finishes. DS asks for repeat. | S drinks, INF possibly to cope, U habitual response when distracted. |
+| 06S.20 · S20 P35–47,51–69 · Class, then Hayama | DB looks, leaves class, buys and moves aside. | After eating here. R for MAX alone, P64 with S9 P30–31 and S10 P44. U library visit. Black is Hayama's. |
+| 06S.21 · S20 P208–226,240–248 · Committee | DB props chin, leans back, works, scratches head and rises. | S stopping observation and intending break. U buying the second coffee. |
+| 06S.22 · S20 P260–299, S22 P2–39 · Yui and committee workers | DB takes hammer, checks work, remarks on lack of nails. | A assistance, S handover, U dedication to craft, NI past enforced handholding and own sweat. |
+| 06S.23 · S22 P56–107 · Yui | DB adjusts alignment, hammers, gets saw and secures with foot. | S sequence, U proficiency outside observed tasks. Claims about model cars as boys' usual training NI. |
+| 06S.24 · S22 P111–143,170 · Organizers | DB resumes simulation by hand and memory. | I task, S adjustments, U frequency of extra work outside festivals. |
+| 06S.25 · S22 P182–195 · School entrance | DB moves with crowd, mutters, reaches. | NI personal fantasy, S way of ignoring noise, U normal route. |
+| 06S.26 · S23 P2–4,27–50 · Classroom | DB covert look in class, NI discomfort even at possible clearing of throat. | S observation, U usual response to tension in a group at rest. |
+| 06S.27 · S23 P60–62 · Private aside | NI memory of a saying leads him by association to Mother Farm. | E its soft serve, U accuracy of quotation and frequency of visits. |
+| 06S.28 · S23 P221–225,279 · Committee | DB checklist, chin on hand, NI nail length. | I finite task under shortage, S divided attention, U personal grooming. |
+| 06S.29 · S23 P415–451, S25 P1–39 · Yoshiteru, then Saki | NI mail with adviser, DB in person with Saki. | S approaches for related tasks. U method for friends generally and which particular favor in return. |
+| 06S.30 · S25 P78–116 · Selection work | DB scans list, NI weighs candidates. | S cursory to sustained review, U actual familiarity with captains outside the named examples. |
+| 06S.31 · S27 P27–49,78–83,141 · Committee | DB checks clock and materials, moves paper. NI likes design. | NI approves functional design here, S checks and handoff, U who wrote disclaimer or printed how many individually. |
+| 06S.32 · S27 P266–318 · Yui | DS asks Yui about absence, gets a report. | S request, brief account of commentary, U private terms agreed by phone. |
+| 06S.33 · S30 P69–83,196–229 · Field competitors | DB exchanged look and hand raised. | S follows score and acknowledges, U most wanted event. |
+| 06S.34 · S32 P143–156,202–204 · Club | DB reads and drinks, NI nostalgia for ordinary time with the girls after the festival. | NI hot MAX in cool weather, R return to reading and coffee, U personal tea service from steam. |
+| 06S.35 · S32 P211–232 · Pupil carrying papers | DB encounter and silent passage. | A yields space, U general greeting routine or frequency of encounters. |
+
+### Main01 · V07.5 · Mail and Side A
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 07M.01 · V07.5 S10 P2–19 · Club, mail duty | NI planned immersion in books interrupted, DB runs advice session. | I service, U claimed extent of reading without it. |
+| 07M.02 · S10 P32–52 · Advice in club | DS cites simply cooked meat with white rice and favors ease for daily cook. Yukino types ginger pork suggestion. | S advice, likely E for ease. U personal favorite food from the appeal to a male public. |
+| 07M.03 · S17 P29–50, S24 P4–19, S31 P8–18 · Club, mail duty | DB repeated answers under assignment, NI pleasure, effort and irritation. | I duty, S written jokes, U quality of friendship from care analogy. |
+| 07M.04 · S24 P20–47 · Advice in club | DS practice and review, DB considers drafting, reads actual reply. | S advice, U comparative success or implementation at home. |
+| 07M.05 · S31 P19–55 · Club, mail duty | DS reports the cat climbing onto his stomach, NI dream of a cat's life. | S reinterpretation, U frequency, other care and actual willingness to live that way. |
+| 07M.06 · S12 P22–55 · Komachi at home | DS dislikes tomato. Komachi included it deliberately. DB eats salad, NI bitterness even in tomato. Enjoys omelet and expects ketchup. Rates her cooking above his, values ease of family knowledge and calls househusband refrain self-persuasion. | E tomato aversion. S eats despite objection. No express order to finish. U actual skill or reason for compliance. |
+| 07M.07 · S12 P108–141,180–200 · Club, editorial assignment | DS proposes economies. NI wishes for editorial encouragement. | S plans for efficiency, I job, U payment. |
+| 07M.08 · S12 P346–393, S14 P1–22 · Saika and food testers | DB hesitates then finishes the first dish. NI judgment of second. | A spares Totsuka, S yields first try, U his friends' motives. |
+| 07M.09 · S14 P23–54 · Teacher and tasting party | NI rates cooking, DS praise of sauce. | S praise with NI pleasure. Another dish for comparison, U most preferred dish. |
+| 07M.10 · S14 P59–93,112–138 · Game participants | DB joins game. NI considers books as presents and relative indulgence at home. | S competes, NI case for good reading, U actual gift. |
+| 07M.11 · S14 P179–190,221–269 · Photo group | NI interest in wedding clothes, DB stays for picture, DS protests handling. | A participation, U desire to keep pictures generally. |
+| 07M.12 · S16 P1–19 · Yui and Yukino by phone | DB late writing, game, phone and taking call. NI distraction, obligation and guilt. | S game, S takes call under pressure, I column, U habitual timing or relative enjoyment. |
+| 07M.13 · S16 P42–67 · Self, then Komachi | DS speaks to himself, DB resumes, drinks coffee, types to close. | S proceeding, A slows at weight on shoulder, U submission, usual supervision or need of caffeine. |
+
+### Main01 · V07 · Kyoto
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 07.01 · V07 S10 P2–19,53–66 · Class | DB looks, leans back, NI hurt, pleasure in stretch. | S stretching for relief. U cause of every look. |
+| 07.02 · S10 P67–88,128–134 · Class | DB stays. NI discards idea of fielding a call. DB pretends sleep later. | S remaining and masking, U absolute absence of calls or actual sleep. |
+| 07.03 · S10 P107–127 · Saika | DS offers pair, DB touches shoulder, NI pleased. | S invitation to this boy. U final room assignments. |
+| 07.04 · S11 P10–18 · Yukino | DS heat objection, DB waits and takes. | A takes cup prepared for him, S delay. Heat alone need not account for it. |
+| 07.05 · S14 P46–63,112–121 · Club | DS names interests, NI anticipates sites and company. Mentions Shiba and *The Tatami Galaxy* in thought. Values freedom to linger alone. | E Kyoto, Japanese history and language studies. S private plans. U full route at k010. |
+| 07.06 · S16 P27–43,107–124 · Visitors and club | DS uses a story about a message. NI compares variety shows and claims almost exclusive anime viewing. | S staged warning, U actual viewing share. |
+| 07.07 · S16 P71–96 · Club | NI gives work maxim, DS asks terms. | S yields and probes, U literal minimum effort or dislike of all work. |
+| 07.08 · S17 P107–116 · Club, private analogy | NI uses manga as source of social knowledge. | U reliability or favorites from this precedent. |
+| 07.09 · S17 P176–224 · Class group | DS names commitment to Totsuka, NI approves revised plan. | A prior commitment. S explicit defense of keeping his partner, U route. |
+| 07.10 · S18 P2–34, S20 P26–56 · Yui and Yukino, then Ebina | DB researches for Tobe. NI E against expression about everyone getting along, recognizes others can wish it. DS denies joining boys and jokes about blueberries at S20 P38. | S trip planning. U full motive of Ebina, his own diet or expertise. |
+| 07.11 · S20 P67–87 · Komachi | NI imagines solo train travel with boxed meal. DS refuses camera, leaves Vita with Komachi and mentions e-books. She puts it away. NI remembers finger play. | S entrustment. Expects little use for camera. U actual diversion on train or ordering of preferences. |
+| 07.12 · S20 P104–115, S27 P30–39 · Komachi, later at lodging | DS rebukes, asks, NI station purchases, costs at shrine. | S planning an errand for her. U purchases so far. |
+| 07.13 · S21 P192–221 · Yui on train | DS short answer, attempt and apology, DB falls back into seat. | S correction on request. U unvoiced lecture as rule for others. |
+| 07.14 · S23 P91–111 · Yui, private intention | NI distrusts gift, selects object, DB turns stone. | S participates with sister's exam in mind, U strength of belief. |
+| 07.15 · S23 P145–174 · Yui | DS praises skill, DB takes photo, NI eyes astray for next. | S taking picture and appearing in one, U judgment of joint photo. |
+| 07.16 · S23 P176–213 · Travelers | DB multiple cameras, NI alternative by network. | A multiple demands. S special enthusiasm for Saika. U actual distribution. |
+| 07.17 · S23 P300–314 · Yui | DS hesitates, DB drinks separately, NI taste. | S separate dipper, local pleasure in cold water. U general hygiene rule. |
+| 07.18 · S24 P72–86,104–115 · Players in room | DB misses call, NI wants high five, DS jokes. | I errand as penalty. S joke, U reliable delivery or shared celebration. |
+| 07.19 · S24 P143–157, S27 P2–6 · At machine, Yukino nearby later | DB searches repeatedly for MAX, buys tall can of café au lait with milder sweetness, rests and finishes it. NI compares seeking blue Gagaga spines. | I errand. S actual substitute here. U supply elsewhere or rank of imprint. |
+| 07.20 · S29 P106–135 · Yukino | DB waits, walks, signals, DS farewell. | A wait and signal, U pace if alone. |
+| 07.21 · S29 P142–153 · Yoshiteru | NI recalls omission, DB points to stomach. | S evasion by gesture, U lasting immunity to penalty. |
+| 07.22 · S31 P19–32 · Travel group | NI café, idea of another visit by himself, present enjoyment. | S postpones own plans including Pretty Cure. U return visit or booking. |
+| 07.23 · S31 P61–72 · Yui and group | DS amends position, NI grateful for noise. | S self-correction, U reaction in the absence of others' noise. |
+| 07.24 · S33 P42–63,97–105 · Fellow travelers | NI precedent of exam missed, DS suggests division. | S taxi and shared cost argument after crowd trouble. U fare paid. |
+| 07.25 · S33 P124–147 · Driver and peers | DS on taking front, DB fastens belt, watches, NI little practice. | S front seat with conversational cost, U street address. |
+| 07.26 · S33 P156–165,192–195 · Group, then fellow visitor | NI enjoys names, DB walks last, sits at edge. | S peripheral place, NI pleasure in temple names, U stable seating habit. |
+| 07.27 · S33 P251–257,261–269 · Boys at lodgings | DB returns late and goes out, NI avoids mahjong, wants bath. | S avoids game and leaves for food, U permission or fixed bath routine. |
+| 07.28 · S33 P261–279 · Store, Miura nearby | DB at store, NI missed issue, DB leafs through. | S browsing for missed issue of Sunday GX. U purchase. |
+| 07.29 · S33 P285–296 · Miura | NI rebuke withheld, DS disputes harm. | S restraint on one point, U exact identity of offenses. |
+| 07.30 · S34 P2–21 · Yui | NI uncertain memory, DB sleeps and packs, DS insists on breakfast. | S prioritizes sleep and breakfast, U consistent early rising. |
+| 07.31 · S34 P36–63,76–91 · Yui and Yukino | DS identifies Nagoya, asks about temple, NI knowledge gap. | S clarification, venue chosen for him. U prior order or expertise. |
+| 07.32 · S36 P49–59 · Travel group | DB follows through crowd, NI automatism. | S follows through crowd. U comfort on packed transport. |
+| 07.33 · S36 P78–89 · Girls waiting apart | DB visits, buys and writes, NI pleasure in journey. | S buys charm and writes for sister. U words on tablet. |
+| 07.34 · S36 P94–113 · Yui and Yukino | DS rejects partly eaten pieces. NI would accept halves. Yukino asks for help. Yui halves bun and then croquette. DB eats bun, NI enjoys attention. | S accepts on changed terms. A at Yukino’s request. U categorical view on sharing. |
+| 07.35 · S36 P121–138,199–205 · Travelers, then Hayama | NI recalls magazines, DB kicks pebble. | S kicks pebble during disagreement. U intent to hit anyone. |
+| 07.36 · S24 P63–82, S38 P71–73 · Players, then intervention | DS joins talk of places, DB misses chance, NI acknowledges debt later. | S diverted and able to divert others. U rehearsal during game. |
+| 07.37 · S38 P29–34,94–104 · Tobe on both occasions | DB brushes off slaps on back. After shrug receives a light tap to chest. | S breaks first contact. U reaction to second. Hayama taps Tobe’s head at P98. |
+| 07.38 · S38 P130–137, S40 P4–9,31–37 · Club companions | DS agrees to leave, DB stops and looks away, later looks up. | S agrees to return, U inability to pursue. |
+| 07.39 · S23 P142–144, S40 P41–54 · Kyoto, later Ebina | NI compares prospects, DB waits, shakes head. | S uses spare time to wait for her. Shopping foregone here leaves other purchases intact. |
+| 07.40 · S40 P68–87 · Ebina | DB turns, DS speaks up and jokes, DB smiles. | S answers teasing. U commitment or immunity. |
+
+### Main01 · V08 · The election
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 08.01 · V08 S9 P26–43 · Home Monday | DB mirror and wash, NI temperature and parental schedule. | S washing despite inclination to stay in bed. U usual rising time. |
+| 08.02 · S9 P55–75 · Komachi | DB grace, cools soup, eats egg, NI classification. | S heat caution. Winter family practice by report, U menu of choice. |
+| 08.03 · S9 P87–104,150–159 · Komachi | DB slows, then hurries, takes tea after quarrel. | S pace responsive to talk. Tea now lukewarm, U compliance on key. |
+| 08.04 · S9 P167–181 · Alone on road | DB rides despite noise, NI autumn, verse, a wish to be noticed and the case for solitude. | R cycling with V02 S28 and V06 S13. Verse recalled, U state of repair. |
+| 08.05 · S9 P227–247 · Class | DB shuts eyes, NI attends to voice. | S withdrawal without loss of attention. U actual sleep. |
+| 08.06 · S9 P257–278 · Saika | DS greeting, question and reassurance, NI revisits train journey. | S response with evident relief. U duration of relief. |
+| 08.07 · S9 P286–303 · Before club | DB detours, drinks in one go, DS bitter, NI intended change. | S coffee on detour. U brand or improvement. |
+| 08.08 · S9 P310–326 · Club | DB resumes paperback, turns early, NI counts. | S show of reading. U pages understood. |
+| 08.09 · S12 P35–43 · Iroha with delegation | DB looks away, NI analogy to character design. | S tries to suspend judgment. U immunity to appearance. |
+| 08.10 · S12 P212–241,258–265 · Club discussion | DB sigh, DS question, NI fatigue, refreshments untouched. | S question amid fatigue. U aversion from untouched refreshments. |
+| 08.11 · S13 P3–27 · Alone by bicycle | DB rides, turns, hums, NI calm and anticipation. | S changes course before meeting sister. U settled evening pattern. |
+| 08.12 · S13 P31–38,62–67 · Shopping, then Haruno | DB shops, buys books, DS waiting for film. | S buys books and names cinema plan. U film attendance that night. |
+| 08.13 · S13 P34–39,48–53 · Counter, Haruno seen | DB orders, sits away, eats cruller, blows on drink. | S two doughnuts and café au lait, avoids Starbucks here. U permanent ranking. |
+| 08.14 · S13 P92–106 · Haruno | NI approves doughnut, finds café au lait short of sweetness. DB adds packet sugar, gets both refills, sets hers down, reads and drinks his cooling refill. NI E likes shop song despite lyrics puzzling him. | S sugar here, R sweetening with 05.18. A refill for Haruno. Condensed milk imagined. U listening habit. |
+| 08.15 · S13 P106–121, S15 P2–17 · Haruno | DS short reply, DB reads, NI hears more in familiar topic. | S sharing time quietly. U detailed disclosure. |
+| 08.16 · S15 P62–87,103–128 · Haruno and classmates from earlier school | DS names and introduces, NI embarrassment. | S introduction under pressure, U inability to remember. |
+| 08.17 · S15 P145–166 · Orimoto, her friend and Haruno | Orimoto says they never spoke before his declaration. Privately disputes this. NI RB repeated excuses to write to her, anxiety awaiting replies and canceling a newsletter. | S past initiatives at cost. U present habits or Orimoto’s actual recollection. |
+| 08.18 · S15 P309–321 · Home for Komachi | DB changes, drops uniform, carries gift. | A peace offering. Cat hair on uniform. U intervening film from this scene. |
+| 08.19 · S15 P322–332 · Kamakura | DB checks dish, pours dry food, strokes and brushes off powder, DS advice. | S feeding and play. U exclusive responsibility. |
+| 08.20 · S15 P333–339, S16 P3–11 · Kamakura at home | DB receives cat, sleeps on sofa, NI warning, counts food. | U chosen sleep or mother's exact part. Warmth with discomfort. |
+| 08.21 · S16 P13–19 · Alone before school | DB medication and bicycle, NI joke. | S treating headache, U routine medication. |
+| 08.22 · S16 P20–46 · Yui | DS short greeting, refusal, stops question, condition. | S checked inquiry, U repair by this encounter. |
+| 08.23 · S19 P66–80 · Home with sister | DB television, book, game, checks own phone, catches hers. | S divided occupation amid friction. U concentration or lasting loss of pleasure. |
+| 08.24 · S19 P149–157 · Komachi | DB leaves handset, makes audible exit, NI supposes pretence. | A indirect care. U actual sleep or receipt. |
+| 08.25 · S19 P161–187 · Hayama | DS asks to meet on site. DB writes own number. NI would hate waiting after club, wants to finish as Yui watches. Remembers number through using home phone to locate mobile. | S gives his own number alone. U number in return here. See S19 P181–185. |
+| 08.26 · S19 P191–202 · Café before meeting | DB arrives, parks, orders coffee, reads by window, earphones and watch. | S passing time alone. Cool air welcome. U MAX served despite praise. |
+| 08.27 · S19 P241–265 · Party assembling | DB bows, checks time at five. DS accepts Hayama as on time. | S avoids looking eager or causing delay. Allows a minute or two. U exact arrival times. |
+| 08.28 · S19 P282–316 · Orimoto and group | NI counts six responses, likes selection, DB leans, DS agrees. | S appearance of attention. Welcome choice of film missed earlier. U habitual seat. |
+| 08.29 · S19 P320–343 · Movie party | DS sound, NI some merits, no boredom, estimates closing interval. | S explanation. Useful conversation topic, U preferred genre. |
+| 08.30 · S19 P345–379 · Girls shopping | NI route and gift exception, DB stands, plays guard, watches. | S waits and makes his own entertainment. U inability to advise on gifts. |
+| 08.31 · S19 P381–402 · Hayama and girls | NI momentary enjoyment, danger, DB moves, DS suggests leaving. | S urges departure under risk of discovery. U concealment. |
+| 08.32 · S21 P136–155 · Group choosing venue | DS restaurant suggestion, NI locations, defends choice. | S nearby Saizeriya. U settled ranking. They go elsewhere here. |
+| 08.33 · S21 P156–180 · At Hayama's choice | DB observes lone patron, cools coffee, responds, smiles. | S cools coffee. U sugar or bitterness of taste alone. |
+| 08.34 · S21 P352–360 · After confrontation | DB fast departure, looks up, rights bicycles, DS curse. | S rights bikes with own beneath. U disinterested motive or habit. |
+| 08.35 · S22 P3–10 · Home, then road | NI two days' sleep, meals, sofa, DB rides. | U extent voluntary. Extreme inactivity even for him, no diagnosis. |
+| 08.36 · S24 P97–125 · Class | DB slow return, dozing and feigning, NI missed lunch, hunger. | S feigned sleep. U habitual fasting from disrupted lunch. |
+| 08.37 · S24 P127–155, S26 P21–23 · Yui | DS asks her to wait, DB unlocks, wheels alongside, remounts on larger street. | A detour and change of pace. U routine escort or exact address. |
+| 08.38 · S27 P3–11 · Home after ride | DB rides hard, showers, checks mirror, changes. | S shower in distress. U preferred temperature. |
+| 08.39 · S27 P12–21 · Kamakura | DB handles cat, DS laughs and apologizes, NI fun. | S vigorous play, pleasure his. U cat's pleasure. |
+| 08.40 · S27 P55–70 · Komachi | NI wants parents to live long. Calls after Komachi as she leaves. DS offers coffee. DB water heater, two mugs, instant coffee, handle towards her. | S opening amid tension. A prepares and serves. U usual division of work. |
+| 08.41 · S27 P98–106,115–121 · Komachi | DB drinks, reaches for fresh cup, NI tastes good plain, milk and sugar next. | S enjoys first plain after both laugh. Sister supplies next at good temperature with extra milk and sugar. U fixed recipe or finishing second. |
+| 08.42 · S27 P133–159, S29 P1–12 · Komachi | DS points, DB bears weight, ruffles hair, checks time. | S familiar score joke, A lets her lean. U similar intimacy elsewhere. |
+| 08.43 · S29 P50–64,87–94 · Yoshiteru | DB searches shelves, coughs, tries to restore order, DS asks help. | S appeals for help and tries to restore quiet. U usual lunch destination. |
+| 08.44 · S29 P130–149 · Yoshiteru, Komachi by phone | NI infers focaccia from plate and traces, sees open syrup, DS calls home briefly. | E for focaccia with syrup. Earlier choice inferred for Yoshiteru. S cancels dinner. NI values economy of words. |
+| 08.45 · S29 P150–161,603 · Server with Yoshiteru | DS order, NI on menu, DB meal, coffee then cold coffee. | S Milanese doria, mixed grill and drink bar to cover two meals. U regular order. Chicken is his friend's addition. NI E praises chicken. |
+| 08.46 · S29 P175–200 · Saika and arrivals | DB signals interruption, answers, clears chair, waits. | A makes time for this guest. U equal patience with others. |
+| 08.47 · S29 P223–245,553–561 · Working group | DB waits through service, writes with own pen on napkin, checks phone. | S uses supplies to hand. U dedicated equipment or standing arrangement. |
+| 08.48 · S30 P3–20 · Home, contacts and Yoshiteru | DB computer, address book, calls from history, NI uncertainty. | S calls from history with deadline near. U deliberate deletion or usual computer use. |
+| 08.49 · S30 P56–76 · First years | DB time checks, rush, peeks, DS request, NI mirror practice. | S rehearsed bid still embarrassing. U exposure to whole class. |
+| 08.50 · S30 P95–120 · Iroha in library | DB copies with junior, DS postpones answer, refuses invitation. | I work against deadline. S using time to talk, U lunch eaten. |
+| 08.51 · S30 P248–262,433–452 · Club | DB returns, sits, opens and closes book, NI tea. | S familiar place and wait. U pages read or tea served. |
+| 08.52 · S30 P453–462, S32 P1–19 · Yui | DS refuses grooming, DB shakes, stills, closes eyes, removes hand. | S refusal, pause and withdrawal. U settled wish for touch. |
+| 08.53 · S33 P13–31 · Iroha | DB nod, keeps walking, DS explains. | S assumes misrecognition, then explains with sister in mind. |
+| 08.54 · S33 P41–90 · Meguri | DS passing through, DB takes box to exit, checks palm. | A offers physical help by taking load. U contents or regular duty. |
+| 08.55 · S33 P120–146 · Club | DS greeting, apology, proverb and household pizza report. | S anti-work banter. Storm deliveries by report. U frequency and toppings. |
+| 08.56 · S33 P147–179 · Club | DB looks out, rises, looks back, NI no tea scent. | S sustains talk under strain. U end of tea service from a missing scent. |
+
+### Main01 · V09 · The request
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 09.01 · V09 S9 P35–65 · Club, then ride | DS joke about teacher, DB book open, timed departure and hard pedalling. | S lingering, then haste by bike. U reading progress. |
+| 09.02 · S12 P3–27 · Komachi’s list | NI evaluates list, plans purchase, lacks money. | I funds limit wishes. S plans detergent errand. U purchase or allowance. |
+| 09.03 · S12 P110–176 · Class and Yui | DB watches, DS excuse, advice to speak more quietly and estimate of hostile looks. | S excuse under scrutiny. U routine interest. |
+| 09.04 · S12 P248–286 · Yui | DB corridor wait, adjusts pace, book, DS lunch query. | A waits and adjusts pace. U actual conversation over lunch. |
+| 09.05 · S15 P3–11 · Awaiting Iroha | DB parks, sits on steps, NI occasional bookshop, arcade and batting centre. | S waits outside. U exact meeting time or access inside. |
+| 09.06 · S15 P20–31 · Iroha | DB takes bag, NI skilled women and his own domestic ambitions. | A takes her load. U occupation or romantic purpose from private housekeeping claim. |
+| 09.07 · S15 P35–48 · Supplies for meeting | Iroha chose. DS praises thoughtfulness. NI weighs noise, scent, clean fingers, packaging and parity between hosts. | NI practical criteria for shared snacks. U personal favorite or reimbursement. |
+| 09.08 · S15 P79–116 · Joint meeting | DB sits apart, NI fatigue and count, DS accepts disparity. | S withdrawal. I introductions by role. U names retained. |
+| 09.09 · S15 P118–164,233–250 · Iroha and team | DB tries to free sleeve, works on papers, NI interest in food, store experience. | S uses paperwork and reflects on older trainee. U employment terms or favorite snacks. |
+| 09.10 · S15 P261–296 · Teacher and organizers | DB checks clock, DS confirms next start. | S confirms schedule. Dinner invitation absent to his relief. U usual attendance. |
+| 09.11 · S15 P300–321 · Home with sister | DB under quilt, pushes with leg, DS rebukes, NI envies cat. | S seeks comfort. Mistaken identification. U actual smell. |
+| 09.12 · S17 P3–23 · Komachi at home | DB letter, NI guesses from cat, holiday family ideal. | S weighing presents. U expected reception or father's whereabouts. |
+| 09.13 · S17 P24–38 · Mother | DS agrees to order, NI sister often gets there first. | A agrees to family order. Payment deferred, U order placed yet. |
+| 09.14 · S18 P31–78 · Club, then Iroha | DB eyes to clock, bike, bag, NI slick hand. | S watches for chance to leave. U schedule as sole reason for strain. |
+| 09.15 · S18 P244–266 · Nursery | NI smell, own nursery and paid sign work, DB waits. | S remains standing. Long hours holding a sign by report, U precise pay. |
+| 09.16 · S18 P285–297,325–353 · Keika and Saki | DB game and wave, DS praise, NI station count and groceries. | A joins child's game. U dinner from groceries or exact route. |
+| 09.17 · S18 P360–403 · Saika in corridor | DB stretch, yawn, wipes eyes, waits in corridor. | S waits despite fatigue. U hours slept. |
+| 09.18 · S19 P11–51,93–101 · School and council | DB cycle back and forth, NI pace and concern over email. | A returns by bicycle in case message fails. U actual missed mail. |
+| 09.19 · S19 P156–172 · Children in view | NI remembers changing rules against a solitary winner. | U repetition of his reported childhood grievance here. |
+| 09.20 · S19 P285–296,330–334 · Komachi by text, initially alone, then Saika | DB stops, cancels dinner, hums and rides. NI chooses ramen for hunger, location and funds. Counter helps when alone. With Saika anything will do. | S initial decision reversed in 09.22. R choosing ramen with 05.23. No ramen meal here. U usual price. |
+| 09.21 · S19 P306–322 · Saika | NI outings rare, weekly encounter fantasy. | NI pleasure and imagined recurrence. U subsequent schedule. |
+| 09.22 · S19 P344–365 · Saika | DB points to shop. Saika points to wrap. DS agrees. NI considers joint order in crowded shop. DB eats beef wrap. NI moderate liking enhanced by recommendation. | S revises dinner plan in company. U who paid for whom. |
+| 09.23 · S19 P375–405,419–429 · Saika | DB oolong, steps out without coat or scarf. | S tea and exit, heat and discomfort. U dessert purchase. |
+| 09.24 · S20 P7–25, S22 P176–180 · Club route | NI E against getting wet in winter. Some warm rain tolerable. DB starts for bicycle parking, catches himself and walks towards station. | Supports habit at 08.04 without another ride. S train and bus in winter rain. Two reports of one journey to school. |
+| 09.25 · S22 P39–66 · Joint meeting | DB borrowed computer, coffee, NI E against taste of this harsh black coffee in paper cup. | S looks for sweets with bitter black coffee. U own order or success finding sweets. |
+| 09.26 · S22 P118–149 · Rumi | DB borrows scissors, imitates cuts, NI concentration. | A assists by imitation. U independent expertise with scissors. |
+| 09.27 · S22 P179–197 · Near station | DB queues, reserves, rewraps scarf, NI reheating. | A reserves KFC chicken at mother’s request, P182. U cake order or completed pickup. |
+| 09.28 · S24 P86–107 · Hiratsuka | DB time, annoyed look, circles to other door, seat belt, NI trim. | I traffic presses him into passenger seat. U model or prior familiarity. |
+| 09.29 · S24 P108–127 · Hiratsuka | DS compares summer vehicle, DB leans, yawns, NI identifies bridge. | S relaxes, notes comfort. Summer rental by report. U intended stop before arrival. |
+| 09.30 · S24 P128–135 · Hiratsuka | DB almost drops warm can of coffee. DS teases, NI admires, turns to sea. | S turns to sea after awkward catch. U brand or actual drinking. |
+| 09.31 · S26 P47–64,98–127 · Hiratsuka | DB adjusts coat, laughs, looks up, NI residual warmth. | S adjustment to cold and conversation. U her past or another such talk. |
+| 09.32 · S27 P3–10,52–62 · Alone, next day in class | DB power off, NI cold clears head, hardly sleeps, tunes out lessons. | S night given to thinking. U study routine or physical absence. |
+| 09.33 · S27 P63–91 · Club | DB walks, knocks, pushes, draws chair, NI heat and sound. | S makes entrance deliberate. U other door habits. |
+| 09.34 · S27 P250–271,299–305 · Girls on stairs | DB stairs fast, slower approach, bow and gaze. | S presses on short of breath. U usual fitness. |
+| 09.35 · S28 P5–16 · At home | DB rolls off sofa, lies prone, low sounds, NI watches cat flee. | U audience for sounds of distress on remembering yesterday. |
+| 09.36 · S28 P45–59 · Classmates | DB breakfast, bike, head down, cold lunch spot. | S familiar ride and withdrawal at lunch. U late mark. |
+| 09.37 · S28 P68–98 · Club | DB rereads, watches chairs, clears throat. | S rereading amid awkwardness. U retention. |
+| 09.38 · S28 P265–284,292–316 · Girls making plans | DS denies class assignment, confirms funds first, objects on weather, NI ticket resale. | S counts cost before considering outing. U actual ticket resale. |
+| 09.39 · S28 P435–481 · Park group | DB watches, poses, NI evaluates colour of face. | A poses after surprise. U result or permission to distribute. |
+| 09.40 · S30 P94–112,126–154 · Fellow riders | DB balance and seat adjustment, DS exclamation. | I space and movement, S tries to leave room. U deliberate contact. |
+| 09.41 · S30 P194–225,233–264 · Girls in shop | DB handles toys, camera, NI compares range and trying on. | S looks for gift. A photography. U particular sale. |
+| 09.42 · S32 P39–76,153–170 · Yui by phone, Yukino in person | DB calls repeatedly, brings drink, DS refuses payment. | A repeated calls and later refreshment after ride. U shared view of expense. |
+| 09.43 · S32 P189–194,216–218,258–261 · Yukino | DB coffee, NI admires fireworks in winter over Orion. | S coffee and distraction. NI winter display admired. U regular order. |
+| 09.44 · S32 P348–370 · Iroha | DB stands on train, takes souvenirs, changes to monorail, NI avoids extra transfer at first. | A travels past own stop. U escort planned at outset. |
+| 09.45 · S33 P3–14,35–38 · Sunday message and planning | NI Sunday's matter-of-fact message, rough contribution and appeal to parents. | S attendance and private estimate. U actual appeal to parents. |
+| 09.46 · S33 P62–68,112,137–144,172 · Club and council | DB raises energy, writes twice, takes out notes, watches. | S notes shared with better scribe. U formal secretary. |
+| 09.47 · S33 P206–233,278–283 · Planning group | DS offers to buy, DB scratches head, nods, takes minutes. | S offer and minute taking. U purchase from offer. |
+| 09.48 · S33 P366–387 · Hiratsuka | DB leans back, stands, looks after teacher, NI embarrassment. | S stands in response. U how much she heard. |
+| 09.49 · S33 P394–416,431–440 · Orimoto | NI would avoid meeting or waiting for her. DB waits astride bike, accepts warm canned tea wishing for MAX, clinks cans. DS thanks. DB finishes, bins can. DS refuses reunion outright at P437. | A courtesy. S refusal on these terms. U future response or preference over tea in general. |
+| 09.50 · S33 P444–470,488–495 · Rumi | DB reaches, stands, taps chest, cuts cardboard. | A joins costume work. U further help actually sent. |
+| 09.51 · S34 P3–11,23–50 · Event team | DB holiday preparation, cream, box work, watches girls, NI sweet smell. | I time limit, A cream and box work. U own baking skill. |
+| 09.52 · S34 P54–91,95–120 · Event team | DB peeks, leaves, carries, passes cake, pulls door. | S leaves show for final cake. A manages door. U missed portion. |
+| 09.53 · S34 P127–161 · Team after event | DS campfire joke. NI credits Iroha following Yukino’s suggestion, moved by Rumi’s success. DB rounds for dishes and cups. Iroha blocks discarding decorations. He stays to help organize. | I service and cleanup. S attempts disposal. U lasting storage. |
+| 09.54 · S34 P162–187 · Yukino and Yui | DB takes seat, watches tea, scratches cheek, bows. | S accepts tea after interval. U next use. |
+| 09.55 · S34 P201–206, S36 P1–16 · Club | DS objections, DB wry smile and turns to sunset. | S protests assumption of free time. NI welcomes warmth. U party completed in these passages. |
+
+### Main01 · V06.5 · Christmas
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 06C.01 · V06.5 S34 P24–54 · Club | DB finishes tea, sighs with both, rummages in box. | S finishes warm tea. U equal share in hosting. |
+| 06C.02 · S34 P115–160 · Club | DS E confirms liking sweets P151. Disputes Yukino’s proof from coffee. NI wants instructions for social play. Has made plenty of cake. Chicken and cake weak reasons to gather. | Compare 06.24. S cites fatigue, NI remembers farm visit. U local consumption rate. |
+| 06C.03 · S34 P175–186,205–216,269–272 · Family | DB collects chicken, throws coat, to kitchen, NI mostly ready food. | A collects chicken. Christmas exception, U father's return. |
+| 06C.04 · S34 P241–269,276–289 · Komachi | DB points, puts parcel on head, goes to mall, NI game trades. | S playful presentation. U current shared game from earlier incomplete collection. |
+| 06C.05 · S34 P290–324,379–406 · Mall party | DS haste gives way to willingness to wait for Saika. Yui credits him with final gift choice for Komachi, Yukino recalls deliberation. NI wants to look casual. DB steps toward Saika. DS cool to Yoshiteru, denies inviting him. | S stays despite crowd. Acknowledges debt. U who invited Yoshiteru. |
+| 06C.06 · S34 P410–421,533–563 · Fellow shoppers | DS first mall visit and family damage, NI lost saves. | S model play. U responsibility for lost game data in every case. |
+| 06C.07 · S34 P595–648 · Friends, alone, then Komachi | Saika encourages. DS wants to build, DB selects kit, defends it against Yoshiteru. Yui reminds him of unknown recipient. Returns kit, prevented from taking another. Alone flees clerks, seeks useful gift. Komachi suggests consumables. | S understands objection to personal items, resumes search with Saika in mind. U kit purchase or regular building. |
+| 06C.08 · S34 P655–705 · Yui | DB puts objects back, picks up one Yui held, sighs. | S handles object she returned. U item kept or how much she knows. |
+| 06C.09 · S34 P748–774,1084–1099 · Komachi and others | DS imagines sinking pets. RB bought suggested cushion given size and price of sofa, P1088–1089. DB Yoshiteru has it. | S choice under uncertainty. U foreknowledge of recipient. |
+| 06C.10 · S34 P935–993 · Tobe and friends | DB turns away, takes money out, takes cake. | A joins line. U whether he paid for the cake. |
+| 06C.11 · S34 P1025–1100,1194–1201 · Karaoke party | DB glass down, passes packages, opens first, NI convenience of remote. | S exchange and enjoyment of others' singing. U own performance. |
+| 06C.12 · S34 P1205–1243, S36 P4–40 · Girls returning | DB escorts, carries, sweats, looks up, hums. | A carries cake. S notices Orion and hums after long day. U use of gifts over time. |
+
+### Main01 · V10 · January
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 10.01 · V10 S10 P28–43,62–103 · Komachi on holiday | DS cleaning progress, DB waves cat paw. | S diversion and proposal. U history with this shrine from previous visits elsewhere. |
+| 10.02 · S10 P110–128 · Family, then correspondents | DB bows, reclines under heated table, rewrites, checks mail. | S revises replies, hopes for money back. U amounts. |
+| 10.03 · S10 P132–155, S12 P34–66 · Komachi and friends | DB reaches out, handles scarf, pokes, closes eyes, draws. | S shares ritual and hides pleasure. U matching wishes. |
+| 10.04 · S12 P70–109,118–133 · Shrine party, Yui close | NI ranks fortunes and costs prize, DB stoops, exhales. | S weighs attractions and bends to listen. U attempted play. |
+| 10.05 · S12 P139–181 · Yui and Komachi | DB goes quiet, watches, waits. | S checks before speaking. U standing to ask about apparent intimacy. |
+| 10.06 · S12 P278–307, S14 P20–26 · Yukino on train | DB watches, grips strap, reads ads, steps off, turns. | S braces at touch and looks elsewhere. U her precise plans. |
+| 10.07 · V14.5 S9 P13–34 · Alone, then Komachi | F NI vivid sleeve tug and wave. DB dozes under heated table with cat, sleeps, takes mug on waking. S minimizes on return with Yukino. | NI E approves dozing as a New Year occupation. S act. Komachi sips at P26. U duration and full disclosure. |
+| 10.08 · S9 P47–87 · Komachi | F DB turns to television, eyes cat, sips, sighs, inclines chin. | S joins scoring joke. U assent to any match. |
+| 10.09 · V10 S15 P3–25,41–49 · Komachi, then Yui | DB looks up as monorail passes. Komachi tracks it. Yui messaged. He has brought Komachi. She wanted a gift too, rules out next time. NI trouble issuing invitation. | S waits in view, hangs back feeling excluded as girls discuss clothes. U own withdrawal from gift task or planned lateness. |
+| 10.10 · S15 P63–87 · Yui in shops | DB browses, circles, follows to mirror. | S circles on own then joins. U attempt at calling. |
+| 10.11 · S15 P90–111,125–139 · Yui | DB twice turns away, DS asks about size, NI dress check. | A looks away as she changes. S uses knowledge from sister. U purchase for self. |
+| 10.12 · S15 P151–173, S17 P1–10 · Yui | DB examines glasses, tries, removes, readjusts. | S tries on glasses, company eases browsing. U settled frame preference. |
+| 10.13 · S17 P27–47,71–82 · Yui and café staff | DB checks choice, counts two, gives seat, wipes screen. | A yields seat. S wipes screen. U routine cleaning. |
+| 10.14 · S17 P104–144,188–210 · Unplanned company | DB stretches, watches seconds, drinks, leans back. | S fills time in awkward company. U length of gaze. |
+| 10.15 · S17 P248–257, S19 P23–65 · Yukinoshita family and Yui | DB bows, gets up, heads to lift, presses down. | S acts on apparent signal to leave. U who presses button inside. |
+| 10.16 · V14.5 S10 P6–23,35–87 · Alone, then Komachi | F NI warmth with Yui, tension at new encounters, satisfaction at giving Yukino present. DB drinks Komachi’s coffee. DS rejects Miura as match despite private regard. Noninterference with Ebina one example. Rejects Hayama personally. | S sibling game. Positive before full name. Saika plausible. She says Tobe. DS prioritizes sister’s happiness, NI wants her to himself longer. U spouse criteria or outcome of interrupted draw. |
+| 10.17 · V10 S20 P3–29 · Family home | DB pats cat, washes, flattens hair, examines form. | S slow start then hurry. U filing of form here. |
+| 10.18 · S20 P85–150 · School, Yui | NI wonders at own reaction, DB listens, leaves, slows. | S slows at familiar footsteps. U fresh promise today. |
+| 10.19 · S20 P169–213 · Club | DB clears throat, lowers voice, nods, takes usual seat, watches. | S lowers voice in shared precaution. U expectation of Iroha. |
+| 10.20 · S20 P267–292 · Club | DB mimics yawn, sips loudly, bounces leg, adjusts seat. | S cover and audible sip. NI slow computer. U impression made. |
+| 10.21 · S20 P293–335,395–415 · Club | DS gives exam criteria, DB looks toward Yukino. | S comparison by grades. Private exception for Yukino, U general assent. |
+| 10.22 · S20 P418–446 · Iroha | DB checks departure, lifts box unbidden, readjusts. | A unasked help with unsteady box. Credits sister. U unpacking. |
+| 10.23 · S22 P3–43 · Girls while waiting outside | DB draws coat shut, stamps, warms hands, sips, leans. | S warms hands on drink, limits company. U regular choice of refreshment. |
+| 10.24 · S22 P46–84,131–141 · Tobe, Hayama and girl | DB waves back, hides, walks, looks up. | S hides then listens despite limited privacy. U identification of girl. |
+| 10.25 · S22 P152–201 · Class, then club | DB clicks tongue, looks away, lays head on desk, listens, drinks. | S suppresses scrutiny, window rattles. U who heard. |
+| 10.26 · S22 P235–252,289–307 · Club | DB swallows, speaks hoarsely, looks aside. | S answers under scrutiny. Separate two questions. U sigh's speaker. |
+| 10.27 · S22 P388–409,449–481 · Yukino and Miura | DB stands, taps, gestures, moves chair, exhales. | S steps in and avoids direct touch. U training. |
+| 10.28 · S24 P21–47 · Yoshiteru | DB looks aside, leans and releases abruptly. | I paired warm-up, S release while distracted. U strength. |
+| 10.29 · S24 P81–121 · Class run | DB starts at rear, runs alone, follows, motions on. | I four kilometres. S pace and refusal of company. U rank. |
+| 10.30 · S24 P161–192 · Tobe | DB keeps pace for talk, prompts with eyes, watches chase. | S holds pace to speak. U accuracy about hesitation. |
+| 10.31 · S24 P196–218 · Saika on steps | DB changes, buys bread, sits on familiar steps, moves over. | S outside even in winter after early finish. A offers room. U imposed exclusion. |
+| 10.32 · S24 P235–265 · Saika | DS immediate humanities answer, urges independent thought despite pleasure at prospect of matching. Tokorozawa interests are Saika’s. | NI E would stay in Chiba if possible. Exaggerates train loyalty. Favors less effort for same end but reconsiders recommendation in favor of general exam. U university. |
+| 10.33 · S24 P288–304, S26 P12 · Saika | DB moves brows, relaxes cheeks, gulps bread with MAX Coffee, smiles, steps. | R MAX again, with V06.5 S9–10. S haste at bell. Saika finished. DS surprise understates NI admiration of captain. U finished lunch for Hachiman or aim of step. |
+| 10.34 · S27 P42–96 · Hiratsuka | DB scratches cheek, averts gaze, shrugs, bows twice. | S distinguishes interest and career under further inquiry. |
+| 10.35 · S27 P100–172 · Club consultation | DB waits for tea, points to self, NI resists nodding. | S checks assent. U extent heard. |
+| 10.36 · S27 P184–229 · Ebina | DB watches door, hurries, scratches head, clears throat, looks up. | S excuse to catch up in corridor. U actual errand. |
+| 10.37 · S27 P233–283 · Komachi | DB calls on entry, lights room, waits, moves opposite. | S takes seat opposite in cold room. U cause of distress at first. |
+| 10.38 · S27 P290–313 · Komachi | DB smiles, scratches, pats, ruffles, has hand displaced. | A consolation, S baseball recollection. U recent practice. |
+| 10.39 · S27 P317–380 · Council team, then Saki | DB moves partitions and desks, DS occupies early visitor. | I setup work. S formal turn to visitor. U sports ability. |
+| 10.40 · S27 P458–484,589–649 · Visitors, then club | DB backs off, sits straighter, looks away, drinks, watches. | S changes attention with audience. Lukewarm tea, U preferred temperature. |
+| 10.41 · S27 P653–729 · Haruno | DB goes for bicycle, accompanies, rubs forehead. DS reads widely, relatively little foreign work, more general fiction. NI calls earlier reading with her a shield. Can enjoy demanding works that suit him, jokes about criticizing light novels. | A accompanies on request. S answers. Compare 08.14–15 at this later cut. Haruno suggests field. U department. |
+| 10.42 · S30 P7–14,57–69 · Home, then friend by phone | DB moves from sofa to heated table, takes phone, gets up, hesitates, bows. Form completed. | I form deadline. S late call and unseen bow. U school acceptance. |
+| 10.43 · S30 P98–145 · Friends before race | DB raises hand, squeezes forward, bows, pats, worries about sweat, shelters from wind, leans to speak. | S approaches differ by friend, crowd and wind limit access. U meal delivered. |
+| 10.44 · S30 P166–193,219–244 · Fellow runners | DB dodges, looks back, nods, swallows relief, laughs, coughs, waits to speak. | S early effort through narrow point. U training potential. |
+| 10.45 · S30 P270–289,342–366 · Hayama, then helpers | DB edges ahead, walks, tangles feet, lies looking up, accepts a hand, limps. | S final exertion and acceptance of help after fall. U regular pace. |
+| 10.46 · S30 P367–397 · Runners and spectators | DB approaches, scans crowd, watches at distance, leaves, heads to infirmary. | S watches from distance and leaves. U lasting effect of public words. |
+| 10.47 · S30 P401–435 · Yukino in infirmary | DB knocks, rummages, sits, braces, relaxes. DS accounts for lack of treatment. | S seeks supplies, yields treatment. U medical skill. |
+| 10.48 · S30 P440–459 · Yukino | DB leans back in haste, looks down, smiles, sits straight. DS asks leave. | S covers pain, initiates private question. U wider permission. |
+| 10.49 · S30 P473–507 · Yui and Yukino | DB nods, opens door, returns, looks across, nods. DS contingent reply. | S checks doorway and considers staying. U time of departure. |
+| 10.50 · S31 P5–33 · Yui and Miura | DB looks, is nudged, stares, turns. DS warns then falters. | S warning about marks and person, withdraws under double objection. U effect. |
+| 10.51 · S31 P52–85,115–123 · Party companions | DB orders, leans, lifts glass, observes silently, looks aside, drinks ginger ale. | S edge suits in noise. U food actually consumed. |
+| 10.52 · S33 P3–12 · Haruno by phone | DB bookmarks, adjusts coat, recalls answering and calling back. | S answers persistent caller, considers precaution. U implementation. |
+| 10.53 · S33 P21–49 · Haruno | DB averts gaze, fans face, touches paperback. DS presses and hesitates. | S presses, looks away at embarrassment. U resumption of reading. |
+
+### Main01 · V10.5 · A publication
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 105.01 · V10.5 S9 P25–39,183–201 · Yoshiteru and club | DS objects, initiates, recommends, uses genre shorthand. DB sees chairs shift. | S initiates discussion. Uneven familiarity. U general expertise. |
+| 105.02 · S9 P208–232 · Yoshiteru and club | Yoshiteru corrects his assumption of posting online. NI stresses resilience, doubts literary attribution. DB sits straight, clears throat, slows. DS warns how selling no copies would hurt, suggests another route to editing. | S advice about emotional cost. U whether copies will sell. |
+| 105.03 · S9 P233–262, S11 P3–161 · Shared computer | DS asks for computer, DB searches, draws hand back, waits. | S searches under observation. U usual practice. |
+| 105.04 · S11 P162–248 · Club with junior | DB nods, reaches, stops, reads, leans on hand, looks sideways, shakes head. | S follows reading and offers limited reassurance. U speaker at P246. |
+| 105.05 · S11 P279–302 · Yoshiteru after school | DB sits diagonally opposite, looks up, smiles wryly. DS orders progress. | S pushes for more writing. Five years conditional, U leaving time. |
+| 105.06 · S13 P41–96 · Iroha after school | DB signals, moves to window, turns, looks back, buries face in scarf, slips on shoes. | S withdraws into scarf in cold. U earlier clarification. |
+| 105.07 · S13 P100–146 · Iroha | DB checks time, stamps feet, waits, slows deliberately. DS admits waiting. | S waits despite crowds and several possible stations. U duration in place. |
+| 105.08 · S13 P214–239, S15 P1–57 · Iroha | DB tosses ball, sustains rally, varies force, coughs, watches shoulders. | A sustains table tennis rally for novice. S changes pace. U formal training. |
+| 105.09 · S15 P139–185 · Iroha and staff | DB takes her to Naritake, secures assent, buys both tickets. DS recommends soy, credits miso too. She accepts soy. Extra back fat for him, light for beginner. | R choosing ramen with 05.23. S familiar stop over exploring. A her order. DS E prefers seasoning when man with distinctive greeting is there P182–184. U own soup base or regular spend. |
+| 105.10 · S15 P186–201,296–325 · Iroha | DB eats, watches, finishes, moves plate, leans, sinks into sofa, eats ice cream, reties scarf. | Same meal as 105.09. NI praises taste, S resumes with relief as she eats. She approves P197. Later attends to melting ice cream. U division of bill. |
+| 105.11 · S15 P340–384 · Iroha at parting | DB rubs side, catches up, slows, returns wave, watches. DS thanks and caution. | A adjusts pace at stairs. U actual train taken. |
+| 105.12 · S17 P3–25,181–205 · Council and club | DB drapes coat, averts gaze, waves away, opens fist, returns slips, clears throat. | S responds to cold and recognizes receipts. U financial outcome. |
+| 105.13 · S19 P4–26,55–94 · Club with Iroha | DB waits, studies material, waves hands, checks faces. DS declines then accepts. | S hesitates over timing before assent, receives tea. U completion at this point. |
+| 105.14 · S19 P195–234,272–309 · Club and juniors | DB occupies himself on phone, looks up, shows discontent, nods, approaches desk. | S occupies time and assesses speed. U exact image shown. |
+| 105.15 · S19 P345–365,386–422 · Tennis court | DB looks for help, moves on, shoots low, in bursts and panorama, checks remaining space. | I photography, S bursts and panorama. U quantity. |
+| 105.16 · S21 P8–40 · Hayama and Iroha | DB continues to end of game, lets subject ahead, juggles hot cans, tosses coffee, sets down tea, steps back. | A waits and distributes hot drinks. U own drink. |
+| 105.17 · S21 P47–70 · Iroha in library | DB frames, delays, takes several, checks data, raises camera again. | S delayed photograph despite pose. U general expertise from occasional pictures. |
+| 105.18 · S21 P80–128 · Iroha in office | DB checks room clock, types, erases, laughs. DS asks for slack, offers effort. | S appeals for time under fatigue. U actual funds. |
+| 105.19 · S21 P138–201 · Yui | DB sighs, feigns neck crack, twists, turns chair twice. DS qualifies progress and repairs. | S repairs remarks under encouragement, attention shifts. |
+| 105.20 · S21 P205–267 · Yukino | DB collapses over desk, leans back, works on corrections, smiles. DS apologizes. | I corrections, S apology on interruption. U total changes. |
+| 105.21 · S21 P268–318 · Yukino | DB looks at sky, drains can, sets it down hard, types, rereads, pushes laptop over. | S break and completion despite renewed inhibition. U effect of sugar. |
+| 105.22 · S21 P323–389 · Girls beside him | DB leaves Iroha checking, tries to shift chair, held still, takes phone. DS allows its use. | A allows phone when card is full. U exact expression. |
+| 105.23 · S21 P390–408 · Three girls | DB checks image, stands and aims, takes a picture. DS acknowledges call. | S takes another picture at anticipated cost. U transmission. |
+| 105.24 · S22 P14–30 · Komachi | DS urges sleep, offers food. DB gets up, taps shoulder, nudges, searches fridge and cupboard. | A searches after forgotten shopping. U substitute errand. |
+| 105.25 · S22 P30–62 · Komachi | DB packet noodles after forgotten shopping. About seven tenths normal water, milk despite protest for richness like pork broth, egg, stir-fried corned beef and chikuwa. Komachi prepares seaweeds and corn, likes result. | S for both. Slow eating attributed to shared heat sensitivity. RB occasional joint childhood cooking, ordinarily eats mother’s cooking when available. U milk quantity or vegetable aversion. |
+| 105.26 · S22 P63–103 · Komachi | DS refuses trip alone, DB accompanies, shivers, starts to free arm, stops, pats head. | A accompanies through cold and leaves her arm in place. U purchase. |
+
+### Main01 · V11 · February
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 11.01 · V11 S9 P47–94 · Yui, class then corridor | DB watches knitting, glances aside, adjusts scarf, mutters. DS denies agreement. | S glances and walks, dry air incidental. U purpose of wait. |
+| 11.02 · S9 P107–142 · Clubroom | DB turns away, stoops, sighs, sits. DS asks and answers with strain. | S settles in warmth despite surprise at company. U reason for discomfort. |
+| 11.03 · S9 P181–229 · Iroha and club | Yui and Yukino answer first. DS E identifies MAX on follow-up. DB takes can from bag, sets it down. DS defends it and advises on price. NI doubts ease of matching texture and sweetness. | R carries MAX with 06S.01. S advocacy. U consumption here, bulk purchase or ideal sweetness of chocolate. |
+| 11.04 · S9 P247–322 · Club | DS denies age theory. NI strong response to Iroha’s performance despite reduced effect. DS sister joke, one year matters little, names birth month. NI E for *H2* as youth romantic comedy. RB rereads entire run each summer. | S answer. Yukino questions definition, Yui suggests older girl. U dating rule. Strong routine report, U independent rereading count. |
+| 11.05 · S10 P85–109 · Saki on stairs | DB sips climbing, sharpens voice. DS repeats. NI cold prevention fantasy. | S sip and raised voice against noise. U actual care during a cold. |
+| 11.06 · S12 P191–215 · Club with Iroha on phone | DS accepts. DB smiles, shakes head, nods. | S accepts tasting and keeps shared joke unexplained. U scale of help. |
+| 11.07 · S13 P73,99–111 · Club | DB coughs, exhales smiling, extends cup. DS requests when Yukino offers again. Yui voices pleasure in shared time. His retort stays private. | S asks for tea. Steam and scent welcome. U standing order. |
+| 11.08 · S13 P157–188 · Iroha and club | DB freezes twice. DS volunteers loudly. | S volunteers here. Likely R with 06S.14 for offering contact work when it might include Saika. U later assignments or invitation sent here. |
+| 11.09 · S15 P49–69 · Komachi | DS objects, cautions. DB buries face in fur. | A defers bath. U usual order or broader duties. |
+| 11.10 · S16 P43–83,209–213 · Club and Tobe | DB seeks alignment, hands over box. DS advises. | A handles poster and supplies. S gives Tobe a job. |
+| 11.11 · S19 P7–25 · Iroha and tasters | DB wipes, tastes, turns. DS mutters, protests. | S tries sample. Rum scent and expected bitterness, U regular preference. |
+| 11.12 · S19 P63–86 · Keika, then Saki | DB crouches, pokes, stands with hands up. DS corrects, fails to explain. | S plays along then tries to explain. U prior instruction. |
+| 11.13 · S19 P263–279 · Hayama | DB studies can, drinks, looks away. DS short answers. | S drinks coffee from Hayama. NI wants nothing sweet with chocolate ahead, finds black harsh. U ordinary default. |
+| 11.14 · S19 P411–443 · Hiratsuka | DB laughs, looks away, turns late. DS repeats. | S replies with changed impression. U exact look at parting. |
+| 11.15 · S22 P204–232 · Yui and Yukino | DS three grades. DB reaches, receives refill. | S increasingly clear approval, notes butter and bitter finish. U wider comparison. |
+| 11.16 · S22 P278–290,359–372 · Club companions then road | DB restores room, nods, watches, pedals hard. | I cleanup, S rush after pause. Traffic and heat matter. U ordinary pace. |
+| 11.17 · S23 P68–86 · Club | DB tries reading, shuts book hard, reaches. DS falters then praises. | S shifts from stalled reading to praise. U pages understood. |
+| 11.18 · S23 P313–341 · Komachi | DS urges rest twice. DB sips, waves can, drums on table. | A urges rest. S sips in warmth, U own method of preparation. |
+| 11.19 · S23 P349–386 · Komachi, then alone | DB sprawls, hugs gift, looks away, lies back. DS begs, protests, encourages, echoes. | S requests and hugs gift despite embarrassment. U similar appeal outside family. |
+| 11.20 · S26 P21–35 · Caller, departure in snow | DB answers after delay, checks route. DS high reply. | S checks line, U whole conversation from his answer. |
+| 11.21 · S26 P119–142 · Yui then Yukino | DB points, shoots, passes phone carefully. DS precise requests. | S asks for shark in profile and specifies timing. U subsequent sharing. |
+| 11.22 · S26 P231–241 · Yui at touch pool | DB rolls up sleeve, strokes, smiles. DS asks, appraises. | S enjoys contrasting textures. Yui withdraws first. NI E for her concern for the animals. She disputes his view of her kindness. U preference between animals. |
+| 11.23 · S28 P50–75 · Yukino at tank | DB leaves, exhales, stops, approaches. DS explains. | S approaches after apparent acknowledgment. U picture taken. |
+| 11.24 · S30 P61–98 · Both girls on wheel | DB props cheek, nods. DS whispers then jokes. | S whispers at height and jokes. U willingness alone. |
+| 11.25 · S31 P34–62 · Yui with Yukino | DB hand taken, holds gaze. DS little voice then effort. | S tries to respond to gift that bears marks of effort. U further implication. |
+| 11.26 · S31 P65–107 · Both girls on shore | DB strains to hear, clenches teeth. DS stalls. | S delays response under conflict of wish and doubt. U complete hearing. |
+| 11.27 · S31 P117–150 · Both girls on shore | DB steps, clenches fist, looks, nods. DS raises voice then fails. | S rejects an answer, breaks off at the first person. U reception over surf. |
+
+### Main01 · V12 · Family and council
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 12.01 · V12 S10 P11–49 · Yui and Yukino after snow | DB shifts, uses coins, pockets purchases, tosses can. DS offers. | S buys tea despite refusals. His hot can is coffee. |
+| 12.02 · S12 P8–33 · Girls with him | DB checks and strokes packet. DS asks and agrees. | S checks cookies, notes decoration and care. U taste. |
+| 12.03 · S12 P84–105 · Yui and Yukino | DS boasts, asks, names teacher. DB counts on fingers. | S mixed account of camp and subsequent relief from PE. |
+| 12.04 · S12 P224–272 · Girls with him | DB looks away, sips, grips, shakes, drains. DS praises. | S drains coffee to a self-imposed deadline. U flavor ranking. |
+| 12.05 · S12 P312–327 · Yui and Yukino | DS asks, NI family comparison. | S asks. Household comparison limited by different employment. |
+| 12.06 · S13 P138–145,178–191 · Sisters and Yui | DB meets and avoids eyes. DS requests specifics. | S presses despite discomfort, sound of glass. U full interpretation. |
+| 12.07 · S13 P252–278 · Leaving apartment | DB slows, takes shoehorn, taps toes, returns it, nods and leaves quickly. | S slows at shoes and redirects thanks before hurrying out. U ordinary pace. |
+| 12.08 · S13 P335–348,395–405 · Haruno | DB quickens, turns, bows. DS asks and teases. | S trades questions while pace and light change. U impression. |
+| 12.09 · S15 P31–55 · Komachi | DB adds milk and sugar generously, follows her to the door. DS proposes a meal after the interview and suggests she think what to eat as she waits. | NI E for the resulting shade of brown. R sweetening with 02.12 and 05.18. A eases pressure and agrees to find the money. She adds travel in jest. U actual payment. |
+| 12.10 · S17 P104–119 · Keika then Saki | DB slides plate, hushes. DS whispers, apologizes. | A shares chocolate pastry, S bid for popularity. U permission. |
+| 12.11 · S17 P306–334 · Komachi with cat | DB pets, leans into cat, drinks. DS offers help. | A late offer, kitchen sounds and bitter instant coffee. U division of labor. |
+| 12.12 · S19 P12–31 · Komachi then Kamakura | DB blinks, sniffs, lifts and pets cat. DS imitates robot, addresses cat. | S imitation and appeal to cat on impending separation. U animal response. |
+| 12.13 · S20 P44–62 · Saika | DB steps ahead, sighs, laughs. DS imagines speeches. | S imagines speeches and jokes. U notice of distress. |
+| 12.14 · S20 P199–232 · Club, then teacher | DB pulls, gestures, quickens pace, sits. DS asks. | S hurries for key to locked room. U how much of alternative he heard. |
+| 12.15 · S20 P222,265–300 · Hiratsuka then club | DB catches Hiratsuka’s MAX, waves it as if he had gone to buy it, sips Yukino’s tea, exhales and relaxes. DS gives up his excuse and apologizes to Yui. | R accepts club tea with 11.07. NI plans to save the can for hunger. U its temperature, later consumption or lasting ease. |
+| 12.16 · S22 P187–209,240–247 · Yui and Yukino | DB exhales, stretches, rolls shoulders, leaves second of three. | S leaves with group in cold after delay. U shared sense of loss. |
+| 12.17 · S23 P197–212 · Saki and exam crowd | DB cycles, stretches, checks phone, sprints. NI imagines commute. | S rushes before consulting message. U content from alert. |
+| 12.18 · S23 P223–244 · Komachi in crowd | DB pats hair and back when she clings to him, shields her when she pulls away. NI revises his reading of her calm. | A comforts and shields. NI wants a little longer as her older brother. U how much of this she knows. |
+| 12.19 · S23 P420–438 · Council with three girls | DB drags feet, knocks, enters. DS apologizes. | S knocks and apologizes on entry. U task before arrival. |
+| 12.20 · S25 P250–256 · Yui on dark steps | DB straightens, raises elbow, slows. DS warns. | A warns and matches pace. |
+| 12.21 · S25 P305–319 · Yui dancing | DB snaps fingers, sways, follows. DS whispers apology. | A follows timing after shift in music. U who sees. |
+| 12.22 · S26 P7–13 · Yui and Yukino | DB shakes head, props chin, glances over. DS delegates. | S delegates choice of pictures. U final list. |
+| 12.23 · S26 P57–72 · Yui | DB raises scarf, makes fist. DS revises plan. | S revises plan despite embarrassment. |
+| 12.24 · S26 P81–98 · Yui in shops | DB looks back, follows. DS imitates sister. | A follows lead, S sibling imitation under embarrassment. |
+| 12.25 · S26 P114–125 · Yui | DB takes selfie, checks message, locks data. DS asks. | S requests joint picture and protects copy. U later viewing. |
+| 12.26 · S26 P140–160 · Yui in display room | DB examines, replaces bottle, sits. DS qualifies. | S uses bottle to cover reply, sits despite spring noise. U complete disclosure. |
+| 12.27 · S26 P185–211 · Yui then home | DB touches cabinet, eats, goes to bed. DS proposes research. | S proposes research on present and eats. U actual manufacture. |
+| 12.28 · S26 P341–376 · Haruno then teacher | DB sighs, looks puzzled. DS probes. | S probes despite anxiety. U confirmation of staff news. |
+| 12.29 · S26 P425–448 · Yukino, then Yui | DB nods, unlocks and pushes bicycle. DS takes leave. | S nod under pressure. Leaves with bicycle. U exact audible answer. |
+| 12.30 · S26 P470–490 · Haruno | DB mirrors tilt, turns away. DS jokes then guesses. | S stall and conjecture on blocked route, face hot and voice rising. |
+| 12.31 · S26 P504–518 · Haruno near station | DB swallows, follows, looks down. DS calls back. | S calls after her despite discomfort. U full reference of earlier questions. |
+| 12.32 · S27 P14–25 · Hiratsuka by phone near Yui | DB steps away, looks round. DS asks before answerer speaks. | S immediate question cuts across answer. U how much Yui hears. |
+| 12.33 · S27 P40–52 · Hiratsuka by phone | DB clenches teeth, presses forehead. DS turns question back on teacher, gives reason softly. | S reproach. U how much of his complaint over her departure escapes. |
+| 12.34 · S27 P60–74 · Yui | DB studies face, walks, turns, runs. DS asks about going home, thanks. | A checks on Yui before hurrying away. U whose home, escort, extent of grief or independent measure of distance. |
+
+### Main01 · V13 · The competition
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 13.01 · V13 S10 P4–15 · Alone on route | DB runs round water, looks back. | S detours at run. Wet ground and pounding pulse, U usual pace. |
+| 13.02 · S10 P48–68 · Hiratsuka | DB rolls up clothes, knocks loudly, walks softly. | S composed entrance after run. U departure date. |
+| 13.03 · S10 P81–96 · Hiratsuka | DB waits, shakes head, reaches, bows. | S accepts familiar can after second offer amid office noise. U usual timing. |
+| 13.04 · S12 P131–148 · Hiratsuka | DB scratches head, crosses fingers. DS admits difficulty. | S speaks through alarm. U concealment from her. |
+| 13.05 · S12 P209–224 · Hiratsuka | DB swallows, clears throat, smiles. DS defends. | S defends her after catching breath over milky bitter coffee. U order. |
+| 13.06 · S13 P25–54 · Iroha | DB exhales, knocks, steps forward. NI cheers. | S prepares entrance by inward exhortation. U how confident he looks. |
+| 13.07 · S13 P137–158 · Iroha | DS accepts her refusal to intervene. DB rubs scalp, slides away. DS vague reply before she pulls his tie. | S stalls on why he persists. NI feels bad for involving her and thinks even an opening would not have got a clear answer out of him. U actual outcome without pressure. |
+| 13.08 · S13 P171–177 · Iroha | DB nods, head bobs. DS downplays damage. | S minimizes effect on tie. U cause of heat in chest. |
+| 13.09 · S13 P199–215 · Yukino and Iroha | DB pulls chair, blows, sips. DS probes. | S cools tea of unfamiliar scent in paper cup. U habitual blend. |
+| 13.10 · S13 P347–356 · Yukino with Iroha | DB opens fist, wipes palm. DS avows. | S speaks under strain, U visible perspiration to others. |
+| 13.11 · S17 P3–8 · After meeting | DB dons coat, leaves scarf loose, retraces steps. | S starts along usual route despite train day. Fatigue, loose scarf in cold. |
+| 13.12 · S17 P28–42 · Iroha | DB feeds coins, offers cans, sips. DS asks. | A offers choice. She takes red bean, he has sweet warm MAX. U forecast of success. |
+| 13.13 · S19 P24–33 · Kamakura | DB rolls, reaches under quilt. NI imagines relief. | S tries cat for relief, U cause of tired eyes. |
+| 13.14 · S19 P42–66 · Komachi | DB checks stove, portions rice, takes pork. DS thanks before eating. | A serves rice for two. S takes more pork. U stable hot pot preference. |
+| 13.15 · S19 P146–170 · Komachi | DB writes phone notes, opens browser. DS jokes, announces. | S records even uncertain leads. U actual use. |
+| 13.16 · S19 P177–205 · Morning rush, Yui | DB rushes meal, cycles, slips into shoes. DS quiet check. | S presses ahead on heavy legs. A seeks privacy to check on her. |
+| 13.17 · S21 P9–27 · Group, then Yui | DB coughs, hides cheeks, hurries, slows. DS invites. | S asks despite embarrassment, adjusts pace. U readiness from her response. |
+| 13.18 · S21 P176–190 · Yui | DS welcomes Tabasco, wants a little salad without tomato and cedes shrimp citing fullness. DB adds two or three shakes, taps phone, bolts lettuce carrying traces of tomato with eyes shut. | S improves pizza to his taste. E against wet pulp Yui likes. Relief after swallowing. U delivery to Komachi or shrimp aversion. |
+| 13.19 · S21 P211–230 · Yoshiteru and arrivals | DB passes puzzle, waves, bows. DS proposes shared care facility. | S shared joke then awkward greeting. U actual wish for facility. |
+| 13.20 · S21 P266–282 · Recruitment party | DB scans, gestures, bows, changes tables. DS seeks support. | A changes table. S asks for support, U privacy. |
+| 13.21 · S21 P318–341 · Four companions | DB closes eyes, exhales, bows, nods. DS thanks. | S thanks with Yui's cue at cuff. U later supplies. |
+| 13.22 · S22 P294–319 · Yoshiteru and Yui | DB pats shoulder, smiles. DS borrows kit. | S asks for camera. U use of manual. |
+| 13.23 · S22 P345–366 · Clerk and Yui | DB points, sweats, keeps to edge, types. DS orders. | S selects workstation then sits at edge despite warmth and screen. U usual choice. |
+| 13.24 · S24 P1–10, S25 P6–8 · Yui as observer | DB nods. OS types one-handed, adjusts blanket, adds own. | A adds own blanket and types one-handed. U recognition of pretense. |
+| 13.25 · S26 P6–27 · Yui | DB naps, rubs eyes, washes, slaps face. DS plays office role. | S uses mirror, cold water and office imitation after nap. U remedy for fatigue. |
+| 13.26 · S26 P144–158 · Helpers | DB checks field, packs. DS releases group, accepts relay. | S releases party while practice sounds fade. U exact timing. |
+| 13.27 · S26 P166–182 · Yukino | DB nods, looks, sits apart. DS teases. | S sits apart and teases, notices can design. U whether he would sit closer unasked. |
+| 13.28 · S26 P190–214 · Yukino | DS explains sauna sequence with relish to a baffled Yukino, later answers through scarf. DB peeks, nods. | NI E for a holiday at a leisure bath, especially with manga. RB sometimes tags along at his father’s expense. U a schedule or how much of this Yukino knows. |
+| 13.29 · S26 P223–237 · Yukino | DB rattles change, runs, hands over, sips. DS warns. | A reciprocal purchase, S drinks for warmth after run. U fixed order for her. |
+| 13.30 · S26 P409–431 · Tobe, Yui and Hayama | DS keeps explanation to Hayama deliberately short. Yui offers her own. The room sounds louder across the silence that Tobe breaks. | S declines food citing imminent departure. Tries to convey thanks through look and tone. U receipt by Tobe or any dislike of the food. |
+| 13.31 · S28 P39–73 · Helpers | DB looks, stalls. DS offers, defends messaging. | S defends tools for few contacts. U sticker use. |
+| 13.32 · S28 P83–98 · Four helpers | DB snaps fingers, uploads, sends draft, watches. DS checks. | S uses borrowed laptop for relay. U standing arrangement. |
+| 13.33 · S28 P151–173, S30 P12–25 · Classmates | DB frames, clicks, steps away. DS admires, objects. | I project, S attempts special angle with borrowed camera. U retained shots. |
+| 13.34 · S30 P137–154 · Yui and other school | DB reads, replies, hurries, bows. DS whispers. | S consults glossary, covers embarrassment with whisper. U how Yui found the wait. |
+| 13.35 · S30 P299–317 · Working group | DB returns computer, edges away, surveys. DS thanks. | S returns loan after test. U regular platform choice. |
+| 13.36 · S30 P334–376 · Yui and Haruno by phone | DB glares, indicates bench, steps back, covers phone. DS proposes meeting. | S tries to keep call private, then proposes meeting. U who hears which words. |
+| 13.37 · S32 P18–39 · Yui and Haruno | DB nods, drinks, shows phone. DS requests. | S asks despite catching breath. U settled confidence. |
+| 13.38 · S32 P100–112 · After discussion | DB sits, rises, smiles. DS defines. | S defines intent despite bitterness and lowered voice. U later agreement. |
+| 13.39 · S34 P38–61 · Hiratsuka | DB raises hand, follows, changes pace, nods. DS gives availability. | S matches pace and gives availability. U standing appointment. |
+| 13.40 · S34 P119–147 · Teacher and Yukino's mother | DB smiles, bows, taps steps, wipes forehead. DS apologizes. | S maintains manners through distress. U lasting injury. |
+| 13.41 · S34 P153–164 · Same adults | DB looks up, sighs, straightens, bows. DS excuses self. | S excuses himself. U words missed after decision. |
+| 13.42 · S34 P176–187 · Iroha | DB droops, turns back. DS reports briefly. | S gives news on way out. U whereabouts from bare desk. |
+| 13.43 · S34 P192–210 · Yukino | DB touches pull, slides door, sits, gestures. DS names errand. | S familiar seat despite cold handle and glare. U composure. |
+| 13.44 · S34 P229–246 · Yukino | DB averts, nods, reaches. DS repeats connector. | S tries to continue despite dry mouth, interrupted breath. U complete intention. |
+| 13.45 · S34 P247–272 · Yukino | DB lowers arm, exhales, rises, shuts door. DS checks. | S checks and leaves despite discomfort from light. U lock. |
+
+### Main01 · V14 · Two proms
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 14.01 · V14 S10 P59–70 · Komachi, recall of Yui | DS reassures Komachi about sleep. RB keeps drafting and erasing a message to Yui, falls asleep considering an in-person talk another day. | S postpones one communication, reluctant to contact her late. Deep sleep, roughly three hours by his reckoning. U usual sleep. |
+| 14.02 · S10 P108–151,175–181 · Komachi, cat nearby | DB sips, looks at clock, rises. DS agrees to treat. | A promises treat. U payment here. |
+| 14.03 · S10 P207–252 · Classmates | DB dresses, stalls, sends, nods. NI anime, books, Builders left after first island, protein, solo Aikatsu streaming plans. | S delays, sends message. Empty bag and free time. U proposed leisure carried through. See P247–252 on failed exercise routine. |
+| 14.04 · S10 P265–304 · On foot with bicycle | DB pockets hand, leans, pushes bike, buys drinks. | S uses funds despite cold fingers. U regular detour. |
+| 14.05 · S10 P314–345 · Yui by swings | DB gives tea, sits on fence, opens can one-handed. DS recalls falls. | A tea for Yui, S bitter coffee for self. Chain noise and memory incidental. |
+| 14.06 · S12 P83–110 · Saika and Yui | DB waves, reaches, freezes. DS invites. | S invitation, U completion of intended touch. |
+| 14.07 · S12 P182–217 · Games committee | DS explains fan terms, offers venue search. DB nods. | S recruits by clarifying karaoke. U site removed then. |
+| 14.08 · S14 P3–39 · Iroha, Yui and Yukino | DS offers help for tomorrow. He and Yukino address Iroha, who objects to being the interpreter. DS jokes about Japanese. DB sweats, sighs, leans away. | S hedges on availability when Iroha whispers a request for help on the day. She challenges his condition. U settled commitment. |
+| 14.09 · S16 P117–130 · Karaoke party | DB stands, gestures, sinks into sofa. DS toasts. | S leads toast with encouragement, then retreats. |
+| 14.10 · S16 P152–193 · Miura and group | DB winks, collects, pours cola, stops. DS clarifies. | A takes drinks duty. S postpones reply with cola in hand. |
+| 14.11 · S16 P256–290 · Hayama beside him | DB claps, waves stick, sips. DS jokes. | S waves stick until embarrassed by reminder. U own singing. |
+| 14.12 · S16 P297–311 · At Yui's house | DB stands looking around. NI contrasts homes. | S wears Oxford shirt and chinos earlier chosen by sister. U personal style. |
+| 14.13 · S16 P337–351 · Yui's household | DB leans away, flips, rubs shoulder. DS greets. | S consults recipe book amid barking and close company. U domestic routine. |
+| 14.14 · S16 P442–469 · Yui and mother | DS corrects Yui’s peanut answer aloud, praises flavor and crunch, asks about seasonality. NI has further corrections in mind. | E for Kōsui pears despite regional boasting. Family summer purchases by the box. S agrees to canned peach given availability, Komachi’s likely taste and his own amused approval. U personal buying. |
+| 14.15 · S18 P19–36 · Yui's kitchen | DB raises hand, joins preparation. DS warns. | A joins with ready base and glaze. U unaided baking. |
+| 14.16 · S18 P155–177 · Yui and dog | DB brushes on lap, twists. DS objects. | S attends to dog and objects to help amid fur and tickling. |
+| 14.17 · S18 P199–236 · Household at departure | DB eats, shifts box, hands over, waves. DS thanks. | A takes more at visible pleasure. U secret ingredient as fact. |
+| 14.18 · S20 P22–52 · At graduation | DB glares, shakes head, stretches, stops looking. | S stops watching as roll proceeds. U later contact. |
+| 14.19 · S20 P171–192 · Saika, Hayama and others | DB blows nose, returns pack. DS thanks. | S accepts tissues and explains tears. U pollen as cause. |
+| 14.20 · S20 P422–433 · Sound crew | DB tests playback, compares, labels. DS checks. | I sound work. S labels controls for three microphones. |
+| 14.21 · S20 P529–554 · Yukino | DB adjusts, stops, backs off, nods. DS suggests. | S adjusts then withdraws at sign of excess. U future ease. |
+| 14.22 · S20 P665–671,702–703, S22 P1–26 · Iroha and crew | DB checks earpiece, rolls back, cues, peers out. | I checks and cueing. S peers from small opening amid noise. |
+| 14.23 · S22 P73–84 · Yui | DB reaches, leans. DS proposes. | S proposes time for wish by refreshments. U routine drink. |
+| 14.24 · S22 P103–126 · Yui on dance floor | DB turns, bows, steps, supports. DS offers. | S formal invitation and support amid crowd. U other observers. |
+| 14.25 · S22 P137–164 · Iroha on return | DB lets go, returns, replaces earpiece. | I resumes sound at track change. S timing of parting. |
+| 14.26 · S22 P229–245 · Yukino, stage and headset | DS first answers to himself, then uses headset. DB starts low, raises fader as audience quiets, lowers gently at Yukino’s wave. | I sound duty. S timing. A practical cue. U her private meaning or his listening taste. |
+| 14.27 · S24 P21–31 · Yui | DB checks phone. DS thanks. | A takes over promised contact. U follow-through from checking phone. |
+| 14.28 · S24 P197–210 · Iroha at door | DB presses nape, sighs, leaves. | S uses interruption to leave. U intended completion. |
+| 14.29 · S24 P300–306 · Haruno | DB looks down, clicks tongue, runs after. | S pursues on stairs in indoor shoes. U planned pursuit. |
+| 14.30 · S24 P395–416 · Hiratsuka driving | DS questions, defers. DB looks out. | S allows detour. Smoke and road frame question. U route chosen independently. |
+| 14.31 · S26 P9–16 · Hiratsuka | DS declines. DB catches token, chooses 100 over 130 km/h for inexperience. Finds her loud, follows her advice, feels the hit, grins at her approval. | S feels obliged to bat, gets absorbed despite misses. Supports interest with 01.14. U voluntary return to the cages. |
+| 14.32 · S26 P17–28 · Hiratsuka | DB sits, takes coffee, shifts a fist away. | S accepts coffee, makes room on bench. U comfort from proximity. |
+| 14.33 · S26 P49–58,75–78 · Hiratsuka | DB grips can, twists away. | S turns away with can in hand amid smoke. U what she sees on his face. |
+| 14.34 · S26 P93–100 · Hiratsuka | DS accepts. DB follows, stops. | S agrees and follows. U actual meal. |
+| 14.35 · S27 P34–47 · Komachi before clerk | DS criticizes, praises. DB persists. | S brotherly inspection, approves overlong sleeves here. U general style. |
+| 14.36 · S27 P77–87 · Komachi | DB pats, points, grins. DS thanks. | S reassurance and thanks, U actual effect. |
+| 14.37 · S27 P137–148 · Yui | DB extends, receives, shakes hand. | A offers to take second bag, S feigns pain after misunderstanding. |
+| 14.38 · S27 P194–216 · Yui in park | DB drinks, nods. DS mentions losing track of time in a sauna and expounds on origins rapidly and quietly. Likes this pace of leisure occasionally, balks at daily. | S coffee. P195 allows Yui as the café au lait drinker, also at the straw at P211. P198 and S29 P22 establish his coffee. U his additions. |
+| 14.39 · S29 P15–23 · Yui | DB breathes in, slaps cheeks, drinks. DS admits showing off, tries again more directly. | S uses slap and bitter sip to break his delivery. U a black order or bitterness as a preference. |
+| 14.40 · S29 P109–123 · Yui | DB follows, stops, glances, waves, pedals. | A carries bag in basket until she takes it. S looks back once then pedals on. |
+| 14.41 · S32 P19–42 · Club project, remote contacts | DB looks, packs slowly. RB phones again. | S delays packing and phones for help. U normal call habits. |
+| 14.42 · S32 P116–124 · Yukino, then adults | DB smiles, whispers, straightens. | S confers quietly then addresses room. U assent by audience. |
+| 14.43 · S32 P144–152,174–178 · Sisters beside him | DB averts, shrugs, twists. | S evades touch and twists at a prod. U general response to teasing. |
+| 14.44 · S32 P233–244 · Mother and daughters | DB stalls, smiles, checks with hand. | S checks Yukino's hand at his shoulder while pressing her mother. U consent inferred from silence. |
+| 14.45 · S32 P298–309 · Yukino | DB walks, times speech. DS apologizes. | S times apology by passing train while walking bike. U choice of shared destination. |
+| 14.46 · S32 P325–343 · Yukino | DB climbs, signals, falls back, accelerates. | S adjusts stride with bicycle, hears footfalls. U willingness to part. |
+| 14.47 · S32 P347–360 · Yukino | DB stops, narrows eyes. | S pauses by streetlight for two cars, U actual need for delay. |
+| 14.48 · S32 P375–387 · Yukino | DB catches, sets stand, loses grip. | S checks her movement while managing stand, grip loosens. U force or consent. |
+| 14.49 · S32 P389–393 · Yukino | DB breathes, waits, rushes into reply. | S hurries reply after pause over traffic and wind. U reception beyond her answer. |
+| 14.50 · S32 P441–447,454–461 · Yukino | DS feigns pain, later exclaims at the weight of her request. DB takes hand after another tap, exhales after exclamation. | S reads her next tap with her forehead as protest, takes warmth as eloquent. U broader license to touch. |
+| 14.51 · S34 P30–45 · Yukino | DB tests twice, finishes coffee, catches key. | S tests door and catches warm key. U time held by giver. |
+| 14.52 · S34 P61–67 · Yukino | DB slides copy, shifts chair, turns page. | S shares copy despite narrow working space and awareness of scent. |
+| 14.53 · S36 P49–56 · Yukino at proposed site | DB stops, looks across, smiles wryly. | S checks surroundings, U final use from skyline and sand. |
+| 14.54 · S36 P73–95 · Yukino | DB photographs a kind of drink he seldom has. She has started hers. He holds out his untouched cup. She links arms for pictures. | A offers a subject to photograph. S calls for a retake, moves a little closer, takes and shows it despite shaking. One session. U any later use. |
+| 14.55 · S36 P208–221 · Yukino and expected arrivals | DB checks clock, waits, identifies. | A gives more time. U reason for delay from familiar footsteps. |
+| 14.56 · S36 P391–411,414–420 · Yukino then Zaimokuza | DS challenges hours, requests work. At a shortage volunteers to shop, asks Zaimokuza to help carry things, allows a stop. | A tries to redistribute work under fatigue. S asks a peer directly for help on his own errand. U transfer to him or completed shopping. |
+| 14.57 · S36 P438–461,512–527 · Yukino then boys | DS argues efficiency and expenses. NI admits speaking as an enthusiast. DB rises, steams quietly on the group break, wipes sweat, waves Tobe off in play. | E for sauna. Likely R taking opportunities with 13.28, supported by 14.38. U schedule, joking credential claim or reimbursement. |
+| 14.58 · S36 P551–606 · Friends by bench, then Yukino | DB leans, steps, extends hand. | S offers hand despite her readiness. U continued need. |
+| 14.59 · S38 P12–21,114–129 · Crew, then Yui | DB mutters, removes earpiece, runs. | I duties, S makes time at whisper then hurries back. |
+| 14.60 · S38 P165–171, S40 P1–25 · Hiratsuka | DB stumbles, falls, serves as backrest. | S joins awkwardly, supports amid heels and humming. U dance ability. |
+| 14.61 · S40 P63–82 · Teacher then crew | DB stands, shakes hands, bows, hurries. | S delays return to shake hands, then I microphone work. |
+| 14.62 · S40 P114–134 · Yukino | DB nods, turns back. DS accepts. | I accepts further tasks in sand. U actual sweep. |
+| 14.63 · S41 P12–24 · Yukino in room | DB processes in sequence, stops. | I processes invoices and receipts. S stops on interruption. |
+| 14.64 · S41 P31–50 · Yukino | DS offers transport, stalls on dinner. | A volunteers transport of bulky tea things. U next day's dinner. |
+| 14.65 · S41 P99–113 · Club | NI glad Yui is there, then uneasy at looks from Komachi, Iroha and Yui. DB drinks, looks away and seeks refuge in his cup under Yukino’s gaze. | S holds cup in both hands. Yui states the wish to stay close. U beverage preference or a lasting settlement. |
+
+### Main01 · V14.5 · Before and after the new term
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| 145.01 · V14.5 S11 P61–68 · Komachi with festival crowd | NI allows for delays. DB looks. | S watches amid possible delays, U missed shows. |
+| 145.02 · S13 P41–60 · Komachi and crowd | DB caught up in shouts, thrusts out arm, swings towel. Nods at Komachi’s declaration of enjoyment and takes the break she suggests. | S joins in, tires of prolonged crowding. Ringing and bass on leaving. Finds a corner even off the floor. U typical participation. |
+| 145.03 · S13 P142–147,177–183 · Tobe | DS offers payment. DB bows. | A offers to pay fourth drink. U cash transferred. |
+| 145.03a · S13 P210–224,243–263,278–282 · Komachi and others | DS names *Aikatsu!* on the second day of an earlier Tokyo Dome event. NI E for the opening and transitions. DB demonstrates folded arms before an imagined idol. | S performance. DS E when pressed for the pleasure of standing apart amid noise. Yukino urges listening. Compare 145.02. U actual review post, frequency or who books. |
+| 145.04 · S13 P315–330 · Iroha | NI distinguishes rules. DS asks. | S asks organizer about content. NI interest in rest area. U request to install one. |
+| 145.04a · S13 P354–384 · Yui as Yuipon, Iroha present | Komachi asks for an example. Yui leads call and response, gives an idol introduction. DS Hachiman mutters appreciation very quietly and rapidly, draws Iroha’s stare. | S more fluent about the performance at hand than the earlier concert. U what reaches each listener. |
+| 145.05 · S15 P40–62 · Friends and sister | DB whistles. DS introduces. | S performance amid pressure and tug. U advice Komachi will take. |
+| 145.06 · S15 P155–178 · Four girls walking | DB stops, laughs, walks. | S lingers at overlapping shadows. U repeat outing. |
+| 145.07 · S16 P21–28 · Iroha among classmates | DB stares, responds by eye, looks up. | S response by eye across company. U common reading. |
+| 145.08 · S16 P75–79,88–97 · Iroha | DB folds arms, raises can, shakes, hands over. | S birthday offer, demonstrates intact tab. U whether she drinks. |
+| 145.09 · S16 P112–123 · Iroha | DB bows, takes water, examines. | S accepts water in exchange for coffee. U consumption. |
+| 145.10 · S18 P7–16 · Iroha at bell | She calls the present a pretext and effectively settles the weekend. DB sighs and nods. DS hesitant answer to her departing back. | S responds with the plan already in place. NI thinks his answer cannot reach her. U receipt or independent initiative. |
+| 145.11 · S19 P14–34 · New classmates | RB fields small talk, times replies. | S timed replies under roll-order proximity. U habit beyond report. |
+| 145.12 · S19 P39–45 · Komachi | RB walks with sister, compares excitement. | S reported walking together, U her conduct with peers. |
+| 145.13 · S21 P14–25 · President Komachi | DB stays, watches. | A keeps company while others shop. U success of concealment. |
+| 145.14 · S21 P54–79 · Komachi | DS explains, asks after father. | S sounds like father to himself. U confidences beyond her account. |
+| 145.15 · S21 P350–367 · Iroha and Komachi | DB pauses, watches. DS praises. | S compliments cut short at tug. U sincerity of every flourish. |
+| 145.16 · S21 P398–418 · Iroha and Komachi | DB drinks, eats, prompts. | S tea and cookies in company. U individual preference from paper cup. |
+| 145.17 · S21 P450–462 · Iroha, Komachi present | DB recoils, shakes head, cracks neck. | S withdraws at voice near ear. U sister's interpretation. |
+| 145.18 · S21 P590–612 · Both juniors | DS announces, adds. DB looks away. | S reports trial class, U Yukino's attendance. |
+| 145.19 · S21 P616–634 · Yukino expected | DB reads terms, hurries. NI predicts seat. | S reads conditions despite time cost, A hurries back. U her location in advance. |
+| 145.20 · S23 P1–14 · Yukino | DS apologizes, explains. DB looks. | S apologizes in light of book and milk tea. U time she waited. |
+| 145.21 · S23 P38–47 · Yukino | DB rubs chin. DS asks for mercy. | S deflects unwelcome thought, U shared plans after school. |
+| 145.22 · S23 P56–63 · Yukino | DB coughs. DS names fallbacks. | S names alternatives including parents, rejects even brief employment by her family. U actual job. |
+| 145.23 · S23 P109–131 · Yukino | DS advises. DB nods, blows. | S blows on already cold coffee under embarrassment. U need to cool. |
+| 145.24 · S23 P185–200 · Yukino | DB sighs, accepts packet. | S takes packet cautiously. U immediate recognition of occasion. |
+| 145.25 · S23 P226–244 · Yukino | DS asks for custom. DB covers. | S asks about timing and covers cheeks. U settled custom. |
+| 145.26 · S25 P77–88 · Club gathering | NI compares spacing, reading pace. | NI comparison of space and pace. U usual reading speed. |
+| 145.27 · S25 P106–125 · Club | DS thanks. DB receives tea. | S receives tea, notes different vessels. Paper cup for Iroha. |
+| 145.28 · S25 P126–145 · Komachi as president | DB straightens, bows. DS greets. | S ceremonial greeting, U further unsaid address. |
+| 145.29 · S25 P146–166 · Iroha as president | DB looks, bows. DS requests. | S pointedly less formal appeal. U intended pun. |
+| 145.30 · S25 P178–189 · Both presidents | DB eases free. DS excuses. | S eases free of sleeve pull and defends sister. U privacy in company. |
+| 145.31 · S25 P190–205 · Club | DB turns pages of an unfinished paperback as usual, looks up. Yui adds snacks. Komachi pours under Yukino’s supervision. | R reading in shared space. NI notices old and new cups and expects the scent to persist through changes. U drinking here or future routine. |
+
+### Main01 · A02.06 · Advice about a brother
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| W2.01 · A02.06 B240–241 · Before club | NI counts remaining months, balks at starting study and brushes aside the thought of using free club time. RB stops by guidance to collect cram school leaflets. | S prepares even in the face of reluctance. U course, enrollment or company on the detour. |
+| W2.02 · B241–245 · Club | Yukino pours. Komachi intervenes about heat and recommends sweets. Her brand remark to Iroha concerns bottled tea. NI doubts his own palate for leaf grades. DB blows, sips cautiously, eats a rice cracker. DS praises. | RB cooler tea at home per Komachi. S enjoys this combination and values what he gets here regardless of heat or snack. Gives little guidance to the provider. U exact temperature or standing menu. |
+| W2.03 · B245–248 · Club | DB shares paper. NI faster for comparing together. Iroha favors a stylish campus. He feels advertising’s pull too. Yukino takes Yui’s laptop and passes it to him. NI resolves to close the open tabs at once. | S cooperates over searches that worry them both. U completion of every closure, general medium preference or institution. |
+| W2.04 · B249–252 · Juniors and seniors | Komachi and Iroha raise an election rivalry. NI feels pressure on both sides and from the other seniors. DB laughs hollowly to fill time, lets out a great breath at the knock. | S evades taking sides. NI grateful to the caller. U voting intention. |
+| W2.05 · B252–257 · Taishi | DB jiggles leg waiting for him to get on with it. DS instant baseball answer. NI comic marriage calculation. | S responds before the constraint emerges. Taishi wants flexibility to help care for Keika. Hachiman perceives nerves with Komachi and responds to his appeal. U actual club fit. |
+| W2.06 · B258–260 · Komachi and Taishi | DS speaks in unison with Komachi, teases about new starts. NI remembers abandoning his diary. DS asks about previous activity. | S pivots to serious inquiry. Soft tennis is Taishi’s answer. Guitar and protein are illustrations. U ownership or cause of the boy’s blush. |
+| W2.06a · B260–263 · Taishi and club | DS vetoes tennis, wavers at Yukino’s appeal to Saika’s happiness, proposes joining himself, gives way when she rules it out. RB asks Saika out and gets a busy answer. | S resists then allows consultation. NI resents demands on Saika’s time. Iroha supplies a skeptical reading of replies. U Saika’s intent or a completed outing. |
+| W2.07 · A02.06 B263–269 · Taishi and club | DS E favors a clear refusal. Yukino and Yui challenge his own ambiguity and reported initial refusals even when free. DS cites unwanted plans or interest waning on the day. | S uncertainty joke under pressure. U specific appointment. He imagines Hayama, Iroha means Tobe. NI shares distaste for that seniority game. |
+| W2.08 · B269–271 · Taishi | DB cuts in, rolls shoulders, motions toward corridor, shoos him off after talk. NI wants to spare him a public lecture and privately resists a suitor for Komachi. | A asks out of earshot, suggests Saki might mind his giving things up for her. DS promises contact. Taishi wants to give back. U wider confidentiality. |
+| W2.09 · B271–278 · Club | Yui suggests compatibility with older women, Yukino reports her mother likes him, Iroha suggests he likes younger girls. DS protests and insists Komachi suffices. | S banter. NI extravagant fondness for Yui’s mother, distinguishes fear from dislike about the Yukinoshita sisters. Takes in only part of Komachi’s plan. U age rule or why Yui reconsiders. |
+| W2.10 · B279–281 · Saki with siblings | DB waits at gate. DS starts explaining Taishi’s dilemma to Saki. Taishi interrupts. NI no express secrecy request. | S chooses quick explanation. U permission to disclose. Komachi takes the lead with Keika. |
+| W2.10a · B282–284 · Two families | RB Komachi complains of neglect and sudden use of a lint roller. Reports watching *Pretty Cure* and playing along. He places it in the past. She adds tutoring, cooking together and helping others. | S eliciting praise in return from Keika. NI even jokes about inventing merits. U current routine or accuracy of each boast. |
+| W2.11 · B284–285 · Kawasaki and Hikigaya siblings | DB answers Komachi’s cough with his own and signals. Keika praises Taishi’s tennis. Hachiman nudges Taishi, argues from sibling pride and privately looks to Saika for details. | A joins the plan, then presses on his own. Nationals is Taishi’s ambition. U Saki’s assent, care arrangements or enrollment. |
+| W2.12 · B286–287 · Komachi | DB poses, follows slowly, catches up. DS promises to show a better side. She asks for more than one year. | S performance and promise. NI wants to savor their last school year together. U actual fulfillment. |
+
+### Main01 · A04.07 · Tea and council work
+
+| Observation, locator and company | Evidence and circumstance | Use and limit |
+|---|---|---|
+| W4.01 · A04.07 S32 P20–39 · Iroha, then Yukino | NI wants to observe small changes in the time left. Iroha’s sameness reassures, their silent exchange flusters him. DB shakes head, shivers, sits up. | S answers formally when called, thanks Yukino for tea. U actual chill. |
+| W4.02 · S32 P76–94 · Yui and group | NI reassured by help and others’ approval. Expected apple. Delights in crisp pastry, peach and melting sweetness. DS praises. DB bites again, nods, finishes, drinks tea. | E approval of this pie. NI doubts it matches a shop’s on taste alone. Knowing what it cost Yui to get here heightens enjoyment. One tasting. |
+| W4.03 · S32 P109–135 · Iroha and others | DS declines Iroha’s offer to interpret, claims a qualification. DB nods when asked if Komachi sets the standard. DS protests Iroha’s judgment of his tastes. NI comic reversal. | S sibling invention and defense. U stable taste or Iroha’s aim in tugging his sleeve. |
+| W4.04 · S32 P137–161 · Club | DB sips, looks to Komachi. DS extravagant praise of pie with cooled tea. NI reads Yui and Yukino’s looks as pressure to choose. | S deliberate evasion. Komachi assists. The girls plan to bake together. U ranking or literal temperature preference from this performance. |
+| W4.05 · S32 P162–176 · Club | NI remembers Iroha’s competence with chocolate. DS praises Komachi’s cooking, credits her with regular housework and meals for him. She agrees and jokes about feeding him. | RB regular provision. S credit in company. U standing preference between cooks. |
+| W4.06 · S32 P186–201 · Iroha | DS again declines interpretation. NI doubts ability to check it, considers home, bath and bed. DB starts to rise, hesitates to shake her off. | S asks at change of face when she lets go and takes phone out. U contents of phone. |
+| W4.07 · S32 P216–224 · Komachi and club | DB recoils at Iroha’s approach, covers with cough. DS explains to Komachi that events are the council’s responsibility. The club usually assists. | S corrects impression. NI considers a production analogy, cut off by Iroha’s sigh. U change of view. |
+| W4.08 · A04.07 S32 P243–257 · Yui and Yukino | NI enjoys the trio’s sounds amid lingering tea and pie aromas. DB aligns papers, checks phone, jumps up. | A breaks off at Komachi’s urgent appeal. U full circumstances or current game choice from his guess about the alert. |
+| W4.09 · S32 P263–287 · Council room | DS says Komachi looks fine. DB about to leave, hears lock, turns to Iroha. She predicted his response to pressure on Komachi and challenges his claim he would help her too. | S limits offer, objects to method. NI thinks he ends up helping despite complaints. U actual hours from his comic comparison or necessity of the lock. |
+| W4.10 · S32 P288–301 · Sister and council | DS tells Komachi to rest, takes over. DB pats shoulder, sits, scans. She perks up and supplies coffee after he says anything will do. | A under constraint. NI puts her welfare first and acknowledges obligation over prom. S asks about work and other officers. U personal drink choice or standing role. |
+| W4.11 · S32 P324–341 · Juniors | DS proposes marking trouble for mental preparation, spots ball games quickly. NI considers allocating effort. RB repeated deadline scrambles. DB leans toward Komachi. | S singles out risks. Iroha’s proximity distracts him, Komachi’s reassures. U lasting benefit. |
+| W4.12 · S32 P375–392 · Juniors | DS explains fairness, proposes captains make rules given expertise and possible complaints. Weighs open entry against administration and getting acquainted. Iroha intends to consult Hayama. | S imitates Hayama then Tobe, second better received by Iroha. U effect on decision or implementation. |
+| W4.13 · S32 P412–456 · Visitors at council | NI expected a break. Iroha eats pie over work. Komachi makes coffee. He too has exams, the reason given to spare the visitors. DS promises a quick return. | S seeks relief from interruptions. A wants to avoid imposing on Yukino and Yui. U timing or another helping for him. |
+| W4.14 · S32 P480–499 · Iroha at council, next day at club | DS explains attraction of the forbidden, questions her extension to wanting another’s things. DB turns to papers. RB next day confirms review finished P493. | S returns to work. S sips on another occasion before Iroha appears. U deliberate test or elapsed work time. |
+| W4.15 · S32 P523–538 · Iroha in club and in confidence | DB reaches, tastes, shakes head. DS involuntary praise. NI butter, sweetness, moist softness and fit with tea. RB earlier tasting. | A accepts at apparent prompt. E this financier. Likely R declining her whispered interpretation across two days with W4.03 and W4.06. U intended message. |
+
+### Main01 · What can recur
+
+He can sit with other readers under an obligation to attend and still have chosen a particular book. The books from his bag in 01.09 alone would be poor evidence. The return to reading at 01.16 and the borrowed manga at 02.04 are much better. The person who likes that occupation can also find someone else's manuscript hard going, keep a commitment to read it and pay for the late night in class (01.19). Never infer an unobserved verdict on a manuscript from his willingness to take it home.
+
+In 02.33 the crowd is objection enough. In 05.26 it matters whether people keep their places and whether they make a display of enjoying themselves. At a later concert he joins in and also enjoys the possibility of standing apart. The later evidence increases the number of ways he might take pleasure in an outing. It cannot supply a decision about joining one at an earlier horizon.
+
+Let a refusal retain its object. In 05.29 the teacher names her own difficulty with tomato. Look to 07M.06 for his at home and to 13.18 for his reason when Yui serves salad. There he both asks for omission and swallows traces. A refusal of the wet pulp, a wish to avoid fuss, a response to encouragement and the ability to eat some can all be relevant. Only the first and last are clear from the act and his own account. Neither justifies a comprehensive rule about sauces.
+
+For a supper invitation, start with the terms and the person. In 05.23 he has an argument for eating alone even as he takes pleasure in a shared lunch. In 09.20–22 a companion can change both the plan and the food. In 105.09 he can do the choosing for two and give them different orders. His interest in ramen survives all three comparisons. A claim that he eats it on all three occasions would be wrong.
+
+An offer can be strong evidence of initiative even when it gets him nowhere. Keep the cost and the hoped-for company together at 06S.14 and 11.08. A serious resistance to the prospect of a task can sit alongside volunteering to do it for a particular person. At W2.06a and W2.07 in their own story, ask whether he is trying to secure time with Saika or trying to keep from giving an answer himself. The clarity he wants from others is a poor guide to what he supplies under scrutiny.
+
+## Continuation for other settings
+
+See [Ordinary2](Ordinary2.md) for Ketsu and subsequent separate works. For an individual section reviewed from a first proposal, see [OrdHistory](OrdHistory.md). The shared key above applies in both parts. No knowledge or event passes across a continuity boundary by sharing this key.

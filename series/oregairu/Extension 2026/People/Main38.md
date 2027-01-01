@@ -14,7 +14,7 @@ continuity: Numbered novels
 source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placement
 temporal_boundary: "V06 S10 through S40, the cultural festival in class 2-F"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -27,7 +27,7 @@ This is the boy who serves as **class representative of 2-F** during the cultura
 
 ### The chair left vacant
 
-When Hina Ebina puts her proposal for the class musical before her classmates, Hachiman folds his copy away well short of the end. As most of the class finish reading, Hayama speaks up. The boy whose job Hachiman thinks this should be is quite still, apparently frozen. To Hachiman he is an innocent unprepared for this kind of material. The disruption in the room makes the reaction intelligible well beyond the case of one boy. There is a hesitating invitation to make suggestions. It could almost be a return of the representative to the business of the class. The secure voice just before it is Hayama's, and Hayama is again the one who proposes playing for laughs and announces the decision. Hayama is the likelier speaker of the intervening invitation too. There is no firm evidence of a change (S10 P17–36,42–53).
+When Hina Ebina puts her proposal for the class musical before her classmates, Hachiman perseveres for a while, stops reading at a pair of disconcerting references and folds his copy away. As most of the class finish reading, Hayama speaks up. The boy whose job Hachiman thinks this should be is quite still, apparently frozen. To Hachiman he is an innocent unprepared for this kind of material. The disruption in the room makes the reaction intelligible well beyond the case of one boy. There is a hesitating invitation to make suggestions. It could almost be a return of the representative to the business of the class. The secure voice just before it is Hayama's, and Hayama is again the one who proposes playing for laughs and announces the decision. Hayama is the likelier speaker of the intervening invitation too. There is no firm evidence of a change (S10 P17–36,42–53).
 
 The boy has another opportunity to lead a meeting. Shizuka Hiratsuka, a teacher with a class to start, has just settled a long dispute over the male seat on the festival committee by giving it to the absent Hachiman. He objects on his return. She reminds him of his supposed willingness to do anything. He had indeed told Saika Totsuka that he would take whatever was left. The remaining question of the female representative carries over until after school. Now the boy in glasses is at the teacher's desk (S14 P24–39,72–105).
 
