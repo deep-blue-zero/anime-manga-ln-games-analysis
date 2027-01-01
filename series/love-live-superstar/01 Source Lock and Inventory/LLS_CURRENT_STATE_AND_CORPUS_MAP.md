@@ -59,6 +59,8 @@ supplemental_execution:
 
 **Phase A · Reconciled television edition** · 2026-12-26 · Japanese television S1E01–S3E12 only, full spoilers
 
+**Editorial revision in preparation** · 2027-01-01 · A revision of this edition for clarity, planned as version 1.2, is being made in these same files. It changes wording only. Until it is complete, some files carry the revised text and others the version 1.1 text, and the inventory and freeze describe version 1.1. For the complete accepted edition read [version 1.1 at its own revision](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/tree/7927e379263916ced42dddfc474e8f8bd4e2447b/series/love-live-superstar).
+
 [Guide to the edition](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_RELEASE.md) · [Read the full essay](../08%20Full-Series%20Synthesis%20and%20Release/core_synthesis_documents/LLS_TELEVISION_SYNTHESIS.md) · [Find a person](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_RELEASE.md#people) · [Fourteen studies](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_RELEASE.md#fourteen-studies) · [What changed](../08%20Full-Series%20Synthesis%20and%20Release/comparative_reference/LLS_CROSS_READING.md)
 
 Who gets to decide what would help a friend? Chisato asks Natsumi what she would like to do with a day off. When Keke goes home to Shanghai, Kanon decides that everyone should go. What does that ask of Margarete and Tomari? By graduation six singers are already choosing how hard to practice without the five who started the club. The full essay follows the question through all three years. The guide also opens directly to a person, a performance or a disputed claim.
