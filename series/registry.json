@@ -594,7 +594,9 @@
       "canonical_entrypoint_status": "PRESENT_VERIFIED",
       "materialization_status": "PRESENT_REVIEWED",
       "migration_scope": "G5_T03_FURINA_MONOGRAPH_V1_COMPLETE",
-      "authority_status": "GIT_PRIMARY"
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Versioned Genshin Impact game project with separate story and character missions; it also holds Furina V1, an independent single-character monograph corpus bounded to game version 7.0.0."
     },
     {
       "series_id": "girl-meets-rock",

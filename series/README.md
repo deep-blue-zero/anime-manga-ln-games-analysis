@@ -14,7 +14,7 @@ The final G7 materialization and sealed epoch-1 migration scope contain these se
 - [`blue-archive/`](blue-archive/) — BLUE ARCHIVE
 - [`classroom-of-the-elite/`](classroom-of-the-elite/) — Classroom of the Elite
 - [`gakuen-idolmaster/`](gakuen-idolmaster/) — Gakuen Idolmaster
-- [`genshin-impact/`](genshin-impact/) — Genshin Impact
+- [`genshin-impact/`](genshin-impact/) — Genshin Impact — Versioned Genshin Impact game project with separate story and character missions; it also holds Furina V1, an independent single-character monograph corpus bounded to game version 7.0.0.
 - [`girls-band-cry/`](girls-band-cry/) — Girls Band Cry
 - [`henshin-metamorphosis/`](henshin-metamorphosis/) — Henshin - Metamorphosis
 - [`idoly-pride/`](idoly-pride/) — IDOLY PRIDE
