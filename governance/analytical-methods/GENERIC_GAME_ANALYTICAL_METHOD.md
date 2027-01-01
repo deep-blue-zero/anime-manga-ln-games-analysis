@@ -3,13 +3,14 @@ title: Generic Source-Bounded Game Analytical Method
 artifact_id: GENERIC_GAME_ANALYTICAL_METHOD
 artifact_type: generic_game_analytical_method_reference
 artifact_role: reusable_corpus_level_analytical_reference_method
-version: "1.0"
+version: "1.1"
 status: canonical
 scope: source-bounded analysis of game narratives, including live-service intake, branching and variant state, and extracted game data, and new-project method bootstrap
 authority_scope: this_reusable_reference_only
 adoption: opt_in
 project_local_authority: false
 created: 2026-10-24
+last_updated: 2026-12-31
 maintainer: Claude + user
 source_boundary: "Methodological reference only; no series findings or primary-source evidence"
 do_not_use_as_current_authority: false
@@ -110,6 +111,8 @@ Source class and **narrative function** are separate axes. Classify each source'
 Every witness records: build or version, region, language, platform, acquisition and verification references (including any upstream extraction repository and commit), immutable source hashes, capabilities, limitations, admission scope, and analysis horizon. Bind them in a source lock under a corpus alias. Once published, an alias never changes its target; a changed corpus receives a new alias with an explicit crosswalk. Keep local paths out of Git.
 
 The source lock freezes source identity and provenance, not interpretation. Version it: a minor increment for bounded additions, a major increment for a new era or a changed extraction method. Each increment records added, removed, and changed identities, count deltas, affected claims, and artifacts needing revision. Record the delta before moving any locator. No document calls itself current without naming its source lock. A re-upload, a copy, or a file rename is not a source delta.
+
+When another agent or workspace produced the extraction, a project may adopt the [game source intake contract](../source-policies/GAME_SOURCE_INTAKE_CONTRACT.md), which states what the handover must carry and how a named scope of it is accepted.
 
 ## 6. Language witnesses
 
@@ -589,6 +592,7 @@ Also compare a reading from a fan transcript with one from native data for the s
 - [Medium and inspection-lane routing policy](../source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md): lanes and reference methods by medium.
 - [Project initiation and architecture policy](../source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md): Section 12.4 on games and branching narratives.
 - [Analytical handoff contract](../source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md): Section 4 on live-service boundaries.
+- [Game source intake contract](../source-policies/GAME_SOURCE_INTAKE_CONTRACT.md): acceptance of extractions produced outside the project.
 - [Generic novel method](GENERIC_NOVEL_ANALYTICAL_METHOD.md): prose-reading discipline for game text.
 - [Generic continuous-AV method](GENERIC_CONTINUOUS_AUDIOVISUAL_ANALYTICAL_METHOD.md): cutscenes, music videos, runtime capture, and live footage.
 - [Generic character reconstruction method](GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md): Section 22, game and live-service sources.
