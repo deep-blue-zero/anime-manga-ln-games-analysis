@@ -3,7 +3,7 @@ series: WUWA
 artifact_type: analytical_method
 scope: TITLE_WIDE
 source_boundary: "Versioned Wuthering Waves game evidence; current bootstrap anchored to source 3.6.0"
-generation: V0.2
+generation: V0.3
 status: canonical
 release_state: mutable_active
 supersedes: []
@@ -18,6 +18,8 @@ do_not_use_as_current_authority: false
 This method governs literary, character, relational, institutional, audiovisual, and longitudinal analysis of *Wuthering Waves*. It is designed for a live-service game whose evidence is distributed across story flow, profile/archive material, messages, localization witnesses, voice performances, audiovisual staging, patch chronology, and technical identity systems.
 
 It does not require every analytical operation to produce the same artifact set. It requires every claim to have a clear scope, source boundary, authority state, evidentiary route, and revision behavior.
+
+The project has a story mission and a character mission. The story mission reads the game in order and asks what the work does. The character mission studies people across a stated horizon and builds bounded models from accepted analysis. This method governs both. The [longitudinal architecture](WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#two-missions-one-evidence-base) states how they share evidence, what each may claim and how a finding passes from one to the other. Work in one does not count as coverage in the other.
 
 ## Core commitments
 
@@ -95,15 +97,15 @@ Git artifacts should preserve exact evidence IDs, text keys, source locators, Dr
 ## Analytical workflow
 
 1. Resolve the WUWA current-state map and source boundary.
-2. Choose a bounded analytical unit: character, quest/arc, relationship, institution, motif, performance question, or longitudinal claim.
-3. Route through the narrowest Drive evidence package capable of supporting the work.
+2. Choose a bounded analytical unit: a causal story block, character, relationship, institution, motif, performance question, or longitudinal claim. A story block is chosen from the structure of the story and must be closed under the [narrative protocol](WUWA_NARRATIVE_DEEP_READING_PROTOCOL.md#story-unit-the-causal-block). A character unit is the set of contexts for one person at a stated horizon; a pair uses one set for each person.
+3. Route through the narrowest Drive evidence package capable of supporting the work. For a first sequential reading of a story block the order is reversed: read the complete accepted source of the block, and leave Git syntheses, claim ledgers and character bridges [closed](WUWA_NARRATIVE_DEEP_READING_PROTOCOL.md#withheld-material-and-exposure).
 4. Audit identity and chronology before interpreting behavior.
 5. Read the relevant source sequence in context, not as isolated quotations.
 6. Separate source finding, machine measurement, human observation, inference, and speculation.
 7. Draft claims with counterevidence and extrapolation limits.
-8. Update the canonical topical home instead of creating a near-duplicate synthesis.
-9. Update required indexes, ledgers, current-state records, and revision controls in the same Git change.
-10. Run a fidelity or rival-reading check before calling a reconstruction usable.
+8. Update the canonical topical home instead of creating a near-duplicate synthesis. A story block writes its results to the story ledger first.
+9. Update required indexes, ledgers, current-state records, and revision controls in the same Git change, as listed for that kind of work in the [update transactions](WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#update-transactions). A story block leaves the five title ledgers and the packets to the next checkpoint.
+10. Run a rival-reading check before accepting an interpretation, and a named class of [check or test](WUWA_CHARACTER_RECONSTRUCTION_PROTOCOL.md#phase-13--checking-and-testing) other than `integrity_check` before calling a reconstruction usable.
 
 ## Authority states
 
@@ -130,3 +132,7 @@ Git history records that wording changed. A claim-revision ledger records why th
 ## Proportionality rule
 
 Architecture follows recurring analytical need. Do not make every character imitate Cartethyia's artifact count. Split a responsibility into a standalone document only when it accumulates enough evidence, supports repeated retrieval, or benefits from independent revision.
+
+## Revision history
+
+- 2026-12-31: V0.3. Named the two missions. Defined the story unit by reference to the narrative protocol, reversed the reading order for a first story reading, and tied same-change updates to the kind of work.

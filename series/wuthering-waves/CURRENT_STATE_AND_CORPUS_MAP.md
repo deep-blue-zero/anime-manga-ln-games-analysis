@@ -13,6 +13,8 @@ do_not_use_as_current_authority: false
 
 # Wuthering Waves — current state and corpus map
 
+> **A first story reading is done from packets.** This page describes later parts of the story. [Agent Routing, section 6](../../governance/AGENT_ROUTING.md#6-mandatory-first-read-order) asks everyone who does project work to read it in full, except detached participants who work from a packet. The reading team (reader, principal, specialist and reviewer) therefore works from [packets](00%20Frameworks%20and%20Methods/WUWA_NARRATIVE_DEEP_READING_PROTOCOL.md#launch-packet), and the integrator who prepares them reads this page. If you are to join such a team and have no packet, ask the integrator for one before you read on. If you work in the repository instead, read the whole page and record what it disclosed.
+
 This is the canonical first read for the Git-side Wuthering Waves analytical corpus.
 
 ## Authority split
@@ -30,6 +32,23 @@ See:
 - `00 Frameworks and Methods/WUWA_EVIDENCE_ROUTING_AND_AUTHORITY.md`
 - `01 Source Lock and Inventory/WUWA_DRIVE_EVIDENCE_RELEASE_POINTER.md`
 - `07 Evidence and Indexes/WUWA_DRIVE_GIT_CROSSWALK.md`
+
+## Two missions and where each stands
+
+The project has a **story mission**, which reads the game in order and asks what the work does, and a **character mission**, which studies people across a stated horizon and builds bounded models of them. The [longitudinal architecture](00%20Frameworks%20and%20Methods/WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#two-missions-one-evidence-base) says how they share evidence and what each may claim. Neither waits for the other to cover the whole title, and work in one does not count as coverage in the other.
+
+The character mission is far advanced and the story mission has not begun. **Story blocks accepted: 0.** The eighteen packets and the Chapter II audiovisual reconciliation are not sequential story readings and give no story coverage.
+
+| Field | Present value for the title |
+|---|---|
+| `source_current` | Pinned 3.6.0 lock, used by all packets. No story scope has been accepted ([block register](01%20Source%20Lock%20and%20Inventory/WUWA_STORY_BLOCK_REGISTER.md)) |
+| `story_current` | `NONE` |
+| `character_current` | Eighteen packets at 3.6.0; by person in the [character index](07%20Evidence%20and%20Indexes/WUWA_CHARACTER_INDEX.md#qualification-and-currentness) |
+| `reconstruction_current` | Readable model, JSON package or both for each packet; by person in the character index. In four packets the two disagree or belong to different generations (queue rows Q5 and Q10) |
+| `validation` | Constraint probes with recorded results in eight packets; probes without results in ten. No withheld or prospective test exists |
+| `modality` | By packet, below. For the story mission: none inspected |
+
+No field advances another. The [architecture](00%20Frameworks%20and%20Methods/WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#currentness-by-scope) defines them.
 
 ## Current analytical generation
 
@@ -59,7 +78,7 @@ A bounded multi-character scene-level audiovisual pass over the complete 1080p60
 
 Cartethyia combines her imported **V0.2 analytical baseline** (monograph, relationship/state ledger, speech/voice/performance profile, claim/counterevidence ledger, claim-revision ledger, compiled model, model-fidelity check) with her twelve-document **CARTETHYIA_PRE_AV_REBUILD_V0_1** packet (`04 Character Analysis/Cartethyia/WUWA_CARTETHYIA_CURRENT_STATE.md`), reconciled against `WUWA_RINASCITA_CH2_SHARED_AV_V01` (`27/33` Chapter II EN scene-AV targets + `29`-moment / `116`-render four-dub calibration; `759/786` solo lines and `6` optional/non-main-story targets open). Her retired older ordinary-life profile remains `historical_legacy` under `04 Character Analysis/Cartethyia/90 Legacy and Superseded/`.
 
-Augusta (`04 Character Analysis/Augusta/WUWA_AUGUSTA_CURRENT_STATE.md`, `19/32` Chapter II scene-AV targets + `8/605` four-dub solo lines + `332` source-crosschecked validation checks) and Iuno (`04 Character Analysis/Iuno/WUWA_IUNO_CURRENT_STATE.md`, `21/39` Chapter II scene-AV targets + `8/540` four-dub solo lines + `612` source-crosschecked validation checks) likewise hold `canonical` status within their declared 3.6.0 / Chapter II boundaries while keeping unreviewed lines and targets explicitly open.
+Augusta (`04 Character Analysis/Augusta/WUWA_AUGUSTA_CURRENT_STATE.md`, `19/32` Chapter II scene-AV targets + `8/605` four-dub solo lines + `332` integrity and source-join checks) and Iuno (`04 Character Analysis/Iuno/WUWA_IUNO_CURRENT_STATE.md`, `21/39` Chapter II scene-AV targets + `8/540` four-dub solo lines + `612` integrity and source-join checks) likewise hold `canonical` status within their declared 3.6.0 / Chapter II boundaries while keeping unreviewed lines and targets explicitly open.
 
 ### Partial-AV Chapter II and Pre-AV Character Packets (`status: active_provisional`)
 
@@ -78,6 +97,8 @@ Read in this order for new analytical work:
 5. the relevant character or story evidence bridge in Drive;
 6. the narrowest current Git analytical artifact capable of answering the question.
 
+**In a first story reading** the integrator follows this order, and the reading team works from packets, as the notice at the top of this page says.
+
 Character reconstruction is governed by:
 
 - `WUWA_CHARACTER_RECONSTRUCTION_PROTOCOL.md`
@@ -89,13 +110,15 @@ Sequential story analysis is governed by:
 - `WUWA_NARRATIVE_DEEP_READING_PROTOCOL.md`
 - `WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md`
 
+The architecture also governs how the two missions are reconciled, when a checkpoint is written and when a synthesis may begin.
+
 All 18 current packets carry `do_not_use_as_current_authority: false` (`3` `canonical`, `15` `active_provisional`) and retain their actual modality coverage. Missing AV alone does not disqualify a text/machine-audio model, and `canonical` status within a declared boundary does not erase open modality gates.
 
 For the next authorized substantive story reading, the [standing team](00%20Frameworks%20and%20Methods/WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#standing-team-for-a-narrative-unit) reconciles its findings in the existing [narrative closeout](00%20Frameworks%20and%20Methods/WUWA_NARRATIVE_DEEP_READING_PROTOCOL.md#closeout).
 
 ## Project-initiation state
 
-The existing Git-native bootstrap already supplies the canonical analytical method, synthesis architecture, and the five longitudinal artifacts required by that architecture. This declaration records their verified present state for imported character deep readings under the current initiation policy. It does not claim completed title-wide sequential analysis, claim unperformed audio/AV review, or authorize a new source acquisition.
+The existing Git-native bootstrap already supplies the canonical analytical method, synthesis architecture, and the longitudinal artifacts required by that architecture: the five title ledgers and, since 2026-12-31, the story ledger and the story block register. This declaration records their verified present state for imported character deep readings under the current initiation policy. It does not claim completed title-wide sequential analysis, claim unperformed audio/AV review, or authorize a new source acquisition.
 
 ```yaml
 project_initialization:
@@ -110,23 +133,36 @@ project_initialization:
     - 03 Longitudinal Ledgers/WUWA_WORLD_AND_FACTION_LEDGER.md
     - 03 Longitudinal Ledgers/WUWA_CHRONOLOGY_LEDGER.md
     - 03 Longitudinal Ledgers/WUWA_OPEN_QUESTIONS_LEDGER.md
+    - 03 Longitudinal Ledgers/WUWA_STORY_LEDGER.md
+    - 01 Source Lock and Inventory/WUWA_STORY_BLOCK_REGISTER.md
   sequential_analysis_lock: OPEN
+  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
 ```
 
-`SEQUENTIAL_ANALYSIS_LOCK = OPEN` records this verified governing infrastructure. Narrative-unit work continues to require the canonical narrative deep-reading protocol, exact source scope, and its same-change closeout. The chronology and world/faction ledgers contain bounded findings and explicit gaps; initialization is not a claim of complete story coverage.
+`SEQUENTIAL_ANALYSIS_LOCK = OPEN` records this verified governing infrastructure. It means that the governing files exist. **It authorizes nothing**: no reading, no source acquisition and no character work. Each run needs the owner's own [recorded authorization](00%20Frameworks%20and%20Methods/WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#operating-both-missions), which names the exact scope. Narrative-unit work continues to require the canonical narrative deep-reading protocol, exact source scope, and its same-change closeout. The chronology and world/faction ledgers contain bounded findings and explicit gaps; initialization is not a claim of complete story coverage. The story ledger and the block register contain contracts, one open request and no results.
+
+## Admission queue
+
+One queue serves both missions. The owner sets the order, and one block or authorized range is active at a time. An entry is preparation or a proposal, never permission.
+
+| Entry | Asked for by | What each mission takes from it | State | Missing | Next owner |
+|---|---|---|---|---|---|
+| First main-story block, from the opening of Chapter I | Story mission | Story: the first entering and exit state. Character: verified sequences for the people in it, once the reading is frozen | `NOT_READY` | An ordered Chapter I quest list, a verified opening unit, and a block manifest that passes the acceptance test | The owner, to ask for the preparation; then the source agent, a source reviewer, and the owner again for the run. The [request](01%20Source%20Lock%20and%20Inventory/WUWA_STORY_BLOCK_REGISTER.md#request-the-first-main-story-block) states the checks |
+
+Known work on accepted packets is kept in the [revision queue](07%20Evidence%20and%20Indexes/WUWA_CHARACTER_INDEX.md#revision-queue) of the character index. A bounded study of material that is already accepted and admitted takes no place here.
 
 ## Corpus architecture
 
 | Layer | Current role | State |
 |---|---|---|
-| `00 Frameworks and Methods` | Governing analytical and reconstruction protocols | populated, canonical V0.1 |
-| `01 Source Lock and Inventory` | Git-side source boundary and Drive pointers | populated, canonical V0.1 |
-| `02 Sequential Readings` | Quest/arc/event deep readings | contract present; no readings yet |
-| `03 Longitudinal Ledgers` | Cross-reading state, relationship, chronology, world, and uncertainty infrastructure | initialized, active provisional |
+| `00 Frameworks and Methods` | Governing analytical and reconstruction protocols | populated, canonical; each file states its generation |
+| `01 Source Lock and Inventory` | Git-side source boundary, story block register and Drive pointers | populated; each file states its status and generation |
+| `02 Sequential Readings` | Story block readings with their attached records, and checkpoints | contract present; no readings yet; story blocks accepted: 0 |
+| `03 Longitudinal Ledgers` | Cross-reading state, relationship, chronology, world, and uncertainty infrastructure; the story ledger for results of accepted blocks | initialized, active provisional; story ledger without rows |
 | `04 Character Analysis` | Character syntheses, reconstruction profiles, models, audits, and bounded visual-design profiles | all 18 character packets current (`0` `draft_noncurrent`): 3 `canonical` (`Cartethyia`, `Augusta`, `Iuno`) + 6 `active_provisional` partial-AV Chapter II packets (`Brant`, `Cantarella`, `Phoebe`, `Qiuyuan`, `Shorekeeper`, `Zani`) + 9 `active_provisional` text/machine-audio packets (`Changli`, `Jinhsi`, `Luuk Herssen`, `Yinlin`, `Sigrika`, `Chisa`, `Lynae`, `Aemeath`, `Denia`); 18-character V0.2 static visual layer `active_provisional` |
 | `05 Specialist Synthesis` | Recurring thematic/institutional/media questions | not instantiated until justified |
 | `06 Full-Series Synthesis` | Release-bounded title-level synthesis | not instantiated; live-service title incomplete |
-| `07 Evidence and Indexes` | Character discovery, claim routing, Drive/Git crosswalk | populated, canonical/active |
+| `07 Evidence and Indexes` | Character discovery, qualification, currentness and revision queue; claim routing; reconciliation between the missions; Drive/Git crosswalk | populated, canonical/active |
 | `08 Audits and Manifests` | Bootstrap, corpus, authority, and analytical audit records | populated |
 | `90 Legacy and Superseded` | Materially distinct retired analysis | instantiated within Cartethyia for the owner-retired older ordinary-life profile |
 
@@ -134,12 +170,16 @@ The absence of an empty directory is intentional. Git does not need symmetry-onl
 
 ## Current analytical priorities
 
-1. Maintain the merged bootstrap's routing and integrity metadata as the corpus evolves.
-2. Complete pending scene-level AV evidence passes and stratified four-dub human listening for the `active_provisional` packets (Chapter I / Companion / Segue / `3.x` witnesses, including `Changli`, `Jinhsi`, `Luuk Herssen`, `Yinlin`, `Sigrika`, `Chisa`, `Lynae`, `Aemeath`, and `Denia`), while preserving the distinction between moving-image observations and the bounded static-UI visual profiles.
-3. Resolve the static `runtime_dispatch_unsupported` audio gaps in `Changli` (`18` lines at `flow#/3688/0`), `Jinhsi` (`8` lines at `flow#/3722/0`), and `Lynae` (`3` `PhoneMessage` lines), plus `flow#/8416` non-EN runtime dispatch in `Augusta`.
-4. Harden `active_provisional` packets toward `canonical` only when direct multimodal coverage and claim reconciliation warrant it.
-5. Update the character index, claim index, longitudinal ledgers, and current-state map in the same change.
-6. Use empirical edge cases to refine the WUWA character-folder and reconstruction contracts.
+This list ranks work. It authorizes none of it, including preparation, audiovisual, listening and queue work. Each item starts when the owner names it.
+
+1. Prepare the first main-story block: obtain its membership and closure record from the pinned `flowState`, have it checked, and present it to the owner. The source agent does this. An analysis agent that finds the request does not open the flow rows.
+2. Maintain the merged bootstrap's routing and integrity metadata as the corpus evolves.
+3. Complete pending scene-level AV evidence passes and stratified four-dub human listening for the `active_provisional` packets (Chapter I / Companion / Segue / `3.x` witnesses, including `Changli`, `Jinhsi`, `Luuk Herssen`, `Yinlin`, `Sigrika`, `Chisa`, `Lynae`, `Aemeath`, and `Denia`), while preserving the distinction between moving-image observations and the bounded static-UI visual profiles.
+4. Resolve the static `runtime_dispatch_unsupported` audio gaps in `Changli` (`18` lines at `flow#/3688/0`), `Jinhsi` (`8` lines at `flow#/3722/0`), and `Lynae` (`3` `PhoneMessage` lines), plus `flow#/8416` non-EN runtime dispatch in `Augusta`.
+5. Harden `active_provisional` packets toward `canonical` only when direct multimodal coverage and claim reconciliation warrant it.
+6. Work through the revision queue of the character index in its stated order. Row Q1 comes first: until it is released, the correction to three older tests does not reach someone who opens them directly.
+7. Update the character index, claim index, title ledgers, and current-state map in the same change as a character update. A story block posts to the story ledger and updates this page; the title ledgers and packets follow together at the next checkpoint. The [update transactions](00%20Frameworks%20and%20Methods/WUWA_LONGITUDINAL_STORY_ANALYSIS_ARCHITECTURE.md#update-transactions) list what belongs to each.
+8. Use empirical edge cases to refine the WUWA character-folder and reconstruction contracts.
 
 ## Non-authority and abstentions
 
@@ -150,3 +190,15 @@ The absence of an empty directory is intentional. Git does not need symmetry-onl
 - Generated scenarios never become canonical evidence.
 - A head icon, formation illustration, or activity portrait is authored UI art, not proof of runtime geometry, rear construction, animation behavior, material truth, or unique authorial symbolism.
 - Future patches do not silently revise the 3.6.0 source boundary. They require a new evidence generation or explicitly versioned delta.
+- An open lock, an accepted source or a queue entry is not permission to read.
+- The number of character packets says nothing about how much of the story has been read.
+
+## Design review of 2026-12-31
+
+Two reviewers who had not written the changes of 2026-12-31 examined them, one for the story mission and one for the character mission. The first readings found one critical and thirteen major faults in the story design, and eight major faults in the character design. In the second readings, no critical or major fault remained, and both designs were judged ready with conditions. The author then met the conditions, except the correction of three older test files, which waits for the owner's release (row Q1 of the revision queue). The coordinating agent of this work checked that last round; no independent reader has.
+
+The character reviewer also confirmed that no file under `04 Character Analysis/` and no JSON file had changed. Neither reviewer opened the game source. The review covers the design alone: it accepts no story source, authorizes no run and changes no packet's standing.
+
+## Map history
+
+- 2026-12-31: Stated the two missions, their present horizons and the admission queue. Added the story ledger and the story block register to the required infrastructure and `next_permitted_operation` to the initialization record. Put the first main-story block first among the priorities. The corpus generation, the lock state and every packet are unchanged.
