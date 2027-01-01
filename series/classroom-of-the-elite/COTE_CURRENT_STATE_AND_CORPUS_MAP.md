@@ -37,10 +37,21 @@ character_monographs:
   index: 05 Character Monographs/COTE_CHARACTER_MONOGRAPH_INDEX.md
   required_for: Every character assessed as having sufficient evidence
 macrp_run:
-  run_id: COTE-MACRP-R-2026-12-A
+  run_id: COTE-MACRP-R-2026-12-B
+  modes:
+    all_qualifying_subjects: MACRP-R
+    named_diagnostics_only: MACRP-T
   pass_state: active
-  run_record: 08 Audits and Manifests/COTE-MACRP-R-2026-12-A/COTE_MACRP_R_2026_12_A_RUN_RECORD.md
-updated_at: '2026-12-22'
+  evaluation_readiness: PENDING_ANALYSIS
+  run_record: 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/COTE_MACRP_R_2026_12_B_RUN_RECORD.md
+  held_artifacts:
+  - COTE_CURRENT_STATE_AND_CORPUS_MAP.md
+  - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
+  - 04 Year 3 Rolling Second Pass/03 Rolling Ledgers/ (B claim revision drafts only)
+  - 05 Character Monographs/ (B drafts only)
+  - 06 Character Reconstruction/Operational Models/ (B drafts only)
+  next_action: Verify the full independent findings head before reconciliation. Keep all fresh test definitions and keys sealed.
+updated_at: '2026-12-29'
 ---
 
 # Classroom of the Elite — Current series state and corpus map
@@ -93,6 +104,8 @@ At monograph acceptance, record the question-by-question reading of the portrait
 This series-level map is the current operational entrypoint from adoption of the monograph amendment. The earlier Y3 map remains the exact record and detailed router for the completed Y3V01 package; its description of the unamended governing architecture is historical to that release. Earlier source-local readings, specialist syntheses, ledger snapshots, manifests, and archive hashes retain their existing boundary authority. Their content is not rewritten to make them appear to have anticipated this amendment.
 
 ## Character-monograph work
+
+The [independent follow-up audit](08%20Audits%20and%20Manifests/COTE-MACRP-R-2026-12-B/COTE_MACRP_R_2026_12_B_RUN_RECORD.md) examines the existing Japanese corpus through Y3V05. Its findings and candidates remain noncurrent during review. The first release and Ayanokōji Kiyotaka model 1.1 reached main through PRs 1053 and 1055. The earlier run's active and in-review labels describe its recorded workflow. Its records and the prospective results retain their original dates and scope.
 
 The [amendment](00%20Frameworks%20and%20Methods/COTE_CHARACTER_MONOGRAPH_ARCHITECTURE_V1.md) defines qualification, required coverage, claim ownership, storage, and modeling limits. The first monograph operation, run `COTE-MACRP-R-2026-12-A`, reviewed candidates across the corpus through Y3V05, including supporting characters and adults, and produced a portrait for every one that qualified. No qualifying character is pending.
 
