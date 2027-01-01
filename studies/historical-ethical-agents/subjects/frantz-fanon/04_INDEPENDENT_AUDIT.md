@@ -818,3 +818,29 @@ Two points are left as they stand. That Fanon had suggested the southern base (C
 Part F left one point open. The headnote to the travel diary of 1960 (FAN-S04, p. 203) says who proposed a southern base. It is the publisher's text of 1964, and the site's rights statement covers only Fanon's own. The rule in file 01, section 4.1, therefore applies to it as it does to FAN-S05 to FAN-S09. The statement was cut from FAN-C075 (`limits` and the note on axis C) and from file 05, section 3.9. No other witness to it was found in the texts read. Nothing else rested on it.
 
 With this cut, eight of 107 claims (7 per cent) carry wording that only its writer has read. The dossier is closed.
+
+## Part H. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (240 sentences and 9 table rows) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 29 changes. A second reader, also new to the dossier, judged each at the ledger: 22 accepted, seven worded anew, none rejected. Three more changes in this file and three changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader nine sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| FAN-C055 | He pressed Sartre to stop writing and claimed rights over him (FAN-C055). | He pressed Sartre to stop writing until Algeria was free and claimed its rights over him (FAN-C055). |
+| FAN-C044, FAN-C045 | He gave the press a false picture of a massacre, whether or not he knew it to be false (FAN-C044), | To the press he implied that the FLN's massacre near Melouza was the French army's work, whether or not he knew better (FAN-C044, FAN-C045), |
+| FAN-C035 | Face to face he refused a boy's reasoning that any European would do (FAN-C035). | Face to face he refused a boy's reason for killing a European friend (FAN-C035). |
+| FAN-C064 | women sent into danger by a decision of male leaders (FAN-C064) | women sent into danger by a decision of male leaders, though many, he says, volunteered (FAN-C064) |
+| FAN-C086 | pure brutality condemned (FAN-C086) | pure brutality condemned and another kind accepted (FAN-C086) |
+| FAN-C080, FAN-C081 | reports the colonized (FAN-C080), and whether the one on truth does so is disputed (FAN-C081). | reports the colonized without objection (FAN-C080), and whether the one on truth is a report is disputed (FAN-C081). |
+| FAN-C035 (file 03) | He adds no judgment of his own. | He adds no judgment of his own. Asked what they should have done, he said "Je ne sais pas. Mais tu es un enfant et ce sont des choses de grandes personnes qui se passent." ("I do not know. But you are a child, and what is happening is a matter for grown-ups.", study's rendering). |
+| FAN-C035 (file 03) | Refuses, face to face, the reasoning that any member of the enemy may be killed. | Refuses, face to face, the killing of a friend in return for the deaths of others. |
+| FAN-C035 (file 05) | Fanon granted that he had seen none in prison. To the boy's last defence | Fanon granted that he had seen none in prison. Asked what they should have done, he said that he did not know, but that the boy was a child and that these were matters for grown-ups (FAN-S03, p. 261). To the boy's last defence |
+
+The other 26 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+**One case that the dossier had left out.** The first reader found that a case in *Les damnés de la terre* stood nowhere in the dossier: a Frenchwoman of twenty-one whose father had died after an ambush of the Algerian army (FAN-S03, pp. 264-266). It bears on a question that file 06 calls untested, and the integrator added it as FAN-C108, with a sentence each in files 02, 05 and 06. FAN-C031 now also has a line for A, because Fanon accepted this patient's refusal of the hospital, and file 06 names it there.
+
+A further reader read the new claim and its sentences at the source. Persons, pages and quotations were right. One fault ran through all of them: they said that Fanon wrote nothing of his own about the killing. He tells of the wound, the ambush and the death, and he calls the daughter's account one of a lucidity that borders on a lack of feeling. What he does not give is a judgement. The claim and the sentences in files 02, 05 and 06 now have the reader's words, which the integrator compared with the source.
+
+The ledger now has 108 claims. Eight of them (7 per cent) still carry wording that only its writer has read, the same as after Part G. The new claim FAN-C108 was read at the source by a further reader. Every sentence changed in this part has been read by at least one context that did not write it.

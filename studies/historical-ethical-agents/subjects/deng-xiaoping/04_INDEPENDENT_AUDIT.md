@@ -869,3 +869,34 @@ Nothing that was tried refused to open. The legislature's own resolution of 1980
 *Sentences without a claim.* In file 01 the sentence on when Guo and Chen wrote and the one on Guo's record (section 4.5), and the remarks on this reading in files 01 and 06.
 
 File 05 had 11,152 words by `wc -w` and still has. This was not human or specialist review.
+
+## Part M. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (232 sentences and 102 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 42 changes. A second reader, also new to the dossier, judged each at the ledger: 29 accepted, eleven worded anew, two rejected. Three changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 16 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| DEN-C043 | nobody overruled him in those years on the questions that matter most | nobody overruled him in those years on a question of force |
+| DEN-C040 | A victim of 1957 without an answer, by her biographer's account (DEN-C040) | A victim of 1957 without an answer, by her biographer's account, though nothing shows he had her letter (DEN-C040) |
+| DEN-C044 | Household farming backed because peasants wanted it, without compulsion on others (DEN-C044) | Household farming backed because it worked and peasants wanted it, without compulsion on others, he later said (DEN-C044) |
+| DEN-C033 | The right to write posters abolished | Free airing of views, posters and mass debates struck from the constitution |
+| DEN-C031 | narrowed within four months (DEN-C029 to DEN-C031) | narrowed within four months, and a critic sentenced by a court to fifteen years (DEN-C029 to DEN-C031) |
+| DEN-C036, DEN-C096 | before the Central Committee and the drafters (DEN-C035, DEN-C036) | before the Central Committee and the drafters, that of 1958 understated (DEN-C035, DEN-C036) |
+| DEN-C098, DEN-C015 | The treatment of Peng Dehuai called completely wrong (DEN-C098) | The treatment of Peng Dehuai called completely wrong, his own article against such critics unmentioned (DEN-C098) |
+| DEN-C034 | The campaign of 1957 defended to the last statement read | The campaign of 1957, though called too broad, defended to the last statement read |
+| DEN-C065, DEN-C088, DEN-C089 | Martial law backed, and probably proposed, after a warning | Martial law backed, probably proposed, and kept to after a warning |
+| DEN-C066 | DEN-C089). By a diary whose origin is unproved | DEN-C089). Civilians killed by its troops, hundreds or more (DEN-C066). By a diary whose origin is unproved |
+| DEN-C053 | Support for Pol Pot's forces (DEN-C077). | Support for Pol Pot's forces (DEN-C077). Coercion in the birth policy that he backed, not shown to be his order (DEN-C053). |
+| DEN-C021 | self-criticism under pressure in 1966 | the work teams defended, then self-criticism under pressure, in 1966 |
+| DEN-C001 | Executions in western Sichuan (DEN-C003); | Indiscriminate killing forbidden in 1948 (DEN-C001); executions in western Sichuan (DEN-C003); |
+| DEN-C016 | What he knew of deaths in the famine is not shown. | He was warned in July 1960 that city grain was running out. What he knew of deaths is not shown. |
+| DEN-C053 | a birth policy enforced by pressure | a birth policy enforced by coercion |
+| DEN-C021 (file 05) | In 1966 Deng criticized himself, and he soon lost his posts. | In 1966 Deng opposed withdrawing the work teams from the universities, then criticized himself, and soon lost his posts. |
+
+The other 27 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+**Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found that one sentence of file 06 had him call the deaths of June 1989 a rumour (DEN-C067, DEN-C069). A reader who had written none of the wording then opened the sources. By the American record of 2 July 1989 he called the "blood bath of Tiananmen Square" a rumour. On 9 June he had spoken of students and onlookers, so the people whom he left out are the civilian dead. In the same paragraph the sentence on the 350,000 people held (DEN-C083) did not say that the number is a police official's, and that nothing read shows that Deng knew it. Both sentences now have the reader's words.
+
+Six of the 107 claims (6 per cent) still carry wording that only its writer has read, the same as after Part L. Every sentence changed in this part has been read by at least one context that did not write it.

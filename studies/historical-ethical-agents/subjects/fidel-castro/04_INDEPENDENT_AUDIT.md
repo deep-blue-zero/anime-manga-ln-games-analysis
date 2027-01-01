@@ -818,3 +818,30 @@ The message also asked whom a "discipline" of November 1974 was meant for. No se
 - File 02: 4.5 (cost), 4.13 (consequence), 4.19 (cost), 4.22 (constraint), 7.2, 7.4, 8 (on C020 and C059), and the mission of 1988.
 - File 01: the entry of CAS-S47.
 - File 03: the statement of C017, the limits of C066, and notes in C020, C042, C053, C066 and C073.
+
+## Part K. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (222 sentences and 10 table rows) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 26 changes. A second reader, also new to the dossier, judged each at the ledger: 20 accepted, five worded anew, one rejected. Three more changes in this file and two changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader ten sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| CAS-C109 | recalled one case in talks printed in 2006 | recalled one case, "almost a psychological torture", in talks printed in 2006 |
+| CAS-C041, CAS-C042, CAS-C053 | Men were held for faith or for refusing re-education (CAS-C042, CAS-C053). | Men were held for faith, sexuality or, they say, refusing re-education (CAS-C041, CAS-C053). |
+| CAS-C081 | He upheld death sentences where the ordinary law on the offence had none (CAS-C081†). | For a hijacking he upheld death sentences that, a commission found, only an article on weapons allowed (CAS-C081†). |
+| CAS-C031 | contradict (CAS-C089†, CAS-C109†). | contradict (CAS-C089†, CAS-C109†). Racial discrimination declared gone in 1966 and 1991 (CAS-C031). |
+| CAS-C077 | Refusal of an inquiry (CAS-C077†). | Refusal of any inquiry beyond his ministry's own (CAS-C077†). |
+| CAS-C066, CAS-C078 | restraint toward rioters (CAS-C066) | no firearms against rioters, but loyal crowds (CAS-C066, CAS-C078†) |
+| CAS-C002 | Care in 1953 not to say what might narrow support (CAS-C002). | Care in 1953, he said in 1961, not to say what might narrow support (CAS-C002). |
+| CAS-C010 | The private note calls a longer war his own true destiny (CAS-C010). | The private note calls a longer war against the Americans his own true destiny (CAS-C010). |
+| CAS-C006 | kindness that also paid (CAS-C005). They concern candour and mixed motive. They do not show how he treated particular persons as means. | kindness that also paid (CAS-C005). They concern candour and mixed motive. Guevara alone tells of a man used as means: Osorio, tricked into guiding the attack (CAS-C006). |
+| CAS-C077 (file 03) | Of calls for an inquiry he said that "no one can demand it, because only our conscience, our duty, and our sense of responsibility can demand" one. | Of calls for an inquiry he said that they had investigated first, and that "no one can demand it, because only our conscience, our duty, and our sense of responsibility can demand and do demand" one. |
+
+The other 20 changes concern precision, such as a missing date, a pronoun or a word a little too strong. One grade changed, as told below.
+
+**Two new claims and one grade.** The second reader showed that one entry does tell of a man used as a means: Osorio, tricked into guiding the attack in which he died (CAS-C006). The entry now has a line for I. A further reader, who tested what the integrator had written about this, found an event of these years that stood nowhere in the dossier. From 26 June to 18 July 1958 rebels under Raúl Castro held some fifty Americans and Canadians in protest at air attacks, and on 3 July the rebels' radio carried Fidel Castro's order to free them. A volume of American documents that the dossier already used tells of it (CAS-S24), and so does the Cuban historian (CAS-S83, p. 68). The same reader entered it as CAS-C122 and CAS-C123, with sentences in files 01, 02, 05 and 06. The integrator, who wrote none of this, compared the entries with the documents and kept them as they were.
+
+For this reason the grade for I in the insurgency changed from NOT_SUPPORTED to SUPPORTED_WITH_LIMITS. There are now three dated cases and more than one kind of witness. The limits stand beside the grade: only Guevara tells of Osorio, and whether Castro knew of the seizure beforehand is open.
+
+The ledger now has 122 claims. Ten of them (8 per cent) still carry wording that only its writer has read, the same as after Part J. A second context has read the two new claims at the source. Every sentence changed in this part has been read by at least one context that did not write it.

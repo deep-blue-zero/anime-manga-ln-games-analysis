@@ -757,3 +757,19 @@ The critical text of the letter (Leonine edition, volume 42) and Claire Le Brun-
 - *Sentences without a claim:* what 05, 06, 02 and 01 say about the checks, in the places named at the end of F2.
 
 File 05 had 11,106 words and has 11,106.
+
+## Part G. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (446 sentences and 28 table rows) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 25 changes. A second reader, also new to the dossier, judged each at the ledger: 13 accepted, nine worded anew, three rejected. Three more changes in this file and one change in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader three sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| AQU-C067 | and the judge should act from charity and keep helping a sinner while there is hope that he will amend (AQU-C067, 25.6). | and the judge should act from charity (AQU-C067, 25.6). Friends who sin are to be helped while there is hope that they will amend (AQU-C067). |
+| AQU-C087 | a disputation holds that patience befits perfect men in personal injuries (AQU-C087). | a disputation holds that patience befits perfect men in personal injuries, but that they must resist attacks on their state of life (AQU-C087). |
+| AQU-C095, AQU-C091 | Tocco calls him merciful to wrongdoers (AQU-C095, weak). | By Tocco's account he rose up beyond measure against sinners, yet was merciful to wrongdoers (AQU-C095, weak). |
+
+The other 23 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+Eight of the 109 claims (7 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

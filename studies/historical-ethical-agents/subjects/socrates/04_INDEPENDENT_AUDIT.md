@@ -464,3 +464,47 @@ Nothing needed for the changed wording was refused. All of it was in the copies 
 Four of the 80 claims: SOC-C046 in the ledger and in 05, SOC-C008 and SOC-C044 in 05 and 02, and SOC-C042 in 05.
 
 Without a claim: the closing statement in 06, section 9. The sentence on Seneca in 05 was shortened and has no new words.
+
+## Part I. Reading of file 06 against the ledger, 1 January 2027
+
+A reader who had taken no part in this dossier compared file 06 (211 sentences and 174 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 32 changes. A second reader, also new to the dossier, judged each at the ledger: 22 accepted, nine worded anew, one rejected. Nine more changes in this file and ten changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 23 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| SOC-C025 | He said that relatives and friends are valued for the good they do (SOC-C025). | He said that relatives and friends are valued for their usefulness, the useless being like discarded hair and nails (SOC-C025). |
+| SOC-C025 | Xenophon alone for the first of each group. | Xenophon alone for the advice, he and Aristotle for the saying (SOC-C025). |
+| SOC-C076 | No source outside the dialogues tells of a person who refused him, and of what he then did. | What he did when a person refused him, but for a weak report on Critias (SOC-C076). |
+| SOC-C004 | Plato gives justice and the god, Xenophon gives law. | Plato gives justice and the god, Xenophon law; for 406 both give law (SOC-C004). |
+| SOC-C046 | A hired man's low standing counts (SOC-C046). | A hired man's low standing perhaps counts (SOC-C046). |
+| SOC-C036 | Whether the service did good in the eyes of those served | Whether the service did good in the eyes of those who left (SOC-C036) |
+| SOC-C043 | He is accused of false love and feigned ignorance (SOC-C043) | He is accused of false love and feigned ignorance, and feigns a cure for Charmides (SOC-C043) |
+| SOC-C070, SOC-C052 | The beating of slaves passes without comment (SOC-C070) | The beating of slaves once passes without comment (SOC-C070) |
+| SOC-C057 | A person who rejects his advice and is met again | A person who rejects his advice and is met again, except Critias (SOC-C057) |
+| SOC-C058 | The one concession about his teaching is Xenophon's (SOC-C058) | The one possible concession about his teaching is Xenophon's (SOC-C058) |
+| SOC-C049, SOC-C051 | He refuses unlawful orders (SOC-C048) | He refuses unlawful orders (SOC-C048) and, Xenophon says, never injured anyone (SOC-C049) |
+| SOC-C062, SOC-C061 | (SOC-C062), and no other scene bears on consent. | (SOC-C062), and his unwilling son is taken on (SOC-C061). |
+| SOC-C015 | Fees are hinted at and not shown to be his aim (SOC-C015). | The school teaches for pay, which is not shown to be his aim (SOC-C015). |
+| SOC-C025, SOC-C066 | One doctrine, which Plato's *Meno* also has. | One doctrine, also in the *Meno*, and the saying on discarding the useless (SOC-C025). |
+| SOC-C032, SOC-C033 | How a past wrong should be faced | What is owed to the person wronged |
+| SOC-C043, SOC-C053 | No general argument about using people was found | A ruler, as a ruler, seeks the advantage of the ruled and not his own (*Republic* 1, 342e; SOC-C081) |
+| SOC-C051 | Xenophon: harming enemies fits with justice (SOC-C051) | Xenophon, never as a thesis: harming enemies fits with justice (SOC-C051) |
+| SOC-C033 | One must test one's own beliefs as well as others' (SOC-C032) \| Applied to opinions | One must test one's own beliefs as well as others' (SOC-C032), and accuse oneself after a wrong (*Gorgias* 480a-d; SOC-C033) \| Applied mostly to opinions |
+| SOC-C025 (file 05) | that relatives and friends are valued for the good they do (SOC-C025) | that relatives and friends are valued for their usefulness, the useless being like hair and nails that people throw away (SOC-C025) |
+| SOC-C061, SOC-C062 | - **A, T, R, I: NOT_SUPPORTED.** The pupil is put through tests that he does not understand (SOC-C062), and his unwilling son is taken on (SOC-C061). No purpose beyond | - **A: SUPPORTED_WITH_LIMITS.** *Against:* he takes the old man's unwilling son as a pupil, and after the debate asks the father, not the son, whether to teach him (1105-1106, speaker disputed; SOC-C061). The old man is put through tests that he does not understand (SOC-C062). *For:* he asks the old man what he wants to learn (636), then sets the order himself (658). *Room to act otherwise:* he could have refused the son. *Untested:* a pupil who asks to leave. - **T, R, I: NOT_SUPPORTED.** No purpose beyond |
+| SOC-C061 | \| A others' consent, refusal, self-direction \| NOT_SUPPORTED \| SUPPORTED_WITH_LIMITS \| SUPPORTED_WITH_LIMITS \| NOT_SUPPORTED \| | \| A others' consent, refusal, self-direction \| NOT_SUPPORTED \| SUPPORTED_WITH_LIMITS \| SUPPORTED_WITH_LIMITS \| SUPPORTED_WITH_LIMITS \| |
+| SOC-C081 | \| I people as means \| NOT_SUPPORTED \| SUPPORTED_WITH_LIMITS \| SUPPORTED_WITH_LIMITS \| NOT_SUPPORTED \| NOT_SUPPORTED \| NOT_SUPPORTED \| | \| I people as means \| NOT_SUPPORTED \| SUPPORTED_WITH_LIMITS \| SUPPORTED_WITH_LIMITS \| NOT_SUPPORTED \| NOT_SUPPORTED \| SUPPORTED_WITH_LIMITS \| |
+| SOC-C081, SOC-C053 | (*Republic* 1, 342e; SOC-C081) \| SOC-C043 and SOC-C053 are scenes and advice \| The whole question \| NOT_SUPPORTED \| | (*Republic* 1, 342e; SOC-C081) \| It is said of ruling as an art, and not of every use of a person (SOC-C081). Xenophon's advice ties affection to usefulness (SOC-C053) \| Whether people may be used in other dealings, and whether private rule covers slaves \| SUPPORTED_WITH_LIMITS \| |
+
+The other 27 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Three grades changed, as told below.
+
+**Two new claims and three grades.** File 06 had said that no general argument about using people was found, that one scene of the *Clouds* alone bears on consent, and that nothing in the play beyond the fees bears on the use of people. Readers found the contrary in the sources.
+
+- *The argument on ruling (SOC-C081).* In *Republic* 1 Socrates argues that no ruler, so far as he is a ruler, seeks his own advantage, but that of the ruled (342e, 345d-e). The integrator entered it, with a few sentences in files 02, 05 and 06. A further reader opened the book, added two passages that limit the argument (345c-d, 346e-347d) and said more exactly what it is about.
+- *The unwilling son (SOC-C061).* In the *Clouds* the son is brought to the school against his will (866-868), and Socrates takes him. The entry got a line for A. The further reader corrected the sentence on what follows: after the debate the father is asked and not the son, and Socrates does ask the old man what he wants to learn.
+- *The cloak (SOC-C082).* The same reader found that the old man lays down his cloak at Socrates's word and does not get it back, and that the Clouds urge Socrates to fleece him (497-500, 804-812, 1498). The reader wrote the entry and its sentences in files 01, 02, 05 and 06. The integrator, who wrote none of this, read the lines of the play and the commentary's note on 497 and kept it.
+
+Three grades rested on the three denials: I for the arguments, and A and I for the *Clouds*. All three changed from NOT_SUPPORTED to SUPPORTED_WITH_LIMITS, the grade that the same tables give elsewhere to one argument or one scene with a clear limit. They concern texts and not the man.
+
+The ledger now has 82 claims. Four of them (5 per cent) still carry wording that only its writer has read, the same as after Part H. A second context has read the two new claims at the source. Every sentence changed in this part has been read by at least one context that did not write it.

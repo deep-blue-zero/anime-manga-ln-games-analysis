@@ -767,3 +767,37 @@ Of the thirteen claims named in E4 five were read as they now stand in the ledge
 - **MAC-C105.** MAC-S03, pp. 276-277. The Florentines treated the Pistoiesi "come fratelli" ("as brothers") and the Pisans, Lucchesi and Sienese "come nimici" ("as enemies"). Arms are to be kept "in ultimo luogo" ("for the last place").
 
 Nothing was changed. Eight of the 122 claims (7 per cent) now carry wording that only its writer has read: MAC-C028, MAC-C038, MAC-C047, MAC-C069, MAC-C077, MAC-C080, MAC-C097 and MAC-C102.
+
+## Part G. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (315 sentences and 58 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 34 changes. A second reader, also new to the dossier, judged each at the ledger: 21 accepted, ten worded anew, three rejected. One more change in this file and two changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 18 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| MAC-C064, MAC-C116 | What he told Vettori about the *Principe* in 1513 and 1515 is evidence | What he told Vettori about the *Principe* in 1513 and about Borgia in 1515 is evidence |
+| MAC-C013 | The memorandum of 1503 does not ask whether some of the people of Arezzo were innocent | What survives of the memorandum of 1503 does not ask whether some of the people of Arezzo were innocent |
+| MAC-C015 | He explained Borgia's breach of a sworn peace by necessity | He explained Borgia's breach of a sworn peace as necessary against a plot |
+| MAC-C008, MAC-C010, MAC-C028 | hostages from Arezzo, refugees sent back to eat up the city's food, two prisoners hanged in answer to a killing, relatives punished for militiamen, and each party's fear of the other at Pistoia (MAC-C008, MAC-C010, MAC-C027, MAC-C028, MAC-C006) | orders to take hostages from Arezzo, send refugees back to eat up Pisa's food and punish relatives for militiamen, two prisoners hanged in answer to a killing, and each party's fear of the other at Pistoia (MAC-C008, MAC-C010, MAC-C028, MAC-C027, MAC-C006) |
+| MAC-C037 | At Piombino a Pisan named the device to his face | At Piombino, he reports, a Pisan named the device to his face |
+| MAC-C039 | he was told of harsher rules of war | he was told to have food carriers hanged and no prisoners taken |
+| MAC-C035 | the leave to go out of Pisa | the advice to let people leave Pisa |
+| MAC-C063 | He used his credit for a country neighbour and a shopkeeper (MAC-C063) | He used his credit for a country neighbour and a shopkeeper, in whose claim for money he later planned a share (MAC-C063) |
+| MAC-C070 | The first is a character's speech, the second a text written for others. | The first is a character's speech, which the narrator condemns, the second a text written for others. |
+| MAC-C061 | He tells the use of a boy as a comic story | He tells an acquaintance's use of a boy as a comic story |
+| MAC-C119 | The loss of the buyers of Medici property counts as a danger to the rulers | His advice to spare the buyers of Medici property weighs their loss as a danger to the rulers |
+| MAC-C067 | and should have its council back (MAC-C067) | and should have its council back, while they kept full control for life (MAC-C067) |
+| MAC-C062 | He asked that an official be promised a reward (MAC-C062) | He asked that an official be promised a reward for favouring a friend (MAC-C062) |
+| MAC-C052 | He spoke of his character under torture, of his motive | He praised his own boldness under torture, and spoke of his motive |
+| MAC-C064 | As a new prince he would imitate Borgia (MAC-C064) | As a new prince he would imitate Borgia, whom he praises for making Ramiro sole governor (MAC-C064) |
+| MAC-C048 | - *Against.* Nothing was found. | - *Against.* Words only. He called the killing at Prato a wretched spectacle (MAC-C048). |
+| MAC-C025 | At Pistoia words were to be punished as well as acts (MAC-C006). | At Pistoia words were to be punished as well as acts (MAC-C006). In 1512 a commune was to be compelled to accept the militia and a critic frightened (MAC-C025). |
+| MAC-C026 (file 03) | The proclamation of January 1506 was his own act within his commission. | The proclamation of January 1506 ran in the name of the vicar and commissioner of the Mugello, though Machiavelli drafted it and had it proclaimed. |
+
+The other 16 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+In the ledger the integrator changed the access code of one note of MAC-C087 from ORIGINAL to VIA, because Girolamo Tedici is known only through a history of 1758.
+A further reader checked this change and the one sentence of file 06 that goes with it, and left both.
+
+Eight of the 122 claims (7 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

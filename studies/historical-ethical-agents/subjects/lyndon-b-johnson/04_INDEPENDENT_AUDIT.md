@@ -972,7 +972,7 @@ By the judgment of the second reader eleven sentences could have misled a reader
 | LBJ-C061 | He used the FBI for political information (LBJ-C030). | He used the FBI for political information (LBJ-C030). Before the vote of 1968 he had Saigon's embassy watched for contacts with Republicans, whom he suspected of obstructing peace talks (LBJ-C061). |
 | LBJ-C021 | and, by a Black official's account, began another in front of him (LBJ-C025, LBJ-C033). | and, by a Black official's account, began another in front of him (LBJ-C025, LBJ-C033). At Selma he at first refused federal protection (LBJ-C021). |
 
-The other twelve changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other twelve changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 **The two sentences of Part L, read at source.** Before this reading of file 06, a reader who had written none of the wording opened the documents behind Part L. Both repairs stand. *Foreign Relations of the United States*, 1964-1968, volume XXV, documents 288, 389 and 393, has the reasons for holding back grain, and in the film *LBJ*, Part Two, Congressman Pickle reports the private regret. The reader found three places nearby that needed a repair, and they now have the reader's words:
 

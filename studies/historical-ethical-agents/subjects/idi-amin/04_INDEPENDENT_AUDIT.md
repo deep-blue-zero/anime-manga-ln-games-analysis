@@ -939,3 +939,31 @@ The transcripts of both commissions (Nyangweso and Onama in 1986, Obura in 1987)
 **Sentences without a claim number:** in file 05 those on the checks, on reports that "come near" (Section 1, resting on AMI-C095, AMI-C240 and AMI-C295), on the ICJ (Section 2) and on the coup (Section 3); in file 02 those on the coup; in files 01 and 06 those on the checks.
 
 The nine other claims of E4 have now been read by a second reader. The verdict is left to the integrator.
+
+## Part G. Reading of file 06 against the ledger, 1 January 2027
+
+A reader who had taken no part in this dossier compared file 06 (218 sentences and 12 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 26 changes. A second reader, also new to the dossier, judged each at the ledger: 15 accepted, nine worded anew, two rejected. Two more changes in this file and two changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 13 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| AMI-C198 | (AMI-C039, AMI-C084, AMI-C198; AMI-S01, PDF p. 40). | (AMI-C039, AMI-C084; AMI-S01, PDF p. 40), though two ministers held that he alone decided (AMI-C198). |
+| AMI-C255 | that citizens of Asian origin might stay, though he gave no reason (AMI-C255) | that citizens of Asian origin who could prove it might stay, though he gave no reason (AMI-C255) |
+| AMI-C058 | The return of Sudanese refugees was to be voluntary (AMI-C058). | First told to leave, Sudanese refugees were later free to stay (AMI-C058). |
+| AMI-C056, AMI-C049 | Dress and worship were regulated, and foreign clergy were told to go (AMI-C056, AMI-C049). | Women's dress was regulated, religious bodies were banned, and foreign clergy were told to go (AMI-C056, AMI-C049). |
+| AMI-C115 | Ministers who resigned were threatened (AMI-C115) | Former ministers who explained their dismissal were threatened with jail (AMI-C115) |
+| AMI-C294 | One judge says that Amin told him how to decide a case (AMI-C294†). | One judge says that Amin told him how to decide a case and had him beaten for refusing (AMI-C294†). |
+| AMI-C057 | Ministers could decline a seized business, though by Kibedi's account this was held against them (AMI-C057). | By Kibedi's contested account ministers could decline a seized business, though this was held against them (AMI-C057). |
+| AMI-C119 | A newspaper report names him as the sender of a threat to an exile's family (AMI-C119). | By single accounts he threatened an exile's family and held a minister's until the man declared his loyalty (AMI-C119). |
+| AMI-C095 | after which officers who had come back or given themselves up were killed (AMI-C095) | after which officers who had relied on his promise of safety were killed (AMI-C095) |
+| AMI-C240 | that exiles, a US intelligence note or a newspaper lay to his order | that exiles, the International Commission of Jurists or a US intelligence note lay to his order |
+| AMI-C140 | said in 1979 that he had never heard him order an execution (AMI-C140) | said in 1979 that he had never heard him order an execution, but could not clear him in 1985 (AMI-C140) |
+| AMI-C198, AMI-C147 | holds that he seldom began the violence (AMI-S14, PDF pp. 156, 163) | holds that he seldom began clashes with the public but usually had the last word (AMI-S14, PDF pp. 156, 163) |
+| AMI-C238, AMI-C043 | or her killing (AMI-C295†, AMI-C042); the killing | or her killing (AMI-C295†, AMI-C042), and knowledge of her death that night, later denied (AMI-C238, AMI-C043); the killing |
+
+The other 15 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+**A small repair before this reading.** One sentence of file 06 had said that petitions, by one witness, named another course before the harm was complete. They asked for the release of the Chief Justice, and AMI-C292 leaves open whether they came in time. A reader who had written none of the wording gave the sentence its present form.
+
+Twelve of the 133 claims (9 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

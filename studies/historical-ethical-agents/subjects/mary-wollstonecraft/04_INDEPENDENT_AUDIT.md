@@ -799,6 +799,6 @@ By the judgment of the second reader six sentences could have misled a reader:
 | WOL-C082 | the victims of the Terror are innocent whatever their party (WOL-C082) | the victims of the Terror are innocent (WOL-C082) |
 | WOL-C082 (file 03) | The victims called innocent, whatever their party | The victims called innocent |
 
-The other 25 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other 25 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 Eight of the 108 claims (7 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.

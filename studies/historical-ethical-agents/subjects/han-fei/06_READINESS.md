@@ -43,7 +43,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 **Boundary.** The man whom Qin put to death in 234 or 233 BCE, as far as events can be shown by testimony. Doctrine is excluded. A scene that only *Shiji* 63 tells enters here as a claim about an event, with its own low grade.
 
-**Witnesses and parties.** Sima Qian counts once, however many of his chapters mention Han Fei. The tale of Yao Jia in the *Zhanguo ce* is a second family and agrees with him on the killing alone (HAN-C002). The memorial and the reply in chapter 2 would come from people who took part, if they were genuine, and that is disputed (HAN-C008). Chapter 42 is by an unknown hand (HAN-C016). No friend, pupil, relative or servant is heard.
+**Witnesses and parties.** Sima Qian counts once, however many of his chapters mention Han Fei. The tale of Yao Jia in the *Zhanguo ce* is a second family and agrees with him on the killing alone (HAN-C002). The memorial and the reply in chapter 2 would come from people who took part, if they were genuine, and that is disputed (HAN-C008). Chapter 42 is by an unknown hand (HAN-C016). No friend, pupil, relative or servant is heard. "No source" below means none read here (HAN-C013).
 
 **P: NOT_SUPPORTED.**
 - *For.* Nothing was found.
@@ -53,21 +53,21 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* Every relation with a particular person.
 
 **A: NOT_SUPPORTED.**
-- *For and against.* Nothing was found. No source shows him asking for anyone's consent or meeting anyone's refusal (HAN-C014).
+- *For and against.* Nothing was found. No source shows how he met anyone's consent or refusal in private life (HAN-C014).
 - *Witnesses.* None.
 - *Room to act otherwise.* No occasion is recorded.
 - *Untested.* The whole question.
 
 **C: NOT_SUPPORTED.**
 - *For.* He went to Qin as envoy of the king of Han while Han was under attack (HAN-C065). If the memorial is his, he argued against an attack on his state at a court that could hold him (HAN-C008). He is said to have advised a king who did not listen, several times (HAN-C005, weak), to have planned with a king of Han against Qin (HAN-C007, contested), and to have refused to give up a dangerous course (HAN-C016, weak).
-- *Against or limiting.* The memorial describes Han as already subject (HAN-C010). An opponent says that it served his own standing as well (HAN-C011). The charge that he offered up his own state rests on a chapter that cannot be assigned to him (HAN-C017).
+- *Against or limiting.* The memorial describes Han as already subject (HAN-C010). An opponent says that it served his own standing as well (HAN-C011). The charge that he offered up his own state rests on a chapter that can be neither assigned nor safely denied to him (HAN-C017).
 - *Witnesses.* One family for the embassy. Everything that would show a motive is disputed or weak.
-- *Room to act otherwise.* Unknown. Many advisers served foreign rulers, so another course was possible in general. No source says whether he could have declined this mission.
+- *Room to act otherwise.* Unknown. Many advisers served foreign rulers, so another course was possible in general, though he was a lesser prince of Han (HAN-C001). No source says whether he could have declined this mission.
 - *Untested.* Whether he went willingly or expected to die (HAN-C015), and any promise or office that he kept or broke (HAN-C013, HAN-C064).
 
 **T: NOT_SUPPORTED.**
-- *For.* The memorial asks that a state be spared an invasion (HAN-C008). The letters are said to have been about the weakness of the state (HAN-C005, weak). Chapter 42 has him give the people's gain as his reason (HAN-C016, weak).
-- *Against.* The memorial offers war on others in exchange (HAN-C009). The reply alleges a private motive (HAN-C011).
+- *For.* The memorial asks that a state be spared an invasion (HAN-C008). The letters are said to have been prompted by the weakness of the state (HAN-C005, weak). Chapter 42 has him give the people's gain as his reason (HAN-C016, weak).
+- *Against.* The memorial offers war on others instead (HAN-C009). The reply alleges a private motive (HAN-C011).
 - *Witnesses.* As for C.
 - *Room to act otherwise.* Not shown.
 - *Untested.* Whether any end beyond his state and himself directed what he did.
@@ -99,7 +99,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 **Strongest rival portraits of the man.**
 1. *He died for his state.* The embassy, the memorial and the words of his accusers (HAN-C021) can be read so. If chapter 2 were genuine, this portrait would have its best support there. It is not adopted, because the paper can be read in two ways and no source gives his own reason for going.
 2. *He served himself.* The reply in chapter 2 says so (HAN-C011), and in the tale of Yao Jia he tries to ruin another man (HAN-C012). The first is an opponent's word in a disputed paper, the second a weak story.
-3. *He would have sold his state.* Sima Guang argued this from chapter 1 (HAN-S26). It has no other support (HAN-C017).
+3. *He would have sold his state.* Sima Guang argued this from chapter 1 (HAN-S26). Otherwise only the memorial supports it, if read as a plan for Qin (HAN-C008, HAN-C017).
 4. *He was destroyed by the suspicion that he taught.* Pines and others see it so (HAN-S35 p. 82). No source says that the king or the accusers acted on his principles (HAN-C064; 05, section 9).
 
 ## 3. The portrait in *Shiji* 63
@@ -110,10 +110,10 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 | Construct | For | Against or limiting | Room to act otherwise | Untested | Support |
 | --- | --- | --- | --- | --- | --- |
-| P | He grieves that honest men are shut out (HAN-C020) | The teaching at its extreme is called wanting in kindness (HAN-C022). That is said of the teaching and not of his treatment of anyone | No scene | Anyone weaker than himself | NOT_SUPPORTED |
+| P | He grieves that honest men are shut out (HAN-C020) | The teaching at its extreme is called cruel, harsh and wanting in kindness (HAN-C022). That is said of the teaching and not of his treatment of anyone | No scene | Anyone weaker than himself | NOT_SUPPORTED |
 | A | Nothing | Nothing | No scene | The whole question | NOT_SUPPORTED |
 | C | He goes on advising a king who does not listen (HAN-C066) | That he would act for Han is said by his accusers, as a reason to be rid of him (HAN-C021). No cost of the letters is told | He could have stopped writing. On the mission he is sent | A duty kept in the knowledge of what it will cost | NOT_SUPPORTED |
-| T | The weakness of Han prompts the letters (HAN-C066), and misrule stands first among his reasons for writing (HAN-C020) | The wrong done to men like himself is among the reasons. All of them are the biographer's | He could have kept silent | Whether he would pursue the end at another person's cost | SUPPORTED_WITH_LIMITS: a purpose is stated, and one course of action follows from it |
+| T | The weakness of Han prompts the letters (HAN-C066), and misrule stands first among his reasons for writing (HAN-C020) | The wrong done to honest men, perhaps men like himself, comes last among the reasons. All of them are the biographer's | He could have kept silent | Whether he would pursue the end at another person's cost | SUPPORTED_WITH_LIMITS: a purpose is stated, and one course of action follows from it |
 | R | Nothing | The narrator sees a gap between what he knew and what he could do for himself (HAN-C068). The figure names no fault | He asks to state his case and is refused | The whole question | NOT_SUPPORTED |
 | I | Nothing | Nothing | No scene | The whole question | NOT_SUPPORTED. Others use him |
 | H | Nothing | Nothing | No scene | The whole question | NOT_SUPPORTED. The harm is done to him (HAN-C068) |
@@ -133,8 +133,8 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 **Room to act otherwise.** An argument does not act. What can be asked is whether the author had another answer before him. On most points below the chapters quote one, and this is noted as "other answer in view".
 
 **P: SUPPORTED_WITH_LIMITS.**
-- *For.* People who quarrel in hard times are explained and not called base (HAN-C024, ch. 49). The hardship of labourers, orphans and soldiers is named as hardship (HAN-C038, chs 17, 35, 45, 49). To punish an innocent man is to wrong him (HAN-C033, ch. 36). The low have lost hope because law spares the great (HAN-C032, ch. 17). Low birth is no bar to office (HAN-C049, chs 11, 36, 50). Sorrow for the condemned is called humane (HAN-C046, ch. 49), and compassion earns trust in two stories (HAN-C047, chs 22, 33).
-- *Against.* The ruler is said to use the people's deaths in danger and their strength in peace (HAN-C035, ch. 46). Men who will not serve are compared to a horse that will not go (HAN-C029, ch. 34). That plants would keep people alive does not decide whether to give them (HAN-C036, ch. 35). A wife and an heir are read by their interest in the ruler's death (HAN-C023, ch. 17). Women are hardly ever asked what they want (HAN-C045). Those whom the measures would fall on do not speak in words of their own (HAN-C053).
+- *For.* People who quarrel in hard times are explained and not called base (HAN-C024, ch. 49). The hardship of labourers, orphans and soldiers is named as hardship (HAN-C038, chs 17, 35, 45, 49). To punish an innocent man is to wrong him (HAN-C033, ch. 36). The low have lost hope because law spares the great (HAN-C032, ch. 17). Low birth is no bar to office (HAN-C049, chs 11, 36, 50). Sorrow for the condemned is called humane but overruled (HAN-C046, ch. 49), and compassion earns trust in two stories (HAN-C047, chs 22, 33).
+- *Against.* The ruler is told not to govern by love (HAN-C035, chs 30, 35, 46, 49, 50), and is said to use the people's deaths in danger and their strength in peace (ch. 46). Men who will not serve are compared to a horse that will not go (HAN-C029, ch. 34). That plants would keep people alive does not decide whether to give them (HAN-C036, ch. 35). A wife and an heir are read by their interest in the ruler's death (HAN-C023, ch. 17). Women are hardly ever asked what they want (HAN-C045). Those whom the measures would fall on do not speak in words of their own (HAN-C053).
 - *Other answer in view.* The Duke of Zhou calls the recluses worthy men (34.34a). Yan Ying speaks for the maimed (37.2a-3a). The minister of Qin speaks for the starving (35.38a).
 - *Left open.* Whether anyone has a claim that order may not override. The limit on punishment is defended mostly by what injustice does to the state (36.58a) and once by the people's hope (36.60a).
 - *On chapters 49 and 50 alone.* HAN-C024, HAN-C046, HAN-C049, the soldier's dilemma in HAN-C038 and the blameless poor in HAN-C037 remain on one side, and HAN-C035 in a thinner form on the other.
@@ -148,16 +148,16 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *On chapters 49 and 50 alone.* HAN-C030 and HAN-C031 remain. They concern the people as a whole and the teachers. Single men who hold back appear as well: chapter 50 objects that a man who will not enter a threatened city or serve in an army is honoured (50.13a-14a), and chapter 49 counts those who escape service among the vermin (49.80a). The killing of the recluses is gone, and with it the clearest case.
 
 **C: SUPPORTED_WITH_LIMITS.**
-- *For.* The ruler is told to keep to fixed law and to his word toward his own people (HAN-C027, chs 32, 36, 38, 49). The rule stands when a favourite or a crown prince is touched (HAN-C032, ch. 34) and when an officer must maim his sister (HAN-C044, ch. 33). The ruler should follow principle and put desire away (HAN-C050, ch. 18). Humane duty holds at the price of rank and honour (HAN-C041, ch. 36). Men who bring law to a ruler can expect to be killed (HAN-C043, chs 11, 13).
-- *Against.* The adviser may flatter and cover up faults until he is trusted (HAN-C042, ch. 12). Officers and litigants may be deceived to test them (HAN-C026, ch. 30). The rule that only the guilty suffer gives way to group liability (HAN-C070, ch. 13) and to the killing of recluses (HAN-C029).
-- *Other answer in view.* The lord who dismisses the magistrate as unkind (33.13a). Confucius, who promotes the soldier who fled for his father's sake (49.41a).
+- *For.* The ruler is told to keep to fixed law and to his word toward his own people (HAN-C027, chs 32, 36, 38, 49). The rule stands when a favourite must die or a crown prince is angered (HAN-C032, ch. 34) and when an officer must maim his sister (HAN-C044, ch. 33). The ruler should follow principle and put desire away (HAN-C050, ch. 18). Humane duty holds at the price of rank and honour (HAN-C041, ch. 36). Men who bring law to a ruler can expect to be killed, and shrink from the danger (HAN-C043, HAN-C062, chs 11, 13).
+- *Against.* The adviser may flatter and cover up faults until he is trusted, and only then speaks plainly of right and wrong (HAN-C042, ch. 12). Officers and litigants may be deceived to test them (HAN-C026, ch. 30). The rule that only the guilty suffer gives way to group liability (HAN-C070, ch. 13) and to the killing of recluses (HAN-C029).
+- *Other answer in view.* The lord who dismisses the magistrate as unkind (33.99a). Confucius, who promotes the soldier who fled for his father's sake (49.41a).
 - *Left open.* What follows when a ruler breaks the law. No one is named who could hold him to it (05, section 7.3). Whether the author kept to any of this is unknown (HAN-C064).
 - *On chapters 49 and 50 alone.* Law that is fixed and known (HAN-C027), a ruler who weeps and punishes (HAN-C046) and public duty above kin (HAN-C044) remain. That is too little for a judgement.
 - *Limit.* The chapters lay norms on others. On being bound at one's own cost they have the warnings of chapters 11 and 13 and the definition in chapter 36.
 
 **T: SUPPORTED_WITH_LIMITS.**
 - *For.* Law is hardship now for a gain in which the people share (HAN-C039, chs 18, 46, 50; HAN-C030). The harm of the whole world is the object of humane duty (HAN-C041, ch. 36). A threatened state is to be saved (HAN-C075, ch. 49). Labour service should be light (HAN-C038, ch. 17). Men of law serve the state against private interests (HAN-C043, chs 11, 13).
-- *Against.* Chapters 7 and 17 protect the ruler (HAN-C025, HAN-C023) and chapter 12 the adviser (HAN-C042). Relief is refused to the starving (HAN-C036), and taxes that would take from the rich for the poor are opposed (HAN-C037).
+- *Against.* Chapters 7 and 17 protect the ruler (HAN-C025, HAN-C023) and chapter 12 the adviser (HAN-C042). Relief is refused to the starving in chapter 35, but not in chapters 9 and 50 (HAN-C036), and chapter 50 opposes taxing the rich for the poor, though chapter 46 wants taxes to even them out (HAN-C037).
 - *Other answer in view.* Land for the poor (50.11a), open granaries and the release of minor offenders (37.8a), and the winning of hearts (50.42a).
 - *Left open.* Whose gain decides when the ruler's, the state's and the people's part. Scholars disagree on exactly this (HAN-C063).
 - *On chapters 49 and 50 alone.* HAN-C030, HAN-C037, HAN-C039 and HAN-C075 remain, and so does the question.
@@ -179,8 +179,8 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *On chapters 49 and 50 alone.* HAN-C040, HAN-C075 and, in a thinner form, HAN-C034 remain. The tests, the ministers and the neighbours are gone.
 
 **H: SUPPORTED.**
-- *For.* Heavy penalties for small offences (HAN-C034, chs 30, 46). Severity that is not to be called cruelty in a hard age (HAN-C024, ch. 49). Death from hunger preferred to disorder (HAN-C036, ch. 35). The killing of men who want nothing (HAN-C029, ch. 34). Deaths in war, foreseen and accepted (HAN-C040, chs 30, 34, 49, 50). Harm to people who did not commit the offence, as the price of finding offences out (HAN-C070, ch. 13). Whole groups to be got rid of (HAN-C031, ch. 49). Grief that does not stay the penalty (HAN-C046, chs 34, 49).
-- *Against.* Penalties must be deserved (HAN-C033, chs 17, 33, 36, 37). Hardship is a fault of government (HAN-C038). Two stories approve of pity (HAN-C047).
+- *For.* Heavy penalties for small offences (HAN-C034, chs 30, 46). Severity that is not to be called cruelty in a hard age (HAN-C024, ch. 49). Death from hunger preferred to disorder (HAN-C036, ch. 35). The killing of men who want nothing (HAN-C029, ch. 34). Deaths in war, foreseen and accepted (HAN-C040, chs 30, 34, 49, 50). Harm to people who did not commit the offence, as the price of finding offences out (HAN-C070, ch. 13). Whole groups to be got rid of, by means not named (HAN-C031, ch. 49). Grief that does not stay the penalty (HAN-C046, chs 34, 49).
+- *Against.* Penalties must be deserved (HAN-C033, chs 17, 33, 36, 37). Hardship is a fault of government (HAN-C038). Taxes are also to relieve famine (HAN-C036, 50.44a). Two stories approve of pity (HAN-C047).
 - *Other answer in view.* "Why must they be heavy?" (46.25a). The objection was known and answered (HAN-C048).
 - *Left open.* How severe is too severe. The limit in HAN-C033 concerns who may be harmed and not how much. On how much, chapters 30 and 46 stand against a line that wants small penalties for small faults (38.26a) and against the second speaker of chapter 39 (39.22a-24a).
 - *On chapters 49 and 50 alone.* HAN-C024, HAN-C031, HAN-C034 in a thinner form, HAN-C040, HAN-C046 and HAN-C075 remain. The recluses, the parks and the neighbours are gone.
@@ -192,7 +192,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 ## 5. The chapters outside the core
 
-**Do they form a unit?** No. The research kept twenty-four of them together as `hanfeizi-wider-corpus`. A unit of thought has to be a bounded set of texts that can be read as one teaching. The core has a positive ground for that: a list on which five scholars are reported to agree. The other chapters have in common only that they are missing from it. They include letters to a king, sayings in rhyme, a dispute about Shen Dao and notes on the *Laozi*, and they contradict one another on the use of the people's love, on who bears the blame, and on whether a cruel ruler is safe (01, section 2). To ask what such a collection holds about any construct would yield an average and not a view. All seven constructs are therefore NOT_SUPPORTED for it as a whole.
+**Do they form a unit?** No. The research kept twenty-four of them together as `hanfeizi-wider-corpus`. A unit of thought has to be a bounded set of texts that can be read as one teaching. The core has a positive ground for that: a list on which five scholars are reported to agree, though reports of two of them differ (HAN-C019). The other chapters have in common only that they are missing from it. They include letters to a king, sayings in rhyme, a dispute about Shen Dao and notes on the *Laozi*, and they contradict one another on the use of the people's love, on who bears the blame, and on whether a cruel ruler is safe (01, section 2). To ask what such a collection holds about any construct would yield an average and not a view. All seven constructs are therefore NOT_SUPPORTED for it as a whole.
 
 **Why the address is kept.** The evidence in these chapters is too important to lose, on both sides. Each claim needs a place, and the charge against Han Fei in chapter 2 had none. The name `hanfeizi-outside-core` serves for that and for nothing else.
 
@@ -202,13 +202,14 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 | 3, 19, 44, 52 | Ministers who remonstrate to the death are mourned (3, 52) or thought useless and harmful (19, 44) | A, C | HAN-C056 |
 | 5 | The ruler takes the credit and leaves the blame | I, C | HAN-C058 |
 | 6 | Law does not favour the noble. The minister is a hand with no right and wrong of his own | P, C; A, C, I | HAN-C032, HAN-C072 |
-| 14 | Strict law protects the weak. The people were bitter and the duke did not listen. Gifts and mercy are the ruin of order | T, H; A, H; P, H | HAN-C057, HAN-C071, HAN-C074 |
+| 14 | Strict law protects the weak. The people of Qin were bitter, the duke did not listen, and offences ceased. Gifts and mercy are the ruin of order | T, H; A, H; P, H | HAN-C057, HAN-C071, HAN-C074 |
 | 24 | People see themselves poorly | R | HAN-C059 |
 | 26, 27, 29 | Safety of the weak, penalties that can be avoided and freedom from war are marks of good government | P, T | HAN-C073 |
 | 27, 29, 47 | Reward and punishment without pleasure, anger or random killing | C, H | HAN-C050 |
 | 28 | The ruler has his high place because the many join in raising him, and he needs their hearts (28.3a, 28.8a) | A | HAN-C030, as contrary evidence |
 | 40, 43, 47 | Every law has its cost, earlier masters left gaps, and the system fails under a tyrant | R | HAN-C054 |
 | 43, 48, 55 | Neighbours and families answer for others | H, I, P | HAN-C070 |
+| 44 | Best is to forbid the thought of wickedness, next the word, next the deed (44.2a) | A | HAN-C031 |
 | 48 | A harmful minister is to be killed in secret if an open death would hurt the ruler's name | H | HAN-C055 |
 | 51 | Even an unworthy ruler must not be encroached upon. Sons serve fathers and wives husbands in the same order | A, P | HAN-C060 |
 | 54 | Law aims only at the people's gain | T, H | HAN-C057 |
@@ -256,4 +257,4 @@ The closing check opened the sources of all 75 claims. A claim counts as correct
 
 More than a quarter of the claims had to be corrected, so a second check followed, by a further context of the same family (Part E of the audit). It opened the sources of all 75 claims again and corrected nine of the 26 that the closing check had corrected (35 per cent), one of them materially (4 per cent), and eleven of the other 49 (22 per cent), none of them materially: 20 of 75 in all (27 per cent), one of them materially (1 per cent). The material correction, to HAN-C008, concerns who takes the memorial of chapter 2 for his.
 
-HAN-C008 and HAN-C019 remain disputed. HAN-C003, HAN-C006, HAN-C007, HAN-C009, HAN-C010 and HAN-C063 are contested too, and HAN-C015, HAN-C017 and HAN-C064 are unresolved. The wording that the second check had repaired was then read against the sources by a further context of the same family (Part F of the audit). It read 27 claims: the 20 that the second check had corrected, five more on which its reworded sentences rest, and HAN-C051 and HAN-C056. Six were changed: HAN-C008, HAN-C012, HAN-C048, HAN-C051, HAN-C056 and HAN-C064. These six (8 per cent of the claims) carry wording that only its writer has read. The study closes a dossier when no more than one claim in ten does, so this one is closed.
+HAN-C008 and HAN-C019 remain disputed. HAN-C003, HAN-C006, HAN-C007, HAN-C009, HAN-C010 and HAN-C063 are contested too, and HAN-C015, HAN-C017 and HAN-C064 are unresolved. The wording that the second check had repaired was then read against the sources by a further context of the same family (Part F of the audit). It read 27 claims: the 20 that the second check had corrected, five more on which its reworded sentences rest, and HAN-C051 and HAN-C056. Six were changed: HAN-C008, HAN-C012, HAN-C048, HAN-C051, HAN-C056 and HAN-C064. These six (8 per cent of the claims) carry wording that only its writer has read. The study closes a dossier when no more than one claim in ten does, so this one is closed. After that, this file was read whole against the ledger by one new reader, and a second judged each proposed change (04, Part G).

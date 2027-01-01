@@ -741,3 +741,25 @@ Rong's study (韓非著作考, named in HAN-S53 n. 7) was looked for on 31 Decem
 - 02: introduction, end; §5.3 (the six ministers); §11.1, first two rows.
 
 By `wc -w`, file 05 had 10,001 words and has 10,012.
+
+## Part G. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (290 sentences and 166 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 20 changes. A second reader, also new to the dossier, judged each at the ledger: 16 accepted, four worded anew, none rejected. Two more changes in this file came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader nine sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| HAN-C017 | rests on a chapter that cannot be assigned to him (HAN-C017). | rests on a chapter that can be neither assigned nor safely denied to him (HAN-C017). |
+| HAN-C008, HAN-C010, HAN-C017 | It has no other support (HAN-C017). | Otherwise only the memorial supports it, if read as a plan for Qin (HAN-C008, HAN-C017). |
+| HAN-C022 | The teaching at its extreme is called wanting in kindness (HAN-C022). | The teaching at its extreme is called cruel, harsh and wanting in kindness (HAN-C022). |
+| HAN-C035 | The ruler is said to use the people's deaths in danger and their strength in peace (HAN-C035, ch. 46). | The ruler is told not to govern by love (HAN-C035, chs 30, 35, 46, 49, 50), and is said to use the people's deaths in danger and their strength in peace (ch. 46). |
+| HAN-C042 | The adviser may flatter and cover up faults until he is trusted (HAN-C042, ch. 12). | The adviser may flatter and cover up faults until he is trusted, and only then speaks plainly of right and wrong (HAN-C042, ch. 12). |
+| HAN-C036 | Relief is refused to the starving (HAN-C036), | Relief is refused to the starving in chapter 35, but not in chapters 9 and 50 (HAN-C036), |
+| HAN-C037 | and taxes that would take from the rich for the poor are opposed (HAN-C037). | and chapter 50 opposes taxing the rich for the poor, though chapter 46 wants taxes to even them out (HAN-C037). |
+| HAN-C031 | Whole groups to be got rid of (HAN-C031, ch. 49). | Whole groups to be got rid of, by means not named (HAN-C031, ch. 49). |
+| HAN-C001 | so another course was possible in general. | so another course was possible in general, though he was a lesser prince of Han (HAN-C001). |
+
+The other 13 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+Six of the 75 claims (8 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

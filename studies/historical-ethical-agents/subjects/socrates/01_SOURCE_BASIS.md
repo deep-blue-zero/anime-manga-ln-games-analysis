@@ -200,7 +200,7 @@ Polycrates's *Accusation of Socrates* is lost. What was read about it is a few l
 | SOC-S60 | David Mirhady, review of Niall Livingstone, *A Commentary on Isocrates' Busiris* (2001) | SC | ABSTRACT for Livingstone | [BMCR 2004.09.37](https://bmcr.brynmawr.edu/2004/2004.09.37/) | Modern scholarship |
 | SOC-S61 | Ambury, "Socrates", *Internet Encyclopedia of Philosophy* | RF | ORIGINAL (web text) | [IEP](https://iep.utm.edu/socrates/) | Modern scholarship |
 | SOC-S62 | Jakub Filonik, "Athenian Impiety Trials: A Reappraisal", *Dike* 16 (2013), 11-96; pp. 54-58 read | SC | ORIGINAL | Journal reference. Published open access by the journal at [riviste.unimi.it](https://riviste.unimi.it/index.php/Dike); no DOI was found | Modern scholarship |
-| SOC-S75 | W. J. M. Starkie, *The Clouds of Aristophanes* (London: Macmillan, 1911); apparatus and notes on 886-888 and 1105-1112 read (pp. 200, 244) | SC | ORIGINAL | [archive.org](https://archive.org/details/cloudsofaristoph00aris_0) | Modern scholarship |
+| SOC-S75 | W. J. M. Starkie, *The Clouds of Aristophanes* (London: Macmillan, 1911); apparatus and notes on 177-179, 497-500, 717-719, 804-812, 856-859, 876, 886-888, 1103-1112 and 1497-1499 read (pp. 48-49, 124-125, 168-169, 183-185, 192, 197, 200, 242-244, 310, 320-322) | SC | ORIGINAL | [archive.org](https://archive.org/details/cloudsofaristoph00aris_0) | Modern scholarship |
 
 The books and chapters of Vlastos, Kahn, Waterfield, Ober, Griswold, Hansen, Beversluis, Danzig and Livingstone were **not** read directly. Their positions are given only as a named reviewer, or Dorion, reports them.
 
@@ -251,7 +251,7 @@ An event and his part in it must be asked about separately.
 
 ## 7. Language limits
 
-Greek passages that carry an argument were read in the editions listed, with a published translation beside them. The Latin of Cicero and Seneca and Müller's Latin and Greek for Aristoxenus were read directly. The *Sophistical Refutations* was read in English only. For parts of Diogenes Laertius and Athenaeus the translation carried the reading. Readings of the Greek are those of the analyst. They are not verified philology, and no apparatus criticus or commentary was available, except Starkie's for two passages of the *Clouds* (SOC-S75). Renderings marked "study's rendering" have not been checked by a specialist.
+Greek passages that carry an argument were read in the editions listed, with a published translation beside them. The Latin of Cicero and Seneca and Müller's Latin and Greek for Aristoxenus were read directly. The *Sophistical Refutations* was read in English only. For parts of Diogenes Laertius and Athenaeus the translation carried the reading. Readings of the Greek are those of the analyst. They are not verified philology, and no apparatus criticus or commentary was available, except Starkie's for a few passages of the *Clouds* (SOC-S75). Renderings marked "study's rendering" have not been checked by a specialist.
 
 Four words need care.
 

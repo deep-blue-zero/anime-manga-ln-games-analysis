@@ -31,7 +31,7 @@ Margaret Hilda Roberts was born in 1925, became Margaret Thatcher by marriage, a
 
 The Official Report prints what she said in the Commons and how she voted. For the premiership this study searched about 1,390 pages of debates and questions and 1,328 pages of written answers, chosen by title from nearly ten thousand. The site that publishes her papers refused access, and the cabinet minutes and the two large biographies could not be opened. What she wrote and said in private is known from a few files that archives in Belfast and Dublin have put online, from American and Soviet records of conversations with her, from three official inquiries and a review by the Cabinet Secretary, and from newspaper and BBC reports on files as they were released.
 
-The last group is the largest and the weakest. Ten claims rest on the *Guardian* alone and six on the BBC alone, and a selection can hide much.
+The last group is the largest and the weakest. Ten claims rest on the *Guardian* alone and seven on the BBC alone, and a selection can hide much.
 
 Colleagues, civil servants and foreign statesmen spoke of her later, usually with a reputation to defend, their own or hers. People on whom her decisions fell are heard through reporters, inquiries and editors. Charles Moore, whom she chose to write her life, and John Campbell, his main rival, are heard only through reviewers, above all the political theorist David Runciman and the historian Ross McKibbin.
 
@@ -291,7 +291,7 @@ This reading is strong on the unions, where her private aim was wider than the p
 
 ## 18. Claims that rest on one report
 
-The *Guardian*, with its Sunday sister the *Observer* for C044, is the only witness to the file evidence in C009 (refugees), C017 (welfare plan), C044 (a minute on the Orgreave prosecutions, not seen and graded weak), C045 (trade unions), C051 (Hayman), C052 (community charge), C056 (AIDS), C070 (Oman, through Moore's book), C086 (Price sisters) and C087 (civil servants), to the wording of her letter to Indira Gandhi in C088, and to the unpublished papers in C048, C050 (the lunch with Murdoch, through an essay by a rival bidder), C059 and C060. The BBC is the only witness to C024 and C025 (messages to the IRA), C042 (miners' wives), C065 (Hillsborough), C080 (Savile and Morrison) and C082 (the pensioner's letter), and to the grief in C036.
+The *Guardian*, with its Sunday sister the *Observer* for C044, is the only witness to the file evidence in C009 (refugees), C017 (welfare plan), C044 (a minute on the Orgreave prosecutions, not seen and graded weak), C045 (trade unions), C051 (Hayman), C052 (community charge), C056 (AIDS), C070 (Oman, through Moore's book), C086 (Price sisters) and C087 (civil servants), to the wording of her letter to Indira Gandhi in C088, and to the unpublished papers in C048, C050 (the lunch with Murdoch, through an essay by a rival bidder), C059 and C060. The BBC is the only witness to C016 (Howe's letter on Liverpool), C024 and C025 (messages to the IRA), C042 (miners' wives), C065 (Hillsborough), C080 (Savile and Morrison) and C082 (the pensioner's letter), to the grief in C036, and to the question of July 1983 in C084.
 
 ## 19. Where knowledge stops
 

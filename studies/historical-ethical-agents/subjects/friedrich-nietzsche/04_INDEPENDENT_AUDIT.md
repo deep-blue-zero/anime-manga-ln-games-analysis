@@ -723,7 +723,7 @@ By the judgment of the second reader five sentences could have misled a reader:
 | NIE-C076 | He turned the wrong done to Meysenbug into a joke (NIE-C076) | He turned his admission of the wrong done to Meysenbug into a joke (NIE-C076) |
 | NIE-C108 | In the same spring he foresaw misuse of his authority, and in December 1887 | In the same spring he foresaw misuse of his authority and meant at least not to encourage the crudest misunderstandings, and in December 1887 |
 
-The other ten changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other ten changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 **A small repair before that.** File 05 had told the end of direct contact with Carl von Gersdorff in 1878 as a break. A reader who had written none of the wording opened the letter to Paul Rée of July 1878 (1878,737). It says that direct contact must cease „einstweilen“ ("for the time being"), and letters of 1881 show it taken up again. Two sentences of file 05 and the contrary note of NIE-C080 now say this in the reader's words.
 

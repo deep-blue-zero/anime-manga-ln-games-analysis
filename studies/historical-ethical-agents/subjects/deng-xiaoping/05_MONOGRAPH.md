@@ -95,7 +95,7 @@ In July 1962 he went further than the policy of the day. Peasants should farm in
 
 ## 6. Disgrace and return, 1966-1977
 
-In 1966 Deng criticized himself, and he soon lost his posts. He was denounced in his own courtyard, and sent in 1969 to work in a tractor plant in Jiangxi (DEN-C021). The persecution left his elder son paralysed from the chest down (DEN-C022). Deng wrote to Mao in 1972, was brought back in 1973, was removed again by Mao in April 1976 and returned for good in July 1977 (DEN-C023).
+In 1966 Deng opposed withdrawing the work teams from the universities, then criticized himself, and soon lost his posts. He was denounced in his own courtyard, and sent in 1969 to work in a tractor plant in Jiangxi (DEN-C021). The persecution left his elder son paralysed from the chest down (DEN-C022). Deng wrote to Mao in 1972, was brought back in 1973, was removed again by Mao in April 1976 and returned for good in July 1977 (DEN-C023).
 
 He had now been called an enemy without trial himself. In the texts read he does not say that this changed his view of others who were called enemies. In 1985 he drew another lesson, that because of the Cultural Revolution posters and unlicensed papers could not be allowed (DEN-C095).
 

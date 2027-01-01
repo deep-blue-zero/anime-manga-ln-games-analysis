@@ -1106,3 +1106,29 @@ Nothing that the changed wording needed was closed. The saved file of Galen's *O
 - *The sentences without a claim* in H.2.
 
 The other 22 claims and six rulings of G.5 stand as Part G left them. No statement, date, agency or grade was changed. The ledger still has 32 CONFIRMED, 75 CORRECTED and 2 DISPUTED. The study closes a dossier when no more than one claim in ten carries wording that only its writer has read. The verdict is left to the integrator.
+
+## Part I. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (209 sentences and 92 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 38 changes. A second reader, also new to the dossier, judged each at the ledger: 31 accepted, five worded anew, two rejected. Two more changes in this file and four changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader eleven sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| MAR-C016 | People who obstruct him become indifferent things (MAR-C016) | People who obstruct him become "indifferent" things, which cannot touch his will (MAR-C016) |
+| MAR-C105, MAR-C051, MAR-C052 | Rank decides who is spared (MAR-C105, MAR-C051, MAR-C052) | Birth decides who is spared (MAR-C105) or honoured (MAR-C051). He punished freedmen as guilty, not their patron (MAR-C052) |
+| MAR-C061 | A husband's grief lightens the killing of a wife (MAR-C061) | A husband's grief can lighten the killing of a wife caught in adultery (MAR-C061) |
+| MAR-C070 | The measure on gladiators names no concern for them (MAR-C070) | The senator's speech for the measure on gladiators names no concern for them (MAR-C070) |
+| MAR-C057, MAR-C058, MAR-C104 | A late story of contempt for the Jews is weak (MAR-C099) | He accepted torture of slaves, left the decree on murdered owners in force and widened the search for runaways (MAR-C057, MAR-C104, MAR-C058). A late story of contempt for the Jews is weak (MAR-C099) |
+| MAR-C100 | Slaves with a price paid or a will to point to could go to law (MAR-C100) | Slaves with a price paid (failure meant the mines) or a will to point to could go to law (MAR-C100) |
+| MAR-C034 | The biographer names care for his reputation as the motive (MAR-C034) | The biographer explains his corrections in general by care for his reputation (MAR-C034) |
+| MAR-C039 | that each man should serve the state as he can (MAR-C039) | that each man should be employed as he can serve the state (MAR-C039) |
+| MAR-C110 | He refused peace to the Iazyges (MAR-C110) | He refused peace to the Iazyges until 175 (MAR-C110) |
+| MAR-C077 | and put a price on their king (MAR-C077) | and put a price on their king, whom he later spared (MAR-C077) |
+| MAR-C070 | because no text gives that principle as his reason. | because no text clearly gives that principle as his reason (see MAR-C070). |
+
+The other 31 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+The integrator worded one sentence of file 06, on the four phases that were considered, after the second reader had seen that it did not agree with file 01. A further reader compared it with the table in file 01, Section 2, and left it.
+
+Six of the 109 claims (6 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.

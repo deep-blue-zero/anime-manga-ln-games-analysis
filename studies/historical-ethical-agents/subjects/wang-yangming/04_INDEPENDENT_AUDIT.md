@@ -735,3 +735,32 @@ Nothing on the list. No new source was fetched. What D.8 names is still unopened
 Ten claims carry it, at the places in the table: WYM-C037, WYM-C042, WYM-C052, WYM-C065, WYM-C095, WYM-C102, WYM-C103, WYM-C104, WYM-C110 and WYM-C112. So do the sentences on checks in file 06 (head and Section 8), ten notes in `revision`, and this part.
 
 File 05 had 12,016 words by `wc -w` before this reading and has 12,103 after it.
+
+## Part G. Reading of file 06 against the ledger, 1 January 2027
+
+A reader who had taken no part in this dossier compared file 06 (306 sentences and 32 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 37 changes. A second reader, also new to the dossier, judged each at the ledger: 18 accepted, 18 worded anew, one rejected. Three more changes in this file and three changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 16 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| WYM-C070 | had the dead of the defeated side buried (WYM-C070) | had the prince's women and an adviser's mother buried (WYM-C070) |
+| WYM-C101, WYM-C102 | and answered a request for terms made by villagers themselves (WYM-C101) | and at first spared villagers who had themselves asked for terms (WYM-C101, WYM-C102) |
+| WYM-C058 | fined absence from moral meetings (WYM-C058) | set fines for missing moral meetings, with troops in reserve for the unreformed (WYM-C058) |
+| WYM-C074 | signed a false account of his victory (WYM-C074) | signed on orders a false account of his victory (WYM-C074) |
+| WYM-C104 | The emperor, answering the report of victory, spoke of a failure of good faith (WYM-C104). | The emperor, answering the report of victory and perhaps unaware of this, spoke of a failure of good faith (WYM-C104). |
+| WYM-C098 | He left his post before leave was granted (WYM-C098) | Mortally ill, he left his post before leave was granted (WYM-C098) |
+| WYM-C110 | In four papers he says in advance that there will be nothing to regret (WYM-C110) | In four papers he says in advance that there will be nothing to regret if his offer is refused (WYM-C110) |
+| WYM-C060 | he used a pupil's visit to watch the prince (WYM-C060) | he used a pupil's visit to dissuade the prince, he says, or else to watch him (WYM-C060) |
+| WYM-C063 | During it he used a boatman by violence, an attendant as a decoy (WYM-C063) and forged papers (WYM-C064) | During it he used a boatman by violence, an attendant as a decoy (WYM-C063, one pupil's account) and forged papers (WYM-C064) |
+| WYM-C066, WYM-C060, WYM-C105 | His own memorials, which tell the throne of the stratagems openly. | His own memorials, which tell the throne of most stratagems openly. |
+| WYM-C041 | ordered that no living mouth be left (WYM-C041) | repeatedly ordered, in a set phrase, that no living mouth be left, though thousands were captured (WYM-C041) |
+| WYM-C106, WYM-C041 | sent out the night attack in which families burned (WYM-C106) | ordered the night attack by fire in which families burned (WYM-C106) |
+| WYM-C065, WYM-C060, WYM-C063 | he put people who served him in danger of death (WYM-C060, WYM-C063, and by one account WYM-C065) | he put people who served him in danger of death (WYM-C060, WYM-C063), and by one account had messengers betrayed to the prince, who killed them (WYM-C065) |
+| WYM-C003 | the standard is found in the mind and not in things outside it (part one; WYM-C003) | the standard is found in a mind free of selfish desire and not in things outside it (part one; WYM-C003) |
+| WYM-C069 | beheaded for falling back (WYM-C067) and threatened tax resisters | beheaded for falling back (WYM-C067), by a hostile court record had several hundred rebels a day executed (WYM-C069), and threatened tax resisters |
+| WYM-C044 | After Litou he wrote that he was ashamed of the welcome | In an appeal for surrender he grieved for the coerced killed or taken near Zhangzhou (WYM-C044). After Litou he wrote that he was ashamed of the welcome |
+
+The other 26 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+Ten of the 112 claims (9 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

@@ -34,6 +34,7 @@ Three habits of the sources need care. Castro spoke for hours to crowds that ans
 | 12 March 1958 | Ultimatum: road traffic forbidden, officials who stay to be held traitors | S24 |
 | 14 April 1958 | Radio order to stop all road traffic | S05 |
 | 5 June 1958 | Letter to Celia Sánchez about the Americans | S06 |
+| 26 June to 18 July 1958 | Rebels under Raúl Castro hold some fifty Americans and Canadians; on 3 July Fidel Castro orders their release | S24, S83 |
 | 8 January 1959 | Enters Havana and promises early elections | S07 |
 | 12 January 1959 | About seventy men shot in Santiago | S24 |
 | 21 January 1959 | Mass meeting approves the executions; Raúl proposed as second-in-command of the movement | S07 |
@@ -203,6 +204,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 - **Cost.** The medicines were scarce, and the doctor regretted giving them away.
 - **Consequence.** Guevara says that the good treatment of wounded soldiers helped the rebels to win. Care and advantage pointed the same way, so this episode alone cannot separate them.
 - **Accounts in conflict.** In April 1958 Castro denied that any captive had ever been murdered. Guevara's own book reports the death of a bound man during an action. In 1989 Castro recalled with pain that some of his own fighters had been shot for robbery (CAS-C009). All the witnesses are from one side. No statement by a captured soldier was found.
+- **The foreigners of June and July 1958.** Rebels under Raúl Castro seized some fifty Americans and Canadians. Raúl told the American consul that he had consulted nobody, and the consul was not sure of it (CAS-C122). On 3 July the rebels' radio carried Fidel Castro's order to free them, and the last were freed on 18 July (CAS-C123). American officials and a Cuban historian tell of it. No captive's own account was read.
 
 ### 4.3 The road order and the burning of cane (1958)
 
@@ -498,7 +500,7 @@ The table lists the voices heard, what each can support, and how far the witness
 | Subject | Insurgency | Government |
 | --- | --- | --- |
 | Elections | Promised within a year (CAS-C004) | Delayed, then refused (CAS-C014, CAS-C016) |
-| Captives | Medicines for enemy wounded; some executions (CAS-C005, CAS-C007) | Invaders exchanged; long prison terms for others (CAS-C036, CAS-C053) |
+| Captives | Medicines for enemy wounded; some executions; an order to free foreigners held by his brother's men (CAS-C005, CAS-C007, CAS-C123) | Invaders exchanged; long prison terms for others (CAS-C036, CAS-C053) |
 | Killing of prisoners | Never right, even against invaders (CAS-C003) | Threat to take no foreign prisoner (CAS-C037) |
 | Dissent on his own side | One disciplined voice (CAS-C012) | Matos tried; the rule of 1961 for writers and citizens (CAS-C023, CAS-C034) |
 | United States | Public reassurance, private oath (CAS-C010) | Open conflict, with talks in 1978 (CAS-C056) |

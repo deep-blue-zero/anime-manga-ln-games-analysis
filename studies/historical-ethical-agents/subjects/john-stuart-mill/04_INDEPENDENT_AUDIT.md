@@ -615,7 +615,7 @@ By the judgment of the second reader eight sentences could have misled a reader:
 | MIL-C040, MIL-C041 | He helped to turn a crowd away from a clash with troops (MIL-C040) and refused support to a league whose speakers, he said, had threatened force (MIL-C041). | By his own account he helped to persuade the Reform League's leaders to avoid a clash with troops (MIL-C040), and later withdrew an endorsement of the League, whose speakers, he said, had threatened force (MIL-C041). |
 | MIL-C021 | called the killing of Indians a massacre (MIL-C029), and defended women | called the killing of Indians a massacre (MIL-C029), drafted the Company's petition of 1858, which condemned "indiscriminate animosity towards the natives of India" (MIL-C021), and defended women |
 
-The other 15 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other 15 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 **Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found that one sentence of file 06 took the loyalty of the Indians in 1857 as a fact, where the ledger has it as a statement of the Company's petition (MIL-C022). The integrator reworded it. A reader who had written none of the wording then opened the sources. The repair stands (petition of 1858, p. 117). The reader found three more places in file 06, and they now have the reader's words:
 

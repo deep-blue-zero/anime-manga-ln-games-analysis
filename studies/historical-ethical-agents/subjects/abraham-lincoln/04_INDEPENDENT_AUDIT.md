@@ -767,7 +767,7 @@ By the judgment of the second reader nine sentences could have misled a reader:
 | LIN-C076 | , and limited wanton destruction (LIN-C076). | , and set limits to the harder war on southern property that he had ordered (LIN-C076). |
 | LIN-C016 | He told free Black visitors that their presence was the occasion of the war (LIN-C040). | From 1852 to 1862 he repeatedly recommended settling Black Americans abroad (LIN-C016). He told free Black visitors that their presence was the occasion of the war (LIN-C040). |
 
-The other 17 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other 17 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 **Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found two sentences of file 06 that were stronger than the ledger. One said that he required Black recruits to be willing (LIN-C058). The other said without a limit that he did not say that he had changed (LIN-C046, LIN-C088). The integrator reworded both. A reader who had written none of the wording then opened the sources. They are the telegram to Lieutenant Colonel Glenn of 7 February 1865 (*Collected Works*, VIII, p. 266) and, on colonization, Magness and Eaton. Both repairs stand. The reader found five more places that needed a repair, and they now have the reader's words:
 

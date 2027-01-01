@@ -813,3 +813,31 @@ The ten claims that Part G names (KNG-C007, C013, C019, C024, C029, C054, C066, 
 Nothing was changed. Each new sentence says what its source says. Legge comes to "the charge of insincerity" from the sacrifices to the dead, gives the praise of Meng Zhifan and the excuse to Ru Bei as "small matters", and sets the broken oath above both. "Partly because of" and "neither ground reaches the man" are therefore right.
 
 No claim now carries wording that only its writer has read. The statements on the checks in 01, 02, 05 and 06 were compared with Parts D to G.
+
+## Part I. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (about 370 sentences) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 38 changes. A second reader, also new to the dossier, judged each at the ledger: 27 accepted, nine worded anew, two rejected. Four more changes in this file and one change in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 13 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| KNG-C019 | He released a father and son who had gone to law (KNG-C019, weak). | He released a father and son who had gone to law, after three months in custody (KNG-C019, weak). |
+| KNG-C003 | His own side for the first. | His own side and the Mohists for the first. |
+| KNG-C007, KNG-C008 | The executions are weak (KNG-C007, KNG-C008) | The executions of entertainers and of Shaozheng Mao are weak (KNG-C007, KNG-C008) |
+| KNG-C024 | He gives a false excuse (KNG-C024, L) | He gives an openly false excuse (KNG-C024, L) |
+| KNG-C077 | A promise to a person | A free promise to a person |
+| KNG-C026 | He strikes an old man (KNG-C026) | He strikes an old man lightly on the shin (KNG-C026) |
+| KNG-C028 | He does not take up the death of a slanderer (KNG-C028) | He declines an offer to kill a slanderer, because it would change nothing (KNG-C028) |
+| KNG-C082 | Commoners do not debate (KNG-C082, L). | Where the Way prevails, commoners do not debate (KNG-C082, L). |
+| KNG-C053 | He puts office above kin (KNG-C053) | He praises putting office above kin (KNG-C053) |
+| KNG-C014 | He reckons forces for a war (Ai 14; | He asks for a war and reckons its forces (Ai 14; |
+| KNG-C063, KNG-C079 | Nothing else was found. | His words on burial figures (1A4, KNG-C063) and on exactions (4A14, KNG-C079) touch P. |
+| KNG-C089 | He says that a rebel town can be attacked (KNG-C089). | He recommends attacking a rebel town that has just let him go (KNG-C089). |
+| KNG-C074 | and one text has him call this a compromise (KNG-C071, weak). | and one text has him call this a compromise (KNG-C071, weak). The Mohists charge that he kept his rules only when fed (KNG-C074, weak). |
+
+The other 28 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+The integrator added two short lines that the second reader had left out for length alone: under C in the portraits of the *Analects* and of the *Zuo*, that in 481 he asks for a war and gives the duty of his rank as the reason (KNG-C014). In the ledger, KNG-C063 and KNG-C079 now also name the unit `hist:confucius@mencius`, because the two sayings stand there as well. A further reader read all this at the texts. The two lines had spoken of "the war of 481", and there was none, because the duke did not listen. They now have the reader's words, and the statements of KNG-C063 and KNG-C079 name both texts.
+
+No claim carries wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.

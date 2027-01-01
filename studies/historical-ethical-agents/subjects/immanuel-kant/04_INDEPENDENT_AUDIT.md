@@ -712,3 +712,31 @@ Part F lists seven claims in which it changed only a reference or a single word,
 - **KAN-C106.** KAN-S64, p. 63, page image. The words "keinesweges auf den Haß des ganzen Menschengeschlechts gegründet" ("by no means founded on hatred of the whole human race") stand on this page.
 
 Nothing was changed. Nine of the 107 claims (8 per cent) carry wording that only its writer has read: KAN-C042, KAN-C045, KAN-C048, KAN-C070, KAN-C071, KAN-C072, KAN-C079, KAN-C098 and KAN-C099.
+
+## Part H. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (213 sentences and 33 table cells) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 22 changes. A second reader, also new to the dossier, judged each at the ledger: 14 accepted, seven worded anew, one rejected. Five more changes in this file and one change in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader eleven sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| KAN-C081 | He proposed a Jewish hearer as a teacher (KAN-C081) and treated | He proposed a Jewish hearer as a teacher, then twice drafted the university's refusal (KAN-C081), and treated |
+| KAN-C070 | , although he had told Reinhold that he meant to write (KAN-C070), and he sent | ; whether the one he announced to Reinhold was sent is not known (KAN-C070). He sent |
+| KAN-C079 | and took back most of what he had left him in his will (KAN-C079) | and, after dismissing him, by Wasianski's account for an offence, took back most of what he had left him in his will (KAN-C079) |
+| KAN-C060 | He had an essay sent to censors whom it could have avoided (KAN-C060) and published | Out of prudence, he said, he had an essay sent to censors whom it could have avoided (KAN-C060). He published |
+| KAN-C100 | He wrote "I am wrong" to a colleague, and Hamann thought him ready to take back a prejudice (both among the contrary evidence of KAN-C100). | He wrote "I am wrong" to a colleague about a thermometer, and Hamann thought him ready, given time, to take back a prejudice (both among the contrary evidence of KAN-C100). |
+| KAN-C045 | a loose sheet that calls it degrading to humanity to set people by birth below others (AA 15:544) | a loose sheet on hereditary rank, not on peoples, that calls it degrading to humanity to set people by birth below others (AA 15:544) |
+| KAN-C045 | 2. **Equal dignity, with errors that can be cut away** (Kleingeld, KAN-S44). It would let P in the printed works rest on the principle alone. | 2. **Equal dignity, which the ranking contradicts** (Kleingeld, KAN-S44). It would let P in the printed works rest on the principle, though she denies that the ranking can simply be put aside. |
+| KAN-C038 | , and two undated drafts that still rank. | , a lecture draft of the 1780s that says Americans and Africans serve only as slaves (KAN-C038), and two undated drafts that still rank. |
+| KAN-C039 | *Against:* no correction of the earlier statements on race and on Europe's part in the world was found (KAN-C043). A Jewish contemporary answered him in print, and no sign was found that he knew the book (KAN-C106). *Limit:* the second half is a silence, and it can mean several things. | *Against:* when he ranked peoples in 1788 he knew that the evidence was divided (KAN-C039), and no correction of the earlier statements on race and on Europe's part in the world was found (KAN-C043). A Jewish contemporary answered him in print, and no sign was found that he knew the book (KAN-C106). *Limit:* the two silences can mean several things. |
+| KAN-C045 (file 05) | *Equal dignity, with errors that can be cut away.* Pauline Kleingeld calls Kant an "inconsistent universalist" (KAN-S44 pp. 582-584). | *Equal dignity, which the ranking contradicts.* Pauline Kleingeld calls Kant an "inconsistent universalist" (KAN-S44 pp. 582-584), whose racism is not "easily put aside" (p. 584). |
+| KAN-C072 | (KAN-C064). His work came before the letters of his brother (KAN-C072). | (KAN-C064). |
+
+The other 16 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+**Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found that KAN-C079 and one sentence of file 06 told the change of the will as if the whole pension had gone. A reader who had written none of the wording then opened the sources. The will of 1798 gives Lampe 400 Gulden a year (Academy edition XII, pp. 383-384). The supplement of 1802 leaves him forty Taler, which are 120 Gulden (XII, p. 388; for the coins Wasianski, p. 338), and cancels what was meant for his wife and children. The statement and the notes on P and C now have the reader's words. KAN-C079 stays in the count below, because one sentence each in files 01 and 02 and one condition in the ledger are the integrator's.
+
+The second reader noted that KAN-C072, on the brother whose letter waited more than two years, stood on the wrong side under T. The integrator first moved it to the other side. A further reader opened the letter and found neither right: Kant names no end that the work served, only too much work (AA 11:320.20-21). The entry lost its line for T, and the case now stands under P, where the entry has its first line.
+
+Nine of the 107 claims (8 per cent) still carry wording that only its writer has read, the same as after Part G. Every sentence changed in this part has been read by at least one context that did not write it.

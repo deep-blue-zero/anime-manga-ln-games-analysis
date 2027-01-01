@@ -233,7 +233,7 @@ Dates and columns follow the bound series of *Parliamentary Debates*. Historic H
 
 Twenty-one claims rest wholly or mainly on documents or interviews that this study met only through a reporter, reviewer or later publication. They are THA-C009, THA-C017, THA-C018, THA-C024, THA-C025, THA-C036, THA-C040, THA-C041, THA-C042, THA-C044, THA-C045, THA-C051, THA-C052, THA-C056, THA-C065, THA-C070, THA-C080, THA-C082, THA-C084, THA-C086 and THA-C087. The part of THA-C081 on 1985, the unsent draft in THA-C034 and the letter of June 1984 in THA-C088 belong with them. A reader with access to the National Archives or to her papers could overturn any of them by opening the file.
 
-*Whose selection.* The Guardian alone carries THA-C009, THA-C017, THA-C044, THA-C045, THA-C051, THA-C052, THA-C056, THA-C070, THA-C086 and THA-C087, together with the file evidence in THA-C048, THA-C050, THA-C059 and THA-C060 and the letter of June 1984 in THA-C088. The BBC alone carries THA-C024 and THA-C025 (two reporters on one release), THA-C042, THA-C065, THA-C080 and THA-C082, and the grief in THA-C036. Both report THA-C034, THA-C040 and THA-C041.
+*Whose selection.* The Guardian alone carries THA-C009, THA-C017, THA-C044, THA-C045, THA-C051, THA-C052, THA-C056, THA-C070, THA-C086 and THA-C087, together with the file evidence in THA-C048, THA-C050, THA-C059 and THA-C060 and the letter of June 1984 in THA-C088. The BBC alone carries THA-C016, THA-C024 and THA-C025 (two reporters on one release), THA-C042, THA-C065, THA-C080 and THA-C082, the grief in THA-C036 and the question of July 1983 in THA-C084. Both report THA-C034, THA-C040 and THA-C041.
 
 ## 6. Language limits
 

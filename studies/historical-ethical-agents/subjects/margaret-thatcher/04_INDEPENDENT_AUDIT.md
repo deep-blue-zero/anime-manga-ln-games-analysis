@@ -877,6 +877,39 @@ Made by the context that directs this study. A separate context had tested the s
 
 | Claim | Statement in short | Reason |
 | --- | --- | --- |
-| THA-C092 | In April 1989 she told a member in writing that the government had "not changed their policy on defence sales to Iraq". In February 1996, in the Lords, she differed from the inquiry under Sir Richard Scott, which had concluded that the guidelines were changed in 1988 and 1989 and that Parliament had not been told. She said that she had not been aware of the discussions among junior ministers. | Retired by Part E, for the reason given in E3: the report of the inquiry was not opened, and to repair the claim would have meant building a new one. Nothing in files 02, 05 and 06 rests on it. |
+| THA-C092 | In April 1989 she told a member in writing that the government had "not changed their policy on defence sales to Iraq". In February 1996, in the Lords, she differed from the inquiry under Sir Richard Scott, which had concluded that the guidelines were changed in 1988 and 1989 and that Parliament had not been told. She said that she had not been aware of the discussions among junior ministers. | Retired by Part E, for the fault given in E3. The old entry added that the report of the inquiry was not opened, and that to repair the claim would have meant building a new one. Nothing read here shows that she knew her answer of April 1989 to be wrong. Nothing in files 02, 05 and 06 rests on it. |
 
 The ledger now has 92 claims. Six of them (7 per cent) carry wording that only its writer has read: C027, for the sentence in file 06, and C036, C059, C063, C073 and C074.
+
+## Part N. Reading of file 06 against the ledger, 31 December 2026
+
+A reader who had taken no part in this dossier compared file 06 (166 sentences) with the ledger, and with the sources where the ledger left a doubt. The reader proposed 25 changes. A second reader, also new to the dossier, judged each at the ledger: 16 accepted, seven worded anew, two rejected. Four more changes in this file and seven changes in other files came from the notes of the same two readers. The context that directs the study read the sentences that the second reader had worded, and entered all changes by program.
+
+By the judgment of the second reader 14 sentences could have misled a reader:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| THA-C034 | named Argentine lives in a private letter (C034, C036) | named Argentine lives in a message asking Reagan for sanctions (C034, C036) |
+| THA-C086 | agreed to release two prisoners on compassionate grounds (C086) | agreed to release two republican bombers on compassionate grounds, later opposing easier terms (C086) |
+| THA-C014 | She declined to meet the marchers of 1981 because it would serve no purpose (C014) | She left the marchers of 1981 to a minister because meeting them herself would serve no purpose (C014) |
+| THA-C045 | extended tenants' and union members' choices (C019, C045) | extended tenants' choices (C019) and union ballots, while privately wanting fewer members (C045) |
+| THA-C087 | Civil servants were listed in secret (C087). | Officials secretly listed civil servants, and she urged sackings for cause (C087). |
+| THA-C021, THA-C027 | She kept to the rule on political status (C021) | She kept to the rule on political status, later only in form (C021, C027) |
+| THA-C083 | and refused a friendly president on a point of law (C083) | and, by an American's memory, called Reagan's sanctions on British firms unacceptable between friends (C083) |
+| THA-C089 | and gave as her government's policy as much openness as confidentiality allowed (C089) | and stated as policy as much openness as confidentiality allowed, but no freedom of information act (C089) |
+| THA-C040 | a meeting on pits whose record was not to be circulated | a meeting told of 75 intended pit closures, whose record was not to be circulated |
+| THA-C039 | pressure about policing after a public promise not to intervene (C039) | private pressure about policing after a promise not to intervene in the dispute (C039) |
+| THA-C013, THA-C034, THA-C074 | She held to several of these at risk to her office. | She held to the first two at political cost or risk (C013, C034). |
+| THA-C052, THA-C082 | did not move her for five years (C052) | did not move her until 1990 (C052, C082) |
+| THA-C045 | The aim about unions was limited by its author to the wishes of workers (C045). | Its author limited the aim about unions, loosely, to the wishes of workers, and she refused one proposal (C045). |
+| THA-C010 | consented to the raid on Libya within stated limits (C038), | consented to the raid on Libya within stated limits (C038), defended the forced return of Vietnamese denied refugee status (C010), |
+
+The other 20 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
+
+**The repair of Part M, read at source.** Before this reading of file 06, a reader who had written none of the wording opened the sources behind Part M. The sentence of file 06 on the hunger strike (THA-C027) stands (note of 1 July 1981, p. 3; BBC report of December 2011). In the list of claims taken out, the row on THA-C092 gave a reason that is not the one in E3, and had lost the limit of the old entry. The row now has the reader's words.
+
+The integrator added two short lines that the second reader had left out for length alone: under C, that she gave the House the risen figures of children in households on supplementary benefit when asked (THA-C075), and under R, that a private memoir speaks of guilt at her own comfort (THA-C036). THA-S23 was added to the support of THA-C084, because it prints the same sentence as the BBC.
+
+A further reader read the integrator's lines at the sources. The line on the memoir stands. The line on the figures was made plainer, and the limits of THA-C084 now say that both newspapers print one and the same Irish note.
+
+Five of the 92 claims (5 per cent) still carry wording that only its writer has read: THA-C036, THA-C059, THA-C063, THA-C073 and THA-C074. After Part M there were six. Every sentence changed in this part has been read by at least one context that did not write it.

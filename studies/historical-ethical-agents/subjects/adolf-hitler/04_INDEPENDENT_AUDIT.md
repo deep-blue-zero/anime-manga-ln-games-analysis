@@ -839,7 +839,7 @@ By the judgment of the second reader 13 sentences could have misled a reader:
 | HIT-C055 | on when and in what form he consented to the murder of the Jews (HIT-C055) | on when and in what form he decided on or consented to the murder of the Jews (HIT-C055) |
 | HIT-C037 | in the Rhineland, confirmed after a warning (HIT-C084), | in the Rhineland, confirmed after a warning (HIT-C084), the killing of Poland's leading classes, traced to him by Keitel, Heydrich and Frank (HIT-C037), |
 
-The other twelve changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other twelve changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 **Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found one sentence of file 06 that departed from the ledger, on the talk to journalists of 10 November 1938 (HIT-C028). The integrator reworded it. A reader who had written none of the wording then opened the sources. The new sentence follows the German word for word (*Vierteljahrshefte für Zeitgeschichte* 6, 1958, p. 182). The reader found two more places:
 

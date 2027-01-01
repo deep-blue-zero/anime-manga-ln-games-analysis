@@ -879,6 +879,6 @@ By the judgment of the second reader ten sentences could have misled a reader:
 | ASH-C071 (file 05) | The brother is crowned, condemned to death, and may reign for seven days (ASH-C071). | The brother is crowned, condemned to death, and may reign for seven days (ASH-C071). When he then wishes to become a monk, the king tries to keep him back and gives way. |
 | ASH-C071 (file 05) | He, too, teaches a brother by a feigned sentence of death (ASH-C071). | He, too, teaches a brother by a feigned sentence of death, and gives way when the brother insists on becoming a monk (ASH-C071). |
 
-The other 28 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other 28 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 Seven of the 74 claims (9 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.

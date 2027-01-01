@@ -1112,7 +1112,7 @@ By the judgment of the second reader seven sentences could have misled a reader:
 | IBK-C064 | He calls the burning at Damascus foul (IBK-C064). | He calls the burning of the great mosque at Damascus, and perhaps the whole sack, foul (IBK-C064). |
 | IBK-C015, IBK-C016 | whom he was serving (IBK-C004). In 1370 he encouraged | whom he was serving (IBK-C004). In 1366 he handed Bijaya to the man who had killed his patron and for a time kept his office under him (IBK-C015). Contemporaries suspected him of a part in the fall, rightly or not (IBK-C016). In 1370 he encouraged |
 
-The other 15 changes concern precision, such as a missing date, a pronoun or a word a little too strong. Nothing in the table of grades changed.
+The other 15 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 **The entry IBK-C052, read at source.** Before this reading of file 06, a reader who had written none of the wording opened both reports in the annals of Ibn Hajar. Volume IV, p. 23, has executors and witnesses jailed, and gives the charge that the will was forged. The other report has only al-Tafahni and his companion jailed. The Arabic "ردهم" means that the sultan sent the men back. The statement, two notes and the limits of IBK-C052 now say this in the reader's words, and so does file 06.
 
