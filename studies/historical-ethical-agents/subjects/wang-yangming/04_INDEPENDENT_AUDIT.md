@@ -767,7 +767,7 @@ Ten of the 112 claims (9 per cent) still carry wording that only its writer has 
 
 ## Part H. Editorial check, 1 January 2027
 
-On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 20 changes. A second reader judged each beside the ledger: eleven accepted, eight worded anew, one rejected. The context that directs the study entered them by program.
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 20 changes. A second reader judged each beside the ledger: eleven accepted, eight worded anew, one rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
 
@@ -777,3 +777,52 @@ Two passages could have left a reader unsure who did what, what is claimed or on
 | WYM-C071 | he explained in 1522 that the guilty might have gone free and the loyal might have been harmed | he explained in 1522 that, had they been kept, the guilty might still have gone free and the loyal might have been harmed |
 
 The other 17 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part I. The confirmed claims, opened again, 1 January 2027
+
+From version 1.10 on the study's method asks for one more test before a dossier closes: a fresh reader opens at least twenty of the claims that the closing check had confirmed, and if more than two of them would mislead, all the others too. Here this had been left out. Part F had opened claims that had been corrected, and only ten that the closing check had confirmed. A reader of the study's own documents noticed it.
+
+**What was read.** Twenty of the 76 claims that nobody had opened since Part D were drawn by a rule written down beforehand. The first reader found no claim among them that would mislead. The second, who judged the list at the sources, found three (WYM-C066, WYM-C078, WYM-C093). So the other 56 were opened as well, by two readers in two halves, and another reader judged each half. Three readers in all shared this work. The judges did not open the claims that the first readers had found sound, except WYM-C028, to which WYM-C108 led.
+
+| Group | Claims | Sound, by the first reader | Would mislead, by the first reader | Would mislead, by the judge | Lines proposed | Accepted | Worded anew | Rejected | Added by the judge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Drawn by the rule | 20 | 8 | 0 | 3 | 23 | 10 | 12 | 1 | 4 |
+| First half of the rest | 28 | 13 | 10 | 7 | 41 | 24 | 16 | 1 | 9 |
+| Second half of the rest | 28 | 8 | 11 | 11 | 66 | 29 | 34 | 3 | 10 |
+| All | 76 | 29 | 21 | 21 | 130 | 63 | 62 | 5 | 23 |
+
+Twenty-one of 76 is more than one in four. The closing check of Part D had passed all of them. Almost all quotations were right to the word. The faults lay in what stood around them: a passage cut before the words that turn it, a charge told without its weight, one witness told as fact.
+
+**What would have misled**
+
+| Claims | What was wrong or missing | What stands now |
+| --- | --- | --- |
+| WYM-C028, WYM-C108 | The monograph said that his words of 1506, that no minister dared to speak, were not true of everyone, because three others protested. | He wrote of the ministers at court. None of the three served there, and two of them are known to have been punished after him. |
+| WYM-C036 | The native chief An seemed only slow to act for a neighbour. | The rebels said that An had armed them, and it was rumoured that he had set them on. Wang allowed that he had not meant it. |
+| WYM-C040 | Of his case against a great campaign in 1517 only the harm to the weak was told, and a sentence was given the opposite sense. | Cost, the resistance of the strong, the escape of the cunning and his own wider powers are told. He says that the campaign would be safer for himself, and that he may not think of that. |
+| WYM-C060, WYM-C061 | The charge of friendly dealings with the rebel prince was only touched on. | The court record has presents, a letter in which the prince named him as a fit governor, and a visit agreed for the prince's birthday. The answers of his pupil Lu Cheng and of Wang Shizhen stand beside it. |
+| WYM-C063 | That he cut off a boatman's ear stood in the ledger as a fact. | One admirer tells it. Two other accounts of the same flight do not have it. The entry is now graded weak. |
+| WYM-C066 | He seemed to have said that a gentleman does not choose deceit. | An aide said it, to explain why a report was silent. |
+| WYM-C069 | The hostile record seemed to grant that he forbade the killing in Nanchang at once. | By that record he rode in only at daybreak, when tens of thousands were dead, and then forbade it. |
+| WYM-C071 | His reasons for burning the prince's letters were only the nobler ones. | He also feared that writers near the throne might cause an upheaval. |
+| WYM-C072 | His refusal to send the captured prince back seemed to hold. | In the end the prince was to be taken back to Nanchang, as the orders had asked. |
+| WYM-C076 | His frank words on the broken promise of tax relief seemed to be for the people too. | They were for his officials. The people were to be told the opposite. |
+| WYM-C078 | He seemed to have declined a title out of plain caution. | He names the disaster that he feared: that of a man who takes the credit of others. |
+| WYM-C080 | The monograph said that he did not answer his friends on the Great Rites. | He answered one friend in writing, and advised him to win people over first and then to act. |
+| WYM-C087 | "A large army stood by during the talks" of 1528. | He had first sent most of it home. |
+| WYM-C089 | Native rule at Tianzhou seemed to be restored for the people's sake alone. | The same plan split the land among headmen and set a prefect above them, to hold them in check. |
+| WYM-C093 | The people whom he had hunted down were called starving in the note on his orders. | The orders do not speak of hunger. A later report does (WYM-C091). |
+| WYM-C096 | In the text for the dead soldiers he seemed only to accuse himself. | The same text calls their death by illness fate. |
+| WYM-C097 | A remark of 1520 seemed to show that he had not ruled out a war against Annam. | The biography treats it as a cover for another plan. |
+| WYM-C098 | He seemed to have asked for leave once and left his post. | He had asked by July 1528 and again in October, and crossed the border of Guangdong in January 1529, still without an answer. |
+| WYM-C106 | The night attack of July 1517 looked purely preventive. | Raids in which residents and oxen were carried off had come before it. |
+
+By the count of the reader who compared this part with the lists, eleven of these 21 claims had been told too much against him and ten too much in his favour. WYM-C080 is the least sure.
+
+**The judges' words.** The judges had worded 62 lines anew and added 23. Nobody but they had read these 85 lines, and two more came from elsewhere: a repair in Section 7 of the monograph (WYM-C103) and a word in file 02 (WYM-C091). So one of the other two readers compared each of the 87 with the sources. 72 held. Fifteen had a fault, and five of these would have misled: three on WYM-C060, because Lu Cheng had been made to deny an agreement of which he says nothing and his doubt about the prince's letter was missing, one on WYM-C063 and one on WYM-C098. The directing context compared the repairs of these fifteen with the saved texts and found nothing to change. One date rests on a page image that it did not open: 16 February 1529, when the court record shows the emperor's anger (WYM-C098).
+
+**What was entered.** 164 lines: 75 in the ledger, 38 in file 02, 27 in the monograph, ten in file 06 and 14 in file 01. They touch 50 claims. WYM-C063 fell from WELL_SUPPORTED to WEAK, and four dates were corrected (WYM-C041, WYM-C071, WYM-C098, WYM-C108). No grade of evidence in file 06 changed. File 01 now names the further parts of old sources that were opened: juan 16, 186 and 316 of the *Ming shi*, two more images of the *Veritable Records* of Wuzong, juan 97 of those of Shizong, and juan 3 of the *Yanjiao jiwen*. The monograph grew from 12,155 to about 12,500 words.
+
+**Closing count.** The ten claims whose new wording only the writer of Part F had read were compared with their sources again. Nine stood, and one sentence of the monograph was mended (WYM-C103). No claim now carries wording that only its writer has compared with the source. Twelve of the fourteen lines in file 01 were written by the reader who had opened the pages. Another reader compared them with the notes and not with the pages.
+
+Small faults must be expected here still, as in every file that has been read only a few times.
