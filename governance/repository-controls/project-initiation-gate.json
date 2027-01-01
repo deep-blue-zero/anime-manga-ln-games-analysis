@@ -118,6 +118,29 @@
         "series/all-you-need-is-kill/independent/AYNIK-MG-OPUS56-HIGH/provenance/SOURCE_BOUNDARY.json": "a8784716ed9486a1d1789332b67a90aa600b3a6218ffd575ccf44b15f954afbe"
       },
       "authorization": "Publication of the completed independent AYNIK-MG-OPUS56-HIGH manga reading and the later AYNIK-LNMG-CMP-OPUS56 novel-manga comparison, requested by the owner on 2026-12-22. This exact grant becomes operative only after separate owner review and merge to main. It covers this 49-file noncurrent envelope only. All 46 artifacts were mapped to their original Git blobs. comparison_v1_boundary names the frozen novel reading AYNIK-LN-OPUS56-HIGH that was compared. It grants no source admission, authority promotion, passage of the adaptation-correspondence gate, canonical correction or publication of private history."
+    },
+    "series/birdie-wing/BW-RECON-01/PUBLICATION_MANIFEST.json": {
+      "project_root": "series/birdie-wing/",
+      "canonical_entrypoint": "series/birdie-wing/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "scope_prefixes": [
+        "series/birdie-wing/BW-RECON-01/"
+      ],
+      "manifest_schema": "BW-RECON-01-publication-derivative/1",
+      "manifest_sha256": "d6ca627a30448aa249c84f785d7a86fa8ab0a9450268d39b30713a4c466bbb26",
+      "frozen_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "frozen_corpus_tree": "8504d284098e5508e018e35af94023e25d4c11b2",
+      "comparison_commit": "ac9cbbbce5dc2d25dabc4c25e8d668fd33a378e0",
+      "comparison_v1_boundary": "e154a40b747bf50a5fa25d692521db2ac7a89362",
+      "source_boundary": "series/birdie-wing/BW-RECON-01/SOURCE_BOUNDARY.json",
+      "source_boundary_sha256": "af246bf0c03d363eb2d7d1c933c29e61bc6c449daa90e57922e893d4d804d06a",
+      "generations": [
+        "BW-RECON-01"
+      ],
+      "provenance_files": {
+        "series/birdie-wing/BW-RECON-01/README.md": "acbed5eb9d3a3968584939c0f971e0c5af12155a964abd7b50470147f9b2e6ef",
+        "series/birdie-wing/BW-RECON-01/SOURCE_BOUNDARY.json": "af246bf0c03d363eb2d7d1c933c29e61bc6c449daa90e57922e893d4d804d06a"
+      },
+      "authorization": "Only the owner's separate review and merge of this exact binding can authorize the noncurrent BW-RECON-01 retrospective comparison. The 111-file publication comprises 106 works in 108 Markdown parts, a guide, a boundary record and the manifest. BW-ASTRA-63 is the independently frozen input and BW-INITIAL is the V1 boundary. All comparison works map to their original Git blobs. No new source admission, change to current authority, character evaluation, replacement of either earlier reading or disclosure of private history is authorized."
     }
   }
 }
