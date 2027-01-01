@@ -38,3 +38,65 @@ T25kd. [ReadM01](ReadM01.md), [FidM01](FidM01.md) and [RivM01](RivM01.md) examin
 ["Main01R",3,[[1009666,1009910,""],[981719,981726,"get it across"],[833617,833679,"P436 refusal predicted only"],[833548,833548," the group a"],[833486,833529,""],[833442,833449,"Even after"],[830980,830999,",386"],[829704,829740,"P214 very quiet, scope of hearing"],[829658,829672,"liability"],[829594,829611," to answer"],[829565,829572,"Stop"],[828048,828107,""],[827893,827952," then protest degree. At reciprocal effort"],[816820,816838,"No content yet"],[816796,816797,","],[816641,816709,"tasks in rhythm. If wish returns, give a holding answer then nod at"],[792687,792758,"two friends named on imposition"],[792659,792659,"No name for relation supplied yet. "],[662694,662741,"obstacle"],[662579,662674,", P226 clarifies, P228 approach, P230 expects"],[662479,662497,"Overread"],[662416,662421,"At bewildering public defense stand"],[615658,615712,"pledge"],[374081,374126,"Unsuitable options. Audience one other planner. Neither firsthand preference report nor actual judgment"],[373986,374060,"Practical couple of criteria insufficient for recipient. Test plausible durable goods against probable"],[373864,373952," and difficulty finding way.|P116-155. No evidence of message receipt. One bad turn does not attribute all navigation errors. P16-22 of S24 extends the"],[373828,373828,"remaining "],[355516,355523,"solution"],[355451,355451," established"],[355339,355432,"Family standing his premise. Audience pressure intentional, no"],[355189,355304,"Failed private talks. Set up group presence to prevent withdrawal, confirm requested person brought, let"],[275537,275572,""],[275352,275367,""],[275153,275218,"promise her own efforts or press him on his wishes"],[274535,274637,"later difficulty of speaking first"],[274005,274009,"proof"],[273981,273985,"1868"],[273856,273908,"S27"],[273729,273787,"already received can"],[268931,269013,"Hearing secured before apology"],[268071,268074,""],[267982,268052,"for willingness. LOW for foresight. D0"],[267203,267290,"defense by efficiency he privately rejects"],[267145,267177,"a turn at someone else's expense, risk offense,"],[267120,267122,"a usable"],[266627,266784,"For Kyoto require C, new requests and k076. Use judo as a check"],[263935,263952,""],[263829,263915,"Repeated private appeals alone after failure despite available time and"],[263366,263373,"explanation"],[263298,263339,"forceful inquiry of his own. Reframe"],[263263,263266,"a"],[262904,263014,"From b050 after private failure with an ally who can claim a hearing"],[262864,262883,"Making somebody stay to hear"],[258853,258898,"an earlier draft differs from seeing a finished manuscript"],[258784,258789,"reaches"],[258335,258480,"form and recommend before giving a verdict. If the writer persists despite hurt and explains his pleasure, allow a plain yes"],[254986,255032,"Making somebody stay to hear]\u0028#hq7--making-somebody-stay-to-hear"],[236592,236643,"offers"],[235310,235332,"gasps"],[212402,212436,"P324 permits"],[150297,150328,""],[129964,129987,"promise"],[39023,39090,"Wrong direction. Utility and pleasure criteria learned"],[15113,15185,"recalled gaming, failed entry, sport. Can hear both groups from middle of class"],[2345,2346,"2"],[1028,1029,"2"]]]
 ["Main01R",4,[[1009876,1009994,""],[1004157,1004157," over treating the problem as settled"],[1004097,1004134,"favor looking for another"],[1003805,1003834,""],[1003143,1003201,"if he thinks he has little to lose"],[1003095,1003119,"Favor an attempt to interrupt"],[1002520,1002553,"demonstrated later priority for consulting everyone"],[1002408,1002451,"private improvisation despite an easy reliable contact"],[1002377,1002389,"itself puts a companion"],[1002229,1002256,"and her visible difficulty would weaken the analogy"],[1002135,1002205,"too late. Choosing a solitary spot despite"],[1002019,1002095,"proposed place, 913 favors looking for places together over settling as if alone"],[1001997,1001997,". He might disclose too much"],[1001968,1001980,"another person"],[1001899,1001944,"No general initiative"],[1001718,1001851,"favor asking a particular person over trying to win control of the whole party. Need can overcome reluctance even outside the family. But expertise"],[1001673,1001691,"someone he knows could settle it"],[1001597,1001597,","],[1001581,1001581,","],[660101,660155,"Aim at exact time despite looking eager"],[345927,345932,"after disclosure"],[345754,345881,", admit inexperience, ridicule scene as regional accomplishment.|P75-113. Return time only"],[345729,345733,","],[345687,345700,"Need local knowledge. Use contacts"],[274589,274613,"Yui's two wishes"],[30115,30235,"First such café for him. Communicated details to Yoshiteru P101. Sees candidate search. Yui objects. No demonstrated employer yet"],[30065,30072,"At station"],[2345,2346,"3"],[1028,1029,"3"]]]
 ```
+
+## A clipped answer and the person addressed
+
+T25kd1. Principal clarification of the last paragraph on Taishi’s practice interview after an acceptance reader identified two unclear references in the second proposal. Read earlier versions in [part two](Drafts2.md), [Alt06](People/Alt06.md) at the version in [Production](Production.md), and the [entry on the return to the Japanese](Transactions.md). No new qualification.
+
+| Working file | SHA-256 |
+|---|---|
+| `Alt06v3.md` | `b399e74323cf3be0875690d7ada6570b418ce0614f8b6061ed3dd3c0d68bcc79` |
+
+```jsonl
+["Alt06",3,[[9178,9186,"has just had an excellent one"],[9003,9151,"The distinction between playing the applicant and talking"],[8973,8979,"he"],[8809,8852,"A difficulty with taking him literally is that he"],[8744,8763,""],[8648,8710,"that way to him. There is a vigorous bow and"],[8608,8628," cheerfully demonstrates them in the very act of reassuring him"],[7999,7999,"Yet "],[589,590,"2"]]]
+```
+
+T25kd1. Kaori’s employment at the café. Keep the limit on inference across schools and remove the editorial first person in [Alt05](People/Alt05.md). See [Transactions](Transactions.md). Earlier deposits and all evidence and rule limits preserved.
+
+| Working file | SHA-256 |
+|---|---|
+| `Alt05v3.md` | `b4a272bd43215cfc1c935fc979edfe56f90651e73ee403da66e4a5618444ee9c` |
+
+```jsonl
+["Alt05",3,[[28219,28264,"It tells us very little"],[623,624,"2"]]]
+```
+
+T25kd1. The same editorial correction in the opening instructions for [Main04R](Rules/Main04R.md). See [Transactions](Transactions.md). Earlier deposits and all evidence and rule limits preserved.
+
+| Working file | SHA-256 |
+|---|---|
+| `Main04Rv8.md` | `6301fe34393b1a5f5c4868cf14d4c6913e1de3528640c64069a02890e87a51d2` |
+
+```jsonl
+["Main04R",8,[[1001681,1001814,""],[2722,2722," tells us"],[2678,2706,"what only"],[1068,1069,"7"]]]
+```
+
+T25kd1. Repair the reference to the scope of inspection at T25im in [Main01R](Rules/Main01R.md). See [Transactions](Transactions.md). Earlier deposits and all evidence and rule limits preserved.
+
+| Working file | SHA-256 |
+|---|---|
+| `Main01Rv5.md` | `80b30856db46f0b4e3b7a6c3c30adb24bfdaf7d7def28584243262083c6d7f82` |
+
+```jsonl
+["Main01R",5,[[1010011,1010120,""],[1009384,1009419,""],[1009330,1009341,"Transactions\u005d(../Transactions"],[1028,1029,"4"]]]
+```
+
+T25kd2. [Main01](People/Main01.md) 5. Specify when Yukino includes Hachiman and Yui in her account at V12 S26 P421. See [Judgments](Judgments.md).
+
+| Working file | SHA-256 |
+|---|---|
+| `Main01v5.md` | `531410e3ac3fa97e9f8c2ce72de792b13a70e8076805f9dbde810027a2fb8259` |
+
+```jsonl
+["Main01",5,[[884144,884353," and tells them she's been depending on both him and Yui and imposing on them"],[842,843,"4"]]]
+```
+
+T25kd2. [Main01R](Rules/Main01R.md) 6. Require separate warrant before any use beyond observation. Retire three proposed applications. Distinguish the clauses at V12 S26 P421 and the two parts of a wish in V14 S29. Bring the introductory label into agreement. See [Judgments](Judgments.md) and [Transactions](Transactions.md).
+
+| Working file | SHA-256 |
+|---|---|
+| `Main01Rv6.md` | `35395c9280c2ee068fe6b0ce3be6b25138fe176d45dfc05cab1de143604d5478` |
+
+```jsonl
+["Main01R",6,[[1010197,1010413,""],[842520,842524,"Take"],[842436,842467,"call softly, nod, signal"],[842359,842373,"P u038|Watch"],[832191,832199,"let slip a comment"],[832136,832166,"P t080|Waive answer, reserve"],[830811,830891,""],[830786,830786,"S29 P72 selective. "],[828012,828125,"P66-74 Yui wants ordinary time with both and"],[792610,792722,"Yukino names dependence on two friends. Codependence not yet named here"],[786584,786600,"Follow Saki toward"],[786544,786559,"P r038|Resolve"],[279232,279271,"under the same pressure weakens the proposal. The detailed policies above govern a wider comparison"],[279195,279195," with the same opportunity"],[279172,279172,"the cited exception, a change to the trigger or "],[279087,279141,"persistence, may have to occur before the second move becomes available. Supplying the second move in advance of the first reply can defeat the purpose of a rule. Check §§5–6. Test"],[279063,279071,"Read the verbs successively. A later condition, such as"],[279019,279028,", until"],[278714,278986,". It proposes a possible move on a close recurrence of the stated problem, for this person with this"],[278677,278698,""],[278638,278659," a row from left to right. P marks an"],[232710,232743,""],[2345,2346,"4"],[1028,1029,"5"]]]
+```

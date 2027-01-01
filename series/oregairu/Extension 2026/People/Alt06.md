@@ -14,7 +14,7 @@ continuity: Ketsu · alternate novels
 source_boundary: K01–K03 only · Japanese editions through the return monorail
 temporal_boundary: "K01 S18–21 and the report in K02 S31 with the outcome open through K03"
 basis_commit: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.2
+study_version: OR26.3
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities, unselected contributions, later events, adaptations and production commentary lack authority for this use
 ---
@@ -51,7 +51,7 @@ On the second attempt he takes deep breaths, begins with an explicit 私 (I, for
 
 By now the two younger pupils have answered an absurdity between them. The exercise is supposed to make the worst less frightening. Komachi can see why her brother is reluctant to work. Taishi says he is even less confident. The kindness of adults on which Hachiman now invites him to rely has a fairly discouraging practical explanation of its own. Teachers can hardly want complaints from parents. A loud clear voice ought to do the job. Taishi questions how easy that sounds. Hachiman promptly adds availability for shifts. This time Komachi alone objects (P122–145).
 
-Yet Taishi looks quite different now and says he feels a little easier. **That comes before** the further reassurance about the purpose of the interview, let alone the words he will get from Hachiman in private. Perhaps he can see the limits of the analogy. Perhaps this is the first encouraging estimate of what he can accomplish by speaking much as he does already. He does not say. Hachiman objects specifically to っす (a clipped polite ending). The little stop in that spelling is there in Taishi’s complaint about losing confidence, absent from the objection and question about work (P115,120,128,163). Taishi cheerfully demonstrates them in the very act of reassuring him that he only talks that way to him. There is a vigorous bow and a remarkably contracted thank you as Hachiman sends him on his way (P146–169). A difficulty with taking him literally is that he has already used the ending twice in answer to Komachi about the cold (P75–77). The older boy was there too. What would he have said without him? The distinction between playing the applicant and talking to the person helping him has just had an excellent one.
+Taishi looks quite different now and says he feels a little easier. **That comes before** the further reassurance about the purpose of the interview, let alone the words he will get from Hachiman in private. Perhaps he can see the limits of the analogy. Perhaps this is the first encouraging estimate of what he can accomplish by speaking much as he does already. He does not say. Hachiman objects specifically to っす (a clipped polite ending). The little stop in that spelling is there in Taishi’s complaint about losing confidence, absent from the objection and question about work (P115,120,128,163). Taishi’s smiling assurance that he only talks like that to Hachiman contains the very ending twice. There is a remarkably contracted thank you and a vigorous bow as Hachiman sends him on his way (P146–169). The claim is hard to take literally. Taishi has already used the ending twice in answer to Komachi about the cold (P75–77). The older boy was there too. What would Taishi have said without him? There is much better evidence for a different distinction. Taishi can keep the ending out of a formal answer (P106) and bring it back when he speaks to the person helping him rehearse.
 
 ## The second request
 

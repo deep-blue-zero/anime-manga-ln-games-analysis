@@ -15,7 +15,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V01 through the final story of V14.5 by internal placement, with A02.06 and A04.07 only on separate selection"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-study_version: OR26.4
+study_version: OR26.5
 inspection_lanes: [TEXT, PAGE_IMAGE, ILLUSTRATION]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -4345,7 +4345,7 @@ Yukino stops him mid-sentence. The pull on his jacket sleeve is weak, her grip f
 
 The very regard for a person that Yui gives as a reason to help serves Haruno as an argument for restraint. What might their mother come to think of Yukino if she could carry this off herself? What Hachiman hears in the challenge is a question of taking responsibility for a life. Perhaps the teacher could answer. She says nothing (P407–416).
 
-Yukino wants to prove she can do this herself. She singles Hachiman out by name and asks him to let her. No more help from him. Meeting his eyes, she falters and tells them she's been depending on both him and Yui and imposing on them. He has to contradict her even if his words mean nothing (P418–426).
+Yukino wants to prove she can do this herself. She singles Hachiman out by name and asks him to let her. No more help from him. Meeting his eyes, she falters. She knows how dependent she is. It's in saying how she's always imposed on people that she mentions him and Yui together. It's hard to hear the admission of dependence without thinking of the same two people. He has to contradict her even if his words mean nothing (P418–426).
 
 The result's always the same, Yukino says. Please. He can get no further than a breath. Yui calls him by his nickname and pulls at his sleeve. He has to breathe out for a long time to manage a nod. How much sound he's made he couldn't tell anyone. He thinks he was heard. Yukino returns the nod, states her plans and leaves (P427–434).
 

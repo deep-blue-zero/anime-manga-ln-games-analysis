@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "V01 through the final story of V14.5 by internal placement, with A02.06 and A04.07 only on separate selection"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.4
+model_version: OR26.6
 inspection_lanes: [TEXT, PAGE_IMAGE, ILLUSTRATION]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -32,7 +32,7 @@ In the Service Club he arranges meetings, writes for others and alters the terms
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
-Main01R OR26.4 applies the [study](../People/Main01.md) retrospectively to the [Japanese books](../Admission.md) under [MainQual](../MainQual.md). Earlier basis in header, credits in [Run](../Run.md), revision in [Transactions](../Transactions.md). Select date, recipient and occasion. [Checkpoints](../Checkpoints.md), [Middle](../Middle.md), [Late](../Late.md) and [Hearing](../Hearing.md) constrain sequence and knowledge. Compare [Occurrences](../Occurrences.md), [Pairs](../Pairs.md), [Home](../Home.md) and [Everyday HAC 001–084](../Everyday.md). Cite person, version, state and decision. Prior identifiers keep their referents. Anchor locally by book, spine and opening paragraph. Several decisions may describe one act.
+Main01R OR26.6 applies the [study](../People/Main01.md) retrospectively to the [Japanese books](../Admission.md) under [MainQual](../MainQual.md). Earlier basis in header, credits in [Run](../Run.md), revision in [Transactions](../Transactions.md). Select date, recipient and occasion. [Checkpoints](../Checkpoints.md), [Middle](../Middle.md), [Late](../Late.md) and [Hearing](../Hearing.md) constrain sequence and knowledge. Compare [Occurrences](../Occurrences.md), [Pairs](../Pairs.md), [Home](../Home.md) and [Everyday HAC 001–084](../Everyday.md). Cite person, version, state and decision. Prior identifiers keep their referents. Anchor locally by book, spine and opening paragraph. Several decisions may describe one act.
 
 Count S (spine) and P (raw paragraph including blanks) from one. Carry short references within the exchange. Use the book for the strand, subject to explicit changes. Carry the spine in column two of §4 into §7. Check for later spines within the same interval. Return to the local exchange after comparisons. Check visual evidence for V01 essay and forms, V02 sheets and V03 game. Entries can reveal a writer without giving pupils access. No performance inspected. Narrators vary. His predictions, drafts for others, memories and inferences remain his even in another's voice. Preserve uncertain attribution.
 
@@ -1964,7 +1964,7 @@ Then order the **events**. Within a selected strand start at the stated opening 
 |t057 P|S27 P229|P233 interprets, P234 starts, P235 stopped, P239 forbids, P241 fears, P242 denies, P244 narrows, P246 accepts, P249 sighs.|
 |t058 C|S29 P3|P5 judges, P7 cuts in, P9 argues, P10 stops, P15 slaps self, P17 retracts, P20 laughs, P21 recognizes, P22 drinks, P23 states.|
 |t059 K|S29 P27|P28 allows, P29 recalls, P30 rejects, P31 grasps, P35 boasts, P39 extends, P41 objects.|
-|t060 V|S29 P43|P44 protests, P48 objects, P54 doubts, P57 concedes, P62 realizes, P65 connects, P71 recalls, P76 pledges, P77 resolves.|
+|t060 V|S29 P43|P44 protests, P48 objects, P54 doubts, P57 concedes, P62 realizes, P65 connects, P71 recalls, P72 hears both parts, P74 urged, P76 pledges, P77 resolves.|
 |t061 A|S29 P78|P79 qualifies, P82 plans, P85 pleads, P89 objects, P91 weighs, P93 complains, P96 identifies.|
 |t062 R|S29 P98|P99 apologizes, P102 predicts, P103 supposes, P104 releases, P106 hears, P109 laughs, P111 walks, P116 answers, P118 stops, P120 looks, P123 pedals.|
 |t063 V|V14 S32 P3|P4 glimpses, P5 rejects, P9 fears, P10 admits, P12 resolves, P13 tests.|
@@ -2452,7 +2452,7 @@ POST_REVEAL. Select the act locally and compare the nearest adverse case. Foreca
 
 ### Decisions by occurrence
 
-Read a row from left to right. P marks an application of a CANDIDATE_POLICY. It proposes a possible move on a close recurrence of the stated problem, for this person with this standing, resources and audience, until the first pertinent change in §4. Read the verbs successively. A later condition, such as the listener's persistence, may have to occur before the second move becomes available. Supplying the second move in advance of the first reply can defeat the purpose of a rule. Check §§5–6. Test the proposed priority against the cited exception, a change to the trigger or an ordinary alternative with the same opportunity. Repeated choice of the alternative under the same pressure weakens the proposal. The detailed policies above govern a wider comparison.
+Read P only as a possible application of a separately warranted CANDIDATE_POLICY in this model. Name the rule, its recurrence or express support by the chosen cut, the matching trigger and the adverse comparison. Without all four, use O. Keep only the supported choice. Timing, gestures and words remain D0 unless independently warranted. Match person, standing, resources and audience. Stop at the first pertinent change in §4. Wait for the listener's response before a dependent move. Check §§5–6 and test the proposed priority against an ordinary alternative. Repeated choice of the alternative with equal opportunity weakens the rule.
 
 O is OBSERVED. Keep that occasion, reported action, error, depiction or access limit even where it supports no further prediction. An order or claim within the account belongs to its speaker. When another person chooses for him, model what reaches him. A named reaction in the evidence column has already happened only at the corresponding turn.
 
@@ -4356,7 +4356,7 @@ D0 is the witnessed case. D1 changes a detail, D2 changes the situation within t
 |1807 P r035|Let Iroha's claim stand on force of delivery. Prepare to work once superior decides.|P171-191. Sincerity open. His reading of authority corrected immediately.|
 |1808 P r036|Offer optional participation as reading of individual choice. Accept Yui's correction on corroboration.|P195-214. P198 even alone, grateful for help. No prohibition. P213 generalized confidence his.|
 |1809 P r037|Answer request for judgment with qualified reassurance. Read independence like Komachi's, with pride and loss.|P215-247. P217-218 girls' pact. P223 earlier reply unclear. Compare S20 P305-308. P244 prediction. S23 P3-53 claims no duty, watches without asking. Timing and standing.|
-|1810 P r038|Resolve to open feared message. Follow Saki toward results before tapping.|S23 P184-214. P197 commute hypothetical. Ten minutes. Taishi contact inferred, message unseen, Komachi confirms in person. Earlier free afternoons P57-180 see §9.|
+|1810 O r038|Resolved to open feared message. Followed Saki to results before tapping.|S23 P184-214. P197 commute hypothetical. Ten minutes. Taishi contact inferred, message unseen, Komachi confirms in person. Earlier free afternoons P57-180 see §9.|
 |1811 P r039|Attempt mature address in response to composure. Plan best smile for failed eloquence.|P215-228. P218 no more head pats superseded P232. P225-227 echo, no rebuke.|
 |1812 P r040|Infer effort, resume comfort, shield. Correct Taishi's address while congratulating. Route bare news to mother.|P229-300. P243 privacy assumed. Toss by Tobe's group. School call heard, parents' lack of news and father's preference inferred. P287 cannot hear.|
 |1813 P r041|Stand by refusal, avert gaze to avoid wavering. Perform disgust.|P304-331. Rescue guess corrected. Dislike and choice. P327 referents open. Her reading P329. P405-431 limit.|
@@ -4382,7 +4382,7 @@ D0 is the witnessed case. D1 changes a detail, D2 changes the situation within t
 |1833 P r061|Infer rank. Reweigh minority objection. Try to recruit school by cost of reversal even when expecting cancellation.|P333-377. P343,346 Haruno's reading. P348 referent open. P356,360 no decision. P371 conditional personal restraint.|
 |1834 P r062|Withhold inferred staff news. On resuming work reject empty concessions and volunteer a next step.|S26 P375-394. P380 prediction. P386 others asked. P391 her strategy, P393 his unfinished specification.|
 |1835 P r063|Resist limit on work as untimely. Snap at brother jibe. Fall silent when responsibility seems lifelong.|P394-413. P395 priority precedes challenge. P397 Iroha nods. P405 support felt as touch. P411 own gloss.|
-|1836 P r064|Contest self-indictment despite lack of rebuttal when she claims persistent imposition.|P414-427. P418 his help refused. P421 Yukino names dependence on two friends. Codependence not yet named here.|
+|1836 P r064|Contest self-indictment despite lack of rebuttal when she claims persistent imposition.|P414-427. P418 his help refused. P421 admits dependence. She specifies both for imposition, strongly implies both for dependence. No codependence term.|
 |1837 P r065|Acknowledge repeated plea after peer cue. Treat reciprocal nod as receipt.|P427-436. P431 intended assent, volume uncertain. No concession on cause or blanket ban on inquiries.|
 |1838 P r066|Sent home, leave before risking disclosure or inquiry. Challenge insinuation. Grant point about listener yet retain suspicion.|P436-466. P444 uptake inferred, P450 tired, P457 her claim, P464 his habit.|
 |1839 P r067|Answer silent question in kind. If cornered offer likely desired answer even at cost of embarrassment.|P469-488. P475 ordinary boy his thought. P485 triangle guess, no verdict. Laughter releases him P489.|
@@ -4554,7 +4554,7 @@ D0 is the witnessed case. D1 changes a detail, D2 changes the situation within t
 |1995 P t057|Reject evasion as betrayal despite likely pardon. Answer for self. Let nods help distinguish club ending.|P229-249. P235 disclaimer unsaid, P236 request conditional, P241 fear private. P246 her will as he sees it.|
 |1996 P t058|Interrupt for lack of standing to hear yet. Retract ethical defence on catching a bid to impress her.|S29 P3-26. P8 she nods, P15 slaps own cheeks, P21 motive private. Dislike dreaded yet interrupts.|
 |1997 P t059|Resist occasional contact as solution. Predict withdrawal more firmly of himself.|P27-41. P29 teacher recalled. Claim about Yukino seconded, untested.|
-|1998 P t060|Agree with insult, object to degree. As Yui undertakes to try to understand, promise to speak despite doubt.|P43-77. P50 partial recognition, P58 self-charge, P65 private. P66-74 Yui wants ordinary time with both and urges speech. Snow remembered. Addressee implied.|
+|1998 P t060|Agree with insult, object to degree. As Yui undertakes to try to understand, promise to speak despite doubt.|P43-77. P50 partial recognition, P58 self-charge, P65 private. P72 Yui wants Yukino there on an ordinary afternoon like this. She wants to be where Hachiman and Yukino are. P74 urges speech. Snow remembered. Addressee implied.|
 |1999 P t061|On query propose cornering both. Own faults after listing them.|P78-97. P84 dissent. P86 necessity his theory. P89 too little voiced, P91 too much private.|
 |2000 P t062|Apologize for trouble, free her from waiting for improvement. Laugh it off, risk one look back.|P98-123. P103 different feelings private possibility. Romantic bearing, no full confession. Bar S30.|
 |2001 P t063|Reject glimpsed easy change as slighting pain and too reversible. Seek conviction through damage.|S32 P3-15. Private rationale, no proof of necessity or permission.|
@@ -4567,14 +4567,14 @@ D0 is the witnessed case. D1 changes a detail, D2 changes the situation within t
 |2008 P t070|Choose seeming worst move. Offer exit amid warnings, own provocation, ask for help.|P265-286. P276 accepts under pressure, P279 to resolve matters, P284 mother insists. No licence for lies.|
 |2009 P t071|As instigator set point to break silence. Defend asking against selling, admit provocation and privately concede worse.|P295-315. P308 refusal seems impossible to her. P312 her comparison, no remedy.|
 |2010 P t072|Pass up chances to part. At doubt over maternal judgment renew undertaking without hedge.|S32 P315-343. P331 waiting inferred. P335-336 recognition or abandonment. P342 her choice.|
-|2011 P t073|Admit pretext. Answer expected reproach with part of Yui's wish. Counter assurance by predicting worse estrangement for both.|P344-368. S29 P72 selective. S32 P358 sets costs aside. P367 bravado his reading.|
+|2011 P t073|Admit pretext. Answer expected reproach with part of Yui's wish. Counter assurance by predicting worse estrangement for both.|P344-368. S32 P358 sets costs aside. P361 relays the first part of S29 P72 without the comparison, omits the second. P367 bravado his reading.|
 |2012 O t074|Fearing loss, he took cuff and wrist despite verbal alternatives. Even reading resistance he wanted both release and continued hold.|P369-384. Loss at t075 P386. Self-injunction. Force and her intent unclear. Compare S24 P244. D0 grip.|
 |2013 P t075|Replace duty with desire. Continue if she seems willing to listen.|P385-391. D0 self-disgust releases grip. Staying gives no permission for it. Her wish expressly uncertain.|
 |2014 P t076|At request to define distortion shift from painstaking speech to fluent examples. Accept shared joke.|P392-400. Work future conjectural. Past change seems irreversible.|
 |2015 P t077|Stake his life as fair cost. Answer her low valuation with a hard sell on his own.|P401-414. Value doubted throughout. P410 prior words unknown.|
 |2016 P t078|Contest putting it in words. Allow one simple part privately but resist reduction.|P415-424. P422 costly removal of exits, P423-424 wants to convey even without uptake.|
 |2017 P t079|Accept faults, resist requested denial. Joke through fear of dependence, interrupt to accept difficulty, envisage shared endurance.|P425-447. P443 feigned pain as courtesy. P445 qualified, P447 takes hand. No solution to dependence.|
-|2018 P t080|Waive answer, reserve action. On counterclaim let slip a comment on weight.|P448-461. P451 beyond longing. P457 joke or genuine impact. Heat his reading. No refusal test.|
+|2018 O t080|Waived answer, reserved action. On counterclaim remarked on weight.|P448-461. P451 beyond longing. P457 joke or genuine impact. Heat his reading. No refusal test.|
 |2019 P t081|Show up from pride and her farewell. Hide through class. Seek ease in work. Move after her.|S34 P3-67. First touch of key. Tension persists.|
 |2020 P t082|Take other contacts when Yukino claims Yui. Reason efficiency privately. Offer proximity and a holiday.|P74-117. Nod unreadable. Outing P121ff.|
 |2021 P t083|Recover from muttered praise on work cue. Allow same university. Predict overwork and return.|S36 P1-56. Different faculties possible. No settled move or clear uptake.|
@@ -4636,7 +4636,7 @@ D0 is the witnessed case. D1 changes a detail, D2 changes the situation within t
 |2072 P u035|Feign comprehension, renew search privately. Admit lack of preparation where discovery likely.|P206-224. Event unnamed. Quarrel imagined. Reciprocity inward.|
 |2073 P u036|Ask for timing of return. Delay over year, echo hesitation over ten, privately project memory.|P225-244. No agreed calendar. Her reading of silence inferred.|
 |2074 P u037|Guess something lifted sister's spirits.|S25 P74-84. Evening unclear. Bar S23 P248-271, S25 P1-70 including Iroha's prediction he'd help Yui. Compare u019-020.|
-|2075 P u038|Watch for danger to surprise. After Yui's signal and Iroha's murmur call softly, nod, signal silence.|P85-125. Flustered by echo. Need unproved. Take tea in turn.|
+|2075 O u038|Watched for danger to surprise. After Yui's signal and Iroha's murmur called softly, nodded, signaled silence.|P85-125. Flustered by echo. Need unproved. Took tea in turn.|
 |2076 P u039|Allow difficulty and possible loneliness, imagine her finding out for herself. Withhold list.|P126-139. Limits of experience and expression, embarrassment before others.|
 |2077 P u040|Use ceremony with visible play to acknowledge sister as president.|S21 P6-10, S25 P140-145. No change of office or proof of full reception.|
 |2078 P u041|Cue Yui for second thanks. Suppress pun. Ask council president's help casually. Try to deflect complaint.|P146-168. She disclaims membership. Sister cuts in.|
@@ -5458,4 +5458,8 @@ Read H1 L110–112 under MA26-04. An attempt is available early at a010. Revisit
 
 The principal knew later outcomes and earlier analysis, examined the Japanese and competing readings and had no access to the sealed response material. The 18 HQ and 2,118 decisions are retrospective. OR26.1 had 1,586 P and 532 O.
 
-OR26.2 · 1 January 2027. Principal revision after independent comparison. See [Transactions](../Transactions.md) T25im for scope and excess inspection, T25ip–kb and [Judgments](../Judgments.md) for adjudication, including access, initiative, limits on the three applications and 2012 reduced to observation. 1,585 P, 533 O. No performance result, promotion or new confidence score. OR26.3 · 1 January 2027. T25kc–kd. Preserve the speaker and date of each offer, objection and answer. Narrow HQ7, HQ10 and HQ15–16 and distinguish assumptions from assent in 1346 and assistance from a condition in 2026. Same counts and limits. OR26.4 · Same date and status. Correct 235 and narrow comparisons in §10, especially inquiry and command. See T25kcb.
+OR26.2 · 1 January 2027. Principal revision after independent comparison. See [Run](../Run.md) T25im for scope and excess inspection, [Transactions](../Transactions.md) T25ip–kb and [Judgments](../Judgments.md) for adjudication, including access, initiative, limits on the three applications and 2012 reduced to observation. 1,585 P, 533 O. No performance result, promotion or new confidence score. OR26.3 · 1 January 2027. T25kc–kd. Preserve the speaker and date of each offer, objection and answer. Narrow HQ7, HQ10 and HQ15–16 and distinguish assumptions from assent in 1346 and assistance from a condition in 2026. Same counts and limits. OR26.4 · Same date and status. Correct 235 and narrow comparisons in §10, especially inquiry and command. See T25kcb.
+
+OR26.5 · 1 January 2027. T25kd1. Correct the reference to T25im. Same evidence, rules and limits. Untested.
+
+OR26.6 · 1 January 2027. T25kd2. Separate admission from imposition at 1836 and both parts of the wish at t060, 1998 and 2011. Require independent warrant for reuse. 1810, 2018, 2075 to O. 1,582 P, 536 O. Untested.

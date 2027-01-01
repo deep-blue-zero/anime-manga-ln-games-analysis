@@ -1260,3 +1260,83 @@ The full papers and the section each have four recoverable versions. [Drafts2](D
 A separate check starting from the installed texts recovered all 426 deposits for the 47 portraits and 38 models in [Production](Production.md). It used all 341 reversals, 27,163 operations. Each deposit matched its recorded digest and the private review copy byte for byte. The same comparison for the six recorded ordinary sections recovered 14 deposits with all eight reversals, 383 operations. These checks establish version identity. The supporting judgments have different extents and do not constitute independent certification of every line of the fourth version.
 
 The next working comparisons concern Haruno and Hayato in Ketsu (T25in) and the questions already fixed at T25io. The evaluation material remains sealed under T25p until all required studies and derivatives have been fixed. The public route remains the draft on the dedicated branch. The next submission needs its own exact review. Both run checkpoint fields identify the previously audited public commit.
+
+### T25kd1 · Scope of three readings, 1 January 2027
+
+**OR26 stage_state `IN_PROGRESS`.** The principal is writing, checking and revising the qualified studies and derivatives. This explicit stage label addresses the minor documentation gap identified by Scope106. The run in [Run](Run.md) is active. Evaluation readiness remains PENDING_ANALYSIS, with no accepted subjects. Responses, judgments on them and promotion remain outstanding. T25p still governs the unopened material. No change to the completion of the distinct X readings.
+
+**Working submission.** Detached from the review branch for preparation. From public `68c45446989c151de0ed5ec7e054e2bc6bb08ad0` integrate main `c23aa5de236a3e45bdcad4eb15bf1b8576526321` locally at `c178a00dec5126fec8697dac994aefe9da138224`. The series at main still matched the earlier integration. Carry the first 91 additional review files at `7694343258ac6972430a735b5661a77951824580`. Then three more and the working analyses through T25kd at `61c1fe7d275ddbd2fbc23414d0a102d3a3fa85c7`, tree `8a524cca13073314bd423f4d20ff9eda27f4a102`, series tree `b2272c3476f6848b28896ef98846ad684019b74c`. Comparison to main, 431 paths. SHA-256 of the sorted list of SHA-256, space, repository path and LF per file `b2ce89a338ba5bea976ded7993dd62c4934ed64bd0a2ca38fabfd3a5840384c4`. Preflight passed on 18,250 paths with nine notices concerning other series. Approved authors and committers, all 283 detached returns, earlier history and the 27 sequential documents checked. All three evaluation holds still apply. Local links checked in the working scope, 4,545, including 47 fragments, with 15 more destinations in restored prior texts. These checks establish neither interpretation nor review. No remote change at this point.
+
+**KD1a · Review attribution, major provenance error.** Scope106 in a separate acceptance context withheld the exact submission. Accept that hold. The principal applied a source-review heading to three literary reports in the new set. All three readers checked prose. None checked the novels, translations against the Japanese, or illustrations against the books. The reports themselves and T25in, T25kc and T25kcb correctly distinguish the tasks. Credit [ReadAlt07](ReadAlt07.md) for the first Alt07 and Alt08 portraits in order, [ReadM01b](ReadM01b.md) for all of Main01 v2, and [ReadM01c](ReadM01c.md) for the same reader’s return to the v2 and v3 study, the 145 changed lines on each side and the recorded local checks. The last comparison has the benefit and limitation of prior exposure. Count no source coverage from any of the three. The Japanese comparisons have their own returns and limits. This error concerns the principal’s description of the work. No basis to impute additional reading, improper source access or a different verdict to a reader.
+
+Correct line four of each wrapper only, retaining all signed text and original receipts. High confidence from comparison of the declarations, actual assignment and version records. Earlier T25 checksums for the complete files continue to identify their former wrappers. Private review archive `de185404b487d47442268f1c437e7c2e1753bcc5` to `a65dd58f9a3e87f1cfd27b33171f5bba994dd06a`, tree `186c6dc953dcd4216578b5740337b883a840479c`. Exact three changes, one line each, preflight passed on 17,863 paths with nine notices outside Oregairu and the author check passed. No public update. The corrected scope is independent literary review for the first two, literary review of revisions for the third.
+
+| Return | Prior file, bytes and SHA-256 | Corrected file, bytes and SHA-256 | Identical report body, bytes and SHA-256 |
+|---|---|---|---|
+| [ReadAlt07](ReadAlt07.md) | 20860 · `04a095dd4b5e37157ea90e23a2bf75b373ca9da9a2711accd30827730710b894` | 20862 · `3844d17531f89aefd65f718472a4638fe5930f96021091b1a56db1c8335da9e9` | 20600 · `deca094e9881507be0c1107533dd1ca7934155f8e1de31f14c90e333a111cb6c` |
+| [ReadM01b](ReadM01b.md) | 69990 · `afc5b13d64e9fc58db7e410297dd2fdb906dec2d9949af6dc2c846644214dbfa` | 69992 · `b1c9d1631a01d0d47b117ac92a40b2ee2a7aab03ed46bcbed189b06b8d8178ef` | 69731 · `6f82a9a44ed73df5227fb9af732d43557f0705296360036e4dc4522815fe227e` |
+| [ReadM01c](ReadM01c.md) | 12849 · `8fa86ad594d0c1f106145da6e229c7d9fd0930bd4c989b2c414b5c2c445fc05d` | 12852 · `44f4c280914aed656ca0d22cee833578fc8eaa6698cfbea9e0b445c8ba1b2444` | 12589 · `86e727d0d6527649a6f923e0ca27c873cd58c49d86318093d34876914d3251a4` |
+
+**KD1b · Minor citation error, high confidence.** Scope106 also identified a misdirection in [Main01R](Rules/Main01R.md) §13. For T25im read [Run](Run.md), also for readers of previous versions arriving here from that reference. Transactions begins at T25in. Retain the recorded excess inspection, its limits on credit and the need for checks independent of those particular returns. No new numbered evidence or change of rules. Restore the correct destination in version 5. For the two earlier entries numbered T25em in Run, distinguish *A regular and an occasion* at line 3686 and *Independent scrutiny* at 3718. Use the latter for the three review receipts. The identifiers and original text stand.
+
+**KD1c · Editorial, high confidence.** Casts106 found an editorial first person in the account of employment. Remove it from [Alt05](People/Alt05.md) 3. Hachiman’s difficulty with unauthorized work at his own school supplies no answer concerning Kaori’s standing at hers. The principal found another instance in the instructions to [Main04R](Rules/Main04R.md) 8 and corrected that also. Preserve first person in speech, thought and translation. No change to a rule or an attribution.
+
+**KA06d · Editorial, high confidence.** Two references in [Alt06](People/Alt06.md) 2, line 54, depended on wording lost after the first proposal. Accept Casts106’s objection. In version 3 distinguish the formal reply, the objection and question, and the clipped ending repeated even while Taishi claims to reserve it for Hachiman. At [K01](K01.md) S19 P75–77 he already uses it twice answering Komachi. Hachiman is there. That weakens an exclusive claim about the addressee without settling usage in Hachiman’s absence. P106 supports the formal contrast. At P115,120 retain んす (contracted polite form) apart from っす (clipped polite ending) at P128,163,164. Preserve the order of relief and further reassurance, then thanks and bow. Portrait only.
+
+**KA05c · Minor ambiguity at [Duties](Duties.md) B18.** Casts106 identified the possible inference that an adjustment was performed. Apply the appended ruling. Distinguish permission to lower the saddle, probable nonuse and changes of bodily contact. The last have positive support of different strengths. Nothing new to confer on Komachi.
+
+**KA04c · Editorial retrieval.** Casts106 identified three citations in [Ordinary2](Ordinary2.md) which include adjacent context. Mark it explicitly. At Alt04.11, [K01](K01.md) S22 P91 begins a further comparison by Hachiman. At Alt05.06 S13 P91 the handheld terminal and the return of a familiar look precede the offer at P92. At Alt05.23 [K02](K02.md) S16 P205–207 concern arrangements after the reply reported at P203. No extra trial, knowledge or discount follows. The principal compared all 106 installed Ketsu rows against [the meeting ranges](Kmeetings.md). Add the comparison key at Alt04.28, the two school keys at Alt05.30 and explicit S21 or S20 as appropriate where K01.19c and K03.18e continue across spines at Alt06.09 and Alt19.09–12. The raw references were recoverable in context. No change of observed event or classification. The 2,398 paragraph references counting repetitions now resolve to the named meetings and comparisons, 2,026 distinct positions. A whole illustration reference is separate.
+
+Principal repeated Japanese inspections in this entry, retrospective. [K01](K01.md) S19 P74–78,106–108,115–120,128,145–169 for KA06d. S18 P65–79,86–90,116–119,133–135,142–144,162–164 for KA05c. S13 P89–97, S22 P85–93 and [K02](K02.md) S16 P197–208 for the three disputed endpoints. Stop at the identified contrast or the change of activity. 103 nonblank positions in all, 91 and 12 respectively. Same edition digests, no additional coverage. The numerical index comparison above uses the deposited locations only.
+
+Four new paper versions with 19 operations in [Drafts3](Drafts3.md), four section versions with 11 operations in [OrdHistory](OrdHistory.md). Prior versions preserved. Verified recovery from the installed texts of all 430 deposits for 85 papers, 345 reversals and 27,182 operations, and all 18 deposits for six separately versioned ordinary sections, 12 reversals and 394 operations. Exact digest and review-copy identity throughout. The ordinary changes affect only ten locator cells.
+
+| Working path after these corrections | Bytes | SHA-256 |
+|---|---:|---|
+| [Drafts3](Drafts3.md) | 797820 | `ddb5d79790d9455d4c5465cb70e4b6c05874289912e5163fba8e1a9844769c7c` |
+| [Production](Production.md) | 35213 | `51e0628bd4771e2089020ebbd90a999069ec7c6fead7757369af92d413890194` |
+| [People/Alt06](People/Alt06.md) | 16682 | `b399e74323cf3be0875690d7ada6570b418ce0614f8b6061ed3dd3c0d68bcc79` |
+| [People/Alt05](People/Alt05.md) | 41374 | `b4a272bd43215cfc1c935fc979edfe56f90651e73ee403da66e4a5618444ee9c` |
+| [Rules/Main04R](Rules/Main04R.md) | 1028919 | `6301fe34393b1a5f5c4868cf14d4c6913e1de3528640c64069a02890e87a51d2` |
+| [Rules/Main01R](Rules/Main01R.md) | 1048156 | `80b30856db46f0b4e3b7a6c3c30adb24bfdaf7d7def28584243262083c6d7f82` |
+| [Ordinary2](Ordinary2.md) | 41770 | `5fd9e7d08de992802bc06e70837287c66e0d3620c73a50daaaa1919aebce134a` |
+| [OrdHistory](OrdHistory.md) | 26186 | `dfb19f186fbb8493900a252760dfb95e9231262321bb3042d41cbdfd919193e3` |
+| [Duties](Duties.md) | 20633 | `12bbf234f7393334abedf890cd1959023f7a578dfc667359108600b39301db6a` |
+
+These corrections answer the objections to the prior submission. They confer no acceptance on the revised bytes. Independent review of the resulting exact commit remains necessary.
+
+### T25kd2 · The receipt of a wish and the conditions for reuse, 1 January 2027
+
+Three separate initial reviews of `61c1fe7d275ddbd2fbc23414d0a102d3a3fa85c7` against `c23aa5de236a3e45bdcad4eb15bf1b8576526321`. The following receipts fix the bodies before any return on a revised submission. The advice concerns a working deposit only. No reviewer performed another primary reading, viewed sealed material or certified a later revision. The scope and method of each check belong with its report.
+
+| Reviewer | Bytes | SHA-256 | Advice on the first submission |
+|---|---:|---|---|
+| Scope106 | 18953 | `d6f1055e4a3d91b9fdee801c289dee098826f74490ffe41febb75a47e2027e50` | Hold for the three attributions |
+| Reading106 | 43228 | `307ae76653c280cf26e5e629dde7c3e614284815bf6e6b08849b6683c65d1e97` | Suitable for pending review only |
+| Casts106 | 21259 | `0b8fe4f949f4233b3cb1082e7a30a511ae7d91f8f2f6a36a45811b836d3b07c7` | Suitable for pending review only |
+
+Retain the adverse judgment. The three attributions, the stage label and the citation in the history of [Main01R](Rules/Main01R.md) are addressed at T25kd1. Both Scope106 and Reading106 identified the wrong destination for T25im and verified the extent of the earlier exposure in the declared ranges. These are independent checks of records. Keep the major limitation and the stop on broad comparison at [Run](Run.md) T25im. Casts106 addressed the first five Ketsu portraits, the three associated rule papers and their supporting records. The corrections above leave the judgments on the challenged state changes intact. The attribution at K03 S21 P169 stays open. Reading106 compared the objections and scope of the numbered work, including the first and revised Hachiman studies, the 26 earlier papers modified since T25db8 and the boundaries of the optional selections. No fresh grade for the versions here.
+
+**KD2a–c.** The principal accepts the remaining two minor objections concerning Yukino and Yui and the major qualification risk concerning recurrence. Apply [these judgments](Judgments.md) and [the clarification to L12a](Corrigenda.md). For KD2a stop at the intervention and change of speaker, then at Hachiman’s first objection. For KD2b stop after the assurance and after the immediate answer to the relay. Direct checks against the same Japanese editions, including ruby, 40 positions, all nonblank, all in the earlier audited set. No expansion of the numbered inspection boundary.
+
+- V12 S26 P389–398,417–425
+- V14 S29 P66–76, S32 P356–365
+
+[Main01](People/Main01.md) 5 and [Main01R](Rules/Main01R.md) 6. Version 5 of the latter changed the history reference and retained the preceding body label in §2. The current introductory sentence agrees with the header. The principal checked the register again. All 2,118 identifiers occur once and refer to present states. The 1,900 openings remain covered. Three applications change to observations relative to version 4, at 1810, 2018 and 2075. 18 HQ, 1,582 P and 536 O. Require the separate warrant specified at the head of the decisions. Withhold any application resting solely on the recurrence of an individual performance. Check the admissible choice for each proposed use before any operational acceptance. This is a revision by the principal after documentary review. It leaves the source limits and evaluation holds in force. There is no further change to the 935 ordinary entries.
+
+| Working path at T25kd2 | Bytes | SHA-256 |
+|---|---:|---|
+| [Drafts3](Drafts3.md) | 799976 | `bdd81df4fcd5a80097eefd5a65baa2813c29fd54494b58938450262c631a10ad` |
+| [Production](Production.md) | 35213 | `31c304b8e1b5faf077c9f89f9aa10d4c1734c3d546af495dd1653c163b38735a` |
+| [People/Main01](People/Main01.md) | 1047129 | `531410e3ac3fa97e9f8c2ce72de792b13a70e8076805f9dbde810027a2fb8259` |
+| [Rules/Main01R](Rules/Main01R.md) | 1048449 | `35395c9280c2ee068fe6b0ce3be6b25138fe176d45dfc05cab1de143604d5478` |
+| [Judgments](Judgments.md) | 1022572 | `646b6de6635acf4181116a007ffc52a53c7f7605a366b8d3a7cc65a5d88dde1e` |
+| [Corrigenda](Corrigenda.md) | 229705 | `66c3f02683b1e4097b5e0f50b3a322d7a91f4f3114866d85692555d8eb4911c2` |
+
+Two further reversals, 26 operations. All 432 deposits of the 85 papers recovered with 347 reversals and 27,208 operations in the three parts of the draft record. Same 18 section deposits. All matched the recorded digests and private review copies. The rule file is within 127 bytes of the size limit. Use an explicit continuation for any substantial further detail. Keep the run in progress. Submit the corrections to the three reviewers on their own exact candidate before any update to the draft PR.
+
+### T25kd3 · Retrieving the earlier reference, 1 January 2027
+
+The local preparation for T25kd2 failed the repository routing preflight on a presumed link in [Drafts3](Drafts3.md). The inverse change for Main01R 5 includes part of the previous destination. The file check counted it across the end of a data block and into the following paragraph. A link check excluding the block missed that problem.
+
+Use the JSON Unicode escape for the single closing bracket in that fragment. The decoded replacement list is identical. The file in the T25kd2 table identifies the first preparation. Its new length is 799,981 bytes and its SHA-256 is `8c642098d881567a010f3cab2a696e7b0981774820eb0b2b4633d2823fe3759c`. The five extra bytes are entirely in the serialization of the correction. Substituting the literal closing bracket in the third replacement for Main01R 5 recovers the earlier file. No paper, signed report, operating limit or locator has changed. Repeat the checks on the new tree before submission.

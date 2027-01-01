@@ -1,7 +1,7 @@
 ---
 series: OREGAIRU
 artifact_type: review_findings
-scope: OR26 · independent source review · ReadM01c · see Transactions T25kcb
+scope: OR26 · literary review of revisions · ReadM01c · see Transactions T25kcb
 generation: V2-extension-1
 status: draft_noncurrent
 supersedes: []

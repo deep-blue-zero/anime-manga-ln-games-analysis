@@ -17,7 +17,7 @@ source_boundary: V01–V14 with V06.5, V07.5, V10.5 and V14.5 by internal placem
 temporal_boundary: "From the summer tournament in V07.5 through the election and subsequent work to V14.5, with A02.06 and A04.07 separate opt-in supplements"
 basis_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
 extension_basis: 4f5d15b926663c955df1e4755b22d2bc0319f938
-model_version: OR26.7
+model_version: OR26.8
 inspection_lanes: [TEXT, PAGE_IMAGE]
 excluded_evidence: All other continuities and unselected supplements, later events, adaptations and production commentary lack authority for this use
 ---
@@ -30,7 +30,7 @@ During preparations for the Christmas event Iroha needs help with a task too lar
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
-Main04R models [Iroha Isshiki](../People/Main04.md). For provenance and historical verification see [Admission](../Admission.md), [Occurrences](../Occurrences.md), [Everyday IRO 001–062](../Everyday.md), [Ordinary 04](../Ordinary.md), [Office A05–11b, A17–17b and B04a–10a](../Office.md), [Middle](../Middle.md), [Late](../Late.md) and [Checkpoints](../Checkpoints.md). For a decision use the intervals, Q entries, occurrence rows and register in this model together. In the occurrence table “on” allows consideration from then on, within the same continuity and subject to the local warrant, changed conditions and later counterevidence. It supplies no new fact or extension on its own. An earlier use cannot depend on what only a later witness tells us. At each step recover which girl is actually speaking, when a thought is available to her alone, when Hachiman is putting an expression into words and when someone else is doing Iroha's voice.
+Main04R models [Iroha Isshiki](../People/Main04.md). For provenance and historical verification see [Admission](../Admission.md), [Occurrences](../Occurrences.md), [Everyday IRO 001–062](../Everyday.md), [Ordinary 04](../Ordinary.md), [Office A05–11b, A17–17b and B04a–10a](../Office.md), [Middle](../Middle.md), [Late](../Late.md) and [Checkpoints](../Checkpoints.md). For a decision use the intervals, Q entries, occurrence rows and register in this model together. In the occurrence table “on” allows consideration from then on, within the same continuity and subject to the local warrant, changed conditions and later counterevidence. It supplies no new fact or extension on its own. An earlier use cannot depend on information supplied only by a later witness. At each step recover which girl is actually speaking, when a thought is available to her alone, when Hachiman is putting an expression into words and when someone else is doing Iroha's voice.
 
 Preserve the five coarse periods from V2 IROHA 1.1 L79–169, the restriction at L213–229 on her own vantage, the caveat on transparent pressure, much of L345–469, the practical vocabulary and controls on inference at L524–710, L1251–1382 and the separate grounds of the amendment L2436–2443. Its publication, prior authorship, tests and open questions remain with it. Select much more finely here. The same day can see a change of authority, reversal of an apparent preference or use of a different voice for the benefit of one other person. The placement at L152 is too early. The first two stories of V14.5 overlap early V10. S9 and S10 revisit the outings most probably on January 1 and 2 respectively and add scenes at home. Compare V10 S12 P137–150,285–310, S14 P19–26, S15 P19 and S19 P46–70. The festival at V14.5 S11 P40–47 and S13–15 belongs after the joint prom and before the return to classes at V14 S41. Only the retrospective chronology can insert it there.
 
@@ -8770,3 +8770,5 @@ OR26.5 · 30 December 2026. Limit the photographic choice to the food. Keep the 
 OR26.6 · 30 December 2026. Restore the order of prompts at Q345 and Q346. Keep the response to the boast distinct from a local display of triumph. Limit the photograph and parting predictions. Qualify the sleeve and identify the interpreter. See [Judgments](../Judgments.md) at T25df. This version remains untested.
 
 OR26.7 · 1 January 2027. Credit his spoken agreement with her estimate and exclude his private reservations from her knowledge. See [Judgments](../Judgments.md) at T25hq. This version remains untested.
+
+OR26.8 · 1 January 2027. T25kd1. Editorial change of person in the opening instructions. Same evidence, rules and limits. Untested.

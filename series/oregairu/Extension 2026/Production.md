@@ -25,7 +25,7 @@ The number beside a paper gives its working OR26 version at this cut. The right 
 |---|---|---|---|---|---|
 | Main02 | [Yukino Yukinoshita](People/Main02.md) · 13 | [Main02R](Rules/Main02R.md) · 14 | A01.06, A02.06, A04.07 | [ReadM02](ReadM02.md) | [FidM02](FidM02.md) · [RivM02](RivM02.md) |
 | Main03 | [Yui Yuigahama](People/Main03.md) · 16 | [Main03R](Rules/Main03R.md) · 16 | A02.06, A03.07, A04.07 | [ReadM03](ReadM03.md) | [FidM03](FidM03.md) · [RivM03](RivM03.md) |
-| Main04 | [Iroha Isshiki](People/Main04.md) · 11 | [Main04R](Rules/Main04R.md) · 7 | A02.06, A04.07 | [ReadM04](ReadM04.md) | [FidM04](FidM04.md) · [RivM04](RivM04.md) |
+| Main04 | [Iroha Isshiki](People/Main04.md) · 11 | [Main04R](Rules/Main04R.md) · 8 | A02.06, A04.07 | [ReadM04](ReadM04.md) | [FidM04](FidM04.md) · [RivM04](RivM04.md) |
 | Main05 | [Komachi Hikigaya](People/Main05.md) · 10 | [Main05R](Rules/Main05R.md) · 11 | A02.06, A04.07 | [ReadM05](ReadM05.md) | [FidM05](FidM05.md) · [RivM05](RivM05.md) |
 | Main06 | [Haruno Yukinoshita](People/Main06.md) · 4 | [Main06R](Rules/Main06R.md) · 5 | A01.06 | [ReadM06](ReadM06.md) | [FidM06](FidM06.md) · [RivM06](RivM06.md) |
 | Main07 | [Shizuka Hiratsuka](People/Main07.md) · 6 | [Main07R](Rules/Main07R.md) · 6 | — | [ReadM07](ReadM07.md) | [FidM07](FidM07.md) · [RivM07](RivM07.md) |
@@ -198,7 +198,7 @@ QUALIFIED_PENDING. Separate alternate continuity through the third book only. Th
 | Key | Portrait and version | Model and version | Evidence | Self-containment | Japanese fidelity and challenge |
 |---|---|---|---|---|---|
 | Alt04 | [Komachi Hikigaya](People/Alt04.md) · 2 | [Alt04R](Rules/Alt04R.md) · 2 | [Ordinary2](Ordinary2.md) · 35 | [ReadAlt04](ReadAlt04.md) | [FidAlt04](FidAlt04.md) · [RivAlt04](RivAlt04.md) |
-| Alt06 | [Taishi Kawasaki](People/Alt06.md) · 2 | Portrait only | [Ordinary2](Ordinary2.md) · 11 | [ReadAlt04](ReadAlt04.md) | [FidAlt04](FidAlt04.md) · [RivAlt04](RivAlt04.md) |
+| Alt06 | [Taishi Kawasaki](People/Alt06.md) · 3 | Portrait only | [Ordinary2](Ordinary2.md) · 11 | [ReadAlt04](ReadAlt04.md) | [FidAlt04](FidAlt04.md) · [RivAlt04](RivAlt04.md) |
 | Alt09 | [Hachiman’s mother](People/Alt09.md) · 2 | Portrait only | [Ordinary2](Ordinary2.md) · 10 | [ReadAlt04](ReadAlt04.md) | [FidAlt04](FidAlt04.md) · [RivAlt04](RivAlt04.md) |
 
 ## Ketsu · Two kinds of help · 1 January 2027
@@ -207,7 +207,7 @@ QUALIFIED_PENDING. Alternate continuity only. [A](FidAlt05a.md) and [B](RivAlt05
 
 | Key | Portrait and version | Model and version | Evidence | Self-containment | Japanese fidelity and challenge |
 |---|---|---|---|---|---|
-| Alt05 | [Kaori Orimoto](People/Alt05.md) · 2 | [Alt05R](Rules/Alt05R.md) · 2 | [Ordinary2](Ordinary2.md) · 38 | [ReadAlt05](ReadAlt05.md) | [FidAlt05](FidAlt05.md) · [RivAlt05](RivAlt05.md) |
+| Alt05 | [Kaori Orimoto](People/Alt05.md) · 3 | [Alt05R](Rules/Alt05R.md) · 2 | [Ordinary2](Ordinary2.md) · 38 | [ReadAlt05](ReadAlt05.md) | [FidAlt05](FidAlt05.md) · [RivAlt05](RivAlt05.md) |
 | Alt19 | [Yui’s mother](People/Alt19.md) · 2 | [Alt19R](Rules/Alt19R.md) · 2 | [Ordinary2](Ordinary2.md) · 12 | [ReadAlt05](ReadAlt05.md) | [FidAlt05](FidAlt05.md) · [RivAlt05](RivAlt05.md) |
 
 ## Hachiman Hikigaya · 1 January 2027
@@ -216,4 +216,4 @@ QUALIFIED_PENDING. Numbered novels with two optional, separately selected Watari
 
 | Key | Portrait and version | Model and version | Evidence | Self-containment | Japanese fidelity and challenge |
 |---|---|---|---|---|---|
-| Main01 | [Hachiman Hikigaya](People/Main01.md) · 4 | [Main01R](Rules/Main01R.md) · 4 | [Ordinary](Ordinary.md) · 935 | [ReadM01](ReadM01.md) · [ReadM01b](ReadM01b.md) · [ReadM01c](ReadM01c.md) | [FidM01](FidM01.md) · [RivM01](RivM01.md) · [FidM01b](FidM01b.md) · [FidM01c](FidM01c.md) · [FidM01d](FidM01d.md) · [FidM01e](FidM01e.md) · [RivM01b](RivM01b.md) · [RivM01c](RivM01c.md) · [RivM01d](RivM01d.md) · [RivM01e](RivM01e.md) |
+| Main01 | [Hachiman Hikigaya](People/Main01.md) · 5 | [Main01R](Rules/Main01R.md) · 6 | [Ordinary](Ordinary.md) · 935 | [ReadM01](ReadM01.md) · [ReadM01b](ReadM01b.md) · [ReadM01c](ReadM01c.md) | [FidM01](FidM01.md) · [RivM01](RivM01.md) · [FidM01b](FidM01b.md) · [FidM01c](FidM01c.md) · [FidM01d](FidM01d.md) · [FidM01e](FidM01e.md) · [RivM01b](RivM01b.md) · [RivM01c](RivM01c.md) · [RivM01d](RivM01d.md) · [RivM01e](RivM01e.md) |

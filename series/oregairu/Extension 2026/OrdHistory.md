@@ -96,3 +96,21 @@ Use the section beginning `## Main01 · Hachiman Hikigaya`. [Source observations
 ["OrdM01",3,[[186771,186793,""],[186703,186755,"U actual"],[186569,186655,""],[186500,186532," · Yukino"],[185346,185545,"DB takes hand, exhales. DS protests. | S answers touch in warmth,"],[168543,168635,"offers, thanks. | A offers escort before haste. U"],[168406,168470,"reason offered softly. U extent of audible self-reproach"],[168349,168381,""],[27855,27927,"Access to space conditional. U for"],[27742,27803,"A for helping revise plan,"]]]
 ["OrdM01",4,[[122890,123035,"checks, bows, arrives at five, DS on time. | S exact timing to reduce attention, allows small delays by others"]]]
 ```
+
+## Ketsu · Meeting references and adjacent context
+
+T25kd1. [Ordinary2](Ordinary2.md), ten local citations. Include the adjoining context and specify the spine where a meeting crosses a break. The observations, order, classifications and limits stand. See [Kmeetings](Kmeetings.md) and [Transactions](Transactions.md).
+
+| Section | SHA-256 | Bytes |
+|---|---|---:|
+| OrdAlt04v3 | `a075dd2164b6118236b9d9c71d3061983426ccb8cf45822c7d5c359d483e8936` | 11947 |
+| OrdAlt06v3 | `111128eec6dbe84d601ab9a3cbc962e10e0f3f409cbdab70655bec29f7001568` | 4437 |
+| OrdAlt05v3 | `6125bbe39499b9f1573c4d2bc9ff8d0a3e9d35af0509a2d6c37ce23f36d16a17` | 13506 |
+| OrdAlt19v3 | `7c998cad733ff3e7a0a680bdbfbf3a48ebfbc047395f490862fb0704d724c528` | 4426 |
+
+```jsonl
+["OrdAlt04",3,[[9059,9067,""],[3697,3728,"P45–91"]]]
+["OrdAlt06",3,[[3454,3458,""],[3432,3436,""]]]
+["OrdAlt05",3,[[10272,10300," S26 P2–17,178"],[7776,7802,""],[2242,2274,"P91–115"]]]
+["OrdAlt19",3,[[4027,4031,""],[3735,3739,""],[3427,3431,""],[3130,3134,""]]]
+```
