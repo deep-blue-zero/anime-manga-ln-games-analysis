@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/deng-xiaoping/04_INDE
 
 # Deng Xiaoping: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 Units audited: `hist:deng-xiaoping@party-career-1927-1992` and `hist:deng-xiaoping@paramount-leadership-1978-1992`.
 
 ## Part A. Reading done before the dossier was opened
@@ -913,3 +915,119 @@ Two passages could have left a reader unsure who did what, what is claimed or on
 | DEN-C088 | Two later texts say so, under the names of opponents then present. | Two later texts say so, under the names of Zhao and his opponent Li Peng, both present. |
 
 The other twelve concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part O. The confirmed claims, opened again, 1 January 2027
+
+In the second check (Part E) four of twenty confirmed claims would have misled a reader. The study's method then wants every other confirmed claim opened again. Here most of the 23 claims that Part D had confirmed had not been opened at their sources since. A count made for the study's own documents showed this gap.
+
+**What was read.** One reader opened the sources of all 23 claims again. A second, the judge, who took no part in the dossier or in the first reader's list of changes, judged each line of that list at the same sources and gave each claim a verdict of their own.
+
+| Claims | Sound, by the reader | Would mislead, by the reader | Sound, by the judge | Would mislead, by the judge | Lines proposed | Accepted | Worded anew | Rejected | Added by the judge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 | 3 | 7 | 3 | 9 | 71 | 44 | 25 | 2 | 11 |
+
+Nine of 23 is more than one in three. The closing check had passed all of them, and later readers had opened four of them without correcting the fault (DEN-C033, DEN-C037, DEN-C040 and DEN-C092). The quotations were nearly all right to the word. The faults lay in what had been left out beside them, or in the study's own words about them.
+
+**What would have misled**
+
+| Claim | What was wrong or missing | What stands now |
+| --- | --- | --- |
+| DEN-C016 | The files said that Deng's knowledge of deaths in the famine is not shown, and let a warning of July 1960 about grain in the cities stand as the first sign. | Mao told a conference in November 1958 that 40,000 people had died within a few months in Yunnan, which Deng toured that autumn. What Deng himself was told of deaths is still not shown. |
+| DEN-C023 | He seemed to have written twice from disgrace, in 1977 only to the Central Committee. | There were at least three letters. Two, written before May 1977, went to Hua Guofeng, Ye Jianying and the party centre. |
+| DEN-C033 | In 1980 the right to speak out freely seemed to have been struck from the constitution at his word. | Only one clause of article 45 was struck, that on the "four bigs", four forms of campaign such as big-character posters and great debates. The article's words on freedom of speech, of the press, of assembly and of demonstration stayed. |
+| DEN-C037 | Of his instructions for the Resolution of 1981 only the protection of Mao was told. | In his talk of 25 October 1980 he asked that Mao's errors be criticized plainly and not overdrawn. The finished text says that Mao launched and led the Cultural Revolution. |
+| DEN-C038 | By the monograph the Resolution said that the campaign of 1957 was overdone "by no one in particular". | It names nobody at that place. At the end of the section it holds the collective leadership responsible for the errors of 1956 to 1966, and chiefly Mao. |
+| DEN-C040 | Lin Xiling's label seemed to have stayed because Deng did not answer her. | The label had been lifted with all others in 1978. What stayed was the finding against her. Her university and a court, her biographer says, had refused her before she wrote to him. |
+| DEN-C046 | In the ledger and in file 02 his reasons for the war on Vietnam left out the Soviet Union, and he seemed to expect only blame. The monograph had named the Soviet Union. | He said that Soviet plans must be disrupted, and that more people would see the need than would curse. |
+| DEN-C078 | That he pressed Pol Pot to accept Prince Sihanouk was told as a fact in his favour. | It is his own word, and Sihanouk had not accepted. |
+| DEN-C092 | On Lhasa in March 1989 the monograph did not say that anybody was killed, and spoke of shops broken into. | Police killed an unknown number. Tibetans burned about forty-five Chinese shops in three days and stoned cyclists. |
+
+**The judge's words.** The judge had worded 25 lines anew and added eleven. The directing context compared these 36 with the saved sources, and all held.
+
+**What was entered.** 80 lines: 37 in the ledger, 19 in the monograph, 16 in file 02, six in file 06 and two in file 01. They touch 20 claims. One source is new, the resolution of the National People's Congress of 10 September 1980 (DEN-S105). No certainty in the ledger and no grade of evidence changed. The monograph grew by 187 words.
+
+**Closing count.** Of the six claims named at the end of Part L, three (DEN-C012, DEN-C033, DEN-C037) have now been read at the source by two others. DEN-C009, DEN-C011 and DEN-C064 remain, three of 107. Every claim has now been opened at least once by somebody who came after the closing check.
+
+## Part P. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings DEN-C019 was sound; DEN-C014 and DEN-C045 had small faults. But the context that judged the repairs held that the fault in DEN-C014 would have misled a reader too. It is listed below, and the count does not include it. The sentence had a small fault. Eight changes were entered. A second context had judged seven of them at the sources and had added the other one itself. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+What would have misled, in the sample and beside it (DEN-C080 was not drawn):
+
+- DEN-C014, DEN-C080 (file 05): Different kinds of city communes were to be tried first, but in the end all were to go over as fast as possible to ownership by the whole people. That end was left out.
+
+**The whole reading.** Two readers new to the dossier compared the whole of file 05, about 592 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 110 changes. Two other readers, also new, shared the list and judged each of them at its source: 71 accepted, 37 worded anew, two rejected, 33 added. The context that directs the study read what the judges had worded and entered all 141 by program: 64 in file 05, 33 in file 03, 26 in file 02, 9 in file 06, 9 in file 01. Through them the monograph grew by 264 words.
+
+By the judges' decision 93 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 45 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| DEN-C035, DEN-C036 | Section 1 | Of the past he said that campaigns had gone too far. | Of the past he said that campaigns had gone too far and that he shared the blame. |
+| none | Section 2 | in texts that editors chose, cut and smoothed. | in texts that editors chose, cut and smoothed, by their notes with his approval. |
+| DEN-C001 | Section 4 | chiefly because such killing would lose the war. | because such killing would lose the people and the war, and had harmed the people. |
+| DEN-C003 | Section 4 | The rate there had been a matter of decision. | The rate there had been a matter of decision. Across the south-west, Yang adds, the killing of landlords had only begun and no strict limit was possible. |
+| DEN-C003 | Section 4 | and that control had weakened in some places. | and that control, weakened in some places, must be strict. |
+| DEN-C008 | Section 5.1 | effectively implemented and strictly supervised the process" (DEN-C008). | effectively implemented and strictly supervised the process" and had "negative influences" on it (DEN-C008). |
+| DEN-C009 | Section 5.1 | though they might later rejoin. | though they might rejoin, which the Politburo later forbade. |
+| DEN-C036 | Section 5.2 | Deng said later that he had not opposed it (DEN-C036). | Deng said later that he had been hot-headed and had not opposed it (DEN-C036). |
+| DEN-C079 | Section 5.2 | and explained the next resolution to the Central Committee that winter. | and explained the next resolution, a partial correction, to the Central Committee that winter. |
+| DEN-C011 | Section 5.2 | He knew that people who warned of hunger could be right. | He had reason to know that people who warned of hunger could be right. |
+| DEN-C019 | Section 5.4 | In February 1962 he told seven thousand officials that | In February 1962, praising Mao, he told seven thousand officials that |
+| DEN-C020 | Section 5.4 | He called these ideas tentative. | He called these ideas tentative, and wanted the collective economy consolidated. |
+| DEN-C076 | Section 6 | and the provincial leaders Tan Furen (谭甫仁) and Zhou Xing (周兴). | and the provincial leaders Tan Furen (谭甫仁) and Zhou Xing (周兴). Until 1987 it also charged the villagers' leaders with crimes (DEN-S91). |
+| DEN-C076 | Section 6 | Hearsay has a deputy of his flying over the battle, and Deng himself making a harsh remark about the town (DEN-S89, DEN-S90). | Hearsay has a deputy of his directing the battle from the air, and a Hui official saying that Deng knew and had called it necessary (DEN-S89, DEN-S90). |
+| DEN-C034 | Section 7.1 | was necessary and was not wrong"; DEN-C034). Chen Fengxiao asked how a campaign could have been right when more than ninety-nine in a hundred of its cases were wrong. In October 1987 Deng said once more that it had been necessary to oppose the rightists and wrong to strike so many (DEN-C034). | was necessary and was not wrong"; DEN-C034), though it had struck too many, and too hard. Chen Fengxiao asked how a campaign could have been right when more than ninety-nine in a hundred of its cases were wrong. In October 1987 Deng said both things once more (DEN-C034). |
+| DEN-C028 | Section 7.2 | Criticism must not be hunted as crime. | Criticism must not be hunted as crime, though counter-revolutionaries must be watched. |
+| DEN-C030 | Section 7.2 | and Marxism-Leninism with Mao Zedong Thought (DEN-C030). | and Marxism-Leninism with Mao Zedong Thought. Democracy must grow, but only as socialist democracy (DEN-C030). |
+| DEN-C075 | Section 7.2 | is not known, although Wei's essay assumes that he had announced them. | is not known. By Wei's essay he had called for suppression and had announced arrests. |
+| DEN-C033 | Section 7.2 | In January 1980, calling for stability, Deng announced | In January 1980, calling for stability and room for responsible criticism, Deng announced |
+| DEN-C045 | Section 8 | Deng answered that the matter had been "thoroughly vetted at the top of the Chinese government" | Deng answered that China must still act, that the matter had been closely examined at the top, |
+| DEN-C049 | Section 8 | He told Carter that many refugees from Vietnam "are really the bad elements in Vietnam" | Asked to take more refugees from Vietnam, he told Carter that China had 200,000, that many "are really the bad elements in Vietnam" |
+| DEN-C047 | Section 8 | At Tổng Chúp in Cao Bằng a memorial records forty-three civilians killed by Chinese troops (DEN-C047). | In Cao Bằng, where one former Vietnamese official speaks of over 1,500 civilians killed, a memorial at Tổng Chúp records forty-three victims of Chinese troops (DEN-C047). |
+| DEN-C073 | Section 9 | Du Daozheng, who had helped Zhao to record his memoir, objected that Zhao himself had always seen Deng as the leader. | Du Daozheng, who had helped Zhao to record his memoir, objected, unproved reports say under pressure, that Zhao himself had always seen Deng as the leader. |
+| DEN-C073 | Section 9 | but adds that without him the reform might not have come, or not in its present form (DEN-C073). | but adds that without him the reform would have come later and at much greater cost, if at all (DEN-C073). |
+| DEN-C051 | Section 10 | to let married couples obtain contraceptives (DEN-C051). | to let married couples obtain contraceptives, and then wanted birth control spread by every means (DEN-C051). |
+| DEN-C052 | Section 10 | required one child of officials, workers and townspeople except with permission, and again forbade a third, | required one child of officials, workers and townspeople except with permission, advocated it for villagers, and again forbade a third, |
+| none | Section 11 | In February, Cui Min writes, Deng had heard in Wuxi that women workers were afraid to go to the night shift (DEN-S57). People were frightened, and he spoke for them. | In February, Cui Min writes, a party veteran had told Deng in Wuxi that women workers feared the night shift, and proposed a campaign with executions (DEN-S57). People were frightened, and Deng spoke for them. |
+| DEN-C082 | Section 11 | The fault, he said, lay in that very warning (DEN-C082). | The fault, he said, lay in the first caution (DEN-C082). |
+| DEN-C083 | Section 11 | cut the time for appeal from ten days to three. | cut the time for capital appeals from ten days to three. |
+| none | Section 11 | No source read shows that he was told of Wei Qing'an, of the numbers held without offence, or of any miscarriage. | No source read shows that he was told of Wei Qing'an, of the numbers held without offence, of any miscarriage, or of four party members criticized for warning the centre of wrongful convictions (DEN-S57). |
+| DEN-C057 | Section 12 | was not open to discussion, and that people there would be consulted widely on the terms (DEN-C057). | was not open to discussion, that people there would be consulted widely on the terms, and that grave disturbances could change its time and manner (DEN-C057). |
+| DEN-C058 | Section 12 | that policy would not change for fifty years. | that policy would not change for fifty years if the mainland stayed socialist. |
+| DEN-C064 | Section 13.2 | The next day the *People's Daily* called it “一场有计划的阴谋” ("a planned conspiracy"). | An official report has him call the unrest “政治动乱” ("political turmoil"). The next day the *People's Daily* called it “一场有计划的阴谋” ("a planned conspiracy"). |
+| DEN-C091 | Section 13.3 | Its organizer, Han Dongfang, was held in solitary confinement from June 1989. | Workers paid most dearly. Han Dongfang, an organizer of the federation, was held without charge in solitary confinement from June 1989. |
+| DEN-C101 | Section 13.4 | Li Xiaoming, then a lieutenant, remembers what his unit was told: | Li Xiaoming, a lieutenant whose commander, he says, passively resisted orders, remembers being told: |
+| DEN-C071 | Section 14 | Deng had held high office for nine years after stating the rule, had removed two successors and had chosen a third. | He had left the Politburo in 1987, but nine years after stating the rule still headed the army, had removed two successors and chosen a third. |
+| none | Section 15 | and in 1957-1959 he served Mao's policy with more energy than his later words admit. | and in 1957-1959 he served Mao's policy, from 1958 with more energy than he later admitted. |
+| DEN-C034, DEN-C041 | Section 16.1 | Campaigns are necessary but go too far: the fault lies in the measure, not in the aim (DEN-C034). | Mass campaigns hurt many people (DEN-C041), and that of 1957 went too far but was necessary (DEN-C034). |
+| DEN-C034, DEN-C038 | Section 7.3 | On 1957 it calls the counter-attack entirely correct and necessary, and then says that it “被严重地扩大化了” ("was made far too broad"), without saying by whom. | On 1957 it follows Deng's own verdict (DEN-C034): the counter-attack was entirely correct and necessary but “被严重地扩大化了” ("made far too broad"), without saying by whom. |
+| DEN-C091 | Section 13.3 | Workers paid most dearly in court. Lü Jinghua, | Lü Jinghua, |
+| DEN-C064 | Section 13.2 | In what words it was put to him, and what else he was told of the students, is not known. | How it was put to him, and what else he was told, is not known. By an internal document printed in Hong Kong on 31 May (DEN-S108) he pressed for quick action without fear of criticism and said: "We must do our best to avoid bloodshed", though some might be unavoidable. A chronology of 2008 credited to the China Society of Economic Reform prints only the first half, without a source (DEN-S107). |
+| DEN-C087 | Section 13.2 | If it is not, what he foresaw is known only from hearsay. | If it is not, only his words of April and hearsay show what he foresaw. |
+| none | file 06 | Editors chose and cut them in his lifetime. | Editors chose and cut them in his lifetime and, by their notes, with his approval. |
+| none | file 01 | The editors chose the texts, cut them and smoothed them. Deng was alive, and the volumes of 1983 and 1993 | The editors chose the texts, cut them and smoothed them. Deng was alive. By their notes he made minor changes in volume 2 himself, and "examined and approved" every work in volume 3 (vol. 2, p. 9; vol. 3, p. 7). The volumes of 1983 and 1993 |
+| DEN-C054 | file 03 | had earlier proposed punishing “从重从快” ("heavily and fast"; study's rendering). | had earlier proposed punishing “从重从快” ("heavily and fast"; study's rendering). In February 1983 Jiang Weiqing (江渭清), a party veteran staying in Wuxi, told Deng that only he could decide the matter and, asked for his view, proposed drives with arrests, executions and banishment: “该抓的抓，该杀的杀” ("arrest those who should be arrested, kill those who should be killed"; study's rendering). |
+| DEN-C054 | file 02 | but had not proposed a mass campaign in the passages read. | but had not proposed a mass campaign in the passages read. Jiang Weiqing, a party veteran in Wuxi, had proposed one to Deng in February 1983, with arrests and executions (DEN-S57). |
+| none | file 02 | Lawyers and officials who objected were criticized for it (DEN-S57). | Four party members wrote to the centre when the campaign began that it would bring new wrongful convictions, and were criticized for it (DEN-S57). |
+| DEN-C090 | file 03 | The three points rest on hearsay: Li Peng told others, and Zhao heard of it. | The three points rest on hearsay: Li Peng told others, and Zhao heard of it. That Deng wished to avoid bloodshed is also in a text of his talk of 25 April, printed that May, with the reserve that it might not be possible completely (DEN-S108). |
+
+The other 48 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again. Two notes on DEN-S107 and DEN-S108, which a judge wrote for DEN-C064, stood in no list. One more reader compared them with the saved sources, and they hold.
+
+**The judges' own words.** Of these lines 70 had been worded anew or added by the judges, and nobody else had compared them with the sources. Two further readers, new to the dossier too, did so on the same day. Of the lines, 56 were right, and 14 needed other words; nine of these would still have misled a reader. The readers also found one fault beside them. The context that directs the study read each change beside the words quoted from the source and entered 19 lines. A check of the comparison of all subjects then gave DEN-C005 a source for the words that Mao had set the formula of 1957 (DEN-S109). So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| DEN-C003 | 05 | and that control, weakened in some places, must be strict. | and that control of the campaign, weakened in some places, must be strict. |
+| DEN-C003 | 03 | and that control had weakened in some places and must be strict. | and that control of the campaign had weakened in some places and must be strict. |
+| DEN-C003 | 02 | It also shows that he knew that control had weakened in some places, and that he wanted it strict. | It also shows that he knew that control of the campaign had weakened in some places, and that he wanted it strict. |
+| DEN-C076 | 05 | and a Hui official saying that Deng knew and had called it necessary (DEN-S89, DEN-S90). | and a Hui official saying that Deng knew and had called it necessary, perhaps afterwards (DEN-S89, DEN-S90). |
+| DEN-C052 | 05 | required one child of officials, workers and townspeople except with permission, advocated it for villagers, and again forbade a third, on pain of losing pay, benefits or land. | required one child of officials, workers and townspeople, advocated it for villagers, and again forbade a third child or an unapproved second, on pain of losing pay, benefits or land. |
+| DEN-C064 | 03 | protected and would allow dialogue. He adds: "We must do our best to avoid bloodshed, but we should foresee that it might not be possible to completely avoid bloodshed." | protected and would allow dialogue, "but we cannot tolerate incorrect behavior". He adds: "We must do our best to avoid bloodshed, but we should foresee that it might not be possible to completely avoid bloodshed." Next he says that Soviet concessions in Georgia had not solved the problems, and that the Soviet Union still had to arrest people. |
+| DEN-C064 | 02 | would allow dialogue, and says: "We must do our best to avoid bloodshed, but we should foresee that it might not be possible to completely avoid bloodshed." A Chinese chronology of 2008 prints part of the same text. It leaves out the last three points without saying so | would allow dialogue but not "incorrect behavior", and says: "We must do our best to avoid bloodshed, but we should foresee that it might not be possible to completely avoid bloodshed." Soviet concessions in Georgia, he goes on, had not solved the problems. A Chinese chronology of 2008 prints part of the same text. It leaves out the last four points without saying so |
+| DEN-C009 | 03 | So the second half of the ruling was not kept. | Guo put this down to Mao: “看来邓小平原来的许诺，到毛泽东那里不灵了” ("it seems that Deng Xiaoping's earlier promise did not work with Mao"; study's rendering). So the second half of the ruling was not kept. |
+| DEN-C009 | 05 | though they might rejoin, which the Politburo later forbade. The student, | though they might rejoin, which the Politburo later forbade. Guo put this down to Mao. The student, |
+| DEN-C009 | 02 | with readmission left open, which the Politburo later forbade (DEN-C009). | with readmission left open, which the Politburo later forbade. Guo put this down to Mao (DEN-C009). |
+| DEN-C009 | 06 | though they might rejoin, which the Politburo later forbade (DEN-C009) | though they might rejoin, which the Politburo later forbade and Guo put down to Mao (DEN-C009) |
+| DEN-C090 | 03 | The three points rest on hearsay: Li Peng told others, and Zhao heard of it. | The three points rest on hearsay: Zhao heard afterwards, he does not say from whom, that Li Peng had reported them to Deng and that Deng agreed. |

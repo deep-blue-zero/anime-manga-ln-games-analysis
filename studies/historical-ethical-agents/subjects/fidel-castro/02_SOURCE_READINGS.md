@@ -32,7 +32,7 @@ Three habits of the sources need care. Castro spoke for hours to crowds that ans
 | 12 July 1957 | Sierra Maestra Manifesto promises elections within a year | S02 |
 | 4 February 1958 | *Look* prints an interview with the same promise | S03 |
 | 12 March 1958 | Ultimatum: road traffic forbidden, officials who stay to be held traitors | S24 |
-| 14 April 1958 | Radio order to stop all road traffic | S05 |
+| 14 April 1958 | Radio order to stop all road traffic and food supplies | S05 |
 | 5 June 1958 | Letter to Celia Sánchez about the Americans | S06 |
 | 26 June to 18 July 1958 | Rebels under Raúl Castro hold some fifty Americans and Canadians; on 3 July Fidel Castro orders their release | S24, S83 |
 | 8 January 1959 | Enters Havana and promises early elections | S07 |
@@ -47,7 +47,7 @@ Three habits of the sources need care. Castro spoke for hours to crowds that ans
 | 14 December 1959 | Castro testifies at the trial of Matos | S12, S29 |
 | 1960-1965 | War against armed bands in the Escambray; peasant families removed | S66, S67 |
 | 17-19 April 1961 | Invasion at Playa Girón defeated | S08, S12 |
-| 1 May 1961 | Elections refused; takeover of private schools announced | S08 |
+| 1 May 1961 | Elections refused; takeover of private schools and departure of foreign priests announced | S08 |
 | 30 June 1961 | Words to the Intellectuals | S08, S12 |
 | September 1961 | Five captives of Girón shot for crimes under Batista; nine others given thirty years | S78, S79 |
 | 2 December 1961 | Declares himself a Marxist-Leninist for life | S14 |
@@ -104,9 +104,9 @@ Three habits of the sources need care. Castro spoke for hours to crowds that ans
 
 ### 3.2 Promises from the mountains (1957-1958)
 
-The manifesto of July 1957 is a joint text for a united front. It declares "under formal promise" that general elections will be held within a year (S02, S92) (CAS-C004). The interviews of early 1958 repeat this for readers in the United States, say that his movement has never called for nationalizing foreign investments, and disclaim the presidency (S03, S04).
+The manifesto of July 1957 is a joint text for a united front. It declares "under formal promise" that general elections will be held within a year (S02, S92) (CAS-C004). The interviews of early 1958 repeat this for readers in the United States, say that his movement has never called for nationalizing foreign investments, and disclaim the presidency (S03, S04). In *Look* he grants that in his twenties he had himself advocated public ownership of the utilities. The pamphlet had promised to nationalize the American electricity and telephone trusts, and the movement's manifesto of August 1955 basic services. The article in *Coronet* repudiates such earlier programmes (S03, S86, S83, pp. 51-52, S04).
 
-The private letter of 5 June 1958 has another tone. Rockets had struck a house. He swears that the Americans will pay and sees a longer war against them as his true destiny (CAS-C010). The letter was written in anger and proposes no act. It still shows that the public interviews left something out.
+The private letter of 5 June 1958 has another tone. Rockets had struck a house. He swears that the Americans will pay, and writes that after this war he is going to wage a longer one against them, his true destiny (CAS-C010). The letter was written in anger and does not say how. It still shows that the public interviews left something out.
 
 A prison letter of August 1954, quoted by Farber, insists on a disciplined movement able to destroy those who form factions (CAS-C012). It bears on how he ran his own side and says nothing about elections for the nation.
 
@@ -134,7 +134,7 @@ A prison letter of August 1954, quoted by Farber, insists on a disciplined movem
 
 ### 3.5 Speeches on unfit citizens (1963, 1966, 1968)
 
-In March 1963 he attacks three churches for refusing arms, flag and labour, and answers shouts about homosexuals with the word "degeneraciones" (CAS-C040). He says that he will not announce drastic measures against grown men, whom he calls crooked trees, and then refuses the same indulgence to the young: "pero jovencitos aspirantes, ¡no!" (but young aspirants, no!). He adds that "nuestra agricultura necesita brazos" (our farming needs hands), more than two years before the camps.
+In March 1963 he attacks three churches as run from the United States for its CIA and as refusing arms, flag and labour, and answers shouts about homosexuals with the word "degeneraciones" (CAS-C040). He says that he will not announce drastic measures against grown men, whom he calls crooked trees, and then refuses the same indulgence to the young: "pero jovencitos aspirantes, ¡no!" (but young aspirants, no!). He adds that "nuestra agricultura necesita brazos" (our farming needs hands), more than two years before the camps.
 
 In March 1966 he names the UMAP as one of several places for officials who had led loose lives (CAS-C041). The camps held far more believers and young men judged unfit than such officials, and he does not say so.
 
@@ -162,8 +162,8 @@ Neither speech mentions prisoners, camps, or the promise of elections. Six other
 - In 1985 he told Frei Betto that the rule which kept believers out of the Party had been his own, "no de otros, sino míos" (not of others, but mine), and that discrimination against them existed. He called belief an inalienable right of the individual (CAS-C088). He also held that the rule had been right in its time, and that it could not yet be changed.
 - In 1992 he told Tomás Borge that he had never supported or promoted policies against homosexuals (CAS-C089).
 - In talks printed in 2006, still in office, he called the public trial of Jesús Sosa Blanco in 1959 an innocent mistake and stood by the sentences (S80, chapter 10) (CAS-C018).
-- In the same talks he denied that homosexuals had been persecuted, and accepted whatever share of responsibility was his (CAS-C043).
-- In 2010 he took responsibility for their treatment (CAS-C043). This reverses the statement of 1992, which was made in office.
+- In the same talks he granted that the UMAP units had taken believers and homosexuals, denied persecution and punishment, and accepted whatever share of responsibility was his (CAS-C043).
+- In 2010 he took responsibility for the treatment of homosexuals (CAS-C043). This reverses the statement of 1992, which was made in office.
 
 Most of these admissions name a cause or a culprit beside himself: a rival in 1962, history in 1985, inattention in 2010. None withdraws an execution or a long sentence.
 
@@ -217,20 +217,20 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 ### 4.4 Trials and executions of 1959
 
-- **Agency.** He defended the policy in public and asked a crowd to approve it. On 4 January he had told another crowd that one captive would be shot (CAS-C018). The shootings of 12 January in Santiago fell under his brother's command. No order from Fidel Castro for that day was found (CAS-C019).
+- **Agency.** He defended the policy in public and asked a crowd to approve it. On 4 January he had told another crowd that two captives would be put to death (CAS-C018). The shootings of 12 January in Santiago fell under his brother's command. No order from Fidel Castro for that day was found (CAS-C019).
 - **Knowledge.** By 21 January the executions had been attacked abroad, and he answered that criticism in the speech. He put the number to be shot at no more than 400 (para 53).
 - **Alternatives.** Slower trials, appeal, or prison. He proposed forced labour for informers, so he did distinguish degrees of guilt.
 - **Constraint and opportunity.** Crowds wanted revenge for real killings. He argued that courts had prevented lynching, and an American consul reported none. High popularity also gave him room to insist on fuller hearings.
 - **Cost.** Loss of sympathy in the United States, which he accepted.
 - **Who was blamed.** The American consulate wrote that the hurried justice of Santiago was usually laid to Raúl Castro. It also recorded that bodies of missing persons were reportedly being found, and the approval of most of the public.
 - **Consequence.** Over 300 were executed by early 1959. Later totals are estimates.
-- **Accounts in conflict.** He said that only the worst killers were tried. The consulate agreed about many of the dead, and also reported shortened hearings. Haza had been thanked by Castro in public ten days before his death.
+- **Accounts in conflict.** He said that only the worst killers were tried. The consulate agreed about many of the dead, and also reported shortened hearings. Haza had been thanked by Castro in public ten days before his death. The consulate calls him a man always considered a moderate, if not a sympathizer of the rebels. By rumour he was accused of ordering killings (S24, document 225).
 
 ### 4.5 The retrial of the airmen (March 1959)
 
-- **Agency.** Direct. He rejected an acquittal, said that the prosecution should appeal, and defended a second trial (CAS-C020, CAS-C072). That he named the new judges is said by an exiled member of the first court and by an exile book of 1962, and *TIME* wrote that he ordered the verdict reversed (S26, S102, S97). An American congressman blamed Raúl Castro for the new trial.
+- **Agency.** Direct. He rejected an acquittal, said that the prosecution should appeal, and defended a second trial (CAS-C020, CAS-C072). That he named the new judges is said by an exiled member of the first court and by an exile book of 1962, and *TIME* wrote that he ordered the verdict reversed (S26, S102, S97). The prosecutor at the new trial was Castro's minister of defence (S26, p. 190; S102, p. 69). An American congressman blamed Raúl Castro for it.
 - **Knowledge.** He quoted from the judgment. He left out its findings that many of the villages had been military targets and that nobody could show which of the accused had caused the deaths (S97, S102).
-- **Rule.** The procedural law that the rebels applied, as an exile book quotes it, let a court of appeal admit no new evidence and bound it to the facts found (CAS-C073). The article was amended in November 1959, and its wording in March is not known here (S26, p. 134). Whether the prosecution might appeal at all is not known here. He spoke both of an appeal and of a review. A member of the first court says that Castro had himself cleared these pilots at a hearing in January (CAS-C117). He is the only witness, and does not claim to have been there. A pilot's wife tells only of a friendly meeting there (S26, p. 181).
+- **Rule.** The procedural law that the rebels applied, as an exile book quotes it, let a court of appeal admit no new evidence and bound it to the facts found (CAS-C073). The article was amended in November 1959, and its wording in March is not known here (S26, p. 134). Whether the prosecution might appeal at all is not known here. He spoke both of an appeal and of a review. A member of the first court says that Castro had himself cleared these pilots at a hearing in January (CAS-C117). He is the only witness, and does not claim to have been there. Castro's speech of 4 January and a pilot's wife tell only of a friendly meeting there (S07, para 20; S26, p. 181).
 - **Alternatives.** Accept the verdict, or bring new charges with new evidence. The bar associations protested that a principle was being ignored, that nobody is tried twice for one act (S97).
 - **Constraint and opportunity.** Bombing had killed civilians, and feeling ran high. No outside force required a retrial.
 - **Cost.** Protest from lawyers, which he brushed aside (CAS-C021). *TIME* writes, naming no source, that he had the chief defender, Aristides de Acosta, brought to Havana by troops for "a talking-to" (S97), and a lawyer in exile says that de Acosta lost his post and was persecuted (S26, p. 191). By Castro's account he was an officer who had left without leave and defended for money (S07, 6 March 1959, para 87).
@@ -253,20 +253,20 @@ Each episode separates what Castro is shown to have done from what his governmen
 - **Agency.** Direct. He ordered the arrest (S83, p. 212), went to Camagüey, read out the private letter of resignation, asked a crowd about the firing squad, and gave evidence for hours (CAS-C022, CAS-C023).
 - **Knowledge.** The letter asked only to be allowed to go home, and Castro knew this because he read it aloud. Matos claimed a right to say what he thought. Castro answered that he had no right to judge the changes of command, and had been treated with too much generosity (CAS-C121).
 - **Alternatives.** On 21 October he himself named one, in the speech that spoke of treason: let the officers go home.
-- **Constraint and opportunity.** An air raid on Havana came between the two speeches. At the trial Matos asked him to agree that he could have had no part in dropping bombs, and Castro answered that he could not agree. Later in his evidence he said that it "would not occur to me to say" that there was complicity (CAS-C023). A historian in Havana writes that Matos had apparently plotted for months, and cites no document (S83, pp. 95-97).
+- **Constraint and opportunity.** An air raid on Havana came between the two speeches. At the trial Matos asked him to agree that he could have had no part in dropping bombs, and Castro answered that he could not agree. Later in his evidence he said that it "would not occur to me to say" that there was complicity (CAS-C023). A historian in Havana writes that Matos had apparently plotted for months. He quotes Raúl Chibás, an opponent interviewed in 1984, but no document (S83, pp. 58, 95-97, 107).
 - **Cost.** The loss of a commander. Two ministers, Manuel Ray and Faustino Pérez, and the head of the national bank, Felipe Pazos, left office soon after, it seems over this case (S83, pp. 95-97).
 - **Consequence.** Twenty years in prison, served in full.
 - **Accounts in conflict.** Castro called himself free of hatred and left the penalty to the court. Matos says that the court was chosen for the purpose. The official record shows that Matos could interrupt and deny the charge.
 
 ### 4.8 Agrarian reform and the unions (1959)
 
-- **Agency.** He signed and defended the land law. Farber says that a small circle drafted it without the minister responsible (CAS-C025). At the union congress he pressed for one vote of confidence and declined to name the executive (CAS-C075). He had also urged the students of Havana to agree on one candidate. A witness of 1962 says that he came to the university to do so, and a scholar quotes his appeal from the government newspaper. What followed is disputed. The witness and a loyal historian, who names no part of Castro's, say that one of the two candidates withdrew. By the scholar's account the students demanded a vote (CAS-C119).
+- **Agency.** He signed and defended the land law. Farber says that a small circle of communists and their allies, which Castro joined at times, drafted it without the minister responsible (CAS-C025). At the union congress he pressed for one vote of confidence and declined to name the executive (CAS-C075). He had also urged the students of Havana to agree on one candidate. A witness of 1962 says that he came to the university to do so, and a scholar quotes his appeal from the government newspaper and writes that he asked one of the two candidates, Pedro Boitel, to withdraw. What followed is disputed. The witness and a loyal historian, who names no part of Castro's, say that Boitel did. By the scholar's account the students demanded a vote (CAS-C119).
 - **Knowledge.** He cited figures on land and landless families (CAS-C024).
 - **Alternatives.** The minister's milder draft. For the unions, acceptance of the lists elected by the members.
 - **Constraint and opportunity.** The Constitution of 1940 already condemned large estates. It also required payment in cash before a taking, which Castro did not say and his foreign minister granted (S24, document 321). American owners and their government objected.
 - **Cost.** Conflict with landowners and with the United States.
 - **Consequence.** Many families were promised land. Farber says that the bonds for owners were never distributed and that much land later became state farms.
-- **Accounts in conflict.** Farber says that Castro imposed a list on the congress to save the communists (CAS-C076). The official text of the closing session shows pressure and no list, and the man chosen was not a communist. By 1962 he was in prison, as the jurists report, and an old communist had his place.
+- **Accounts in conflict.** Farber says that Castro imposed a list on the congress to save the communists, and that the labour ministry then purged about half the union leaders (CAS-C076). The official text of the closing session shows pressure and no list, and the man chosen was not a communist. By 1962 he was in prison, as the jurists report, and an old communist had his place. A Havana historian writes that he had led an opposition group and was arrested in 1960 (S83, p. 107).
 - **The land.** Farber stresses control from above. The scholars he argues with find demand from below in peasants' letters. Both may be true of different stages.
 
 ### 4.9 Literacy and health
@@ -294,10 +294,10 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 - **Agency.** Direct. He questioned them in public, argued against mass severity and proposed the exchange (CAS-C036).
 - **Knowledge.** Full.
-- **Alternatives.** Executions or long imprisonment. He told the captives that the people wanted all of them executed.
+- **Alternatives.** Executions, long imprisonment, or hard work on trenches, which on 17 May he set beside the exchange (S08). He told the captives that the people wanted all of them executed.
 - **Constraint and opportunity.** Some captives were accused of crimes under Batista. He saw that mass severity would hand enemies a weapon.
 - **Cost.** By his own account he asked the people to accept less than they wanted.
-- **Consequence.** Cuba received a payment that he later put at close to 50 million pesos. Nine captives suffocated in a closed trailer on the way to Havana. In September 1961 five were shot for crimes under Batista and nine were given thirty years. Most of the others left in December 1962, and the last in 1986 (S77, S78, S79).
+- **Consequence.** Cuba received a payment that he later put at close to 50 million pesos. Nine captives suffocated in a closed trailer on the way to Havana. In September 1961 five were shot for crimes under Batista and nine were given thirty years. In 1962 a court sentenced the others to payment or prison. Most of these left that December, and the last captive of all in 1986 (S77, S78, S79).
 - **Accounts in conflict.** His reasons were mixed and he said so: generosity, denial of a weapon to enemies, and payment. The families were told that Washington would have to explain a refusal. In 1965 he said that these men had deserved death, and that the Revolution had had no reason to stain its victory with such a measure. In the speech of 1 May 1961 he also said that if foreigners invaded there must be no prisoner (CAS-C037).
 
 ### 4.12 The missile crisis (October 1962)
@@ -312,7 +312,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 ### 4.13 The UMAP camps, believers and homosexuals (1963-2010)
 
-- **Agency.** He prepared opinion in 1963, named the camps as a sanction in 1966, and praised a police sweep in 1968 (CAS-C040, CAS-C041, CAS-C044). No founding order was found.
+- **Agency.** He prepared opinion in 1963, named the camps as a sanction in 1966, and praised a police sweep in 1968 (CAS-C040, CAS-C041, CAS-C044). No founding order was found. A Havana newspaper of 1966 said that officers in Camagüey had begun the units, which the author who quotes it rejects, and that Castro had suggested the name (CAS-C041).
 - **Knowledge.** The speech of March 1966 proves that he knew of the camps while they were open. What he knew of beatings in them is not shown.
 - **Alternatives.** Civilian service for believers who refused arms. In 1963 he had said that he would not announce drastic measures against grown men, and refused the same to the young.
 - **Constraint and opportunity.** Compulsory service was new and hands for the harvest were short, as Tahbaz shows. Prejudice was common and he shared it in public.
@@ -335,7 +335,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 - **Agency.** In 1965 he refused such prisoners the name and tied release to rehabilitation (CAS-C052). He negotiated the release of 1978 (CAS-C056). No order from him for a particular act of violence was found (CAS-C053). A lawyer told the jurists of 1962 that Castro had tried to strike a colleague in a dispute, and does not say that he saw it (CAS-C120).
 - **Knowledge.** From 1963 to 1967 the Inter-American Commission sent his government 103 complaints, and his foreign minister denied that it was competent (CAS-C054). In March 1987 Amnesty International asked its readers to write to him about one prisoner (CAS-C055). In 1988 a journalist put the charges to him. He denied them. To the question whether all former prisoners lied he gave a reply that can be read in two ways (CAS-C054). In 1992 he said that no prisoner had ever been tortured or met with physical violence. His minister of the interior had admitted beatings to a United Nations mission in 1988 (CAS-C109).
-- **Alternatives.** Inspection by an outside body. He offered a visit by the Red Cross and refused the word inspection. Visits took place in 1988 and 1989 and then ceased. The mission of the United Nations came by invitation (CAS-C083).
+- **Alternatives.** Inspection by an outside body. He offered a visit by the Red Cross and refused the word inspection. Visits took place in 1988 and 1989. Then, says Human Rights Watch, his government broke the agreement. The mission of the United Nations came by invitation (CAS-C083).
 - **Constraint and opportunity.** Armed opponents with foreign support were active in the early 1960s, and this was his standing reason.
 - **Cost.** He names none. Those freed were allowed to leave and did not have to. By his own count only 82 of the first 400 then wished to go to the United States.
 - **Consequence.** About 3,600 were freed. Others, Chanes among them, stayed for the full term. Peasants who had fought Batista and then the new state speak of fifteen to thirty years as men who refused the plan of rehabilitation (CAS-C102).
@@ -364,7 +364,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 ### 4.18 Writers and books (1961 and 1971)
 
 - **Agency.** He set the general rule in 1961 and the harder one in 1971 (CAS-C034, CAS-C035). The arrest of the poet Heberto Padilla was the work of State Security (CAS-C099). An American friend of the poet repeats a report of *Le Monde* that Castro said that he had ordered it himself (CAS-C098). The report was not traced.
-- **Knowledge.** In 1961 he admitted that he had not seen the banned film. In 1971 he answered foreign writers who had protested. A search of the whole speech found no mention of Padilla.
+- **Knowledge.** In 1961 he admitted that he had not seen the banned film. In 1971 he answered foreign writers who had protested. The speech does not name Padilla, but calls the affair rubbish, too trivial for the Cuban newspapers.
 - **Alternatives.** An open procedure for appeal, or tolerance of work without support for it.
 - **Constraint and opportunity.** In 1961 an invasion had just been defeated. In 1971 the harvest had failed, and critics abroad had been friends before.
 - **Cost.** The support of well-known foreign writers, which he said that he did not want.
@@ -374,7 +374,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 ### 4.19 Angola (1975-1988)
 
 - **Agency.** The decision was Cuban and his part was central. He named the party leadership as author (CAS-C058).
-- **Knowledge.** In 1976 and 1988 he spoke in detail of dates and units. In 1976 he said that no Cuban instructor had been in Angola before October 1975. Two scholars, who differ from each other, show that some were there in July or August (CAS-C096). He later told Americans that it was easier to enter than to leave.
+- **Knowledge.** In 1976 and 1988 he spoke in detail of dates and units. In 1976 he said that no Cuban instructor had been in Angola before October 1975. Two scholars, who differ from each other, show that some were there in July or August, and Neto had then asked that Fidel be told of his consent (CAS-C096). He later told Americans that it was easier to enter than to leave.
 - **Alternatives.** Advisers only, or withdrawal after 1976.
 - **Constraint and opportunity.** South African troops had crossed the border. The Soviet Union was not told in advance, which weighs against the picture of an agent acting under orders.
 - **Cost.** Cuban lives over many years, and in 1987, by his account, a weakened defence at home (CAS-C059). Conscripts and families bore this. He speaks for them as willing.
@@ -396,7 +396,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 - **Agency.** For the sinking, not shown. For the restraint and the open coast in August, direct (CAS-C065, CAS-C066).
 - **Knowledge.** He spoke about the sinking within weeks. He knew that the state was accused and called the accusation slander.
-- **Alternatives.** A public court inquiry. On 5 August 1994 he praised the crews and said that no one could demand an inquiry (CAS-C077). The Inter-American Commission found the state responsible and asked for prosecution.
+- **Alternatives.** A public court inquiry. On 5 August 1994 he praised the crews, and said that Cuba had investigated first and that no one could demand an inquiry (CAS-C077). The Inter-American Commission found the state responsible and asked for prosecution.
 - **Constraint and opportunity.** Hijackings, economic collapse, and an American policy that received rafters.
 - **Cost.** Not stated.
 - **Consequence.** More than thirty dead in July, 41 by the Commission's count. Several hundred people were detained after the riot of August (CAS-C079). More than 30,000 people left in August and September.
@@ -414,14 +414,14 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 ### 4.23 April 2003
 
-- **Agency.** He presided over the Council of State that upheld three death sentences. By his own account of its practice his consent was needed, since one objection could stop an execution (S80, chapter 18) (CAS-C068). For the arrests of dissidents he gave a public defence, and who decided is not documented (CAS-C070).
+- **Agency.** He presided over the Council of State that upheld three death sentences. By his own account of its practice his consent was needed, since one objection could stop an execution (S80, chapter 18) (CAS-C068). For the arrests of dissidents he gave a public defence, and in the talks printed in 2006 he said that he and his comrades had decided on them (S80, chapter 21) (CAS-C070).
 - **Knowledge.** He says that every aspect was weighed, including the political cost.
 - **Alternatives.** Prison. A pause of almost three years in executions could have continued.
 - **Constraint and opportunity.** Several hijackings in a few weeks, and fear of a pretext for war.
 - **Cost.** Criticism from friends abroad, which he foresaw.
 - **Law.** The Commission found that seizing a vessel carried no death penalty in Cuban law and that the court had used another law (CAS-C081).
 - **Consequence.** The hostages were rescued unharmed, as Castro himself said. Three men were shot nine days after the hijacking. He told future hijackers not to expect mercy (CAS-C080). Seventy-five people received long terms, and fifty-five were still held in 2008.
-- **Accounts in conflict.** He said that the leadership shared many of the objections of its friends to the penalty (CAS-C069). An interview of January 2003, which he read out, had spoken of moving toward its abolition, and had said that it was not renounced (CAS-C082). The Commission found the trials unfair. The state said that lives were in danger and that the dissidents served a foreign power.
+- **Accounts in conflict.** He said that the leadership shared in many respects the sensitivity of its friends about the penalty, and later in the speech that some had judged without knowing the facts (CAS-C069). An interview of January 2003, which he read out, had spoken of moving toward its abolition, and had said that it was not renounced (CAS-C082). The Commission found the trials unfair, and the dissidents punished for opinions and meetings (CAS-C070). The state said that lives were in danger and that the dissidents served a foreign power.
 
 ### 4.24 The Escambray (1960-1965)
 
@@ -430,7 +430,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 - **Alternatives.** Punishment of proved helpers, without removal of families.
 - **Constraint and opportunity.** The bands killed teachers, officials and peasants, and drew help from the United States. Other peasants served in the militia against them.
 - **Cost.** Lives on both sides. By the scholars' accounts most of the rebels were country people, and a number of them had fought Batista.
-- **Consequence.** The bands were defeated by 1965. A British diplomat saw families broken up in 1964. Many were settled at the far western end of the island, with houses and schools.
+- **Consequence.** The bands were defeated by 1965. A British diplomat reported in 1964 that families were broken up, the mothers detained and the children put in institutions. Perhaps 25,000 people were moved, some to the far western end of the island, with houses and schools (S66).
 - **Accounts in conflict.** The state spoke of bandits. Burgos calls the conflict a true civil war. Brown finds its roots in the fears of small farmers and thinks the part of the CIA exaggerated, and he also calls the rebels' threats and killings terrorism.
 
 ## 5. Conduct toward family, colleagues, subordinates and opponents
@@ -474,14 +474,14 @@ The table lists the voices heard, what each can support, and how far the witness
 | Families of the four men killed in 1996 | Petitioners | International airspace, no warning (CAS-C067) | Legal petition with an outside inquiry |
 | Relatives and lawyers of the three men shot in 2003 | Petitioners | Nine days from hijacking to execution; families kept out of the trial (CAS-C068) | Legal petition; the Cuban judgment was used as well |
 | Nelson Mandela | South African leader | Cuba's part in the fight against apartheid (CAS-C059) | Guest and ally |
-| Alberto González Muñoz | Baptist seminarian held in the UMAP | Taken for his faith; exodus of believers; hymns and a Christmas supper (CAS-C085) | Church leader who stayed in Cuba, speaking after fifty years |
+| Alberto González Muñoz | Baptist seminarian held in the UMAP | Taken for his faith; torture of others that he saw; exodus of believers; hymns and a Christmas supper (CAS-C085) | Church leader who stayed in Cuba, speaking after fifty years |
 | Benjamín de la Torre, through his sister Carolina | Gay poet and literacy teacher held in the UMAP | The camp marked his fate; he later took his life (CAS-C086) | Psychologist in Havana |
 | Felipe Guerra Matos | Officer who closed the camps | Numbers, cruel punishments, his own guilt (CAS-C042) | Insider speaking against interest |
 | Belkis Cuza Malé and Heberto Padilla | Poets arrested in 1971 | The search of their home; the talk of 1980 (CAS-C099, CAS-C097) | Exiles; hers is said to be a diary of the time |
-| Peasant prisoners of the Escambray | Rebels against Batista and then against Castro | Prison, isolation, executions heard at night (CAS-C102) | Interviewed in exile by a critical scholar |
+| Peasant prisoners of the Escambray | Rebels against Batista and then against Castro | Prison, beatings, isolation, executions heard at night (CAS-C102) | Interviewed in exile by a critical scholar |
 | Jeanette Hernández Gutiérrez and María Victoria García Suárez | Passengers of the *13 de Marzo* | Children held up before the state boats; crews that would not help (CAS-C065) | Survivors, in the Commission's report |
 | Teresa Márquez, a name used for her safety | Emigrant mother | Three years without her sons (CAS-C105) | Interview with Human Rights Watch |
-| Edgar Valles | Brother of two people killed in Angola | Cubans fired on demonstrators in Luanda (CAS-C094) | Was abroad; writes for the losing side |
+| Edgar Valles | Brother of two people killed in Angola | Cuban tanks fired on demonstrators in Luanda and hundreds died (CAS-C094) | Was abroad; writes for the losing side |
 | João Van Dunem | Son of two people executed in Luanda in 1977 | What it would mean to receive their remains (S62) | Not yet a year old at the time |
 | Alina Fernández | Daughter | Absence and a mother discarded (CAS-C100) | Estranged and an opponent |
 
@@ -493,7 +493,7 @@ The table lists the voices heard, what each can support, and how far the witness
 
 **One view: power was the aim from the start.** His sister Juanita swore in 1965 that he had deceived the Cuban people, and had planned a communist takeover before he reached the mountains. For the second point she named only "information that I received" (S101). The best evidence is the paragraph of the Moncada defence that gives the movement, for a time, every power but that of altering the Constitution (CAS-C001), the letter of 1954 on destroying factions (CAS-C012), the private oath of June 1958 (CAS-C010), and the admission of December 1961 that the defence had been written so as not to narrow support (CAS-C002).
 
-**Another view: events moved him.** The promises of 1957 were made jointly and in public. The talk of December 1961 also says that his thinking grew day by day. The refusal of elections came after sabotage, broken trade and an invasion (CAS-C016). Farber adds a point that cuts across both views. He finds control from above already in the land law and the union congress of 1959, before the invasion (CAS-C025).
+**Another view: events moved him.** The promises of 1957 were made jointly and in public. The talk of December 1961 also says that his thinking grew day by day. The refusal of elections came after sabotage, broken trade and an invasion (CAS-C016). Farber adds a point that cuts across both views. He finds control from above already in the land law and the union congress of 1959, before the invasion, and says that the leaders had kept their radical aims largely to themselves before victory (CAS-C025).
 
 **What the texts allow.** Care for some captured enemies, demand for unity, and hostility to the United States are present before 1959 and after it. What changes most is the treatment of refusal. Before power, civic allies had to be persuaded. After it, a court, a bar association and an officer who resigned were each overruled within the first year, and a union congress was brought by public pressure to a single vote of confidence. The best-supported reading is that some habits were old and that power removed the need to compromise. Intention in 1957 remains unknown.
 
@@ -520,7 +520,7 @@ Tahbaz calls the conditions "brutally inhumane" but refuses the term "concentrat
 
 ### 7.5 Prisons: official and exile accounts
 
-The state said that nobody was tortured, and prisoners said that many were (CAS-C054, CAS-C053). The older statements reached the Inter-American Commission and the United Nations as complaints by prisoners and opponents. The later findings of Human Rights Watch rest on other prisoners and another method. The two groups are thus partly independent. Castro denied the charges, offered a visit by the Red Cross and refused anything called an inspection. The Red Cross visited in 1988 and 1989, and its findings are not public in the sources read (CAS-C083). A mission of the United Nations came by invitation in September 1988. The minister of the interior admitted to it that prisoners had been beaten, and the mission set down 137 complaints without judging them (S89, paras 69-70) (CAS-C109).
+The state said that nobody was tortured, and prisoners said that many were (CAS-C054, CAS-C053). The older statements reached the Inter-American Commission and the United Nations as complaints by prisoners and opponents. The later findings of Human Rights Watch rest on other prisoners and another method. The two groups are thus partly independent. Castro denied the charges, offered a visit by the Red Cross and refused anything called an inspection. The Red Cross visited in 1988 and 1989, until, says Human Rights Watch, his government broke the agreement. Its findings are not public in the sources read (CAS-C083). A mission of the United Nations came by invitation in September 1988. The minister of the interior admitted to it that prisoners had been beaten, and the mission set down 137 complaints without judging them (S89, paras 69-70) (CAS-C109).
 
 ### 7.6 Pressure from below or control from above?
 
@@ -575,7 +575,7 @@ Martínez Alier and Kozameh, known here only through Farber, read peasants' lett
 - Whether he still intended elections in early 1959.
 - How many were held for political offences in the 1960s. Hugh Thomas, as Human Rights Watch quotes him, has Castro admit to 20,000 "political prisoners" in a speech. The report dates it to 1965 in the text and to 1969 in a note (S39, chapter XI). The American index of his speeches has no entry for it under March 1969.
 - How many men were shot in all. The American embassy counted over 300 by 25 February 1959 (CAS-C019). Hugh Thomas is quoted with a figure of some 2,000 by early 1961 (S39, chapter XI).
-- The number of UMAP inmates and deaths, and of people who left through Mariel. For the businesses taken in 1968 one figure, of almost sixty thousand, was found (CAS-C048).
+- The number of UMAP inmates and deaths, and of people who left through Mariel; for these Human Rights Watch gives over 125,000 (S41). For the businesses taken in 1968 one figure, of almost sixty thousand, was found (CAS-C048).
 - What the prisoners' own files say about Chanes and Yánez Pelletier.
 - The military weight of Cuito Cuanavale, on which historians differ.
 

@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/han-fei/04_INDEPENDEN
 
 # Han Fei: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 This file audits the Han Fei dossier in two stages. Part A was written from the auditor's own reading and saved before `01_SOURCE_BASIS.md`, `02_SOURCE_READINGS.md` or `03_EVIDENCE_LEDGER.jsonl` was opened. Part B tests the claims of the dossier at their sources.
 
 The auditor and the researcher are separate contexts of one model family. This is neither specialist review nor review by a human reader. Readings of classical Chinese are an analyst's readings and not verified philology. Every English rendering below is the study's own unless a translator is named. "HFZ 14" means chapter 14 of the *Han Feizi*.
@@ -777,3 +779,47 @@ One passage could have left a reader unsure who did what, what is claimed or on 
 The other eight concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
 
 One line in file 02 was unclear in the same way. The directing context mended it, and nobody else has read it.
+
+## Part I. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings HAN-C034 and HAN-C039 were sound; HAN-C053 had a small fault. The sentence would have misled a reader. Six changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+What would have misled in the sample:
+
+- HAN-C031 (file 05): File 05 said that the complaint was partly about fairness. Chapter 50 does not speak of fairness. Its ground is use: where farmers and soldiers are treated so, the people cannot be got to work hard and to fight (HAN-S01, 50.16a-18a).
+
+**The whole reading.** One reader new to the dossier compared all 508 sentences of file 05 with the ledger entries behind them and with the sources around each quotation, and proposed 43 changes. Another reader, also new, judged each of them at its source: 30 accepted, eleven worded anew, two rejected, seven added. The context that directs the study read what the judge had worded and entered all 48 by program: 25 in file 05, 6 in file 03, 7 in file 02, 10 in file 06. Through them the monograph grew by 182 words.
+
+By the judge's decision 36 changes mend wording that would have misled a reader. The table gives those in file 05. Another 17 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| HAN-C017 | Section 4.2 | gives the same speech to another man, and its authorship cannot be verified (HAN-S34 p. 101). | gives the same speech to another man, who died too early for it. Many scholars deny it to Han Fei; Pines finds it "plausible" for an earlier visit to Qin, but beyond proof (HAN-S34 p. 101). |
+| HAN-C002, HAN-C068 | Section 5 | The king agrees. Li Si sends poison. | The king agrees and hands him over for trial. Li Si sends poison. |
+| HAN-C027 | Section 7.3 | A ruler's promises must hold in small things, and only the enemy | A ruler's promises must hold in small things, so that orders work, and only the enemy |
+| HAN-C032 | Section 7.3 | The law reaches the prince, and it is the driver who dies. | The law reaches the prince, and it is the driver who dies. In a second version no one dies (34.96a-98a). |
+| HAN-C050 | Section 7.3 | for holding him to the law (pp. 33-34). | for holding him to the law (pp. 33-34). In chapter 44, outside the core, a ruler kills without measure but reigns safely by using ministers well (44.39a-40a). |
+| HAN-C034 | Section 7.4 | because not every thief was caught (30.62a-64a). | because not every thief was caught (30.62a-64a). Elsewhere the core wants small penalties for small faults (38.26a), and a speaker opposes great ones (39.22a). |
+| HAN-C025 | Section 7.5 | A kindness is punished because it was not the man's to do. | A kindness is punished because it was not the man's to do. The rule is 越官則死 ("whoever oversteps his office dies", 7.16a). |
+| HAN-C031 | Section 7.6 | If the ruler thinks a scholar's doctrine wrong, says chapter 50, | If the ruler thinks a scholar's doctrine right, says chapter 50, he should employ him; if wrong, |
+| HAN-C031 | Section 7.6 | Chapter 41 counts it as a success when | Chapter 41 rewards right proposals where no law exists, punishes wrong ones heavily, and counts it as a success when |
+| HAN-C028, HAN-C035 | Section 7.7 | because love returned would bend the law (35.30a-31a; HAN-C028). | because love returned would bend the law (35.30a-31a; HAN-C028). Against this, chapter 36 approves of loving those below (36.13a). |
+| HAN-C075, HAN-C039 | Section 7.7 | The end he names is the survival of a threatened state, whose people must be made ready to die for its walls (49.72a; HAN-C075). | The ends he names are the survival of a threatened state, whose people must be made ready to die for its walls (49.72a; HAN-C075), and kingship by attack on others (49.60a, 49.68a). |
+| HAN-C037 | Section 7.7 | famine, illness or calamity (50.11a-12a; HAN-C037). | famine, illness or calamity (50.11a-12a; HAN-C037). Chapter 46 would even out poor and rich by taxes, not gifts (46.36a). |
+| HAN-C038 | Section 7.7 | ("which is no lasting gain for the world", 17.20a). | ("which is no lasting gain for the world", 17.20a); light service also weakens ministers. |
+| HAN-C054 | Section 8 | do admit limits of the method: every law has its cost, and the system fails under a tyrant (47.20a, 40.21a; HAN-C054). | do admit limits of the method: every law has its cost, and the system fails under a tyrant, both reckoned small beside the gain (47.20a, 40.21a; HAN-C054). |
+| HAN-C051 | Section 9 | calls on anyone to be loyal to it (HAN-C051). | calls on anyone to be loyal to it (HAN-C051). Pines thinks chapter 49 has Han in mind (HAN-S37 p. 1036 n. 76). |
+| none | Section 9 | and by those principles the king acted badly. | and by some of those principles the king acted badly. |
+| HAN-C052 | Section 10 | Li Si keeps the sense. | Li Si keeps the sense on severity, but promises the emperor every pleasure. |
+| HAN-C063 | Section 11 | Winston finds that "a conception of the public good guides the whole analysis" (HAN-S46 p. 24). | Winston, who does not seek the author's motives (HAN-S46 p. 4), finds that "a conception of the public good guides the whole analysis" (p. 24). |
+| HAN-C051 | Section 11 | as the object of duty (36.51a) and the lack of attachment to any one state (HAN-C051). | as an object of duty (36.51a) and the silence about loyalty to Han (HAN-C051). |
+
+The other twelve changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 18 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 17 were right, and one needed other words, because it would still have misled a reader. The reader also found one fault beside them. The context that directs the study read each change beside the words quoted from the source and entered two lines. All passages in the table above still read as given there. The table below gives the one line that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| HAN-C031 | 06 | right proposals are rewarded where no law exists (41.3a) and a teacher | right proposals are rewarded and wrong ones heavily punished where no law exists (41.3a), and a teacher |

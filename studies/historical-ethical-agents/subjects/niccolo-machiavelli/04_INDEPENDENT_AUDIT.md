@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/niccolo-machiavelli/0
 
 # Niccolò Machiavelli: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 ## Part A. Reading done before the dossier was opened
 
 Written and saved on 2026-12-31. Files 01, 02 and 03 of this dossier, the research brief and the researcher's private notes were unopened when this part was saved. The auditor knew only the person, the units, the audit points, the titles of the source editions, the number of claims and the fact that a third unit for 1512-1527 had been proposed. Part A is not changed afterwards. Later corrections stand in dated notes in Part B.
@@ -807,3 +809,86 @@ Eight of the 122 claims (7 per cent) still carry wording that only its writer ha
 On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 20 changes. A second reader judged each beside the ledger: ten accepted, seven worded anew, three rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 No passage was found that could have been misunderstood. The changes concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part I. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings MAC-C107 was sound; MAC-C007 and MAC-C116 had small faults. But the context that judged the repairs held that the fault in MAC-C007 would have misled a reader too. It is listed below, and the count does not include it. The sentence would have misled a reader. 17 changes were entered. A second context had judged 13 of them at the sources and had added the other four itself. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+What would have misled in the sample:
+
+- MAC-C006 (file 05): The source gives him great freedom in the substance of the drafts, so they are weak evidence and not none.
+- MAC-C039 (files 01, 05): The dossier said that the letters show the secretary's freedom in the wording. The study that it cites finds great freedom in the substance of the text as well (MAC-S57).
+- MAC-C007 (file 06): File 06 spoke of his care for poor men at Pistoia. The letter gives a reason of policy for its whole course: it was no time to drive either party to despair (MAC-S05, no. 52, pp. 323-324).
+- MAC-C007 (file 06): A second sentence of file 06 on this letter left the same reason out.
+
+**The whole reading.** Two readers new to the dossier compared the whole of file 05, about 548 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 105 changes. Two other readers, also new, shared the list and judged each of them at its source: 67 accepted, 28 worded anew, ten rejected, 19 added. The context that directs the study read what the judges had worded and entered all 114 by program: 50 in file 05, 24 in file 03, 25 in file 02, 11 in file 06, 4 in file 01. Through them the monograph grew by 224 words.
+
+By the judges' decision 94 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 50 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| none | Section 1 | Arezzo through the notes of the priest Presentino Visdomini, one of the hostages (MAC-S47) | Arezzo through a later account built largely on the notes of a hostage, the priest Presentino Visdomini (MAC-S47) |
+| MAC-C082 | Section 3 | When the harshness had bred hatred, he had Ramiro killed | Borgia then set up a civil court. As the harshness had bred some hatred, he had Ramiro killed |
+| MAC-C088 | Section 3 | because these things bring hatred (pp. 75-77; MAC-C088). | because these things bring hatred. Commanding an army, he must disregard the name of cruel (pp. 75-77; MAC-C088). |
+| MAC-C098 | Section 3 | The remaking of a conquered land by moving its people about is condemned outright: | The remaking of a conquered land by moving its people about is first advised to a new prince, then condemned: |
+| MAC-C089 | Section 3 | III.42 finds no shame in breaking promises extorted by force. | III.42 finds no shame in breaking promises extorted by force, and leaves other promises to the *Principe*. |
+| MAC-C101 | Section 3 | I.55 says that no one can make a republic where there are many landed gentlemen | I.55 advises a kingdom where there are many landed gentlemen, since no one can make a republic there |
+| MAC-C101 | Section 3 | The verb may mean the end of their position or of their lives. | The verb may mean the end of their position or of their lives; German cities praised there kill any they catch. |
+| MAC-C090 | Section 3 | That sentence describes how the crowd judges and is not offered as the author's own measure. | That is the crowd's judgement. The prince is told to rely on it, and Machiavelli's draft letter of 1506 shares it (MAC-C022). |
+| MAC-C008 | Section 4 | The order named no charge (MAC-C008). | The order named no charge, only hostile talk (MAC-C008). |
+| MAC-C012 | Section 4 | and it was no security to leave the walls standing and five sixths of the people in place, with no settlers to hold them down (pp. 367-368; MAC-C012). | and it was no security, with Borgia likely to attack, to leave the walls standing and five sixths of the people in place, with no settlers to hold them down (pp. 367-369; MAC-C012). |
+| MAC-C017 | Section 4 | The letter mentions no instruction on the point. It also offers to arrange, | Holding him was enough, said Borgia. Machiavelli promised to report this. In June, as he knew, the Signoria had agreed to hold him (pp. 5-8). Machiavelli also offered to arrange, |
+| MAC-C018 | Section 4 | be delivered to a Florentine governor (MAC-C018). | be delivered to a Florentine governor (MAC-C018). The Ten would pay half at most (p. 276). A man of his name, probably he, was free in 1505 (MAC-S07, p. 100). |
+| MAC-C020 | Section 4 | he reported telling him that a soldier can suffer no loss so great as | he reported telling him that he would find no employer, and that a soldier can suffer no loss so great as |
+| MAC-C025 | Section 4 | In February 1506 he reported assuring reluctant men of Petrognano that the Ten | In February 1506 he reported assuring men of Petrognano, unwilling without their outlawed leaders, that the Ten |
+| MAC-C026 | Section 4 | It also spoke of the "servitù" ("subjection") of being enrolled. | It allowed privileges to offset the "servitù" ("subjection") of being enrolled. |
+| MAC-C026 | Section 4 | He reported that young men enrolled willingly. | He reported that young men enrolled willingly, though many fled, fearing a tax or a trick. |
+| MAC-C028 | Section 4 | if militiamen went to serve elsewhere, and plans to send don Michele "per dare terrore" ("in order to strike terror", MAC-S04, pp. 357-359; MAC-C028). | if militiamen took others' pay without leave, and plans to send don Michele "per dare terrore" ("in order to strike terror") into the disobedient (MAC-S04, pp. 357-359; MAC-C028). |
+| MAC-C029 | Section 4 | and drafted a request for some recompense to two named men from companies | and drafted a request, citing compassion and future service, for some recompense to two named men from companies |
+| MAC-C030 | Section 4 | and he raised no objection. | and his answer raises no objection. |
+| MAC-C021 | Section 4 | A draft of August 1505 orders the land of Lucca, which was helping Pisa, to be plundered, laid waste and burned (MAC-C021). | Drafts praise raids of 1504 on the land of Lucca, which was helping Pisa, and in August 1505 order it plundered, laid waste and burned (MAC-C021). |
+| MAC-C027 | Section 4 | says that Giovanni Orlandi and Miniato del Seppia had been hanged that morning because the Pisans had killed their prisoner el Volterrano. | says that two Pisans, Giovanni Orlandi and Miniato del Seppia, had been hanged that morning in reprisal for the killing of el Volterrano, a prisoner in Pisa. |
+| MAC-C036 | Section 4 | They could have no guarantor, he said, for | Florence wanted obedience, not lives, he said, and offered no guarantor, for |
+| MAC-C045 | Section 4 | he worked for peace between the king and the pope, whose enmity | he took up others' plan for peace between the king and the pope, whose enmity |
+| MAC-C045 | Section 4 | he called the worst misfortune for Florence. | he called the worst misfortune for Florence, though welcome if Florence lay elsewhere. |
+| MAC-C048 | Section 5 | and did not spare women shut up in holy places (MAC-S11, p. 33; MAC-C048). | and raped women shut up in holy places (MAC-S11, p. 33; MAC-C048). |
+| MAC-C048 | Section 5 | He tells the winning side what its allies had done, and blames the cowardice of Florence's soldiers. | He tells the winning side what its allies had done, calls the Medici his patrons, and blames the cowardice of Florence's soldiers. |
+| MAC-C051 | Section 5 | A sonnet from prison asks for pity while, | A sonnet from prison, for Villari a joke, for others a plea, asks for pity while, |
+| MAC-C053 | Section 5 | He asked Vettori for employment repeatedly (MAC-C053). The letter of 10 December 1513 describes days spent at cards with a butcher and a miller, evenings with the ancient writers, and a small work on principalities that he would like to give to Giuliano de' Medici. | He told Vettori that Giuliano de' Medici and Vettori's brother had saved him, and repeatedly asked for employment (MAC-C053). The letter of 10 December 1513 describes days spent at cards with a butcher and a miller, evenings with the ancient writers, and a small work on principalities that he would like to give to Giuliano. |
+| MAC-C064 | Section 5 | ("whose deeds I would always imitate if I were a new prince", p. 141; MAC-C064). In February Cardinal Giulio de' Medici had Giuliano advised to have nothing to do with him | ("whose deeds I would always imitate if I were a new prince", p. 141; MAC-C064). His example is unity under one governor, Ramiro. In February Cardinal Giulio de' Medici had Giuliano advised to have nothing to do with Machiavelli |
+| MAC-C067 | Section 5 | and that Florence is most suited to a republic (MAC-C067). | and that Florence is most suited to a republic, which the pope is said to favour (MAC-C067). |
+| MAC-C074 | Section 5 | he opposed the wish of Pope Clement VII, formerly that cardinal, to fortify | he wrote to Guicciardini against the wish of Pope Clement VII, formerly that cardinal, to fortify |
+| MAC-C077 | Section 5 | and to the poor a lesson in taking "tutta la libertà" ("all their liberty"; MAC-C077). | and to the poor in taking "tutta la libertà" ("all their liberty"). Savonarola's followers thought him a heretic, good men dishonourable (MAC-C077). |
+| MAC-C058 | Section 6 | Practice becomes doctrine. His own part is not mentioned | The rule follows Vegetius (*De re militari* III.26). Machiavelli's part is not mentioned |
+| MAC-C057 | Section 6 | The mixture is now stated as a principle | Between the two he now puts the ruler's authority |
+| MAC-C091 | Section 6 | holds that divisions never did any good. | holds that divisions among subjects never did any good. |
+| MAC-C053, MAC-C055 | Section 8 | He says so himself (MAC-C053, MAC-C055). | He says so of offering the *Principe* (MAC-C053, MAC-C055). |
+| MAC-C020 | Section 4 | to a contract that Florence needed, | to his contract with Florence and reproach him with bad faith, |
+| MAC-C027 | Section 4 | Florence, it says, will not be cruel to its enemies, and will not leave "impunite le crudeltà loro" ("their cruelties unpunished", MAC-S22, pp. 508-509; MAC-C027). | Florence, it says, will not be cruel to its enemies nor leave "impunite le crudeltà loro" ("their cruelties unpunished"), and threatens to become like them (MAC-S22, pp. 508-509; MAC-C027). |
+| none | file 02 | \| The priest Visdomini, who was one of the hostages, and the canon Pezzati (MAC-S47, pp. 204-206, with note (a); | \| The canon Pezzati, and a later account built largely on the notes of the priest Visdomini, who was one of the hostages (MAC-S47, pp. 204-206, with note (a); |
+| none | file 06 | Arezzo through one of the hostages, Pistoia at second hand, | Arezzo through an account built largely on the notes of one of the hostages, Pistoia at second hand, |
+| MAC-C092 | file 02 | \| By his account robbed and driven out \| | \| By his account driven out \| |
+| MAC-C047 | file 02 | In October 1502 a colleague passed on her complaint that he had promised to be away for eight days only (MAC-C047). | In October 1502 a colleague passed on her complaint that he had promised to be away for eight days only, and in December that she cursed God and thought that she had thrown away her flesh and her goods together (MAC-C047). |
+| MAC-C052 | file 03 | Later histories differ on whether he had known of the plot. Pitti counts him among the men whom the two had named without having asked them (MAC-S69, pp. 109-110). Nerli, who was his friend, sets him apart from those listed without their knowledge and says that he was kept in prison (MAC-S68, p. 123). | Neither of two later histories says that he had known of the plot. Pitti counts him among the men whom the two had named without having asked them (MAC-S69, pp. 109-110). Nerli, who was his friend, says first that the examination found no knowledge of the plot in the men on the list. He then says that Machiavelli was kept in prison, while others listed without their knowledge were let go (MAC-S68, p. 123). |
+| MAC-C022 | file 03 | He explains what works and does not say what is right. | He explains what works and does not say what is right, but early in the letter he says that he believes, as most people see it, that one has to look at the end of things and not at the means (p. 36). |
+
+The other 20 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judges' own words.** Of these lines 47 had been worded anew or added by the judges, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 33 were right, and 14 needed other words; eight of these would still have misled a reader. The reader also found five faults beside them, four of which would have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered 20 lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| MAC-C090, MAC-C022 | 05 | and Machiavelli's draft letter of 1506 shares it (MAC-C022). | and Machiavelli's draft letter of 1506 shares it, half playfully (MAC-C022). |
+| MAC-C020 | 05 | sent to hold Giampaolo Baglioni to his contract with Florence and reproach him with bad faith, | sent to learn why Giampaolo Baglioni was leaving his contract with Florence and to reproach him with bad faith, |
+| MAC-C090 | 03 | In a draft letter of September 1506 he says that he believes, as most people see it, | In the playful opening of a draft letter of September 1506 he says that he believes, as most people see it, |
+| MAC-C022 | 03 | He explains what works and does not say what is right, but early in the letter he says that he believes, as most people see it, that one has to look at the end of things and not at the means (p. 36). | Machiavelli explains what works and does not say what is right, but in the playful opening of the letter he says that he believes, as most people see it, that one has to look at the end of things and not at the means (p. 36). Rinaldi reads the end there as the good results of the young correspondent, with a shade of irony, and hears a more serious tone beneath (MAC-S61). |
+| MAC-C020 | 03 | with a breach of faith in his trade (MAC-S07, p. 95, no. 1). | with a breach of faith in his trade (MAC-S07, p. 95, no. 1). Machiavelli reports that he told him many things as a friend and in his own name (p. 99). |
+| MAC-C022 | 02 | In it he says that he believes, as most people see it, | In its playful opening he says that he believes, as most people see it, |
+| MAC-C020 | 02 | and had told him to reproach Baglioni with ingratitude and a breach of faith (MAC-S07, p. 95). | and had told him to reproach Baglioni with ingratitude and a breach of faith (MAC-S07, p. 95). He reports that he told him many things as a friend and in his own name (p. 99). |
+| MAC-C020 | 06 | On the Ten's instructions he urged good faith on Baglioni, | On the Ten's instructions, though by his report also in his own name, he urged good faith on Baglioni, |
+| MAC-C020 | 03 | Sent to hold Giampaolo Baglioni to a contract with Florence, Machiavelli told him that | Sent to learn why Giampaolo Baglioni was leaving his contract with Florence, Machiavelli told him that |
+| MAC-C020 | 03 | He spoke on a mission whose purpose was to make Baglioni keep the contract, so the argument served his employer. | The Ten had sent him to learn the true cause of Baglioni's withdrawal. They wrote that it did them great harm, so the argument served his employer. |
+| MAC-C051 | 06 | for two condemned men, and the other does not (MAC-C051). | for two condemned men, and the other does so more mildly (MAC-C051). |
+| MAC-C052 | 02 | Under torture they denied that they had formed a plot or spoken to anyone on the list (MAC-S22, p. 194). | Under torture they said that they had meant to restore the city's liberty, but denied that they had formed a plot or spoken to anyone on the list (MAC-S22, p. 194). |

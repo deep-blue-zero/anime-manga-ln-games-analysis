@@ -88,7 +88,7 @@ Each record gives class, access, edition and address, witness family (Section 4)
 
 **CAS-S09.** Speeches of 1966-1971 in Spanish: 13 March 1966, 29 August 1966, 9 December 1966, 13 March 1968, 28 September 1968, 19 May 1970, 26 July 1970, 30 April 1971. P1. ORIGINAL. Same site. F1.
 
-**CAS-S10.** Speeches of 1975-1991 in Spanish: 22 December 1975, 19 April 1976, 1 May 1980, 14 June 1980, 5 December 1988, 26 July 1991. P1. ORIGINAL. Same site. F1.
+**CAS-S10.** Speeches of 1975-1991 in Spanish: 22 December 1975, 19 April 1976, 1 May 1980, 14 June 1980, 26 July 1980, 5 December 1988, 26 July 1991. P1. ORIGINAL. Same site. F1.
 
 **CAS-S11.** Speeches of 1996-2005 in Spanish: 16 April 1996, 19 October 1998 (an interview with Lucía Newman of CNN in Porto), 7 February 2003, 25 April 2003, 17 November 2005. P1. ORIGINAL. Same site. F1. Some passages of 2003 read as prepared text issued under his name. Who drafted them is not known.
 
@@ -180,7 +180,7 @@ Each record gives class, access, edition and address, witness family (Section 4)
 
 **CAS-S77.** "Cuba releases last Bay of Pigs prisoner", New York Times News Service in *The San Juan Star*, 19 October 1986, p. 18. SC. ORIGINAL. http://www.latinamericanstudies.org/bay-of-pigs/conte.htm, a copy in the same private collection of cuttings. The *New York Times* set a browser check on its own page, which was not attempted. Its index of the day shows the headline "Last 'Bay of Pigs' Soldier Freed by Cuba": https://www.nytimes.com/sitemap/1986/10/19/. F7. On Ramón Conte Hernández, and on the prisoners kept when the others were exchanged in 1962.
 
-**CAS-S78.** Felipa Suárez Ramos, "¿Qué pasó con los mercenarios capturados?", *Trabajadores*, Havana, 14 April 2014. R1 for the officer quoted, Manuel Quiñones Clavelo. ORIGINAL. https://archive.org/details/trabajadores_cuba_44.19. F2. The paper of the Cuban trade unions, more than fifty years after the event.
+**CAS-S78.** Felipa Suárez Ramos, "¿Qué pasó con los mercenarios capturados?", *Trabajadores*, Havana, 14 April 2014. R1 for the officer quoted, Manuel Quiñones Clavelo. ORIGINAL. https://www.trabajadores.cu/20140413/que-paso-con-los-mercenarios-capturados/, the newspaper's own page. F2. The paper of the Cuban trade unions, more than fifty years after the event.
 
 **CAS-S82.** "Says Castro Sells Blood Of Victims", Associated Press from Miami in the *Herald-Press*, St Joseph, Michigan, 16 June 1966, p. 1. VIA for the statement of Miguel Ángel Olba Benito to the Cuban Lions Club in Exile. ORIGINAL. https://archive.org/details/st-joseph-herald-press-1966-06-16. F4. A lawyer in exile who would not name his source.
 
@@ -192,7 +192,7 @@ Each record gives class, access, edition and address, witness family (Section 4)
 
 ### 3.4 Commissions and rights bodies
 
-**CAS-S39.** Human Rights Watch, *Cuba's Repressive Machinery*, 1999, chapters I, II, III, V, VI, XI. SC with R1 testimony. ORIGINAL. https://www.hrw.org/legacy/reports/1999/cuba/. F5. Based partly on prisoners and relatives. Cuba refused its researchers entry. It credits achievements in economic and social rights.
+**CAS-S39.** Human Rights Watch, *Cuba's Repressive Machinery*, 1999, chapters I, II, III, V, VI, VIII, XI. SC with R1 testimony. ORIGINAL. https://www.hrw.org/legacy/reports/1999/cuba/. F5. Based partly on prisoners and relatives. Cuba refused its researchers entry. It credits achievements in economic and social rights.
 
 **CAS-S40.** Human Rights Watch, *World Report 1995*, Cuba. SC. ORIGINAL. https://www.hrw.org/reports/1995/WR95/AMERICAS-04.htm. F5.
 
@@ -214,7 +214,7 @@ Each record gives class, access, edition and address, witness family (Section 4)
 
 **CAS-S99.** Amnesty International, *Newsletter*, March 1987, on Andrés Solares, as reprinted in the *Congressional Record*, volume 133, 25 March 1987, pp. 6948-6949. SC. ORIGINAL. https://archive.org/details/congressionalrec133bunit. F5. The newsletter itself was not opened, because amnesty.org refused access. The text does not say how the organization learned of the trial.
 
-**CAS-S76.** Americas Watch and Human Rights Watch, *World Report 1993*, Cuba, https://www.hrw.org/reports/1993/WR93/Amw-03.htm, and *World Report 2003*, Cuba, https://www.hrw.org/legacy/wr2k3/americas5.html. SC. ORIGINAL. F5. The first is used for the three men who landed in December 1991, the second for the petition of 2002.
+**CAS-S76.** Americas Watch and Human Rights Watch, *World Report 1993*, Cuba, https://www.hrw.org/reports/1993/WR93/Amw-03.htm, and *World Report 2003*, Cuba, https://www.hrw.org/legacy/wr2k3/americas5.html. SC. ORIGINAL. F5. The first is used for the three men who landed in December 1991 and for the end of the Red Cross visits, the second for the petition of 2002.
 
 **CAS-S89.** United Nations, Commission on Human Rights, *Consideration of the report of the mission which took place in Cuba in accordance with Commission decision 1988/106*, E/CN.4/1989/46, 21 February 1989. SC, and P2 for what officials told the mission. English version of a Spanish original. https://docs.un.org/en/E/CN.4/1989/46. F5, with F4 and F6 as witnesses and Cuban ministers as a party. Six members of the Commission were in Cuba from 16 to 25 September 1988 at its government's invitation. The report sets complaints and official answers side by side and gives no judgment. Pages 10-12, 25-29 and 54-55 and annex XXVII, a letter of twenty-two prisoners, were read, and the rest was searched by word.
 
@@ -242,7 +242,7 @@ Each record gives class, access, edition and address, witness family (Section 4)
 
 **CAS-S54.** Juan Clark, *Cuba: Exodus, Living Conditions and Human Rights*, fourth edition. SC. LEAD. F4. An exile scholar who held that the promises were deceit. The copy read before stood on the same private site and is given up. A copy on the pages of a student group at a Florida university states no permission either and was not used. CAS-S101 replaces it.
 
-**CAS-S58.** Minutes of the talk between Erich Honecker and Castro, East Berlin, 3 April 1977, *Cold War International History Project Bulletin* 8-9, Winter 1996/97, PDF pp. 59-60. P2. TRANSLATION. https://www.wilsoncenter.org/sites/default/files/media/documents/publication/CWIHP_Bulletin_8-9.pdf. F8. A record made by the East German party for its own use, and not checked by Castro as far as is known.
+**CAS-S58.** Minutes of the talk between Erich Honecker and Castro, East Berlin, 3 April 1977, *Cold War International History Project Bulletin* 8-9, Winter 1996/97, PDF pp. 59-60. P2. TRANSLATION. https://www.wilsoncenter.org/sites/default/files/media/documents/publication/CWIHP_Bulletin_8-9.pdf. F8. A record made by the East German party for its own use, and not checked by Castro as far as is known. Other texts in the same *Bulletin* are cited under this number by their page: Piero Gleijeses, "Havana's Policy in Africa, 1959-76: New Evidence from Cuban Archives" (p. 9), and James G. Hershberg's introduction on the war of 1977 and 1978 between Ethiopia and Somalia (p. 38), both SC, ORIGINAL, F7; and East German records of talks with the Soviet official Boris Ponomarev, 10 February 1978 (pp. 84-85), and with the Cuban ambassador in Addis Ababa, 3 March 1978 (pp. 88-89), both P2, TRANSLATION, F8.
 
 **CAS-S59.** Odd Arne Westad, "Moscow and the Angolan Crisis, 1974-1976", same *Bulletin*, PDF p. 28. SC. ORIGINAL. F7. For May 1977 he cites writers who were close to the MPLA.
 
@@ -260,7 +260,7 @@ Each record gives class, access, edition and address, witness family (Section 4)
 
 **CAS-S91.** *FBIS Daily Report: Latin America*, FBIS-LAT-92-013, 21 January 1992, p. 1, -014, 22 January 1992, pp. 4-5, and -015, 23 January 1992, pp. 1-2. P2 for what Cuban radio, the judge Guillermo Hernández Infante and an editorial of *Granma* said of the three men who had landed on 29 December 1991. TRANSLATION. https://archive.org/details/micro_IA1176907_0248, _0249 and _0250. F2, with F3 as translator. The voice of the state that condemned them. The defendants are not heard.
 
-**CAS-S83.** Sergio Guerra Vilaboy, *La Revolución Cubana. Un nuevo panorama de su historia (1953-2020)*, Uberlândia, Navegando, 2021. SC. ORIGINAL. Offered free by the publisher, https://www.editoranavegando.com/livro-revolucion-cubana, file https://static.wixstatic.com/ugd/35e7c6_b9924214a02040cea46b7a007ff07bcc.pdf (PDF page = printed page + 1). F2 and F7. A professor of the University of Havana who supports the Revolution. Pages 50-51, 58, 67-68, 89-90, 95-98, 119, 121, 129, 166, 202-203, 205, 207 and 212 are cited. The copy read before was a private upload and is given up.
+**CAS-S83.** Sergio Guerra Vilaboy, *La Revolución Cubana. Un nuevo panorama de su historia (1953-2020)*, Uberlândia, Navegando, 2021. SC. ORIGINAL. Offered free by the publisher, https://www.editoranavegando.com/livro-revolucion-cubana, file https://static.wixstatic.com/ugd/35e7c6_b9924214a02040cea46b7a007ff07bcc.pdf (PDF page = printed page + 1). F2 and F7. A professor of the University of Havana who supports the Revolution. Pages 50-52, 58, 67-68, 89-90, 95-98, 107, 119, 121, 129, 166, 202-203, 205, 207 and 212 are cited. The copy read before was a private upload and is given up.
 
 **CAS-S84.** Pío E. Serrano, chapter in *Cien años de historia de Cuba (1898-1998)*, Madrid, Verbum, second edition, 2020. SC. LEAD. F4 and F7. An author in exile. The copy read before was a private upload and is given up. CAS-S93, CAS-S94 and CAS-S95 replace it on Pedro Boitel. The count of the executed that it takes from Hugh Thomas was found in no lawful copy and is no longer cited.
 

@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/fidel-castro/04_INDEP
 
 # Fidel Castro: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 The auditor and the researcher are separate contexts of one model family. They can share blind spots. This is not human review, specialist review or cross-model validation. English renderings of Spanish, Portuguese and French are the auditor's own unless a translator is named.
 
 ## Part A. The auditor's own reading, before the dossier was opened
@@ -845,3 +847,122 @@ The other 20 changes concern precision, such as a missing date, a pronoun or a w
 For this reason the grade for I in the insurgency changed from NOT_SUPPORTED to SUPPORTED_WITH_LIMITS. There are now three dated cases and more than one kind of witness. The limits stand beside the grade: only Guevara tells of Osorio, and whether Castro knew of the seizure beforehand is open.
 
 The ledger now has 122 claims. Ten of them (8 per cent) still carry wording that only its writer has read, the same as after Part J. A second context has read the two new claims at the source. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part L. Check of the comparison, 1 January 2027
+
+The dossiers were read side by side for the [comparison](../../HISTORICAL_COMPARISON.md), and two readers checked it against the ledgers and, where they doubted, at the sources. The second found that the limits of CAS-C005 counted two witnesses for La Plata. There is one.
+
+| Place | It said | It says |
+| --- | --- | --- |
+| CAS-C005, limits | Both witnesses belong to the same side. | For La Plata there is one witness, Guevara, who belongs to the same side. The broadcast of 14 April 1958 claims a general practice and does not mention the place. |
+
+No grade changed. Ten of the 122 claims still carry wording that only its writer has read, the same as after Part K.
+
+## Part M. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 40 changes. A second reader judged each beside the ledger: 28 accepted, eleven worded anew, one rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
+
+Six passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| CAS-C045, CAS-C097 | asked for the life of a man who had plotted to kill him, freed some 3,600 prisoners, and let a poet leave. | freed some 3,600 prisoners, let the poet Heberto Padilla leave, and asked a court to spare Rolando Cubela, who had plotted to kill him. |
+| CAS-C029 | (we want to starve our Black brothers to death). No law should be needed | (we want to starve our Black brothers to death) by refusing them work. No law should be needed |
+| CAS-C040 | against grown men, "pero jovencitos | against grown men, but refused the young this indulgence: "pero jovencitos |
+| CAS-C097 | He told him, in Padilla's telling, that it was embarrassing | By Padilla's account García Márquez told him that it was embarrassing |
+| CAS-C118 | with which Castro, by an unnamed journalist's account, freed him on television in the first years | with which Castro freed an unnamed journalist on television in the first years |
+| CAS-C086, CAS-C106 | Those who received the first and those who met the second were sometimes the same people. | Some who had worked for the first later met the second themselves. |
+
+The other 33 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+Afterwards the fourth reader of the study's comparison added three lines on the exodus of 1980 (CAS-C062). The entry now says what he had known, that the embassy would fill, and gives the figures of Human Rights Watch: some 10,000 people in the embassy and over 125,000 who left (CAS-S41). The monograph names this witness where it said only "thousands", and file 02 repeats the second figure. The directing context compared his words with the saved speech and the two figures with the saved report.
+
+## Part N. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings CAS-C123 was sound; CAS-C018 and CAS-C069 had small faults. The sentence was sound. Ten changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** Two readers new to the dossier compared all 775 sentences of file 05 with the ledger entries behind them and with the sources around each quotation, and proposed 136 changes. Two other readers, also new, shared the list and judged each of them at its source: 62 accepted, 63 worded anew, eleven rejected, 20 added. The context that directs the study read what the judges had worded and entered all 145 by program: 65 in file 05, 41 in file 03, 29 in file 02, 5 in file 06, 5 in file 01. Through them the monograph grew by 310 words.
+
+By the judges' decision 120 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 63 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| CAS-C083 | Section 1 | Then the agreement was suspended, and no visit followed up to 1999 (CAS-C083†). | Then, says Human Rights Watch, his government broke the agreement, and no visit followed up to 1999 (CAS-C083†). |
+| CAS-C077, CAS-C108 | Section 1 | Of calls for an inquiry into deaths at sea he said that no one could demand it (CAS-C077†, CAS-C108†). | Of calls for an inquiry into deaths at sea he said that Cuba had made its own and no one could demand one (CAS-C077†, CAS-C108†). |
+| CAS-C091 | Section 3 | Its intelligence service supplied armed bands in the Escambray hills (CAS-C091†; CAS-S66) | Its intelligence service tried to supply armed bands in the Escambray hills (CAS-C091†; CAS-S66) |
+| none | Section 7.2 | and the American intelligence service sent them arms (CAS-S66). | and the American intelligence service sent them arms, few of which arrived (CAS-S66). |
+| CAS-C010 | Section 4.1 | He called a longer war against them his true destiny (CAS-C010; CAS-S06). The note was written in anger and proposes no act. | After this war he would wage a longer one against them, his true destiny (CAS-C010; CAS-S06). He wrote in anger and did not say how. |
+| CAS-C004 | Section 4.1 | and said that his movement had never called for nationalizing foreign investments (CAS-C004; CAS-S02, point 7; CAS-S03, lines 13-15). | and said that his movement had never called for nationalizing foreign investments. The pamphlet had, for two American trusts, though he had since disowned the plan (CAS-C004; CAS-S02, point 7; CAS-S03, lines 13-15; CAS-S04; CAS-S83, p. 51). |
+| CAS-C009 | Section 4.2 | Rebels of Castro's own movement who had turned to robbery were also put to death, as he recalled in 1989. | Rebels of Castro's own movement who had turned to robbery were judged and shot, as he recalled in 1989. |
+| CAS-C008 | Section 4.3 | In April he repeated on the radio that "the order to shoot must be against any vehicle that travels day or night", | In April he said on the radio that "food supplies must be cut off altogether" and that any vehicle, by day or night, must be shot at, |
+| CAS-C011 | Section 4.3 | In February he had announced that the sugar harvest would be burned "to the last stalk", his own family's cane included (CAS-C011; CAS-S03, line 11). | In February he had announced that the sugar harvest would be burned "to the last stalk", his own family's cane included: sugar taxes, he said, bought Batista's arms (CAS-C011; CAS-S03, line 11). |
+| CAS-C019 | Section 5.1 | Among the dead was the police commander Bonifacio Haza, whom Fidel Castro had thanked in public ten days before (CAS-C019). | Among the dead was the police commander Bonifacio Haza, whom Fidel Castro had thanked in public ten days before and whom rumour accused of ordering killings (CAS-C019). |
+| CAS-C018 | Section 5.1 | Only men with five to a hundred murders were on trial, he said. | Only men with five to a hundred murders were on trial, he said, and the trials had prevented lynching. |
+| CAS-C020 | Section 5.2 | A new court tried the airmen again, and most received long terms, up to thirty years (CAS-C020). | A new court tried the airmen again, with Castro's defence minister as prosecutor. Most received long terms, up to thirty years (CAS-C020). |
+| CAS-C117 | Section 5.2 | A pilot's wife tells only of a friendly meeting there (p. 181). | Castro and a pilot's wife tell only of a friendly meeting there (p. 181; CAS-S07, 4 January). |
+| CAS-C076 | Section 5.3 | and imposed a list of men who favoured unity with them (CAS-C076†). | and imposed a list of men who favoured unity with them. The labour ministry then purged about half the union leaders, he adds (CAS-C076†). |
+| CAS-C076 | Section 5.3 | since some union leaders wanted | since some union leaders, headed by Salvador, wanted |
+| CAS-C119 | Section 5.3 | By Suchlicki's account Pedro Boitel offered to withdraw, the students demanded a vote, | By Suchlicki's account Pedro Boitel, asked by Castro, offered to withdraw, the students demanded a vote, |
+| CAS-C022 | Section 5.3 | He gives an opinion and no document (CAS-S83, pp. 95-96). | He quotes Raúl Chibás, later an opponent, but no document (CAS-S83, pp. 95-96, 107). |
+| CAS-C025 | Section 5.5 | agree that a small circle drafted the law in secret. The minister of agriculture was left out, says Farber, and signed with reluctance, says Guerra Vilaboy | agree that a small circle, partly Marxist, drafted the law in secret. Castro came at times, but the minister of agriculture was left out, says Farber, and signed with reluctance, says Guerra Vilaboy |
+| CAS-C036 | Section 7.1 | On 17 May he offered all but those who had committed murder in exchange for 500 bulldozers (CAS-S08, para 122). | On 17 May he offered all but those who had committed murder in exchange for 500 bulldozers. Otherwise they would dig trenches (CAS-S08, paras 121-124). |
+| CAS-C036 | Section 7.1 | Most of the captives went to the United States in December 1962 in exchange for medicines and other goods. | Most of the captives, sentenced in 1962 to payment or prison (CAS-S78), went to the United States that December in exchange for medicines and other goods. |
+| none | Section 7.2 | They also murdered. Conrado Benítez, | They also murdered: the government counted 300 victims nationwide (para 79). Conrado Benítez, |
+| CAS-C091 | Section 7.2 | the men sent to forced labour and the mothers and children to separate places in Havana. | the men sent to forced labour, the mothers to detention in Havana and the children to institutions there. |
+| CAS-C091 | Section 7.2 | Many were later settled at Ciudad Sandino, at the far western end of the island, with houses, schools and work (CAS-C091†; CAS-S66, paras 74-75). | Perhaps 25,000 people were moved, many of them to Ciudad Sandino, at the far western end of the island, with houses, schools and work (CAS-C091†; CAS-S66, paras 74-75, 79). |
+| CAS-C102 | Section 7.2 | They remembered executions heard at night, a walled cell without visits for years, | They remembered executions heard at night, beatings, being forced into cesspits, a walled cell without visits for years, |
+| CAS-C102 | Section 7.2 | It does not say that this law did away with trial (CAS-S26, pp. 128-129). | It does not say that this law did away with trial, but twenty-two prisoners said so in 1988 (CAS-S26, pp. 128-129; CAS-S89, annex XXVII). |
+| CAS-C064 | Section 7.3 | Castro spoke for hours to the Council of State, over which he presided, in favour of death. By his own account two ministers and ten of the 162 members of the Central Committee had argued against it, | Castro spoke last, for hours, to the Council of State, over which he presided, in favour of death, and its vote was unanimous. Earlier, by his account, two ministers and ten of 162 Central Committee members had argued against death, |
+| CAS-C104, CAS-C107 | Section 7.3 | Eduardo Díaz Betancourt, was shot. A court spared one who had been recruited | Eduardo Díaz Betancourt, was shot, partly to deter others, Castro said. A court spared one who had been recruited |
+| CAS-C041 | Section 8.1 | the army ran camps in the cane fields of Camagüey | the army ran forced labour camps in the cane fields of Camagüey |
+| CAS-C040 | Section 8.1 | were chief tools of imperialism, since they refused arms and the flag. | were chief tools of imperialism, used by the CIA, and refused arms and the flag. |
+| CAS-C042 | Section 8.1 | Former inmates speak of beatings and exposure. | Former inmates speak of beatings, exposure, burial to the neck and near drowning. |
+| CAS-C085 | Section 8.1 | He remembered a plentiful Christmas supper, hymns sung in the cold, and soldiers who helped him. | He remembered the torture of others, but also hymns, a plentiful Christmas supper and soldiers who helped him. |
+| CAS-C041 | Section 8.1 | nor one that fixed who should be sent. | nor one that fixed who should be sent. A Havana newspaper of 1966 credited him only with the name (CAS-S70). |
+| CAS-C043, CAS-C089 | Section 8.1 | In the talks printed in 2006 he denied that homosexuals had been persecuted or interned, and accepted whatever share of responsibility was his | In the talks printed in 2006 he granted that the units took believers and homosexuals, denied persecution, internment and punishment, and accepted whatever share of responsibility was his |
+| CAS-C044 | Section 8.1 | He named procuring, theft, damage and shameless manners. | He named theft, damage, shameless manners and, of some, procuring young girls. |
+| CAS-C088 | Section 8.2 | The state took over religious schools in 1961 and left the churches open. | On 1 May 1961 Castro announced the takeover of private schools and told foreign priests, with exceptions, to leave. Churches stayed open (CAS-S08). |
+| CAS-C088 | Section 8.2 | he said that honestly he had to answer yes. | he said honestly yes, though it was not deliberate and had to be overcome. |
+| CAS-C088 | Section 8.2 | for shutting out a group was found. | for shutting out a group was found, though by 2006 he claimed only part. |
+| CAS-C035 | Section 8.3 | He did not name Padilla. Of certain books not one letter should be printed, foreign critics would be shut out for endless time, and prizes and magazines would have room only for revolutionaries (CAS-C035; CAS-S09, paras 49, 62-64). | Without naming Padilla he called the affair "basura" (rubbish). Of certain books not one letter should be printed, foreign critics would be shut out for endless time, and prizes and magazines would have room only for revolutionaries (CAS-C035; CAS-S09, paras 49, 54-55, 62-64). |
+| CAS-C031 | Section 9.2 | to silence debates about its persistence" (CAS-S36, line 62). | to silence debates about its persistence" until racism surged in the 1990s (CAS-S36, lines 62, 78). |
+| CAS-C032 | Section 9.2 | and pointed to poverty and schooling (CAS-C032; | and blamed poverty and schooling, no longer prejudice (CAS-C032; |
+| CAS-C096 | Section 11.2 | Whether he lied or was mistaken is not known. | Castro probably knew: in August the MPLA's leader had sent him word accepting them (CAS-S58, p. 9). |
+| CAS-C094 | Section 11.2 | that Cubans fired on demonstrators, and that people could not believe it | that Cuban tanks fired on demonstrators, killing hundreds, and that people could not believe it |
+| CAS-C093 | Section 11.3 | by a man who was already collecting arms for Mengistu. | by a man who was already collecting arms for Mengistu and whose troops soon fought for him against a Somali attack (CAS-C093†). |
+| CAS-C093 | Section 11.3 | writes that the massacre is "portrayed and condoned" there (CAS-S60). | calls the massacre Mengistu's own "mafia-style coup", which Castro condoned (CAS-S60). |
+| CAS-C070, CAS-C080 | Section 12.3 | He gave the reasons on 25 April. | On 25 April he denied any responsibility of Cuba's authorities and gave his reasons. |
+| CAS-C082 | Section 12.3 | he had said that the death penalty was not renounced, but that Cuba was moving toward its end | he had said that the death penalty, unused since 2000, was not renounced, but that Cuba was moving toward its end |
+| CAS-C068 | Section 12.3 | He kept back the names of the dead in his speech, so as not to hurt the families. | He gave the criminal records of the dead but not their names, to spare the families, he said. |
+| CAS-C070 | Section 12.3 | He called them mercenaries who had betrayed their country for American money (CAS-C070). | By his later account he and his comrades had decided to arrest them. He called them mercenaries who had betrayed their country for American money (CAS-C070). |
+| CAS-C070 | Section 12.3 | The United States did give support to dissidents. The sources read do not show how much, or to whom. | The Inter-American Commission found them punished for opinions and meetings, and quotes verdicts that speak of cash without sums (CAS-S45). The United States did support dissidents. |
+| CAS-C025, CAS-C076 | Section 16.1 | It says nothing of a hidden plan and finds a steady preference for control from above, visible in the land law and the unions before any invasion (CAS-C025, CAS-C076†). | It finds a steady preference for control from above, visible in the land law and the unions before any invasion, and radical aims largely kept "under wraps" before victory (CAS-C025, CAS-C076†). |
+| CAS-C108 | Section 16.4 | He granted opponents the right to petition and denied that it obliged the leaders to debate. | In April 2003 several were jailed, in part for the petition (CAS-S45, para 252). |
+| CAS-C020 | Section 5.2 | Major Pena was soon found dead of a bullet. How he died is not known here (CAS-S26, p. 188). | Major Pena was soon found dead of a bullet. A fellow judge reached no conclusion: Pena left a note, perhaps forged (CAS-S26, p. 188). |
+| CAS-C076 | Section 5.3 | By 1962 he was in prison and an old communist had his place (CAS-S26, p. 46). | By 1962, after leading an opposition group, he was in prison and an old communist had his place (CAS-S26, p. 46; CAS-S83, p. 107). |
+| CAS-C020 | Section 13 | A new court and the prosecution | A new court, with his defence minister as prosecutor |
+| CAS-C122 | file 03 | His letter of 5 June (CAS-C010), which swears that the Americans will pay dearly, proposes no act. | His letter of 5 June (CAS-C010), which swears that the Americans will pay dearly and announces a later war against them, names no act. |
+| none | file 02 | \| 1 May 1961 \| Elections refused; takeover of private schools announced \| S08 \| | \| 1 May 1961 \| Elections refused; takeover of private schools and departure of foreign priests announced \| S08 \| |
+| CAS-C061 | file 03 | Six weeks later he praised, half in jest, offenders who chose to stay as patriots. | Six weeks later he praised, half in jest, offenders who chose to stay as patriots. On 26 July 1980, however, he said that Cuba was sweeping up the little "escoria" (scum) that it still had and sending it "al más perfecto basurero" (to the most perfect rubbish heap) (that speech, para 98). |
+
+The other 25 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judges' own words.** Of these lines 83 had been worded anew or added by the judges, and nobody else had compared them with the sources. Two further readers, new to the dossier too, did so on the same day. Of the lines, 70 were right, and 13 needed other words; seven of these would still have misled a reader. The readers also found ten faults beside them, six of which would have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered 26 lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| CAS-C004 | 05 | foreign investments. The pamphlet had, for two American trusts, though he had since disowned the plan (CAS-C004; CAS-S02, point 7; CAS-S03, lines 13-15; CAS-S04; CAS-S83, p. 51) | foreign investments, though he once had, for utilities. So had the pamphlet, for two American trusts, and the movement's manifesto of 1955 (CAS-C004; CAS-S02, point 7; CAS-S03, lines 13-15; CAS-S04; CAS-S83, pp. 51-52) |
+| CAS-C004 | 03 | The pamphlet had promised to nationalize the electricity and telephone trusts (CAS-S86), which were American (CAS-S83, p. 51). | The pamphlet had promised to nationalize the electricity and telephone trusts (CAS-S86), which were American (CAS-S83, p. 51), and the movement's first manifesto, of August 1955, to nationalize basic services (CAS-S83, p. 52). |
+| CAS-C004 | 02 | The pamphlet had promised to nationalize the American electricity and telephone trusts, and the article in *Coronet* repudiates such earlier programmes (S86, S83, S04). | In *Look* he grants that in his twenties he had himself advocated public ownership of the utilities. The pamphlet had promised to nationalize the American electricity and telephone trusts, and the movement's manifesto of August 1955 basic services. The article in *Coronet* repudiates such earlier programmes (S03, S86, S83, pp. 51-52, S04). |
+| CAS-C019 | 05 | Among the dead was the police commander Bonifacio Haza | Among the dead was the reputedly moderate police commander Bonifacio Haza |
+| CAS-C019 | 03 | By a rumour that the consulate passed on, two men had accused him of ordering killings. | The consulate wrote that he had always been considered a moderate, if not a sympathizer of the rebels. By a rumour that it passed on, a man of Batista's military intelligence, himself shot, and a civilian had accused him of ordering killings. |
+| CAS-C019 | 02 | Haza had been thanked by Castro in public ten days before his death. By rumour he was accused of ordering killings (S24, document 225). | Haza had been thanked by Castro in public ten days before his death. The consulate calls him a man always considered a moderate, if not a sympathizer of the rebels. By rumour he was accused of ordering killings (S24, document 225). |
+| CAS-C022 | 05 | He quotes Raúl Chibás, later an opponent, but no document (CAS-S83, pp. 95-96, 107). | He quotes Raúl Chibás, an opponent interviewed in 1984, but no document (CAS-S83, pp. 58, 95-96, 107). |
+| CAS-C022 | 02 | He quotes Raúl Chibás, later an opponent, but no document (S83, pp. 95-97, 107). | He quotes Raúl Chibás, an opponent interviewed in 1984, but no document (S83, pp. 58, 95-97, 107). |
+| CAS-C022 | 03 | He quotes the opinion of Raúl Chibás and gives no document. | He quotes the opinion of Raúl Chibás, given in October 1984 as an opponent in exile (p. 58, note 126, and p. 107), and gives no document. |
+| CAS-C041 | 05 | A Havana newspaper of 1966 credited him only with the name (CAS-S70). | A Havana newspaper of 1966 credited him only with the name. The author quoting it disagrees (CAS-S70). |
+| CAS-C041 | 03 | The author of CAS-S70 rejects the first half. | The author of CAS-S70 rejects the first half. He adds, without a date, that Castro's speech at a graduation of officers for the units has been removed from the official collection of his speeches (text line 557). |
+| CAS-C043 | 02 | - In 2010 he took responsibility for their treatment (CAS-C043). | - In 2010 he took responsibility for the treatment of homosexuals (CAS-C043). |
+| none | 05 | Churches stayed open (CAS-S08). | Churches could stay open, he said (CAS-S08). |

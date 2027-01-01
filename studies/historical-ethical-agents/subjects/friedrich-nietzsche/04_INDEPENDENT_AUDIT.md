@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/friedrich-nietzsche/0
 
 # Friedrich Nietzsche: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 Units: `hist:friedrich-nietzsche@published-works-1878-1888` (texts) and `hist:friedrich-nietzsche@adult-life-1869-1889` (person).
 
 ## Part A. Blind reading, saved before files 01, 02 and 03 were opened
@@ -728,3 +730,129 @@ The other ten changes concern precision, such as a missing date, a pronoun or a 
 **A small repair before that.** File 05 had told the end of direct contact with Carl von Gersdorff in 1878 as a break. A reader who had written none of the wording opened the letter to Paul Rée of July 1878 (1878,737). It says that direct contact must cease „einstweilen“ ("for the time being"), and letters of 1881 show it taken up again. Two sentences of file 05 and the contrary note of NIE-C080 now say this in the reader's words.
 
 Eight of the 108 claims (7 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part H. Check of the comparison, 1 January 2027
+
+The dossiers were read side by side for the [comparison](../../HISTORICAL_COMPARISON.md), and two readers checked it against the ledgers and, where they doubted, at the sources. The first found that the statement of NIE-C083 told as a fact what its limits rest on silence: that Heinrich Köselitz was not paid. The second searched the letters of 1875 to 1888 near his name for words of money and found no payment for the work.
+
+| Place | It said | It says |
+| --- | --- | --- |
+| NIE-C083, statement | For more than ten years Heinrich Köselitz worked unpaid on his books | For more than ten years Heinrich Köselitz worked on his books, as far as is known unpaid |
+
+No grade changed. Eight of the 108 claims still carry wording that only its writer has read, the same as after Part G.
+
+## Part I. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 17 changes. A second reader judged each beside the ledger: 16 accepted, one worded anew, none rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
+
+Three passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| NIE-C080 | When a card came in 1881, he answered that he had once hurt him | When a card from Gersdorff came in 1881, Nietzsche answered that he had once hurt him |
+| NIE-C096 | Reinhart von Seydlitz was not to follow such thoughts again, and mother and sister were begged not to read *Daybreak* | He told Reinhart von Seydlitz not to follow such thoughts about morality again, and begged mother and sister not to read *Daybreak* |
+| NIE-C069 | to feel deeply insulted by both, and the word slanderer | to feel deeply insulted by Salomé and Rée, and the word slanderer |
+
+The other 14 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+Two lines in file 02 were unclear in the same way. The directing context mended them, and nobody else has read them.
+
+## Part J. The confirmed claims, opened again, 1 January 2027
+
+Of the 37 claims that the closing check had confirmed, Part E had opened a sample of twenty, as the method then allowed, and had changed one. Seventeen were left that nobody had opened at the source since Part D. They have now been opened as well, as in the study's other dossiers.
+
+**What was read.** One reader opened the sources of the 17 claims again. A second, the judge, who took no part in the dossier or in the first reader's list of changes, judged each line of that list at the same sources and gave each claim a verdict of their own.
+
+| Claims | Sound, by the reader | Would mislead, by the reader | Sound, by the judge | Would mislead, by the judge | Lines proposed | Accepted | Worded anew | Rejected | Added by the judge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 17 | 2 | 2 | 2 | 4 | 55 | 24 | 28 | 3 | 4 |
+
+**What would have misled**
+
+| Claim | What was wrong or missing | What stands now |
+| --- | --- | --- |
+| NIE-C007 | The new prefaces of 1886 seemed to criticize his books in general. | One of the five criticizes its own book, that to *The Birth of Tragedy*. A second grants a possible charge, and the others explain or recommend their books. |
+| NIE-C031 | The call to help the weak to perish seemed to stand in a single book, which others published after his collapse. | Zarathustra, a character, says similar things in books that Nietzsche published himself in 1883 and 1884. |
+| NIE-C032 | The "party of life" that would annihilate what degenerates was told as a forecast. | He looks forward to it in hope, supposing that his own attack on two millennia of "anti-nature" succeeds. What he promises is a tragic age. |
+| NIE-C040 | The files said that he does not discuss the contradiction between his claim of 1878 that a tired mankind still needs the most terrible wars and his call for disarmament in 1880. | He does not name it, but the book of 1880 itself narrows the earlier claim: a people that lives fully "does not need the wars". |
+
+**The judge's words.** The judge had worded 28 lines anew and added four. The directing context compared these 32 with the saved sources, and all held. Two places in the letters of David Friedrich Strauss were seen only by the two readers, on page images.
+
+**What was entered.** 56 lines: 24 in the ledger, 13 in the monograph, ten in file 02, eight in file 06 and one in file 01. They touch 16 claims. One source is new, the letters of Strauss in the edition of 1895 (NIE-S62). No certainty in the ledger and no grade of evidence changed. Through these lines the monograph grew by 177 words.
+
+**Closing count.** The eight claims named in Part F are not among the 17, so eight of 108 (7 per cent) still carry wording that only its writer has read. Every claim has now been opened at least once by somebody who came after the closing check.
+
+## Part K. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings NIE-C074 and NIE-C077 had small faults; NIE-C098 would have misled a reader. The sentence was sound. Eleven changes were entered. A second context had judged ten of them at the sources and had added the other one itself. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+What would have misled in the sample:
+
+- NIE-C098 (files 02, 05): The second half of the rule, which names Wagner, was left out.
+- NIE-C098 (file 06): The second half of the rule was missing here too. What does not fit the rule is only his note on Wagner's father and on the worth of Wagner's word.
+
+**The whole reading.** Two readers new to the dossier compared the whole of file 05, about 572 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 96 changes. Another reader, also new, judged each of them at its source: 70 accepted, 22 worded anew, four rejected, three added. The context that directs the study read what the judge had worded and entered all 95 by program: 49 in file 05, 22 in file 03, 17 in file 02, 6 in file 06, 1 in file 01. Through them the monograph grew by 229 words.
+
+By the judge's decision 74 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 30 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| NIE-C041, NIE-C042 | Section 1 | The same books take the side of the Jews against the antisemites, make freedom from revenge an aim, reject nationalism, and ask the thinker to hold back nothing that speaks against his own thought (NIE-C041, NIE-C022, NIE-C039, NIE-C048). | The same books insult Jews but take their side against the antisemites, make freedom from revenge an aim, reject nationalism, and ask the thinker to hold back nothing that speaks against his own thought (NIE-C041, NIE-C042, NIE-C022, NIE-C039, NIE-C048). |
+| NIE-C085, NIE-C083 | Section 1 | He also let a devoted younger man work for him, as far as is known unpaid, for more than ten years, and wrote with contempt | He also let a devoted younger man, to whom he repeatedly offered money, work for him, as far as is known unpaid, for more than ten years, and wrote with contempt |
+| NIE-C107 | Section 1 | and once so discreetly that the man he had helped learned of it in full some twenty years later (NIE-C107). | and once without telling the man he had helped, who learned of it in full some twenty years later (NIE-C107). |
+| NIE-C108, NIE-C106 | Section 1 | Two private notes touch the question (Section 4.5). | *The Gay Science* 26 and two private notes come nearest (Section 4.5). |
+| NIE-C007 | Section 4.1 | Supposing that the reproach is just, it goes on, there was much cunning of self-preservation in such self-deception (NIE-C007). | If so, it goes on, such self-deception held much cunning of self-preservation, and he still needs falseness to afford the luxury of his truthfulness (NIE-C007). |
+| NIE-C014 | Section 4.2 | *Daybreak* 202 (1881) does make a proposal: | *Daybreak* 202 (1881) makes a proposal, but finds the time unripe: |
+| NIE-C050 | Section 4.2 | and people of mixed nature like himself pass from opinion to opinion | and people of mixed nature like himself, kneeling only to justice, pass from opinion to opinion |
+| NIE-C008 | Section 4.2 | None of this means that everything is allowed. Of course, says *Daybreak* 103, many acts that are called immoral are to be avoided and fought, and many that are called moral are to be done, but for other reasons than hitherto (NIE-C008). | None of this need mean that everything is allowed. Of course, says *Daybreak* 103 in 1881, many acts called immoral are to be avoided and fought, and many called moral are to be done, but for other reasons than hitherto. No later book was found to repeat this (NIE-C008). |
+| NIE-C016 | Section 4.3 | It contains a confession: | It confesses a temptation to leave his own way: |
+| NIE-C029 | Section 4.3 | and denies that it can be the task of the healthy to nurse them. The right of the healthy to exist is „ein tausendfach grösseres“ ("a thousand times greater one"; GM III 14, NIE-C029). | and says that nursing them cannot be the task of the healthy, only of the sick. The right of the healthy to exist is „ein tausendfach grösseres“ ("a thousand times greater one"; GM III 14-15, NIE-C029). |
+| NIE-C088 | Section 4.4 | and called this a cruel-sounding truth. | called this a cruel-sounding truth, and foretold our ruin for lack of slavery. |
+| NIE-C103 | Section 4.4 | *Ecce homo* (1888) jeers that the German Emperor calls it his Christian duty to free the slaves in Africa | *Ecce homo* (1888) mocks as German dishonesty that the Emperor calls it his Christian duty to free the slaves in Africa |
+| NIE-C027 | Section 4.4 | The worker, says *Twilight*, is far too well off not to ask for more. | *Twilight* finds the worker far too well off not to ask for more, and regrets that no modest, self-sufficient working class arose. |
+| NIE-C033 | Section 4.5 | a holy man tells a father to kill his deformed newborn child. | a holy man tells a father to kill his newborn child, deformed and without enough life to die. |
+| NIE-C033 | Section 4.5 | Doctors are to convey society's contempt for a life dragged on in dependence, and to be made responsible | Doctors are to convey society's contempt for a dependent life dragged on after the right to live is lost, and to be made responsible |
+| NIE-C091 | Section 4.5 | its next line thinks of the ill-constituted sacrificing themselves by vows of chastity (NIE-C091). | its next line thinks of the ill-constituted sacrificing themselves by vows of chastity. Another, naming annihilation again, says that the wretched concern him little (NIE-C091). |
+| NIE-C030 | Section 4.5 | Breeding, *Züchtung*, mostly means something else in the finished books. | In the finished books breeding, *Züchtung*, means different things. |
+| NIE-C030 | Section 4.5 | are to use religions and political and economic conditions for it (JGB 61 and 203, NIE-C030) | are to use religions and political and economic conditions for it, destroying as much as creating (JGB 61 and 203, NIE-C030) |
+| NIE-C035 | Section 4.5 | *Twilight* says that its order needed to be terrible and finds its treatment of the outcasts repellent | *Twilight* sets it above the New Testament, says that its order needed to be terrible and finds its treatment of the outcasts repellent |
+| NIE-C043 | Section 4.6 | the slave revolt in morality begins, which Christianity carried to victory (GM I 7-8). | the slave revolt in morality begins, an act of hatred and revenge which Christianity carried to victory (GM I 7-8). |
+| NIE-C044 | Section 4.6 | Once he takes Black people as representatives of prehistoric man and says that they feel pain less, to suggest that it hurt less in earlier times (GM II 7, NIE-C044). | He takes Black people as representatives of prehistoric man who feel pain less, to suggest that it hurt less in earlier times (GM II 7), and guesses that white skin arose in more intelligent tribes (M 241, NIE-C044). |
+| NIE-C040 | Section 4.8 | ("does not need the wars"; WS 187, NIE-C040). | ("does not need the wars"; WS 187). In 1882 he welcomes a warlike age that prepares wars for thoughts, in 1887 the age of national wars (FW 283 and 362, NIE-C040). |
+| NIE-C021, NIE-C055 | Section 4.8 | He gives no advice to be cruel, and he does not condemn the past for it (JGB 229, NIE-C021; GM I 11, NIE-C055). | He gives no advice to be cruel, but prefers the violent noble to the tame man of today (JGB 229, NIE-C021; GM I 11, NIE-C055). |
+| NIE-C022 | Section 4.9 | The speech is turned against the preachers of equality, in whom he sees revenge at work. | The speech attacks the preachers of equality, in whom he sees revenge at work, and wants ever more war and inequality. |
+| none | Section 4.10 | He always praises justice, and changes what the word asks for. | He praises justice, though a great aim sets one above it (FW 267), and changes what the word asks for. |
+| NIE-C012 | Section 4.10 | The same section denies that injuring and exploiting are unjust in themselves | The same section denies that injuring, violating, exploiting and destroying are unjust in themselves |
+| NIE-C037 | Section 4.10 | He wants no believers, he says in 1888 (NIE-C037), and he defends | In letters of 1884 he wanted disciples sworn to him, in *Ecce homo* no believers (NIE-C037). He defends |
+| NIE-C010, NIE-C036 | Section 4.10 | What others owe to an ordinary person who tries to go his own way is nowhere said in these passages. | *Daybreak* 164 asks that those who depart from morality no longer be sacrificed or shamed, and *The Antichrist* 11 that each invent his own virtue (NIE-C010). |
+| NIE-C059 | Section 5.2 | and asked for a yes or no by the next morning. | and asked for a yes or no, if she could, by the next morning. |
+| NIE-C075 | Section 5.2 | In November he asked Rohde not to let himself be estranged too easily, and got no answer (NIE-C075). | In November he asked Rohde not to let himself be estranged too easily, but renewed his reproach, and got no answer (NIE-C075). |
+| none | Section 5.3 | Salomé wrote in old age of gossip that matched no reality (NIE-S23). | Salomé wrote in old age of gossip that matched no reality, and of his hints against Rée (NIE-S23). |
+| none | Section 5.3 | his sister sent him a copy of a letter of hers to Rée's mother, with details that were new to him. | his sister sent him a copy of a letter of hers to Rée's mother, with new details: Rée, he now believed, stood behind Salomé's low opinion of him (1883,440). |
+| none | Section 5.3 | To Ida Overbeck he wrote that hardly an inch was lacking to bloodshed (1883,438). | To Ida Overbeck he complained that his sister wanted revenge, with hardly an inch lacking to bloodshed (1883,438). |
+| NIE-C069 | Section 5.3 | Salomé wrote in old age that he had said to Heinrich von Stein: | In old age Salomé wrote that, led by others, he exposed her and Rée to suspicions he knew to be baseless, and told Heinrich von Stein: |
+| none | Section 5.5 | that Wagner had insulted him mortally, that he himself had terrible arrows on his bow, | that Wagner's return to Christianity had insulted him mortally, that he himself had terrible arrows on his bow, |
+| NIE-C098 | Section 5.5 | that he never attacks persons but only uses a person as a strong magnifying glass to make a general ill visible, and it names Wagner as an example (NIE-C098). | that he attacks only where no personal quarrel is involved, and never persons: he uses one only as a magnifying glass to make a general ill visible, and names Wagner as an example (NIE-C098). |
+| NIE-C091, NIE-C092 | Section 8 | They do not show what he would have accepted if somebody had supplied the means. | Only private notes (NIE-C091, NIE-C092) hint at what he would have accepted if somebody had supplied the means. |
+| none | Section 8 | His answer passed over the remark. | In January Nietzsche sent the fourth part of *Zarathustra* in answer (1888,974). |
+| NIE-C107 | Section 6 | In 1887 he did so with Spitteler. | In 1887 he did so with Spitteler, though he told others (1887,907; 1888,1066). |
+| NIE-C061 | file 03 | Wagner had insulted him in a mortal way, and | Wagner had insulted him in a mortal way by his slow creeping back to Christianity, and |
+| NIE-C066 | file 03 | He was relying on reports from his sister, which he afterwards thought partly misheard. | He was relying on reports from his sister, which he afterwards thought partly misheard. From them he had concluded that Salomé's low picture of him went back to Rée (eKGWB/BVN-1883,440). |
+| none | file 02 | with details that he had not known. | with details that he had not known. He now believed that Rée stood behind Salomé's low opinion of him (eKGWB/BVN-1883,440). |
+| none | file 02 | To Ida Overbeck he wrote that hardly an inch was lacking „zum Blutvergießen“ ("to bloodshed", eKGWB/BVN-1883,438). | To Ida Overbeck he complained that his sister wanted revenge, with hardly an inch lacking „zum Blutvergießen“ ("to bloodshed", eKGWB/BVN-1883,438). |
+| none | file 02 | and passed over both doubts in his answer (eKGWB/BVN-1887,960). | and passed over both doubts in his answer (eKGWB/BVN-1887,960). In January 1888 he sent the fourth part of *Zarathustra* as perhaps his best answer on pity (eKGWB/BVN-1888,974). |
+
+The other 21 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 25 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 20 were right, and five needed other words; three of these would still have misled a reader. The reader also found three faults beside them, all of which would have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered eight lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| NIE-C091 | 05 | Another, naming annihilation again, says that the wretched concern him little (NIE-C091). | Another, naming annihilation again, calls them the mass and says that the wretched concern him little (NIE-C091). |
+| NIE-C091 | 02 | A second names their annihilation too, and says that the mass, the wretched and unhappy, concern him little (NIE-C091). | A second names their annihilation too, calls them the mass, and says that the mass, the wretched and unhappy, concern him little (NIE-C091). |
+| NIE-C091, NIE-C092, NIE-C033 | 05 | Only private notes (NIE-C091, NIE-C092) hint at what he would have accepted if somebody had supplied the means. A finished text on means would decide between these two, | Private notes (NIE-C091, NIE-C092) and *Twilight* (NIE-C033) hint at what he would have accepted if somebody had supplied the means. A finished text on means would decide between these readings, |
+| NIE-C091 | 03 | It ends: „Vernichtung der Mißrathenen | By the ill-constituted it means „die Masse“ ("the mass", study's rendering). It ends: „Vernichtung der Mißrathenen |
+| NIE-C091 | 06 | and in another note says that the wretched and unhappy concern him little (NIE-C091) | and in another note calls them the mass and says that the wretched and unhappy concern him little (NIE-C091) |
+| NIE-C044 | 03 | and white skin from fright in other, more intelligent tribes (eKGWB/M-241). | and white skin from fright in other, more intelligent tribes (eKGWB/M-241). It calls giving way often to blind rage the sign „dass die Thierheit noch ganz nahe ist“ ("that animality is still quite near", study's rendering). |

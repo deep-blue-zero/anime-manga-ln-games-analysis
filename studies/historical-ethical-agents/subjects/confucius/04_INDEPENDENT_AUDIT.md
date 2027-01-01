@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/confucius/04_INDEPEND
 
 # Confucius (Kong Qiu): independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 Part A reports what the audit read in the sources before it opened any file of the dossier. Part B tests the claims of the dossier against the sources.
 
 The audit lane and the research lane are separate contexts of one model family. This is not review by a specialist or by a human reader.
@@ -856,3 +858,51 @@ Two passages could have left a reader unsure who did what, what is claimed or on
 The other 14 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
 
 One line in file 06 was unclear in the same way. The directing context mended it, and nobody else has read it.
+
+## Part K. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings KNG-C036 was sound; KNG-C017 and KNG-C033 had small faults. The sentence was sound. Four changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** One reader new to the dossier compared the whole of file 05, about 610 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 69 changes. Another reader, also new, judged each of them at its source: 50 accepted, 19 worded anew, none rejected, eight added. The context that directs the study read what the judge had worded and entered all 77 by program: 34 in file 05, 12 in file 03, 18 in file 02, 12 in file 06, 1 in file 01. Through them the monograph grew by 183 words.
+
+By the judge's decision 54 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 27 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| none | Section 2 | think that the finds favour the traditional view of early collecting. | think that the finds favour the traditional view of early collecting, and in part Hunter's. |
+| none | Section 2 | \| A hypocrite \| | \| A hypocrite who helps rebels \| |
+| KNG-C014 | Section 4.3 | leaves the request out. That he made it is well supported | leaves the request out. Hostile texts have him help Chen Heng's revolt (*Mozi* 39) and take his gifts (*Zhuangzi* 29). That he made the request is well supported |
+| KNG-C008 | Section 4.4 | Such a man, he adds, could gather followers into a crowd. | One is enough for death, he says, and with all five the man could draw a crowd, mislead many and defy what is right. |
+| KNG-C025 | Section 5.1 | ("If you can feel at ease, do it", Legge), Confucius replies. When Zai Wo has gone, | ("If you can feel at ease, do it", Legge), Confucius replies, adding that a gentleman in mourning does not. When Zai Wo has gone, |
+| KNG-C077 | Section 5.1 | at an hour when he is known to be out (17.1, late; KNG-C077). | at an hour when he is known to be out. They meet on the road, and Confucius, pressed, says that he will take office (17.1, late; KNG-C077). |
+| none | Section 5.2 | The judgements are severe. In Zheng | Some judgements are severe. In Zheng |
+| KNG-C051 | Section 5.2 | He says "善哉" ("excellent") and explains | He says "善哉" ("excellent"), perhaps of more than the killing, and explains |
+| KNG-C052 | Section 5.2 | The danger that he sees is that the ruled could appeal to a text. | The danger that he names is the loss of order between high and low. |
+| KNG-C087 | Section 5.2 | Nothing is said there against those who punished the two men. | Nothing is said there against those who punished the two men. Elsewhere he praises a scribe for openly accusing a chief minister (Xuan 2). |
+| KNG-C074 | Section 5.6 | The Mohist chapter makes him a hypocrite. | The Mohist chapter makes him a hypocrite and a helper of rebels. |
+| KNG-C072 | Section 5.6 | because the act is easy to avoid and the penalty is feared (KNG-C072). | in one version with the loss of a hand, because ash starts deadly feuds and the penalty is feared and easy to avoid (KNG-C072). |
+| KNG-C040 | Section 6.1 | a work that comes from oneself and cannot come from others. | a work that comes from oneself and cannot come from others. In the *Zuo* he quotes the definition as old (Zhao 12). |
+| KNG-C039 | Section 6.1 | he is told that this is beyond him (5.12). | he is told that this is beyond him (5.12). He also hears the positive side: wishing to stand, one helps others stand (6.28). |
+| KNG-C084 | Section 6.1 | for not dying with the lord whom he had first served, because | for not dying with the lord whom he had first served, and granted *ren* or its like, because |
+| KNG-C043 | Section 6.2 | and stays respectful when they do not listen (4.18; KNG-C043). | and stays respectful and, on the likelier reading, obedient when they do not listen (4.18; KNG-C043). |
+| KNG-C041 | Section 6.3 | Other sayings keep room for punishment. | Punishment breeds evasion without shame (2.3), and a century of good rulers could end killing (13.11). Other sayings keep room for punishment. |
+| none | Section 6.4 | that small men who have learned the Way are easily employed (17.4, late). | that learning the Way makes gentlemen love others and small men easy to employ (17.4, late). |
+| KNG-C014 | Section 7 | In neither place does he say that the killing would wrong the man killed. | In neither place does he say that the killing would wrong the man killed. He does ask for war on a ruler's killer (14.22). |
+| KNG-C019 | Section 10 | Two litigants are held for three months and released, in a story | Two litigants, father and son, are held for three months and released at the father's request, in a story |
+| KNG-C045 | Section 6.4 | A people that has grown numerous and rich should next be taught (13.9). | A people that has grown numerous should be made rich and then taught (13.9). |
+| KNG-C073 | file 02 | and the sender of Zigong to set states at war for revenge, an errand | and the sender of Zigong to set states at war for revenge and to shield the revolt of Chen Heng in Qi, an errand |
+| KNG-C073 | file 03 | The same errand as revenge for a slight at the court of Qi, with the dead as its result. | The same errand as revenge for a slight at the court of Qi, and as help for the revolt of Tian Chang there, 使毋得害田常之亂, with the dead as its result. |
+| none | file 02 | The judgements are harder than those of the *Analects*. | Some of the judgements are harder than those of the *Analects*. |
+| KNG-C056 | file 06 | He praises leaving critics alone (KNG-C056) \| | He praises leaving critics alone (KNG-C056), and a scribe who hid nothing (Xuan 2; KNG-C087) \| |
+| KNG-C031 | file 03 | The saying that Ziyou quotes values teaching the common people because it makes them easy to employ. | The saying that Ziyou quotes has two halves: learning the Way makes gentlemen love others, 君子學道則愛人, and makes the common people easy to employ. |
+| KNG-C031 | file 06 | Teaching makes small men easy to employ (KNG-C031, L). | Teaching makes gentlemen love others and small men easy to employ (KNG-C031, L). |
+
+The other 23 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 27 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 21 were right, and six needed other words; one of these would still have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered six lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| KNG-C087 | 02 | He praises the scribe Dong Hu, who charged a chief minister with killing his ruler and hid nothing (Xuan 2). | He praises the scribe Dong Hu, who hid nothing when he charged a chief minister with killing his ruler. Another man had done it, and the minister had not punished him. Confucius calls the minister good too (Xuan 2). |

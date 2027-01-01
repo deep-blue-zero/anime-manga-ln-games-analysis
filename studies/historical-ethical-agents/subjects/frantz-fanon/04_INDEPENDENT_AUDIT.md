@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/frantz-fanon/04_INDEP
 
 # Frantz Fanon: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 # Part A. Blind reading, saved before the dossier was opened
 
 ## A1. Order of work and limits
@@ -858,3 +860,63 @@ One passage could have left a reader unsure who did what, what is claimed or on 
 The other 15 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
 
 Two lines in file 02 were unclear in the same way. The directing context mended them, and nobody else has read them.
+
+## Part J. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings FAN-C020 was sound; FAN-C016 and FAN-C026 had small faults. The sentence had a small fault. Five changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** Two readers new to the dossier compared the whole of file 05, about 538 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 98 changes. Another reader, also new, judged each of them at its source: 55 accepted, 36 worded anew, seven rejected, two added. The context that directs the study read what the judge had worded and entered all 93 by program: 49 in file 05, 13 in file 03, 25 in file 02, 2 in file 06, 4 in file 01. Through them the monograph grew by 223 words.
+
+By the judge's decision 71 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 28 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| none | Section 1 | No statement by a survivor of the killings discussed below was found. | One survivor of the killings discussed below is quoted once, on August 1955 (FAN-S36). |
+| FAN-C001 | Section 1 | A team made the paper, and a phrase of his was once cut before it went to press (FAN-S11). | A team made the paper, often toned him down and once cut a phrase of his (FAN-S11). |
+| FAN-C053, FAN-C076 | Section 2 | he blamed himself only in private, in the last summer of his life. | he blamed himself in private; in print he owned only a fault shared by Africans, over Lumumba (FAN-C076). |
+| FAN-C026 | Section 3.2 | a sermon by the mufti every Friday (FAN-C026). | a sermon by the mufti every Friday. This overcame the first reluctance on their wards, though support varied (FAN-C026). |
+| FAN-C104 | Section 3.3 | No source says that an act of Fanon's led to any of this, or whether staff and patients outside the secret work knew of it. | No source says that an act of Fanon's led to any of this. Another intern, Charles Geronimi, wrote that the hospital was said to be a nest of rebels (FAN-C104). |
+| FAN-C033 | Section 3.3 | What he answered, and what came of it, he does not say. | What he answered, and what came of it, he does not say. His note calls a torturer's calm a stage towards absolute sadism (p. 258). |
+| FAN-C039 | Section 3.4 | Beside it stand the punishment of the strikers of 5 July 1956 and his own conscience, | Beside it he sets inequality and daily murder made law, the punishment of the strikers of 5 July 1956 and his own conscience, |
+| FAN-C043, FAN-C051 | Section 3.5 | was on the other side of the border (FAN-S11). | was at first across the border and later directed the paper (FAN-S11; FAN-S10, p. 9). |
+| FAN-C051 | Section 3.7 | announced that he had fallen in combat (FAN-C051). Fanon wrote for that paper. | announced that he had fallen in combat. The same number prints an article assigned to Fanon (FAN-C051). |
+| FAN-C072 | Section 3.9 | (FAN-S24, note 9; FAN-C072). | (FAN-S24, note 9). Later accounts have him urging revolt there in 1961 (FAN-C072). |
+| FAN-C077 | Section 4.2 | The goods named are courage, self-respect and a people hard to rule from above. | The goods named are unity, courage, self-respect and a people hard to rule from above. |
+| FAN-C085 | Section 4.2 | The reason offered for the limits is mostly that the struggle would otherwise fail. They all stand in the second chapter | The reason offered against hatred and brutality is mostly that the struggle would otherwise fail. All three limits stand in the second chapter |
+| FAN-C056 | Section 4.3 | argues that colonialism is a conquest and not a relation between individuals. It concludes: | argues that colonialism is a conquest, not a relation between individuals, and that no French person in Algeria is innocent. It concludes: |
+| FAN-C056 | Section 4.3 | It adds that the left, far from reproaching the FLN with some of its urban actions, should value the efforts that it imposes on the people. | The Resident Minister, it adds, had mobilized them, and the left, far from reproaching the FLN with some of its urban actions, should value the efforts that it imposes on the people. |
+| FAN-C057 | Section 4.3 | It refuses the French left's demand to condemn bombs and the ambush at Sakamody (FAN-C057). | It refuses the French left's demands to condemn bombs and the ambush at Sakamody and to make violence selective (FAN-C057). |
+| FAN-C057 | Section 4.3 | Neither this article nor the book of 1961 mentions her. | The article speaks of ten French civilians. Neither it nor the book of 1961 mentions her. |
+| FAN-C065 | Section 4.3 | In 1959, over his signature, "tout individu habitant l'Algérie est un Algérien" | In 1959, over his signature and as the FLN's view, "tout individu habitant l'Algérie est un Algérien" |
+| FAN-C098 | Section 4.3 | were killed, it says, because they stood in the way of the Revolution (FAN-S02, p. 41; FAN-C098). | were killed, it says, because they stood in the way of the Revolution and drew murderers of Algerians around them (FAN-S02, p. 41; FAN-C098). |
+| FAN-C063 | Section 4.3 | It defends bombs in public places as something to which the leaders were driven by massacres of Algerians. | It defends bombs in public places as something to which the leaders were driven by massacres of Algerians, while militias enlisted European civilians. |
+| FAN-C056 | Section 4.3 | The signed book rejects the charge that the FLN made no distinction among Europeans (FAN-S02, p. 138). | The signed book denies that the FLN treated Europeans alike and says that "we" had described how the people sees the system (FAN-S02, p. 138). |
+| none | Section 4.3 | Shatz sees "no doubting the sincerity" of what he wrote for the paper (FAN-S11). | Shatz sees "no doubting the sincerity" of what he wrote for the paper, and a longing to be accepted as an Algerian (FAN-S11). |
+| FAN-C064 | Section 4.4 | He quotes none of them. | He quotes none of them. One had to guess that she carried a bomb (p. 45). |
+| FAN-C066 | Section 4.4 | In 1961 he prescribes: women are to have | The struggle, he claims, frees women (pp. 93-94). In 1961 he prescribes: women are to have |
+| FAN-C036, FAN-C103 | Section 4.5 | He condemns doctors who lend their skill to interrogation (FAN-C036), and a note grants that many European doctors refused to carry out the authorities' orders (FAN-S02, p. 124). | He condemns doctors who lend their skill to interrogation, and says that this throws light on some killings of doctors (FAN-C036). A note grants that many European doctors refused the authorities' orders (FAN-S02, p. 124). |
+| FAN-C049, FAN-C062 | Section 5.1 | His introduction said that wrongs had been done, and named no place, victim or culprit (FAN-C049). | His introduction, perhaps unprinted in his lifetime, admitted wrongs and condemned brutal comrades, but named no place, victim or culprit (FAN-C049, FAN-C062). |
+| FAN-C052 | Section 5.1 | about Melouza, and no source says when he learned how Abane died. | about Melouza. That he knew at the time how Abane died is Shatz's inference (FAN-S11). |
+| FAN-C020 | Section 5.1 | These reasons are weighty, and of the kind that the rule refuses. | These reasons are weighty and, ignorance apart, of the kind that the rule refuses. |
+| FAN-C108 | Section 5.2 | had died after an ambush by the FLN's army. By her account Algerians had been tortured in his house. | had died after the FLN's army ambushed him on a military patrol. By her account he controlled the region's interrogation centres, and Algerians had been tortured in his house. |
+| FAN-C102 | Section 5.3 | ("theorists of torture", FAN-S04, p. 75; FAN-C102). | ("theorists of torture", FAN-S04, pp. 75-76; FAN-C102) who, it says, taught colleagues to torture random Algerians to death. |
+| FAN-C054 | Section 5.4 | Every other reader is told that Algeria does not need one. | Every other reader is told that Algeria does not need one. By Beauvoir's account he expected 150,000 deaths after independence (FAN-C054). |
+| FAN-C017 | Section 6 | The book keeps its plan. | He then answers that a Black man remains one everywhere (p. 160). |
+| none | Section 6 | whom he hardly knew, "Fanon pouted". | whom he hardly knew, "Fanon pouted", as if this were "an orthodox Marxism". |
+| none | Section 7 | ("in no way makes an apology for violence", FAN-S27, p. 78). | ("in no way glorifies violence", FAN-S27, p. 78) and treats it as a necessary means. |
+| FAN-C074 | Section 7 | that it will not "tenir de comptabilité pour les autres" | that it does not count its own dead and will not "tenir de comptabilité pour les autres" |
+| FAN-C074 | Section 7 | The reading has to explain why he wrote the introduction of 1959 at all. | The reading has to explain why he wrote the introduction of 1959 and printed Geronimi's condemnation of the Philippeville attack. |
+| FAN-C053, FAN-C074 | Section 7 | and for the absence of proof that he knew. | and for the doubt about what he knew and when. |
+| FAN-C001 | Section 1 | He is said to have claimed one series in private, on the French left. | He is said to have claimed one series in private, that of December 1957 on the French left. |
+| none | file 01 | A phrase of his was also cut before it went to press (FAN-S11), so the printed words were not his alone. | Fanon's zeal often had to be toned down, and a phrase of his was cut before it went to press (FAN-S11), so the printed words were not his alone. |
+| none | file 06 | Patients, survivors and the two police officers of FAN-C102 are not heard. | Patients and the two police officers of FAN-C102 are not heard. One survivor is, in one sentence (FAN-S36). |
+| none | file 02 | The newspaper was made by a team, and a phrase of his about the French nation was cut before it went to press (FAN-S11). | The newspaper was made by a team. Fanon's zeal often had to be toned down, and a phrase of his about the French nation was cut before it went to press (FAN-S11). |
+| none | file 02 | ("in no way makes an apology for violence", FAN-S27, p. 78). The text does not bear out so full a denial, because page 41 states a condition and page 90 a value. | ("in no way glorifies violence", FAN-S27, p. 78). She calls violence an instrument and a necessary stage, not an end in itself. The condition on page 41 agrees with this. The value given to violence on page 90 goes further. |
+| none | file 02 | and wrote that "Fanon pouted" (FAN-S11). | and wrote that "Fanon pouted", as if this were "an orthodox Marxism" (FAN-S11). |
+| FAN-C037 | file 03 | No case is examined and no proof is offered. | No case is examined and no proof is offered. Two pages later he lists practices of doctors that, he says, throw light on some of these killings (FAN-C036, FAN-C103). |
+
+The other 22 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 38 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 29 were right, and nine needed other words. None of them would have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered ten lines. So some passages no longer read as in the table above.

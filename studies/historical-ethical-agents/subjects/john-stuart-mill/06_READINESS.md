@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/john-stuart-mill/06_R
 
 # John Stuart Mill: what the evidence can support
 
+Language models of one family wrote and checked this file, each step in a separate session (called a context, a lane or a reader). No person has checked it against the sources.
+
 This file says which later judgements the evidence could bear. It makes none of them. The dossier was closed on 31 December 2026 after four checks, two readings of repaired wording and the integrator's reading of the last changes (Section 8). Claims (`MIL-C`) are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl), sources (`MIL-S`) in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), and the argument in [05_MONOGRAPH.md](05_MONOGRAPH.md).
 
 ## 1. Result
@@ -24,17 +26,19 @@ This file says which later judgements the evidence could bear. It makes none of 
 
 The first unit is split below because its two parts are so unequally documented. The split is a way of showing the evidence. It does not create new units.
 
+*The grades in this table describe the evidence and not the person.*
+
 | Construct | The person, whole unit | In office, to 1858 | Outside office and after it | The books |
 | --- | --- | --- | --- | --- |
-| P persons who matter in themselves | SUPPORTED_WITH_LIMITS | NOT_SUPPORTED | SUPPORTED | SUPPORTED |
-| A others' consent, refusal, self-direction | SUPPORTED_WITH_LIMITS | SUPPORTED_WITH_LIMITS | SUPPORTED | SUPPORTED |
-| C norms, promises and duties kept at a cost | SUPPORTED_WITH_LIMITS | NOT_SUPPORTED | SUPPORTED | SUPPORTED_WITH_LIMITS |
-| T ends beyond self and circle | SUPPORTED | SUPPORTED_WITH_LIMITS | SUPPORTED | SUPPORTED |
-| R examining own fault and premises | SUPPORTED_WITH_LIMITS | NOT_SUPPORTED | SUPPORTED_WITH_LIMITS | SUPPORTED_WITH_LIMITS |
-| I people as means | NOT_SUPPORTED | NOT_SUPPORTED | SUPPORTED_WITH_LIMITS | SUPPORTED_WITH_LIMITS |
-| H inflicting or accepting serious harm | SUPPORTED_WITH_LIMITS | NOT_SUPPORTED | SUPPORTED_WITH_LIMITS | SUPPORTED |
+| P persons who matter in themselves | EVIDENCE_LIMITED | EVIDENCE_MISSING | EVIDENCE_SUFFICIENT | EVIDENCE_SUFFICIENT |
+| A others' consent, refusal, self-direction | EVIDENCE_LIMITED | EVIDENCE_LIMITED | EVIDENCE_SUFFICIENT | EVIDENCE_SUFFICIENT |
+| C norms, promises and duties kept at a cost | EVIDENCE_LIMITED | EVIDENCE_MISSING | EVIDENCE_SUFFICIENT | EVIDENCE_LIMITED |
+| T ends beyond self and circle | EVIDENCE_SUFFICIENT | EVIDENCE_LIMITED | EVIDENCE_SUFFICIENT | EVIDENCE_SUFFICIENT |
+| R examining own fault and premises | EVIDENCE_LIMITED | EVIDENCE_MISSING | EVIDENCE_LIMITED | EVIDENCE_LIMITED |
+| I people as means | EVIDENCE_MISSING | EVIDENCE_MISSING | EVIDENCE_LIMITED | EVIDENCE_LIMITED |
+| H inflicting or accepting serious harm | EVIDENCE_LIMITED | EVIDENCE_MISSING | EVIDENCE_LIMITED | EVIDENCE_SUFFICIENT |
 
-The grades describe the amount and quality of evidence. They say nothing about what a judgement would find. NOT_SUPPORTED means that the evidence is missing, not that the quality was.
+The grades describe the amount and quality of evidence. They say nothing about what a judgement would find. EVIDENCE_MISSING means that the evidence is missing, not that the quality was.
 
 In the sections below, evidence "for" shows the thing that the construct names, and evidence "against" shows its opposite or a limit. For I and H, "for" therefore means that people are used, or that harm is inflicted or accepted.
 
@@ -44,9 +48,9 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 **Boundary.** The whole of Mill's adult life, from his entry into the India House in 1823 to his death in 1873. "Public life" is the name in the identifier and not a boundary: his mother, sisters, brothers, wife, stepdaughter and friends are inside the unit. The identifier is kept because identifiers are not renamed. What he argued in books is outside it, except where publishing was itself an act.
 
-**Witnesses and parties.** Mill's own letters and memoir are one witness. Hansard, the Lords committee of 1852 and the Royal Commission of 1871 are independent records of what he said. Thornton, Bain, Millicent Fawcett, Holyoake and Caroline Fox belong to his own party. His sisters and brother, Eyre's defenders and the Indian petitioners do not. After about 1865 some of the letters and parts of the speeches were Helen Taylor's work (MIL-C062, MIL-C088). They show what he adopted and may not show his wording.
+**Witnesses and parties.** Mill's own letters and memoir are one witness. Hansard, the Lords committee of 1852 and the Royal Commission of 1871 are independent records of what he said. Thornton, Bain, Millicent Fawcett, Holyoake and Caroline Fox belong to his own party. His sisters and brother, Eyre's defenders and the Indian petitioners do not. After about 1865 some of the letters and parts of the speeches and of some published writings were Helen Taylor's work (MIL-C062, MIL-C088). They show what he adopted and may not show his wording.
 
-### P. Recognizing others as persons who matter in themselves: SUPPORTED_WITH_LIMITS
+### P. Recognizing others as persons who matter in themselves: EVIDENCE_LIMITED
 
 - *For.* He put named Jamaican dead before Parliament (MIL-C031), called the killing of Indians a massacre (MIL-C029), drafted the Company's petition of 1858, which condemned "indiscriminate animosity towards the natives of India" (MIL-C021), and defended women under the Contagious Diseases Acts whom he did not know (MIL-C079). He opposed the recruiting of Pacific Islanders for Queensland (MIL-C084) and would not have Indian labourers who were habitually ill-treated punished as criminals for breaking a planter's contract (MIL-C030). He did a sick colleague's work for a year, as that colleague tells it (MIL-C053), and helped to nurse his dying brother Henry in 1840 (MIL-C087). In 1870 he praised a book for the respect it taught for the people of India (MIL-C103).
 - *Against.* After his marriage he kept his mother's household at a distance and wrote with contempt to his brother George, and one sister told him that he had driven another from his door (MIL-C049). His friend Bain calls him "positively unkind" to that brother, and also credits him with generosity to the family in misfortune. He called it an ignorant and immoral doctrine that the separation enforced in the workhouse degraded the pauper, though in the *Principles* he wanted the destitute relieved by law and thought officials unfit to judge their morals (MIL-C058). As an official he spoke of Indians' character as a class (MIL-C018, MIL-C020), and in a diary of 1854 he called Eastern nations barbarous or half so (MIL-C099).
@@ -55,16 +59,16 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* Servants, clerks who were not his friends, any Indian or Jamaican whom he met. None is heard on how he treated them.
 - *Limit.* The people he defended were mostly strangers seen on paper, and the people he hurt were near him. A later judgement has to say how it weighs the two.
 
-### A. Honouring others' consent, refusal and self-direction: SUPPORTED_WITH_LIMITS
+### A. Honouring others' consent, refusal and self-direction: EVIDENCE_LIMITED
 
-- *For.* He moved for women's votes on the same terms as men's, which left out wives (MIL-C042), renounced a husband's powers (MIL-C048), asked by letter for equal political rights for freed people in the United States (MIL-C035), and refused compulsory examination and detention for grown women (MIL-C079, MIL-C082). Though he opposed Irish separation, he asked, expecting the answer no, whether England ought to govern Ireland if it could not make its rule "willingly accepted by the Irish people" (MIL-C039). He refused, by Thornton's account, a gift from colleagues because, he said, some always join in such gifts only because they do not like to refuse; it was left at his house all the same, and stayed there (MIL-C053). He presented a petition with which he disagreed (MIL-C026). In 1852 he approved the practice of publishing draft laws so that Indians could comment, and said that they could be consulted much more than they were (MIL-C017).
+- *For.* He moved for women's votes on the same terms as men's, which left out wives (MIL-C042), renounced a husband's powers (MIL-C048), asked by letter for equal political rights for freed people in the United States (MIL-C035), and refused compulsory examination and detention for grown women (MIL-C079, MIL-C082). Though he opposed Irish separation, he asked, expecting the answer no, whether England ought to govern Ireland if it could not make its rule "willingly accepted by the Irish people" (MIL-C039). He refused, by Thornton's account, a gift from colleagues because, he said, some always join in such gifts only because they do not like to refuse; it was left at his house all the same, and stayed there (MIL-C053). He presented a petition with which he disagreed, when its senders could find no other Member whom they thought suitable (MIL-C026). In 1852 he approved the practice of publishing draft laws so that Indians could comment, and said that they could be consulted much more than they were (MIL-C017).
 - *Against.* In office he held that Indians were not ripe for representative government and that, while they should fill any post they were fit for, a practical exclusion must continue until they were "very much improved in character" (MIL-C017, MIL-C018). In 1858 he reported in private that Indians generally found British rule just, and quoted none (MIL-C096). He discounted those who did speak as the powerful (MIL-C102). In 1871 he asked that English commoners be included in the deliberation about their land, and for Indian cultivators he asked only that their rights be ascertained and protected (MIL-C107). He would not vote against suspending habeas corpus in Ireland, though he called the Bill "a cause for shame and humiliation" (MIL-C037). No word from him is recorded on the Bill that put Crown government in the place of Jamaica's Assembly, but that body had voted its own end and had been elected by very few (MIL-C094).
 - *Witnesses.* Official records for most of it, and his own letters. Indian petitions give the other side on readiness and on being heard (MIL-C068, MIL-C069).
 - *Room to act otherwise.* Clear in several cases. Others in 1852 and 1853 proposed that Indians be admitted to office and council (MIL-C069, MIL-C071). Six members voted against the Irish Bill.
 - *Untested.* A person under his own authority who refused him. A people he thought unready that asked him to say why.
 - *Limit.* For the years in office the evidence is of a stated position, given under questioning by an employee of the Company.
 
-### C. Being bound by norms, promises or duties when that costs something: SUPPORTED_WITH_LIMITS
+### C. Being bound by norms, promises or duties when that costs something: EVIDENCE_LIMITED
 
 - *For.* He pursued Eyre for two years against public feeling and at some electoral cost (MIL-C032, MIL-C033, MIL-C083). He stood by his gift to Bradlaugh under protest from his own side (MIL-C047), would not canvass or pay for his seat (MIL-C046), and owned up to Carlyle (MIL-C052). While in office he printed severe words about British rule in Bengal (MIL-C106); no cost of that is known.
 - *Against.* In February 1866 he trusted ministers with the power to imprison without trial in Ireland (MIL-C037). He held a treaty with Mysore to be a deed that Britain alone could interpret, while fearing that a later promise bound it (MIL-C026). He told readers of a duty to declare unbelief that he had not performed, with exceptions that he does not claim for himself (MIL-C061), and, in the letters read here, did not tell the people who received them that some of his letters were Helen Taylor's, though he told somebody else of one (MIL-C062). Three private letters of 1858 about India do not speak of the reprisals (MIL-C097), and a note printed in 1859 condemns the temper of the nation without mentioning the killings (MIL-C108). In 1867 he called it a duty to speak of them on a proper occasion (MIL-C105). A private letter is not clearly such an occasion, so the silence of the letters is weak evidence.
@@ -73,7 +77,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* A duty in office that would have cost him his post or his standing with the Directors. Whether the promise of 1851 to his wife was ever tried.
 - *Limit.* The acts that show cost all fall outside office.
 
-### T. Ends beyond self and close circle that organize conduct: SUPPORTED
+### T. Ends beyond self and close circle that organize conduct: EVIDENCE_SUFFICIENT
 
 - *For.* Women's suffrage, Jamaica, Irish land and working-class representation took up most of his later public life (MIL-C042, MIL-C032, MIL-C039, MIL-C047). In office he praised an administrator in a despatch and believed that this had kept him in his post (MIL-C064), and he wrote for the Company that its first duty was to the people of India (MIL-C021). He defended Indian taxpayers in the Commons, admitting that the Company's efforts for them had failed more often than they succeeded (MIL-C091), and Indian cultivators in private letters and in print (MIL-C030, MIL-C107).
 - *Against.* The petition of 1858 also defended his employer and his own post, though he later named it as his opinion and wrote that he had considered himself "a gainer" by the Company's end (MIL-C021, MIL-C022). He twice declined a seat on the Council of India, for reasons that he and two friends report differently (MIL-C024). By his own later account he found in 1826 that the success of his causes would not make him happy (MIL-C060), which concerns feeling and not conduct.
@@ -82,7 +86,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* Whether he would have kept an end that required him to break with Harriet or Helen Taylor.
 - *Limit.* For office, one petition, one letter and his evidence of 1852.
 
-### R. Examining one's own fault and moral premises: SUPPORTED_WITH_LIMITS
+### R. Examining one's own fault and moral premises: EVIDENCE_LIMITED
 
 - *For.* He withdrew a doctrine on wages in print and named himself, though he left it in his textbook (MIL-C015, a text). He told Bain that he regretted concessions about women (MIL-C056). He changed his view of Ireland (MIL-C038) and conceded a point of law to a royal commission (MIL-C081). A note printed in 1859 finds "the worst parts of our national character" in the English response to the rising in India (MIL-C108). In October 1866 he traced English indulgence toward official violence, in India as in Jamaica, to "the sympathy of officials with officials" and to a privileged class's fear for its authority (MIL-C092). In 1861 he allowed that habits he disliked in Indians were usually the work of earlier bad government (MIL-C017). He gave up a proud refusal when his wife disagreed (MIL-C050). Two letters to Carlyle admit faults, one of care and one of candour (MIL-C052).
 - *Against.* No text was found in which he asks whether he had wronged his family (MIL-C049) or erred in the Company's service. In 1869 he looked back on the aims and the form of the old government of India with approval, and said nothing of his own share or of complaints against it (MIL-C101). He named grave faults of British rule in India, in two books printed while he was in office and in essays of 1859 and 1871, and put them down to ignorance, to the nation or to the Government (MIL-C027, MIL-C106, MIL-C107). Bain thought him at times too sure of himself in condemning people (MIL-C055). When he defended hanging in 1868 he did not say that he had once favoured its abolition (MIL-C086).
@@ -91,7 +95,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* An accusation of personal wrong from someone he respected, with his answer preserved. His reply to his sister Mary is lost.
 - *Limit.* The absence rests on a selection of letters, a memoir made for print and one volume on the marriage. The remaining letters have been published and were not open.
 
-### I. Using people as means or leverage: NOT_SUPPORTED
+### I. Using people as means or leverage: EVIDENCE_MISSING
 
 - *For.* He and Helen Taylor proposed, in a letter chiefly hers, that friendly members stay away if a colleague insisted on a division that the two of them thought harmful, and that the colleague be told (MIL-C043). He copied letters that Helen Taylor had written and sent them as his own, and in those read here the people who received them were not told (MIL-C062). His supporters, Bain thought, bore part of the cost of his gesture to Bradlaugh (MIL-C047). The petition stated that the mass of Indians had stayed loyal, and used this as an argument for the Company (MIL-C022). The Company's revenue from opium was defended by his office, in a paper probably in good part his (MIL-C023), and *On Liberty* counts China's ban on importing opium among interferences with liberty without a word about his employment (MIL-C077).
 - *Against.* He refused, by Thornton's account, a gift from colleagues because, he said, some always join in such gifts only because they do not like to refuse (MIL-C053), would not put Islanders in colonists' power (MIL-C084), wrote in 1848 that taxes raised from foreigners on exports would not exist if international morality were "rightly understood and acted upon", beside a note that named opium (MIL-C023), and refused to lay the burden of men's conduct on women (MIL-C080).
@@ -100,10 +104,10 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* Every relation in which he had steady power over people for a purpose, above all the management of dependent states.
 - *Limit.* The few cases after 1865 could bear a narrow judgement about method in politics. They cannot stand for the person, because the setting in which using people was most likely is the one that cannot be seen.
 
-### H. Willingness to inflict or knowingly accept serious harm for an end: SUPPORTED_WITH_LIMITS
+### H. Willingness to inflict or knowingly accept serious harm for an end: EVIDENCE_LIMITED
 
 - *For.* He approved the ending of Indian states, in all of Lord Dalhousie's cases that were carried out (MIL-C025, MIL-C027). He defended hanging for aggravated murder (MIL-C044). He accepted that disease should continue if only the Acts could stop it, and would have opposed them even if they had almost ended child prostitution in one town (MIL-C080). He sought the criminal conviction of Eyre (MIL-C032, MIL-C083). He accepted imprisonment without trial in Ireland (MIL-C037) and the separation enforced on paupers (MIL-C058).
-- *Against.* He condemned killing without lawful trial in Jamaica and India (MIL-C029, MIL-C031). By his own account he helped to persuade the Reform League's leaders to avoid a clash with troops (MIL-C040), and later withdrew an endorsement of the League, whose speakers, he said, had threatened force (MIL-C041).
+- *Against.* He condemned killing without lawful trial in Jamaica and India (MIL-C029, MIL-C031). By his own account he helped to persuade the Reform League's leaders to avoid a clash with troops (MIL-C040), and later withdrew a promised endorsement of the League, whose speakers, he said, had threatened force (MIL-C041).
 - *Witnesses.* Hansard and his own letters.
 - *Room to act otherwise.* He was one voice among many in every case but the prosecution, which he led.
 - *Untested.* A decision of his own that brought harm to a particular person, with his knowledge of it at the time. The despatches are where one would be found, if it exists.
@@ -115,13 +119,13 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 
 **Witnesses.** The texts themselves, in the language in which he wrote them. Modern critics are cited for readings and not for facts. The idea of "room to act otherwise" does not apply to a book.
 
-- **P: SUPPORTED.** *For:* women and Africans have claims of their own that custom has denied (MIL-C011, MIL-C013), and each person's happiness counts alike (MIL-C009). *Against:* some peoples are placed in a "nonage" (MIL-C001), barbarians have no rights as a nation except to be fitted to become one (MIL-C004), and Bretons and Highlanders are called relics (MIL-C078). *Untested:* the claims of indigenous peoples to land.
-- **A: SUPPORTED.** *For:* the rule of *On Liberty* and its refusal of a crusade against the Mormons (MIL-C002, MIL-C003). *Against:* the exception (MIL-C001, MIL-C076), the excluded voters (MIL-C007) and contracts that may not be made (MIL-C008). He states the principle of responsibility to the governed and withholds it from a dependency (MIL-C093). *Untested:* how a people might contest the judgement that it is not ready. The books are silent.
-- **C: SUPPORTED_WITH_LIMITS.** *For:* rules of justice have a stronger claim than others (MIL-C010), and rulers are under a trust (MIL-C005). *Against:* rules may give way (MIL-C010), and ordinary international morality does not bind states toward barbarians (MIL-C004). *Limit:* the texts discuss when rules bind, and rarely what keeping them costs.
-- **T: SUPPORTED.** *For:* impartial concern (MIL-C009), the trust of rulers (MIL-C005), the war against slavery (MIL-C014). *Against:* little, apart from the author's silence about his own interest in opium (MIL-C077).
-- **R: SUPPORTED_WITH_LIMITS.** *For:* the recantation on wages, which his textbook did not follow (MIL-C015), and the admission that government without responsibility to the governed lacks its greatest security (MIL-C093). *Against:* the exception for India is defended and never put to the test that he applies to the subjection of women (MIL-C006, MIL-C011). *Representative Government* says that power must be assumed liable to abuse, of electors, and for the rulers of a dependency answers that they can be given little to gain from misrule, no rival interest, a training and a Viceroy from outside their own service. It grants that "There is but a choice of imperfections" (MIL-C093).
-- **I: SUPPORTED_WITH_LIMITS.** *For:* the doctor who may be compelled (MIL-C010). *Against:* the condemnation of a people kept as cattle for profit (MIL-C005) and of servitude by birth (MIL-C013). *Limit:* the texts treat the question by example.
-- **H: SUPPORTED.** *For:* despotism with "any expedients" (MIL-C001, MIL-C076), a just war (MIL-C014), the taking of Awadh (MIL-C027, placed with the agent because it is also a public act). *Against:* the harm principle, the refusal to civilize by force (MIL-C003), and the remark that conduct toward a barbarous people may violate "great principles of morality" (MIL-C004).
+- **P: EVIDENCE_SUFFICIENT.** *For:* women and Africans have claims of their own that custom has denied (MIL-C011, MIL-C013), and each person's happiness counts alike (MIL-C009). *Against:* some peoples are placed in a "nonage" (MIL-C001), barbarians have no rights as a nation except to be fitted to become one (MIL-C004), and Bretons and Highlanders are called relics (MIL-C078). *Untested:* the claims of indigenous peoples to land.
+- **A: EVIDENCE_SUFFICIENT.** *For:* the rule of *On Liberty* and its refusal of a crusade against the Mormons (MIL-C002, MIL-C003). *Against:* the exception (MIL-C001, MIL-C076), the excluded voters (MIL-C007) and contracts that may not be made (MIL-C008). He states the principle of responsibility to the governed and withholds it from a dependency (MIL-C093). *Untested:* how a people might contest the judgement that it is not ready. The books are silent.
+- **C: EVIDENCE_LIMITED.** *For:* rules of justice have a stronger claim than others (MIL-C010), and rulers are under a trust (MIL-C005). *Against:* rules may give way (MIL-C010), and ordinary international morality does not bind states toward barbarians (MIL-C004). *Limit:* the texts discuss when rules bind, and rarely what keeping them costs.
+- **T: EVIDENCE_SUFFICIENT.** *For:* impartial concern (MIL-C009), the trust of rulers (MIL-C005), the war against slavery (MIL-C014). *Against:* little, apart from the author's silence about his own interest in opium (MIL-C077).
+- **R: EVIDENCE_LIMITED.** *For:* the recantation on wages, which his textbook did not follow (MIL-C015), and the admission that government without responsibility to the governed lacks its greatest security (MIL-C093). *Against:* the exception for India is defended and never put to the test that he applies to the subjection of women (MIL-C006, MIL-C011). *Representative Government* says that power must be assumed liable to abuse, of electors, and for the rulers of a dependency answers that they can be given little to gain from misrule, no rival interest, a training and a Viceroy from outside their own service. It grants that "There is but a choice of imperfections" (MIL-C093).
+- **I: EVIDENCE_LIMITED.** *For:* the doctor who may be compelled (MIL-C010). *Against:* the condemnation of a people kept as cattle for profit (MIL-C005) and of servitude by birth (MIL-C013). *Limit:* the texts treat the question by example.
+- **H: EVIDENCE_SUFFICIENT.** *For:* despotism with "any expedients" (MIL-C001, MIL-C076), a just war (MIL-C014), the taking of Awadh (MIL-C027, placed with the agent because it is also a public act). *Against:* the harm principle, the refusal to civilize by force (MIL-C003), and the remark that conduct toward a barbarous people may violate "great principles of morality" (MIL-C004).
 
 ## 4. Phases considered
 
@@ -152,14 +156,14 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 2. **Paternalism with an end date.** A rule that suspends consent until people are ready, and that names no one to say when, fits neither respect for consent nor its refusal. A should say how it treats a condition that the governed cannot test.
 3. **The drafter of institutional acts.** An official who words a decision has more than a clerk's share in it and less than a ruler's. The list of agency terms has no word for this. `DELEGATED` and `INSTITUTIONAL` both mislead.
 4. **One agency field for two facts.** "He defended the policy" holds an utterance and an institution's act. Version 1.2 settles the coding, and the reader still has to look in `limits` for the author of the policy.
-5. **Shared authorship.** Letters and speeches after 1865 may be Helen Taylor's in wording and Mill's by adoption. `APPROVED` fits a letter known to be hers and does not fit a speech of unknown mixture.
+5. **Shared authorship.** Letters, speeches and published writings after 1865 may be Helen Taylor's in wording and Mill's by adoption. `APPROVED` fits a letter known to be hers and does not fit a speech of unknown mixture.
 6. **Words settled, facts not.** A single letter makes it certain that he said a thing and leaves open whether it is true. Both kinds of claim may carry `ESTABLISHED`, and a reader who counts grades will be misled.
 7. **Near and far.** Conduct toward strangers and toward family point in different directions here. A single judgement on P would hide that unless the method says how the spheres are reported.
 8. **A long unit with a dark centre.** The unit covers fifty years. The evidence is good for the last eight and uneven before. The register should say whether a judgement may rest on the visible part when the invisible part is where the person had most power.
 
 ## 8. Limits of this record
 
-This is research readiness. It is not formal eligibility, and it does not decide whether any unit should be assessed. Three of the 108 claims (3 percent) carry wording that only its writer has read: MIL-C027, C041 and C064, each by a few words. The study closes a dossier when no more than one claim in ten does, so this one is closed. After that, this file was read whole against the ledger by one new reader, and a second judged each proposed change (04, Part K).
+This is research readiness. It is not formal eligibility, and it does not decide whether any unit should be assessed. After the checks listed below, three of the 108 claims (3 percent) carried wording that only its writer had read: MIL-C027, C041 and C064, each by a few words. The study closes a dossier when no more than one claim in ten does, so this one was closed. After that, this file was read whole against the ledger by one new reader, and a second judged each proposed change (04, Part K). On 1 January 2027, because a random test of claims from all the dossiers had failed, the monograph was read whole beside the ledger and the sources, and another reader judged each proposed change (04, Part M). One further reader then compared the judge's own words with the sources.
 
 - *Closing check (04, Part D).* It opened the 42 claims written after the audit, confirmed 26 and corrected 16.
 - *Second check (04, Part E).* It opened 46 claims and found wording that would have misled a reader in 16 (35 percent) and lesser faults in eight (17 percent). The dossier stayed open.

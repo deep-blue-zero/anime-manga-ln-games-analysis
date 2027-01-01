@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/wang-yangming/04_INDE
 
 # Independent audit: Wang Yangming (Wang Shouren, 1472-1529)
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 This audit was made in a context that did not do the research. Part A was written and saved before files 01, 02 and 03 of this dossier were opened. It is not revised afterwards; later corrections are added as dated notes. Part B tests the dossier. Auditor and researcher are separate contexts of one model family, and nothing here is specialist or human review.
 
 The two units are `hist:wang-yangming@chuanxilu` (what the Chuanxilu, or Instructions for Practical Living, argues and values) and `hist:wang-yangming@official-career-1506-1529` (his acts in office and in protest from 1506 to his death in January 1529).
@@ -826,3 +828,74 @@ By the count of the reader who compared this part with the lists, eleven of thes
 **Closing count.** The ten claims whose new wording only the writer of Part F had read were compared with their sources again. Nine stood, and one sentence of the monograph was mended (WYM-C103). No claim now carries wording that only its writer has compared with the source. Twelve of the fourteen lines in file 01 were written by the reader who had opened the pages. Another reader compared them with the notes and not with the pages.
 
 Small faults must be expected here still, as in every file that has been read only a few times.
+
+## Part J. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings WYM-C022 was sound; WYM-C057 had a small fault; WYM-C044 would have misled a reader. The sentence was sound. 15 changes were entered. A second context had judged 14 of them at the sources and had added the other one itself. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+What would have misled in the sample:
+
+- WYM-C044 (files 02, 03, 05, 06): He allows it of some, and adds that it all comes from their not repenting; both halves are needed.
+- WYM-C044 (files 02, 03, 05, 06): By the biography the appeal went also to the place for which the pretended offer was planned.
+
+**The whole reading.** Two readers new to the dossier compared all 599 sentences of file 05 with the ledger entries behind them and with the sources around each quotation, and proposed 73 changes. Another reader, also new, judged each of them at its source: 56 accepted, 16 worded anew, one rejected, 14 added. The context that directs the study read what the judge had worded and entered all 86 by program: 47 in file 05, 15 in file 03, 16 in file 02, 7 in file 06, 1 in file 01. Through them the monograph grew by 248 words.
+
+By the judge's decision 68 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 28 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| WYM-C101, WYM-C102 | Section 1 | were attacked nineteen days after he had ordered them spared (WYM-C101, WYM-C102) | were attacked nineteen days after he had ordered them spared for now (WYM-C101, WYM-C102) |
+| none | Section 1 | or that the people of the Rattan Gorge in Guangxi had been called and had refused; | or that the people of the Rattan Gorge in Guangxi had been called and had refused, as his officers claim; |
+| WYM-C069 | Section 2 | they also grant that he had forbidden it and had offenders beheaded | they also grant that he forbade it on entering and had offenders beheaded |
+| none | Section 3.8 | pupils who asked about the campaigns were met with silence (CW 38; WYM-S12). | pupils who asked about war were met with silence, though he reports some answers (CW 38; WYM-S12). |
+| WYM-C030 | Section 4.1 | On the way south he let it be believed that he had drowned himself. | On the way south he let it be believed that he had drowned himself, to escape pursuers, his pupils say. |
+| WYM-C036 | Section 4.1 | The aim was relief for people who suffered from the rising, and the means a man's fear for his house. | The ends he named were order and the chief's own safety, the means a man's fear for his house. |
+| WYM-C037 | Section 4.2 | because he had given the people his word, and asked that for any delay | because he had given the people his word, pitied them and thought the levy hardly workable, and asked that for any delay |
+| WYM-C039 | Section 4.3 | He asked for the power to have captured bandits beheaded as soon as they had been questioned, | He asked for the power to reward and punish troops and to have captured bandits beheaded as soon as they had been questioned, |
+| WYM-C040 | Section 4.3 | He left the choice to the court (WYM-C040). | He left the choice to the court, which, unknown to him, had already ordered the campaign (WYM-C040). |
+| WYM-C045, WYM-C110 | Section 4.3 | ("to say now that I have no thought at all of killing you would also be to deceive you"). | ("to say now that I have no thought at all of killing you would also be to deceive you"), though killing them is not his "true intention". |
+| WYM-C045, WYM-C110 | Section 4.3 | At the end, if they do not listen, "我則可以無憾矣" | If they do not listen, Heaven, not he, kills them; at the end "我則可以無憾矣" |
+| WYM-C046 | Section 4.3 | ("use their hesitation to fall on them"). The chief Lan Tianfeng | ("use their hesitation to fall on them"). His columns had moved up the night before. The chief Lan Tianfeng |
+| WYM-C042 | Section 4.3 | ("and that I could not bear"; CW 25; WYM-C042). | ("and that I could not bear"). He prayed to destroy the false at one blow (CW 25; WYM-C042). |
+| WYM-C052 | Section 4.3 | and harder still to keep to that course for long (CW 27; WYM-C052). | and harder still to keep to that course for long. Another letter to Gu tells of repeated orders to attack, his own reluctance and the harm to nearby counties (CW 27; WYM-C052). |
+| WYM-C063 | Section 4.5 | A pupil tells, as a sign of his resolve, that he cut off the ear of a boatman who would not set out (WYM-C063). | A pupil tells that, when the prince's men were hunting him, he cut off the ear of a boatman too afraid to set out (WYM-C063). |
+| WYM-C068 | Section 4.5 | Wang had promised in a public notice that only the chief evildoers would be called to account. | Wang had announced in a public notice that only the chief evildoers would be called to account and those who held out killed. |
+| WYM-C068 | Section 4.5 | They killed residents and looted. The court record speaks of tens of thousands of dead, Wang's pupil and defender Lu Cheng of little more than a hundred, and no number can be established. | The troops killed residents and looted. The court record speaks of tens of thousands of dead, Wang's pupil and defender Lu Cheng of little more than a hundred, all of them resisting, and no number can be established. |
+| WYM-C068, WYM-C069 | Section 4.5 | It adds that several hundred rebels a day were then put to death (WYM-C069). | It adds that several hundred rebels a day were then put to death while soldiers plundered, and that townspeople blamed him for not restraining them (WYM-C069). |
+| WYM-C076 | Section 4.5 | When the ministry pressed for taxes which the throne had just suspended, he told his officials that this made the court break faith with the people. | He first approved quick collection of arrears; when the throne had suspended them and the ministry still pressed, he told his officials that this made the court break faith with the people. |
+| WYM-C078 | Section 4.6 | He also says plainly that he declined only to avoid the disaster that comes of taking the credit of Heaven and of other men (CW 13; WYM-C078). | The first memorial says that he declined only to avoid the disaster that comes of taking the credit of Heaven and of other men, the second that something weighs more than a title (CW 13; WYM-C078). |
+| WYM-C080 | Section 4.6 | that he had approved their argument in his heart, but "不敢公言於朝" | that he had approved their argument in his heart, but, since he would not be believed, "不敢公言於朝" |
+| WYM-C080 | Section 4.6 | to win people over first and then to act (CW 21; WYM-C080). | to win people over first and then to act. The winners' cure, he added, had endangered the patient (CW 21; WYM-C080). |
+| WYM-C086 | Section 4.7 | and to win success by killing the innocent was something he could not bear. He set these people apart | and to win success by killing the innocent was something he could not bear. He argued as much from cost and failed campaigns. He set these people apart |
+| WYM-C088 | Section 4.7 | By his later account he allowed them three months' rest. | By his later account he allowed them three months' rest; ten weeks later they were fighting for him. |
+| WYM-C089 | Section 4.7 | In the same memorial he compares them to deer, which cannot be herded into a hall (WYM-C089). | In the same memorial he compares them to deer, which cannot be herded into a hall but need walls and a keeper (WYM-C089). |
+| WYM-C103, WYM-C095 | Section 4.8 | He does not say that the first assault had been made, or that people of these two places had been accepted (WYM-C103, WYM-C095). | He passes on his officers' claim that offers had only made these bands bolder and that all other hill people had come in, but not that the first assault had been made, or that people of these two places had been accepted (WYM-C103, WYM-C095). |
+| WYM-C104 | Section 4.8 | Whether good faith failed in the report or in the campaign is not clear, and nothing shows | Whether good faith failed in the report, the campaign or the use of the pardoned chiefs is not clear, and nothing shows |
+| none | Section 5 | The reasons given for killing are the safety of others and the refusal or wickedness of those attacked. | The reasons given for killing are orders from above, the safety of others and the refusal or wickedness of those attacked. |
+| WYM-C080, WYM-C073 | Section 6 | The first is not having spoken: before the throne in 1520 (WYM-C073), and on the quarrel over the rites, looking back in 1527 (WYM-C080). | The first is not having spoken before the throne in 1520 (WYM-C073); for his silence on the rites he gave reasons in 1527 (WYM-C080). |
+| WYM-C100 | Section 6 | and a pity that the energies of his life had been spent on it (CW 38; WYM-C100). | and a pity that the energies of his life had been spent on such unimportant things (CW 38; WYM-C100). |
+| WYM-C051 | Section 6 | Each report rests on one devoted source, and nothing contradicts it. | Each report rests on one devoted source, and Wang's memorial has Chi's company then in prison, not dead. |
+| WYM-C059 | Section 7 | Against it stand his allowance that officials or great households might have driven some to robbery, | Against it stand neighbours' reports of killings and seized fields (WYM-C059), his allowance that officials or great households might have driven some to robbery, |
+| none | Section 7 | Luo Qinshun held that Wang's followers mistook innate knowing for heaven's principle, | Luo Qinshun held that Wang and his followers mistook innate knowing for heaven's principle, |
+| none | Section 7 | and gave up the work of mastering themselves (CW 26). | and gave up the work of mastering themselves (CW 26). The *Ming shi* calls the harm real (juan 195). |
+| WYM-C103 | Section 7 | so that nobody could correct the judgment in time (WYM-C103). | so that the throne could not correct the judgment in time (WYM-C103). |
+| none | Section 8 | It is also unknown how much Qian Dehong left out, and whether he left out anything about the wars. | It is also unknown how much Qian Dehong left out besides the war papers that Shen Qiyuan recovered. |
+| WYM-C090 | Section 5 | beside an attack on others for whom no offer is recorded; | beside an attack on others for whom no offer of his is recorded; |
+| WYM-C110, WYM-C090 | Section 6 | where for many people the condition was not met. | where for many people no call of his is recorded. |
+| WYM-C086 | Section 4.7 | whom, he says, everyone wishes to see punished (CW 14; WYM-C086). | whom, he says, everyone wishes to see punished. In November he had told commanders to hold back or, if already advancing, to finish the task (CW 14, 30; WYM-C086). |
+| none | file 06 | They might show whether Qian Dehong left out anything about the wars, and could move R and H. | They might show what else Qian Dehong left out about the wars, and could move R and H. |
+
+The other 18 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 30 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 23 were right, and seven needed other words; four of these would still have misled a reader. The reader also found one fault beside them. The context that directs the study read each change beside the words quoted from the source and entered twelve lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| WYM-C068 | 05 | Wang had announced in a public notice that only the chief evildoers would be called to account | He says Nanchang's defenders refused his notices that only the chief evildoers would be called to account |
+| WYM-C068 | 03 | those who persisted in the revolt would be killed. | those who persisted in the revolt would be killed. A paper of his from the following days says that the city's defenders "[負]固不納" ("relied on their walls and would not take in") his notices, so that his aim, to punish the rebels and calm the people, was not known inside (juan 17, 牌行江西二司安葬寧府宮眷). |
+| WYM-C068 | 02 | Two days earlier he had posted a promise that only the chief evildoers would be punished, and that those who held out would be killed. | Two days earlier he had issued a notice that only the chief evildoers would be punished, and that those who held out would be killed. By a paper of his from the following days the city's defenders would not take in his notices, so that his aim was not known inside (juan 17). |
+| WYM-C076 | 05 | He first approved quick collection of arrears; | His pleas for tax relief unanswered, he approved quick collection of arrears; |
+| WYM-C103, WYM-C095 | 05 | and that all other hill people had come in | and that all hill people outside the gorge had come in |
+| WYM-C063 | 02 | Huang Wan reports that a boatman who was afraid of the prince's men had his ear cut off and that an attendant stayed | Huang Wan reports that Wang cut off the ear of a boatman who was too afraid of the prince's men to set out, and that an attendant stayed |

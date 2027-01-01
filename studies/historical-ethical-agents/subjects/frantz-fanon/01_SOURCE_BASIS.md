@@ -13,7 +13,7 @@ canonical_home: studies/historical-ethical-agents/subjects/frantz-fanon/01_SOURC
 
 # Frantz Fanon: source basis
 
-This file records what survives, who made it, what was opened and what was not. Readings are in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md). Numbered claims are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). The file was corrected after the independent audit. Part C of [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md) lists what was changed and why. Parts D and E do the same for the closing check and the second check.
+This file records what survives, who made it, what was opened and what was not. Readings are in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md). Numbered claims are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). The file was corrected after the independent audit. Part C of [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md) lists what was changed and why. Parts D and E do the same for the closing check and the second check, and Part J for the reading of the whole monograph.
 
 ## 1. Identity and scope
 
@@ -65,7 +65,7 @@ The introduction to *L'An V* raises a separate question. It is signed July 1959 
 
 Twenty-one pieces from *El Moudjahid* (September 1957 to January 1960), one of them in three parts, stand in FAN-S04. FAN-S10 (pp. 9-10) counts twenty-two. It says that his wife identified them, that his publisher collected them after his death, and that the paper wished to appear as a collective work. No source used here gives a proof for each piece.
 
-Three facts bear on how safe the list is. In Rome in 1961 he is said to have claimed the series on the French left (FAN-S11), so that series does not rest on his widow alone. The paper moved to Tunis only with its eleventh number, and Bendana dates his articles from November 1957 (FAN-S10, p. 9), so the two pieces of no. 10, among them the one on Melouza, are less safe than the rest. A phrase of his was also cut before it went to press (FAN-S11), so the printed words were not his alone.
+Three facts bear on how safe the list is. In Rome in 1961 he is said to have claimed the series on the French left (FAN-S11), so that series does not rest on his widow alone. The paper moved to Tunis only with its eleventh number, and Bendana dates his articles from November 1957 (FAN-S10, p. 9), so the two pieces of no. 10, among them the one on Melouza, are less safe than the rest. Fanon's zeal often had to be toned down, and a phrase of his was cut before it went to press (FAN-S11), so the printed words were not his alone.
 
 These texts are used on four conditions.
 
@@ -174,6 +174,7 @@ Access grades are those of the method. "Family" names the group whose testimony 
 | FAN-S34 | George Ikkos, "European madness 1910-1980", a review of Alastair Morgan, *Continental Philosophy of Psychiatry: The Lure of Madness* | SC | VIA for Morgan and for the paper of 1953 | [*BJPsych Bulletin* 48/6 (2024), pp. 359-363](https://doi.org/10.1192/bjb.2023.79), CC BY 4.0 | British psychiatrists |
 | FAN-S35 | Marie Moïse, *Non ancora donna, non del tutto uomo*, thesis in philosophy, universities of Toulouse and Padua, 2021 | SC | VIA for Makward, Arnold, and Cottias and Dobie | [HAL copy](https://theses.hal.science/tel-03957314v1), in Italian, cited by the page of the file | Feminist philosophers |
 | FAN-S36 | Andrea Brazzoduro, review of Claire Mauss-Copeaux, *Algérie, 20 août 1955* | SC | VIA for Mauss-Copeaux | [*Histoire Politique*, online 28 July 2011](https://doi.org/10.4000/11ndu) | Historians of the war |
+| FAN-S37 | *El Moudjahid*, no. 24, 29 May 1958, front page | P2 | ORIGINAL, from a facsimile of that page | [French Wikipedia, file page](https://fr.wikipedia.org/wiki/Fichier:El_Moudjahid_Num%C3%A9ro_24_-_29_Mai_1958.jpg), marked there as out of copyright under Algerian law; the same term of fifty years holds in Tunisia, where it was printed | FLN |
 
 **Shatz** reviews the collected writings and draws on Cherki, Harbi, David Macey's biography, Simone de Beauvoir and letters. He is the open route to several texts that could not be opened. What he reports from them is graded VIA. His own judgments, such as what Fanon was in a position to know, are a historian's inferences.
 
@@ -191,7 +192,7 @@ Access grades are those of the method. "Family" names the group whose testimony 
 
 **English translations.** File 02, section 2.7, reports what FAN-S11 and FAN-S14 say about the older English versions. No English translation of Fanon's books is used as a source (section 8). Phrases from letters and papers that are given only in English come through FAN-S11 or FAN-S14 and are graded VIA.
 
-**Extent of reading.** FAN-S11, S22, S27 and S28 were read whole. FAN-S12, S13, S18, S19, S20, S21, S23, S24, S29, S30 and S31 were read in the passages cited and around them. Of FAN-S32 only the archive's written records were read. The films were not viewed. FAN-S33 (parts 1 and 4) and FAN-S36 were read whole. FAN-S34 was read in the pages on Fanon, and FAN-S35 only at pp. 41-43 and 94-97 of the file.
+**Extent of reading.** FAN-S11, S22, S27 and S28 were read whole. FAN-S12, S13, S18, S19, S20, S21, S23, S24, S29, S30 and S31 were read in the passages cited and around them. Of FAN-S32 only the archive's written records were read. The films were not viewed. Of FAN-S37 only the front page was seen, in facsimile. FAN-S33 (parts 1 and 4) and FAN-S36 were read whole. FAN-S34 was read in the pages on Fanon, and FAN-S35 only at pp. 41-43 and 94-97 of the file.
 
 ## 5. Parties and witness families
 
@@ -254,7 +255,7 @@ Nothing was bypassed. Each refusal was noted and another open copy sought.
 - On Melouza: *Le Monde* of 1 June 1957, whose headline speaks of a first account and of three hundred dead; Philippe Gaillard, *L'alliance* (2009); Jacques Simon, *Le massacre de Melouza* (2006); and the television series of 1991 by Benjamin Stora and others. A French Wikipedia article, the only page read, says that the FLN's command in Kabylia held an inquiry and suspended an officer in October 1957, and that Saïd Mohammedi said on television in 1991 that he had given the order.
 - John Marcum, *The Angolan Revolution*, vol. 1 (1969), and Mário Pinto de Andrade's testimony of 1982.
 - The speech "Pourquoi nous employons la violence" (Accra, April 1960), which is in later editions of *L'An V* and not in the edition read.
-- *El Moudjahid* in the reprint of 1962, above all the number of May 1958 that is said to carry the announcement of Abane's death.
+- *El Moudjahid* in the reprint of 1962, above all the inside of no. 24, of 29 May 1958, whose front page announces Abane's death (FAN-S37).
 
 ## 10. Sampling and limits
 

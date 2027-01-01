@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/lyndon-b-johnson/04_I
 
 # Lyndon B. Johnson: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 Units audited: `hist:lyndon-b-johnson@public-career-1937-1969` (HA) and `hist:lyndon-b-johnson@presidency-1963-1969` (HP). The auditor and the researcher are separate contexts of one model family. This is not specialist or human review.
 
 # Part A. Reading made before the dossier was opened
@@ -981,3 +983,80 @@ The other twelve changes concern precision, such as a missing date, a pronoun or
 - LBJ-C078, note on I in the ledger: that food was held partly to press for reform of farming.
 
 Five of the 100 claims (5 per cent) still carry wording that only its writer has read: LBJ-C029, LBJ-C051, LBJ-C074, LBJ-C086 and LBJ-C098. After Part L there were eight. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part N. Check of the comparison, 1 January 2027
+
+The dossiers were read side by side for the [comparison](../../HISTORICAL_COMPARISON.md), and two readers checked it against the ledgers and, where they doubted, at the sources. The first found that file 06 uses LBJ-C025 under P, while the entry did not name that question. A line was added to the entry. The second opened the page (Visser-Maessen, p. 102) and confirmed it.
+
+| Place | It said | It says |
+| --- | --- | --- |
+| LBJ-C025, lines on the questions | lines on R, C and H | also on P: He named the exclusion of Black citizens from voting as wrong, in a sentence that used a demeaning word for them. |
+
+No grade changed. Five of the 100 claims still carry wording that only its writer has read, the same as after Part M.
+
+## Part O. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 16 changes. A second reader judged each beside the ledger: eleven accepted, three worded anew, two rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| LBJ-C043, LBJ-C044 | In July 1965 he named the diving board and stepped off. | In July 1965 he asked whether Westmoreland's troop request did not mean a new war, and approved it. |
+| LBJ-C070 | Young joined two of them | Andrew Young joined two of them |
+
+The other twelve concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part P. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings LBJ-C012 was sound; LBJ-C077 and LBJ-C088 had small faults. The sentence was sound. Five changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** Two readers new to the dossier compared all 771 sentences of file 05 with the ledger entries behind them and with the sources around each quotation, and proposed 90 changes. Another reader, also new, judged each of them at its source: 65 accepted, 19 worded anew, six rejected, 15 added. The context that directs the study read what the judge had worded and entered all 99 by program: 55 in file 05, 17 in file 03, 17 in file 02, 5 in file 06, 5 in file 01. Through them the monograph grew by 279 words.
+
+By the judge's decision 60 changes mend wording that would have misled a reader. The table gives those in file 05. Another 28 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| LBJ-C009 | Section 4.2 | No paper read here ties a request or a payment from gas or power interests to Johnson's vote (LBJ-C009, disputed). | Gas producers testified against Olds at Johnson's hearings, and by Caro's account oil and gas interests funded his career. No paper read here ties a private request or a payment from gas or power interests to Johnson's vote (LBJ-C009, disputed). |
+| LBJ-C037 | Section 5 | "We are there because we have a promise to keep." He offered unconditional talks and a billion dollars for the development of the Mekong. | "We are there because we have a promise to keep." Others, he added, relied on America, and the fighting would otherwise spread. He offered unconditional talks and a billion dollars for the development of Southeast Asia. |
+| LBJ-C028 | Section 6.2 | at White House request, officially to help guard the president and prevent disorder. They went beyond that. Through wiretaps, microphones and informants his staff received | at White House request (Johnson's own, says a Bureau memorandum), officially to help guard the president and prevent disorder. They went beyond that. Through wiretaps, microphones and informants the White House received |
+| LBJ-C027 | Section 6.2 | Hamer said, "we didn't come all this way for no two seats". | The challengers voted no. Hamer said, "we didn't come all this way for no two seats". |
+| LBJ-C029 | Section 6.5 | though apparently "reduced somewhat in 1966 and 1967". | though apparently "reduced somewhat in 1966 and 1967". By spring 1965, Moyers testified, Johnson "seemed satisfied" that the charge of Communist influence was unfounded, but, fearing embarrassment to himself and the movement, let the investigation run. |
+| LBJ-C099 | Section 6.5 | The King Institute adds that after King's speech against the war in April 1967 he had his press secretary pass | The King Institute says that he long deflected Hoover's criticisms of King, but after King's speech against the war in April 1967 had his press secretary pass |
+| LBJ-C007 | Section 4.2 | said that he had never found proof. What is certain is | said that he had never found proof. The historian Lewis Gould inferred "some understanding" between Johnson's people and the local bosses, who had once favoured his opponent. What is certain is |
+| LBJ-C036 | Section 7.1 | "What in the hell is Vietnam worth to me?" A moment later he added: | "What in the hell is Vietnam worth to me? ... What is it worth to this country?" A moment later he added: |
+| LBJ-C042 | Section 7.3 | Humphrey was then shut out of discussions on Vietnam for about a year. | Humphrey was then shut out of all but formal dealings on Vietnam for about a year. |
+| LBJ-C042 | Section 10 | Eight months later the same man was shut out of discussions on the war (LBJ-C042). | Eight months later the same man was largely shut out of discussions on the war (LBJ-C042). |
+| LBJ-C043 | Section 7.4 | Johnson also gave his own sense of the choice: "Right now I feel it would be | On the first morning Johnson had asked to study "all other courses" and added: "Right now I feel it would be |
+| LBJ-C002 | Section 3 | Maury Maverick of San Antonio voted for an anti-lynching bill in 1937, and Robert Ewing Thomason | Maury Maverick of San Antonio, defeated in 1938, voted for an anti-lynching bill in 1937. No Texan did so in 1940. Robert Ewing Thomason |
+| LBJ-C076 | Section 6.4 | He called the report thorough, said "We did not agree | He praised the report without naming its findings on white responsibility, said "We did not agree |
+| LBJ-C050 | Section 7.5 | are about 970,000 and 1.7 million. | are about 970,000, which its authors think too low, and 1.7 million. |
+| LBJ-C100 | Section 7.5 | They did not "accuse anyone of deliberate cruelty". | They blamed American policy for the refugees, but did not "accuse anyone of deliberate cruelty". |
+| LBJ-C053 | Section 7.5 | "Anything I do, there's going to be more killing" (LBJ-C053). | "Anything I do, there's going to be more killing". A film quotes him: unlike McNamara, he "never felt like a murderer" (LBJ-C053). |
+| LBJ-C048 | Section 7.6 | Three reasons appear for these limits: the danger of a wider war, a belief that the war was being won, and concern for civilians. | Four reasons appear for these limits: the danger of a wider war, a belief that the war was being won, concern for civilians, and American losses. |
+| LBJ-C066 | Section 7.7 | found him "the most sympathetic of all of the people in the entourage". Other remarks | found him "the most sympathetic of all of the people in the entourage", but unwilling to be "the first president to lose a war". Other remarks |
+| LBJ-C060 | Section 7.7 | The speech told Americans that they could be proud of what the war had made possible in Asia (LBJ-C060). | The speech told Americans that they could be proud of what he said the war had made possible in Asia. For Indonesia the CIA had found no evidence of this; the State Department had affirmed it (LBJ-C060). |
+| LBJ-C057 | Section 8.2 | and money for an anti-Communist group (LBJ-C057). No document read shows that Washington ordered it. | and money for an anti-Communist group. An embassy officer passed on names of Communist leaders (LBJ-C057). No document read shows that Washington ordered the killing. |
+| LBJ-C057, LBJ-C058 | Section 11 | Radios and medicines for the Indonesian army, and money for an anti-Communist group, in late 1965 | Radios and medicines for Indonesia's army, money for an anti-Communist group, names of Communist leaders, late 1965 |
+| LBJ-C058, LBJ-C095 | Section 8.2 | What Johnson was sent can be stated fairly exactly. The daily briefs prepared for him were released with deletions, | What the daily briefs prepared for Johnson said can be stated fairly exactly. They were released with deletions, |
+| LBJ-C058 | Section 8.2 | He did not cause these deaths, and by the time he was given a number | Nothing read shows that he caused these deaths, and by the time he was given a number |
+| LBJ-C078 | Section 8.3 | "unilaterally, without substantial contributions from Canada, Australia, and France" (d396). | "unilaterally, without substantial contributions from Canada, Australia, and France" (d396). In December he put off relief for millions of children and mothers (d403). |
+| LBJ-C090 | Section 9 | "President Johnson was after this all the time" (LBJ-C090†). | "President Johnson was after this all the time". In response Helms set up a CIA office on American dissenters (LBJ-C090†). |
+| LBJ-C062 | Section 9 | The proof was incomplete, secret sources would have been exposed, and he expected to be accused of meddling (LBJ-C062). | The proof was incomplete, secret sources would have been exposed, it was judged too late to matter much, and he expected to be accused of meddling (LBJ-C062). |
+| LBJ-C063 | Section 9 | and that a halt so late "will look awful suspicious" (LBJ-C063). | and that a halt so late "will look awful suspicious". He announced it five days before the vote, when Hanoi accepted terms (LBJ-C063). |
+| LBJ-C087 | Section 9 | told it to check calls made from the aircraft of the vice president-elect, Spiro Agnew. | told it to check calls made from the campaign aircraft of Spiro Agnew, now vice president-elect, for a link to Saigon. |
+| LBJ-C070 | Section 12 | An account of him as a man of ambition alone cannot explain these. | These tell against an account of him as a man of ambition alone. |
+| LBJ-C013, LBJ-C071 | Section 12 | In public he said nothing of either. | No public text read here says either. |
+| none | Section 14 | with power revealing which was stronger. | with office turning the ruthlessness to "wonderful ends" (LBJ-S45, p. 45). |
+| LBJ-C054 | Section 8.1 | In his address of 2 May he said openly that the American nations would "not permit the establishment of another Communist government in the Western Hemisphere". | On 2 May he ordered in 6,500 more men and said openly that the American nations would "not permit the establishment of another Communist government in the Western Hemisphere" (LBJ-C054). |
+
+The other 39 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 34 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 27 were right, and seven needed other words; two of these would still have misled a reader. The reader also found four faults beside them. The context that directs the study read each change beside the words quoted from the source and entered 14 lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| LBJ-C090 | 05 | The agency wrote to him in November 1967 that it "could find no evidence | The agency wrote to Johnson in November 1967 that it "could find no evidence |
+| LBJ-C090 | 02 | The CIA wrote to him in November 1967 that it had found no evidence | The CIA wrote to Johnson in November 1967 that it had found no evidence |

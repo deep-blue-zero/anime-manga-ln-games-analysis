@@ -4,7 +4,7 @@ artifact_id: HEA-ARCHITECTURE
 artifact_type: synthesis_architecture
 scope: HISTORICAL_CORPUS_ARCHITECTURE
 generation: HEA-V1
-version: "1.1"
+version: "1.2"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -21,9 +21,9 @@ This document says where historical evidence goes, what depends on what, and whe
 
 The corpus exists to support ethical comparison that a historian or philosopher could check. Its dossiers must be worth reading by someone who never looks at a PACTRIH score. The [PACTRIH study](../pactrih-ethical-topology/README.md) keeps the constructs, the published dataset and the atlas. This study keeps the history. Nothing here is a second copy of a score, and a PACTRIH score is never evidence here.
 
-**Why a separate root.** Three practical reasons favour one over a folder inside PACTRIH. The recurring PACTRIH assessor shares its branch with any other work on that study, and the two may not proceed at once, so months of historical research would block it. A project-wide evaluation hold is declared per registered root, and this study needs one. Research here carries no score, so it can be reviewed and merged without passing through the paths reserved for score releases.
+**Why a separate folder.** PACTRIH has a recurring assessor, and months of historical research on the same branch would block that work. Research here carries no score, so it can be merged without the controls for scores.
 
-**In scope:** the 23 people in the [subject registry](registry/subjects.jsonl). **Out of scope:** fictional characters, factions, living persons, the proposed New Testament project, and any new subject without the owner's authorization.
+**In scope:** the 23 people in the [subject registry](registry/subjects.jsonl). **Out of scope:** fictional characters, factions, living persons, and any new subject without the owner's authorization. An authorized person first gets a line in the registry and in the [matrix](RESEARCH_MATRIX.md).
 
 ## 2. Layout and responsibilities
 
@@ -33,25 +33,35 @@ The corpus exists to support ethical comparison that a historian or philosopher 
 | `HISTORICAL_RESEARCH_METHOD.md` | How sources are read and claims are made | Versioned |
 | `HISTORICAL_SYNTHESIS_ARCHITECTURE.md` | This document | Versioned |
 | `HISTORICAL_ASSESSMENT_PROTOCOL.md` | Eligibility, independent scoring and correction. Draft until adopted | Versioned |
+| `HISTORICAL_READING_PROCEDURE.md` | How a person is described on the seven questions without numbers. Draft until the owner allows it | Versioned |
+| `HISTORICAL_COMPARISON.md` | What the dossiers show when they are read together. No scores and no ranking | Written once all dossiers are closed |
 | `registry/subjects.jsonl` | One line per person: names, dates, units considered, link to an inherited dataset row, stage reached | Mutable; IDs permanent |
 | `governance/OWNER_DECISIONS.md` | Decisions only the owner can make, with consequences | Mutable |
-| `governance/METHOD_QUESTIONS.md` | Construct and method ambiguities the evidence exposes | Append, then resolve in place |
+| `governance/PROPOSED_SCORING_RULES.md` | Full wording of two rules for scores that the owner is asked about (D7 and D9). Draft until the owner decides | Versioned |
+| `governance/METHOD_QUESTIONS.md` | Construct and method ambiguities the evidence exposes, and who settles each | Append, then resolve in place |
+| `governance/METHOD_REVIEW_*.md` | Reviews of the method and the draft protocol by separate contexts, and the responses | Fixed once written |
+| `governance/READING_DRY_RUN.md` | The trial of the reading procedure on an invented person, with the text that came out of it | Fixed once written |
+| `governance/TESTS_OF_THE_CHECKS.md` | How far the checks can be trusted | Mutable |
+| `governance/NAMES.md` | Each person's name compared with a library's list | Mutable |
+| `LEGACY_REVIEW_REGISTER.md`, `CANDIDATE_REGISTER.md` | For the eight inherited rows and the 15 new people: what the evidence could support and what is missing | Mutable. The integrator enters a change by hand, from files 06 |
+| `CROSS_MODEL_HANDOFF.md` | Which people could serve as test cases elsewhere, and how each has been exposed | Mutable. The integrator enters a change by hand |
 | `governance/EXPANSION_PLAN.md` | Later subjects and coverage gaps | Mutable |
 | `RESEARCH_MATRIX.md` | Subjects against units, sources, audit and readiness | Mutable |
 | `subjects/<slug>/` | One dossier per person | See below |
 
-Each dossier has six files.
+Each dossier has six files, and a seventh for a reading in words where the owner allows one ([D2](governance/OWNER_DECISIONS.md#d2-first-part-readings-in-words)).
 
 | File | Responsibility | `artifact_type` |
 | --- | --- | --- |
 | `01_SOURCE_BASIS.md` | Identity and scope, source records and criticism, witness families, access gaps | `historical_source_basis` |
 | `02_SOURCE_READINGS.md` | Chronology, readings of texts and records, decision episodes, competing accounts | `historical_source_reading` |
 | `03_EVIDENCE_LEDGER.jsonl` | Material claims with locators, contrary evidence and revision history | — |
-| `04_INDEPENDENT_AUDIT.md` | The auditor's own observations, findings and their resolution | `historical_audit` |
+| `04_INDEPENDENT_AUDIT.md` | In parts, in the order of the work: the auditor's own reading, the findings, their resolution, the closing check, and each later check or reading | `historical_audit` |
 | `05_MONOGRAPH.md` | Integrated historical and intellectual argument | `historical_monograph` |
 | `06_READINESS.md` | What the evidence can support, by unit and construct, and what would change that | `historical_readiness` |
+| `07_READING_IN_WORDS.md` | What the person did on each axis, without numbers or words of level, under the [reading procedure](HISTORICAL_READING_PROCEDURE.md) | `historical_reading_in_words` |
 
-No empty file is created in advance. A dossier appears when its research begins.
+No empty file is created in advance. A dossier appears when its research begins, and takes its layout from a closed one, for example [Ashoka](subjects/ashoka/01_SOURCE_BASIS.md).
 
 ## 3. Source model
 
@@ -62,40 +72,52 @@ Sources are texts, inscriptions, recordings and official records in public archi
 ## 4. Order of work
 
 ```text
-source basis ──> readings + ledger ──> independent audit ──> monograph ──> readiness record
-                                                                              │
-                                      adopted assessment protocol ────────────┤
-                                                                              v
-                               eligibility screening ──> two blind scorers ──> integrator
-                                                                              │
-                              legacy vectors opened only here ────────────────┤
-                                                                              v
-                                                       PACTRIH release PR, merged by the owner
+source basis ──> readings + ledger ──> independent audit ──> monograph + readiness record
+                                                                      │
+                                                                      v
+                                          closing check ──> readers of what was changed ──> readers of files 06 and 05
+                                                                      │
+                                                                      v
+                                                               closed dossier
+                                                                      │
+              owner's decisions, trials, adopted protocol ────────────┤
+                                                                      v
+        two screeners ──> evidence packet ──> packet checker ──> two scorers ──> adjudicator
+                                                                      │
+                                                                      v
+                                                            judgments sealed and published
+                                                                      │
+                              inherited values opened only here ──────┤
+                                                                      v
+                                               PACTRIH release PR, merged by the owner
 ```
 
 - The audit begins before the auditor sees the readings, as the method's Section 9 requires.
-- A monograph is written only from audited claims. An unaudited claim is labelled.
+- A monograph is written from audited claims. A claim added while it is written is marked `NOT_AUDITED` in the ledger, and with a dagger in the monograph, until a check has opened it.
 - A dossier can be published before anyone is scored, and may never lead to a score.
-- Cross-subject comparison waits until the dossiers it uses are audited.
+- A reading in words (file 07) can follow a closed dossier as soon as the owner allows it. It does not wait for what numbers need: descriptions of the levels, trials, and changes to the PACTRIH tools.
+- Cross-subject comparison waits until the dossiers it uses are closed.
 
 ## 5. Reading contract
 
-This is not a serial narrative with units that must be admitted in order. The working unit is one person's bounded source corpus. Within it, evidence is ordered by date, and later reports about earlier events are marked as such. The repository's prospective-prediction rules do not apply, because there is no unread ending to protect. The independence rules do.
+The working unit is the set of sources on one person. Within it, evidence is ordered by date, and later reports about earlier events are marked as such. The repository's rules for reading a story in order, without knowing its end, do not apply. Its rules that readers work independently do.
 
-The initiation gate still applies in substance: a method, this architecture, an entrypoint and the day-one records exist before the first dossier. The narrative lock stays `CLOSED`, because no narrative source is admitted. The entrypoint records a separate `historical_research` state.
+The repository lets a project start only when a method, an architecture, an entrypoint and the first records exist. They existed before the first dossier. Its lock on reading stories stays `CLOSED`, because none is read here. The entrypoint records a separate `historical_research` state.
 
 ## 6. Execution
 
-| Lane | Reasoning class | Duty | Must not see |
+| Lane | [Reasoning class](../../governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md#2-stable-reasoning-classes) | Duty | Must not see |
 | --- | --- | --- | --- |
-| Research | `SUBSTANTIVE_ANALYSIS` | Files 01–03 | Legacy vectors, atlas descriptions, draft rubrics |
+| Research | `SUBSTANTIVE_ANALYSIS` | Files 01–03 | Published PACTRIH numbers, atlas descriptions, draft rubrics |
 | Audit | `SUBSTANTIVE_ANALYSIS` | File 04 | The same, and files 01–03 until its own observations are written |
 | Synthesis | `DEEP_SYNTHESIS` | Files 05–06, ledger corrections | The same |
-| Closing check | `SUBSTANTIVE_ANALYSIS` | Part D of file 04 | The same |
-| Eligibility, scoring, adjudication | `PREMIUM_QUALITY_FIRST` | As the adopted assessment protocol says | As that protocol says |
-| Integrator | `DEEP_SYNTHESIS` | Method, registry, matrix, cross-subject questions, acceptance | Legacy vectors, until independent judgments are sealed |
+| Closing check, and each further check | `SUBSTANTIVE_ANALYSIS` | A new part at the end of file 04, with corrections in the other files | The same |
+| Sorter of the corrections, two readers of file 06, two editorial readers | `SUBSTANTIVE_ANALYSIS` | As Sections 9 and 14 of the method say | The same |
+| Source-rights repair | `SUBSTANTIVE_ANALYSIS` | Moves claims to lawful copies or takes them out. A new reader then tests every changed claim | The same |
+| Screeners, packet checker, scorers, adjudicator | `PREMIUM_QUALITY_FIRST` | As the assessment protocol says. None of them has worked on that person or on that protocol before | As that protocol says |
+| Integrator | `DEEP_SYNTHESIS` | Method, registry, matrix, cross-subject questions, acceptance | The old numbers of the eight inherited rows, until independent judgments are sealed. It has been told those of row 95, so another context prepares that packet ([register](LEGACY_REVIEW_REGISTER.md)) |
 
-Each lane is a separate execution context. This arrangement serves [topology Section 4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#41-multi-agent-source-reading): the research lane is the principal, and the audit lane combines source-grounded contribution with critical review. A subject with a large archive or several languages may get a second research or audit context. The audit file records the contexts actually used.
+Each lane is a separate execution context. This follows the repository's rule on [reading by several agents](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#41-multi-agent-source-reading). A subject with a large archive or several languages may get a second research or audit context. The audit file records the contexts actually used.
 
 Lanes write only their own dossier files. Shared files are written by the integrator alone.
 
@@ -103,8 +125,8 @@ Lanes write only their own dossier files. Shared files are written by the integr
 
 | Change | Route |
 | --- | --- |
-| Wrong locator, date or quotation | Correct the ledger line, keep the old wording in `revision`, and fix the monograph in the same change |
-| New evidence changes a claim | The same, using `PRESERVE`, `STRENGTHEN`, `REVISE`, `DOWNGRADE`, `REJECT` or `OPEN` |
+| Wrong locator, date or quotation | Correct the ledger line, keep the old wording in `revision`, and fix files 02, 05 and 06 in the same change |
+| New evidence changes a claim | The same |
 | A unit's boundary was wrong | New unit ID. The old one stays in the registry with the reason |
 | Evidence already used for a score changes | Evidence review under the assessment protocol. No score moves by itself |
 | The method changes | New version, with a note on which dossiers used the old one |
@@ -114,32 +136,23 @@ Lanes write only their own dossier files. Shared files are written by the integr
 1. **Researched:** files 01–03 complete.
 2. **Audited:** file 04 complete, each finding answered.
 3. **Integrated:** files 05–06 complete and checked against Section 13 of the method.
-4. **Closed:** the closing check in Section 9 of the method is done, its corrections are made, and the registry states which units the evidence supports.
-5. **Assessed:** only under the adopted protocol.
-6. **Published:** a score is published only by the owner's merge of a PACTRIH release.
+4. **Closed:** the closing check and the further readings in Section 9 of the method are done, no more than one claim in ten carries wording that only its writer has read, and the registry gives each unit one of the statuses listed in the [matrix](RESEARCH_MATRIX.md#units).
+5. **Assessed in numbers:** only under the adopted protocol.
+6. **Score published:** only by the owner's merge of a PACTRIH release.
 
-"Research complete", "eligible", "assessed" and "published" are different states and are never used for one another.
+None of these six names is used for another.
 
 ## 9. Responsibility matrix
 
-| Dimension | Captured in | Cumulative home | Final destination |
-| --- | --- | --- | --- |
-| Source authority and transmission | 01 | 01 | Monograph, on evidence |
-| Chronology and decisions | 02 | 03 | Monograph |
-| Articulated thought | 02 | 03 (`AT` units) | Monograph |
-| Conduct toward others | 02 | 03 (`HA` and `HP` units) | Monograph and readiness |
-| Affected people's evidence | 01, 02 | 03 | Monograph |
-| Scholarly disagreement | 01, 02 | 03 (`contrary`) | Monograph |
-| Construct ambiguity | 06 | `governance/METHOD_QUESTIONS.md` | Protocol revision or the shared-rubric project |
-| Cross-subject comparison | — | Opened after Milestone 2 | Comparative synthesis |
+Section 2 says where each finding stands. An ambiguity in a construct, noted in file 06, goes on to `governance/METHOD_QUESTIONS.md`, and from there to the protocol or to the shared-rubric project.
 
 ## 10. Neighbouring agents
 
 - **PACTRIH assessor.** The entrypoint declares an evaluation hold over the whole study, so its queue leaves these subjects out. Its protocol also excludes historical people. It must not ingest these files.
 - **Reconstruction evaluator.** The same hold applies.
-- **Character discovery agent.** A hold does not affect discovery, and these people are not characters. The owner is asked to exclude the root ([decision D5](governance/OWNER_DECISIONS.md#d5-keep-character-agents-out)).
+- **Character discovery agent.** A hold does not affect discovery, and these people are not characters. The owner is asked to exclude the root ([decision D5](governance/OWNER_DECISIONS.md#d5-character-agents)).
 - **Shared-rubric project.** Its drafts are not read or used here. Construct questions go to [method questions](governance/METHOD_QUESTIONS.md), marked with the subjects that exposed them, so those subjects are not later presented as unseen test cases.
 
 ## 11. Amendment
 
-Add a file type or ledger only when a dimension recurs across several subjects and has no home here. Record the change in the entrypoint.
+Add a file type or ledger only when a kind of finding recurs across several subjects and has no home here. Record the change in the entrypoint.

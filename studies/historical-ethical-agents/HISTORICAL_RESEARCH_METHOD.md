@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-RESEARCH
 artifact_type: analytical_method
 scope: SOURCE_CRITICAL_HISTORICAL_RESEARCH
 generation: HEA-V1
-version: "1.9"
+version: "1.10"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -15,13 +15,17 @@ canonical_home: studies/historical-ethical-agents/HISTORICAL_RESEARCH_METHOD.md
 
 # Historical research method
 
-This method governs how the study reads sources about real people and what it may claim from them. It contains no scores and no scoring rule. Rating is governed by the separate [assessment protocol](HISTORICAL_ASSESSMENT_PROTOCOL.md), which is a noncurrent draft until the owner adopts it. Where the results go is set by the [synthesis architecture](HISTORICAL_SYNTHESIS_ARCHITECTURE.md).
+This method governs how the study reads sources about real people and what it may claim from them. It contains no scores and no scoring rule. Rating is governed by the separate [assessment protocol](HISTORICAL_ASSESSMENT_PROTOCOL.md), which is a draft and not in force until the owner adopts it. Each person has a *dossier* of six files: 01 source basis, 02 readings, 03 evidence ledger, 04 audit, 05 monograph, 06 readiness. The [synthesis architecture](HISTORICAL_SYNTHESIS_ARCHITECTURE.md) says what goes where.
 
-**Governing principle.** A historical person is known only through records that somebody had reasons to make, keep and copy. Every claim therefore says what the record is, what it can establish, and what would change the reading.
+**Governing principle.** A historical person is known only through records that somebody had reasons to make, keep and copy. Every claim therefore says what the record is and what it can establish.
+
+**Who does the work.** Language models of one family do the research, the writing and every check. Each step is done in a separate session with a task of its own, and every session already knows the person's reputation. This method calls such a session a *context*. Where it speaks of a researcher, writer, reader, checker, auditor or reviewer, it means one too, and the *integrator* is the session that directs the study.
+
+**The seven questions.** The evidence is sorted by the seven questions of PACTRIH, another study in this repository, which describes fictional characters and real people by *profiles* and shows these in an *atlas*. A question is also called an *axis* or a *construct*. P: persons who matter in themselves. A: others' consent, refusal and self-direction. C: norms, promises and duties kept at a cost. T: ends beyond self and circle. R: examining own fault and premises. I: people as means. H: inflicting or accepting serious harm.
 
 ## 1. Analysis units
 
-Four units are kept apart. A dossier may hold several. None is silently converted into another.
+Four units are kept apart. A fifth entry, the *address*, is only a place for claims about scattered texts. A dossier may hold several units. None is silently converted into another.
 
 | Unit | Code | What it is about | Can it become an atlas profile? |
 | --- | --- | --- | --- |
@@ -29,8 +33,9 @@ Four units are kept apart. A dossier may hold several. None is silently converte
 | Historical phase | `HP` | A historical agent restricted to one role or period | Candidate, under the phase test below |
 | Articulated thought | `AT` | Claims, arguments and prescriptions in a bounded set of texts | No. A separate model would be needed |
 | Historical representation | `HR` | A bounded textual portrayal of a person | No |
+| Address | `AT` with the status `ADDRESS_ONLY` | Scattered or disputed texts that are not one body of thought | No. Nothing is judged from it |
 
-Socrates is the plainest case. Plato's Socrates in the *Apology*, Xenophon's Socrates in the *Memorabilia* and Aristophanes' Socrates in the *Clouds* are three `HR` units. What can be recovered about the man tried in 399 BCE is an `HA` question, and it may have a much thinner answer than any of the three. A witness too slight for a unit of its own, such as a hostile remark in a rival's book, is named in a claim on the `HA` unit or on the portrait that it disputes.
+Socrates is the plainest case. Plato's Socrates in the *Apology*, Xenophon's Socrates in the *Memorabilia* and Aristophanes' Socrates in the *Clouds* are three `HR` units. What can be recovered about the man tried in 399 BCE is an `HA` question, and it may have a much thinner answer than any of the three. A chronicle or legend that tells a connected story of the person gets an `HR` unit of its own. What it reports may also serve, as one witness, for claims on the `HA` unit. A witness too slight for a unit, such as a hostile remark in a rival's book, is named in a claim on the `HA` unit or on the portrait that it disputes.
 
 **Principles are evidence, not conduct.** What a person argued is evidence of what they argued, and sometimes of what they valued. It is not evidence that they acted on it. The reverse also holds: missing evidence of conduct limits the `HA` unit and leaves the `AT` unit intact.
 
@@ -42,7 +47,15 @@ Socrates is the plainest case. Plato's Socrates in the *Apology*, Xenophon's Soc
 
 A phase is never opened to add rows or to isolate a person's best or worst years. The dossier says which phases were considered and rejected.
 
-**Identifiers.** `hist:<person-slug>` names the person. `hist:<person-slug>@<unit-slug>` names a unit, for example `hist:lyndon-b-johnson@presidency-1963-1969`. IDs are recorded once in [the subject registry](registry/subjects.jsonl) and never reused.
+A difference in the record is not a difference in the choices. Years for which independent witnesses happen to survive are described in a sentence of the monograph, and they are not a phase. Where one unit joins positions of very different power, every sentence about conduct names the period that it belongs to.
+
+**What an `AT` unit may hold.** It is one work, or one corpus that its author or its transmission holds together. What is left over from twenty years of writing of several kinds is not a body of thought. Like disputed chapters, letters and occasional pieces, it may be given an address. Where a claim about one work has a parallel in another work of the same author, `limits` names it as a parallel. Where one title has had two texts, such as a report in a magazine and the book made from it, the claim names the version.
+
+**Writing that is an act.** An unsigned article for a movement, an order or a letter that gives somebody an instruction is conduct, and belongs to the `HA` unit. One inscription can hold both: its orders, gifts and reported acts belong to `HA`, its teaching to `AT` ([example](subjects/ashoka/01_SOURCE_BASIS.md#21-can-at-and-ha-be-kept-apart)). The readiness file says so where it also states a doctrine. Talk reported in a memoir, a letter or a diary belongs to the person, even where it states a doctrine, and it does not settle what a printed text means. A letter counts as something done to the person addressed only where an answer or a later event shows that it arrived. Otherwise it shows what its writer thought or admitted on that day. A collection of sayings that was handed down as a book, such as the *Analects*, is a text, and `limits` names the hearer where one is known.
+
+**Background.** What lies outside every unit, such as an episode from before the period studied, is told in file 02 with its date. It gets no claim.
+
+**Identifiers.** `hist:<person-slug>` names the person. `hist:<person-slug>@<unit-slug>` names a unit, for example `hist:lyndon-b-johnson@presidency-1963-1969`. IDs are recorded once in [the subject registry](registry/subjects.jsonl) and never reused, with a prefix of three letters for the person's sources and claims, such as `LBJ`.
 
 ## 2. Source criticism
 
@@ -56,22 +69,22 @@ Each source used in a dossier has an ID (`<PREFIX>-S01`) and records, where it c
 4. attribution disputes and editorial intervention;
 5. interests: self-presentation, hostility, patronage, official function, legal exposure, piety, ideology;
 6. the exact edition, translation and translator inspected, with a stable URL, DOI or bibliographic reference;
-7. the access grade and witness family (below); and
+7. its class, access grade, witness family and party (below); and
 8. how far it was searched: read whole, read in named parts, or searched for named words.
 
 ### 2.2 Source classes
 
 | Class | Meaning |
 | --- | --- |
-| `P1` | The person's own text or act in a form close to its production: autograph, authenticated letter, promulgated order, recording, critical edition of an undisputed work |
-| `P2` | Contemporary record by a participant or official body: minutes, transcripts, court files, inscriptions, dispatches |
+| `P1` | The person's own text or act in a form close to its production: autograph, authenticated letter, promulgated order, inscription issued in the person's name, recording, critical edition of an undisputed work |
+| `P2` | Contemporary record by a participant or official body: minutes, transcripts, court files, other inscriptions, dispatches |
 | `P3` | Contemporary testimony by others: diaries, press, petitions, reports of affected people |
 | `R1` | Retrospective testimony by a participant, including memoirs and later interviews |
 | `R2` | Later tradition or compilation: disciples' collections, ancient biography, hagiography, chronicle |
 | `SC` | Modern scholarship, including critical introductions and articles by research institutions that name their author or their sources |
-| `RF` | Reference works used for orientation or bibliography only |
+| `RF` | Reference works, chronologies and catalogues. They serve for orientation. Beside other evidence they may show a date, an office, a place or who was present |
 
-A `P1` source is not thereby truthful. A royal inscription is a primary source for what the king wanted read.
+A `P1` source is not thereby truthful. A royal inscription is a primary source for what the king wanted read. A friend's memoir is `R1`, however soon after the death it was printed. A fact known only from a reference work supports no claim.
 
 ### 2.3 Access grades
 
@@ -85,13 +98,19 @@ A `P1` source is not thereby truthful. A royal inscription is a primary source f
 
 `LEAD` entries are useful and must be labelled. General knowledge held by a model is a lead. It becomes evidence only when a source is opened. No page number, quotation or archival reference is supplied from memory.
 
+Lines that a library's public search shows from a book that can only be borrowed are `VIA`. They give exact words without the page around them, so the lines before and after are searched for too, and `limits` says that the page was not seen. An editor's headnote or summary is the editor's, and what a witness said is cited from the text itself. A scan without a text layer can be read from its page images, and it counts as unobtainable only after that has been tried.
+
+Nothing is inferred from what a `VIA` quotation leaves out.
+
 ### 2.4 Witness families
 
-Later works often repeat one testimony. Sources that depend on the same account belong to one **witness family** and count once. Each dossier names its families and says which claims rest on one family only. Ten biographies citing one memoir are one witness.
+Later works often repeat one testimony. Sources that depend on the same account belong to one **witness family** and count once. Each dossier names its families and says which claims rest on one family only. Ten biographies citing one memoir are one witness. A ruler's own inscriptions are one witness too, in however many places they stand. A word that only one copy of six has is reported as that copy's.
 
-**Witnesses who share a side.** Plato and Xenophon wrote separately, so they are two families. Both were devoted to Socrates, so they are one **party**. The source basis names parties as well as families. A claim supported by one party alone is at most `WELL_SUPPORTED`, however many of its members say it.
+The source basis counts how many claims rest on each source, and names every source that carries more than a tenth of them. The list of sources under a single claim hides such dependence.
 
-Side is judged for the point at issue. Two officials of one regime are one party where both gain by the same story. A diary that one of them kept at the time and a defence that the other made at a trial serve opposite interests, and they are two.
+**Witnesses who share a side.** Plato and Xenophon count as two families, although Xenophon probably knew Plato's works. Both were devoted to Socrates, so they are one **party**. The source basis names parties as well as families. A claim supported by one party alone is at most `WELL_SUPPORTED`, however many of its members say it. This limit is called the *cap*.
+
+Side is judged for the point at issue. Two officials of one regime are one party where both gain by the same story. A diary that one of them kept at the time and a defence that the other made at a trial serve opposite interests, and they are two. Two exceptions apply to a person's own words. **An admission** is not one party's evidence where the person concedes the point to their own cost. Cost is judged by the standards of those who received the report or, for a private record, of those whom the act concerned. If an emperor rewards stratagems, a commander who reports to him that his offer of terms was a pretence concedes nothing. Repentance can serve a ruler in a proclamation, and a confession can serve a prisoner. In these three cases the cap stays. **A report of one's own order** proves the order where it was made in the course of command, to people who could check it. It does not prove the cause, the need or the result that it gives. A later account of an order that does its author credit stays one party's evidence. Within one party, `limits` says who saw the thing and who only heard of it.
 
 The cap applies to each claim. Where many records of one party come from different people on different days and agree with events that outsiders attest, the monograph may say in words that the pattern is firmer than any single claim. The grades stay as they are.
 
@@ -111,23 +130,35 @@ State which of these a source supports. Moving to a later row needs further evid
 
 **Borrowed words.** A private note may be copied or summarized from somebody else's book or speech. Before a note is read as the person's own view, look for its source. A copied note shows what the person read and thought worth keeping. It shows their own view only where they changed it, added to it or later acted on it.
 
-**Conflicting statements.** Where one person gives two accounts of the same matter, the ledger records both, each with its date and audience. Neither is preferred because it is later, more private or more damaging. The claim says which account other evidence supports, or that nothing found decides between them.
+**Conflicting statements.** Where one person gives two accounts of the same matter, the ledger records both, each with its date and audience. Neither is preferred because it is later, more private or more damaging. The claim says which account other evidence supports, or that nothing found decides between them. An act that its author tells twice, in different works, is cited from both, because the motive and the author's own part often differ.
 
 ## 3. Attribution of conduct
 
-For each consequential decision, record five things.
+For each consequential decision, file 02 records five things: agency, knowledge, alternatives, constraint and opportunity, and cost. The ledger has a field for agency alone. The paragraphs from "Wishes" to "Duress and danger" are special cases of agency.
 
 **Agency.** One of `DIRECT` (did it), `ORDERED`, `APPROVED`, `DELEGATED` (set the end and left the means), `TOLERATED` (knew, could have acted, did not), `DRAFTED` (wrote what another authority decided and issued), `ENDORSED` (praised or defended what others did, without power over the outcome), `OPPOSED` (blamed or argued against what others did, again without that power), `INFORMED` (was told of something or had it put before them, where that is the whole content of the claim), `INSTITUTIONAL` (done by a body the person led, with no located personal act), `REPORTED` (a witness names the person and does not show what their part was).
 
 The code says what the person's part was. How well that is confirmed belongs in `certainty`. If a single witness says that someone ordered an execution, the code is `ORDERED` and the certainty is low. An ancient person is otherwise marked down twice for one weakness. `APPROVED` needs power over the outcome. Without it, approval shows an attitude and is `ENDORSED`.
 
-**Wishes.** A ruler whose wishes are treated as orders may never need to give one. A wish is `DELEGATED` if one source shows the wish and a source shows that others took it as direction. If only the second is shown, the code is `REPORTED`, and `limits` states what is missing.
+**Wishes.** A ruler whose wishes are treated as orders may never need to give one. A wish is `DELEGATED` if the sources show both the wish and that others took it as direction. One source may show both, and `certainty` then says how weak that is. If only the second is shown, the code is `REPORTED`, and `limits` states what is missing.
 
-**Acts of a body.** An announcement on state radio, or a decision of a council that the person led, is `DIRECT` where it gives the person's own words or records their own part. Otherwise it is `INSTITUTIONAL`. Where such an act could hardly have happened without the person's consent, the code does not change: `limits` gives the ground for inferring consent, and the monograph calls it an inference. Where several leaders approved together, the code is `APPROVED`, and `limits` names the others and says whether the person's weight among them is known.
+**Acts of a body.** An announcement on state radio, or a decision of a council that the person led, takes the code of the person's own part where it gives their words or records what they did. Otherwise it is `INSTITUTIONAL`. Where such an act could hardly have happened without the person's consent, the code does not change: `limits` gives the ground for inferring consent, and the monograph calls it an inference. Where several leaders approved together, the code is `APPROVED`, and `limits` names the others and says whether the person's weight among them is known.
 
-**Order and effect.** A certain order proves that it was given. It does not prove that anyone obeyed. What followed is a claim of its own, or `limits` says that nothing found shows it. A pardon or an amnesty is coded as the act that it is. It shows what the person was willing to leave unpunished, and does not show that they had ordered the deed or known of it beforehand.
+**Acts without a fitting code.** The list has no code for someone who carries out an order, signs together with others under threat, or speaks words written by someone else. An act done on another's order is `DIRECT`, and so is speaking words that someone else wrote. A signature given with others under threat, by someone without power over the outcome, is `ENDORSED`. In each case `limits` says who decided.
 
-**Knowledge.** What the person demonstrably knew at the time, and how that is known. Hindsight goes in a separate sentence.
+**Order and effect.** A certain order proves that it was given. It does not prove that anyone obeyed. What followed is a claim of its own, or `limits` says that nothing found shows it. A pardon or an amnesty is coded as the act that it is. It shows what the person was willing to leave unpunished, and does not show that they had ordered the deed or known of it beforehand. "The promise was kept" and "nothing was printed" are statements about effects, and they need evidence of their own.
+
+**An order for a lesser thing.** Where an order to arrest, remove or bring back a person ended in death, the order is one claim and the death another. `limits` says how earlier orders of the kind had ended and whether the person who gave this one knew it.
+
+**Persuasion.** Someone without command may still move others to act. The urging is `DIRECT`, and that the others then did it is a second claim about an effect.
+
+**Joint acts.** Two rulers may issue one text, and an office may word it. The statement names the colleague. `limits` says what is known of the person's own share and of who worded the text. A reason given in such a text is the government's, and it is not used as a private motive.
+
+**Inherited rules.** A ruling is compared with the rule in force before it. The dossier says whether it was new, confirmed older law, carried it further or departed from it, and names the texts in which older law was looked for. An inherited rule that the person left alone is not conduct by itself. It is `TOLERATED` only where a source shows that the rule was disputed or put to the person, who could have changed it. It is `APPROVED` where the person confirmed it.
+
+**Duress and danger.** A signature given under threat, or silence kept in personal danger, keeps its ordinary code. `limits` names the pressure and who reports it. The readiness file does not treat an act that yields as a free choice if death, injury or lasting loss of liberty threatened the person or their family. Loss of office, standing or property is a cost and leaves the choice free. An act that defies the pressure is a free act, and `limits` says what it risked. Acts from years of failing powers are treated like acts that yield, and `limits` names the witness for the decline.
+
+**Knowledge.** What the person demonstrably knew at the time, and how that is known. For someone in office, what they were told is often better recorded than what they ordered, so it is looked for in its own right. Hindsight goes in a separate sentence.
 
 **Alternatives.** The options that contemporaries, preferably named ones, treated as open. An alternative that nobody then proposed may be noted as the analyst's, and carries less weight.
 
@@ -139,9 +170,11 @@ Keep these questions separate: whether the person was sincere, whether the polic
 
 ## 4. Whose evidence survives
 
-Records favour rulers, authors and literate men. Each dossier looks for evidence from people subject to the person's decisions and says what was found, what was sought and not found, and what no longer exists or was never made. Examples are petitions, trial records, testimony to commissions, opposition press, letters from relatives and household evidence.
+Records favour rulers, authors and literate men. Each dossier looks for evidence from people subject to the person's decisions and says what was found, what was sought and not found, and what no longer exists or was never made. Examples are petitions, trial records, testimony to commissions, opposition press, letters from relatives and household evidence. It names the groups that were looked for. Official and diplomatic files record the deaths of well-known people, so other victims have to be sought by place, trade and community in other kinds of record.
 
 **Silence rule.** The absence of a recorded protest, regret or alternative is evidence only when the record would very probably have preserved it. Otherwise it is recorded as untested.
+
+**Dense records.** Many documents on one quarrel or one year show that it was well recorded. They do not show how much it weighed in the life, and the number of claims on a trait is no measure of the trait.
 
 ## 5. Language and translation
 
@@ -150,6 +183,10 @@ Records favour rulers, authors and literate men. Each dossier looks for evidence
 3. Where a term carries the argument, such as *ren* 仁, *dhaṃma*, *ʿaṣabiyya*, *virtù* or *Achtung*, explain the choice of rendering, give a credible rival, and say whether the claim survives it.
 4. A model's reading of an original text is an analyst's reading. It is not verified philology. Say so in the source basis, and check decisive passages against a published translation or commentary.
 5. Keep three things apart: what the words mean, how they are idiomatically rendered, and what they did in their setting.
+
+**Texts known mainly in translation.** For every sentence that carries weight, at least two independent translations are compared, with the original where it can be read. The dossier names the place where they part and does not take one of them for the text. Where only one translation is open, the dossier says that it is the only one read. A sentence in the original on which an argument turns is compared with a second edition, an older one if possible: two modern prints of one passage of the *Muqaddima* had lost a "not".
+
+**Dates in another calendar.** A converted date is marked as converted, and the source basis says how it was calculated. Where two sources give one paper different dates, both are reported, with what each would mean.
 
 ## 6. Context without excuse or anachronism
 
@@ -160,11 +197,13 @@ Context explains what concepts, information and choices were available. It does 
 
 ## 7. Scholarship
 
-Use specialist scholarship for textual status, chronology and consequential interpretation. Where credible scholars disagree on something that matters, give each side its best evidence and say what would decide it. Agreement among scholars who share one witness family is not independent confirmation. Encyclopedic web pages, quotation sites and search snippets are never evidence. A scholarly reference work with a named author, such as the *Stanford Encyclopedia of Philosophy*, is `SC` for its author's interpretation and `RF` for everything else.
+Use specialist scholarship for textual status, chronology and consequential interpretation. Where credible scholars disagree on something that matters, give each side its best evidence and say what would decide it. Agreement among scholars who share one witness family is not independent confirmation. Quotation sites, the snippets of web search engines and encyclopedic web pages for which nobody answers are never evidence. What a museum, an archive or a research institute states on its own pages may stand beside other evidence, under its name. A scholarly reference work with a named author, such as the *Stanford Encyclopedia of Philosophy*, is `SC` for its author's interpretation and `RF` for everything else.
+
+A work is opened before it is cited for a silence, a change of view or the position of a school. Where it is closed, the position is given in the words of a named reporter, and the dossier says so. A rival reading known only through its critics is weaker evidence of what the rival holds. A report of several scholars' opinions keeps the strength of each: "inauthentic or mostly inauthentic" is not "rejects".
 
 ## 8. Claims
 
-A material claim gets a stable ID in the subject's evidence ledger. The ledger is JSON Lines. Each line has these fields:
+A claim on which the monograph or a grade of evidence rests gets a stable ID in the evidence ledger. The ledger is JSON Lines. Each line has these fields:
 
 | Field | Content |
 | --- | --- |
@@ -178,56 +217,110 @@ A material claim gets a stable ID in the subject's evidence ledger. The ledger i
 | `contrary` | The same, for evidence that weakens or limits the claim |
 | `certainty` | `ESTABLISHED`, `WELL_SUPPORTED`, `CONTESTED`, `WEAK` or `UNRESOLVED` |
 | `limits` | What the claim does not show |
-| `bears_on` | Questions from the seven [shared constructs](../pactrih-ethical-topology/methodology/SCORING_PROTOCOL.md#constructs) the claim may inform, as `{axis, how}`. It says why the claim is relevant, never how high. A claim listed under two axes names a different part of the evidence for each |
-| `audit` | `PENDING`, `CONFIRMED`, `CORRECTED`, `DISPUTED` or `NOT_AUDITED` |
+| `bears_on` | Which of the seven questions, P to H, the claim may inform, as `{axis, how}`. It says why the claim is relevant, never how high. A claim listed under two axes names a different part of the evidence for each |
+| `audit` | `PENDING` (before the audit), `CONFIRMED`, `CORRECTED`, `DISPUTED` (informed readers still differ) or `NOT_AUDITED` (opened by its writer alone, because it was added since or the audit left it out; marked with a dagger in the monograph) |
 | `revision` | Earlier wording and the reason for change. Empty at first |
 
-Certainty grades the statement as worded. "Mill told the Lords that Indians were not ripe" can be `ESTABLISHED` while "Indians were not ripe" is not a finding at all. Word the statement so that a reader cannot take the first for the second.
+Certainty grades the statement as worded. `WELL_SUPPORTED`: good evidence that falls short of `ESTABLISHED`, with nothing serious against it. `CONTESTED`: serious witnesses or scholars contradict it. `WEAK`: slight evidence. `UNRESOLVED`: the evidence read does not decide. "Mill told the Lords that Indians were not ripe" can be `ESTABLISHED` while "Indians were not ripe" is not a finding at all. Word the statement so that a reader cannot take the first for the second.
 
-`ESTABLISHED` needs two independent witness families, or one source whose nature makes the point certain, such as a statute for its own text. `agency` codes the act that the statement names. "Mill told the committee that..." is a `DIRECT` utterance, even where the policy he defended was the Company's. Who made the policy goes in `limits`. A claim that asserts both is split.
+`ESTABLISHED` needs two witness families from different parties, or one source whose nature makes the point certain, such as a statute for its own text or an order for the fact that it was given, or an admission or a report of one's own order that meets Section 2.4. `agency` codes the act that the statement names. "Mill told the committee that..." is a `DIRECT` utterance, even where the policy that he defended was the East India Company's. Who made the policy goes in `limits`. A claim that asserts both is split. So is a claim that joins a rule and its exception.
 
 A claim about motive is never `ESTABLISHED` from the person's own later account.
 
 **Two kinds of `WEAK`.** `WEAK` means that the evidence is slight. One early or close witness whom nobody contradicts is one case. A late story, or one that better evidence contradicts, is another. `limits` says which it is, and so does the monograph.
 
-**Disputed meaning.** Where serious readers differ about what a passage means and the claim depends on the choice, the statement names the reading that it follows, `contrary` gives the strongest rival, and `certainty` is at most `CONTESTED`. A claim that holds on every serious reading says so and keeps its grade. A claim that only repeats an ambiguous line names its possible senses in `limits`.
+**Disputed meaning.** Where serious readers differ about what a passage means and the claim depends on the choice, the statement names the reading that it follows, `contrary` gives the strongest rival, and `certainty` is at most `CONTESTED`. A claim that holds on every serious reading says so and keeps its grade. A claim that only repeats an ambiguous line names its possible senses in `limits`. A rival reading may turn the evidence round and not merely weaken it. `limits` then says what the passage would show if the rival were right.
 
-**Claims about portraits.** In a claim whose unit is an `HR`, `certainty` grades only whether the text presents the figure this way. The statement names the text ("Plato's Socrates tells Crito..."), and `agency` codes what the figure does in the scene. Such a claim never carries over to the person. If the same thing is asserted of the person, that is a second claim on the `HA` unit, with its own certainty, its own witnesses and its own limits. Wherever such a grade is quoted, in prose or in a table, its object is named: "established for the *Analects*", never "established" alone.
+**Claims about portraits.** In a claim whose unit is an `HR`, `certainty` grades only whether the text presents the figure this way. The statement names the text ("Plato's Socrates tells Crito..."), and `rung` and `agency` code what the figure does in the scene. Such a claim never carries over to the person. If the same thing is asserted of the person, that is a second claim on the `HA` unit, with its own certainty, its own witnesses and its own limits. Wherever such a grade is quoted, in prose or in a table, its object is named: "established for the *Analects*", never "established" alone.
 
 **Claims about texts.** In a claim whose unit is an `AT`, `certainty` grades only whether the text says or argues this. Who wrote the text is a separate question, and it gets a claim of its own. The source basis sorts the texts of the unit into undisputed, disputed and generally rejected ones, and says where a text survives only in notes taken by hearers or in papers that the author did not publish. A claim that rests on anything but an undisputed text says so in `limits`, and the monograph says so in the sentence.
 
-**Who is speaking inside a text.** Words given to a character in a story, to an objector or to a quoted authority belong to that speaker, whom the statement names. They become the author's own view only where the text adopts them.
+In such a claim `ESTABLISHED` is nearly automatic, because the text is there to be read. A ledger in which most claims carry that grade may still rest on one doubt, such as who wrote a group of inscriptions. The readiness file says how many claims depend on each doubt of that kind.
+
+**Who is speaking inside a text.** Words given to a character in a story, to an objector or to a quoted authority belong to that speaker, whom the statement names. They become the author's own view only where the text adopts them. Where it cannot be settled who speaks, the statement says so, and no reading of the author rests on that passage alone.
 
 **Later use.** What later people made of a text is told in file 02 and in the monograph. It is not a claim about the author. If a claim is needed, its unit is the text that was used, its agency is `NA`, and the statement names the later reader.
 
-**Negative claims.** "No source says" is a claim about a search. Its `limits` name the texts searched, the language, how they were searched, and any whole kind of record left out, such as a parliament's written answers. The monograph says "in the sources read here", and names them where the point carries weight.
+**Negative claims.** "No source says" is a claim about a search. Its `limits` name the texts searched, the language, how they were searched, and any whole kind of record left out, such as a parliament's written answers. The monograph says "in the sources read here", and names them where the point carries weight. The words searched are given, with their inflected forms, and a text damaged by machine reading is searched for damaged forms too. A phrase can run over a line or page break, so the search is repeated with the breaks taken out.
+
+A thesis may rest on an absence only after a last search made when the monograph is written. The dossier names each kind of record that was open and each known kind that was not.
+
+**Quotation and paraphrase.** A quotation is taken from a sentence that was read to its end, together with its neighbours. Where a source gives several reasons, the claim gives them all or says that it selects. A paraphrase is tested for words harsher than the source and for words milder than it.
 
 **No numbers.** Nothing in a dossier proposes, hints at or ranks a score. Phrases such as "very high instrumentality" are scores in words and are not used.
 
-**Corrections.** A claim is never silently rewritten after audit. The old wording moves to `revision` with the reason, and the dependent monograph is corrected in the same change.
+**Corrections.** A claim is never silently rewritten after audit. The old wording moves to `revision` with the reason, and every sentence of files 02, 05 and 06 that rests on the claim is corrected in the same change.
+
+**Claims taken out.** A claim that leaves the ledger keeps its ID, which is not used again. File 04 lists it under the heading "Claims taken out of the ledger", with its old statement and the reason.
 
 ## 9. Independent audit
 
-Every dossier is audited by a separate context that did not do the research. It works in this order:
+The checks follow one another, each by a fresh context: the audit; the writing of files 05 and 06, with an answer to every finding; the closing check; a second check, and more until little is left that only its writer has read; the reading of file 06; the reading of the monograph; and its editorial check ([Section 14](#14-language-of-the-output)). Then the dossier is closed.
+
+The audit is made by a separate context that did not do the research. It works in this order:
 
 1. It receives the identity, the unit boundaries and the list of source editions. It does not receive the research findings.
 2. It chooses and reads decisive passages, including some outside the list, looks for material counterevidence, and writes its own observations.
-3. It then opens the research files and tests them: locators and quotations, translation, chronology, agency, independence of witnesses, omitted counterevidence, overclaiming and sufficiency.
+3. It then opens the research files and tests them at the sources, every decisive claim and at least three in five of all: locators and quotations, translation, chronology, agency, independence of witnesses, omitted counterevidence, overclaiming and sufficiency.
 4. It records each finding with a disposition: `CONFIRMED`, `CORRECT`, `QUALIFY`, `REJECT` or `OPEN`.
 
-The synthesis must adopt each finding or answer it in writing. It may also add or reword claims, and nobody has yet checked those.
+The context that writes the monograph and the readiness file (the *synthesis*) adopts each finding or answers it in file 04. Nobody has yet checked the claims that it adds or rewords.
 
-**Closing check.** A further context, which took no part in the dossier, therefore tests every claim added or reworded after the audit, and every load-bearing sentence of the monograph, against the sources. It also asks whether a reader with the monograph alone would come away with a true picture. Until this is done the dossier is *integrated* and not *closed*. The closing context corrects what it finds. If it had to correct more than a quarter of the claims it tested, another context makes a **second check** before the dossier closes. It opens the sources again for the new wording and for every claim that has not been opened since the audit. Where those older claims are many, it may first take a sample of at least ten, chosen by a rule fixed beforehand. If more than one of the sample needs a material correction (defined below), all of them are opened before the dossier closes.
+**Closing check.** A further context, which took no part in the dossier, therefore opens every claim at its source, and with it every load-bearing sentence of the monograph. It also asks whether a reader with the monograph alone would come away with a true picture. It corrects what it finds. Until the rule below is met the dossier is *integrated* and not *closed*.
 
-**When checking stops.** A careful reader can nearly always make a sentence more exact, so a count of corrections alone would never let a dossier close. The second check therefore sorts its corrections. A correction is **material** if the old wording would have misled a reader about what the person did, said, knew or was told, about whose act it was, about how certain it is, or about which way the evidence points. Anything else is a matter of **precision**. A claim counts as corrected if its ledger entry, or a sentence of the monograph that rests on it, had to change. Each correction is classed when it is made and before any rate is worked out, so that the count cannot steer the classing.
+**When checking stops.** A check that corrects a sentence writes a new one, and nobody else has read it. In this study 370 of 892 repaired claims had to be changed again by the next reader, some of them for older faults ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#3-do-repairs-hold)). A check that reports few serious faults is therefore no reason to stop. Checking stops when little is left that only its writer has read:
 
-If more than a quarter of the claims tested needed a material correction, there is a further check. It opens the sources for all wording that the last check changed, for the passages of the monograph that rest on it, and for a sample of claims confirmed earlier. The same limit applies to it. Otherwise the dossier closes. A dossier marked closed is reopened if a later reading finds that it does not meet this rule. Part E states both rates, and the readiness file repeats them, so that a later reader knows how often the wording was still wrong at the last reading. The rates describe the claims tested, which are the doubtful ones. They are not an estimate for the whole dossier. Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
+1. After the closing check a fresh reader opens the sources for every claim and sentence that the closing check changed, and for every claim that it confirmed. This is the **second check**. Another reader then judges at the same sources which of the faults found would have misled. The method first asked for a sample of twenty confirmed claims only, and that was too little. A sample can pass by chance: if a quarter of the confirmed claims misled, it would do so about one time in eleven. It can also pass because its reader judges too mildly. For Wang Yangming the first reader of the sample found no claim that would mislead, and the second found three. In four dossiers 136 confirmed claims were left over, and most of these had not been opened since the closing check. They were then opened, and 38 of them would have misled.
+2. Each further check is made by another fresh reader and covers what the check before it changed, with the sentences that rest on it. Where only a few claims are left, the integrator may be that reader, if it wrote none of the wording. Its part of file 04 says so.
+3. The dossier can close when no more than one claim in ten carries wording that only its writer has read, and when file 06 and the monograph have had their own readings (below and [Section 14](#14-language-of-the-output)).
 
-**A check does not make the dossier longer.** Whatever a check adds is new wording that nobody has tested, so checks that mostly add would never end. A check therefore narrows a statement to what the source shows, or drops what cannot be shown. It adds a fact only where the narrower sentence would still mislead. It opens no new themes, and it adds a claim only when it splits an old one. The monograph is no longer after a check than before it, and anything put in is paid for by taking out something that the argument does not need. No hard case, no evidence on either side and no named witness is cut to save space. Evidence that was noticed and not used is listed in the audit part.
+One in ten is a convention. It marks the point at which another reader is worth the cost, and it does not measure quality. A claim carries such wording if the last check changed its statement, its limits, its evidence, or a sentence that rests on it. File 04 lists the claims that are left, under the heading "Wording that only its writer has read", and later parts say which of them have been read since. The readiness file gives their number, and no later judgment may rest on one of them alone. A dossier marked closed is reopened if a later reading finds that it does not meet this rule.
+
+**Small repairs.** From the second check on a sentence is changed only if it is false or would mislead. The repair is the smallest that makes it true: a cut, the source's own word in place of the wrong one, or the missing half in the source's words. Every other repair opens the question again.
+
+**The readiness file is read whole.** The checks follow the claims that they test, but a later judge reads the readiness file first. Before the dossier is closed, a fresh reader compares every sentence of file 06 with the entries that it cites, and names the claims that the file leaves out and should not. A second fresh reader judges each proposed change at the ledger, and at the source where in doubt, and accepts, rewords or rejects it. New words may not say more than the ledger or tip the balance the other way, and a change that only adds length is rejected. What the second reader words anew is read by the integrator before it is entered, and in this study it was therefore not counted as wording that only its writer has read. The reading of the monographs showed later that this is too little (below). File 04 lists what would have misled a reader.
+
+In the files of all 23 people this reading found 291 passages that would have misled a reader, although each dossier had passed at least two checks. Most of them lacked something that the ledger has: the only witness, a condition, a date, or the half of an entry that points the other way.
+
+**The monograph is read whole.** The checks follow the claims that they test, and a monograph can say more or less than its ledger. Before the dossier is closed, fresh readers therefore compare every sentence of file 05 with the entries that it cites and with the source around each quotation. They ask five questions:
+
+1. Does the sentence say what the entry says, no more and no less, and is it clear whose word it is?
+2. Does the source go on? The next sentence or page may limit the quoted words, turn them or add a reason.
+3. Is a list of reasons, victims, exceptions or steps complete, and if not, is it told as open?
+4. Is each negative and each "only" borne out by everything that was read?
+5. Do two sentences side by side suggest a link that no source makes?
+
+Another fresh reader judges each proposed change at the source, as for file 06. What that reader words anew is new wording like any other, and a further reader compares it with the source. In this study the rule was made late, after a random test had failed (below). All 23 monographs were read in this way after their dossiers had been closed. The readers proposed 2,287 changes and 2,501 were entered. By the judges' decision 1,839 of them mended wording that would have misled. The judges had worded 1,133 lines themselves. At first only the integrator read these, beside the judges' reasons and not beside the sources. Those on Hitler it left to two other readers, because it had been told his inherited scores. When further readers opened the sources, 248 of the lines needed other words, and 86 of these would have misled.
+
+**What is counted.** In its part of file 04 each check says how many claims it opened and how many it corrected, separately for claims that the check before it had changed (*repaired*) and for all others (*older*). One pooled rate would hide bad repairs. A claim counts as corrected if its ledger entry, or a sentence of the monograph that rests on it, had to change. A wrong sentence of the monograph or of the readiness file that rests on no claim counts as one claim. The rates describe the claims tested, which are the doubtful ones. They are no estimate for the whole dossier.
+
+**How serious the faults were.** The checker lists each correction with the old wording, the new wording and what the source shows. A context that made none of the corrections sorts the list. A correction is **material** if the old wording would have misled a reader about what the person did, said, knew or was told, about whose act it was, about how certain it is, or about which way the evidence points. Anything else is a matter of **precision**. The sorting tells a later reader how serious the faults were. It does not decide whether a dossier closes.
+
+A [test](governance/TESTS_OF_THE_CHECKS.md#1-are-checkers-fair-to-their-own-corrections) suggests that checkers judge their own corrections too mildly. The shares of material faults printed in the audit files are therefore probably too low.
+
+Two contexts of one model family can share blind spots. The record says so and never calls the audit human review, specialist review or cross-model validation.
+
+**A check hardly lengthens the dossier.** What a check adds is new wording that nobody has tested. A check therefore narrows a statement to what the source shows, or drops what cannot be shown. It adds a fact only where the narrower sentence would still mislead, and a claim only when it splits an old one. It opens no new themes. The monograph may grow by about two words in a hundred. Anything beyond that is paid for by taking out something that the argument does not need, and never a hard case, evidence on either side or a named witness. Evidence that was noticed and not used is listed in the audit part.
+
+**Which way faults lean.** An audit says whether its findings point one way. Six first audits found a lean, each time in favour of the person described. The later checks of single dossiers found faults on both sides and no common lean. The reading of the whole monographs showed one. Two readers sorted the 885 passages that would have misled, and by both, 341 had made the person look better and 217 worse ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md)). Repairs are made whichever way they point.
+
+**Where checks look first.** A machine comparison finds a wrong quotation and misses a wrong paraphrase, so paraphrases are read against the source first. Claims added at synthesis come next, because they have proved the least reliable. Each sentence of the monograph is compared with the certainty and the limits of the entry that it cites. A sentence that tells as fact what the ledger calls one late memory, an inference or a disputed report is easily missed. After heavy cutting, the monograph is compared section by section with its earlier version, to see that nothing needed was lost. A table that carries the argument is tested row by row, and a wrong row counts against the claim that it cites.
+
+**A random sample at the end.** The checks of single dossiers cannot say how many faults are left, because they choose the doubtful claims and because their readers tend to be mild. When all dossiers of a tranche are closed, a program therefore draws three claims and one sentence from each. Nobody can choose the seed. The classes and the limit are written down before the draw: no more than one claim in ten may mislead. Two readers open each claim at its sources and do not know of each other's verdicts. Every item in which either noted a fault goes to a third reader, who sees both notes side by side and asks what the old words made a reader believe. The highest rate decides, and it is published whatever it is. If the limit is passed, the kinds of fault are looked for in every dossier, and a new sample is drawn.
+
+In this study the first sample failed: 14 of 69 claims would have misled. The second is drawn from the dossiers as they stand after every monograph has been read whole ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md)).
+
+**Repairs to a closed dossier.** If a closed dossier has to be changed, for example because a source must be given up, the changed claims have again been read by their writer alone, and the same rule applies to them.
+
+**Testing the checkers.** Once for each *tranche*, a group of dossiers researched together, faults are planted in a private copy of a closed dossier. Two checkers read it without seeing each other's lists, and the record says how many faults each found. So far this has been done once, with 30 claims of Lincoln's dossier. Where the owner can provide one, a specialist or a model of another family reads twenty central claims of the tranche.
+
+In the [first test](governance/TESTS_OF_THE_CHECKS.md#2-what-does-one-careful-reader-miss) two readers found the same seven of eight planted faults, and few of the small faults that were there already. A closed dossier can still hold faults that mislead, as the random sample above showed.
 
 ## 10. Blinding
 
-Research, audit and synthesis contexts do not receive or look for published PACTRIH vectors, atlas descriptions, calibration records or draft rubrics. They must not open `studies/pactrih-ethical-topology/`. A person's reputation cannot be hidden and is recorded as a limit.
+Research, audit and synthesis contexts do not receive or look for published PACTRIH numbers (*vectors*), atlas descriptions, calibration records or draft rubrics. They must not open `studies/pactrih-ethical-topology/`. A person's reputation cannot be hidden and is recorded as a limit.
+
+**Later use.** The dossiers and everything derived from them are one witness family. A later model may have been trained on them, so its agreement with a dossier confirms nothing by itself ([handoff](CROSS_MODEL_HANDOFF.md)).
 
 ## 11. Harm and sensitive subjects
 
@@ -237,35 +330,54 @@ Persecution, mass killing and repression are described as far as responsibility,
 
 Only public or authorized sources are used. A paywall, login, block or challenge page is respected: record it, and look for another lawful open copy. Downloaded texts stay in the git-ignored `private-evidence/hea/` directory on the working host and never enter Git. Git holds citations, locators and short necessary quotations. Nobody writes to, or sends project details to, an outside service.
 
-## 13. When a dossier is complete
+**Copies that support no claim.** A book in copyright that a private person has put on a public archive or a website supports no claim, unless the owner of the rights plainly allowed it. The claim is moved to a lawful copy, or to a review or another work that quotes the passage (`VIA`), or it is taken out. A claim that goes for this reason is listed as removed for rights and not for doubt, and the monograph says whose testimony is missing. Collections of libraries and archives, openly licensed works, works out of copyright and the rights holder's own site may be used. An article is cited from the newspaper, magazine or journal that printed it where its copy is open. Where it is not, a public copy on another site may be cited, and its entry says that it is a copy and who keeps the site. Whether a work is out of copyright is judged by the law of the country where it was first published, and the source basis gives the author's year of death where this is the ground. That is a working convention and not a legal opinion: a term can run longer in the country where the copy is used (Berne Convention, Article 7(8)). Speeches, laws, state papers and court records may be read in any copy, without an editor's protected notes or translation, and the citation names the body that issued them. A thesis that asks for its author's consent before quotation is paraphrased, and only the documents that it prints are quoted. The field `revision` and file 04 may still quote briefly from a copy given up later. Such quotations support nothing. The owner may choose a stricter or a looser rule ([D10](governance/OWNER_DECISIONS.md#d10-works-in-copyright)).
 
-A dossier is complete at its boundary when:
+## 13. When a dossier is ready for the closing check
 
-1. every material claim has an inspected source and a locator;
+A dossier is *integrated* when:
+
+1. every claim has an inspected source and a locator;
 2. chronology is settled as far as sources allow, and its gaps are named;
 3. articulated thought and conduct are treated separately and then compared;
 4. the strongest contrary evidence and at least one serious rival interpretation are answered;
 5. affected people's evidence was sought and its result recorded;
 6. the audit is done and each finding is resolved; and
-7. the readiness record says, for each construct, what the evidence can and cannot support and what would change that.
+7. the readiness file says, for each of the seven questions, what the evidence can and cannot support and what would change that.
 
 There is no quota of sources or pages, and difficulty is not an exemption. A thin record yields a short dossier with a clear account of its thinness.
+
+**Grades of evidence.** For each unit and each question the readiness file gives one of three grades.
+
+| Grade | Meaning |
+| --- | --- |
+| `EVIDENCE_SUFFICIENT` | There are dated acts, real room to act otherwise, and witnesses from more than one party or documents that are themselves the act. The evidence may still point in two directions |
+| `EVIDENCE_LIMITED` | The evidence bears on the question, and a stated limit narrows what it could support |
+| `EVIDENCE_MISSING` | The record cannot answer the question. This says something about the record and nothing about the person |
+
+For a text or a portrait, the grade says how clearly the text speaks to the question. A line above every table says that the grades describe the evidence and not the person. Files written before version 1.10 call these grades SUPPORTED, SUPPORTED_WITH_LIMITS and NOT_SUPPORTED.
 
 ## 14. Language of the output
 
 Substantial prose follows [Section 15 of the handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#15-analytical-language-quotations-register-and-referential-clarity): English exposition in an impersonal academic voice, named people, brief quotations with translations, and a thesis that evidence could overturn. Historical persons are referred to by name. An office is named only where it matters.
 
+**Names.** The English form of each subject's name is compared with the name list of a national library. The [record of names](governance/NAMES.md) gives the result, and a new person is added to it.
+
+**Editorial check.** Before a dossier is closed, a context that did not write the monograph reads it whole. It lists what a reader could not understand: who acts, what is claimed, and on what it rests. A second context judges each proposed change, and new wording is read before it is entered, as with file 06 (Section 9).
+
 ## 15. Versions
 
-| Version | Change | Reason | Dossiers affected |
-| --- | --- | --- | --- |
-| 1.0 | First version | — | — |
-| 1.1 | Parties added to Section 2.4; portrait claims defined in Section 8 | The Socrates research and audit showed that "established" could mean "the text says so" or "it happened", and that friendly witnesses from one circle could pass as independent | Socrates, corrected at synthesis |
-| 1.2 | Closing check added to Section 9; agency of defended policies and the form of negative claims settled in Section 8 | The Socrates synthesis added 14 claims that no one had audited; the Mill audit found that one agency field was carrying two facts; the closing check of Socrates found negative statements wider than the search behind them | All |
-| 1.3 | `DRAFTED` agency; search extent in source records; wording rule for utterances | Mill drafted despatches that others issued; the audit could not tell how far long volumes had been searched | From tranche 2. Pilot dossiers keep their records and note the difference |
-| 1.4 | `ENDORSED` agency; `REPORTED` limited to an unclear part; second check after many late corrections; constructs linked and double use limited | [First review](governance/METHOD_REVIEW_01.md), findings 09 and 11 and its note on the Mill closing check | Agency codes: from the dossiers begun after this version. Second check: all, including Mill |
-| 1.5 | Second check covers every claim not opened since the audit; material corrections told apart from precision, with a rule for when checking stops; negative claims name whole kinds of record left out | Second checks of the pilot. Material faults: Socrates 4 of 23 claims, Johnson 11 of 31, Mill 16 of 46. In Johnson and Mill the faults reached claims that nobody had reworded. The Thatcher audit found that written answers had gone unsearched | All. Mill, closed under 1.3, is reopened |
-| 1.6 | Corrections classed before rates are worked out; scope of a further check stated; a wrong sentence in the monograph counts against the claim it rests on; sides judged for the point at issue; a code for wishes taken as orders; the object of a portrait grade always named, and a place for slight witnesses; sourced articles by research institutions admitted as scholarship; rules for copied notes and for one person's conflicting statements | The third check of Johnson passed the limit by one claim, after one correction had been reclassed with the count in view. It also found sentences of the monograph that were wrong where the claim was right. The research on Hitler showed that the rules on parties and agency did not fit a regime in which every insider served one man and a wish could set killing in motion. The audit of Nasser found that private notes read as his own principle followed a speech by Mao, and that he had given detention figures six times apart | All |
-| 1.7 | A check narrows or cuts before it adds, opens no new themes and leaves the monograph no longer than it was; a sample may stand for claims not opened since the audit, and all of them are opened if it fails. The limit of a quarter is unchanged | The fourth check of Johnson corrected 29 of 50 claims, 14 of them materially, mostly by adding to them. The monograph grew by about 1,950 words that nobody else had read, so the next check would have had as much to do. Three of ten older claims in its sample misled. In the second check of Socrates none of ten did | All that are not closed. Socrates stands: ten older claims were tested, although they were chosen for their weight and not by a fixed rule |
-| 1.8 | In a claim about a text, `certainty` grades what the text says; authorship gets its own claim and is named in `limits`; words are given to the speaker inside the text | The research on Han Fei could not show in one grade both that a chapter teaches something and that he wrote it, and many of its lines are spoken by characters in anecdotes. The same problem will arise with objections in Aquinas, lecture notes in Kant, notebooks in Nietzsche and unsigned articles in Fanon | From Han Fei on. Earlier dossiers already grade texts this way where authorship is doubtful |
-| 1.9 | Codes for opposing what others did and for being informed; acts of a body and inferred consent; an order kept apart from its effect; pardons; benefits attributed as carefully as harm; what many records of one party show together; two kinds of `WEAK`; disputed meanings; later use of a text | Each gap was reported by at least one dossier. Confucius had no code for blame, no rule for sayings that can be read in two ways, and one grade for two kinds of slight evidence. Amin's radio announcements, Nasser's detention of another state's ministers and Deng's decisions among four leaders fitted no code. In Ashoka an order was certain and its effect unknown. In the dossier on Hitler, claims consist wholly of what he was told, and many notes by men of one side agree. Han Fei's book was used by an emperor | All that are not closed, from their next stage on. Codes already given stay valid. The draft assessment protocol does not name the two new codes; both record words or knowledge and are not conduct |
+The reasons stand in the [first](governance/METHOD_REVIEW_01.md) and [second review](governance/METHOD_REVIEW_02.md), the [judgment on the answer to the second](governance/METHOD_REVIEW_02_RESPONSE.md#4-judgment-by-a-separate-context) and the audits.
+
+| Version | New in it | Dossiers affected |
+| --- | --- | --- |
+| 1.0 | First version | — |
+| 1.1 | Parties; claims about portraits | Socrates, corrected at synthesis |
+| 1.2 | Closing check; agency of defended policies; negative claims | All |
+| 1.3 | `DRAFTED`; extent of searches; wording of utterances | From tranche 2. Pilot dossiers keep their records |
+| 1.4 | `ENDORSED`; `REPORTED` only for an unclear part; second check; limits on double use | Agency codes: dossiers begun after this version. Second check: all |
+| 1.5 | Wider second check; material faults told apart from precision; a rule for when checking stops; whole kinds of record left out | All. Mill, closed under 1.3, was reopened |
+| 1.6 | Scope of further checks; sides judged for the point at issue; wishes taken as orders; object of a portrait grade; articles by research institutions; copied notes; conflicting statements | All |
+| 1.7 | A check cuts before it adds; a sample may stand for claims not opened since the audit | All not yet closed. Socrates stands |
+| 1.8 | Claims about texts: what `certainty` grades, authorship, who is speaking | From Han Fei on |
+| 1.9 | `OPPOSED` and `INFORMED`; acts of a body; order and effect; pardons; benefits; many records of one party; two kinds of `WEAK`; disputed meanings; later use | All not yet closed, from their next stage on. Codes already given stay valid |
+| 1.10 | *Units:* addresses, limits of text units and phases, background, collections of sayings. *Sources:* two translations, closed works, opinions of scholars, admissions and reports of one's own orders, copies that support no claim. *Conduct:* joint acts, inherited rules, persuasion, duress, orders that ended in death. *Claims:* quotations read whole, paraphrases, claims taken out, searches across page breaks. *Checks:* rule for closing, small repairs, reading of file 06, separate rates, sorting by another context, every confirmed claim opened again, reading of the whole monograph, random sample at the end, planted faults. *Language:* names and editorial check | Rules on units, sources, conduct and claims: dossiers open at the time. Rule for closing: all 23, except that another reader judged the faults found in confirmed claims for four of them only (Wang Yangming, Deng, Ashoka, Nietzsche). Reading of file 06 and editorial check: all 23, most of them after they had been closed. Reading of the monograph: all 23, after they had been closed |

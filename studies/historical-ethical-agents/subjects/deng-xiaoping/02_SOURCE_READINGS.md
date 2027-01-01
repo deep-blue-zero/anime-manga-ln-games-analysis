@@ -13,7 +13,7 @@ canonical_home: studies/historical-ethical-agents/subjects/deng-xiaoping/02_SOUR
 
 # Deng Xiaoping: source readings
 
-This file reads the sources listed in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md). The claims drawn from them, with support, contrary evidence and limits, are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). Renderings from Chinese and Vietnamese are the study's own unless a translator is named. The file was corrected on 2026-12-31 after the [independent audit](04_INDEPENDENT_AUDIT.md). Part C of that file says where. A closing check corrected it again on 2026-12-31 (Part D), and so did a second check (Part E).
+This file reads the sources listed in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md). The claims drawn from them, with support, contrary evidence and limits, are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). Renderings from Chinese and Vietnamese are the study's own unless a translator is named. The file was corrected on 2026-12-31 after the [independent audit](04_INDEPENDENT_AUDIT.md). Part C of that file says where. A closing check corrected it again on 2026-12-31 (Part D), and so did a second check (Part E), the repair of source rights and the readings after it (Parts F to L), and two further readings on 1 January 2027 (Parts O and P).
 
 One general proposition is offered at the start so that it can be overturned. **Deng changed methods readily and repaired much harm done under Mao, but he did not give up the claim that the party decides who may oppose it. When he judged that claim to be in danger he used the state's force, and he later spoke of errors of extent more readily than of wrongs done to particular people.** The people whom he did name as wronged were fellow leaders of the party (DEN-C098). Four kinds of evidence would weaken it. The first is a text in which he accepts organized opposition. The second is a private expression of regret for named victims. The third is proof that he was overruled on force in 1979, 1983 or 1989. The fourth is evidence that his part in 1957-1959 was mere obedience.
 
@@ -56,7 +56,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 | 29 July 1975 | Army assault on Shadian and the villages near it begins | S41, S90, S91 |
 | 15 to 18 August 1975 | Receives Khieu Samphan and Ieng Sary in Beijing and signs an agreement on aid to Cambodia | S86 |
 | 7 April 1976 | Removed from all posts | S12 |
-| 10 April 1977 | Letter to the Central Committee; restored on 17 July | S12, S49 |
+| 10 April 1977 | One of two letters to Hua Guofeng, Ye Jianying and the Central Committee; restored on 17 July | S12, S49 |
 | 8 August 1977 | Calls for university entrance by examination that year | S07 |
 | November 1978 | Visits Singapore | S42 |
 | 13 December 1978 | Speech closing the central work conference; the Third Plenum follows | S07 |
@@ -80,7 +80,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 | 30 December 1986 | Talk on the student protests | S09, S10 |
 | January 1987 | Wang Ruowang, Fang Lizhi and Liu Binyan expelled from the party; Hu Yaobang resigns on 16 January | S43, S56, S60 |
 | 5-7 March 1989 | Shooting in Lhasa, then martial law | S22, S39 |
-| 25 April 1989 | Talk behind the editorial of 26 April | S19, S20 |
+| 25 April 1989 | Talk behind the editorial of 26 April | S19, S20, S107, S108 |
 | 17 May 1989 | Backs martial law in Beijing, and probably proposes it | S20, S35, S99, S100 |
 | 18 May 1989 | General Xu Qinxian refuses to lead his army into Beijing | S100, S102 |
 | 3-4 June 1989 | The army kills civilians in Beijing | S21, S25, S37 |
@@ -108,7 +108,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 
 *Genre and audience.* The report of 1 October 1958 summarizes and quotes what Deng and Li Fuchun told officials in three provinces. Reports of 22 and 28 October show how one county and then the region acted on it. The article of 1959 was written for *Pravda* and printed at home the next day.
 
-*Argument.* The tour report measures the north-east against a nation believed to be doubling its grain. Increases of "only" twenty or thirty per cent prove that there are "white flags" still standing (DEN-C012). The large industrial enterprises are urged by Deng and Li together to “高插红旗，拔掉白旗” ("plant the red flags high and pull up the white flags"). Cities are told that communes must be set up there too, though experiments should come first, and he calls his views on their form suggestions (DEN-C014, DEN-C080). The next year is to be “将比1958年还要快得多” ("much faster still than 1958"). The tour also urges close planting on less land, because the hurdle of agriculture “已经基本过去了” ("has already basically been passed"). The article of 1959 says that one must not “因噎废食” ("give up eating for fear of choking") because of faults in the mass movements, and it turns on the few in the party who say otherwise (DEN-C015).
+*Argument.* The tour report measures the north-east against a nation believed to be doubling its grain. Increases of "only" twenty or thirty per cent, though progress by ordinary standards, prove that there are "white flags" still standing (DEN-C012). The large industrial enterprises are urged by Deng and Li together to “高插红旗，拔掉白旗” ("plant the red flags high and pull up the white flags"). Cities are told that communes must be set up there too, that experiments should come first, and that all should in the end go over as fast as possible to ownership by the whole people; he calls his views on their form suggestions (DEN-C014, DEN-C080). The next year is to be “将比1958年还要快得多” ("much faster still than 1958"). The tour also urges close planting on less land, because the hurdle of agriculture “已经基本过去了” ("has already basically been passed"). The article of 1959 says that one must not “因噎废食” ("give up eating for fear of choking") because of faults in the mass movements, and it turns on the few in the party who say otherwise (DEN-C015).
 
 *Description and prescription.* The figures are descriptions of a harvest that nobody had measured. The targets are orders. In Yongji County the target of three thousand catties for each person came from “小平同志的指示” ("Comrade Xiaoping's instructions"), and team leaders who held back from deep ploughing were denounced, by the method of mass debate that he had recommended on the tour (DEN-C013).
 
@@ -120,7 +120,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 
 *Argument.* On 27 December 1961 he says that the party had followed the mass line in recent years, but that "we also launched many mass movements against the will of the masses" (DEN-C018). On 6 February 1962 he explains the crisis by a decline of the party's old habits, such as seeking truth and letting people speak, and assigns to the centre many faults for which lower levels had been blamed (DEN-C019). On 7 July 1962 he moves from habits to arrangements. The best way to organize farming is the one that restores output soonest in a given place, and what peasants already do should be made lawful (DEN-C020).
 
-*Description and prescription.* The July talk is the more daring, and he calls its proposals tentative. The February speech is cautious. It holds that many leading cadres had not studied Mao's thought well enough.
+*Description and prescription.* The July talk is the more daring, though he calls its proposals tentative and wants the collective economy consolidated. The February speech is cautious. It holds that many leading cadres had not studied Mao's thought well enough.
 
 *Silences.* The February speech speaks of hardship but not of deaths from hunger. By then the deaths of the previous three winters were known to the centre in many reports (DEN-S52). The silence belongs to the English text of an edited book, and the full conference record might differ.
 
@@ -128,7 +128,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 
 *Genre and audience.* The first closed a conference of senior cadres. The second was given to a conference on theoretical work at which critics of Mao had spoken freely.
 
-*Argument.* The first says that thought must be set free, and that for this people need the right to be wrong. It promises “不抓辫子，不扣帽子，不打棍子” ("don’t pick on others for their faults, don’t put labels on people, and don’t use a big stick"; official translation) and fears silence most (DEN-C028). It asks for laws because leaders' words were too often treated as law: “往往把领导人说的话当做“法”” ("Very often, what leaders say is taken as the law"; official translation; DEN-C029). The second, given in the name of the Central Committee, begins from the disorder of that winter and names four principles that may not be opposed (DEN-C030). It calls "human rights" a slogan used to stir people up, and treats a poster that asked a foreign president for help as beyond what can be allowed.
+*Argument.* The first says that thought must be set free, and that for this people need the right to be wrong. It promises “不抓辫子，不扣帽子，不打棍子” ("don’t pick on others for their faults, don’t put labels on people, and don’t use a big stick"; official translation) and fears silence most (DEN-C028). It asks for laws because leaders' words were too often treated as law: “往往把领导人说的话当做“法”” ("Very often, what leaders say is taken as the law"; official translation; DEN-C029). The second, given in the name of the Central Committee, begins from the disorder of that winter and names four principles that may not be opposed (DEN-C030). It also says that there is no socialism without democracy, but that this can only be socialist democracy. It calls "human rights" a slogan used to stir people up, and treats a poster that asked a foreign president for help as beyond what can be allowed.
 
 *Description and prescription.* Both prescribe. The first describes past persecution in order to end it. The second describes sit-ins and hunger strikes, separates the organizers from people with real difficulties whom they had misled, and says that very few were involved.
 
@@ -144,7 +144,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 
 *Description and prescription.* The talks prescribe a judgment for the whole country. He gives a political reason for it. To blacken Mao is to blacken the party. The August speech prescribes limits on office. It also says that the masses must be able to supervise leading officials, and that the people have the right by law to accuse, impeach and recall those who seek privileges and will not change (DEN-C097). The right is directed at such persons. The speech says that the reforms are meant to strengthen the leadership of the party, and it does not say who would act if the highest leaders refused.
 
-*Silences.* The finished Resolution treats the two disasters differently. For the Leap it names Mao and "many leading comrades" at the centre and below. For 1957 it calls the counter-attack “完全正确和必要的” ("entirely correct and necessary") and then says in the passive that the struggle was made far too broad, without saying by whom. Deng's name does not appear beside either error. It appears two sentences later among those who led the recovery (DEN-C038). He had told the drafters not to avoid the word "we", and his remarks were published two years later.
+*Silences.* The finished Resolution treats the two disasters differently. For the Leap it names Mao and "many leading comrades" at the centre and below. For 1957 it calls the counter-attack “完全正确和必要的” ("entirely correct and necessary") and then says in the passive that the struggle was made far too broad, without saying by whom. Deng's name does not appear beside either error. It appears two sentences later among those who led the recovery. The closing paragraph on these years lays their errors on the collective leadership of the party centre, and chiefly on Mao (DEN-C038). The verdict on 1957 was Deng's own (DEN-C034). He had told the drafters not to avoid the word "we", and his remarks were published two years later.
 
 ### 2.6 Talks on order, 1983 to 1987 (DEN-S09, DEN-S10, DEN-S57)
 
@@ -162,7 +162,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 
 *Genre and audience.* He spoke to commanders of the troops, and the speech was broadcast on 27 June. The talk of 2 July was a meeting with President Bush's envoy.
 
-*Argument.* The storm was bound to come, and it was better that it came while veterans of the revolution were alive. The troops are praised and their dead mourned. Reform must go on. To the envoy he denied the "so-called blood bath" and said that China would not accept interference: "we will never allow any people to interfere in China's internal affairs" (DEN-C069).
+*Argument.* The storm was bound to come, and it was better that it came while veterans of the revolution were alive. The troops are praised and their dead mourned. Reform must go on. To the envoy he denied, as a rumour of the Voice of America, the "so-called blood bath" of more than a thousand or even ten thousand dead, and said that China would not accept interference: "we will never allow any people to interfere in China's internal affairs" (DEN-C069).
 
 *Comparison of versions.* The Chinese book, the official English and the American translation of the broadcast agree on the enemies. The Chinese has “连百分之一的原谅都不应有” ("not even one per cent of forgiveness"). The English versions are "We should not grant them the least forgiveness" in the book, and "We should have not one bit of forgiveness for them" in the broadcast. On the economy the broadcast has "integrating a planned economy with a market economy" and the book has "combine economic planning with regulation by market forces". On the tanks the English book is the mildest: "If our tanks had pressed forward through the crowd". The Chinese has “如果用坦克压过去” ("if tanks had been used to roll over [them]"), and the American translator wrote "to roll across [bodies?]".
 
@@ -180,7 +180,7 @@ The prefix `DEN-` is left out of the table. Dates come from the official chronol
 
 ### 2.9 Critics' texts
 
-Wei Jingsheng's essays (DEN-S30, DEN-S31) hold that modernization without democracy will serve the rulers. The essay of 25 March 1979 answers Deng directly. It offers him a chance: “人民的宽容足够原谅他过去的错误，只要他今后能领导国家走向民主与繁荣” ("The people's tolerance is enough to forgive his past errors, provided that he can lead the country towards democracy and prosperity from now on"). It then warns against him as a possible dictator (DEN-C031). In court Wei relied on the article of the constitution that protected speaking out and writing posters (DEN-S32). Three months later Deng announced that the Central Committee would ask the legislature to strike those rights out of the constitution (DEN-C033).
+Wei Jingsheng's essays (DEN-S30, DEN-S31) hold that modernization without democracy will serve the rulers. The essay of 25 March 1979 answers Deng directly. It offers him a chance: “人民的宽容足够原谅他过去的错误，只要他今后能领导国家走向民主与繁荣” ("The people's tolerance is enough to forgive his past errors, provided that he can lead the country towards democracy and prosperity from now on"). It then warns against him as a possible dictator (DEN-C031). In court Wei relied on the article of the constitution that protected speaking out and writing posters (DEN-S32). Three months later Deng announced that the Central Committee would ask the legislature to strike the clause on posters and great debates, though not the freedom of speech and of the press, out of that article (DEN-C033).
 
 Guo Daohui (DEN-S27) and Chen Fengxiao (DEN-S29) write as former rightists. They differ about Deng. Guo remembers a kind and accurate remark about a gifted student and a harsh ruling a year later (DEN-C009). Chen holds that the veterans could reject the Cultural Revolution because it had struck them, and could not reject 1957 because they had struck others.
 
@@ -202,7 +202,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Agency.* Deng was first secretary of the bureau that governed several provinces. The campaign against counter-revolutionaries was ordered by the centre and carried out by local committees (DEN-C003). The slow policy towards minority areas was one that he explained himself (DEN-C002).
 
-*Knowledge.* Reports from the region described armed risings and the killing of officials in early 1950. One telegram of 15 March 1950 was signed by He Long and Deng (DEN-S51). His own report of 9 May 1951 shows that he followed the numbers of districts and people covered by land reform. It also shows that he knew that control had weakened in some places.
+*Knowledge.* Reports from the region described armed risings and the killing of officials in early 1950. One telegram of 15 March 1950 was signed by He Long and Deng (DEN-S51). His own report of 9 May 1951 shows that he followed the numbers of districts and people covered by land reform. It also shows that he knew that control of the campaign had weakened in some places, and that he wanted it strict.
 
 *Alternatives.* The bureau's own plan asked that cases be distinguished. Liu Shaoqi, at the centre, had warned in late 1950 against too fast a pace. A lower rate of killing was possible, because western Sichuan reached it within weeks once Mao asked for restraint. For the south-west as a whole, Yang adds, a strict limit was not possible, because land reform had only begun there in the first half of 1951.
 
@@ -214,7 +214,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 ### 3.2 The Anti-Rightist Campaign, 1957-1958
 
-*Agency.* Mao started the campaign and set its line. The Secretariat under Deng carried it out and supervised it (DEN-C008). He gave the main report and, by Guo Daohui's account, settled the rule on expulsion, with readmission later left open (DEN-C009).
+*Agency.* Mao started the campaign and set its line. The Secretariat under Deng carried it out and supervised it (DEN-C008). He gave the main report and, by Guo Daohui's account, settled the rule on expulsion, with readmission left open, which the Politburo later forbade. Guo put this down to Mao (DEN-C009).
 
 *Knowledge.* He told the Central Committee that most of the criticism had been right. He knew that wrong labels were being given, since he asked for their correction (DEN-C007).
 
@@ -228,9 +228,9 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 ### 3.3 The Great Leap and the famine, 1958-1960
 
-*Agency.* The Leap was Mao's policy and the leadership's. On tour in the autumn of 1958 Deng pressed it in his own voice, with Li Fuchun beside him (DEN-C012, DEN-C013). He also had a formal part. He attended the meeting that adopted the commune resolution, explained the later resolution to the Central Committee and chaired the provincial secretaries in January 1959. Chen Yongfa, reviewing Chung Yen-lin, says that in the spring of 1959 Mao called himself the marshal of the Leap and Deng his deputy (DEN-C079). That October Deng signed an article against its critics (DEN-C015).
+*Agency.* The Leap was Mao's policy and the leadership's. On tour in the autumn of 1958 Deng pressed it in his own voice, with Li Fuchun beside him (DEN-C012, DEN-C013). He also had a formal part. He attended the meeting that adopted the commune resolution, explained the later resolution, a partial correction, to the Central Committee and chaired the provincial secretaries in January 1959. Chen Yongfa, reviewing Chung Yen-lin, says that in the spring of 1959 Mao called himself the marshal of the Leap and Deng his deputy, to bring the party through the difficulties that it had caused (DEN-C079). That October Deng signed an article against its critics (DEN-C015).
 
-*Knowledge.* He knew in 1957 that peasants had starved in Guangxi after officials hid a shortage (DEN-C011). In September 1958 he repeated an estimate that the national harvest might more than double. He was in Henan and Anhui in February 1960. In July 1960 Li Xiannian told him that the great cities had grain for days (DEN-C016). What local officials told him about deaths on the tours is not shown by any source read here. Wang Wancheng's letter from Sichuan of November 1960 describes one district where more than a hundred had died at a stroke: “我知道有一个管区一下就死了1百多人” ("I know of one district where more than a hundred people died all at once"; DEN-S34, DEN-C081). It was addressed to Mao, and nothing shows that Deng saw it.
+*Knowledge.* He knew in 1957 that peasants had starved in Guangxi after officials hid a shortage (DEN-C011). In September 1958 he repeated an estimate that the national harvest might more than double. He was in Henan and Anhui in February 1960. In July 1960 Li Xiannian told him that the great cities had grain for days (DEN-C016). What local officials told him about deaths on the tours is not shown by any source read here. Mass deaths were spoken of at the centre by 10 November 1958, when Mao named 40,000 dead in Yunnan, a province that Deng toured in the same autumn (DEN-S52, DEN-S49). Wang Wancheng's letter from Sichuan of November 1960 describes one management area, a part of a commune, where more than a hundred had died at a stroke: “我知道有一个管区一下就死了1百多人” ("I know of one management area where more than a hundred people died all at once"; DEN-S34, DEN-C081). It was addressed to Mao, and nothing shows that Deng saw it.
 
 *Alternatives.* Peng Dehuai spoke against the methods of the Leap at Lushan in 1959 and lost his post. Chen Yun, by Deng's later account, kept silent. Most team leaders in Yongji were not convinced of the deep ploughing, by the newspaper's own count, and some who held back were denounced. Chen's example shows that a leader could at least refrain from adding pressure.
 
@@ -238,7 +238,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Cost and consequence.* He paid no price at the time. Millions of people died in the famine that followed. The sources read here do not give an agreed total, and none ties a number to a decision of his. Chris Bramall holds that differences between local cadres in Sichuan mattered most, and that the zeal of the centre contributed. Chris Patten, as a reviewer, puts the dead of Sichuan at about ten million (DEN-S78).
 
-*Conflicting accounts.* Deng said in 1980 that he had "not opposed" the Leap (DEN-C036). The newspapers of 1958 and 1959 show that he promoted it. The official chronology records the tour and leaves out what he said on it.
+*Conflicting accounts.* Deng said in 1980 that he had been hot-headed and had "not opposed" the Leap (DEN-C036). The newspapers of 1958 and 1959 show that he promoted it. The official chronology records the tour and leaves out what he said on it.
 
 ### 3.4 Repair, 1961-1962
 
@@ -256,7 +256,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 ### 3.5 Fall, letters and return, 1966-1977
 
-*Agency.* He opposed withdrawing the work teams in July 1966, then criticized himself in October and accepted that Mao's poster was aimed at him and Liu (DEN-C021). He wrote to Mao in 1972 and to the Central Committee in 1977 (DEN-C023). In 1975 he ran the daily work of party and state (DEN-C024).
+*Agency.* He opposed withdrawing the work teams in July 1966, then criticized himself in October and accepted that Mao's poster was aimed at him and Liu (DEN-C021). He wrote to Mao in 1972, and twice before May 1977 to Hua Guofeng, Ye Jianying and the Central Committee (DEN-C023). In 1975 he ran the daily work of party and state (DEN-C024).
 
 *Knowledge.* He had seen what disgrace did to others and to his own children (DEN-C022).
 
@@ -266,7 +266,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Cost and consequence.* He lost his posts twice. His son was left paralysed. The programme of 1975 cost him office in April 1976 and gave him a following in 1977.
 
-*Conflicting accounts.* The account of 1966-1969 read here is unsigned and friendly. Xu Qingquan argues that Hua Guofeng did not block his return as is usually said (DEN-C023). The assault on Shadian took place in the months when he directed the army's staff (DEN-C025). One chronology, citing MacFarquhar and Schoenhals, says that he ordered it with Mao's approval. A former army editor says that he approved the request of the Yunnan leader. A soldier and an official of the province credit the Politburo, the Military Commission and the Central Committee without naming Deng, who was then a vice-chairman of the Commission. In the months before the attack it was Wang Hongwen who led the talks with the province in Beijing, and two accounts have him threaten force. The lists of leaders at those talks do not name Deng and are not complete. The official chronology puts Deng in charge of the daily work of party and state in that year (DEN-S49). No order was seen, and the question stays open (DEN-C076). In May 1974 delegates from the town had written to Zhou Enlai and to Deng, and an office made extracts for the Politburo. That does not show that he read the letter. The notice that cleared the townspeople in 1979 said that “采取军事解决是错误的” ("to settle it by military means was wrong"; DEN-S92). It blamed Lin Biao, the Gang of Four and two leaders of the province. Two weeks after the shelling he was host to the leaders of the new Cambodian government and praised their line (DEN-C093).
+*Conflicting accounts.* The account of 1966-1969 read here is unsigned and friendly. Xu Qingquan argues that Hua Guofeng did not block his return as is usually said (DEN-C023). The assault on Shadian took place in the months when he directed the army's staff (DEN-C025). One chronology, citing MacFarquhar and Schoenhals, says that he ordered it with Mao's approval. A former army editor says that he approved the request of the Yunnan leader. A soldier and an official of the province credit the Politburo, the Military Commission and the Central Committee without naming Deng, who was then a vice-chairman of the Commission. In the months before the attack it was Wang Hongwen who led the talks with the province in Beijing, and two accounts have him threaten force. The lists of leaders at those talks do not name Deng and are not complete. One list is that of a Hui official. By his son's account he also said that Deng “当然知道” ("of course knew"; study's rendering) and had called the attack necessary. The son supposes that he noted this after the attack (DEN-S89). The official chronology puts Deng in charge of the daily work of party and state in that year (DEN-S49). No order was seen, and the question stays open (DEN-C076). In May 1974 delegates from the town had written to Zhou Enlai and to Deng, and an office made extracts for the Politburo. That does not show that he read the letter. The notice that cleared the townspeople in 1979 said that “采取军事解决是错误的” ("to settle it by military means was wrong"; DEN-S92). It blamed Lin Biao, the Gang of Four and two leaders of the province. Until 1987 it also charged the villagers' leaders with crimes (DEN-S91). Two weeks after the shelling he was host to the leaders of the new Cambodian government and praised their line (DEN-C093).
 
 ### 3.6 Return to knowledge, and the review of old cases, 1977-1980
 
@@ -278,13 +278,13 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Constraint and opportunity.* The party had just lost Mao. Many senior people had themselves been victims, which made the review popular.
 
-*Cost and consequence.* No personal cost is recorded. By his own figure 2.9 million people had been cleared by January 1980. Lost wages were not paid back (DEN-S27). Intellectuals were declared part of the working class (DEN-C027).
+*Cost and consequence.* No personal cost is recorded. By his own figure 2.9 million people had been cleared by January 1980. The corrected rightists were not paid their lost wages (DEN-S27). Intellectuals were declared part of the working class (DEN-C027).
 
 *Conflicting accounts.* Chen Fengxiao sees use and not recognition, since intellectuals were brought back because they were needed. Deng's texts give both reasons side by side. They speak of modernization, and they also speak of people wronged.
 
 ### 3.7 Democracy Wall and the Four Cardinal Principles, 1978-1979
 
-*Agency.* Deng gave the speech of 30 March 1979 for the Central Committee. Gao Yu says that he set aside a draft and dictated the four points (DEN-C030). The arrests and trials were acts of the police and the courts (DEN-C031). Wei Jingsheng was arrested on 29 March, the day before the speech, so the speech did not start the arrests. It gave them public grounds, by directing that the organizers be dealt with under the law as counter-revolutionaries (DEN-C075). On 8 April the Central Committee circulated a police report on seven groups, among them Wei's journal. What part Deng had in the arrests of March, and whether he gave an order about Wei by name, is not shown.
+*Agency.* Deng gave the speech of 30 March 1979 for the Central Committee. Gao Yu says that he set aside a draft and dictated the four points (DEN-C030). The arrests and trials were acts of the police and the courts (DEN-C031). Wei Jingsheng was arrested on 29 March, the day before the speech, so the speech did not start the arrests. It gave them public grounds, by directing that the organizers be dealt with under the law as counter-revolutionaries (DEN-C075). On 8 April the Central Committee circulated a police report on seven groups, among them Wei's journal. What part Deng had in the arrests of March, and whether he gave an order about Wei by name, is not shown. Wei's essay says that he had attacked the movement before officials on 16 March and wanted it suppressed, and takes it that he had announced arrests (DEN-S31).
 
 *Knowledge.* He quotes the posters and slogans of the winter in detail, so he knew what was being said.
 
@@ -314,15 +314,15 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Agency.* He led the decision (DEN-C045).
 
-*Knowledge.* He expected Soviet risk, foreign anger and only a limited effect. In the records of the January talks read here he does not raise the danger to civilians.
+*Knowledge.* He expected Soviet risk, some foreign anger that would pass, and only a limited effect. In the records of the January talks read here he does not raise the danger to civilians.
 
-*Alternatives.* Carter gave him one in writing, which was to refrain and to let Vietnam be isolated. Niu Jun reports objections in Beijing that a socialist country should not be attacked.
+*Alternatives.* Carter read him one from a handwritten note, which was to refrain and to let Vietnam be isolated. Niu Jun reports objections in Beijing that a socialist country should not be attacked.
 
 *Constraint and opportunity.* Vietnam had invaded Cambodia and was allied with Moscow. China had just opened relations with Washington. This gave some cover.
 
-*Cost and consequence.* No opened source gives reliable totals of the dead and wounded on either side. At Tổng Chúp 43 civilians were killed by Chinese troops, according to the memorial (DEN-C047). In the two speeches that mention the war afterwards, and in a talk to military leaders, Deng called it a victory or an easy matter and gave no number of dead (DEN-C103). China went on supporting the resistance, whose main force was Pol Pot's. Deng told Mondale that China could "only give them support" and asked others to help as well (DEN-C077). He knew that this government was condemned, and Mondale told him so. In the records read he did not speak of its killings (DEN-C078). He tried to bring in Prince Sihanouk as head of state. The support was not new. In August 1975 he had praised the line and the results of the same government and signed an agreement on aid to it (DEN-C093). Andrew Mertha, who has studied the aid, says that at least nine tenths of what this government received from abroad came from China. Youk Chhang, who survived the killings, says that Chinese advisers stood beside its officials at every level (DEN-C105). What Deng did in the matter in 1977 and 1978 was not studied. One Chinese veteran of the war, Li Zizhong (李子忠) of Qingdao, told a reporter in 2015 that the government did not value men like him enough (DEN-S97).
+*Cost and consequence.* No opened source gives reliable totals of the dead and wounded on either side. At Tổng Chúp 43 civilians were killed by Chinese troops, according to the memorial. A former propaganda official of the province speaks of more than 1,500 civilians killed in Cao Bằng (DEN-C047). In the two speeches that mention the war afterwards, and in a talk to military leaders, Deng called it a victory or an easy matter and gave no number of dead (DEN-C103). China went on supporting the resistance, whose main force was Pol Pot's. Deng told Mondale that China could "only give them support" and asked others to help as well (DEN-C077). He knew that this government was condemned, and Mondale told him so. In the records read he did not speak of its killings (DEN-C078). By his own account he tried to bring in Prince Sihanouk as head of state, and Sihanouk had not accepted. The support was not new. In August 1975 he had praised the line and the results of the same government and signed an agreement on aid to it (DEN-C093). Andrew Mertha, who has studied the aid, says that at least nine tenths of what this government received from abroad came from China. Youk Chhang, who survived the killings, says that Chinese advisers stood beside its officials at every level (DEN-C105). What Deng did in the matter in 1977 and 1978 was not studied. One Chinese veteran of the war, Li Zizhong (李子忠) of Qingdao, told a reporter in 2015 that the government did not value men like him enough (DEN-S97).
 
-*Conflicting accounts.* Deng called the attack a limited lesson and a moral duty (DEN-C046). Vietnamese memory calls the event at Tổng Chúp a massacre. Niu Jun rejects as unprovable the view that Deng wanted the war to strengthen his hold on the army.
+*Conflicting accounts.* Deng spoke of a limited lesson, of daily trouble on the border, of Soviet plans that must be disrupted, and of a moral duty (DEN-C046). Vietnamese memory calls the event at Tổng Chúp a massacre. Niu Jun rejects as unprovable the view that Deng wanted the war to strengthen his hold on the army. Zhang Baijia, who commented on his talk, thought it possible (DEN-S63).
 
 ### 3.10 Farming, markets and growth, 1978-1992
 
@@ -336,11 +336,11 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Cost and consequence.* The economy grew fast. The World Bank counts close to 800 million people lifted above its lowest line over forty years, a span that runs far beyond his leadership, although by its measure the fastest gains fell in the 1980s and 1990s. Dylan Sullivan, Jason Hickel and Michail Moatsos measure poverty by the cost of basic needs. They find it low in the 1980s and much higher in the 1990s, when prices were freed.
 
-*Conflicting accounts.* The size of the gain, its causes and his share are all disputed. Deng Yuwen gives him more credit for rescuing reform in 1992 than for starting it, and also thinks that without him it might not have come, or not in this form. Tian Jiyun, a former vice-premier, reports a note in which Deng supported leasing land at Yangpu and asked that the reasons be explained to those who disagreed, inside and outside the party (DEN-S45).
+*Conflicting accounts.* The size of the gain, its causes and his share are all disputed. Deng Yuwen gives him more credit for rescuing reform in 1992 than for starting it, and also thinks that without him it would have come later and at much greater cost, if at all. Tian Jiyun, a former vice-premier, reports a note in which Deng supported leasing land at Yangpu and asked that the reasons be explained to those who disagreed, inside and outside the party (DEN-S45).
 
 ### 3.11 Births, 1953-1984
 
-*Agency.* In the 1950s he pressed the Health Ministry to let couples use contraception (DEN-C051). From 1979 he supported strict limits on births, and by Liang Zhongtang's account he approved the one-child proposal at once, as did three other leaders (DEN-C052). The rule was shaped by experts and party offices. Enforcement was in the hands of local officials (DEN-C053).
+*Agency.* In the 1950s he pressed the Health Ministry to let couples use contraception, and then wanted birth control spread by every means (DEN-C051). From 1979 he supported strict limits on births, and by Liang Zhongtang's account he approved the one-child proposal at once, as did three other leaders (DEN-C052). The rule was shaped by experts and party offices. Enforcement was in the hands of local officials (DEN-C053).
 
 *Knowledge.* Whether reports of force reached him is not shown. The drive of 1983 was national and met strong resistance, after which enforcement was relaxed (DEN-S71). This suggests that the resistance was known at some level of the centre. Liang says that from 1979 the centre tacitly allowed coercion. The letter of 1980 forbade it (DEN-C084).
 
@@ -356,11 +356,11 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Agency.* The decision was his (DEN-C054). Local committees and the police chose whom to seize.
 
-*Knowledge.* The police report in front of him asked that all cases not be treated alike and that nobody be arrested who should not be. By Cui's account the paper was being read to him, and he rejected it because of that warning.
+*Knowledge.* The police report in front of him asked that all cases not be treated alike and that nobody be arrested who should not be. By Cui's account the paper was being read to him, and he rejected it because of the words against treating all cases alike.
 
-*Alternatives.* The ministry's own plan was one. Peng Zhen had asked since 1980 for heavy and fast punishment, but had not proposed a mass campaign in the passages read. In Anhui, Yin Shusheng writes, legal officials said in October 1983 that the campaign had gone too far, and one said that he would rather be punished or resign than go on (DEN-S58).
+*Alternatives.* The ministry's own plan was one. Peng Zhen had asked since 1980 for heavy and fast punishment, but had not proposed a mass campaign in the passages read. Jiang Weiqing, a party veteran in Wuxi, had proposed one to Deng in February 1983, with arrests and executions (DEN-S57). In Anhui, Yin Shusheng writes, legal officials said in October 1983 that the campaign had gone too far, and one said that he would rather be punished or resign than go on (DEN-S58).
 
-*Constraint and opportunity.* Violent crime was held to have risen, and some grave cases had caused fear. Yin, who served in the police at the time, later judged that public order had been steady (DEN-S58). Lawyers and officials who objected were criticized for it (DEN-S57).
+*Constraint and opportunity.* Violent crime was held to have risen, and some grave cases had caused fear. Yin, who served in the police at the time, later judged that public order had been steady (DEN-S58). Four party members wrote to the centre when the campaign began that it would bring new wrongful convictions, and were criticized for it (DEN-S57).
 
 *Cost and consequence.* More than a million people were detained in five months. Cui counts tens of thousands of executions in that time, and Yin 24,000 death sentences in the first campaign. Wei Qing'an, a peasant, was executed for another man's crime (DEN-C055). The law was loosened to make this possible, and more than 350,000 people were held who had committed no criminal offence (DEN-C083). The film actor Chi Zhiqiang (迟志强) is the one prisoner of the campaign whose own account was read. He was given four years for relations with several women and indecency towards one (DEN-C104). Yin Shusheng estimates that in Anhui some ten thousand people were held over three years and released without charge or payment.
 
@@ -368,7 +368,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 ### 3.13 Hong Kong, 1979-1987
 
-*Agency.* He set the frame. Recovery in 1997 was fixed, and the capitalist system would stay for fifty years (DEN-C057, DEN-C058).
+*Agency.* He set the frame. Recovery in 1997 was fixed unless grave disturbances changed its time and manner, and the capitalist system would stay for fifty years if the mainland stayed socialist (DEN-C057, DEN-C058).
 
 *Knowledge.* In March 1979 he told Governor MacLehose to put investors at ease, and he said that sovereignty “这个问题本身不能讨论” ("itself cannot be discussed"; DEN-S64). He knew that investors there were anxious.
 
@@ -396,7 +396,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 ### 3.15 Beijing, April to June 1989
 
-*Agency.* On 25 April, by the official report, he approved a judgment already reached by the Standing Committee in Zhao's absence. Dai Qing and Bao Tong infer, without a document, that Li Peng had known his wish since the evening of 23 April (DEN-C064). On 17 May he backed martial law (DEN-C065). He probably proposed it as well. Two opponents, Zhao in his memoir and the author of the diary attributed to Li Peng, say so in later texts. In June 1989 neither had said it, and Deng wrote in September that since 1987 he had always supported the majority when he was asked (DEN-C088). The Military Commission that he chaired commanded the troops. Who gave the order to fire is not shown by any opened document (DEN-C066).
+*Agency.* On 25 April, by the official report, he approved a judgment already reached by the Standing Committee in Zhao's absence. The report of Beijing's mayor has him call the unrest “政治动乱” ("political turmoil"). A document passed among senior officials that May, printed in English in Hong Kong on 31 May, gives more of the talk (DEN-S108). In it he asks for quick action and tells his colleagues not to fear curses or a bad name. He also wants the students who were not on strike protected, would allow dialogue but not "incorrect behavior", and says: "We must do our best to avoid bloodshed, but we should foresee that it might not be possible to completely avoid bloodshed." Soviet concessions in Georgia, he goes on, had not solved the problems. A Chinese chronology of 2008 prints part of the same text. It leaves out the last four points without saying so, and names no source (DEN-S107). Dai Qing and Bao Tong infer, without a document, that Li Peng had known his wish since the evening of 23 April (DEN-C064). On 17 May he backed martial law (DEN-C065). He probably proposed it as well. Two opponents, Zhao in his memoir and the author of the diary attributed to Li Peng, say so in later texts. In June 1989 neither had said it, and Deng wrote in September that since 1987 he had always supported the majority when he was asked (DEN-C088). The Military Commission that he chaired commanded the troops. Who gave the order to fire is not shown by any opened document (DEN-C066).
 
 *Knowledge.* He had said on 4 March that "China will tolerate no disturbances". He spoke on 25 April after hearing the report of the committee under Li Peng (DEN-C064). The committee had found the evening before that a very few people were using the students for an organized struggle against the party. In what words this was put to him, and what else he was told of the students, is not shown. By 17 May he also knew Zhao's contrary view. Zhao wrote to him again on 18 May, but the letter may never have been sent. He also asked Yang Shangkun by telephone to speak to Deng (DEN-C089). Dai Qing writes, without a source, that Deng soon learned of the refusal of General Xu Qinxian. What he was told of the letter that eight retired generals wrote on 21 May is not shown. By the diary attributed to Li Peng, as Hu Ping quotes it, he feared the next day for the army's morale (DEN-C106). By 9 June he knew that soldiers had died, and he spoke of them to the commanders. What he had been told of civilian dead by then is not shown. The official count had been reported to the legislature's standing committee two days before he spoke to Scowcroft on 2 July.
 
@@ -406,7 +406,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Cost and consequence.* Hundreds of civilians at the least, and perhaps many more, were killed, as well as soldiers and police. Trials and executions followed. Every execution officially announced by the end of 1990 was of a worker or a peasant (DEN-C091). Deng had asked on 16 June that the worst offenders not be treated softly. Nothing read shows that he was asked about any sentence (DEN-C100). Relatives were denied acknowledgement (DEN-C070). The United States suspended some dealings (DEN-S24). Deng held his line towards Washington (DEN-C069).
 
-*Conflicting accounts.* Four accounts differ. The party's account speaks of a rebellion. Zhao's account speaks of students who could have been answered. Diplomats' cables and Black and Munro describe killing on the approach roads, and Black and Munro deny a massacre inside the Square. The diary attributed to Li Peng agrees with the outline and is reported apart (DEN-C087). On what the troops had been told the evidence also divides. The mayor's report says that they had instructions to avoid conflict, and a lieutenant remembers a warning against firing the first shot. The announcement of the evening of 3 June allowed them “各种自卫措施和一切手段” ("every measure of self-defence and all means"; DEN-C066, DEN-C101).
+*Conflicting accounts.* Four accounts differ. The party's account speaks of a rebellion. Zhao's account speaks of students who could have been answered. Diplomats' cables and Black and Munro describe killing on the approach roads, and Black and Munro deny a massacre inside the Square. The diary attributed to Li Peng agrees with the outline and is reported apart (DEN-C087). On what the troops had been told the evidence also divides. The mayor's report says that they had instructions to avoid conflict, and a lieutenant, whose commander by his account passively resisted orders, remembers a warning against firing the first shot. The announcement of the evening of 3 June allowed them “各种自卫措施和一切手段” ("every measure of self-defence and all means"; DEN-C066, DEN-C101).
 
 ### 3.16 Tibet, 1950-1989
 
@@ -418,7 +418,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Constraint and opportunity.* The party regarded the unity of the state as beyond question, and no source read here shows him treating it otherwise.
 
-*Cost and consequence.* A foreign network reported that police fired on an unarmed crowd in Lhasa on 5 March 1989, and that Tibetans later attacked Chinese and Muslim shops (DEN-S39, DEN-C092).
+*Cost and consequence.* A foreign network reported that police fired on an unarmed crowd in Lhasa on 5 March 1989 and killed some, and that Tibetans later burned Chinese and Muslim shops and attacked passers-by (DEN-S39, DEN-C092).
 
 *Conflicting accounts.* Deng speaks of equality and benefit. Wei Jingsheng, writing in prison in 1992, calls him the director of the tragedy and blames Mao with him. He still thought that the agreement of 1951 could have served if it had been kept (DEN-S33). Tibetan leaders' own statements were not opened.
 
@@ -432,7 +432,7 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Constraint and opportunity.* He was eighty-five and his chosen successors had fallen twice. June 1989 had put his policy of reform in doubt.
 
-*Cost and consequence.* He gave the example of a leader who left office alive. No rule was made that an elder without office must not decide. In 1992 he told the old to give way and to help without obstructing, and his own journey changed policy. The party adopted the market economy that October.
+*Cost and consequence.* He gave the example of a leader who left office alive. No rule was made that an elder without office must not decide. In 1992 he told the old to give way and to help without obstructing, and his own journey changed policy. The party adopted the "socialist market economy" that October.
 
 *Conflicting accounts.* Admirers see a voluntary end to life tenure. Torigian sees personal power that no longer needed an office.
 
@@ -444,11 +444,11 @@ The diary was first read here in a transcript uploaded without authority. That c
 
 *Colleagues.* Liu Chongwen tells of card games with Hu Yaobang from the 1950s. It was said that losers had to wear paper strips on the face or crawl under the table. After Hu's fall Deng asked him to play, and Hu went once, then declined (DEN-C061). Chen Yun asked Zhao Ziyang why the Standing Committee never met. Zhao answered that he was only a big secretary and that Chen should first speak with Deng (DEN-S60).
 
-*Guests.* Lee Kuan Yew had set out an ashtray for him in a room where smoking was forbidden. Deng had read that Lee was sensitive to smoke, and his doctors wanted him to give it up. He did not smoke that evening. When Lee criticized the radio broadcasts, he asked what should be done (DEN-C050). In the same talks he refused to honour the Malaysian monument to those who had fought the Communists. By Lee's account he said that Pham Van Dong, who had laid a wreath there, had “出卖了自己的灵魂” ("sold his own soul"; DEN-S42).
+*Guests.* Lee Kuan Yew had set out an ashtray for him in a room where smoking was forbidden. Deng had read that Lee was sensitive to smoke, and his doctors wanted him to give it up. He did not smoke that evening. When Lee criticized the radio broadcasts, he asked what should be done, then for time to consider it, and two years later they ended (DEN-C050). In the same talks he refused to honour the Malaysian monument to those who had fought the Communists. By Lee's account he said that Pham Van Dong, who had laid a wreath there, had “出卖了自己的灵魂” ("sold his own soul"; DEN-S42).
 
 *Opponents.* In public texts he usually called organizers of protest enemies without naming them. Before colleagues he did name critics, and in December 1986 he directed that Fang Lizhi be expelled (DEN-C085). In June 1989 he welcomed the ban on what he called illegal organizations (DEN-C100). He told colleagues in 1986 that mistakes of opinion that broke no law should bring no criminal penalty (DEN-C056). In December of that year he asked for as few arrests as possible and for bloodshed to be avoided as far as possible (DEN-C059). No meeting between Deng and a critic who had been jailed was found.
 
-*Petitioners.* Lin Xiling travelled to Beijing in 1975 in the hope of seeing him and wrote to him after 1979. She was turned away at the doors and had no answer (DEN-S28). In 1976, when he was in disgrace, she was beaten as his supposed follower (DEN-C040). Nothing shows that he was told of any of this.
+*Petitioners.* Lin Xiling travelled to Beijing in 1975 in the hope of seeing him and wrote to him later, after her university had refused to correct the finding against her. She was turned away at the doors and had no answer (DEN-S28). In 1976, when he was in disgrace, she was beaten as his supposed follower (DEN-C040). Nothing shows that he was told of any of this.
 
 ## 5. Rival interpretations
 
@@ -469,7 +469,7 @@ These views do not exclude one another. The evidence read here supports the thir
 - *Consent.* The rule of 1950 for minorities, the support for peasants' choice in 1962 and 1980, and "allowing people to watch" in 1992 agree with one another. Birth policy, Hong Kong's sovereignty and Tibet's status were kept outside that rule.
 - *Elections.* In 1987 he said that general elections could be held on the mainland after half a century, that the mainland had no elections in which several parties compete, and that all parties accepted the leadership of the Communist Party (DEN-C102). He named no step towards such elections.
 - *Tenure.* He condemned life tenure in 1980 and left his last post in 1989-1990. He kept the power to choose and to dismiss the leaders of the party in between.
-- *Fault.* He admitted a share in 1957 and 1958 in general terms, to colleagues, to drafters and, in 1980, 1984 and 1986, to foreigners (DEN-C096). He said by name that Peng Dehuai had been right in 1959 and wrongly treated, without mentioning his own article of that autumn (DEN-C098). When he listed leaders who had been wronged he did not say, in the passages read, whether he had had a part in their cases, and he withdrew no judgment of necessity. In March 1984 he said that he believed he had made no big mistake since 1977. In 1989 he several times named education, mainly ideological and political education, as the greatest mistake of ten years. In 1992 he called it one big mistake of his to have left Shanghai out when the special economic zones were set up (DEN-S10).
+- *Fault.* He admitted a share in 1957 and 1958 in general terms, to colleagues, to drafters and, in 1980, 1984 and 1986, to foreigners (DEN-C096). He said by name that Peng Dehuai had been right in 1959 and wrongly treated, without mentioning his own article of that autumn (DEN-C098). When he listed leaders who had been wronged he did not say, in the passages read, whether he had had a part in their cases, and he withdrew no judgment of necessity. In March 1984 he said that he believed he had made no big mistake since 1977, and that history should judge. In 1989 he several times named education, mainly ideological and political education, as the greatest mistake of ten years. In 1992 he called it one big mistake of his to have left Shanghai out when the special economic zones were set up (DEN-S10).
 - *Force.* In December 1986 he asked that bloodshed be avoided as far as possible, even at the cost of injuries to the government's own people. In June 1989 he praised troops after civilians had been killed. In September 1989 he gave his own account. The policy had been to avoid hurting people as far as possible, and firm action had prevented a civil war (DEN-C101). He did not say that any civilian had been hurt.
 
 ## 7. What remains untested
@@ -477,7 +477,7 @@ These views do not exclude one another. The evidence read here supports the thir
 1. Whether his private view of 1957 differed from the public one.
 2. What county and provincial leaders told him about deaths in 1958-1960.
 3. Whether he ordered the assault on Shadian, as two accounts say without showing the order, what he was told of it, and whether he knew of the killing at Tổng Chúp or of the use of force in the birth drive of 1983.
-4. Whether he had made his wish known before the committee met on 24 April 1989, in what words the students were described to him on the next day and what he answered about bloodshed, whether Zhao's letter and the objections of soldiers reached him in May, and what orders passed between him and the army on 2 and 3 June.
+4. Whether he had made his wish known before the committee met on 24 April 1989, in what words the students were described to him on the next day, whether a Chinese text of his answer has what the English says of bloodshed (DEN-S108), whether Zhao's letter and the objections of soldiers reached him in May, and what orders passed between him and the army on 2 and 3 June.
 5. Whether he asked that his name be left out of the Resolution.
 6. How he treated those who worked for him in the house and office.
 7. The whole of his conduct before 1948, for which only a chronology was read.
@@ -494,5 +494,5 @@ These views do not exclude one another. The evidence read here supports the thir
 - British records of the talks of 1979-1984, and testimony from Hong Kong.
 - Interviews with women on whom the birth policy was enforced, and files of cases reversed after 1983.
 - MacFarquhar and Schoenhals, *Mao's Last Revolution*, p. 388, and the papers that its note cites on Shadian. With it, Xian Wang's article on the redress of 1979 (DEN-S95), read here only in abstract, and the internal chronicle of the Cultural Revolution in Yunnan.
-- The *South China Morning Post* of 31 May 1989 for the talk of 25 April.
+- The *South China Morning Post* of 31 May 1989, or its reprint (DEN-S108), for the whole talk of 25 April, and the Chinese document that it translates.
 - Zhao Ziyang's recordings in full, beside the memoirs of Bao Tong, Hu Qili and Deng Liqun, and the film of General Xu Qinxian's trial.

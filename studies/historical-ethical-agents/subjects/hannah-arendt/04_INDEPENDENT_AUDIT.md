@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/hannah-arendt/04_INDE
 
 # Hannah Arendt: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 Part A was written and saved before files 01, 02 and 03 of this folder were opened. It has not been changed since; anything added later is a dated note. Part B was written after those files had been read.
 
 The auditor and the researcher are separate contexts of one model family. This audit is not specialist review and not human review.
@@ -301,7 +303,7 @@ The ledger now has 108 claims: 69 corrected, 31 confirmed, none disputed and eig
 | ARE-A39 | Adopted. C098 is reworded and stays CONTESTED. |
 | ARE-A40 | Adopted in C009, C022, C026 and C028. |
 | ARE-A41 | Adopted in C046, C083 and C086. |
-| ARE-A42 | Left open. Neither statement is in the ledger or used as a fact. 01 section 8 lists both as leads. |
+| ARE-A42 | Left open. Neither statement is in the ledger or used as a fact. 01 section 8 lists both as leads. Since Part F the limits of ARE-C107 tell the second, on Blücher's papers. Since Part H they give it as her biographer's account. |
 | ARE-A43 | Agreed. C051 is unchanged. |
 | ARE-A44 | Agreed. C058 and C091 have the two small corrections that the finding names. |
 
@@ -789,12 +791,12 @@ What this means for the statements:
 
 - For each of the thirty new claims, at least one page that carries the statement has been opened by two contexts.
 - What is new in the statements of C102, C106 and C108 rests on typed pages that one reader saw. The machine text agrees with the quotations as far as it can be read.
-- The new date of C088 rests on a typed sheet and on galleys that one reader saw.
+- The new date of C088 rests on a typed sheet and on galleys that one reader saw. In Part G a second reader opened the typed sheet.
 - No statement rests on one reading of handwriting alone.
 
 **What the second look showed.** Twenty-two of the 49 images that the writers of 05 and 06 opened led to a mend in the ledger. In none of them had a word been misread, and one mark of punctuation was wrong. What was missing was the line beside the quotation, and twice the entry's own summary did not agree with the paper (C109, C136). The check of Part G has since found one misread word, in a letter by the hand of Magnes that only one reader had seen: he took over "those paragraphs", and not "three paragraphs" (C109). A page that one reader alone has seen can therefore be trusted more for the words that are quoted than for what stands around them. The next reader should begin with her pads and notebook of 1961 and 1962 (S139 to S144), many pages of which were seen only on contact sheets, and with the draft for Samuel Grafton (S120).
 
-**Open points of D.11.** The papers answer two of them in part. Further withdrawals do exist, though in private letters; the prefaces of 1966 and 1967 have none on Africa (C030, C113, C123, C126, C130). And Sidney Hook had written a reply to her essay for Commentary, so that he knew the essay when he printed his own piece in April 1958. That this piece aims at her is borne out by a letter of Irving Howe of September 1958, which names neither the magazine nor the title (C102, as mended in Part G). The others stay open, and C098 is still CONTESTED.
+**Open points of D.11.** The papers answer two of them in part. Further withdrawals do exist, though in private letters; the prefaces of 1966 and 1967 have none on Africa, though nine handwritten pages of notes for them could not be read (S152; C030, C113, C123, C126, C130). And Sidney Hook had written a reply to her essay for Commentary, so that he knew the essay when he printed his own piece in April 1958. That this piece aims at her is borne out by a letter of Irving Howe of September 1958, which names neither the magazine nor the title (C102, as mended in Part G). The others stay open, and C098 is still CONTESTED.
 
 **New open points.**
 
@@ -821,7 +823,7 @@ A fresh reader should start here.
 - *File 06.* It was written anew as a whole, and only its writer has read it in this form. Its new sentences cite 134 claims, all except C001, C048, C056 and C103. These four stand in lines that were kept from the older file.
 - *File 02.* The new and changed sentences cite 72 claims: C006, C013, C016, C017, C020, C029 to C031, C033, C036, C041, C045, C046, C049, C051, C053 to C055, C057, C058, C060, C062 to C065, C067 to C071, C075 to C080, C088, C101, C102, C105, C106 and C108 to C138. One more changed sentence, in Section 2.7, rests on C089, which is cited after it.
 - *File 05.* See E.7.
-- *File 01, Section 4.6.* The first context wrote it. The later writers used its table to find papers. They did not compare it with the folders.
+- *File 01, Section 4.6.* The first context wrote it. The later writers used its table to find papers. They did not compare it with the folders. The first reader of Part J has done so by program for the 58 folders that were saved.
 - *This part.* The writer of 05 wrote E.7, and the writer of 06 wrote the rest and has read E.7. Nobody else has read it.
 
 **Changed sentences that rest on no claim.**
@@ -1010,3 +1012,142 @@ Twelve passages could have left a reader unsure who did what, what is claimed or
 | ARE-C071, ARE-C124 | **A promise before the book appeared.** | **A promise before the first edition.** |
 
 The other 63 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+Afterwards the fourth reader of the study's comparison opened three sources of this dossier again. Eight lines were entered, and four of them correct words that would have misled:
+
+| Claims | It said | It says | Why |
+| --- | --- | --- | --- |
+| ARE-C042 | (03) "People are depending on us." He had applied | (03) "People are depending on us. But . . ." (he broke off). On the evening of 12 September he announced that they were taking her out of the school, "with compassion for our native land and love for our daughter". He had applied | The entry stopped before the father's "But" and did not say that the parents withdrew their daughter |
+| ARE-C044 | (03) The letter names neither the parents nor the law. (05) It does not mention her view of what the law may enforce. | (03) It gives "the situation of Negro kids in forcibly integrated schools" as her starting point, and does not say what the law should enforce. (05) The same | Her letter to Ellison seemed silent on enforced integration |
+| ARE-C120 | (06) Against: the two errors granted to Freudiger on 8 September 1963. | (06) Against: the two errors granted to Freudiger on 8 September 1963, which he had called "not too significant". | The weight that he gave them was missing |
+
+The other four carry the same facts into ARE-C043, the entry of ARE-C120 and the monograph, and file 06 now names the "ideal of sacrifice" of Black parents instead of the parents of Little Rock (ARE-C044). The directing context compared the quoted words with the saved texts. The fault in ARE-C044 had come in with the closing check (Part D), and the last comparison of Part H had passed it.
+
+## Part J. File 01 read as a whole, 1 January 2027
+
+File 01 lists the sources. It had grown in every round, and since her papers were added nobody but its writers had read it whole beside the sources.
+
+**What was read.** One reader went through the file and tested 169 records of sources against the saved copies, the library's own records and, where needed, the web. By program this reader compared the titles, item numbers and numbers of images in the table of her papers with the 58 saved folders (2,797 images). In 24 records a detail was wrong. A second reader, the judge, who took no part in the dossier or in the first reader's list of changes, judged each line of that list at the same sources.
+
+| Lines proposed | Accepted | Worded anew | Rejected | Added by the judge | Entered | Would have misled |
+| --- | --- | --- | --- | --- | --- | --- |
+| 53 | 30 | 21 | 2 | 7 | 58 | 14 |
+
+**What would have misled**
+
+| Place in file 01 | It said or left out | It says |
+| --- | --- | --- |
+| Section 2 | She had released both letters to Gershom Scholem. | Of the letters and notes in her papers she released only a few, such as her first letter to him. |
+| ARE-S156, ARE-S157 | 31 pages of the German version of her book on totalitarianism. | An undated German essay on Jews and society, which the library files as a fragment of that version. |
+| ARE-S147, ARE-S148 | Two folders of 1948 read whole. | Whole apart from six handwritten pages, among them a letter of Magnes to Ben Gurion. |
+| Essay in the newsletter of 2001 | Read in her typescript. | Read in a reprint of the text that *The Jewish World* had printed. |
+| Rights in her papers | The library says that her unpublished papers are free to use. | It excepts those that were under contract with a publisher in 1975, and it warns that the trust of her estate is reported to claim the rights. |
+| Leaflet of the students, 1969 (ARE-C088) | It "does not describe the students". | Its writers say that they "suffer from many basic problems", and they blame the city's schools. |
+| Text files of her papers | They seemed to come from the library. | They are machine readings made for this study. |
+| The same text files | "All" pages had been read. | More than eighty pages by hand or in small print were hardly read or not at all. |
+| Minutes of the trial (ARE-S136 to ARE-S138) | The words of the witnesses. | The words of the interpreters, in an unrevised transcript. |
+| Her papers, Section 4.6 | One reader had read them. | Five other readers have since tested every claim that uses them. |
+| Lost records | "She held no office that kept minutes." | Minutes of meetings on the recovery of Jewish books lie at Stanford and were not read. |
+| Survivors in Israel | None is heard directly. | A few are, among them Freudiger and Israel Shahak. |
+| The unit for her life after 1941 | Much of it rests on scholars who quote her letters. | It rests mostly on letters and notes in her papers. |
+| Eight claims added after the audit (ARE-C101 to ARE-C108) | The wording that Part D gave to seven of them had been read only by its writer. | Other readers have since compared all eight with the sources (Parts F and G). |
+
+**What was entered.** 54 lines change file 01 and four change the ledger (ARE-C030, ARE-C055 and twice ARE-C088). In six places of four claims (ARE-C053, ARE-C060, ARE-C118, ARE-C119) the ledger had called the minutes of the trial an original; it now calls them a translation. No certainty and no grade of evidence changed. The directing context read the 28 lines that the second reader had worded or added.
+
+**Left open.** The sources disagree on two dates: a conversation of 1975 (27 or 29 May, ARE-S33) and the first edition of the report on Eichmann (15 March or 19 May 1963, ARE-S58 and ARE-S60). Of the two pages used from *Aufbau* of 20 December 1963 only page 17 was seen as an image. Six folders (ARE-S169 to ARE-S174) had not been saved, so what was read in them could not be tested here.
+
+## Part K. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings ARE-C083 and ARE-C133 were sound; ARE-C097 had a small fault. The sentence was sound. Three changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** Four readers new to the dossier compared the whole of file 05, about 531 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 139 changes. Three other readers, also new, shared the list and judged each of them at its source: 78 accepted, 57 worded anew, four rejected, 20 added. The context that directs the study read what the judges had worded, left out one added line because another mends the same sentence, and entered the other 154 by program: 80 in file 05, 38 in file 03, 25 in file 02, 6 in file 06, 5 in file 01. Through them the monograph grew by 271 words.
+
+By the judges' decision 118 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 52 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| ARE-C058, ARE-C068, ARE-C124, ARE-C132 | Section 2 | The nearest are printed limits: for some conspirators of July 1944, for the Jewish officials of the 1930s and, at her wish, for one rabbi (ARE-C068, ARE-C124, ARE-C132). | The nearest are a dropped clause on Leo Baeck and printed limits: for some conspirators of July 1944, for the Jewish officials of the 1930s and, at her wish, for one rabbi (ARE-C058, ARE-C068, ARE-C124, ARE-C132). |
+| ARE-C055, ARE-C067 | Section 2 | the nearest is her complaint that the trial never asked the officials, | the nearest are her complaints that the trial admitted no defence witnesses (ARE-C067) and never asked the officials, |
+| ARE-C109 | Section 2 | for a settlement to which both peoples of Palestine could agree (ARE-C109). | for a settlement to which both peoples of Palestine could agree, though no letter read here shows her asking an Arab (ARE-C109). |
+| ARE-C035 | Section 2 | In 1950 she reported an agreement with Bavaria's Jewish communities that they would state their own need for books and hand over the rest (ARE-C035). | In 1950, weeks after calling Germany's Jewish communities "robber bands" in a letter, she reported an agreement with Bavaria's that they would state their own need for books and hand over the rest (ARE-C035, ARE-C036). |
+| ARE-C052 | Section 3 | protested when critics left "To a Jew" out of her most disputed sentence (ARE-C052). | protested when one critic passed over "To a Jew" in her most disputed sentence (ARE-C052). |
+| ARE-C007 | Section 4.1 | no one, she wrote, is easier to murder than a slave. | no one, she warned the living, is easier to murder than a slave. |
+| ARE-C009 | Section 4.1 | in a column on the Jewish Agency in Palestine, she turned against the politics of the lesser evil. | over the Jewish Agency's recruiting for the British army, she turned against the politics of the lesser evil. |
+| ARE-C020 | Section 4.2 | is here a lament (p. 21; ARE-C020); | is here her own view (p. 21; ARE-C020); |
+| ARE-C062, ARE-C066 | Section 4.2 | "since when has it been a crime to carry out orders? Since when has it been a virtue to rebel?" (p. 22; ARE-C062, ARE-C066). | "since when has it been a crime to carry out orders?" The horror, she adds, is that their "We did not do this" will be "the fact" (p. 22; ARE-C062, ARE-C066). |
+| ARE-C022 | Section 4.2 | To have been spared this guilt was no merit of refugees like herself (p. 21, note; ARE-C022), | To have been spared this guilt was no merit of German refugees, whose often self-righteous tone she called insufferable (p. 21, note; ARE-C022), |
+| ARE-C053 | Section 4.2 | "their despair as well as their confusion, their complicity and their sometimes pathetically ludicrous ambitions" (as quoted in ARE-S60, p. 109). | "their despair" and "their complicity", and of how the Nazis got people "to help carry out their own death sentences" (as quoted in ARE-S60, p. 109; ARE-C053). |
+| ARE-C120, ARE-C121, ARE-C122, ARE-C126 | Section 2 | In letters of 1963 she listened. | In some letters of 1963 she listened. |
+| ARE-C013, ARE-C105 | Section 4.4 | in 1944 she called his group's proposals suicidal (ARE-C013, ARE-C105). | in 1944 she called his group's proposals suicidal, but praised a league for Jewish-Arab understanding (ARE-C013, ARE-C105). |
+| ARE-C109, ARE-C105 | Section 4.4 | she declined to run a foundation in his name (ARE-C109). | she declined to run a foundation in his name, but later called herself a co-founder (ARE-C109, ARE-C105). |
+| ARE-C029 | Section 4.4 | On the refugees her readers found one phrase in October 1948, "the Jewish handling of the Arab refugee problem" (ARE-S106), a sentence in *The Origins of Totalitarianism*, one in 1952, and her view in 1950, | On the refugees the printed texts read here have one phrase in October 1948 (ARE-S106), a sentence in *The Origins of Totalitarianism*, words in 1952 calling the Arab problem Israel's "only essential political and moral issue", and her view in 1950, |
+| ARE-C030 | Section 4.5 | Her preface of 1967, which calls the whites who rule South Africa a "tyrannical minority", does not mention | Her preface of 1967 calls South Africa's white rulers a "tyrannical minority", finds "backward areas" lacking "all prerequisites" for independence, and does not mention |
+| ARE-C116 | Section 5.1 | The report, though it too calls the sentence "a foregone conclusion", is milder, as is a private letter of 1963. | The report is milder, as is a private letter of 1963. |
+| ARE-C067 | Section 5.1 | found it the most serious flaw that no witnesses for the defence had been admitted | found it the most serious flaw that no witnesses for the defence had been admitted, though some were questioned abroad |
+| ARE-C053, ARE-C052 | Section 5.2 | they had cooperated "in one way or another, for one reason or another". | they had cooperated "in one way or another, for one reason or another", and held "enormous powers" until deported themselves. |
+| ARE-C054 | Section 5.2 | In print she says that it shows the "totality | In print she says that it explains gaps in the evidence and shows the "totality |
+| ARE-C056 | Section 5.2 | she rejected as "cruel and silly", since "no non-Jewish group | she rejected as "cruel and silly", since resistance brought worse than death and "no non-Jewish group |
+| ARE-C052 | Section 5.2 | She thus freed them from blame and still charged them with the act. | She thus freed them from blame, adding that the SS preferred "criminal elements" for camp work, and still charged them with the act. |
+| ARE-C057 | Section 5.2 | and had not told the others at Theresienstadt. | and had not told the others at Theresienstadt; some, a witness said, volunteered to go. |
+| ARE-C024 | Section 5.2 | "Suffering proves nothing, no matter how much it may shake you" (ARE-C024). | "Suffering proves nothing" about deeds, "no matter how much it may shake you" (ARE-C024). |
+| ARE-C119 | Section 5.2 | the meeting's tone had been "quite positive". | the meeting's tone had been "quite positive", though not for himself. |
+| ARE-C053, ARE-C118 | Section 5.2 | It tells only how the people on one train were deported, not that somebody | It tells how the SS held the council until a deportation train left, not that somebody |
+| ARE-C052 | Section 5.3 | she knew from an excerpt. Its full text says first that the members "are answerable with their lives" and that | she apparently knew from an excerpt. Its full text says first that the members and all who disobey them "are answerable with their lives", and that |
+| ARE-C053 | Section 5.3 | Her estimate meets one objection above all. In the Soviet Union there were no councils, in the words of the scholar Merel Boers, "and the percentage of victims was no less there". | Against her estimate, the scholar Merel Boers reports, reviewer after reviewer objected that the Soviet Union had had no councils, "and the percentage of victims was no less there". |
+| ARE-C055 | Section 5.3 | A former prisoner of Theresienstadt who had to register the old, but held no seat on a council, simply refused to go on after a fortnight, and reports no punishment. | A former prisoner of Theresienstadt, whom its Jewish leadership had set to register the old, wrote that after a fortnight he simply refused to go on, and reports no punishment. |
+| ARE-C055 | Section 5.3 | answered her in print in December 1963 that not to take part had been less simple there in 1944. | answered her in print in December 1963 that abstaining had been less simple there in 1944: he declined to make transport lists; the SS did. |
+| ARE-C062 | Section 5.3 | he would say: "Good, we have destroyed an enemy". She warned | he would say: "Good, we have destroyed an enemy", though not meaning "wiping them out entirely". She warned |
+| ARE-C055 | Section 5.4 | ("I do not presume to judge. I was not there"). Paul Eppstein, an elder at Theresienstadt, he added, had been shot | ("I do not presume to judge. I was not there"), but thought Murmelstein deserved hanging. Paul Eppstein, an elder at Theresienstadt, he added, had been shot |
+| ARE-C055 | Section 5.4 | The officials had still been free to decide, just as the SS murderers had had | Under only indirect terror, she wrote, officials still had room to decide, just as the SS murderers had had |
+| ARE-C121 | Section 5.4 | The excuse was not found in print. Her reproach, she noted in June, was that the leaders had not told people the truth about the deportations. | The excuse was not found in print, but in June she had written it for Newsweek (unchecked), with her reproach: the leaders had not told people the truth about the deportations. |
+| ARE-C073 | Section 5.4 | whom she had saddened, although she called their fear and distrust only too understandable | whom she had saddened, because she understood their fear and distrust and would have to hit back |
+| ARE-C137 | Section 5.4 | who had attacked the report, but called her | whose second attack had joined the "Chorus", but called her |
+| ARE-C076, ARE-C132 | Section 5.4 | Of several counter-examples Arendt accepted one: Rabbi Emil Roth had given up his own rescue to go with his community. It came from Gershon Weiler, who held that rabbis in general had had no choice and otherwise agreed with her; she asked his leave to have it printed. The rest of the suspicion stood | Of several counter-examples Arendt accepted one, Gershon Weiler's, printed by his leave: Rabbi Emil Roth had given up his own rescue to go with his community. Weiler, mostly on her side, held that rabbis in general had had no choice, but knew of no other such refusal in Hungary. The suspicion, drawn from Robinson's silence, otherwise stood |
+| ARE-C039 | Section 6.1 | where it is legitimate" (ARE-C039). Laws that separate the races are another matter. They continue "the original crime" | where it is legitimate"; elsewhere it is "destructive". Transport and travellers' hotels must serve all (ARE-C039). Laws that separate the races continue "the original crime" |
+| ARE-C041 | Section 6.1 | She was "writing as an outsider" who had never lived in the South, and took | An "outsider" who had never lived in the South, she warned she might misjudge education's political role, and took |
+| ARE-C113 | Section 6.2 | The rest she kept: human dignity "is not injured by discrimination" | The rest she kept: discrimination injures whoever "wishes to adjust to society", not human dignity |
+| ARE-C122 | Section 5.4 | Her sentence on the number of victims she limited, in answer to Weltsch, to the years of the Final Solution and "vor allem" ("above all") to Central and Western Europe. | To Weltsch she defended her sentence on the number of victims: she had meant the years of the Final Solution, above all Central and Western Europe, and had expressly excepted Russia. |
+| ARE-C122 | Section 2 | limited her claim that without Jewish leaders fewer would have died | explained her claim that without Jewish leaders fewer would have died |
+| ARE-C122 | Section 8 | the reach of her sentence on the number of victims | the reach of her sentence on the number of victims (explained) |
+| ARE-C124 | Section 5.4 | She let him propose one, hoping | She let him propose one, now reluctantly, hoping |
+| ARE-C069 | Section 5.3 | the founder of Youth Aliyah, wrote to Arendt that | founder of Youth Aliyah and an old acquaintance, wrote to Arendt after newspaper notices that |
+| ARE-C039, ARE-C102 | Section 6.2 | She did not take up the charge (ARE-C039). She let the essay stand on condition that she might see and answer a reply by the philosopher Sidney Hook, and withdrew it on 1 February 1958. | She passed over the charge (ARE-C039), withdrew the essay, and five days later let it stand on condition that she might see and answer a reply by the philosopher Sidney Hook. She withdrew it again on 1 February 1958. |
+| ARE-C088 | Section 6.5 | had radicalized the students, and that Black violence can be understood like the violence of American labour | had radicalized the American student movement, that serious campus violence came only with Black Power and can be understood like that of labour |
+| ARE-C086, ARE-C087 | Section 7 | "the only possibility of setting the scales of justice right again" (ARE-C087). | "the only possibility of setting the scales of justice right again" (ARE-C087). But its practice most probably makes "a more violent world" (ARE-C086). |
+| ARE-C082 | Section 7 | To her praise of Danish non-violence she now set a limit: against Hitler or Stalin, Gandhi's way would have ended in "massacre and submission" (ARE-C082). | Against Hitler or Stalin, she now wrote, Gandhi's way would have ended in "massacre and submission"; her praise of the Danes she does not mention (ARE-C082). |
+| ARE-C135 | Section 7 | In September 1964 she told the historian Michael Freund that everything would look different if right after the defeat the worst had been hanged "oder über den Haufen geschossen" ("or shot down") and those really incriminated kept out of public posts. In this she agreed with him entirely, she wrote, although she had not said it in her book (ARE-C135). | In 1964 the historian Michael Freund told her that he would have had the worst shot without trial. In one thing, not said in her book, she agreed entirely: everything would look different if right after the defeat the worst had been hanged "oder über den Haufen geschossen" ("or shot down") and those really incriminated kept out of public posts. She mentions no court (ARE-C135). |
+| ARE-C096 | Section 7 | and needs forgiveness, since nobody knows its outcome (ARE-C096). | and needs forgiveness, since nobody knows its outcome; the camps she held unforgivable (ARE-C096). |
+| ARE-C049 | Section 8 | "the first clear description" of the machinery of destruction (ARE-C049) | "the first clear description" of the machinery of destruction; his later charge of much unmarked borrowing is unsettled (ARE-C049) |
+| none | Section 9 | and later made the measure of political judgement, she had tried in 1959. | and by 1963 had made the measure of political judgement, she had tried in 1959. |
+| ARE-C084 | Section 9 | When she printed the rule in 1967, | Restating the rule in an essay of 1967, |
+| ARE-C055 | Section 9 | that they should have given up their posts, although | that they should have left their posts or used them to cover rescue, although |
+| ARE-C121 | Section 9 | was found in a letter and not in print (ARE-C121) | was found in a letter and corrections for Newsweek, not in print (ARE-C121) |
+| ARE-C074 | Section 10 | But in the same weeks she wrote to Samuel Merlin that her remarks on the councils had "by far more serious implications than I realized", hence perhaps the campaign against her. | In the same weeks she wrote to Samuel Merlin that her remarks on the councils had "by far more serious implications than I realized", hence perhaps the campaign against her: fear of an unmastered past. |
+| ARE-C074 | Section 10 | from the historian Golo Mann, and not survivors or readers (ARE-C074) | from the historian Golo Mann; the thought, she added, was new to her (ARE-C074) |
+| ARE-C099 | Section 10 | and that it does not look good when a woman gives orders, but | and that it does not look good when a woman gives orders, something to avoid if she values femininity, but |
+| ARE-C055 | Section 11 | and no printed word on what a refusal cost. | and no printed word on what a refusal cost beyond calling the terror indirect. |
+| ARE-C098 | Section 11 | Ahlrich Meyer as responsibility for one's part in history, not as guilt. | Ahlrich Meyer as responsibility for one's part in history, not as guilt, though open to misunderstanding. |
+| ARE-C098 | Section 11 | Her preface of 1967 supports Meyer: since the age of imperialism antisemitism had been bound up with issues "almost completely unrelated to the realities of modern Jewish history" (ARE-C098). | Her preface of 1967 gives something to each: antisemitism needed the belief, first held by Jews, that they differ by nature, but since the age of imperialism was bound up with issues "almost completely unrelated" to modern Jewish history (ARE-C098). |
+| ARE-C122 | Section 11 | conceded errors, limits and an excuse | conceded errors and an excuse |
+| ARE-C055 | Section 5.3 | The Warsaw ghetto fighter Marek Edelman had reported in 1946 that people there held it to be the duty of the council's head to tell them the truth | In 1966 Arendt quoted the Warsaw ghetto fighter Marek Edelman's report of 1946: "we thought" it the council head's duty to tell people the truth |
+| ARE-C084 | Section 9 | **The rule of 1967 and the parents of 1957.** | **Her rule for judgement and the parents of 1957.** |
+| ARE-C042 | file 03 | Human dignity "is not injured by discrimination". | Human dignity "is not injured by discrimination"; what is injured is "an individual who wishes to adjust to society". |
+
+The other 36 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judges' own words.** Of these lines 76 had been worded anew or added by the judges, and nobody else had compared them with the sources. Two further readers, new to the dossier too, did so on the same day. Of the lines, 59 were right, and 17 needed other words; five of these would still have misled a reader. The readers also found five faults beside them, three of which would have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered 25 lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| ARE-C055 | 05 | he declined to make transport lists; the SS did. | he declined to make transport lists; the SS did; later, abstaining would have meant a death march. |
+| ARE-C055 | 03 | and more than 15,000 people had to appear for the selection. | and more than 15,000 people had to appear for the selection. Afterwards, he says, the "Non-participation" that she demanded would have meant "einen Todesmarsch mit unzähligen Opfern" ("a death march with countless victims", study's rendering) for those who were there. |
+| ARE-C030 | 05 | finds "backward areas" lacking "all prerequisites" for independence, | finds "backward areas", Africa unnamed, lacking "all prerequisites" for independence, |
+| ARE-C069 | 03 | Her publisher in London had made her cut remarks on Leo Baeck for fear of a suit. | Freier's publisher in London had made her cut remarks on Leo Baeck from a book of her own, for fear of a suit. |
+| ARE-C053 | 03 | In private, from June 1963, she called the sentence a statement of probability and limited it to the years of the Final Solution and above all to Central and Western Europe (ARE-C122). | In June 1963, in corrections for a magazine, she explained the sentence as a statement of probability, and on 29 August, in a letter, as meant for the years of the Final Solution and above all for Central and Western Europe (ARE-C122). |
+| none | 05 | Murmelstein later gave another cause. | Murmelstein gave another cause: refusing to broadcast. |
+| ARE-C055 | 02 | gave another cause for this death (ARE-C055). | gave another cause for this death: Eppstein had refused to speak on the radio for the SS (ARE-C055). |
+| ARE-C135 | 05 | She mentions no court (ARE-C135). | On trials she only referred him to that book (ARE-C135). |
+| ARE-C135 | 06 | her answer passes over this. | on this her answer only refers him to the epilogue of her book. |
+| ARE-C084 | 03 | though it goes on "even if I am quite alone in making up my mind" (ARE-S176, public lines) | and stands, "even if I am quite alone in making up my mind, in an anticipated communication" with them (ARE-S176, public lines) |

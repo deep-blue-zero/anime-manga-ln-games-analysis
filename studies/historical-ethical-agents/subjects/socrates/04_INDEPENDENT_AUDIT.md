@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/socrates/04_INDEPENDE
 
 # Socrates: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 ## Part A. Reading of the sources before the dossier was opened
 
 Part A was written and saved before files 01, 02 and 03 were opened. The titles of the source editions were known from the brief; the findings were not. Greek and Latin were read in the open Perseus and First1KGreek texts, and each decisive passage was compared with the English version in the same repository where one exists. English renderings below are the audit's own.
@@ -522,3 +524,48 @@ Three passages could have left a reader unsure who did what, what is claimed or 
 | SOC-C019 | Half a century later Aeschines told a jury | Half a century later the politician Aeschines told a jury |
 
 The other 20 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part K. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings SOC-C047 was sound; SOC-C027 and SOC-C050 had small faults. The sentence was sound. Nine changes were entered. A second context had judged eight of them at the sources and had added the other one itself. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** One reader new to the dossier compared all 567 sentences of file 05 with the ledger entries behind them and with the sources around each quotation, and proposed 52 changes. Another reader, also new, judged each of them at its source: 38 accepted, eleven worded anew, three rejected, ten added. The context that directs the study read what the judge had worded and entered all 59 by program: 31 in file 05, 7 in file 03, 13 in file 02, 6 in file 06, 2 in file 01. Through them the monograph grew by 192 words.
+
+By the judge's decision 44 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 16 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| SOC-C016 | Section 1 | lived poorly, talked in public for years, annoyed people, | lived poorly, was known as a talker, annoyed people, |
+| SOC-C016 | Section 1 | Friends alone add more: that he twice refused, at risk, | Friends add more: that he talked in public for years; that he twice refused, at risk, |
+| SOC-C016 | Section 4.1 | Comedy and friends also agree that he talked in public and wore on people's patience. That he singled out men with a reputation for wisdom and showed them wanting is told by friends only (SOC-C016). | Comedy and friends also agree that he talked a great deal and wore on people's patience. That he did so in public, and that he singled out men with a reputation for wisdom and showed them wanting, is told by friends (SOC-C016). |
+| SOC-C025 | Section 4.2 | because Xenophon quotes them as charges and does not deny that they were said. | because Xenophon quotes them as charges and does not deny that they were said. He takes the second as advice to be useful (*Memorabilia* 1.2.55). |
+| SOC-C013 | Section 4.3 | Four stories would make him braver, freer or more critical of his friends if they were true. | Five stories would make him braver, freer or more critical of his friends if they were true. Plato's Alcibiades says that Socrates saved his life in battle (SOC-C013). |
+| SOC-C004 | Section 5.1 | chairman or ordinary member; a vote against or a refusal to put the question. | chairman or ordinary member; a vote against or a refusal to put the question. Plato's Socrates jokes that people once laughed at him for not knowing how to take a vote (*Gorgias* 473e-474a). |
+| SOC-C004 | Section 5.1 | Both writers say that he appealed to the law, and an appeal to law suits a man whose office was to apply it. | Both writers give law and justice, and Xenophon adds his oath (*Apology* 32c; *Memorabilia* 1.1.18). An appeal to law suits a man whose office was to apply it. |
+| none | Section 5.4 | that the prosecutors probably raised his associates and his remarks on the lot, and that many jurors may have thought him a threat to the democracy (SOC-S54). | that the prosecutors probably pointed to his enthusiasm for Spartan discipline, his remarks on the lot and his associates, and that many jurors may have thought him a threat to the democracy, though he was probably loyal to it (SOC-S54). |
+| SOC-C023 | Section 5.4 | Xenophon's is timing: old age was near and death was welcome (*Apology* 5-9); | Xenophon's is timing: the divine sign opposed a prepared defence, old age was near and death was welcome (*Apology* 4-9); |
+| SOC-C010 | Section 5.7 | The Thirty ordered him not to talk with the young, and he disregarded the order as unlawful (*Memorabilia* 4.4.3; SOC-C010). | The Thirty ordered him not to talk with the young. He professed obedience, questioned the order (*Memorabilia* 1.2.33-38) and disregarded it as unlawful (4.4.3; SOC-C010). |
+| SOC-C032 | Section 6.1 | The combination is distinctive: firmness in conduct, held with little claim to knowledge. | He does claim to know that wrongdoing and disobeying one's better are bad (*Apology* 29b). The combination is distinctive: firmness in conduct, held with little claim to knowledge. |
+| SOC-C042 | Section 6.1 | and the Laws say that he has never wished to live in another city (SOC-C042). | and the Laws say that he always calls Sparta and Crete well governed, yet has never wished to live in another city (SOC-C042). |
+| SOC-C039 | Section 6.1 | it is the Laws who answer: friends will look after them, | it is the Laws who answer: in Thessaly they would grow up as foreigners, friends will look after them, |
+| SOC-C054 | Section 6.2 | In the *Symposium* he says that women can be taught, and Antisthenes asks | In the *Symposium* he says that women, inferior only in judgement and strength, can be taught, and Antisthenes asks |
+| SOC-C015 | Section 6.3 | Neither side can be shown to be right about the fees (SOC-C015). | Neither side can be proved right about the fees, but his poverty favours the friends (SOC-C015). |
+| SOC-C065, SOC-C066 | Section 6.4 | He says that he asked and did not answer (SOC-C065), and that he thought virtue the same in women and men (SOC-C066). | He says that he asked and did not answer (SOC-C065), took the virtues for knowledge, denied that anyone knowingly acts against the best (*Nicomachean Ethics* 1144b, 1145b), and thought virtue the same in women and men (SOC-C066). |
+| none | Section 6.5 | \| A few points of method, a few remarks \| | \| A few points of method and ethics, a few remarks \| |
+| SOC-C032 | Section 6.5 | \| On his own knowledge \| Denied \| Advice given freely | \| On his own knowledge \| Denied, with firm exceptions \| Advice given freely |
+| none | Section 9 | For the refusals it goes a step too far. | For the refusals, which he does not discuss, it goes a step too far. |
+| SOC-C009 | Section 9 | He stayed in the city while democrats fled or died (SOC-C009) | He stayed in the city, as many did, while democrats fled or died (SOC-C009) |
+| SOC-C042 | Section 9 | He criticised the lot. | He criticised the lot and, in Plato and Xenophon, praised Sparta's order (SOC-C042; *Memorabilia* 4.4.15). |
+| SOC-C065 | Section 6.4 | It supports the questioner and the disclaimer of knowledge, though Aristotle may have both from books, | It supports the questioner, the disclaimer of knowledge and virtue as knowledge, though Aristotle may have all three from books, |
+| none | Section 9 | Aristotle does support a questioner who claimed no knowledge. | Aristotle does support a questioner who claimed no knowledge and took virtue for knowledge. |
+| none | Section 9 | that Socrates made the young violent and taught his companions | that Socrates led the young to despise the constitution, made them violent, and taught his companions |
+| none | file 02 | Cropp (SOC-S54) reports Hansen's argument that associations and remarks on the lot could be used in the speeches in spite of the amnesty. | Cropp (SOC-S54) reports Hansen's argument that Socrates's enthusiasm for Spartan discipline, his associations and his remarks on the lot could be used in the speeches in spite of the amnesty. |
+| none | file 02 | The present dossier follows Dorion on doctrine and is slightly more hopeful about public acts. | The present dossier follows Dorion on doctrine and is slightly hopeful about the two refusals, which he does not discuss. |
+| none | file 02 | thinks that jurors could honestly have believed so. | thinks that jurors could honestly have believed so, though Socrates seems to have been loyal to the constitution. |
+| none | file 06 | because Aristotle's support covers method and does not reach the rule about harm, | because Aristotle's support covers method and virtue as knowledge, and does not reach the rule about harm, |
+
+The other 15 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 21 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 14 were right, and seven needed other words. None of them would have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered ten lines. So some passages no longer read as in the table above.

@@ -13,7 +13,7 @@ canonical_home: studies/historical-ethical-agents/subjects/ashoka/01_SOURCE_BASI
 
 # Ashoka: source basis
 
-This file states what is known about Ashoka, through whom, and with what weight. The readings are in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md) and the claims in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). The governing rules are in the [research method](../../HISTORICAL_RESEARCH_METHOD.md), version 1.9. The file was first written under version 1.8. The synthesis brought it into line with the [independent audit](04_INDEPENDENT_AUDIT.md), and Part C of that file lists the changes. Parts D and E list those of the closing check and of the second check.
+This file states what is known about Ashoka, through whom, and with what weight. The readings are in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md) and the claims in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). The governing rules are in the [research method](../../HISTORICAL_RESEARCH_METHOD.md), version 1.9. The file was first written under version 1.8. The synthesis brought it into line with the [independent audit](04_INDEPENDENT_AUDIT.md), and Part C of that file lists the changes. Parts D and E list those of the closing check and of the second check, and Parts I and J the gravest of two readings on 1 January 2027.
 
 ## 1. Identity and scope
 
@@ -24,7 +24,7 @@ The edicts date events by full years since the king's anointing. "Anointed eight
 Two facts about the record shape everything that follows.
 
 1. **Nearly all contemporary evidence is the king's own word.** He decided what was cut, or his officials did in his name. No subject, neighbour, victim or opponent of his reign has left a text that was found.
-2. **The contemporary record starts late.** Its earliest dated event is the conquest of Kalinga, eight years after the anointing. Its latest is Pillar Edict VII, twenty-seven years after. How he came to the throne, how he ruled before Kalinga and how he died are known only from legends written down centuries later.
+2. **The contemporary record starts late.** Its earliest dated event is the conquest of Kalinga, eight years after the anointing. Its latest is Pillar Edict VII, twenty-seven years after. How he came to the throne, how he ruled before Kalinga and how he died are known almost only from legends written down centuries later.
 
 ## 2. Analysis units
 
@@ -47,7 +47,7 @@ Both rest on one body of texts, so the line cannot be drawn between documents. I
 | An act reported as done elsewhere | Wells and trees (RE II, PE VII); twenty-five releases of prisoners (PE V) | `HA` | `EVENT`, `ORDERED` | One party's report. Never more than well supported |
 | A feeling the king says he has | *anusocana* over Kalinga (RE XIII); never content with his own effort (RE VI) | `HA` | `UTTERANCE`, `DIRECT` | That he said it to the public. Whether he felt it is a separate question |
 | A reason that the king gives | Why he had wells dug (RE II, PE VII); the next world as the aim of his effort (RE X) | `HA` | `STATED_REASON`, `DIRECT` | That he gave this reason to this audience. Two reasons for one act can both be on record |
-| A claim of success | People have improved; the king's hunters have stopped; *dhaṃma* has conquered as far as five Greek kings (RE IV, XIII; Kandahar) | `HA` | `UTTERANCE`, `DIRECT` | That he said it. The success itself has no outside support |
+| A claim of success | People have improved; the king's hunters have stopped; *dhaṃma* has conquered as far as five Greek kings (RE IV, XIII; Kandahar) | `HA` | `UTTERANCE`, `DIRECT` | That he said it. The success itself has no outside support from his own time |
 
 With this test the two units can be separated in practice. One sentence sometimes does two jobs. "What can be forgiven is to be forgiven" is a value and also a message to a particular neighbour. Such a sentence is entered once, under the job that the claim is about.
 
@@ -84,7 +84,7 @@ Both earlier lanes proposed two units in place of one, and the registry now has 
 | Group | Versions read | Regnal year stated | Language and script | What the text is |
 | --- | --- | --- | --- | --- |
 | Major Rock Edicts I-XIV | Girnar, Kalsi, Shahbazgarhi; (Dhauli and Jaugada for V; the fragments at Mansehra for XIII, in the scan, pp. 82-83) | 8 (event in XIII), 10 (event in VIII), 12 (III, IV), 13 (event in V) | Regional Prakrits. Brahmi script at Girnar, Kalsi, Dhauli and Jaugada; Kharoṣṭhī at Shahbazgarhi and Mansehra | A series of proclamations to subjects, officers and descendants |
-| Separate Edicts I-II | Dhauli, Jaugada, in place of XI-XIII | None. Hultzsch puts the first in the year of RE III (12) and calls both contemporaneous with RE XIII (p. liv). Fussman takes the first for the later of the two (p. 637). Barua puts both late, not before year 32 (ASH-S44, pp. 57 and 59) | Eastern Prakrit, Brahmi | Instructions to officers, on the two rocks to those at Tosali and Samāpā in Kalinga. A copy also stood at Sannati in the south (ASH-C068) |
+| Separate Edicts I-II | Dhauli, Jaugada, which lack XI-XIII | None. Hultzsch puts the first in the year of RE III (12) and calls both contemporaneous with RE XIII (p. liv). Fussman takes the first for the later of the two (p. 637). Barua puts both late, not before year 32 (ASH-S44, pp. 57 and 59) | Eastern Prakrit, Brahmi | Instructions to officers, on the two rocks to those at Tosali and Samāpā in Kalinga. A copy also stood at Sannati in the south (ASH-C068) |
 | Minor Rock Edict I-II | Rupnath, Brahmagiri; (Maski, Gujarra) | None. More than two and a half years after he became a lay follower, which scholars put at about 10 to 12 (ASH-C067) | Prakrit, Brahmi | A proclamation about his own religious effort, sent on by officers |
 | Bairat (Bhabra) letter | One copy | None. Year 11 for Hultzsch (p. xlvii), between 20 and 27 for Strauch (ASH-S37, p. 141) | Eastern Prakrit, Brahmi | A letter to the Saṃgha |
 | Pillar Edicts I-VI | Delhi-Topra; compared with Lauriya-Nandangarh and Rampurva for II-VI | 26 | Eastern Prakrit, Brahmi | A second series, more personal, looking back |
@@ -97,7 +97,7 @@ Both earlier lanes proposed two units in place of one, and the registry now has 
 | Kandahar Greek block | End of XII, start of XIII | 8 (event) | Greek | A free Greek version |
 | Laghman | One rock (in French) | 10 | Aramaic | A short notice, part of it about a road |
 
-**Known sites that were not read.** Rock Edicts: Erragudi, of which only RE XIII was read, in Sircar's English (ASH-S43, pp. 34-36); fragments at Sopara; Sannati, with RE XII and XIV and both Separate Edicts (ASH-S37, p. 161). Minor Rock Edict I: Bairat, Erragudi, Gavimath, Jatinga-Ramesvara, Palkigundu, Rajula-Mandagiri, Sahasram and Siddapura (ASH-S25, pp. 26-28), and later finds at Nittur, Udegolam and Panguraria (ASH-S29, pp. 636-637). Pillar Edicts: Meerut, Allahabad and Lauriya-Araraj (ASH-S25, pp. 29-30). Aramaic: Taxila, and a version of Pillar Edict VII at Kandahar (ASH-S29, pp. 637 and 639).
+**Known sites that were not read.** Rock Edicts: Erragudi, of which only RE XIII (ASH-S43, pp. 34-36) and the two bans of RE I (pp. 13-14) were read, with Sircar's English; fragments at Sopara; Sannati, with RE XII and XIV and both Separate Edicts (ASH-S37, p. 161). Minor Rock Edict I: Bairat, Erragudi, Gavimath, Jatinga-Ramesvara, Palkigundu, Rajula-Mandagiri, Sahasram and Siddapura (ASH-S25, pp. 26-28), and later finds at Nittur, Udegolam and Panguraria (ASH-S29, pp. 636-637). Pillar Edicts: Meerut, Allahabad and Lauriya-Araraj (ASH-S25, pp. 29-30). Aramaic: Taxila, and a version of Pillar Edict VII at Kandahar (ASH-S29, pp. 637 and 639).
 
 **Who drafted, cut and read them.** The edicts speak for the king, and often in the first person. Several hands stood between him and the reader.
 
@@ -120,7 +120,7 @@ The working rule is that the edicts carry the king's authority and that their fi
 | Undisputed as texts of a ruling king | Lumbini; Nigali Sagar | Tieken leaves open which king (pp. 38-39) |
 | Disputed | Rock Edict XIV | Tieken: perhaps composed for the carving (p. 37) |
 | Disputed | Separate Edicts I-II | Tieken: "Other candidates" for later texts (p. 37) |
-| Disputed | Pillar Edict VII | Tieken: it "might well be a later fabrication" (p. 37). He grants that a fragment at Kandahar speaks against a local origin (p. 33) |
+| Disputed | Pillar Edict VII | Tieken: it "might well be a later fabrication" (p. 37). He grants that a fragment at Kandahar speaks against a local origin, though not against a later date (pp. 33-34) |
 | Disputed | The letter at Bairat | Tieken: "a fabrication" (p. 37) |
 | Disputed | The gifts at Barabar | Hultzsch cannot decide "with certainty" who gave them (p. xxix). Tieken leaves it open too (p. 39) |
 | Disputed | The name Aśoka in the Minor Rock Edicts | Tieken: perhaps inserted by Buddhists at a few places (pp. 36-37) |
@@ -208,11 +208,12 @@ Class `R2` for the man, primary for the portrait.
 | ASH-S40 | B. Gaál and I. Tóth, "Some 'Major' Trends in Aśoka's Minor Rock Edicts", *Acta Orientalia Hung.* 71 (2018), 81-97 | ORIGINAL (English) | [DOI 10.1556/062.2018.71.1.6](https://doi.org/10.1556/062.2018.71.1.6) | Used for the sites of the Separate Edicts |
 | ASH-S41 | J. Filliozat, *Studies in Asokan Inscriptions*, tr. R. K. Menon (Calcutta, 1967) | ORIGINAL (English) | [archive.org](https://archive.org/details/mpl.411.754.fil.m.5638) | Used for the conversion, the tour and the count of years |
 | ASH-S42 | J. Bloch, *Les inscriptions d'Asoka* (Paris, 1950) | ORIGINAL (French) | [archive.org]((address of a private copy, taken out before publication)) | The strongest rival translation. The scan's text cannot be used. The closing check read the text, translation and notes (pp. 91-172) and part of the introduction (pp. 28-43) by eye from page images. The second check opened again every page that 03 and 05 cite. No machine check of these quotations was possible. The scan was put online by a private account. Bloch died in 1953, and the term of protection in France is 70 years after the author's death. The position elsewhere was not examined |
-| ASH-S43 | D. C. Sircar, *Asokan Studies* (Calcutta, 1979) | TRANSLATION | [archive.org](https://archive.org/details/in.gov.ignca.67068), from the library of the Archaeological Survey of India | Prints copies found after 1925. Read for RE XIII at Erragudi, pp. 34-36 |
-| ASH-S44 | B. M. Barua, *Asoka and his Inscriptions* (Calcutta, 1946), read in the second edition of 1955 | ORIGINAL (English) | [archive.org](https://archive.org/details/in.ernet.dli.2015.537290), from the Digital Library of India | Read for pp. 199-201 and 256-259, on justice and custom. The rest was only searched, for disputed words and for the Separate Edicts. That search led to pp. 57, 59, 117, 157, 162, 163, 204, 222 and 282, and to part 2, pp. 12 and 24 |
+| ASH-S43 | D. C. Sircar, *Asokan Studies* (Calcutta, 1979) | TRANSLATION | [archive.org](https://archive.org/details/in.gov.ignca.67068), from the library of the Archaeological Survey of India | Prints copies found after 1925. Read for RE XIII at Erragudi, pp. 34-36, and for the two bans of RE I there, pp. 13-14 |
+| ASH-S44 | B. M. Barua, *Asoka and his Inscriptions* (Calcutta, 1946), read in the second edition of 1955 | ORIGINAL (English) | [archive.org](https://archive.org/details/in.ernet.dli.2015.537290), from the Digital Library of India | Read for pp. 199-201 and 256-259, on justice and custom. The rest was only searched, for disputed words and for the Separate Edicts. That search led to pp. 57, 59, 117, 147, 148, 156, 157, 162, 163, 204, 222 and 282, and to part 2, pp. 12 and 24 |
 | ASH-S45 | K. R. Norman, "Aśoka and Capital Punishment", *JRAS* 107 (1975), 16-24 | ORIGINAL (English) | [DOI 10.1017/S0035869X00132319](https://doi.org/10.1017/S0035869X00132319) | Only the first page and the notes are open. The argument itself was not read |
 | ASH-S46 | H. Tieken, "Aśoka and the Buddhist Saṃgha", *BSOAS* 63 (2000), 1-30 | ORIGINAL (English) | [DOI 10.1017/S0041977X00006431](https://doi.org/10.1017/S0041977X00006431) | Only the first page is open. Used for its report of Bechert |
 | ASH-S49 | V. P. Yailenko, "Les maximes delphiques d'Aï Khanoum et la formation de la doctrine du dhamma d'Asoka", *Dialogues d'histoire ancienne* 16.1 (1990), 239-256 | ORIGINAL (French) | [DOI 10.3406/dha.1990.1467](https://doi.org/10.3406/dha.1990.1467) | Used for one translation of the Aramaic at Kandahar |
+| ASH-S50 | V. A. Smith, *Asoka, the Buddhist Emperor of India*, third edition (Oxford, 1920) | TRANSLATION | [archive.org](https://archive.org/details/asokabuddhistemp00smit) | Only searched. Used for two rival readings. In PE IV G the king's agents serve him, and the officers are not told to obey them (p. 202). In RE XIII Q Tāmraparṇī is a river in the far south of India and not Ceylon (p. 188) |
 
 The volume that holds ASH-S30 to ASH-S33 was issued by a Buddhist society, and its page numbers follow the BuddhaNet edition. The file carries that edition's imprint. No sentence about free distribution was found in it.
 
@@ -257,7 +258,7 @@ The Prakrit, Greek, Sanskrit and Pali quotations were read by the study and chec
 | *nijhati* | Left in the original in ASH-C028 | Hultzsch: "conversion" (his text of PE VII), "instruction" (p. li n. 3), "exhortation" (his corrections). "Persuasion" (Dhammika; Barua, ASH-S44, p. 157); "conviction" (Gombrich, p. 5); "examen de conscience", self-examination (Bloch, p. 172 n. 25); "reflection", in Buddhist Sanskrit (Thomas, in Hultzsch, p. 137 n. 1). For the verb in RE XIII M, literally "induces to meditate" (Hultzsch, p. 69 n. 4) and "exhorts" (his corrections) | Yes, for what he ranks above rules: winning people's agreement, teaching them, or their own self-examination |
 | *paṭivedaka* (RE VI) | "Reporters" (Hultzsch) | "Informateurs", informants (Fussman, p. 628); people "with a petition to make or a message" (Strong, ASH-S34, p. 40 n. 7) | Yes, for whether subjects could petition him. The word names those who report |
 | *desaṃ va sachhāya* and *[kā]raṇaṃ va [a]locetpā* (RE XIV E) | "On account of the locality" and "because (my) motive was not liked" (Hultzsch) | For the first, "par omission d'un détail", by leaving out a detail (Bloch, p. 134 with n. 6, quoted by Fussman, p. 637). For the second, "in consideration of the object" (Dhammika); "faute de considérer le fond", for want of attention to the substance (Bloch); "a special reason for abridgment was believed to exist" (Sircar 1957, p. 56) | Yes, for who left Rock Edict XIII out of Kalinga. That stays open |
-| *hida*, *idha* | "Here", meaning in the king's territory (Hultzsch, p. 2 n. 3) | The capital (Tieken, ASH-S38, pp. 11-12); the palace or, rather, the places where the edict was posted (Bloch, p. 91 n. 5) | Yes, for how wide the ban on sacrifice was. ASH-C026 leaves it open |
+| *hida*, *idha* | "Here", meaning in the king's territory (Hultzsch, p. 2 n. 3) | The capital (Tieken, ASH-S38, pp. 11-12); the palace or, rather, the places where the edict was posted (Bloch, p. 91 n. 5) | Yes, for how wide the ban on sacrifice was, and the ban on gatherings, if the word covers it too. ASH-C026 and ASH-C027 leave it open |
 | *dhaṃma-yuta* (RE V, PE IV) | "Devoted to morality" (Hultzsch) | A class of officials (Lüders and V. A. Smith, in Hultzsch, p. 124 n. 6). Fussman limits the word to the western border peoples (n. 28), and Sircar to those who are set free (1957, p. 43) | Yes, for whether the officers' help was tied to devotion, and for whom they checked (ASH-C029, ASH-C062) |
 | *ghaṭita* (RE XIV B) | "Suitable" (Hultzsch) | "Put together" (Senart, in Hultzsch, p. 26 n. 3; Sircar 1957, p. 55; Bloch, p. 133, quoted by Fussman, p. 637) | Yes, for ASH-C010 |
 | *etadathā* (PE VII W) | "For the following purpose" (Hultzsch; so too Sircar 1957, p. 74, and Dhammika) | A word that announces what follows, the appointment of officers (Bloch, p. 170 n. 15). Elsewhere he glosses it "à cette fin", to this end (p. 124 n. 14) | Yes, for whether the comforts on the roads were meant to lead people to *dhaṃma*. ASH-C031 names the usual reading and is graded contested |
@@ -273,6 +274,7 @@ The Prakrit, Greek, Sanskrit and Pali quotations were read by the study and chec
 | *agrabhuṭi* (RE XIII G) | "Those who receive high pay" (Hultzsch) | Superiors or elders (Bloch, p. 126 n. 7) | No (ASH-C065) |
 | *pachūpagamana* (PE VI F) | "Visiting (the people) personally" (Hultzsch) | "The personal adherence (to the sects)" (Senart); "the approach through one's own free will" (Bühler) (Hultzsch, p. 130 n. 3) | No. ASH-C037 rests on RE VIII |
 | *chuda* (RE IX C) | "Vulgar" (Hultzsch) | "Offensive", for the word at Shahbazgarhi (Hultzsch, p. l); "trivial" (Sircar 1957, p. 47) | For how harsh the judgement on women's rites is (ASH-C041) |
+| *tē*, for which *kṛitē* is supposed (ASH-S13, line 8) | "For" Ashoka (Kielhorn, by conjecture) | *aṃte*, "after the reign of Aśoka" (Barua, ASH-S44, pp. 147-148 with n. 2) | Yes, for whether the conduits at Girnar belong to the reign. ASH-C032 names Kielhorn's reading and is graded contested |
 
 ## 7. What was sought, and what is missing
 
@@ -339,4 +341,4 @@ These support nothing here.
 | `hist:ashoka@northern-avadanas` | ASH-C049 to ASH-C053, ASH-C070, ASH-C072, ASH-C074, and ASH-C057 and ASH-C071 with the next unit |
 | `hist:ashoka@pali-chronicles` | ASH-C054 to ASH-C056, ASH-C073, and ASH-C057 and ASH-C071 with the unit above |
 
-ASH-C058 to ASH-C060 ask whether anything in the legends is true of the king. They are graded apart from the stories. Leaving those three and the contested missions (ASH-C064) aside, only four claims about the reign have support from outside his own inscriptions: ASH-C001, ASH-C032 and ASH-C038, and ASH-C002 for the earlier independence of Kalinga alone, if Pliny's people are the same.
+ASH-C058 to ASH-C060 ask whether anything in the legends is true of the king. They are graded apart from the stories. Leaving those three and the contested missions (ASH-C064) aside, only four claims about the reign have support from outside his own inscriptions: ASH-C001, ASH-C032 (contested) and ASH-C038, and ASH-C002 for the earlier independence of Kalinga alone, if Pliny's people are the same.

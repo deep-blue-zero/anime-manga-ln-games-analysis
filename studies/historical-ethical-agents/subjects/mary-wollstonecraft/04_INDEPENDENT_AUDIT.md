@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/mary-wollstonecraft/0
 
 # Independent audit: Mary Wollstonecraft
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 This audit was made by a separate lane that took no part in the research. Auditor and researcher are separate contexts of one model family. The audit is neither a specialist review nor a human review.
 
 ## Part A. Reading done before the dossier was opened
@@ -808,3 +810,57 @@ Eight of the 108 claims (7 per cent) still carry wording that only its writer ha
 On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed nine changes. A second reader judged each beside the ledger: four accepted, two worded anew, three rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 No passage was found that could have been misunderstood. The changes concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part K. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings WOL-C013, WOL-C066 and WOL-C073 were sound. The sentence was sound. Nothing had to be changed. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** Two readers new to the dossier compared the whole of file 05, about 593 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 79 changes. Another reader, also new, judged each of them at its source: 41 accepted, 32 worded anew, six rejected, eleven added. The context that directs the study read what the judge had worded and entered all 84 by program: 41 in file 05, 13 in file 03, 17 in file 02, 13 in file 06. Through them the monograph grew by 218 words.
+
+By the judge's decision 67 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 37 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| WOL-C003 | Section 1 | Eliza's wishes in 1784 are known here only from her sister's letters, the maid's not at all. | Only Wollstonecraft's own letters say that Eliza wished to leave in 1784; nothing read says what the maid wished. |
+| none | Section 3 | was "impossible to explain" on abstract principles (*Rights of Woman*, p. ix). | was "impossible to explain" on abstract principles, though she charged him with defending it (*Rights of Woman*, p. ix). |
+| WOL-C061, WOL-C062 | Section 4 | present calamities must appear in the ugly form of evil, and excite our commiseration" (p. 33). | present calamities must appear in the ugly form of evil", and that sympathy "almost restrains the hand that would amputate a limb to save the whole body" (p. 33). |
+| WOL-C070 | Section 4 | She offers that one sentence as a hint that may raise laughter, and she does not ask | She offers that one sentence as a hint, to be pursued later, that may raise laughter, and she does not ask |
+| WOL-C075 | Section 4 | children meant for service or a trade go to other schools (p. 388; WOL-C075). | children meant for service or a trade go to other schools than those "of superiour abilities, or fortune" (pp. 388-389; WOL-C075). |
+| WOL-C059 | Section 4 | with no source, even as it calls slavery "hellish" (p. 434; WOL-C059). | with no source, even as it calls slavery "hellish"; she says the same of servants and women (p. 434; WOL-C059). |
+| WOL-C083 | Section 5 | that day's vengeance "could hardly be cited as acts of injustice or inhumanity" (p. 199; WOL-C083). | that day's vengeance, which had also killed the governor of the Bastille and three officers, "could hardly be cited as acts of injustice or inhumanity" (pp. 195-199; WOL-C083). |
+| WOL-C089 | Section 5 | The correction does not reach the "account of horrours", which she calls "but too true". | She still calls the "account of horrours" "but too true", yet sets against it the "virtuous enthusiasm" of the common people. |
+| none | Section 5 | The later books turn the attack from birth to money. | The later books carry the attack on wealth further. |
+| WOL-C093 | Section 5 | She would abolish death as a punishment, because one desperate act does not prove that an offender is past change (pp. 80, 207; WOL-C093). | She would abolish death as a punishment: one desperate act does not prove an offender past change, and executions harden those who watch and deter nobody (pp. 80, 207-208; WOL-C093). |
+| WOL-C094 | Section 5 | (p. 29), though she adds that temptation makes them so. | (p. 29), though she blames low wages (p. 27) and temptation. |
+| WOL-C003, WOL-C005 | Section 6 | What the husband had done is not said in the letters read. Kegan Paul, who had seen more of them, | The letters read do not tell what the husband had done, but say that both sisters dreaded him (p. 169). Kegan Paul, who had seen more, |
+| WOL-C003, WOL-C004 | Section 6 | The thought of leaving her had harassed Eliza beforehand. | Fear of discovery and the thought of leaving her had harassed Eliza beforehand. |
+| WOL-C006 | Section 6 | For herself she expected that "the generality will pity him and blame me" (p. 170; WOL-C006). | For herself she expected that "the generality will pity him and blame me", but also lasting "pleasure" in the deed (p. 170; WOL-C006). |
+| WOL-C010 | Section 6 | first for the debts and then for Eliza (pp. 183-184; WOL-C010). | first for the debts and then for Eliza (pp. 183-184; WOL-C010). Godwin names another aim, a start as a writer (Memoirs, pp. 53-54). |
+| WOL-C034 | Section 6 | Eliza, who was unhappy in a teaching post in Wales, | Eliza, who was unhappy in Wales, |
+| WOL-C034 | Section 6 | She was answering a hope that, as it seemed to her, Everina had formed for Eliza (p. 223). | She was answering a hope that, she thought, Everina had formed for Eliza. She told Everina that Eliza could have "a trifle" at once if needed, and that Imlay was not her reason (pp. 222-223); Godwin traces her view to the school (Memoirs, p. 52). |
+| WOL-C008 | Section 6 | Wollstonecraft borrowed the fare, left the school and went to her (WOL-C008). | Wollstonecraft borrowed the fare, left the school, which declined in her absence, and went to her (WOL-C008). |
+| WOL-C025 | Section 6 | and was refused, and by the same account she then left the country. | and was refused. By the same account she then begged Fuseli's pardon, left the country and wrote to him again (WOL-S20, p. 168). |
+| WOL-C028 | Section 6 | and held the tie to be "of the most sacred nature" (Memoirs, pp. 107-108). | and held the tie to be "of the most sacred nature" (Memoirs, pp. 107-108). Schlabrendorf says that she despised the ceremony (WOL-S22, p. 197). |
+| WOL-C043, WOL-C045 | Section 6 | His answers were not found. | His answers were not found. By Godwin's account he kept her hopes alive (Memoirs, p. 136). |
+| WOL-C044 | Section 6 | and went in and led the child to his knees. | and went in and led the child to his knees; he promised to dine with her. |
+| WOL-C036 | Section 6 | She disliked the work, having written the year before, "I hate commerce" (PW iii, p. 24). She did it all the same for a man whose affection she was losing. | She had written the year before, "I hate commerce" (PW iii, p. 24). She went, says Godwin, for her health and to serve a man "to whom she ardently desired to be reconciled" (Memoirs, p. 128). |
+| WOL-C043 | Section 7 | She then went on for months to ask, to offer and to reproach. | She then went on for months to ask, to offer and to reproach, until in March 1796 she gave him up (Memoirs, p. 143). |
+| WOL-C090 | Section 8 | though she then dropped the letter (WOL-C090). | though she then dropped the letter and by 1794 was confident again (WOL-C090). |
+| WOL-C039, WOL-C025 | Section 8 | Apart from the affair of the secret, what was read shows her | Apart from the affair of the secret and the apology in Knowles, what was read shows her |
+| WOL-C024 | Section 9 | It rests on Eliza's bitterness and on Schweizer, who says | It rests on Eliza's bitterness, in part on Godwin (WOL-C024), and on Schweizer, who says |
+| WOL-C007 | Section 6 | of a suitor who lived at Lisbon, because | of a suitor who lived at Lisbon and had kept Fanny waiting (KP p. 176), because |
+| WOL-C035 | Section 6 | she asked Everina, and returned the letter (KP pp. 224-225; WOL-C035). | she asked Everina, begged for any post, and returned the letter (KP pp. 224-225; WOL-C035). |
+| WOL-C058 | file 06 | and enslaved Africans serve mainly as a comparison (WOL-C058). | and in the *Rights of Woman* enslaved Africans serve also as a comparison (WOL-C058). |
+
+The other 17 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 43 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 35 were right, and eight needed other words; two of these would still have misled a reader. The reader also found three faults beside them, two of which would have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered eleven lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| WOL-C007 | 06 | of a suitor who had kept Fanny waiting (WOL-C007). | of a suitor who, says Kegan Paul, had kept Fanny waiting (WOL-C007). |
+| none | 06 | Schlabrendorf's words are remarks on Godwin's book (WOL-S22). | Schlabrendorf's words come from his talk, which a visitor noted in 1821, and from his remarks on Godwin's book (WOL-S22). |
+| none | 05 | a prisoner under the Terror, in remarks on Godwin's *Memoirs*, and | a prisoner under the Terror, in talk noted in 1821 and remarks on Godwin's *Memoirs*, and |
+| none | 01 | The printed text mixes his notes with matter taken from Godwin's second edition, as its own footnote says (p. 194). | By the introduction (pp. 125-126) these are notes that Jochmann made of the Count's talk in 1821. By a footnote (p. 194) some remarks that the Count had written in his copy of Godwin's second edition are worked in. Other matter is taken from that book. |

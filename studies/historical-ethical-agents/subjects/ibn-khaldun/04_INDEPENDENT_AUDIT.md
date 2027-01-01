@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/ibn-khaldun/04_INDEPE
 
 # Ibn Khaldun: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 ## Part A. Blind reading
 
 Part A was saved on 2026-12-31, before files 01, 02 and 03 were opened. It is not revised after that. Later remarks stand as dated notes at the end of this part. Before writing it the auditor had seen only the name of the person, the three units, the audit points and a list of source titles. Every English rendering is the auditor's own unless a translator is named.
@@ -1139,3 +1141,60 @@ The second reader also found that something needed was missing, looked it up in 
 | IBK-C046 | 05 | when the case of Ibn Sabʿ was heard | when the case of Ibn Sabʿ, accused of unbelief, was heard |
 
 Five lines in files 02, 03 and 06 were unclear in the same way. The directing context mended them, and nobody else has read them.
+
+## Part J. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings IBK-C063 was sound; IBK-C085 had a small fault; IBK-C081 would have misled a reader. The sentence was sound. 14 changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+What would have misled in the sample:
+
+- IBK-C081 (files 02, 03, 05, 06): The critic's own reading of the word for humanity and of the 'dumb animals' was left out, and the sentence looked like a concession.
+
+**The whole reading.** Two readers new to the dossier compared the whole of file 05, about 549 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 70 changes. Another reader, also new, judged each of them at its source: 51 accepted, 16 worded anew, three rejected, five added. The context that directs the study read what the judge had worded and entered all 72 by program: 34 in file 05, 14 in file 03, 14 in file 02, 10 in file 06. Through them the monograph grew by 180 words.
+
+By the judge's decision 53 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 21 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| none | Section 1 | Later, as a judge in Cairo, he would punish notaries. | Later, as a judge in Cairo, he would punish notaries for forgery. |
+| IBK-C109 | Section 1 | Counsel, he argues, belongs to men with a strong group behind them, | Political counsel, he argues, belongs to men with a strong group behind them, |
+| IBK-C048 | Section 1 | signed what the emirs in power wanted, and praised | signed under force, he says, what the emirs in power wanted, and praised |
+| IBK-C062 | Section 1 | and his own narrative gives that to others (Section 9). | and his own narrative gives that to others, though two other reports would fit the letter (Section 9). |
+| IBK-C001 | Section 3 | At about twenty he took a post at the court of Tunis meaning to use it to get away: | At about twenty he took a post at the court of Tunis meaning to use it to get away to scholars farther west: |
+| IBK-C009 | Section 3 | because he lacked tact and outshone them (IBK-S11 III p. 378; IBK-C009). | because he lacked tact and outshone them, and that his own carelessness helped (IBK-S11 III p. 378; IBK-C009). |
+| IBK-C003, IBK-C011 | Section 3 | he was to become the prince's chamberlain in return (IBK-C003). In 1365 he did. | he was to become the prince's chamberlain in return (IBK-C003). In 1365 he did, on a later written promise, he says (IBK-C011). |
+| IBK-C033 | Section 3 | no other place was found where he names a purpose beyond himself and his patrons (IBK-C033). | no other place was found where he names a public aim (IBK-C033). |
+| IBK-C017 | Section 4 | On the leave itself neither account is preferred. | Ibn al-Khatib has the two men fall out first (IBK-S11 III p. 395). On the leave itself neither account is preferred. |
+| IBK-C023 | Section 5 | Freed the next day, he withdrew to a shrine to study. | Cleared and freed the next day, he withdrew to a shrine to study. |
+| IBK-C034 | Section 5 | and wrote of his own leaving "والاعتراف | and wrote of his own leaving, without saying what had happened, "والاعتراف |
+| IBK-C028 | Section 6 | The History tells of the killing and does not mention his plea (IBK-S02 VII pp. 452-453). | The History's chapter on the killing does not mention his plea (IBK-S02 VII pp. 452-453). |
+| none | Section 7 | Ibn Khayr, judge before and after him, is described as refusing gifts and strict about witnesses, yet mild of speech and ready to give way when blamed (IBK-S26 p. 233). | Ibn Khayr, judge before and after him, is described as refusing gifts and strict about witnesses, yet mild of speech. Blamed for taking on too many witnesses, he cut back (IBK-S26 p. 233). |
+| IBK-C043 | Section 7 | He was dismissed in June 1385. By one report, | He was dismissed in June 1385. Al-Maqrizi blames complaints by barred witnesses and people he had judged (IBK-C043). By one report, |
+| none | Section 7 | He left, he says, amid general regret (p. 209). | He had wanted to resign, he says, and was let go amid general regret (pp. 208-209). |
+| IBK-C048 | Section 8 | with as much double meaning as they could manage (IBK-C048). | with as much double meaning as they could manage (IBK-C048). Barquq at first rejected this, he says, and blamed him above all. |
+| IBK-C048 | Section 8 | that an oppressor forced the writing on them, and "ما رضينا بذاك فعلا" | that an oppressor forced the writing on them, that it named nobody, and "ما رضينا بذاك فعلا" |
+| IBK-C062 | Section 9 | In a letter home he ranks him with the pharaohs and calls him very clever (p. 299). | In a letter home he calls what Timur's troops did in four Syrian towns the foulest ever heard of (p. 297), ranks him with the pharaohs and calls him very clever (p. 299). |
+| IBK-C076 | Section 11.2 | *He condemns* forced labour as one of the gravest wrongs, and looks from below: | *He condemns* forced labour "without right" as one of the gravest wrongs, and looks from below: |
+| IBK-C109 | Section 11.3 | *He defends* kings who keep jurists out of counsel, because counsel belongs only | *He defends* kings who keep jurists out of counsel, except on points of law, because counsel belongs only |
+| IBK-C093 | Section 11.3 | because God has not laid on them what they cannot do. The Prophet's saying | because God has not laid on them what they cannot do. Some may be in the right, he allows. The Prophet's saying |
+| IBK-C093 | Section 11.3 | was refused, had war declared on him, and fought until killed. | was refused, had war declared on him, besieged the town and fought until killed. |
+| IBK-C109 | Section 11.4 | whom Ibn Khaldun would keep out (11.3) | whom Ibn Khaldun would keep to points of law (11.3) |
+| IBK-C082 | Section 11.6 | Peoples with a revealed religion, such as those of Mali and Abyssinia, are excepted. | Peoples with a revealed religion, such as those of Mali and Abyssinia, are excepted. Those furthest south, he writes after al-Idrisi, are not counted as human (p. 70). |
+| IBK-C081 | Section 11.6 | The sentence goes on to others, Turks, Galicians and Franks, who accept slavery in the hope of rank. | The sentence adds their nearness to dumb animals, and goes on to others, Turks, Galicians and Franks, who accept slavery in the hope of rank. |
+| IBK-C021 | Section 11.8 | as one of God's signs (IBK-S01 p. 113; IBK-C021). | as one of God's signs, without mentioning the captives reported to him (IBK-S01 pp. 110; 113; IBK-C021). |
+| IBK-C016 | file 02 | Ibn al-Khatib records a suspicion against him (IBK-C016). | Ibn al-Khatib records a suspicion against him (IBK-C016), and writes that he then fell out with the victor and left (IBK-S11 III p. 395). |
+| none | file 02 | The History names Sulayman b. Dawud as the man behind the killing, says | The History's chapter on the killing names Sulayman b. Dawud as the man behind it, says |
+| none | file 06 | was strict about witnesses and yet mild of speech (IBK-S26 p. 233). | was strict about witnesses and yet mild of speech, though people blamed him for taking on too many witnesses (IBK-S26 p. 233). |
+| none | file 06 | He calls the burning of the great mosque at Damascus, and perhaps the whole sack, foul (IBK-C064). | He calls the burning of the great mosque at Damascus, and perhaps the whole sack, foul (IBK-C064), and in a letter what Timur's troops did in four Syrian towns the foulest ever heard of (IBK-S01 p. 297). |
+| IBK-C090 | file 03 | ("zeal and the defence of oneself and one's home", study's rendering, IBK-S03 p. 743). | ("zeal and the defence of oneself and one's home", study's rendering, IBK-S03 p. 743). The next words widen it: the soul also grows too slack to acquire virtues and good character, and draws back from "غايتها ومدى إنسانيتها" ("its goal and the extent of its humanity", study's rendering, IBK-S03 p. 743). |
+| IBK-C090 | file 02 | which he names as the zeal to defend oneself and one's home. | which he names as the zeal to defend oneself and one's home, and then as the striving for virtue. |
+
+The other 19 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 21 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 17 were right, and four needed other words; one of these would still have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered five lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| IBK-C082 | 05 | Those furthest south, he writes after al-Idrisi, are not counted as human (p. 70). | Those furthest south, he writes, are not counted as human (p. 70). |

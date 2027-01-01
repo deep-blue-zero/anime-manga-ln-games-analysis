@@ -161,7 +161,7 @@ Polycrates's *Accusation of Socrates* is lost. What was read about it is a few l
 | SOC-S40 | Athenaeus 5.55-62; 13.2 (Herodicus; a fragment of Antisthenes) | R2; carrier for W8 | ORIGINAL and TRANSLATION | Gulick, Loeb 1927-41 (Greek); Yonge 1854 (English). [Greek, grc4](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0008/tlg001/tlg0008.tlg001.perseus-grc4.xml), [English, eng2](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0008/tlg001/tlg0008.tlg001.perseus-eng2.xml) | W9 Late compilers |
 | SOC-S41 | Diodorus Siculus 14.5.1-3 | R2 | ORIGINAL and TRANSLATION | Oldfather, Loeb. [Greek, grc4](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc4.xml), [English](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=14:chapter=5) | W9 Late compilers |
 | SOC-S42 | Cicero, *De fato* 10 | R2; carrier for the Zopyrus story | ORIGINAL (Latin) | [The Latin Library](https://www.thelatinlibrary.com/cicero/fato.shtml) | W9 Late compilers |
-| SOC-S43 | Aristoxenus, *Life of Socrates*, frr. 25-31 Müller | R2; names his father Spintharus as informant | VIA Porphyry in Cyril and Theodoret, in Müller's Latin and Greek | Müller, *Fragmenta Historicorum Graecorum* II. [archive.org text](https://archive.org/download/fragmentahistori02mueluoft/fragmentahistori02mueluoft_djvu.txt) | W10 Aristoxenus |
+| SOC-S43 | Aristoxenus, *Life of Socrates*, frr. 25-31 Müller | R2; names his father Spintharus as informant | VIA Plutarch, Synesius, Diogenes Laertius, and Porphyry in Cyril and Theodoret, in Müller's Latin and Greek | Müller, *Fragmenta Historicorum Graecorum* II. [archive.org text](https://archive.org/download/fragmentahistori02mueluoft/fragmentahistori02mueluoft_djvu.txt) | W10 Aristoxenus |
 | SOC-S68 | Libanius, *Declamation* 1, *Apology of Socrates* (17, 57-59, 72, 164-166, 182) | R2; a school exercise of the fourth century CE | ORIGINAL | Foerster 1909. [Greek](https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00501/tlg2200.tlg00501.opp-grc1.xml) | W9 Late compilers |
 | SOC-S69 | Cicero, *Tusculan Disputations* 4.80 | R2; carrier for the Zopyrus story | ORIGINAL (Latin) | Pohlenz 1918. [Latin](https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi049/phi0474.phi049.perseus-lat2.xml) | W9 Late compilers |
 | SOC-S71 | Seneca, *De beneficiis* 5.6 | R2; reports a tradition without naming its source | ORIGINAL (Latin) and TRANSLATION | Latin from a site that does not name its edition; Stewart 1887. [Latin](https://la.wikisource.org/wiki/De_beneficiis/Liber_V), [English](https://en.wikisource.org/wiki/On_Benefits/Book_V) | W9 Late compilers |
@@ -171,7 +171,7 @@ Polycrates's *Accusation of Socrates* is lost. What was read about it is a few l
 
 *Aeschines of Sphettus* was a companion of Socrates. A few sentences of his *Alcibiades* are quoted by the orator Aristides about five centuries later, in a polemic against Plato. The quotations are presented as exact. *Antisthenes* survives here in one line carried by Athenaeus.
 
-*Aristoxenus* wrote a hostile life in the late fourth century and named his father Spintharus, who by his account had met Socrates, as informant. Diogenes, Porphyry and Christian writers pass on scraps. The hostility is plain. So is his value: apart from comedy, he is almost the only source for the man's character that did not come through admirers.
+*Aristoxenus* wrote a hostile life in the late fourth century and named his father Spintharus, who by his account had met Socrates, as informant. Diogenes, Plutarch, Porphyry and Christian writers pass on scraps. The hostility is plain. So is his value: apart from comedy, he is almost the only source for the man's character that did not come through admirers.
 
 *Diogenes Laertius* compiled his *Lives* some six centuries after the trial. He names many earlier authors, and his worth is that of the author named. He is used for the text of the indictment, which he takes from Favorinus, for Demetrius of Byzantium, Idomeneus and Aristoxenus, and as evidence of how the legend grew. Unsourced sayings are not used for conduct.
 
@@ -201,8 +201,9 @@ Polycrates's *Accusation of Socrates* is lost. What was read about it is a few l
 | SOC-S61 | Ambury, "Socrates", *Internet Encyclopedia of Philosophy* | RF | ORIGINAL (web text) | [IEP](https://iep.utm.edu/socrates/) | Modern scholarship |
 | SOC-S62 | Jakub Filonik, "Athenian Impiety Trials: A Reappraisal", *Dike* 16 (2013), 11-96; pp. 54-58 read | SC | ORIGINAL | Journal reference. Published open access by the journal at [riviste.unimi.it](https://riviste.unimi.it/index.php/Dike); no DOI was found | Modern scholarship |
 | SOC-S75 | W. J. M. Starkie, *The Clouds of Aristophanes* (London: Macmillan, 1911); apparatus and notes on 177-179, 497-500, 717-719, 804-812, 856-859, 876, 886-888, 1103-1112 and 1497-1499 read (pp. 48-49, 124-125, 168-169, 183-185, 192, 197, 200, 242-244, 310, 320-322) | SC | ORIGINAL | [archive.org](https://archive.org/details/cloudsofaristoph00aris_0) | Modern scholarship |
+| SOC-S76 | Mogens Herman Hansen, *The Trial of Sokrates from the Athenian Point of View*, Historisk-filosofiske Meddelelser 71 (Copenhagen: Royal Danish Academy of Sciences and Letters, 1995); pp. 2-34 read | SC | ORIGINAL | [publisher](https://publ.royalacademy.dk/books/203/1328) | Modern scholarship |
 
-The books and chapters of Vlastos, Kahn, Waterfield, Ober, Griswold, Hansen, Beversluis, Danzig and Livingstone were **not** read directly. Their positions are given only as a named reviewer, or Dorion, reports them.
+The books and chapters of Vlastos, Kahn, Waterfield, Ober, Griswold, Beversluis, Danzig and Livingstone were **not** read directly. Their positions are given only as a named reviewer, or Dorion, reports them. Hansen's study was found open only on 1 January 2027, when the last corrections were judged. The dossier still cites the review by Cropp (SOC-S54) for most of it, and the study itself (SOC-S76) for Socrates's loyalty to the constitution. These corrections were compared with the study.
 
 ## 5. Witness families
 
@@ -224,7 +225,7 @@ Families share a source. Parties share a side. Both are needed here, because thr
 
 W1, W2 and W8 are three families and one party. An act or trait attested only by them is well supported at best, however many of them report it and whatever kind of book they report it in. The *Hellenica* is a history, and its author is the Xenophon of the *Memorabilia*. A point is called certain only where the devoted and at least one other party agree, or where a text proves its own content.
 
-Four things about the man pass that test: his trial and execution, his poverty, his association with Critias and Alcibiades, and the public knowledge that he had been put to death for something connected with his talk or his pupils. The public talking itself comes close, since comedy and friends both know it.
+Four things about the man pass that test: his trial and execution, his poverty, his association with Critias and Alcibiades, and the public knowledge that he had been put to death for something connected with his talk or his pupils. His talking comes close, since comedy and friends both know it. That he talked in public is told by friends.
 
 ## 6. How independent are the convergent episodes?
 
@@ -233,7 +234,7 @@ An event and his part in it must be asked about separately.
 | Episode | Who reports it | Independence | Judgement |
 | --- | --- | --- | --- |
 | Trial and execution, 399 | W1, W2, W5, W9 | Several families and more than one party, one hostile | Certain (SOC-C001) |
-| Poverty | Comedy and friends | Independent and opposed in outlook | Certain (SOC-C014) |
+| Poverty | Comedy and friends; Demetrius of Phalerum denies it | Independent and opposed in outlook | Certain (SOC-C014) |
 | Association with Critias and Alcibiades | The accuser, a court orator, friends | More than one party | Certain. What it amounted to is disputed (SOC-C017, SOC-C018) |
 | Condemnation of the generals, 406 | *Hellenica*, Plato, *Constitution of the Athenians* | One witness outside the circle | The event is certain in outline; the numbers are not (SOC-C005) |
 | His refusal at that trial | Plato; Xenophon three times, once in the *Hellenica* | One party. The outside witness does not mention him | Well supported. The accounts differ on his office, his act and the number of generals (SOC-C004) |
@@ -266,7 +267,7 @@ Four words need care.
 
 - chs.harvard.edu timed out;
 - 403 responses: princeton.edu and ssrn.com (Ober's working paper), pdxscholar (Kelly), philpapers.org (Anderson, "Socrates as Hoplite"), assets.cambridge.org (excerpt of Kahn), thebritishacademy.ac.uk (Vlastos), cairn.info (Stone), orb.binghamton.edu (Havelock), nrs.harvard.edu (Lanni);
-- royalacademy.dk (Hansen's monograph) returned 404;
+- royalacademy.dk (Hansen's monograph) returned 404; the publication site of the same academy has it (SOC-S76);
 - degruyter.com (Bremmer), Project MUSE (Lesher), phil.muni.cz (Kalaš), helvia.uco.es (Pentassuglio) and rhm.uni-koeln.de (Beghini on *Letter* 7) did not return a readable text;
 - penelope.uchicago.edu could not be read because its certificate did not verify, and the check was not bypassed. Dio's thirteenth and forty-third orations were later read there over plain http (SOC-S73).
 
@@ -285,7 +286,7 @@ A scan of Vlastos's 1991 book on archive.org was left alone because it is a rece
 These are bibliographical pointers. They support nothing in this dossier.
 
 - Primary: P.Oxy. 1608 and the collected fragments of Aeschines of Sphettus; Giannantoni's *Socratis et Socraticorum Reliquiae*; Libanius's *Apology of Socrates* beyond the sections read (17, 57-59, 72, 164-166, 182); pseudo-Plato, *Axiochus*; Ameipsias beyond the lines in Diogenes 2.28.
-- Modern: Vlastos (1991); Kahn (1996); Brickhouse and Smith on the trial; Burnyeat on impiety; Hansen (1995); Nails, *The People of Plato* (2002); Waterfield (2009); Danzig (2010, 2014); Johnson on Xenophon's Socratic works (2021); Ober's and Griswold's chapters in the *Cambridge Companion*; Dover's edition of the *Clouds*; work on the homicide case in the *Euthyphro*; Wallace (2013), whom Filonik cites on the failure to help Leon; Beghini on *Letter* 7.
+- Modern: Vlastos (1991); Kahn (1996); Brickhouse and Smith on the trial; Burnyeat on impiety; Nails, *The People of Plato* (2002); Waterfield (2009); Danzig (2010, 2014); Johnson on Xenophon's Socratic works (2021); Ober's and Griswold's chapters in the *Cambridge Companion*; Dover's edition of the *Clouds*; work on the homicide case in the *Euthyphro*; Wallace (2013), whom Filonik cites on the failure to help Leon; Beghini on *Letter* 7.
 
 A specialist would open first the fragments of Aeschines of Sphettus and Antisthenes, because they are the best control on Plato and Xenophon, and then a commentary on *Memorabilia* 1.2.
 

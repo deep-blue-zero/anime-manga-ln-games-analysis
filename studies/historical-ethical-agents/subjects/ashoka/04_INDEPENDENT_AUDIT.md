@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/ashoka/04_INDEPENDENT
 
 # Independent audit: Aśoka
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 The auditor and the researcher are separate contexts of one model family. This audit is not specialist review and not human review. The auditor read the Prakrit, Sanskrit, Pali and Greek passages without a specialist's check.
 
 Part A was written and saved on 2026-12-31, before files 01, 02 and 03 of this folder were opened. It has not been changed since. Anything learned later stands in Part B as a dated note.
@@ -888,3 +890,86 @@ Seven of the 74 claims (9 per cent) still carry wording that only its writer has
 On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 13 changes. A second reader judged each beside the ledger: eight accepted, four worded anew, one rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 No passage was found that could have been misunderstood. The changes concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part I. The confirmed claims, opened again, 1 January 2027
+
+The second check (Part E) had opened only fifteen of the 40 claims that the closing check had confirmed, as the method then allowed. Part F came to five of the others, by way of notes and sentences that Part E had changed. Twenty were left that nobody had opened at the source since Part D. They have now been opened as well, as in the study's other dossiers.
+
+**What was read.** One reader opened the sources of the twenty claims again. A second, the judge, who took no part in the dossier or in the first reader's list of changes, judged each line of that list at the same sources and gave each claim a verdict of their own.
+
+| Claims | Sound, by the reader | Would mislead, by the reader | Sound, by the judge | Would mislead, by the judge | Lines proposed | Accepted | Worded anew | Rejected | Added by the judge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20 | 7 | 1 | 7 | 4 | 47 | 37 | 8 | 2 | 8 |
+
+**What would have misled**
+
+| Claim | What was wrong or missing | What stands now |
+| --- | --- | --- |
+| ASH-C027 | In Rock Edict I the word "here" was said to limit the ban on sacrifice, and the ban on festive gatherings beside it stood without this limit. | The word stands once in the text. Scholars disagree on whether it covers both bans, and the files now say so. |
+| ASH-C043 | In file 02 a table said that no order of his concerns slaves and servants. | On three translators' reading of Rock Edict V officers are to work for the welfare of servants. The claim itself and the monograph were right. |
+| ASH-C050 | In the northern legend he confesses and has the keeper of his prison burned. Why was not told. | The keeper had just claimed the king's own life, because nobody was to come out alive. |
+| ASH-C070 | In a story that Xuanzang was told in Kashmir the king plans to drown the monks. File 02 listed this as action against a split in the order. | In that story the king takes the side of those who split it. The ledger, the monograph and file 06 were right. |
+
+**The judge's words.** The judge had worded eight lines anew and added eight. The directing context compared these 16 with the saved sources, and all held. Bloch's French was seen only by the two readers, on page images, and no line rests on him alone.
+
+**What was entered.** 53 lines: 22 in the ledger, 17 in file 02, nine in the monograph, four in file 01 and one in file 06. They touch 13 claims. No certainty in the ledger and no grade of evidence changed. Through these lines the monograph grew by 43 words.
+
+**Closing count.** The seven claims named in F4 are not among the twenty, so seven of 74 (9 per cent) still carry wording that only its writer has read. Every claim has now been opened at least once by somebody who came after the closing check.
+
+## Part J. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings ASH-C027 and ASH-C066 were sound; ASH-C047 had a small fault. But the readers of Part I, who opened the confirmed claims at the same time, found that ASH-C027 would have misled a reader. The sentence was sound. Five changes were entered, after a second context had judged them at the sources. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+**The whole reading.** Two readers new to the dossier compared the whole of file 05, about 547 sentences, with the ledger entries behind them and with the sources around each quotation, and proposed 95 changes. Another reader, also new, judged each of them at its source: 63 accepted, 31 worded anew, one rejected, 15 added. The context that directs the study read what the judge had worded and entered all 109 by program: 46 in file 05, 27 in file 03, 20 in file 02, 9 in file 06, 7 in file 01. Through them the monograph grew by 197 words.
+
+By the judge's decision 69 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 36 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| ASH-C010 | Section 4.5 | a scribe's misjudgement (ASH-S44, part 2, p. 24). | a scribe's misjudgement (ASH-S44, part 2, p. 24). XIII itself, both suggest, was unsuited to Kalinga. |
+| ASH-C032 | Section 2.3 | An inscription of about 150 CE at Girnar says that conduits were added to a reservoir there under him (ASH-C032). | An inscription of about 150 CE at Girnar says that conduits were added to a reservoir there for him, or after his reign (Barua; ASH-C032, contested). |
+| none | Section 3 | He took over an empire that was already large, and the historians read here do not think that it was tightly held. Fussman describes a power | He took over an empire that was already large. Nearly all its historians, Fussman wrote in 1982, called it centralised (pp. 622-623). He himself describes a power |
+| ASH-C042 | Section 5.1 | The practice of *dhaṃma* begins with *dāsa-bhatakamhi samya-pratipatī* ("proper courtesy to slaves and servants", RE IX G; ASH-C042). | Two lists of *dhaṃma* begin with *dāsa-bhatakamhi samya-pratipatī* ("proper courtesy to slaves and servants", RE IX G, XI C; ASH-C042). |
+| ASH-C013 | Section 6.1 | (J; Bloch has "torture"; ASH-C013) | (J; "frequently" at Jaugada; Bloch has "torture"; ASH-C013) |
+| ASH-C013 | Section 6.1 | The next sentence, on others who go on suffering, is obscure (K). | The next sentence is obscure (K): while others suffer, one prisoner is released by chance (Hultzsch) or killed (Barua, Dhammika). |
+| ASH-C012 | Section 6.1 | The sentence before it names another aim, "gaining the affection of men" (D). | The sentence before it names another aim, his or his officers': "gaining the affection of men" (D). |
+| ASH-C048 | Section 4.4 | Nothing read here outside the edict confirms the claim. | Nothing else read here supports the claim, except late chronicles for Sri Lanka. |
+| ASH-C066 | Section 2.2 | and Tieken grants that this speaks against a local origin (p. 33). | and Tieken grants that this speaks against a local origin, not a later date (pp. 33-34). |
+| ASH-C063 | Section 4.7 | "the campaign speeches of an incumbent politician" (ASH-S33, p. 141). | "the campaign speeches of an incumbent politician" (ASH-S33, p. 141). Guruge grants the emotion (p. 53), but thinks that an inconclusive war, not remorse, turned him from conquest (p. 80). |
+| none | Section 1 | a public ethic for a mixed empire, a wish to watch his subjects. | a public ethic for a mixed empire. |
+| ASH-C010 | Section 4.5 | allows for copies left incomplete "on account of the locality" (E, on most readings). | gives three reasons for incomplete copies: the place (on most readings), "(my) motive was not liked" (Hultzsch; disputed), and "the fault of the writer" (E). |
+| ASH-C040 | Section 5.3 | in the women's quarters of the king's brothers and sisters (K-M; ASH-C040). | in the women's quarters of the king's brothers and sisters and, at Dhauli, his own (K-M; ASH-C040). |
+| ASH-C028 | Section 5.2 | Rules "are of little consequence" (KK), and *nijhati* has done more: | Rules, such as those on animals (LL), "are of little consequence" (KK), and *nijhati* has done more: |
+| ASH-C013, ASH-C014 | Section 6.1 | The king names the causes: "envy, | The king demands impartiality (L) and names what hinders it: "envy, |
+| ASH-C005 | Section 4.2 | brahmans, ascetics and householders who honoured parents and elders and treated slaves and servants properly (F-G; ASH-C005). | brahmans, ascetics and householders who obeyed superiors, honoured parents and elders and treated slaves and servants properly (F-G; ASH-C005). |
+| ASH-C017 | Section 6.2 | the power to punish (J; ASH-C017). He compares them to | the power to punish (J; ASH-C017), though most readings have them obey his agents (G). He compares them to |
+| ASH-C018 | Section 6.3 | Since the *Kauṭilīya* too has fixed occasions for releases, the practice may be older than the king. | The *Kauṭilīya*, of uncertain date, also has fixed occasions for releases, and either may have followed the other. |
+| ASH-C034 | Section 7.1 | On set days no fish may be sold (H), and nothing killed in the elephant park or the fishermen's preserves (I). | On set days no fish may be killed or sold (H), and nothing else killed in the elephant park or the fishermen's preserves (I). |
+| ASH-C033 | Section 7.2 | as Hultzsch had supposed before that text was found (p. 2 n. 7). | as Hultzsch had supposed before that text was found (p. 2 n. 7). Tieken takes the meals to be the king's own (pp. 11-12). |
+| ASH-C021 | Section 8.1 | And whoever runs others down "injures his own sect very severely" (H). | And whoever runs others down is "wronging" them (G) and "injures his own sect very severely" (H). |
+| ASH-C025 | Section 8.2 | Strong finds the evidence of the edicts for a personal commitment "ambiguous at best", since most of them teach a general *dhaṃma* (p. 142). That is right about the public texts. The letter and the visit, where they are accepted, say more. | Strong weighs these texts, yet finds the edicts "ambiguous at best" on a personal commitment, since their *dhaṃma* is wider than the Buddhist one (p. 142). That is right about the two great series, but the letter, the visit and MRE I (he is a lay follower, C) say more, where they are accepted. |
+| ASH-C024 | Section 8.3 | The aim is that the order be "united (and) of long duration" (E). | The king says that the order "is made united" (C), and wants it "united (and) of long duration" (E). |
+| ASH-C032 | Section 9 | It does not say who ordered the work, and the word "for" is a conjecture where the stone is damaged. | The order was apparently Tuṣāspha's ("ordered to be made by him"). The word "for" is a conjecture, and Barua reads "after the reign of Aśoka". |
+| none | Section 11 | Equal procedure and punishment for all; heaven even for them | Impartial or uniform procedure and punishment; heaven even for them |
+| ASH-C064 | Section 12.3 | depends on what his envoys were (ASH-C064). | depends on what his envoys were (ASH-C064). For Lamotte they "can hardly have been Buddhist monks" (in Gombrich, pp. 10-11). |
+| ASH-C064 | Section 12.3 | The *Mahāvaṃsa* gives most of the missions to the elder, and the message to the king of Laṅkā to Ashoka himself. | In the *Mahāvaṃsa* the elder sends all the missions, even that to Laṅkā. Ashoka himself sends its king a message of the doctrine. |
+| ASH-C061 | Section 13 | and this king, at least "here", restricted them and forbade sacrifice. | and this king, at least "here", restricted them and forbade sacrifice. Yet the handbook lets a conqueror abolish "unrighteous" customs. |
+| none | Section 14 | Still open are the authorship of the whole group, | Still open are the authorship of some of the texts, |
+| ASH-C032 | Section 9 | One public work has a late outside witness. The inscription at Girnar says that conduits were added to the great reservoir for Ashoka by Tuṣāspha, a Yavana king who governed there (ASH-C032). | One public work may have a late outside witness. As Kielhorn reads the inscription at Girnar, conduits were added to the great reservoir for Ashoka by Tuṣāspha, a Yavana king who governed there (ASH-C032, contested). |
+| none | file 02 | Equal procedure and punishment for all | Impartial or uniform procedure and punishment |
+| none | file 02 | It also has him join in the people's festivals, which this king restricted, perhaps only "here". | It also has him join in the people's festivals, which this king restricted, perhaps only "here". Yet it lets him abolish customs that he thinks "unrighteous". |
+| ASH-C065 | file 03 | The nearest thing in law is the king's wish that procedure and punishment be the same for all (ASH-C017). | The nearest thing in law is the king's wish for impartial or uniform procedure and punishment (ASH-C017). |
+
+The other 40 changes concern precision. One grade of evidence changed: ASH-C032, on the conduits at Girnar, was well supported and is contested now.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judge's own words.** Of these lines 46 had been worded anew or added by the judge, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 37 were right, and nine needed other words; four of these would still have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered ten lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| ASH-C063 | 05 | Guruge grants the emotion (p. 53), but thinks that an inconclusive war, not remorse, turned him from conquest (p. 80). | Guruge writes that deep emotion turned the king from conquest (p. 53), but also that an inconclusive war did, not remorse (p. 80). |
+| ASH-C063 | 02 | Guruge thinks that the war was inconclusive, and that its futility | Guruge writes that an "intense emotional experience" made the king change his policy (p. 53), but also that the war was inconclusive, and that its futility |
+| ASH-C032 | 05 | As Kielhorn reads the inscription at Girnar, | As the editor Kielhorn and most others used here read the inscription at Girnar, |
+| ASH-C032 | 02 | In Kielhorn's reading, an inscription of about 150 CE says | As the editor Kielhorn and most others used here read it, an inscription of about 150 CE says |
+| ASH-C032 | 03 | 'by the Yavana king Tushaspha while governing'. | 'by the Yavana king Tushaspha while governing'. So also Hultzsch (ASH-S24, p. ix, in Lüders' words), Sircar (ASH-S25, p. 27) and Fussman (ASH-S29, p. 640). |

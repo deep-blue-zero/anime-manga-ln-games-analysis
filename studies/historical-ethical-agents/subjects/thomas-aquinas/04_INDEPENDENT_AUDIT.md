@@ -12,6 +12,8 @@ canonical_home: studies/historical-ethical-agents/subjects/thomas-aquinas/04_IND
 ---
 # Thomas Aquinas: independent audit
 
+Language models of one family made the audit and every check in this file, each in a separate session (called a context, a lane or a reader). None of it is a review by a person.
+
 ## Part A. Blind reading
 
 Part A was written and saved on 2026-12-31, before files 01, 02 and 03 of this dossier were opened. The auditor had seen only the task, the audit points, the research method and a list of the editions that the researcher had used. English renderings in brackets are the auditor's own. Latin quotations follow the open texts named in A1, and the spelling of machine-read scans has been put right. In the tables, "Named" marks an article named in the audit points, "List" a work on the researcher's list, "Own" a question of a listed work that the auditor chose, and "Outside" a work that is not on the list.
@@ -773,3 +775,85 @@ By the judgment of the second reader three sentences could have misled a reader:
 The other 23 changes concern precision, such as a missing date, a pronoun or a word a little too strong. No grade of evidence changed.
 
 Eight of the 109 claims (7 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part H. Check of the comparison, 1 January 2027
+
+The dossiers were read side by side for the [comparison](../../HISTORICAL_COMPARISON.md), and two readers checked it against the ledgers and, where they doubted, at the sources. The first found that the help of II-II 25.6 ad 2 is owed to friends who sin, and not to every sinner. File 06 had it right. The ledger and file 05 had not. The second opened the article, confirmed both repairs and mended the sentence that follows.
+
+| Place | It said | It says |
+| --- | --- | --- |
+| AQU-C067, contrary evidence | As long as there is hope of amendment. | Said of friends who sin, as long as there is hope of amendment. |
+| File 05, Section 3.6 | and as long as there is hope of amendment a sinner is to be helped (25.6 ad 2; AQU-C067) | and as long as there is hope of amendment friends who sin are to be helped (25.6 ad 2; AQU-C067) |
+| File 05, Section 3.6 | To take pleasure in his suffering is hatred (108.1). | To take pleasure in another's harm is hatred (108.1). |
+
+No grade changed. Eight of the 109 claims still carry wording that only its writer has read, the same as after Part G.
+
+## Part I. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 13 changes. A second reader judged each beside the ledger: eight accepted, three worded anew, two rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
+
+One passage could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| AQU-C055 | freed, without payment, a slave of a Jewish owner who became a Christian | freed, without payment, a Jewish owner's slave who became a Christian |
+
+The other ten concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+## Part J. A random test, and the whole monograph read again, 1 January 2027
+
+**The random test.** Three claims and one sentence of this dossier were among the 69 claims and 23 sentences that a program drew from all 23 dossiers. At least two readers opened each claim at its sources, and at least one the sentence. By the last of these readings AQU-C081 was sound; AQU-C026 had a small fault; AQU-C017 would have misled a reader. The sentence was sound. Eleven changes were entered. A second context had judged ten of them at the sources and had added the other one itself. In the whole sample one claim in five would have misled by this count, and one in four if the later judgment of the repairs is counted too ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md)). So the corpus did not pass, and every monograph was read again.
+
+What would have misled in the sample:
+
+- AQU-C017 (files 02, 03, 05): The limit that he sets to natural reason in the next sentence, and his aim for truths above reason, were left out.
+
+**The whole reading.** Two readers new to the dossier compared all 549 sentences of file 05 with the ledger entries behind them and with the sources around each quotation, and proposed 84 changes. Two other readers, also new, shared the list and judged each of them at its source: 43 accepted, 29 worded anew, twelve rejected, 15 added. The context that directs the study read what the judges had worded and entered all 87 by program: 40 in file 05, 12 in file 03, 15 in file 02, 16 in file 06, 4 in file 01. Through them the monograph grew by 207 words.
+
+By the judges' decision 58 changes mend wording that would have misled a reader. The table gives those in file 05, and those elsewhere that touch other claims. Another 27 lines mend wording on the same claims in other files, nearly always the same fault.
+
+| Claims | Place | It said | It says |
+| --- | --- | --- | --- |
+| none | Section 2 | The positions described below were therefore choices among existing answers, some milder and some harsher. | Where he knew of another answer, his own was a choice, sometimes milder and sometimes harsher. |
+| AQU-C009 | Section 3.1 | Its end is civil peace, which it serves by restraining outward acts (98.1). | It means to lead them to virtue, but gradually (ad 2). A later article names as its end civil peace, which it serves by restraining outward acts (98.1). |
+| AQU-C010 | Section 3.1 | he calls that constitution best in which all have some share in the government (105.1; AQU-C010). | he calls best a mixed constitution: one man rules, others govern under him, and all have some share, since rulers are chosen from all and by all (105.1; AQU-C010). |
+| AQU-C037 | Section 3.3 | The first reply explains how losses in this life can pass to others. | In this life God's punishments can pass to others, for three reasons (ad 1): shared sin, social unity and ownership. |
+| AQU-C043 | Section 3.4 | Whatever else they take by force is robbery and must be restored, | What they take by force against justice is robbery and must be restored, |
+| AQU-C100 | Section 1.3 | More than thirty women testified at Fossanova about healings at his tomb, and none about his conduct. | More than thirty women testified at Fossanova about healings. That inquiry asked nobody about his life. |
+| none | Section 1.2 | William of Tocco, whose *Life* the other lives follow, was the agent | William of Tocco, whose *Life* the other lives follow or share sources with, was the agent |
+| AQU-C040 | Section 3.3 | He may not lie (69.1). | An accused person may not lie, and must answer when lawfully asked (69.1). |
+| AQU-C067 | Section 3.6 | A judge ought to condemn from charity, which prefers the public good to one person's life, and as long as there is hope of amendment friends who sin are to be helped (25.6 ad 2; AQU-C067). | Friends who sin are to be helped as long as there is hope of amendment. A judge ought to condemn the incurable from charity, which prefers the public good to one person's life, and death, he says, profits them by expiating or ending their sin (25.6 ad 2; AQU-C067). |
+| none | Section 3.8 | Two grounds are offered as natural: belief depends on the will, and young children belong in their parents' care. | Some points are offered as natural: belief depends on the will, young children belong in their parents' care, and unbelief alone ends no ruler's right, though the Church may (10.10). |
+| none | Section 3.8 | Those who have heard nothing of the faith do not sin by lacking it (10.1). | Those who have heard nothing of the faith do not sin by lacking it, but are condemned for other sins (10.1). |
+| AQU-C055 | Section 3.8 | a Jewish owner's slave who became a Christian. | a Jewish owner's slave who became a Christian, unless bought for resale. |
+| AQU-C048, AQU-C049 | Section 3.8 | would perish with them. Augustine himself, says a reply, had once held | would perish with them. Without that danger, says a reply, severity should not slacken. Augustine himself had once held |
+| AQU-C070 | Section 3.9 | A neighbour's salvation is to be loved above one's own bodily life (26.5; AQU-C070). | A neighbour's salvation is to be loved above one's own bodily life, though only those responsible for it must risk that life (26.5; AQU-C070). |
+| AQU-C024 | Section 4 | Servitude is against the first intention of nature and came in as a penalty (IV 36.1.1 ad 2; AQU-C024). | Servitude is against the first intention of nature but, as a penalty for sin, not against the second (IV 36.1.1 ad 2; AQU-C024). |
+| AQU-C022 | Section 4 | even where civil law leaves him unpunished. He may accuse her | even where civil law leaves him unpunished. He may chastise her, or accuse her |
+| AQU-C060 | Section 4 | against whom no higher judge can be reached, Thomas explains. The reply says | against whom no higher judge can be reached, Thomas explains. The main answer lets anyone throw off a usurper's rule until it becomes lawful. The reply says |
+| none | Section 4 | because the danger from their lives is greater and more certain (III 146). | because the danger from their lives is greater and more certain, and they can repent at death (III 146). |
+| AQU-C079 | Section 5 | when the accuser formally undertakes to prove the charge (AQU-C079). | when the accuser formally undertakes to prove the charge, or order an unknown culprit to come forward (AQU-C079). |
+| AQU-C109 | Section 5 | One must behave honourably towards those outside the faith, so, as the laws also lay down, no services | One must behave honourably towards those outside the faith, lest God's name be blasphemed. So, as the laws also lay down, no services |
+| AQU-C098 | Section 5 | That everything he had written seemed to him like straw is known through a chain of three persons, | His reason, that everything he had written seemed like straw beside what had been revealed to him, is known through a chain of three persons, |
+| AQU-C048, AQU-C049, AQU-C051 | Section 7 | The later article on heretics gives more room to warning and mercy than the early commentary (AQU-C049, AQU-C051). | On heretics the *Summa* gives more room to warning and mercy than the early commentary but, unlike it, would force them to keep the faith (AQU-C048, AQU-C049, AQU-C051). |
+| AQU-C043 | Section 3.4 | Rulers may take by force what is owed to them for the common good. | Rulers may take by force what is owed to them for the common good, and goods that their laws order unbelievers to lose (66.8 ad 2). |
+| AQU-C062 | Section 3.5 | An oath extorted by force still binds before God, though it gives no claim to the man who used the force (89.7 ad 3; AQU-C062); this ground is religious. | An oath extorted by force still binds before God, on a religious ground, unless a pope lifts it. The man who used the force has no claim, and what was paid may be reclaimed in court (89.7 ad 3; AQU-C062). |
+| AQU-C039 | Section 3.6 | More is asked of the officer who carries out the sentence. If its error is intolerable he must refuse, since otherwise the executioners of the martyrs would have an excuse. | The officer who carries out the sentence must refuse if its error is intolerable, since otherwise the executioners of the martyrs would have an excuse. Where no injustice is plain he may obey, and may not question it. |
+| AQU-C075 | Section 5 | What he says of Jews holds for Christian lenders too (a. 4). | What he says of Jews, including heavier punishment than for others, holds for Christian lenders too (a. 2, 4). |
+| none | file 01 | More than thirty women testify at Fossanova in 1321 about healings, and none about his conduct. | More than thirty women testify at Fossanova in 1321 about healings. That inquiry asked nobody about his life. |
+| none | file 01 | He took his story from Tocco (*Fontes* I, p. 9; II, pp. 59-60). Calo's wording is often the same as Tocco's. | He took much of his story from Tocco (*Fontes* I, pp. 9 and 54; II, pp. 59-61). Calo's wording is often the same as Tocco's, but the editor holds that he did not copy it, and thinks it likely that the three drew on common sources (I, pp. 40 and 54-55; II, p. 61). |
+| AQU-C006 | file 02 | 108.4, objection 3 and reply). | 108.4, objection 3 and reply). A second reason is their own good, since they might have imitated their parents. |
+| AQU-C033, AQU-C050 | file 06 | The article on the relapsed heretic does not recall the rule about doubtful signs (AQU-C033, AQU-C050). | The article on the relapsed heretic recalls neither the rule about doubtful signs nor its exception for precautions (AQU-C033, AQU-C050). |
+| AQU-C094, AQU-C095 | file 06 | Beyond two weak reports (AQU-C094, AQU-C095), how he treated | Beyond two weak reports (AQU-C094, AQU-C095) and a late story of a woman whom he drove out, in one life with a blow (02, episode 1), how he treated |
+
+The other 29 changes concern precision. No grade of evidence changed.
+
+For this reading the source was printed beside nearly all quotations of file 05. Beside the ledger's own quotations it was printed only where the sentence before or after them has a word such as "but" or "only": beside about one in three, all 23 dossiers taken together. The entries themselves all lay before a reader. So no entry is left whose wording only its writer has read, though not every entry was opened at its source again.
+
+**The judges' own words.** Of these lines 44 had been worded anew or added by the judges, and nobody else had compared them with the sources. One further reader, new to the dossier too, did so on the same day. Of the lines, 37 were right, and seven needed other words; two of these would still have misled a reader. The context that directs the study read each change beside the words quoted from the source and entered nine lines. So some passages no longer read as in the table above. The table below gives the lines that would have misled a reader.
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| AQU-C079 | 03 | His own quodlibets hold the same view, and so does the Summa | On the first point his own quodlibets hold the same view, and so does the Summa |
+| AQU-C075 | 05 | including heavier punishment than for others, holds for Christian lenders too (a. 2, 4). | including heavier punishment for offences because the money taken is less their own, holds for Christian lenders too (a. 2, 4). |
+| AQU-C075 | 02 | should be punished more heavily than others. What is said of Jews | should be punished more heavily than others for an offence. The ground given is that the money taken from him is less his own. What is said of Jews |

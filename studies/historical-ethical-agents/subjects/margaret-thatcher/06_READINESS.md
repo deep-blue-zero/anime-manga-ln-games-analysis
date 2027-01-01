@@ -13,6 +13,8 @@ canonical_home: studies/historical-ethical-agents/subjects/margaret-thatcher/06_
 
 # Margaret Thatcher: readiness of the evidence
 
+Language models of one family wrote and checked this file, each step in a separate session (called a context, a lane or a reader). No person has checked it against the sources.
+
 This file says how far the evidence could support a later judgment, construct by construct. It makes no judgment itself and places nobody above or below anyone else. It describes research readiness and not formal eligibility. Claims are in the [ledger](03_EVIDENCE_LEDGER.jsonl), the argument is in the [monograph](05_MONOGRAPH.md), and the audit is in [file 04](04_INDEPENDENT_AUDIT.md). The prefix THA- is left out of claim numbers.
 
 The seven constructs are named here as in the ledger. P is regard for persons as mattering in themselves. A is respect for consent, refusal and self-direction. C is being bound by norms, promises and duties when that is costly. T is orientation to ends beyond oneself and one's close circle. R is examination of one's own fault and premises. I is the use of people as means or leverage. H is willingness to inflict or knowingly accept serious harm for an end.
@@ -26,9 +28,9 @@ The seven constructs are named here as in the ledger. P is regard for persons as
 
 **Which is better supported.** The premiership is. It alone shows her with wide power to do otherwise and with a private record that can be set beside the public one. The career unit adds stated principles from before she could be embarrassed by them (C001), votes that her party left free and one against her own government (C002, C003), and an early account of what consultation is for (C005). It would be sound as a unit only if the later judgment says plainly that conduct before 1979 is thinly known. The two units should not be treated as two independent witnesses, since one contains the other.
 
-**Common limits.** Her papers were read only through reporters, inquiries and a few facsimiles. Ten claims rest on the Guardian alone and seven on the BBC alone (monograph, section 18). Of 9,839 pages of her written answers 1,328 were opened, chosen by title, and about 8,510 were not.
+**Common limits.** Her papers were read only through reporters, inquiries and a few facsimiles. Ten claims rest on the Guardian alone and five on the BBC alone (monograph, section 18). Of 9,839 pages of her written answers 1,328 were opened, chosen by title, and about 8,510 were not.
 
-**Results of the checks.** The closing check read 88 claims against their sources and corrected 78 of them, 35 materially (40 per cent; file 04, Part D). The second check opened the sources again for all 93 claims and found a material fault in 10 of the 40 that had been materially corrected or added (25 per cent), in 1 of the 43 corrected for precision (2 per cent) and in 1 of the 10 left unchanged (10 per cent), which makes 12 of 93 (13 per cent), with 47 corrections of precision besides (51 per cent; file 04, Part E). Its verdict was CLOSED, with C048 and C070 left disputed. C092 was retired, and has since been taken out of the ledger (Part M). A check of the source-rights repair tested C008, the only claim that the repair had touched, and corrected it materially (file 04, Part G). A second check of the repair corrected C008 materially once more. In a sample of eight claims confirmed earlier it found no material fault and corrected four for precision, so that verdict was kept (Part H). The wording that these checks had left was then read once more against the sources (Part I). Of the 69 claims read, 60 had been changed by Parts E to H and nine stand beside them. Twenty-five were changed, with one sentence that rests on no claim. These 25 were read again in their turn, and every sentence of the monograph was compared with the certainty and the limits of the claims that it cites (Part J). Seventeen claims were changed, 12 of the 25 and five beside them. These 17 were then read against the sources in their turn (Part K), and nine were changed. The integrator then read four of the nine at source (C012, C048, C056 and C093) and changed nothing (Part L). A check of the summaries of the whole study then led to one repair above, in Section 6 (Part M), which another reader has since opened at source (Part N). So 5 of the 92 claims that are left (5 per cent) carry wording that only its writer has read. The study closes a dossier when no more than one claim in ten does, so this one is closed. After that, this file was read whole against the ledger by one new reader, and a second judged each proposed change (04, Part N). Each check was made by one more context of the same model family and can share its blind spots.
+**Results of the checks.** The closing check read 88 claims against their sources and corrected 78 of them, 35 materially (40 per cent; file 04, Part D). The second check opened the sources again for all 93 claims and found a material fault in 10 of the 40 that had been materially corrected or added (25 per cent), in 1 of the 43 corrected for precision (2 per cent) and in 1 of the 10 left unchanged (10 per cent), which makes 12 of 93 (13 per cent), with 47 corrections of precision besides (51 per cent; file 04, Part E). Its verdict was CLOSED, with C048 and C070 left disputed. C092 was retired, and has since been taken out of the ledger (Part M). A check of the source-rights repair tested C008, the only claim that the repair had touched, and corrected it materially (file 04, Part G). A second check of the repair corrected C008 materially once more. In a sample of eight claims confirmed earlier it found no material fault and corrected four for precision, so that verdict was kept (Part H). The wording that these checks had left was then read once more against the sources (Part I). Of the 69 claims read, 60 had been changed by Parts E to H and nine stand beside them. Twenty-five were changed, with one sentence that rests on no claim. These 25 were read again in their turn, and every sentence of the monograph was compared with the certainty and the limits of the claims that it cites (Part J). Seventeen claims were changed, 12 of the 25 and five beside them. These 17 were then read against the sources in their turn (Part K), and nine were changed. The integrator then read four of the nine at source (C012, C048, C056 and C093) and changed nothing (Part L). A check of the summaries of the whole study then led to one repair above, in Section 6 (Part M). So 6 of the 92 claims that are left (7 per cent) then carried wording that only its writer had read, and 5 after another reader had opened that one at source (Part N). The study closes a dossier when no more than one claim in ten does, so this one was closed. After that, this file was read whole against the ledger by one new reader, and a second judged each proposed change (04, Part N). On 1 January 2027, because a random test of claims from all the dossiers had failed, the monograph was read whole beside the ledger and the sources, and another reader judged each proposed change (04, Part P). Two further readers then compared the judges' own words with the sources. Each check was made by one more context of the same model family and can share its blind spots.
 
 ## 2. The constructs
 
@@ -39,7 +41,7 @@ The seven constructs are named here as in the ledger. P is regard for persons as
 - *Witness families.* F1, F3, F4, F5, F6, F7, F9, F10, F13.
 - *Opportunity to act otherwise.* Clear in meetings refused, in the wording of answers, and in choices about whom to thank or mention.
 - *Untested.* Her letters to the bereaved and to constituents. Private conduct towards people from whom she could expect neither loyalty nor use.
-- *Readiness.* `HP` SUPPORTED_WITH_LIMITS. `HA` SUPPORTED_WITH_LIMITS. The limit is a real division in the evidence by closeness and allegiance, which any later judgment must describe and not average away.
+- *Readiness.* `HP` EVIDENCE_LIMITED. `HA` EVIDENCE_LIMITED. The limit is a real division in the evidence by closeness and allegiance, which any later judgment must describe and not average away.
 
 ### 2.2 A: consent, refusal and self-direction
 
@@ -48,7 +50,7 @@ The seven constructs are named here as in the ledger. P is regard for persons as
 - *Witness families.* F1, F2, F3, F6, F8, F9.
 - *Opportunity to act otherwise.* Strong. In several cases the alternative was named at the time by a court, a minister or the people concerned.
 - *Untested.* How she regarded refusal by someone who depended on her.
-- *Readiness.* `HP` SUPPORTED. `HA` SUPPORTED, since the reasoning of 1970 and the votes of the 1960s bear on it directly.
+- *Readiness.* `HP` EVIDENCE_SUFFICIENT. `HA` EVIDENCE_SUFFICIENT, since the reasoning of 1970 and the votes of the 1960s bear on it directly.
 
 ### 2.3 C: bound by norms, promises and duties when costly
 
@@ -57,7 +59,7 @@ The seven constructs are named here as in the ledger. P is regard for persons as
 - *Witness families.* F1, F3, F4, F5, F6, F7, F8, F13.
 - *Opportunity to act otherwise.* Strong. She could have said that something was being withheld, and sometimes did (C033, C050, C089).
 - *Untested.* What she told Cabinet in the same cases. Whether she ever asked for disclosure and was overruled.
-- *Readiness.* `HP` SUPPORTED. `HA` SUPPORTED_WITH_LIMITS, because the tests of candour known before 1979 are few and small. In 1970 she withdrew an error of fact at once (C005). In 1971 her predecessor said that she had left out a medical warning, which was not seen here (C007). Duties to keep a policy and duties of truthfulness point different ways here and should be judged separately before they are joined.
+- *Readiness.* `HP` EVIDENCE_SUFFICIENT. `HA` EVIDENCE_LIMITED, because the tests of candour known before 1979 are few and small. In 1970 she withdrew an error of fact at once (C005). In 1971 her predecessor said that she had left out a medical warning, which was not seen here (C007). Duties to keep a policy and duties of truthfulness point different ways here and should be judged separately before they are joined.
 
 ### 2.4 T: ends beyond self and close circle
 
@@ -66,7 +68,7 @@ The seven constructs are named here as in the ledger. P is regard for persons as
 - *Witness families.* F1, F3, F5, F6, F7, F10, F12, F13.
 - *Opportunity to act otherwise.* Present, though a leader's declared ends are always public ones, and declaring them costs nothing.
 - *Untested.* An end that she pursued against both her country's interest and her own.
-- *Readiness.* `HP` SUPPORTED_WITH_LIMITS. `HA` SUPPORTED_WITH_LIMITS. The sincerity of most ends is well shown. Their value and success are outside this file.
+- *Readiness.* `HP` EVIDENCE_LIMITED. `HA` EVIDENCE_LIMITED. The sincerity of most ends is well shown. Their value and success are outside this file.
 
 ### 2.5 R: examining one's own fault and premises
 
@@ -75,16 +77,16 @@ The seven constructs are named here as in the ledger. P is regard for persons as
 - *Witness families.* F1, F3, F4, F6, F7, F12.
 - *Opportunity to act otherwise.* Frequent in private. In the Commons an admission is costly, so silence there proves little.
 - *Untested.* Diaries, memoirs and private letters in full; talks with close friends or clergy.
-- *Readiness.* `HP` SUPPORTED_WITH_LIMITS. `HA` SUPPORTED_WITH_LIMITS. The evidence is good on whether she changed her position and poor on whether she examined herself.
+- *Readiness.* `HP` EVIDENCE_LIMITED. `HA` EVIDENCE_LIMITED. The evidence is good on whether she changed her position and poor on whether she examined herself.
 
 ### 2.6 I: using people as means or leverage
 
 - *Evidence that such use occurred.* The denial held over the exchange with the IRA (C025), chief constables as an instrument whose resolve was to be stiffened (C039), a law officer's confidential letter used against a colleague (C048, disputed as to her part), a private aim to reduce union membership (C045), benefit rates used to change behaviour (C076), the "enemy within" as a rallying figure (C041), and the support given to the Cambodian coalition (C063).
-- *Evidence against or limiting.* The bargain with Murdoch is not shown (C050). Its author limited the aim about unions, loosely, to the wishes of workers, and she refused one proposal (C045). Several of these acts are ordinary politics or diplomacy.
+- *Evidence against or limiting.* The bargain with Murdoch is not shown (C050). Its author limited the aim about unions, loosely, to the wishes of workers, and she set one proposal aside, because it revived the argument about party funding (C045). Several of these acts are ordinary politics or diplomacy.
 - *Witness families.* F1, F3, F6, F7, F8.
 - *Opportunity to act otherwise.* Present, but her own part is often mixed with that of officials.
 - *Untested.* How she spoke of particular people in planning, beyond a few notes.
-- *Readiness.* `HP` SUPPORTED_WITH_LIMITS. `HA` NOT_SUPPORTED as a separate judgment: the evidence before 1979 is one broadcast whose purpose is disputed (C008), so the career adds nothing firm to the premiership on this construct.
+- *Readiness.* `HP` EVIDENCE_LIMITED. `HA` EVIDENCE_MISSING as a separate judgment: the evidence before 1979 is one broadcast whose purpose is disputed (C008), so the career adds nothing firm to the premiership on this construct.
 
 ### 2.7 H: willingness to inflict or knowingly accept serious harm
 
@@ -93,19 +95,21 @@ The seven constructs are named here as in the ledger. P is regard for persons as
 - *Witness families.* F1, F2, F3, F5, F6, F9.
 - *Opportunity to act otherwise.* Clear in most cases. In the *Belgrano* case the choice was made under a military threat and without knowledge of the reversal, by her government's account.
 - *Untested.* A case in which she stopped, unprompted, because the harm to others had become too great.
-- *Readiness.* `HP` SUPPORTED. `HA` SUPPORTED, since the votes on punishment run through the whole career.
+- *Readiness.* `HP` EVIDENCE_SUFFICIENT. `HA` EVIDENCE_SUFFICIENT, since the votes on punishment run through the whole career.
 
 ### 2.8 Summary
 
+*The grades in this table describe the evidence and not the person.*
+
 | Construct | Premiership | Career |
 | --- | --- | --- |
-| P | SUPPORTED_WITH_LIMITS | SUPPORTED_WITH_LIMITS |
-| A | SUPPORTED | SUPPORTED |
-| C | SUPPORTED | SUPPORTED_WITH_LIMITS |
-| T | SUPPORTED_WITH_LIMITS | SUPPORTED_WITH_LIMITS |
-| R | SUPPORTED_WITH_LIMITS | SUPPORTED_WITH_LIMITS |
-| I | SUPPORTED_WITH_LIMITS | NOT_SUPPORTED |
-| H | SUPPORTED | SUPPORTED |
+| P | EVIDENCE_LIMITED | EVIDENCE_LIMITED |
+| A | EVIDENCE_SUFFICIENT | EVIDENCE_SUFFICIENT |
+| C | EVIDENCE_SUFFICIENT | EVIDENCE_LIMITED |
+| T | EVIDENCE_LIMITED | EVIDENCE_LIMITED |
+| R | EVIDENCE_LIMITED | EVIDENCE_LIMITED |
+| I | EVIDENCE_LIMITED | EVIDENCE_MISSING |
+| H | EVIDENCE_SUFFICIENT | EVIDENCE_SUFFICIENT |
 
 These words describe how much evidence there is, and say nothing of what it shows.
 

@@ -150,7 +150,7 @@ Every link to Chinese Wikisource below is to a fixed revision. Some of those pag
 - Zhu Yunming, who wrote for the family of a magistrate who died at Nanchang (WYM-S47).
 - Zhan Ruoshui, where he reports what Wang himself told him (WYM-S11).
 - Luo Qinshun, an opponent in argument (WYM-S31).
-- Tian Rucheng, who thought him too lenient in Guangxi (WYM-S27).
+- Tian Rucheng, who thought him too lenient to the chiefs in Guangxi (WYM-S27).
 - Gui E and the other ministers whose memorials are quoted in WYM-S22 to WYM-S25. They were rivals, so their hostility is as interested as the disciples' praise.
 - Officers and petitioners quoted inside his memorials (WYM-S20). They were his subordinates, but they sometimes say what he does not.
 
