@@ -1574,6 +1574,22 @@
       "catalog_note": "Japanese-primary literary analysis of the Silent Witch light-novel series and its published companion volumes: source-locked sequential deep readings, longitudinal ledgers, specialist, character and relationship arguments, integrated synthesis and character reconstruction work. Primary sources and deterministic derived evidence remain outside Git."
     },
     {
+      "series_id": "silver-palace",
+      "stable_slug": "silver-palace",
+      "canonical_title": "Silver Palace",
+      "media": [
+        "GAME"
+      ],
+      "repository_path": "series/silver-palace/",
+      "canonical_entrypoint": "series/silver-palace/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_UNREVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_SILVER_PALACE_BOOTSTRAP_20261231",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Bounded Silver Palace game project: story and character work is admitted scope by scope, only where text, order, speakers and release status are established, and supports no title-wide conclusion."
+    },
+    {
       "series_id": "smoke-blue-no-ame-nochi-hare",
       "stable_slug": "smoke-blue-no-ame-nochi-hare",
       "canonical_title": "Smoke Blue no Ame nochi Hare",

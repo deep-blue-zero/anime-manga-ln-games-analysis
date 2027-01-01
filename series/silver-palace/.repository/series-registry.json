@@ -1,0 +1,16 @@
+{
+  "series_id": "silver-palace",
+  "stable_slug": "silver-palace",
+  "canonical_title": "Silver Palace",
+  "media": [
+    "GAME"
+  ],
+  "repository_path": "series/silver-palace/",
+  "canonical_entrypoint": "series/silver-palace/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_UNREVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_SILVER_PALACE_BOOTSTRAP_20261231",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Bounded Silver Palace game project: story and character work is admitted scope by scope, only where text, order, speakers and release status are established, and supports no title-wide conclusion."
+}
