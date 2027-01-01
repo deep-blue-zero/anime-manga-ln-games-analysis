@@ -841,3 +841,18 @@ The other 28 changes concern precision, such as a missing date, a pronoun or a w
 The integrator added two short lines that the second reader had left out for length alone: under C in the portraits of the *Analects* and of the *Zuo*, that in 481 he asks for a war and gives the duty of his rank as the reason (KNG-C014). In the ledger, KNG-C063 and KNG-C079 now also name the unit `hist:confucius@mencius`, because the two sayings stand there as well. A further reader read all this at the texts. The two lines had spoken of "the war of 481", and there was none, because the duke did not listen. They now have the reader's words, and the statements of KNG-C063 and KNG-C079 name both texts.
 
 No claim carries wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part J. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 16 changes. A second reader judged each beside the ledger: eleven accepted, five worded anew, none rejected. The context that directs the study entered them by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| KNG-C068 | ("Zhongni ordered Shen Juxu and Yue Qi to go down and attack them") | ("Zhongni [Confucius] ordered Shen Juxu and Yue Qi to go down and attack them") |
+| KNG-C071 | says that he took the keep of the Jisun to gain a hearing | says that he let the Jisun maintain him to gain a hearing |
+
+The other 14 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+One line in file 06 was unclear in the same way. The directing context mended it, and nobody else has read it.

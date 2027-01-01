@@ -1117,3 +1117,25 @@ The other 15 changes concern precision, such as a missing date, a pronoun or a w
 **The entry IBK-C052, read at source.** Before this reading of file 06, a reader who had written none of the wording opened both reports in the annals of Ibn Hajar. Volume IV, p. 23, has executors and witnesses jailed, and gives the charge that the will was forged. The other report has only al-Tafahni and his companion jailed. The Arabic "ردهم" means that the sultan sent the men back. The statement, two notes and the limits of IBK-C052 now say this in the reader's words, and so does file 06.
 
 Seven of the 109 claims (6 per cent) still carry wording that only its writer has read: IBK-C011, IBK-C033, IBK-C039, IBK-C044, IBK-C046, IBK-C059 and IBK-C063. After Part G there were eight. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part I. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 22 changes. A second reader judged each beside the ledger: 18 accepted, four worded anew, none rejected. The context that directs the study entered them by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| IBK-C004 | The History leaves his canvassing out, and says | His own universal History leaves his canvassing out, and says |
+| IBK-C008 | says in its heading that he had taken | says in its heading that Ibn Khaldun had taken |
+
+The other 20 concern wording, such as an unclear pronoun, a heading or a missing name. The grades of evidence and the sources did not change.
+
+The second reader also found that something needed was missing, looked it up in the source and added it:
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| IBK-C046 | 03 | The ruling was that of the emir Yalbugha al-Nasiri | The charge was unbelief (IBK-S21 V p. 289; IBK-S23 IX p. 111). The ruling was that of the emir Yalbugha al-Nasiri |
+| IBK-C046 | 05 | when the case of Ibn Sabʿ was heard | when the case of Ibn Sabʿ, accused of unbelief, was heard |
+
+Five lines in files 02, 03 and 06 were unclear in the same way. The directing context mended them, and nobody else has read them.

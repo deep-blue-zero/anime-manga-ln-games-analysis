@@ -844,3 +844,17 @@ The other 26 changes concern precision, such as a missing date, a pronoun or a w
 A further reader read the new claim and its sentences at the source. Persons, pages and quotations were right. One fault ran through all of them: they said that Fanon wrote nothing of his own about the killing. He tells of the wound, the ambush and the death, and he calls the daughter's account one of a lucidity that borders on a lack of feeling. What he does not give is a judgement. The claim and the sentences in files 02, 05 and 06 now have the reader's words, which the integrator compared with the source.
 
 The ledger now has 108 claims. Eight of them (7 per cent) still carry wording that only its writer has read, the same as after Part G. The new claim FAN-C108 was read at the source by a further reader. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part I. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 17 changes. A second reader judged each beside the ledger: eleven accepted, five worded anew, one rejected. The context that directs the study entered them by program.
+
+One passage could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| FAN-C057 | It will not condemn bombs, or the ambush at Sakamody, to keep the support of the French left | It refuses the French left's demand to condemn bombs and the ambush at Sakamody |
+
+The other 15 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+Two lines in file 02 were unclear in the same way. The directing context mended them, and nobody else has read them.

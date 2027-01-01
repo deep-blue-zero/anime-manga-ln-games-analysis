@@ -778,3 +778,19 @@ The other 17 changes concern precision, such as a missing date, a pronoun or a w
 - LIN-C058, note on A in the ledger: the order forbids forcing Black men any more than white men, who could themselves be drafted.
 
 Eleven of the 122 claims (9 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part J. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 35 changes. A second reader judged each beside the ledger: 21 accepted, ten worded anew, four rejected. The context that directs the study entered them by program.
+
+Five passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| none | ## 16. One life or two units The presidency is the better supported unit, and only then can those | ## 16. The whole public life or the presidency alone The evidence is better for the presidency, and only then can those |
+| LIN-C079 | The longer unit is the only check on his own account | The whole public life is the only check on his own account |
+| LIN-C043 | Kock, his secretaries wrote later, had been found | Kock, Lincoln's secretaries wrote later, had been found |
+| LIN-C081 | though whether he thought of it is "not clear" | though whether he had considered giving way is "not clear" |
+| LIN-C014 | he sent them to Lyman Trumbull to keep out a rival. | he sent them to Lyman Trumbull, another opponent of slavery's spread, to keep out a rival. |
+
+The other 26 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

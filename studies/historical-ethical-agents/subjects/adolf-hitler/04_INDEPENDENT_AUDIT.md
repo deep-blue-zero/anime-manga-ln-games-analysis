@@ -849,3 +849,16 @@ The other twelve changes concern precision, such as a missing date, a pronoun or
 The first two of these three sentences now have the reader's words. The reader read the third, which the integrator had written.
 
 Eight of the 123 claims (7 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part J. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 22 changes. A second reader judged each beside the ledger: 17 accepted, three worded anew, two rejected. The context that directs the study entered them by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| none | # Adolf Hitler: decisions, knowledge and reasons, 1919-1945 | # Adolf Hitler: decisions, knowledge and reasons, 1919-1945 HIT-S numbers point to the sources in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), HIT-C numbers to the claims in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl). |
+| HIT-C116, HIT-C118 | The same edition has no order to keep the Hague rules in Poland or the Soviet Union | Moll's edition of the directives has no order to keep the Hague rules in Poland or the Soviet Union |
+
+The other 18 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

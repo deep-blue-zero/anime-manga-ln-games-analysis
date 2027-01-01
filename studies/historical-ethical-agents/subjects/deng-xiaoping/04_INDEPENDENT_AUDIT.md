@@ -900,3 +900,16 @@ The other 27 changes concern precision, such as a missing date, a pronoun or a w
 **Small repairs before this reading.** A comparison of the summaries of the whole study with the dossiers had found that one sentence of file 06 had him call the deaths of June 1989 a rumour (DEN-C067, DEN-C069). A reader who had written none of the wording then opened the sources. By the American record of 2 July 1989 he called the "blood bath of Tiananmen Square" a rumour. On 9 June he had spoken of students and onlookers, so the people whom he left out are the civilian dead. In the same paragraph the sentence on the 350,000 people held (DEN-C083) did not say that the number is a police official's, and that nothing read shows that Deng knew it. Both sentences now have the reader's words.
 
 Six of the 107 claims (6 per cent) still carry wording that only its writer has read, the same as after Part L. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part N. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 16 changes. A second reader judged each beside the ledger: nine accepted, five worded anew, two rejected. The context that directs the study entered them by program.
+
+Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| DEN-C088 | The diary came to light a year later from the same publisher | The diary came to light a year after the memoir was printed, from the same publisher |
+| DEN-C088 | Two later texts say so, under the names of opponents then present. | Two later texts say so, under the names of Zhao and his opponent Li Peng, both present. |
+
+The other twelve concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.

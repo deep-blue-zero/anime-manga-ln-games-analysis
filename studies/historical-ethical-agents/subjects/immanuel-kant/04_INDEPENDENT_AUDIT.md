@@ -752,3 +752,5 @@ One passage could have left a reader unsure who did what, what is claimed or on 
 | KAN-C064, KAN-C067, KAN-C070, KAN-C077 | Within it he left the king, by his own later account, without word of a limit to a promise, and readers without the name of a reviewer. A woman once in despair wrote that | Within it he did not tell King Frederick William II that, by his own later account, his promise of public silence on religion had a limit, nor readers that he was Herder's unnamed reviewer. Maria von Herbert, once in despair, wrote that |
 
 The other 16 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+Two lines in file 06 were unclear in the same way. The directing context mended them, and nobody else has read them.

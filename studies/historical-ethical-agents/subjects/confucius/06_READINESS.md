@@ -84,7 +84,7 @@ In the sections below, evidence "for" shows the thing that the construct names, 
 - *Untested.* Any fault acknowledged to a person whom he had wronged. His own side would have had reason to leave it out, so the silence proves nothing.
 
 **I: NOT_SUPPORTED.**
-- *For.* He took the keep of the Jisun to gain a hearing (KNG-C071, weak, and KNG-C005 for the tie). He sent Zigong on an errand that set other states at war, to save Lu or for revenge (KNG-C073, weak).
+- *For.* He let the Jisun maintain him to gain a hearing (KNG-C071, weak, and KNG-C005 for the tie). He sent Zigong on an errand that set other states at war, to save Lu or for revenge (KNG-C073, weak).
 - *Against.* Nothing found.
 - *Witnesses.* An enemy and an admirer agree on Zigong's errand, and the *Zuo* does not have it.
 - *Room to act otherwise.* Not recorded.

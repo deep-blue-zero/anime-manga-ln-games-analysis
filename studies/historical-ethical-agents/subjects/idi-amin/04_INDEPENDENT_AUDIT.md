@@ -967,3 +967,26 @@ The other 15 changes concern precision, such as a missing date, a pronoun or a w
 **A small repair before this reading.** One sentence of file 06 had said that petitions, by one witness, named another course before the harm was complete. They asked for the release of the Chief Justice, and AMI-C292 leaves open whether they came in time. A reader who had written none of the wording gave the sentence its present form.
 
 Twelve of the 133 claims (9 per cent) still carry wording that only its writer has read, the same as after Part F. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part H. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 26 changes. A second reader judged each beside the ledger: 21 accepted, three worded anew, two rejected. The context that directs the study entered them by program.
+
+Three passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| AMI-C037 | In August 1975 he had his Minister of Justice show foreign journalists | In August 1975 he had his Minister of Justice, Godfrey Lule, show foreign journalists |
+| none | and too much power has been laid on the figurehead | and historians have ascribed too much power to the figurehead |
+| AMI-C100 | For most of the dead even this is not known. | For many of the dead even this is not known (AMI-C100). |
+
+The other 21 concern wording, such as an unclear pronoun, a heading or a missing name. The grades of evidence and the sources did not change.
+
+The second reader also found that something needed was missing, looked it up in the source and added it:
+
+| Claims | File | It said | It says |
+| --- | --- | --- | --- |
+| AMI-C053 | 03 | Two informed witnesses said the crossing began as pursuit of mutineers. | Paul Etiang, then at the OAU, and the head of Shell in Uganda told British diplomats that the crossing began as pursuit of mutineers. |
+| AMI-C053 | 05 | Two informed witnesses spoke of a pursuit of mutineers | Amin's former minister Paul Etiang and the head of Shell in Uganda spoke of a pursuit of mutineers |
+
+Two lines in files 02 and 03 were unclear in the same way. The directing context mended them, and nobody else has read them.
