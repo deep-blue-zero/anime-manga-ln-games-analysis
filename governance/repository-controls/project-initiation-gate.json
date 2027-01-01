@@ -142,5 +142,40 @@
       },
       "authorization": "Only the owner's separate review and merge of this exact binding can authorize the noncurrent BW-RECON-01 retrospective comparison. The 111-file publication comprises 106 works in 108 Markdown parts, a guide, a boundary record and the manifest. BW-ASTRA-63 is the independently frozen input and BW-INITIAL is the V1 boundary. All comparison works map to their original Git blobs. No new source admission, change to current authority, character evaluation, replacement of either earlier reading or disclosure of private history is authorized."
     }
+  },
+  "canonical_reading_editions": {
+    "series/birdie-wing/BW-RECON-01/PUBLICATION_MANIFEST.json": {
+      "manifest_sha256": "d6ca627a30448aa249c84f785d7a86fa8ab0a9450268d39b30713a4c466bbb26",
+      "generation": "BW-RECON-01",
+      "destination_prefix": "series/birdie-wing/reconciled/",
+      "authorization": "The owner requested the combined Gemini and Astra reading as the definitive Birdie Wing edition, including all 25 episode essays. Separate owner merge permits these exact canonical copies alongside the unchanged noncurrent archive. Each retains its Japanese television episode boundary and body. This decision admits no new source, reopens no run and assigns no character grade.",
+      "readings": {
+        "episodes/e01/BW_E01_DEEP_READING.md": "913f1e200d420e2d1dae695a14ea57643ebb5a015b58ac8003ff1c7e6dcfe5ff",
+        "episodes/e02/BW_E02_DEEP_READING.md": "3a5faab76eeca90164c6b56de077a42e8d7cbdb177886d6ce666aa36b26a719b",
+        "episodes/e03/BW_E03_DEEP_READING.md": "28075e7c1f2ae88f6b3aa8380f63082b8f2e553a71e5839b96195a46a8c0562a",
+        "episodes/e04/BW_E04_DEEP_READING.md": "547fc8ab33e18abb6122f22b349b3e8640c46fa60ff76d95b8ef07448b5e9ae6",
+        "episodes/e05/BW_E05_DEEP_READING.md": "bb577d84ebf0714a3d8f2eba608515837d719b18ac736060a118420fb00750b3",
+        "episodes/e06/BW_E06_DEEP_READING.md": "ee3792019577ebc0d2ee66826c57bd7515a641a0a811957bdeda89612a114739",
+        "episodes/e07/BW_E07_DEEP_READING.md": "fa5e349652328f5ce1574e649cb51e3ac641b02ddcb4cea0993fb0db30790dec",
+        "episodes/e08/BW_E08_DEEP_READING.md": "e7fee39f7976a9c30b8eeb8663509f6c3baa310aa1fdd68a97f069b24fb498d1",
+        "episodes/e09/BW_E09_DEEP_READING.md": "8c4537cc8afc04120dd4cd649230001870b12072de926062aee47a2dd47efbf5",
+        "episodes/e10/BW_E10_DEEP_READING.md": "d98a1d9dd902e2cd2ddb89c403ef2a5b38ca5653b98e6dcb33c39eb425912fbc",
+        "episodes/e11/BW_E11_DEEP_READING.md": "d2aae8c7e1c17367efc695c0e6f0c7ed1858fe1a5efee6a1266a0b754d67e04b",
+        "episodes/e12/BW_E12_DEEP_READING.md": "d3d7c348b3ea4ecd6e0371d99a5e015d3eee2c4de0f3d9150f6434e5deb2f7cf",
+        "episodes/e13/BW_E13_DEEP_READING.md": "b10be875b3ff789c5c3eb30874d0b458601458927b5cf3c8fd46ff42edb469bb",
+        "episodes/e14/BW_E14_DEEP_READING.md": "3a22302af1dd98f9fcc32a06509e49f878cfac4b97dcb2b36d54b3d8e536b4dc",
+        "episodes/e15/BW_E15_DEEP_READING.md": "9896fe781a61a9a22e3c0fd34a719797450db5b44e4ba33ea8795d9eb0ab9785",
+        "episodes/e16/BW_E16_DEEP_READING.md": "059c63f7d9558096b7654ae7d95ebbf0f131f4e859da3da52765f4d324f1b839",
+        "episodes/e17/BW_E17_DEEP_READING.md": "14e026e8c63308048e2e7226f42aaf5e75fcbd79f5d353f84e46d70d37c51a09",
+        "episodes/e18/BW_E18_DEEP_READING.md": "7f9bca778344f1a62a438d258b22765254b4a5703950e148c2655803e633d9e1",
+        "episodes/e19/BW_E19_DEEP_READING.md": "9a403a6c91d429d39b14aaeae88af65cee4708105dae922f08205b0eb71ad5d1",
+        "episodes/e20/BW_E20_DEEP_READING.md": "0fea01f93ffb810c6249be801f5debb6b770240fcc2546ca5658befddf3b3e1e",
+        "episodes/e21/BW_E21_DEEP_READING.md": "db4693f8afe5c22934934f74c5da4f3869b92fa83e16f5f362dd156c8c8028e7",
+        "episodes/e22/BW_E22_DEEP_READING.md": "fd2422a706681c3b021316f1d0b70410e83e3610533e2b6519426b64436fd27b",
+        "episodes/e23/BW_E23_DEEP_READING.md": "4ace785443f39ca73e33635abc665d13024684fb64fc599f074da2ac89ce6b6e",
+        "episodes/e24/BW_E24_DEEP_READING.md": "a64a358922f649c76c80fafcaf6b8a1e3f6a2f6e35ec2c1e23825f15ce163806",
+        "episodes/e25/BW_E25_DEEP_READING.md": "951a28a556da01a1049caa9c282c414957f9717b4878bd01e4735f5952a2bfd5"
+      }
+    }
   }
 }

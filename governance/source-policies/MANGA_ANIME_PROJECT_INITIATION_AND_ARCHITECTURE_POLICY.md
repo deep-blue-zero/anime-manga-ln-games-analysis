@@ -2,12 +2,12 @@
 title: Manga / Anime Project Initiation and Architecture Policy
 artifact_id: MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY
 artifact_type: project_initiation_architecture_policy
-version: "1.14"
+version: "1.15"
 status: canonical
 generation: V1
 scope: corpus-wide analytical project initiation and architecture governance
 created: 2026-08-27
-last_updated: 2026-12-29
+last_updated: 2027-01-01
 maintainer: ChatGPT + user
 source_boundary: "Corpus-wide governance for new and existing anime, manga, light-novel, novel, game, and related analytical projects"
 supersedes: null
@@ -327,6 +327,16 @@ The binding identifies the registered project and its unchanged single canonical
 The validator uses only bindings already on fetched main. An unused binding is inert. Once any file in its reserved publication envelope is present, the complete manifest, every mapped artifact and every provenance file must be regular, present at its exact reviewed bytes, and together constitute exactly that envelope. The manifest must retain its frozen identities, source boundary, complete original-versus-publication mappings and noncurrent authority metadata. Every published Markdown artifact retains `draft_noncurrent`, `do_not_use_as_current_authority: true`, empty supersession lists and its reviewed generation identity. Missing, altered, retyped, nonregular or additional files fail; publication must retain its reviewed binding during import and after publication.
 
 Only those verified files are excluded from the **new narrative admission** delta for their own registered root. Architecture/current-method checks, existing run-stop and terminal seals, historical preservation, publication hazards and all other repository checks remain active. An extra reading outside the exact envelope still needs an ordinary authorized active run. The import does not resume or extend V1, open a source gate, certify new literary findings, authorize corrections, or promote analytical authority. Mutable operational routing may separately record truthful completed-run status and publication routes through attributable targeted edits, preserving historical readings, freezes, source boundaries and receipts. No general generation-management or source-authorization framework is created.
+
+### 3.9.6 Canonical edition of reviewed retrospective readings
+
+The owner may separately adopt a completed reconciliation as the project's definitive reading of material already admitted. Keep the entire Section 3.9.5 publication intact and noncurrent. Its existing binding alone gives no authority to issue a canonical edition.
+
+Before publication, verify the semantic acceptance record, source and knowledge boundaries, unresolved claims and dependent evidence under the [handoff contract](MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md). The owner reviews and merges a separate `canonical_reading_editions` decision on `main`. It names the frozen manifest and digest, generation, distinct destination directory within the project, reason for adoption, and exact relative paths and SHA-256 digests of the canonical readings. The original and successor use the same paths relative to their respective directories.
+
+Only a decision already on the incorporated main can apply. At first issue, every named destination must be new and the complete set must match. The registered canonical map must name the adopted generation. Each regular Markdown successor must have canonical authority and retain its verified `deep_reading` source's body byte for byte. Only the status, authority scope, current-authority veto and literary-evidence marker may change. In particular the identity, type, source boundary and all knowledge limits survive.
+
+Only these exact first-issue copies are excluded from the new narrative admission delta. Additional readings, replacements and later edits use the ordinary rules. The verified archive remains mandatory. Project architecture, admission locks, closure seals, historical preservation, character evidence, publication review and exact-commit audit still apply. Adoption grants no new unit, prospective credit or character grade. Record the accepted synthesis, evidence, limitations and closeout at the single registered entrypoint in the separate project change.
 
 # 4. Paired-foundation responsibility split
 
@@ -1053,6 +1063,10 @@ This policy exists so that the corpus never again reaches the end of a long sequ
 ---
 
 # Changelog
+
+## v1.15 — 2027-01-01 — Canonical issue of a reviewed reconciliation
+
+- Section 3.9.6 permits an owner-reviewed first issue of exact readings from a validated noncurrent publication. It preserves the archive and limits differences to authority metadata.
 
 ## v1.14 — 2026-12-29 — Comparison with the incorporated main
 
