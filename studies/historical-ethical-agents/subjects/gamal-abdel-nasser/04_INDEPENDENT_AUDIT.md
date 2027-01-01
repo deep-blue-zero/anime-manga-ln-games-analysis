@@ -1042,3 +1042,25 @@ The other 14 changes concern precision, such as a missing date, a pronoun or a w
 **Private copies.** The copies of the scanned book NAS-S28 that Part H used for a last comparison were deleted on 1 January 2027.
 
 Five of the 102 claims (5 per cent) still carry wording that only its writer has read, the same as after Part H. Every sentence changed in this part has been read by at least one context that did not write it.
+
+## Part J. Editorial check, 1 January 2027
+
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 53 changes. A second reader judged each beside the ledger: 41 accepted, seven worded anew, five rejected. The context that directs the study entered them by program.
+
+Eleven passages could have left a reader unsure who did what, what is claimed or on what it rests:
+
+| Claims | It said | It says |
+| --- | --- | --- |
+| NAS-C001, NAS-C092 | haunted him that night, that he was glad the man had survived | haunted him after the shooting, that he was glad its target had survived |
+| NAS-C012 | (with the workers we were able to finish with all that) and with Naguib (p. 50). | (with the workers we were able to finish with all that) and finish with Naguib (p. 50). |
+| NAS-C093, NAS-C012 | he backed the campaign that undid it. | he backed the campaign that undid the council's vote. |
+| NAS-C019 | told him, he writes, that it was for a few days. It lasted for the rest of Nasser's life, with a few outings under guard in the 1960s. He was accused of having let the Brothers and the communists use him (Stephens, p. 136), but no trial is recorded, and Nasser could have ended it at any time | told him, Naguib writes, that it was for a few days. It lasted for the rest of Nasser's life, with a few outings under guard in the 1960s. Naguib was accused of having let the Brothers and the communists use him (Stephens, p. 136), but no trial is recorded, and Nasser could have freed him at any time |
+| NAS-C103 | By 24 March he had ordered a stop to the departure of those held | On 24 March he told party leaders in private of his order to stop the departure of those held |
+| NAS-C057 | In March he told trade unionists that one case | In March Nasser told trade unionists that one case |
+| NAS-C051 | "conclusion that toxic gas used is perfectly justified" | "conclusion that toxic gas [was] used is perfectly justified" |
+| NAS-C057 | he had learned that it was holding one man only "بعد التغيير اللى حصل" (after the change that took place) | he had learned of one of its prisoners only "بعد التغيير اللى حصل" (after the change that took place) |
+| NAS-C066 | On 25 February he ordered that secondary pupils | On 25 February Nasser ordered that secondary pupils |
+| NAS-C004 | In 1961 he said the opposite of politicians who had thought | In 1961 Nasser said the opposite about politicians who had thought |
+| NAS-C057 | and the head of Cairo University told him that the service had spread terror | and the head of Cairo University told him in private that the service had spread terror |
+
+The other 37 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
