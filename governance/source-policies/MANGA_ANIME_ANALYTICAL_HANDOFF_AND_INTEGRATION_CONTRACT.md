@@ -2,7 +2,7 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.9"
+version: "1.10"
 status: canonical
 scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
@@ -11,7 +11,7 @@ maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md
-drafted_against_commit: 05d8e8d7d16cfdb761b800700856f4e55c3138f6
+drafted_against_commit: a003f5ddb170ffee450e7854e21a79c0a78e4964
 supersedes: null
 superseded_by: null
 ---
@@ -260,7 +260,7 @@ Before semantic acceptance, authority promotion, or integration of substantial a
 1. Sample the introduction or synopsis, at least one substantial middle section, and the concluding synthesis or exit state. For long, character-intensive documents, extend the sample to every major relationship and any section where actors could be confused.
 2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary? For newly introduced or substantively revised Japanese names, check the recorded original form, reading, official spelling or labeled transliteration, source locator, and unresolved status against section 15.2; a name is not verified merely by repeated use. For subjects covered by the required spelling check, confirm the record or reviewed reference covers the assigned scope, including inherited spellings. Check the basis for fallback, any conflicts, separation of blind readers from restricted metadata and the disposition of due or pending checks. A bare transliteration label does not establish that a search occurred.
 3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
-4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. If the work under review contains a translation-sensitive quotation as defined in section 15.8, select one and check whether the commentary explains how the choice of wording affects the claim. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
+4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration and the priority of analytical clarity over literary ornament in section 15.9. Check whether a reader can identify the actors, the analytical proposition and its evidentiary basis without decoding mannered diction, figurative language or a cryptic heading. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. If the work under review contains a translation-sensitive quotation as defined in section 15.8, select one and check whether the commentary explains how the choice of wording affects the claim. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
 5. For sustained argument, trace a central judgment through a concrete detail to its implications and strongest material qualification. For shorter records, check that the wording preserves attribution, uncertainty and limits. For standalone operational character models, include the [model review](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md#editorial-review) in this same sample, within the scope of the work.
 6. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
 
@@ -310,6 +310,16 @@ Write substantial analysis across the corpus in an impersonal, thesis-driven sch
 
 **Write with a discernible judgment.** Name the actor and use direct verbs. State supported conclusions plainly and place uncertainty beside the proposition it qualifies. Give headings enough substance to orient the reader. A precise contrast, a change of pace or a brief concluding sentence can make a difficult inference memorable. The preceding analysis must earn that emphasis. Avoid conversational asides, repeated declarations of importance, stock reversals and strings of abstract labels. A strong conclusion tells the reader what the evidence changes about the opening claim.
 
+**Prioritize analytical clarity over literary ornament.** Write in contemporary, natural scholarly English. Sophistication should reside in the interpretation, explanatory reasoning and treatment of evidence rather than in affected diction or rhetorical complexity.
+
+Avoid purple prose, unnecessarily archaic or mannered expressions, cryptic headings, theatrical narration and figurative language that obscures an otherwise straightforward analytical proposition. Identify characters, actions, motives, relationships and narrative functions explicitly where doing so improves comprehension.
+
+Metaphor, rhetorical questions, irony and aesthetic judgments are permissible when they materially contribute to the analysis. They should not substitute for an explicit analytical conclusion or require the reader to reconstruct the analyst's intended meaning.
+
+When clarity and literary elegance conflict, prioritize clarity. This does not require simplistic prose, mechanical sentence structures or the elimination of disciplinary terminology. Preserve analytical depth, nuance and a distinctive scholarly voice.
+
+**Worked editorial example.** The [Kanon leadership synthesis](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/02_KANON_CENTER_LEADERSHIP_VOICE_AND_DECENTERING.md) describes her classmates in S1E09 with the sentence, "Here at last is a public admirably equipped to understand an artist's troubles." A clearer formulation in context is: "Kanon's classmates encounter a version of the same creative difficulty she faces as the group's lyricist. Neither the classmates tasked with suggesting a name nor Kanon can yet articulate a distinctive group identity. Kanon tells these classmates that the other members rely on her too much. The group expects her to express in lyrics what her classmates struggle to capture in a name." The revision states the participants, shared problem and interpretive significance rather than relying on the reader to decode the ironic characterization of a public and an artist. It does not establish that the classmates themselves recognize or sympathize with Kanon's predicament. This is an example of exposition, not a new finding or authorization to edit the cited synthesis. Keep the example and its link outside blind or restricted assignments unless permitted by their scope.
+
 #### Stylistic exemplar
 
 The reference is [*Hikigaya Hachiman — Narration, Self-Deception, and Growth*, V2](../../series/oregairu/V2%20Analysis/05%20Specialist%20Synthesis/02_HIKIGAYA_HACHIMAN_NARRATION_SELF_DECEPTION_AND_GROWTH.md) (full-series spoilers). Section 2 distinguishes detecting possible interest, judging how likely it is and allowing it to guide action. Section 7 shows how a familiar explanation can retain its force within a narrower range. Section 12 tracks two related capacities developing at different rates. Section 23 turns the argument's own assumptions into questions that could weaken it. Section 25 returns to the opening problem with a more precise answer.
@@ -343,6 +353,10 @@ Source transcripts, raw evidence fields, machine syntax and creative passages re
 This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
 
 ## Changelog
+
+### v1.10 - 2026-12-31 - Clarity over literary ornament
+
+Sections 15.6 and 15.9 explicitly prioritize intelligible, contemporary scholarly prose over ornament, provide a worked editorial example and extend the existing bounded review to clarity of analytical propositions. Preserve the existing evidentiary, stylistic and applicability safeguards; no retrospective conversion is authorized.
 
 ### v1.9 - 2026-12-31 - Official spelling checks and blind readings
 
