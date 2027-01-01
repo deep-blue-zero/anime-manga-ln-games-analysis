@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Evan Bell: bounded reconstruction model"
 artifact_id: AFS_EVAN_BELL_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "e90c64366bb1539f45783dfef0eea8d9f3e43c45"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_EVAN_BELL_RECONSTRUCTION_MODEL.md
 created: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 subject: "Evan Bell (エヴァン・ベル)"
@@ -22,7 +22,7 @@ analysis_subject_id: agents-of-the-four-seasons:evan-bell@japanese-light-novels
 state: Evan Bell@AUT2
 continuity: "Agents of the Four Seasons, Japanese light novels"
 temporal_boundary: "Retrospective family and employment history through the April 11 confrontation in Reimei 21. Subsequent testimony confirms earlier decisions."
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: [JAPANESE_TEXT]
 excluded_evidence: "Construction excluded the April 7 church audience, its reported outcomes, the full ledgers and pre-existing literary analyses. The audience and additional Japanese passages were inspected independently for validation."
 ---
@@ -31,7 +31,7 @@ excluded_evidence: "Construction excluded the April 7 church audience, its repor
 
 ## 1. Executive Character Profile
 
-When Chloe asks whether Louise will be safe, Evan Bell points to something he has actually done for her. As acting head of the Kashū branch of the church of the living gods, he found her the companion she wanted and provided support that helped the two girls travel. In that same exchange, he turns that fulfilled promise into a claim on Chloe's conduct as Winter. In his own family, the same power to confer an appointment serves another purpose. Evan gives his son Jude two responsible posts and privately resents the boy for surviving the first. To anticipate an act of provision by Evan requires knowing whom he wants to keep in his service, whom he wants to be rid of, and what the beneficiary stands to gain. (AUT2:s027:p0035–0042, p0354–0360, p0395–0416.)
+When Chloe asks whether Louise will be safe, Evan Bell points to something he has actually done for her. As acting head of the Kashū branch of the church of the living gods, he found her the companion she wanted and provided support that helped the two girls travel. In that same exchange, he turns that fulfilled promise into a claim on Chloe's conduct as Winter. In his own family, the same power to confer an appointment serves another purpose. Evan gives his son Jude two responsible posts in the hope that the work will kill him. When Jude threatens to expose him, Evan sends his own soldiers to kill everyone in Jude’s group. (AUT2:s027:p0035–0048, p0354–0360, p0395–0416.)
 
 This model is bounded to the Autumn story and the period when Evan can exercise that authority. The ordinary sample consists chiefly of an interrupted evening at home. An independent audit retained four conditional rules. The whole audience reserved from the author presented none of their triggers. The model therefore has no confirmed prediction from that scene and no demonstrated advantage over a factual account.
 
@@ -44,7 +44,7 @@ continuity: "Japanese light novels"
 source_boundary: "AFS-JP-AUT1-W01 and AFS-JP-AUT2-W01"
 temporal_boundary: "Family history through Evan's exercise of field authority on April 11, Reimei 21"
 basis_commit: "e90c64366bb1539f45783dfef0eea8d9f3e43c45"
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: [JAPANESE_TEXT, MASKED_LEDGER_EXCERPTS]
 excluded_evidence: "AUT1:s036:p0271–0349 and outcome disclosures withheld during construction. See section 13."
 ```
@@ -125,7 +125,7 @@ For all four rules, D0 denotes the observed or reported occasion, D1 a close var
 
 **Inhibitors and exceptions.** This rule requires some practicable choice. Defeat or the loss of authority cannot establish a willing concession. It applies only during this operation.
 
-**Evidence and alternatives.** At departure an employee tells Evan of a practical obstacle. Evan narrows the instruction to what is feasible while insisting that Yamato must not proceed alone. After arrival the visitors contest his authority and Chloe specifically proposes cooperation. He continues to seek their exclusion. These are two decisions under changed conditions. The several exchanges in the second encounter constitute a single occasion. Concern for casualties could have supported joint action, while his private concern about disclosure gives delay particular value to him. (AUT2:s022:p0329–0339, s027:p0014–0029, p0320–0329, p0379–0385.)
+**Evidence and alternatives.** At departure an employee tells Evan of a practical obstacle. Evan narrows the instruction to what is feasible while insisting that Yamato must not proceed alone. After arrival the visitors contest his authority and Chloe specifically proposes cooperation. He continues to seek their exclusion. These are two decisions under changed conditions. The several exchanges in the second encounter constitute a single occasion. The narration explains why Evan prolongs the argument. He has sent private soldiers to kill everyone in Jude’s group and wants to give them time. Evan privately welcomes the prospect that the captive children, Nadeshiko and Liam, might die in an apparent accident because they may know what he needs to conceal. Before the assembled soldiers he gives the two Agents’ survival priority and leaves the enemy’s survival open. His private soldiers understand that the children’s deaths would be acceptable. These are different accounts of the same operation. (AUT2:s022:p0329–0339, s027:p0014–0029, p0045–0048, p0320–0329, p0379–0385, p0454–0456, p0652–0654.)
 
 **Disconfirmation.** Voluntarily accepting Yamato's independent access at a comparable new decision point, with his stake and means of interference intact, would count against the rule.
 
@@ -159,7 +159,7 @@ The Japanese novels represent dialogue conducted in more than one language. The 
 
 ## 9. Directed Relationship Conditioning
 
-**Jude.** Evan permits his son's return after Noah's death and attempts a call during the crisis. Jude's professional standing can rise without altering his father's private response. The reverse relationship includes an investigation on Jude's own initiative and an incomplete understanding of why his father chose these posts. (AUT2:s024:p0240–0260, s027:p0035–0043, s048:p0115–0121.)
+**Jude.** Evan permits his son's return after Noah's death and attempts a call during the crisis. Jude’s professional standing can rise while Evan still hopes the appointments will cost him his life. When Jude’s disclosures threaten Evan’s position, his father authorizes the killing of Jude and his associates. The soldiers kill members of Jude’s group, including people who flee. Jude’s investigation is his own initiative, and he closes the book still unaware of his father’s reasons for the appointments. (AUT2:s024:p0240–0260, s027:p0035–0048, s033:p0475–0483, s048:p0115–0121.)
 
 **Chloe and Louise.** Chloe receives an appeal that invokes rank, duty and the friend she wants kept safe. Louise receives real protection and later a demand to help persuade Chloe. Even under pressure, Chloe makes her cooperation conditional upon Louise's safety. The girls' attachment belongs to them. Evan's part in their introduction establishes neither the whole reason for their friendship nor either girl's consent to his future uses of it. (AUT2:s022:p0311–0321, s027:p0344–0368, p0390–0422.)
 
@@ -173,7 +173,7 @@ During the church alarm he wants the art protected when an employee asks for eva
 
 ## 11. Counterevidence and Competing Interpretations
 
-A branch head has legitimate grounds to worry about casualties, and a patron often provides something of real value. The two explanations reach their limits in different places. In R3, a proposal for joint action offers a means of addressing the public concern. Evan's private thoughts give a reason for rejecting it. In R2, his use of an earlier benefit against Chloe exposes the relation he believes the gift created. The gift still answered an actual need. By contrast, the narrator never establishes a comparable calculation about the dog. (AUT2:s022:p0324–0327, s027:p0014–0029, p0379–0405.)
+A branch head has legitimate grounds to worry about casualties, and a patron often provides something of real value. The two explanations reach their limits in different places. In R3, the offer of joint action would let both parties protect the captives. The order already given against Jude’s group and Evan’s willingness to lose the children show why protecting them cannot account for his decision to delay. In R2, his use of an earlier benefit against Chloe exposes the relation he believes the gift created. The gift still answered an actual need. By contrast, the narrator never establishes a comparable calculation about the dog. (AUT2:s022:p0324–0327, s027:p0014–0029, p0045–0048, p0379–0405.)
 
 Validation supplied a further adverse case for any rule claiming that Evan decides how Chloe will behave. Once she acts, she publicly apologizes and expresses a wish to help people Evan has confined. Her initiative surprises him. Shortly afterward he addresses Yijun by her title while disparaging Summer's usefulness. A formal address can therefore recur without the particular moral appeal made to Chloe. These passages bound R4 and add no independent occurrence of his choosing the appeal. (AUT2:s027:p0457–0473.)
 
@@ -197,6 +197,8 @@ Before construction, a designer familiar with the books reserved the entire Apri
 | R4 | `PASS_WITH_BOUND`. Two requests for Chloe's personal participation. Apparent cooperation can coexist with pressure and ethical dissent. | `NO_DIAGNOSTIC_OPPORTUNITY`. Chloe is absent. |
 
 **Learned from the reserved scene.** In the audience Evan apologizes for the way a request was conveyed. Challenged about the instruction itself, he attributes initiative to Liam, acknowledges a limited recommendation and raises the possibility of the guardian having instructed the boy. These distinctions answer the designer's separate accountability question, but the frozen author model supplied no applicable rule. Its result for that question is **UNRESOLVED**. Generic formal courtesy earns no independent predictive credit. The four published rules had **zero diagnostic opportunities in one reserved scene**, and none has `PROMOTED_POLICY` status. (AUT1:s036:p0271–0349.)
+
+**2026-12-30, model 1.1.** A retrospective check of the Japanese account of Evan’s dispatch, his public order and his soldiers’ understanding revised the explanation for R3’s second decision (AUT2:s027:p0045–0048, p0454–0456, p0652–0654). Chloe asks about Louise. Evan recalls his earlier gift and defends keeping Yamato out of the search (AUT2:s027:p0390–0405). He subsequently addresses his soldiers about the survival of the two captive Autumn Agents. His order against Jude’s group supplies one instance of authorizing lethal force. Extending it to a response he habitually makes when challenged would require a second occasion. The four original rules and their recorded results above belong to model 1.0. The revision adds no reserved test or predictive success.
 
 The subject header and access to interiority appear in §2, dispositions in §3, dated states and temporary conditions in §§4–5, and appraisal in §6. Rules, voice and directed relationships occupy §§7–9. Ordinary life, conflict, ethics, play and closeness are addressed in §10. Competing accounts, abstentions and evidence gaps are in §§11–12. This section preserves the predictions, provenance and outcomes required by the series' twelve-part method.
 

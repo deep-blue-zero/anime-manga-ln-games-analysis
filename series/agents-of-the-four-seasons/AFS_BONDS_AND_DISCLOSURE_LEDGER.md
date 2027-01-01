@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Bonds and disclosure ledger"
 artifact_id: AFS_BONDS_AND_DISCLOSURE_LEDGER
 artifact_type: longitudinal_ledger
 series: agents-of-the-four-seasons
-version: "2.6"
+version: "2.7"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_scope: "Track directed protective bonds, personal cost and discretion,
 source_boundary: "All eight admitted Japanese novel units of the first continuous run, through AFS-JP-TWILIGHT-W01; the series is not complete at this point"
 canonical_home: series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md
 created: 2026-11-15
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -391,7 +391,7 @@ Persons without an entry: Noah's parents, who had been good to Jude and call him
 - *Kojirō, shown:* took Kaguya and Eken in, to the annoyance of the clan; brought the tickets without suspecting anything; had talked while drunk and cannot remember it; begs to be let in to Kaguya, and says that it is Eken's anger that he finds hard to bear (TWILIGHT:s033:p0422–0429; AFS-TWILIGHT-E003, E004, E032). Asks whether Kaguya is not settling a good deal by power (TWILIGHT:s033:p0650). *Late, from Kaguya:* he was introduced by the keeper of that time; that adults had told him to be a friend to the little god is what Kaguya takes for granted (TWILIGHT:s033:p0459–0464).
 - *Sawa:* cooks, jokes that Eken ought to be her son (TWILIGHT:s014:p0310–0312), and by his report does not let her own son into the house since then (TWILIGHT:s033:p0446).
 
-**AFS-P-KAGUYA-MOTHER — Kaguya's mother, unnamed.** Known for almost the whole book from her son: the one who asked after him, wept, and fell ill (TWILIGHT:s014:p0019–0029); the one who taught him that a god goes on though those whom he loves should die (TWILIGHT:s033:p0860–0865). *Shown:* travels alone to Ryūgū because she has heard that he was carried off, makes way for a car, and tells him how splendid he has become (AFS-TWILIGHT-E035). *Not known:* why she had not come before. The reasons in the text are his. As far as he has heard, she lives with his father again, in one house with his sister's family (TWILIGHT:s014:p0036). Father, brother and sister are only mentioned.
+**AFS-P-KAGUYA-MOTHER — Kaguya's mother, unnamed.** Known for almost the whole book from her son: the one who asked after him, wept, and fell ill (TWILIGHT:s014:p0019–0029); the one who taught him that a god goes on though those whom he loves should die (TWILIGHT:s033:p0860–0865). *Shown:* comes to Ryūgū, makes way for a car and tells her son how splendid he has become. She says that hearing of his abduction worried her. The scene leaves her travel arrangements open (AFS-TWILIGHT-E035, TWILIGHT:s033:p0873–0911). *Not known:* why she had not come before. The reasons in the text are his. As far as he has heard, she lives with his father again, in one house with his sister's family (TWILIGHT:s014:p0036). Father, brother and sister are only mentioned.
 
 **AFS-P-NAGUMO — Nagumo (南雲, なぐも), bookkeeper of the guardians of Aoino, in his late twenties.** *Shown:* convinced that he alone is on Kaya's side (TWILIGHT:s018:p0399), and dangerous (AFS-TWILIGHT-E011). *Reported on June 5:* embezzlement, gambling, perhaps drugs; borrowed from Taiga, was told an untruth, and had scruples (TWILIGHT:s033:p0121–0148).
 
@@ -638,7 +638,7 @@ Unprefixed evidence keys here belong to `TWILIGHT`.
 | AFS-B-NADESHIKO-RINDO | An apology, thanks, a sentence broken off (E008) | A polite child who worries | He answers what she says |
 | AFS-B-RINDO-NADESHIKO | A better formula; a day out (E008) | Comfort | Does not notice the hint |
 | AFS-B-ITECHO-SAKURA | Praise (TWILIGHT:s033:p0054–0068) | She takes it for a teacher's | — |
-| AFS-B-TAIGA-NAGUMO | Money and a lie (E030) | — | New entry. Use |
+| AFS-B-TAIGA-NAGUMO | Taiga’s loans. A later account says Nagumo was told a lie and leaves the speaker unnamed (E030) | — | New entry. Use |
 
 ## Knowledge and recall
 
@@ -809,5 +809,7 @@ The numbered claim histories above end with first-pass closeout. For their prese
 | Public memorial and the conditional future | Jude supplies the names on the broadcast, bereaved viewers recognize acquaintances, and Liam is present at the last picture. The later imagined adult conversation leaves Rindō’s reply unavailable. | Public anonymity, recognition by an intimate and private identification by the narrator are distinct. Nadeshiko’s earlier dream cannot give waking Rindō a memory of words he never heard. (AUT2:s033:p0317–0335, p0345–0355, s050:p0079–0090, p0141–0149, p0370–0381.) |
 | AFS-C017, apparent first-person voice | A different agency uses Kaya’s mouth. The likeliest identification as Morning is expressed tentatively. | Words issued from Kaya’s body in this passage are poor evidence for the child’s customary vernacular or voluntary pledge. The public role, the self that speaks and the officeholder who must live with the scene are separately attributable. (DAWN:s014:p0347–0364.) |
 | Care shared between households | Sawa identifies a girl she knows through practical work at the shrine. Kaguya considers romance and then friendship. Eken agrees to share curry with Ichizu and reserves the rare sticker if it appears. The doorbell interrupts them. | Ichizu explicitly qualifies her acceptance by the giver. Her interest in the character at the park and her later response to Eken’s kindness each have independent support. (SUM2:s053:p0027–0036, TWILIGHT:s014:p0823–0835, s033:p0685–0702.) |
+| AFS-P-KAGUYA-MOTHER and AFS-TWILIGHT-E035, 2026-12-30 · REVISE | Kaguya remembers that his mother had never traveled alone. She tells him she came because she was worried after hearing of his abduction. | The earlier entry described this as a solo journey. His surprise and her arrival establish that she came, while the question of a companion on this trip remains open. (TWILIGHT:s033:p0873–0907.) |
+| AFS-B-TAIGA-NAGUMO and AFS-TWILIGHT-E030, 2026-12-30 · REVISE | The June account identifies Taiga as Nagumo’s lender. Nagumo is reported to have balked at the assignment and to have received a false account about Yuzuru’s treatment of Kaya. | The earlier bond entry grouped the money and the lie under Taiga’s name. His financial leverage is attested. The reported story leaves the speaker unnamed. (TWILIGHT:s033:p0119–0121, p0129–0131.) |
 
 The [individual concordance](characters/AFS_PERSON_QUALIFICATION_CONCORDANCE.md) identifies 62 complete portraits, 214 evidence-limited appearances and six confirmed aliases. These counts cover the eight authorized witnesses.
