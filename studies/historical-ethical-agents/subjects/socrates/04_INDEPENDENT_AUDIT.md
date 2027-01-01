@@ -511,7 +511,7 @@ The ledger now has 82 claims. Four of them (5 per cent) still carry wording that
 
 ## Part J. Editorial check, 1 January 2027
 
-On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 23 changes. A second reader judged each beside the ledger: 19 accepted, four worded anew, none rejected. The context that directs the study entered them by program.
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 23 changes. A second reader judged each beside the ledger: 19 accepted, four worded anew, none rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 Three passages could have left a reader unsure who did what, what is claimed or on what it rests:
 

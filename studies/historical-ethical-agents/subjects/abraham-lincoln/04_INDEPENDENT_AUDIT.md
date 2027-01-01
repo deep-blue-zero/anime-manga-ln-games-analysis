@@ -781,7 +781,7 @@ Eleven of the 122 claims (9 per cent) still carry wording that only its writer h
 
 ## Part J. Editorial check, 1 January 2027
 
-On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 35 changes. A second reader judged each beside the ledger: 21 accepted, ten worded anew, four rejected. The context that directs the study entered them by program.
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 35 changes. A second reader judged each beside the ledger: 21 accepted, ten worded anew, four rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 Five passages could have left a reader unsure who did what, what is claimed or on what it rests:
 
@@ -794,3 +794,9 @@ Five passages could have left a reader unsure who did what, what is claimed or o
 | LIN-C014 | he sent them to Lyman Trumbull to keep out a rival. | he sent them to Lyman Trumbull, another opponent of slavery's spread, to keep out a rival. |
 
 The other 26 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+Afterwards the third reader of the study's comparison found one more sentence in file 06 that left out or misstated something:
+
+| Claims | It said | It says | Why |
+| --- | --- | --- | --- |
+| LIN-C055 | no order by him was found after his Attorney General advised in April 1864 | no order by him was found after his Attorney General, whom he had asked, advised in April 1864 | The advice seemed unasked |

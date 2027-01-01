@@ -852,7 +852,7 @@ Eight of the 123 claims (7 per cent) still carry wording that only its writer ha
 
 ## Part J. Editorial check, 1 January 2027
 
-On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 22 changes. A second reader judged each beside the ledger: 17 accepted, three worded anew, two rejected. The context that directs the study entered them by program.
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 22 changes. A second reader judged each beside the ledger: 17 accepted, three worded anew, two rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 Two passages could have left a reader unsure who did what, what is claimed or on what it rests:
 
@@ -862,3 +862,5 @@ Two passages could have left a reader unsure who did what, what is claimed or on
 | HIT-C116, HIT-C118 | The same edition has no order to keep the Hague rules in Poland or the Soviet Union | Moll's edition of the directives has no order to keep the Hague rules in Poland or the Soviet Union |
 
 The other 18 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+When these changes were entered, the session that directs the study had already been told an old numerical rating of Hitler by the owner. So a reader who did not know the rating compared the monograph with the judged list and with the ledger on 1 January 2027. Nothing but the judged words had gone in, and 19 of the 20 passages stood. In the twentieth (section 11), and in three older sentences (sections 4, 7 and 8), this reader put Hitler's name in place of a pronoun.

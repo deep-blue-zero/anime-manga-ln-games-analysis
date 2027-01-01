@@ -766,7 +766,7 @@ Six of the 75 claims (8 per cent) still carry wording that only its writer has r
 
 ## Part H. Editorial check, 1 January 2027
 
-On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed ten changes. A second reader judged each beside the ledger: three accepted, six worded anew, one rejected. The context that directs the study entered them by program.
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed ten changes. A second reader judged each beside the ledger: three accepted, six worded anew, one rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 One passage could have left a reader unsure who did what, what is claimed or on what it rests:
 

@@ -1045,7 +1045,7 @@ Five of the 102 claims (5 per cent) still carry wording that only its writer has
 
 ## Part J. Editorial check, 1 January 2027
 
-On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 53 changes. A second reader judged each beside the ledger: 41 accepted, seven worded anew, five rejected. The context that directs the study entered them by program.
+On 31 December 2026 the repository's rules for prose changed: clarity goes before ornament. A reader new to this dossier read the monograph for that alone and proposed 53 changes. A second reader judged each beside the ledger: 41 accepted, seven worded anew, five rejected. The context that directs the study read what the second reader had worded anew, beside the reason given, and entered the changes by program.
 
 Eleven passages could have left a reader unsure who did what, what is claimed or on what it rests:
 
@@ -1064,3 +1064,9 @@ Eleven passages could have left a reader unsure who did what, what is claimed or
 | NAS-C057 | and the head of Cairo University told him that the service had spread terror | and the head of Cairo University told him in private that the service had spread terror |
 
 The other 37 concern wording, such as an unclear pronoun, a heading or a missing name. The ledger, the grades of evidence and the sources did not change.
+
+Afterwards the third reader of the study's comparison found one more sentence in file 06 that left out or misstated something:
+
+| Claims | It said | It says | Why |
+| --- | --- | --- | --- |
+| NAS-C096 | though two ministers then disagreed on whether the police had fired (NAS-C096) | though one minister then reported three students with bullet wounds and another said that the police had fired nothing (NAS-C096) | The first minister did not say who had fired |

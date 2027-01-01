@@ -13,7 +13,7 @@ canonical_home: studies/historical-ethical-agents/subjects/immanuel-kant/06_READ
 
 # Immanuel Kant: what the evidence can support
 
-This file says which later judgements the evidence could bear. It makes none of them. The dossier is integrated. The closing check and two readings of the repaired wording have been made (Section 8). Claims (`KAN-C`) are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl), sources (`KAN-S`) and witness families in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), and the argument in [05_MONOGRAPH.md](05_MONOGRAPH.md).
+This file says which later judgements the evidence could bear. It makes none of them. The dossier is closed. The closing check and two readings of the repaired wording have been made (Section 8). Claims (`KAN-C`) are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl), sources (`KAN-S`) and witness families in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), and the argument in [05_MONOGRAPH.md](05_MONOGRAPH.md).
 
 ## 1. Result
 
