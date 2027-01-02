@@ -64,6 +64,7 @@ This is the Git-side navigation index derived from the historical Drive hierarch
 - [KonoSuba](../series/konosuba/) — `series/konosuba/`
 - [Legend of the Galactic Heroes](../series/legend-of-the-galactic-heroes/) — `series/legend-of-the-galactic-heroes/`
 - [Look Back / ルックバック](../series/look-back/) — `series/look-back/` — Standalone Japanese manga study of scene-level causality, character and directed relationships, language and visual form, with bounded character reconstruction.
+- [Love Letter and the 13-Year-Old Actress / 恋文と１３歳の女優](../series/love-letter-and-the-13-year-old-actress/) — `series/love-letter-and-the-13-year-old-actress/` — Japanese manga project for 恋文と１３歳の女優, analyzing character development, directed relationships, Japanese expression, diegetic writing, depicted performance and page form from the supplied collected volumes, treating the title's letter, acting and age cues as hypotheses to test and recording any age-sensitive material at framing level only under an owner-flag gate.
 - [Love Live! Superstar!!](../series/love-live-superstar/) — `series/love-live-superstar/`
 - [Lycoris Recoil](../series/lycoris-recoil/) — `series/lycoris-recoil/`
 - [Maebashi Witches](../series/maebashi-witches/) — `series/maebashi-witches/` — Japanese TV anime analysis with audiovisual, character, musical, and ethical inquiry, preserving prior readings and traceable claim reconciliation.
