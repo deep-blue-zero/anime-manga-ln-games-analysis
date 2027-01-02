@@ -2,7 +2,8 @@
 title: "Haikyu!! — Claim and Evidence Rows, Volumes 01–05"
 artifact_id: HQ_CLAIM_EVIDENCE_V01_V05
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V01 to HQ-COL-V05, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V01–V05 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 ---
 
 # Claim and Evidence Rows, volumes 01–05
@@ -84,7 +85,7 @@ Evidence rows were checked against the image on 2026-12-26 (still image, enlarge
 | HQ-E-0020 | i0012–i0015 | OBSERVATION, SELF_REPORT | First hit; Sawamura reports shut eyes; Hinata knows no other way than believing | 4.1 |
 | HQ-E-0021 | i0016, i0054 | SELF_REPORT | 「信頼関係」 (“relationship of trust”) denied; the team's 信頼 (“trust”) named with difficulty as a lack | 4.1, 4.4 |
 | HQ-E-0022 | i0017, i0104–i0106 | OBSERVATION | Two inaccurate tosses fail; Kageyama blames the toss | 4.1, 4.5 |
-| HQ-E-0023 | i0020–i0025 | OBSERVATION | Dodge, one eye opening at contact, the view | 4.2, 4.8 |
+| HQ-E-0023 | i0020–i0025 | OBSERVATION | Dodge, eyes shut at contact and one eye open after it, the view | 4.2, 4.8 |
 | HQ-E-0024 | i0031–i0032, i0114–i0116 | OBSERVATION | Hinata draws the block, Tanaka hits; Hinata expected the ball | 4.3, 4.6 |
 | HQ-E-0025 | i0035–i0037 | SELF_REPORT | Seniors deny foresight; Sugawara states who matches whom | 4.3 |
 | HQ-E-0026 | i0051, i0054, i0056 | SELF_REPORT | Sugawara's two reasons and 「俺も負けない」 (“I won't lose either”) | 4.4 |
@@ -173,7 +174,7 @@ Evidence rows were checked against the image on 2026-12-26 (still image, enlarge
 | HQ-E-0050 | i0060, i0079, i0089–i0093 | OBSERVATION | Drill in covering the block; save with one hand; unspoken promise and shouted demand | 4.5 |
 | HQ-E-0051 | i0085–i0088 | OBSERVATION | The wish stated, with Hinata's gesture inside it; attack on Mori's word | 4.5 |
 | HQ-E-0052 | i0073, i0098–i0105 | OBSERVATION | Sugawara's two grounds for not using Azumane; the call; 待っていない (“not waiting”) and 待ってる (“waiting”) | 4.5 |
-| HQ-E-0053 | i0087, i0106–i0111 | OBSERVATION | Two different balls; 独りで戦っているのではない (“not fighting alone”); thanks | 4.5 |
+| HQ-E-0053 | i0087, i0106–i0111 | OBSERVATION | Two different balls; 独りで戦っているのではない (“not fighting alone”); praise for toss and save | 4.5 |
 | HQ-E-0054 | i0112 | INFERENCE by a character | Ukai: no save is certain; what matters is knowing that others are behind | 4.5 |
 | HQ-E-0055 | i0098, i0117–i0121 | OBSERVATION | Quick attack from a bad reception, without sign or call | 4.6 |
 | HQ-E-0056 | i0122, i0158–i0159, i0168 | INFERENCE by a character | Ukai on talent, accumulated trust and choice; 非情 (“heartless”) unexplained | 4.6 |
@@ -188,7 +189,7 @@ Evidence rows were checked against the image on 2026-12-26 (still image, enlarge
 
 | ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
 |---|---|---|---|---|---|
-| HQ-C-0001.v3 | In V03, between Azumane and Sugawara, being in position is not taken as readiness to hit, and the call supplies that information; no rule for other players | high for this pair | HQ-E-0048, 0052 | Others hit without calling, i0087, i0120, i0163; Sawamura calls and is blocked, i0078 | Sugawara tosses to a silent Azumane without hesitation |
+| HQ-C-0001.v3 | In V03, between Azumane and Sugawara, being in position is not taken as readiness to hit, and the call supplies that information; no rule for other players | high for this pair | HQ-E-0048, 0052 | Azumane hits Mori's ball without calling, i0087; others hit without calling, i0120, i0163; Sawamura calls and is blocked, i0078 | Sugawara tosses to a silent Azumane without hesitation |
 | HQ-C-0010.v2 | Hinata still speaks of the arrival of the ball; trust between persons is seen in others, by Ukai, who thinks it the product of time, and by Hinata, as what a team gives its ace | high as attributed | HQ-E-0055, 0056, 0057 | Ukai overestimated how long the pair had known each other, i0158 | A statement of trust in the person by either of the pair |
 | HQ-C-0011.v2 | V02 stands: Hinata was not told on which ball he was the decoy. In V03 the role is explained to him and accepted in general terms; whether he knew that the last ball would not come to him is not shown | high | HQ-E-0059, 0060, 0061 | At i0142–i0151 he is the hitter, which is no evidence on this point | A ball on which he is shown to know that he is the decoy |
 | HQ-C-0012.v2 | Kageyama's change no longer passes without comment at Karasuno: Hinata remarks on it in mockery, and Kageyama dates it himself | high | HQ-E-0042 | A joke, not an acknowledgement | None expected; historical wording |
@@ -464,10 +465,22 @@ Evidence rows were checked against the image on 2026-12-26. They add places that
 | HQ-R-0042 | Erratum to [V04 reading](../readings/HQ_COL_V04_READING.md), section 4.6, on V04 i0106 | QUALIFICATION; reading unchanged | “No earlier use by him of a word for trust in the toss is recorded” holds for 信頼 and 信用 of the toss, not for 信じる | HQ-E-0109 |
 | HQ-R-0043 | HQ-C-0013 | REVISE: v2 to v3 | Old: prevented only if Kageyama cannot reach the ball. New: riskier in general, removed when he cannot play it. The failure at V02 i0104–i0105 is of the kind that v2 named as its own falsifier | HQ-E-0022 |
 | HQ-R-0044 | Erratum to [V05 reading](../readings/HQ_COL_V05_READING.md), sections 4.7 and 9, on V05 i0179 | QUALIFICATION; reading unchanged | The comparison with middle school is not made there for the first time, and “nobody at Karasuno does” is mistaken: Sugawara makes it at V01 i0184 and V02 i0056, Aoba Jōsai at V02 i0106 and i0119–i0120 | HQ-E-0120 |
-| HQ-R-0045 | Erratum to [V05 reading](../readings/HQ_COL_V05_READING.md), section 3.2 | PLAIN SLIP, corrected in version 1.1 | Old: “Nor is his the last word. That goes to Hinata, who did not hit the last ball.” New: “Nor does the talk about the point end with him; it ends with Hinata, who did not hit the last ball (`i0206–i0207`).” The last balloons of the volume are Ukai's (i0207), as section 4.8 says | V05 i0205–i0207 |
+| HQ-R-0045 | Erratum to [V05 reading](../readings/HQ_COL_V05_READING.md), section 3.2 | PLAIN SLIP, corrected in version 1.1 | Old: “Nor is his the last word. That goes to Hinata, who did not hit the last ball.” New: “Nor does the talk about the point end with him; it ends with Hinata, who did not hit the last ball (`i0206–i0207`).” The last balloons of the volume are Ukai's, the very last of them, which has no tail, only probably (i0207), as section 4.8 says | V05 i0205–i0207 |
 
 Settled or historical, no longer in the root view: HQ-C-0001, 0004, 0006, 0009, 0015, 0016, 0019, 0020, 0023, 0024, 0025, 0027, 0029 and 0030.
 
 ### Disputes and forecasts
 
 HQ-D-0001 to HQ-D-0003, HQ-D-0005, HQ-D-0006 and HQ-D-0008 remain OPEN; no reopened page resolves them. No forecast was frozen at this checkpoint.
+
+## Comparison HQ-DEP-0016
+
+The rows and sentences of volumes 01 to 05 were compared with the opened pages on 2027-01-02, by one agent for each volume, in a separate context. No claim changes its wording, test or confidence. In HQ-C-0001.v3 one counter-example is assigned to the right person, in HQ-R-0045 a speaker is marked as probable. The coordinator opened twenty-five pages for the gravest corrections, and they bear these out. A further agent, who knew neither the corrections nor the working papers, tested forty sentences and twenty-five rows drawn at random from those judged right: sixty-four were right, and at V05 i0047 one of two speakers had been left out. That is corrected too. Errors of the same small kind are therefore still to be expected in single places.
+
+| Revision | Object | Disposition | Extent | Gravest corrections |
+|---|---|---|---|---|
+| HQ-R-0691 | V01, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 357 sentences, 128 rows; 18 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-01) | i0080: the silence is asked of the club; i0047: the thought is about Hinata; i0161: the sentence is complete there |
+| HQ-R-0692 | V02, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 349 sentences, 129 rows; 35 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-02) | i0022: both eyes shut at contact; i0119: the supposition is Kindaichi's alone; V01 i0005–i0006: the monologue goes on overleaf |
+| HQ-R-0693 | V03, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 389 sentences, 161 rows; 29 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-03) | i0027: a pupil, not a teacher; i0162: Takinoue alone; i0190–i0191: Kenma does not dislike the game, and Hinata asks him a question |
+| HQ-R-0694 | V04, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 411 sentences, 166 rows; 24 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-04) | i0133: Hinata and Inuoka shout together; i0060–i0062: one rally, not two; i0073: the ball falls to the floor |
+| HQ-R-0695 | V05, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 392 sentences, 158 rows; 40 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-05) | i0172: Moniwa, not Futakuchi, at the net; i0131: no apology; i0145: Nishinoya faces the team |

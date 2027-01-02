@@ -2,7 +2,8 @@
 title: "Haikyu!! — Transactions and Checkpoints, Volumes 36–40"
 artifact_id: HQ_TRANSACTIONS_V36_V40
 artifact_type: checkpoint_handoff_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: worklist for HQ-DEP-0016, lines of V01–V05 closed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -378,11 +379,11 @@ One line is closed when every row and sentence named in it has been compared wit
 
 | Volume | Rows | Section of the reading | What is compared | State |
 |---|---|---|---|---|
-| V01 | HQ-E-0001–0018, and the rows under “Volume 1” in the partitions of characters, action, form and source pages | 4.1–4.9 | Every row with its page; section 4 sentence by sentence | open |
-| V02 | HQ-E-0019–0039, and the rows under “Volume 2” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | open |
-| V03 | HQ-E-0040–0062, and the rows under “Volume 3” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | open |
-| V04 | HQ-E-0063–0087, and the rows under “Volume 4” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | open |
-| V05 | HQ-E-0088–0107, and the rows under “Volume 5” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | open |
+| V01 | HQ-E-0001–0018, and the rows under “Volume 1” in the partitions of characters, action, form and source pages | 4.1–4.9 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 357 sentences, 128 rows, 18 corrections, HQ-R-0691 ([errata](HQ_ERRATA_V01_V05.md#volume-01)) |
+| V02 | HQ-E-0019–0039, and the rows under “Volume 2” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 349 sentences, 129 rows, 35 corrections, HQ-R-0692 ([errata](HQ_ERRATA_V01_V05.md#volume-02)) |
+| V03 | HQ-E-0040–0062, and the rows under “Volume 3” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 389 sentences, 161 rows, 29 corrections, HQ-R-0693 ([errata](HQ_ERRATA_V01_V05.md#volume-03)) |
+| V04 | HQ-E-0063–0087, and the rows under “Volume 4” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 411 sentences, 166 rows, 24 corrections, HQ-R-0694 ([errata](HQ_ERRATA_V01_V05.md#volume-04)) |
+| V05 | HQ-E-0088–0107, and the rows under “Volume 5” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 392 sentences, 158 rows, 40 corrections, HQ-R-0695 ([errata](HQ_ERRATA_V01_V05.md#volume-05)) |
 | V06 | HQ-E-0122–0142, and the rows under “Volume 6” in the partitions of characters, action, form and source pages | 4.1–4.9 | Every row with its page; section 4 sentence by sentence | open |
 | V07 | HQ-E-0143–0162, and the rows under “Volume 7” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | open |
 | V08 | HQ-E-0163–0181, and the rows under “Volume 8” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | open |

@@ -2,7 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 01–05"
 artifact_id: HQ_CHARACTER_LANGUAGE_V01_V05
 artifact_type: character_relationship_language_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V01 to HQ-COL-V05, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V01–V05 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 ---
 
 # Character, Relationship and Language Rows, volumes 01–05
@@ -42,7 +43,7 @@ Latin spellings are project transliterations, family name first.
 | HQ-SUB-012 | 川島 | かわしま i0011 | Kawashima | i0011 | Yukigaoka first-year; resembles number 3, not confirmed |
 | HQ-SUB-013 | 鈴木 | すずき i0011 | Suzuki | i0011 | Yukigaoka first-year; shirt number not established |
 | HQ-SUB-014 | not given | UNKNOWN | Kitagawa Daiichi coach | i0022 | Unnamed |
-| HQ-SUB-015 | not given | UNKNOWN | Kitagawa Daiichi number 5 | i0035 | Unnamed; objects to the tosses at i0160 |
+| HQ-SUB-015 | not given | UNKNOWN | Kitagawa Daiichi number 5 | i0023 | Unnamed; objects to the tosses at i0160 |
 | HQ-SUB-016 | not given | UNKNOWN | Vice-principal of Karasuno | i0073 | Unnamed; 教頭 |
 | HQ-SUB-017 | 〝小さな巨人〟 | epithet, i0009 | the Little Giant | i0009 | Unnamed former Karasuno player; shirt 10 at i0083 and i0176 |
 
@@ -114,9 +115,9 @@ Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-SUB-018 | 武田一鉄 | たけだ いってつ i0047, i0092 | Takeda Ittetsu | i0046; i0047 | Teacher, adviser; no experience of volleyball |
 | HQ-SUB-019 | 縁下力 | えんのした ちから i0059, i0134 | Ennoshita Chikara | i0059 | Second-year, wing spiker |
-| HQ-SUB-020 | 金田一勇太郎 | きんだいち ゆうたろう i0075, i0174 | Kindaichi Yūtarō | i0075, probably i0055; i0075 | Aoba Jōsai first-year, middle blocker; from Kitagawa Daiichi |
+| HQ-SUB-020 | 金田一勇太郎 | きんだいち ゆうたろう i0075, i0174 | Kindaichi Yūtarō | i0074, probably i0055; i0075 | Aoba Jōsai first-year, middle blocker; from Kitagawa Daiichi |
 | HQ-SUB-021 | 国見 | くにみ i0086 | Kunimi | i0086 | Aoba Jōsai first-year; from Kitagawa Daiichi |
-| HQ-SUB-022 | 及川徹 | おいかわ とおる i0132, i0154 | Oikawa Tōru | i0131; i0132 | Aoba Jōsai third-year, captain, setter |
+| HQ-SUB-022 | 及川徹 | おいかわ i0131; おいかわ とおる i0132, i0154 | Oikawa Tōru | i0131; i0132 | Aoba Jōsai third-year, captain, setter |
 | HQ-SUB-023 | 岩泉 | いわいずみ i0086 | Iwaizumi | i0086 | Aoba Jōsai third-year |
 | HQ-SUB-024 | 矢巾 | やはば i0086 | Yahaba | i0086 | Aoba Jōsai second-year, sets in Oikawa's absence |
 | HQ-SUB-025 | 松川 / 花巻 / 渡 | まつかわ / はなまき / わたり i0086 | Matsukawa / Hanamaki / Watari | i0086 | Aoba Jōsai; two third-years and a second-year libero |
@@ -202,8 +203,8 @@ Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); sectio
 | HQ-SUB-035 | 嶋田誠 | しまだ まこと i0094 | Shimada Makoto | i0063; i0069 | Neighbourhood team, wing spiker; former Karasuno player |
 | HQ-SUB-036 | 森行成 | もり ゆきなり i0094 | Mori Yukinari | i0063; i0069 | Neighbourhood team, middle blocker, student; not HQ-SUB-011 |
 | HQ-SUB-037 | 猫又 | ねこまた i0058, i0177 | Nekomata | i0177; i0058 | Nekoma's old coach, returned |
-| HQ-SUB-038 | 孤爪研磨 | こづめ けんま i0189, i0194 | Kozume Kenma | i0175; i0189 | Nekoma second-year, setter |
-| HQ-SUB-039 | 黒尾鉄朗 | くろお てつろう i0195 | Kuroo Tetsurō | i0192; i0195 | Nekoma third-year, captain, middle blocker; “Kuro” at i0192 |
+| HQ-SUB-038 | 孤爪研磨 | こづめ けんま i0189, i0194 | Kozume Kenma | i0174 from behind, i0175; i0189 | Nekoma second-year, setter |
+| HQ-SUB-039 | 黒尾鉄朗 | くろお てつろう i0195 | Kuroo Tetsurō | i0175 from behind, i0192; i0195 | Nekoma third-year, captain, middle blocker; “Kuro” at i0192 |
 
 Unnamed and left so: the Nekoma player of Ukai's memory (i0058), the boy in the shirt reading 一期一会 (“one meeting in a lifetime”) (i0176, i0197), the person called “Tattsan” on the telephone (i0060), Date's players 7 and 10 (i0076). The vice-principal, HQ-SUB-016, appears again (i0084).
 
@@ -217,7 +218,7 @@ Unnamed and left so: the Nekoma player of Ukai's memory (i0058), the boy in the 
 | HQ-CS-0017 | Hinata | Ashamed of “decoy” i0022; envies the ace i0046, i0133; accepts and pledges the role i0154, i0169 | Whether he still wants to be the ace | KNOWLEDGE and STATE | 4.7–4.9 |
 | HQ-CS-0018 | Kageyama | Says that nobody wins alone i0042, i0047; names Hinata's envy i0140 | Pride unchanged i0145 | CONDUCT; how he learned it is not told | 4.2, 4.7 |
 | HQ-CS-0019 | Ukai | Refuses, then coaches i0025, i0061 | Only until the Nekoma match | ROLE | 4.3, 4.6 |
-| HQ-CS-0020 | Kenma | Plays without liking the game, because he would be missed i0190; thinks his team strong i0192 | One conversation | first evidence | 4.10 |
+| HQ-CS-0020 | Kenma | Plays “somehow”, not disliking the game and not liking its exertion, because a friend plays and he would be missed i0190; thinks his team strong i0192 | One conversation | first evidence | 4.10 |
 
 ### Directed ties
 
@@ -290,7 +291,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); sectio
 | HQ-SUB-047 | 木下久志 | きのした ひさし i0050 | Kinoshita Hisashi | i0050 | Karasuno second-year, wing spiker; earlier appearances not traced |
 | HQ-SUB-048 | 成田一仁 | なりた かずひと i0050 | Narita Kazuhito | i0050 | Karasuno second-year, middle blocker; earlier appearances not traced |
 
-The column “First seen; named” gives the pages of this volume; some Nekoma players appear unnamed in V03 i0175–i0195.
+The column “First seen; named” gives the pages of this volume; some Nekoma players appear unnamed in V03 i0174–i0195.
 
 **Name records.** HQ-SUB-037: full name 猫又育史, ねこまた やすふみ (i0053, i0195), Nekomata Yasufumi, 68. HQ-SUB-034: the laundry bag at i0035 has うちさわ (“Uchisawa”) in a drawn logo without the voicing mark; the printed ruby うちざわ (“Uchizawa”) of V03 i0070 is kept.
 
@@ -336,7 +337,7 @@ Azumane, Nishinoya and Sawamura among themselves, Tsukishima and Yamaguchi, Take
 | HQ-L-0030 | 慣れる (“to get used to”) | Kenma's principle; Ukai of Inuoka; Kageyama against Kuroo | i0069, i0087, i0092, i0138 | 6 |
 | HQ-L-0031 | 不格好 (“ungainly”) | Ukai of Karasuno's attack, Nekomata of Nekoma's defence and of Takeda; approval follows each time | i0152, i0163, i0183 | 6 |
 | HQ-L-0032 | 繋ぐ (“to connect”), extends HQ-L-0016 | Ukai, the gallery and Nekomata, of both teams | i0028, i0084, i0120, i0156, i0163, i0168, i0173 | 6 |
-| HQ-L-0033 | もう一回 (“once more”) / もう一本 (“one more ball”), extends HQ-L-0021 | First after failures, second after a point | i0093, i0102, i0113, i0133, i0170 | 6 |
+| HQ-L-0033 | もう一回 (“once more”) / もう一本 (“one more ball”), extends HQ-L-0021 | In the match first after failures, second after a point (Hinata and Inuoka together); in the drill second after a ball that flies off | i0007, i0093, i0102, i0113, i0133, i0170 | 6 |
 | HQ-L-0034 | 信頼 / 信用 (“trust”), extends HQ-L-0025 | Both of the toss, by Nekomata and by Hinata in a denial | i0067, i0106 | 4.3, 4.6 |
 | HQ-L-0035 | 呼ぶ (“to call”), extends HQ-L-0019 | Presence perceived as a call, in quotation marks | i0164–i0165 | 4.9 |
 | HQ-L-0036 | 鬼 / 金棒 (“ogre” / “iron club”) | Proverb taken apart for the pair, then changed to two ogres on a condition | i0069, i0123 | 3.3, 6 |
@@ -372,12 +373,12 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 | HQ-SUB-052 | 道宮結 | みちみや ゆい i0028, i0046 | Michimiya Yui | i0028 | Karasuno third-year, captain of the girls' team, number 1 |
 | HQ-SUB-053 | 牛島若利 | うしじま わかとし i0014 | Ushijima Wakatoshi | i0013; i0014 | Shiratorizawa third-year, ace; called ウシワカ (“Ushiwaka”); seen only in a magazine and in talk |
 | HQ-SUB-054 | 中島猛 | なかしま たける i0015 | Nakashima Takeru | i0015 | Wakutani-minami third-year |
-| HQ-SUB-055 | 茂庭要 | もにわ かなめ i0069, i0148 | Moniwa Kaname | i0069 | Date Technical third-year, captain, setter, number 2 |
-| HQ-SUB-056 | 青根高伸 | あおね たかのぶ i0070, i0168 | Aone Takanobu | i0067; i0070 | Date Technical second-year, middle blocker, number 7; probably the number 7 of V03 i0076 |
-| HQ-SUB-057 | 二口堅治 | ふたくち けんじ i0070, i0188 | Futakuchi Kenji | i0069; i0070 | Date Technical second-year, wing spiker, number 6 |
+| HQ-SUB-055 | 茂庭要 | もにわ かなめ i0069, i0148 | Moniwa Kaname | probably i0065; i0069 | Date Technical third-year, captain, setter, number 2 |
+| HQ-SUB-056 | 青根高伸 | あおね たかのぶ i0070, i0168 | Aone Takanobu | i0016; i0070 | Date Technical second-year, middle blocker, number 7; probably the number 7 of V03 i0076 |
+| HQ-SUB-057 | 二口堅治 | ふたくち けんじ i0070, i0188 | Futakuchi Kenji | i0065; i0070 | Date Technical second-year, wing spiker, number 6 |
 | HQ-SUB-058 | 鎌先 / 笹谷 / 小原 / 作並 | かまさき / ささや / おばら / さくなみ i0151 | Kamasaki / Sasaya / Obara / Sakunami | i0151 | Date Technical; numbers 1, 3, 12 and 13; Obara jumps in the last rally, Sakunami is the libero |
 | HQ-SUB-059 | 追分 | おいわけ i0149 | Oiwake | i0149 | Head coach of Date Technical |
-| HQ-SUB-060 | 溝口 | みぞぐち i0136 | Mizoguchi | i0136 | Aoba Jōsai's coach under Irihata; earlier appearances not traced |
+| HQ-SUB-060 | 溝口 | みぞぐち i0136 | Mizoguchi | i0108, probably i0081 from behind; i0136 | Aoba Jōsai's coach under Irihata; appearances in earlier volumes not traced |
 
 **Name records.** HQ-SUB-023: full name 岩泉一, いわいずみ はじめ (i0082, i0086), Iwaizumi Hajime, vice-captain. HQ-SUB-026: full name 入畑伸照, いりはた のぶてる (i0082), Irihata Nobuteru. The readings of the school names 白戸 (the girls' opponents), 桜下 (Date's first opponents) and 大岬 (a school in the bracket) are not established in this volume.
 
@@ -387,11 +388,11 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-CS-0029 | Hinata | First official victory, i0117–i0118; scores while looking, i0104, i0193; thrilled by a point he did not hit, i0206 | Blocked by Aone, i0163, i0196; whether he knew the last toss was not his is open | STATE and CONDUCT | 4.4, 4.8 |
 | HQ-CS-0030 | Kageyama | Asks a hitter to correct his tosses, i0036; carries out Tsukishima's wish, i0175–i0176; names the decoy the ace's equal, i0206 | His reason at i0036 may be the toss as much as the person | CONDUCT | 4.2, 4.8 |
-| HQ-CS-0031 | Azumane | Meets Aone's finger, i0070; blocked, asks for the next ball, i0158; scores against Date, i0160, i0204 | Sweats afterwards, i0071; postpones calling himself the ace, i0033 | CONDUCT | 4.3, 4.6, 4.8 |
+| HQ-CS-0031 | Azumane | Meets Aone's finger, i0070; blocked, asks for the next ball, i0158; scores against Date, i0160, i0204 | Sweats afterwards, i0070–i0071; postpones calling himself the ace, i0033 | CONDUCT | 4.3, 4.6, 4.8 |
 | HQ-CS-0032 | Sugawara | Not in the starting six; asks others to do what he could not, i0137; rejoices on the bench, i0205 | Goes on practising a quick with Hinata, i0036 | CONTINUED | 4.5, 4.8 |
 | HQ-CS-0033 | Nishinoya | Promises to guard the backs, fails once, saves once, i0145, i0158, i0200 | None | CONDUCT | 4.5–4.8 |
 | HQ-CS-0034 | Yamaguchi | Seeks a serve of his own, i0037–i0038 | Result not shown | CONDUCT, first initiative | 4.2 |
-| HQ-CS-0035 | Ikejiri | Takes back “weak school”, i0079; plays in earnest, i0110–i0114; regrets, i0121; hands over his share, i0123 | One day | first evidence, closed match | 4.3, 4.4 |
+| HQ-CS-0035 | Ikejiri | Takes back “weak school”, i0079; plays in earnest, i0110–i0114; regrets, i0121; hands over his share, i0122–i0123 | One day | first evidence, closed match | 4.3, 4.4 |
 | HQ-CS-0036 | Michimiya | Cheers the team, cries alone, i0111, i0119–i0120 | Few scenes | first evidence | 4.2, 4.4 |
 | HQ-CS-0037 | Aone, Futakuchi, Moniwa | Obsession and calm; insolence that says “we”; a captain who apologises and leads, i0070, i0194–i0197 | One match | first evidence | 4.6–4.8 |
 
@@ -407,7 +408,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 | HQ-REL-0063 | Tsukishima → Kageyama (updates 0028) | An exact request wrapped in a taunt; it is met | i0175–i0176 | 4.7 |
 | HQ-REL-0064 | Yamaguchi → Tsukishima (updates 0011) | Compares himself; hides his practice behind an excuse | i0038 | 4.2 |
 | HQ-REL-0065 | Ikejiri → Sawamura, and back | Admiration, envy, a share handed over; accepted almost without words | i0075–i0079, i0122–i0123 | 4.3, 4.4 |
-| HQ-REL-0066 | Michimiya → Sawamura, and back | Gratitude and a blush; a rule softened between captains | i0029–i0030 | 4.2 |
+| HQ-REL-0066 | Michimiya → Sawamura, and back | Gratitude and a blush; a rule softened between captains | i0029–i0031 | 4.2 |
 | HQ-REL-0067 | Aone → Azumane; Aone → Hinata | Marks the ace; then marks number 10, who remembers his eye | i0068–i0070, i0201, i0206 | 4.3, 4.8 |
 | HQ-REL-0068 | Futakuchi → Moniwa, and back | Insolence that turns into “we”; tears | i0194 | 4.8 |
 
@@ -418,10 +419,10 @@ Other ties: scoped no change. Oikawa on the pair's attack (i0174) continues HQ-R
 | ID | Expression | Use | Pages | Argument |
 |---|---|---|---|---|
 | HQ-L-0041 | 注目 / 警戒 (“attention” / “being on guard”) | Lacking to a weak team; useful to a decoy | i0115, i0132 | 3.1 |
-| HQ-L-0042 | 道 / 壁 (“path” / “wall”) | Kageyama's “wall in front of the spiker” (V01 i0180) requoted as “path”; 開く (“opens”) completes Sugawara's sentence | i0137–i0138, i0202–i0203, i0205 | 4.5, 4.8 |
+| HQ-L-0042 | 道 / 壁 (“path” / “wall”) | Kageyama's “wall in front of the spiker” (V01 i0179) requoted as “path”; 開く (“opens”) completes Sugawara's sentence | i0137–i0138, i0202–i0203, i0205 | 4.5, 4.8 |
 | HQ-L-0043 | 勝とうとしなきゃ勝てない (“if you don't try to win, you can't win”) | Sawamura; repeated by Ikejiri | i0029, i0077, i0109 | 3.3 |
 | HQ-L-0044 | 本気 (“in earnest”) / 半分本気 (“half in earnest”) | Ikejiri of Karasuno and of his own dream | i0116, i0120 | 4.4 |
-| HQ-L-0045 | 飛ぶ / 跳ぶ / とぶ (“fly” / “jump” / either) | Insult, banner, spectator, order, blockers | i0040, i0102, i0167, i0192–i0193 | 6 |
+| HQ-L-0045 | 飛ぶ / 跳ぶ / とぶ (“fly” / “jump” / either) | Insult, banner, spectator, order, blockers | i0007, i0040, i0103, i0167, i0192–i0193 | 6 |
 | HQ-L-0046 | 10番を (“number 10”, as object without a verb) | An order shortened as it spreads | i0185–i0186 | 4.7 |
 | HQ-L-0047 | 持って行く / 持って来い (“bring”, from giver and taker) | The pair's agreement; the ball goes to a third | i0167, i0201 | 6 |
 | HQ-L-0048 | 繋ぐ (“to connect”), extends HQ-L-0032 | Michimiya, lifting blame from one player | i0119 | 4.4 |

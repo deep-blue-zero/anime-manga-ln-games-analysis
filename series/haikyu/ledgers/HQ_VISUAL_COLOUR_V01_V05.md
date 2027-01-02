@@ -2,7 +2,8 @@
 title: "Haikyu!! — Visual Form and Colour Rows, Volumes 01–05"
 artifact_id: HQ_VISUAL_COLOUR_V01_V05
 artifact_type: visual_form_colour_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V01 to HQ-COL-V05, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V01–V05 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 ---
 
 # Visual Form and Colour Rows, volumes 01–05
@@ -48,7 +49,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V01_READING.md); sectio
 |---|---|---|---|---|
 | HQ-VX-0001 | i0131, i0142, i0161, i0166 | The abandoned toss redrawn with more or less information | Ends when i0167 interrupts it; watch for return | 4.8, 7 |
 | HQ-VX-0002 | i0142, i0161, i0167 | Kageyama's pupil reflects a ball, then Hinata | He misjudges Hinata soon after | 4.8 |
-| HQ-VX-0003 | i0005, i0034, i0058, i0103, i0154, i0180 | Wall, and the view beyond it | Tsukishima gives it a person; Kageyama makes it a task | 4.1, 4.6, 4.9 |
+| HQ-VX-0003 | i0005, i0034, i0058, i0103, i0154, i0179–i0180 | Wall, and the view beyond it | Tsukishima gives it a person; Kageyama makes it a task | 4.1, 4.6, 4.9 |
 | HQ-VX-0004 | i0009, i0031, i0058, i0103, i0107, i0142, i0160 | Black gutters or grounds | Not always memory: i0058, i0103 | 7 |
 | HQ-VX-0005 | i0081–i0083, i0085, i0181 | Crows and feathers, and 〝飛べない烏〟 (“crows that cannot fly”) as the club's bad name | Name of the school and mood of a scene are both possible; no claim yet | no argument; to test |
 
@@ -60,7 +61,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); sectio
 
 | ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
 |---|---|---|---|---|---|
-| HQ-VF-0007 | i0011→i0012, i0014 | Result before cause; closed eyes disclosed by a witness | Success first seems Kageyama's, then joint | Reader sees Hinata only from above and behind | 4.1 |
+| HQ-VF-0007 | i0011→i0012, i0014 | Result before cause; closed eyes disclosed by a witness | Success first seems Kageyama's, then joint | Reader sees Hinata from above and behind, before the contact once from the front with his eyes in shadow | 4.1 |
 | HQ-VF-0008 | i0022–i0023 | “That I could never see alone” printed over Kageyama; view on the facing page | Condition given as a face, conclusion as a picture | Voice is Hinata's | 4.2 |
 | HQ-VF-0009 | i0031→i0032 | One moment from two sides over a page turn | Reader is misled with the blocker | Not a blocked ball | 4.3 |
 | HQ-VF-0010 | i0039→i0040, i0043→i0044, i0147→i0148, i0155→i0156 | Clause completed after the turn | Exposure, welcome, reversal, answer | Serial habit | 7 |
@@ -74,7 +75,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); sectio
 | ID | Pages | Colour in this edition | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VC-0005 | i0002, i0200 | Same statement on colouring as V01 | Pages not identified | 7 |
-| HQ-VC-0006 | i0086–i0157 | Red-pink bibs for Karasuno, green for Aoba Jōsai | Functional | 7 |
+| HQ-VC-0006 | i0085–i0162 | Red-pink bibs for Karasuno, green for Aoba Jōsai | Functional | 7 |
 | HQ-VC-0007 | i0156 | Kageyama, Hinata and ball in full colour on dull blue-green | Edition only; hides other contributors | 7 |
 
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
@@ -82,10 +83,10 @@ Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); sectio
 | HQ-VX-0006 | i0163 | HQ-VX-0001, the abandoned toss, now in a scene shared with Kindaichi | Whose memory: HQ-D-0006 | 4.9, 7 |
 | HQ-VX-0007 | i0011 | HQ-VX-0002, the pupil, now with ball and Hinata together | One occurrence | 4.1 |
 | HQ-VX-0008 | i0020–i0023 | HQ-VX-0003, wall and view, completed | Does the view return when he hits in other ways? | 4.2 |
-| HQ-VX-0009 | i0010–i0013, i0148, i0163 | HQ-VX-0004, black gutters, for present concentration as well as memory | Confirms that black is not always memory | 7 |
+| HQ-VX-0009 | i0011 (one black panel i0010, one bar i0013), i0148, i0163 | HQ-VX-0004, black gutters, for present concentration as well as memory | Confirms that black is not always memory | 7 |
 | HQ-VX-0010 | i0076, i0184 | HQ-VX-0005, crows, for Karasuno as dangerous or once great | Comic at i0076; still no claim | 7 |
 | HQ-VX-0011 | i0029, i0036, i0156, i0186 | Crosshair round the ball | New; Kageyama's aim or others' picture of it | 7 |
-| HQ-VX-0012 | i0062, i0064 | Imagined black and orange uniforms, Hinata 10, Sawamura 1 | Status of V01 i0005–i0007 still open | 8 |
+| HQ-VX-0012 | i0060, i0062, i0064 | Imagined black and orange uniforms, Hinata 10, Sawamura 1 | Status of V01 i0005–i0007 still open | 8 |
 
 No modality debt.
 
@@ -110,15 +111,15 @@ Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); sectio
 | ID | Pages | Colour in this edition | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VC-0008 | i0002, i0200 | Same statement on colouring as V01 and V02 | Pages not identified | 7 |
-| HQ-VC-0009 | i0069–i0165 | Yellow bibs for Karasuno's six, green for the neighbours with Azumane, Nishinoya and Sugawara | Error at i0146: Ennoshita in green | 7 |
-| HQ-VC-0010 | i0075–i0084 | Tournament ball yellow and blue, practice ball red, white and green | Also marks the passage into memory | 7 |
+| HQ-VC-0009 | i0069–i0165 | Yellow bibs for Karasuno's six, green for the neighbours with Azumane, Nishinoya and Sugawara | Errors at i0135, Sugawara in yellow, and at i0146, Ennoshita in green | 7 |
+| HQ-VC-0010 | i0075–i0084 | Tournament ball yellow and blue, practice ball red, white and green | Also marks the passage into memory; not a rule of the volume, for at i0182 balls of ordinary practice are yellow and blue | 7 |
 | HQ-VC-0011 | i0108–i0109 | Gymnasium in one deep blue for the hit | Edition only | 7 |
 | HQ-VC-0012 | i0058, i0177–i0179, i0193 | Red for Nekoma beside Karasuno's black | School colour, functional | 7 |
 
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
 | HQ-VX-0013 | i0031, i0051, i0076–i0084, i0100–i0101, i0177–i0178 | HQ-VX-0004, black gutters, for longer retrospects | None at i0048–i0049, i0102, i0131, i0153 | 7 |
-| HQ-VX-0014 | i0044–i0045, i0089, i0109, i0133, i0154 | HQ-VX-0003, wall and view: lost by Azumane, recalled by Hinata | Not a ground for Hinata's pledge | 4.2, 4.8 |
+| HQ-VX-0014 | i0044–i0045, i0089, i0109, i0153 | HQ-VX-0003, wall and view: lost by Azumane, recalled by Hinata | Not a ground for Hinata's pledge | 4.2, 4.8 |
 | HQ-VX-0015 | i0021, i0045, i0085, i0090–i0096, i0130, i0154, i0178 | Hands as the place of what is known without words | Close views of hands are frequent in play anyway | 7 |
 | HQ-VX-0016 | i0081–i0083, i0100, i0173 | The mop: broken, talked over, mended with a sleeve (closes V02 i0180) | That it is the same mop is a strong inference | 4.9 |
 | HQ-VX-0017 | i0008, i0177–i0179 | HQ-VX-0005, crows, now paired with cats | Named by the characters themselves, i0039 | 4.10 |
@@ -172,7 +173,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-VF-0023 | i0111–i0112 | Two matches in two halls cut as one rally | Losers joined who do not know of each other | Told apart by ball and shirt colour in this edition | 4.4 |
 | HQ-VF-0024 | i0121, i0124–i0125 | Regrets over pictures now of him, now of her; then twenty-two brown panels between two figures in colour | Two persons made to stand for many | Modest in wording; no claim about reward | 4.4 |
-| HQ-VF-0025 | i0119→i0120, i0171→i0172, i0201→i0202 | Sentence or action broken at the turn: “she cries”; “you can't catch up”; Hinata's empty hand | Delay, then reversal | Serial habit (HQ-VF-0015) | 4.4, 4.7, 4.8 |
+| HQ-VF-0025 | i0119→i0120, i0171→i0172, i0201→i0202 | Sentence or action broken at the turn: “she cries”; “you can't catch up”; Hinata without the ball | Delay, then reversal | Serial habit (HQ-VF-0015) | 4.4, 4.7, 4.8 |
 | HQ-VF-0026 | i0185–i0187 | “Number 10” without its verb, larger each time; Azumane almost hidden, then large | The reader is told whom Date overlook | None | 4.7 |
 | HQ-VF-0027 | i0202–i0203 | Sugawara's sentence ends in Kageyama's verb; lane of light from Azumane to the ball | Request and act joined; “path” drawn as a thing | 開く (“opens”) may be thought or commentary | 4.8, 7 |
 
@@ -193,7 +194,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 | HQ-VX-0025 | i0010–i0011, i0025, i0077, i0165–i0166, i0189; i0022, i0052, i0072, i0124–i0125 | Blue gutters as the usual frame for memory; black beside them (HQ-VX-0019) | The same March defeat is black at i0022 and blue at i0189: no code | 7 |
 | HQ-VX-0026 | i0126 | HQ-VX-0002: a reflection in the pupil, now Hinata's, with Ikejiri's back in it | What he thinks is not given | 4.4, 7 |
 | HQ-VX-0027 | i0104, i0153, i0193, i0203; i0182 | HQ-VX-0022: pale circles for the soft arc, now also for Azumane's ball; compressed rings for the hard toss | No longer tied to the ordinary quick alone | 7 |
-| HQ-VX-0028 | i0162 | HQ-VX-0020, crosshair round a gap; the shot is blocked | One instance here | 4.6, 7 |
+| HQ-VX-0028 | i0162 | HQ-VX-0020, crosshair round a gap; the shot is blocked | One instance round a gap; at i0172–i0173 a crosshair lies round the ball of the freak quick, which scores | 4.6, 7 |
 | HQ-VX-0029 | i0189, i0203 | HQ-VX-0003, the view beyond the wall, now asked and answered by Azumane | None | 4.8 |
 | HQ-VX-0030 | i0007, i0101–i0102, i0105, i0169 | HQ-VX-0005, feathers and a crow | None found on the pages of the Date match; i0169 uncertain | 7 |
 | HQ-VX-0031 | i0039–i0041, i0157, i0202 | The banner 飛べ (“fly”), found, hung, then beside Azumane's back-row hits | New; may simply mark the gallery | 4.2, 7 |

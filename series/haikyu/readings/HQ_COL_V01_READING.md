@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 01 Deep Reading"
 artifact_id: HQ_COL_V01_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Edition-bounded sequential reading of Japanese colour-edition Volume 01 (HQ-COL-V01 / HQ-WV-0001) at its own frontier"
 source_boundary: "HQ-COL-V01 / HQ-WV-0001, image occurrences i0001–i0193; no later volume or companion publication admitted"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -99,7 +100,7 @@ Sawamura holds that each boy is incomplete, and that if their talents were combi
 
 The first page puts two texts one above the other. At the top an impersonal narrator defines the game over a player stretched out to save a ball, with 〝繋ぐ〟 (“connect”) printed on the ball itself. Below, inside black borders, a first-person voice faces a high wall of hands and wonders about the view beyond it. That view is one 「おれ独りでは決して見ることのできない景色」 (“I could never see alone”). The character 独 stresses solitude, whereas the more usual 一人 counts one person. English “alone” covers both.
 
-The voice breaks off at 「独りではないのなら、」 (“but if I am not alone,”) at the foot of the left-hand page. The turn of the page answers with a two-page picture of a crowd in black uniforms (`i0006–i0007`). The scene has no place in the volume's time, since its boy wears a uniform that Hinata has not received by the end. Whether it is anticipation or wish is left open.
+The voice reaches 「独りではないのなら、」 (“but if I am not alone,”) at the foot of the left-hand page and goes on overleaf: 「見えるかもしれない景色―」 (“a view I might be able to see—”) (`i0006`). The turn of the page answers with a two-page picture of a crowd, most of them in black uniforms (`i0006–i0007`). The scene has no place in the volume's time, since its boy wears a uniform that Hinata has not received by the end. Whether it is anticipation or wish is left open.
 
 ### 4.2 The corridor (i0010–i0021)
 
@@ -117,9 +118,9 @@ Izumi reminds Sekimukai of the three touches they had studied the day before (`i
 
 The first rally names each contributor. Sekimukai receives, Izumi sends the ball up, and Hinata runs (`i0025`). The last panel shows a foot about to leave the floor. The page turn leads not to the net but to the television memory, and the black-bordered past continues until Izumi's shout 「行けえ 翔ちゃん!!!」 (“Go, Shō-chan!!!”) is printed a second time and the black breaks into the white of the match (`i0031`). The years are set inside one unfinished leap. This does not make the leap longer in the story. It gives the reader, before the feet leave the floor, the history of whoever is jumping.
 
-That history is mostly one of asking. Hinata has the use of 「体育館の隅っこ」 (“a corner of the gymnasium”) and a passageway. A classmate is made to pass to him, and others joke that he should join the girls (`i0028–i0029`). Through a dividing net he begs Izumi for a toss: 「スパイク打ちたいけど 一人じゃできないんだよォ」 (“I want to spike, but I can't do it on my own”). When basketball practice resumes he is left small in front of an empty net and a full basket of balls (`i0029`). The page contains everything a spiker needs except another player.
+That history is mostly one of asking. Hinata has the use of 「体育館の隅っこ」 (“a corner of the gymnasium”) and a passageway. A boy with an instrument case, whom he calls アッちゃん (“Atchan”), is made to pass to him, and others tease him with belonging to the girls' club (`i0028–i0029`). Through a dividing net he begs Izumi for a toss: 「スパイク打ちたいけど 一人じゃできないんだよォ」 (“I want to spike, but I can't do it on my own”). When basketball practice resumes he is left small in front of an empty net and a full basket of balls (`i0029`). The page contains everything a spiker needs except another player.
 
-The leap astonishes everyone, and it is stopped. Kageyama admires it, 「ハッタリじゃなかった!!」 (“it wasn't a bluff!!”), and in the same moment orders the block to close one side (`i0032`). The stop belongs to his instruction and to the player who shifts at it, as well as to height. Hinata sees only a 〝壁〟 (“wall”) (`i0034`).
+The leap astonishes everyone, and it is stopped. Kageyama admires it, 「ハッタリじゃなかった!!」 (“it wasn't a bluff!!”), and in the same moment orders the block to close one side (`i0032`). The stop belongs to his instruction and to the player who shifts at it, as well as to height. In the second set, at 7–22 from Yukigaoka's side, Hinata jumps again, sees only a 〝壁〟 (“wall”) and is blocked again (`i0034`).
 
 ### 4.4 “We haven't lost yet” (i0035–i0040)
 
@@ -135,25 +136,25 @@ What keeps the ball up beneath these words is teamwork. Hinata dives and digs it
 
 ### 4.5 The last ball (i0041–i0049)
 
-Sekimukai's serve clips the net. A Kitagawa Daiichi player dives and just returns it, which gives Yukigaoka an easy ball. Izumi takes it to toss, and it slips backwards from his hands. Kageyama wonders whether this was an illegal double touch, a rule that a printed note explains, but no foul is called. He judges the danger past: 「…そっちには 誰も 居ない!!!」 (“...there's nobody over there!!!”). The page ends 「―ハズだった」 (“—or so it should have been”) (`i0041`).
+Sekimukai's serve clips the net. A Kitagawa Daiichi player dives and just returns it, which gives Yukigaoka an easy ball. Izumi takes it to toss, and it slips backwards from his hands. Kageyama takes it for a failed toss and notes that no double touch has been called, a rule that a printed note explains. He judges the danger past: 「…そっちには 誰も 居ない!!!」 (“...there's nobody over there!!!”). The page ends 「―ハズだった」 (“—or so it should have been”) (`i0041`).
 
 After the page turn Hinata is already in the air, large, his back to the reader. The blockers are still on the floor and have not formed a block; Kageyama has one hand half raised (`i0042–i0043`). Only then do three small panels go back to his former position and to Kageyama lunging with the question 「なんで」 (“why”). A second page turn completes it: 「なんで 右(そこ)に 居る!?」 (“why is he *there*!?”) (`i0044`). The reader, like Kageyama, meets the result before its cause. Of the run only the start is drawn, a shoe leaving the panel (`i0043`), so the pages establish two positions and not the path between them.
 
 A gloss adds what English cannot. 左 (“left”) and 右 (“right”) are both given the reading そこ (“there”). The eye reads opposite sides and the ear hears one word for both.
 
-The hit depends on speed and on error together. Hinata's speed explains why he arrives. The failure of the toss explains why no block meets him, since nobody could read an intention that Izumi did not have. Kageyama half says so: nobody could have predicted that ball (`i0047`). Then it lands beyond the line (`i0045`). Number 6, who had stopped for the previous point, lies at full stretch behind it. The attack that beats the block also loses the match.
+The hit depends on speed and on error together. Hinata's speed explains why he arrives. The failure of the toss explains why no block meets him, since nobody could read an intention that Izumi did not have. Kageyama half says so: the toss was wholly the setter's mistake, and Hinata cannot have predicted it (`i0047`; the subject is omitted, but the next words ask how he could hit it all the same). Then it lands beyond the line (`i0045`). Number 6, who had stopped for the previous point, has dived for it at full stretch and lies inside the court. The attack that beats the block also loses the match.
 
-Kageyama lists in thought what he has seen: 「高い運動能力」 (“high athletic ability”), 「反射」 (“reflexes”), a command of his own body, 「そして 勝利への執着」 (“and an obsession with winning”) (`i0047`). After the page turn what he shouts is the reproach about three wasted years. Hinata hears no praise. The page itself replies with a strip of small pictures of those years: the classmate, Sekimukai, Izumi, the membership form, the first-years (`i0049`). The text above them gives only the record, no sets and thirty-one minutes.
+Kageyama lists in thought what he has seen: 「高い運動能力」 (“high athletic ability”), 「反射」 (“reflexes”), a command of his own body, 「そして 勝利への執着」 (“and an obsession with winning”) (`i0047`). After the page turn what he shouts is the reproach about three wasted years. Hinata hears no praise. The page itself replies with a strip of small pictures of those years: the boy from the music room, Sekimukai, Izumi, the membership form, the first-years (`i0049`). The text above them gives only the record, no sets and thirty-one minutes.
 
 ### 4.6 From rivals to club-mates (i0050–i0085)
 
-Sekimukai blames bad luck. Hinata refuses the excuse, because whoever loses 「もうコートには 立てない」 (“can no longer stand on the court”) (`i0050`). His vow is accordingly about time on court as much as about beating a person. In the montage of the following months 「独りじゃ 勝てない」 (“alone I can't win”) stands beside a newspaper headline that Kitagawa Daiichi has lost (`i0054`). The reader learns that Kageyama has been beaten as well. The page does not show Hinata drawing any conclusion from it.
+Sekimukai blames bad luck. Hinata refuses the excuse, because whoever loses 「もうコートには 立てない」 (“can no longer stand on the court”) (`i0050`). His vow is accordingly about time on court as much as about beating a person. In the montage of the following months 「独りじゃ 勝てない」 (“alone I can't win”) stands directly above a newspaper report that Kitagawa Daiichi has narrowly lost (`i0054`). The reader learns that Kageyama has been beaten as well. The page does not show Hinata drawing any conclusion from it.
 
 At the gymnasium door the opening monologue returns line by line on black bands, interrupted by the drawn sound ダンッ (a heavy bounce) of Kageyama's ball. At 「でも 独りでは ないのなら、」 (“but if I am not alone,”) the crowd of `i0006–i0007` is replaced by Hinata shouting 「なんで 居る!?」 (“why are you here!?”) (`i0058–i0059`). It is nearly the question Kageyama put to him at `i0044`. The condition of the opening has been met by the person he least wanted.
 
 Kageyama does not know Hinata's name and says 「お前の事はよく覚えてる」 (“I remember you well”) (`i0063`). His thought again praises the spring and speed and his voice says 「クソ下手くそな奴!!」 (“that crap player!!”) (`i0064`). When he later warns that Hinata may waste three years 「また」 (“again”, with emphasis marks), Hinata accepts the defeat and refuses the word waste: 「全部 無駄だった みたいに 言うな!!」 (“don't talk as if all of it was for nothing!!”). The inset shows Izumi, Sekimukai and the first-years (`i0072`). He is defending their work as well as his own.
 
-Sawamura begins to say that they are now on the same side and that connecting the ball is everything. Hinata interrupts with a challenge. Kageyama asks how two people are to compete one against one, and whether there is winning and losing in passing (`i0073`). They settle on serve against reception. Hinata reaches the second serve and cannot control it. It leaves his arms and face and hits the vice-principal (`i0077–i0079`). The wordless flight of the wig is the volume's broadest joke, and it has a price. Sawamura must buy silence from an official who likes to find problems (`i0074`, `i0080`).
+Sawamura begins to say that they are now on the same side and that connecting the ball is everything. Hinata interrupts with a challenge. Kageyama asks how two people are to compete one against one, and whether there is winning and losing in passing (`i0073`). They settle on serve against reception. Hinata reaches the second serve and cannot control it. It leaves his arms and face and hits the vice-principal (`i0077–i0079`). The wordless flight of the wig is the volume's broadest joke, and it has a price. Sawamura is called aside by an official who likes to find problems (`i0074`). No penalty and no apology are asked, but he has to tell the others to act as if they had seen nothing (`i0080`).
 
 His reasons for the exclusion that follows are partly these. He also wants to return to the national stage, and the word he uses for that, 「ちゃんと本気だよ。」 (“we are perfectly serious”), is Izumi's word for Kageyama (`i0083`). What he demands is limited: 「お前らにオトモダチになれって 言ってんじゃないのね」 (“I'm not telling you to become best buddies”), only to see that they stand on the same side of the net (`i0084`). The condition is his own. No adviser is present.
 
@@ -181,7 +182,7 @@ Kageyama is behind a pillar with a drink. He hears this and walks off. Sugawara'
 
 **The first toss.** On Thursday the ball has not touched the floor for at least fifteen minutes. Unballooned lettering beside Kageyama weighs Hinata's 「拙い技術を補う 圧倒的運動センス…」 (“an overwhelming athletic sense that makes up for poor technique...”) and adds 「でも」 (“but”). He then says aloud that this must be the limit (`i0122`). Hinata shouts that he has not dropped the ball. Kageyama, irritated, hits one far away and regrets it at once (`i0123`).
 
-Sugawara, watching, tells Tanaka that Hinata has a strength to cling to victory. What comes next has no tail. 「そういうのとは別の 武器。」 (“a weapon different from those”) is printed beside Kageyama's profile, and the thought about wanting to stop runs over Hinata's mouth, 「そう思った瞬間からの、」 (“from the moment you think that,”). The page turns, and one word lies across Hinata's shoe: 「一歩。」 (“one step.”) (`i0123–i0124`). The wording continues Sugawara's speech. Its placing, and the similar lettering on the page before, point to Kageyama. As at `i0038–i0039` the voice is unresolved. If it is Kageyama's, he has a formed judgement of Hinata before the ball reaches him; if it is Sugawara's, the page only sets that judgement beside him.
+Sugawara, watching, tells Tanaka that Hinata has a strength to cling to victory. What comes next has no tail. 「そういうのとは別の 武器。」 (“a weapon different from those”) is printed beside Kageyama's profile, and the thought about wanting to stop runs over Hinata's mouth, 「そう思った瞬間からの、」 (“from the moment you think that,”). The page turns, and one word lies across Hinata's leg, above the shoe that fills the foreground: 「一歩。」 (“one step.”) (`i0123–i0124`). The wording continues Sugawara's speech. Its placing, and the similar lettering on the page before, point to Kageyama. As at `i0038–i0039` the voice is unresolved. If it is Kageyama's, he has a formed judgement of Hinata before the ball reaches him; if it is Sugawara's, the page only sets that judgement beside him.
 
 The ball comes down over Kageyama. Three earlier utterances return in pale lettering: his own rule with its negative verdict, the overheard sentence, and 「まだ 負けてないよ?」 (“we haven't lost yet, you know?”). His raised hands are shown from below, and the toss goes up (`i0125`). No reason is given. Two explanations remain. He may now judge Hinata necessary for winning. Or he may be answering a single refusal to stop, with the judgement about matches unchanged. The second fits better with what follows, for on Saturday he still thinks that Hinata cannot beat Tsukishima directly and turns to Tanaka (`i0165`). The Thursday toss is a real departure from a refusal and not yet a decision about a partner.
 
@@ -195,7 +196,7 @@ This is the sequence on which the main interpretation chiefly rests.
 
 Tsukishima supplies half of one on Friday night. The others put up with Kageyama's selfish tosses, and then: 「我慢 できなかったから ああなったのか」 (“ah, was it because they *couldn't* put up with it that it ended like that?”) (`i0142`). Hinata does not follow. For the reader the memory returns, on black, 「―そこに」 (“—there”), 「そこに だれも、」 (“there, no one,”). The word for “no one” is now in kana and the verb is missing.
 
-Kageyama seizes Tsukishima, lets go and ends the practice. Hinata notices the silence, since this person always has one more insult ready (`i0143`). Then he jumps and takes the ball from above Tsukishima: 「「王様王様」って うるせえ! おれも 居る!!!」 (“Shut up with your ‘King, King’! I'm here too!!!”) (`i0144`). His stated complaint is that he is being ignored. When he said nearly the same to the captain, 「おれも居ます!」 (“I'm here as well!”), it was a small joke that nobody answered (`i0099`). Here it breaks a conversation Kageyama could neither win nor leave. Hinata does not know that he has touched the sentence in Kageyama's memory.
+Kageyama seizes Tsukishima, lets go and ends the practice. Hinata notices the silence, since this person always has one more insult ready (`i0143`). Then he jumps and takes the ball from above Tsukishima: 「「王様王様」って うるせえ! おれも 居る!!!」 (“Shut up with your ‘King, King’! I'm here too!!!”) (`i0144`). His stated complaint is that he is being ignored. When he said nearly the same to the captain, 「おれも居ます!」 (“I'm here as well!”), it was a small joke that nobody answered (`i0099`). Here it breaks a taunting that Kageyama has answered only by walking away. Hinata does not know that he has touched the sentence in Kageyama's memory.
 
 **Blocked, and avoiding the quick toss.** In Saturday's match Hinata meets the wall again (`i0153–i0154`). Tsukishima recommends a 〝王様のトス〟 (“King's toss”) that leaves the 敵 (“enemy”, read ブロック, “block”) behind, and the 仲間 (“comrades”, read スパイカー, “spikers”) with it (`i0155`). Kageyama says he can win without fast attacks and goes to serve (`i0156`). Of the actions shown, serving is the one that needs no teammate.
 
@@ -211,7 +212,7 @@ Hinata replies 「えっ でもソレ 中学のハナシでしょ?」 (“huh? b
 
 **The verb supplied.** Tanaka receives an easy ball, and both he and Hinata call for it. Kageyama reasons that Hinata cannot yet win and begins to call Tanaka. He is cut off by 「影山!!!」 (“Kageyama!!!”) (`i0165`). After the page turn Hinata is already in the air, and the memory comes back on black: 「―そこに」 (“—there”), 「だれも」 (“no one”) (`i0166`). The next page answers from outside it, 「居るぞ!!!」 (“I'm here!!!”) (`i0167`).
 
-In a Japanese sentence the verb comes last. Kageyama's has lacked its verb since `i0142`, and the expected ending was 居なかった (“was not”). Hinata provides the same verb in the affirmative. English has to put “there is no one” at the front, so the completion can be explained but not reproduced. The drawing makes the matching exchange. In the memory Kageyama's pupil reflects a ball (`i0142`, `i0161`), and here it reflects Hinata.
+In a Japanese sentence the verb comes last. Kageyama's lacks its verb here, as it did at `i0142`; where it is complete, at `i0131` and `i0161`, it ends in 居なかった (“was not”). Hinata provides the same verb in the affirmative. English has to put “there is no one” at the front, so the completion can be explained but not reproduced. The drawing makes the matching exchange. In the memory Kageyama's pupil reflects a ball (`i0142`, `i0161`), and here it reflects Hinata.
 
 He twists and tosses off balance. Hinata grazes the ball, and it drops on the other side before Sawamura's dive (`i0168`). Whether it was counted as a point is not shown. A replay from the side adds what the first version left out: Tsukishima stands with both feet on the floor, and Tanaka is in full run towards the net (`i0172`). Everything had pointed to Tanaka. Sugawara credits Kageyama's instant accuracy. The unplanned deception is an equally good reason why no block was there, though no character mentions it.
 
@@ -225,7 +226,7 @@ Two memories follow: Kageyama sent to the bench, and Izumi calling Hinata to lin
 
 **The plan that fails.** His first plan keeps the old direction: with all his ability Hinata is to 「俺の トスを 打て」 (“hit *my* toss”) (`i0181`). There are no agreed signs, so he points to one side. Hinata receives Tsukishima's serve cleanly, finding it weaker than Mrs Yoshida's in the mothers' team (`i0182`). He thereby meets the condition on which he was refused on Tuesday, thanks to people who helped him before he had a team. He must then run and hit in the same rally.
 
-The ball is past before he has finished the word “jump”. Kageyama starts to shout the words of the final, 「もっと速―……」 (“faste—...”), and stops himself (`i0183`). It is the first time he holds back that order, and nobody has yet intervened. He goes on tossing in the same way all the same. Hinata misses twice more. Then he reaches a ball, 「よっしゃ 触っ…」 (“all right, I touch—”), but he has jumped into the net, which is called as a fault. He cannot find the timing, and Kageyama can explain it only with sound effects (`i0184`).
+The ball is past before he has finished the word “jump”. Kageyama starts to shout the words of the final, 「もっと速―…」 (“faste—...”), and stops himself (`i0183`). It is the first time he holds back that order, and nobody has yet intervened. He goes on tossing in the same way all the same. Hinata misses twice more. Then he reaches a ball, 「よっしゃ 触っ…」 (“all right, I touch—”), but he has jumped into the net, which is called as a fault. He cannot find the timing, and Kageyama can explain it only with sound effects (`i0184`).
 
 Three balls can now be compared.
 
@@ -237,7 +238,7 @@ Three balls can now be compared.
 
 The ball crossed the net when one could see what the other had committed to and respond. When Hinata had to meet a speed he did not know, he missed, or reached the ball only by jumping into the net. His inexperience is a competing explanation, since he has hit only high tosses (`i0173`). It is weakened by the graze, but one slight contact may have been luck.
 
-**Sugawara.** The setter who may lose his place walks onto the court and says 「それじゃあ 中学の時と 同じだよ」 (“do it like *that* and it's the same as in middle school”) (`i0184`). Hinata lacks the skill with which the former teammates just managed to keep up. The toss is killing the quickness it was meant to use (`i0185`). This is the first defence of those teammates by anyone. Beyond that he cannot say what to do, only that there must be some way of using Hinata cleverly.
+**Sugawara.** The setter who may lose his place walks onto the court and says 「それじゃあ 中学の時と 同じだよ」 (“do it like *that* and it's the same as in middle school”) (`i0184`). Hinata lacks the skill with which the former teammates just managed to keep up. The toss is killing the quickness it was meant to use (`i0185`). Sugawara here takes the part of those teammates, as only Tsukishima has done before, in mockery (`i0142`). Beyond that he cannot say what to do, only that there must be some way of using Hinata cleverly.
 
 He then gives his ground for speaking. He watched Kageyama the year before and was frightened by his touch and by his eye for the opponents' block: 「…俺には 全部 無いものだ」 (“...all of it things I don't have”) (`i0186`). Tanaka protests. Sawamura, from the opposing side, tells him to let Sugawara finish. The conclusion turns the praise into a demand: with eyes like that, 「仲間のことが 見えない はずがない!!」 (“you cannot possibly be unable to see your own teammates!!”) (`i0187`).
 
