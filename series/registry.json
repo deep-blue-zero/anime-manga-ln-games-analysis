@@ -583,6 +583,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "gamers",
+      "stable_slug": "gamers",
+      "canonical_title": "Gamers! / ゲーマーズ！",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/gamers/",
+      "canonical_entrypoint": "series/gamers/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_GAMERS_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for ゲーマーズ！, with its three DLC volumes held as a separately gated lane, analyzing character development and directed relationships among the game players the title names, knowledge gaps, misunderstandings and their spread across focalizers, games, play, gamer identity, clubs, groups and online identities as the prose establishes them, game vocabulary as narrative framing, narration, ruby, loanwords and typography, and Japanese register and address as edition evidence, under a minor-protective recording gate and without importing the anime adaptation, any manga adaptation, translations or fan reference material."
+    },
+    {
       "series_id": "genocidal-organ",
       "stable_slug": "genocidal-organ",
       "canonical_title": "Genocidal Organ / 虐殺器官",
