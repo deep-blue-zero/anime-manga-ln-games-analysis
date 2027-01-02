@@ -235,6 +235,19 @@ character_evaluation:
 
 A hold stops new judgments. It withdraws nothing that is published or already in an open PR, and it does not stop the checks that keep published records truthful. The tag lives in the entrypoint and never in an evidence file, because changing an evidence file would itself make every assessment that cites it stale.
 
+### Real people
+
+Some studies are about real historical people. Automation made for fictional characters skips them altogether. `REAL_PEOPLE_ROOTS` in `tools/character_index_core.py` lists their folders, at present only `studies/historical-ethical-agents/`.
+
+- **Discovery** enrolls nobody from a listed folder. Validation rejects any registry row that cites one of its files, whatever the row's status, and `evidence-gaps` does not list them.
+- **Reconstruction** works only from discovery rows, so it has no subject there. Validation also rejects such a file in an evidence set.
+- **PACTRIH assessment** does not list the files as unenrolled leads and cannot bind them as evidence. The rows on historical people published before this rule stay as they are.
+- **Everything else applies as usual**, including authority metadata, routing, housekeeping, the repository audit and the merge gate.
+
+The rule goes by folder and not by name. A character in a work of fiction who is based on a real person is still a character, and is enrolled from the analysis of that work.
+
+This is not an evaluation hold. A hold asks scoring to wait, its project can lift it, and discovery ignores it. This list changes only through a reviewed tooling change that the owner merges. A new study of real people is added to it before the study reaches `main`.
+
 ## Deterministic generation
 
 All v2 implementations use canonicalization profile `CHARACTER_INDEX_V2_C14N_1`:
