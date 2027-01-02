@@ -93,3 +93,43 @@ Text of the current view at the end of V41, replaced there under `HQ-TX-0042`, w
 - HQ-SG-004: and for V02 to V41 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 43
+
+Arguments are in the [volume reading](../readings/HQ_COL_V43_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V43 unless marked V01 to V42.
+
+Witness HQ-WV-0043: identity VERIFIED, admission ADMITTED, SHA-256 `524bc721cc0d8ec67f59b8f8b75bf2c5877dceebcb5761451cc55e5263d3dffd`, 236,936,474 bytes, all 211 images inspected on 2027-01-02 by the principal, the specialist and the reviewer, as 106 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0592 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Kageyama in front, Hoshiumi and Ushijima behind; title page: Hinata in a beach shirt |
+| HQ-PG-0593 | i0007–i0025 | Chapter 375 「磨く」 (“Polishing”) | REVIEWED_MATERIAL | Rio; a talk about work and hobby; Kenma as sponsor, told in a look back |
+| HQ-PG-0594 | i0027–i0043 | Chapter 376 「ビーチバレーボール」 (“Beach Volleyball”) | REVIEWED_MATERIAL | Third set, to 13–14 |
+| HQ-PG-0595 | i0045–i0061 | Chapter 377 「帰国!」 (“Return Home!”) | REVIEWED_MATERIAL | 13–15; proposal; airport, March 2018; changing room of the Black Jackals |
+| HQ-PG-0596 | i0062–i0063, i0065–i0083 | Chapter 378 「ラスボス」 (“Last Boss”) | REVIEWED_MATERIAL | The painted spread has the number only, the title is printed on i0076; the title is that of the volume |
+| HQ-PG-0597 | i0085–i0103 | Chapter 379 「妖怪大戦争」 (“The Great War of Monsters”) | REVIEWED_MATERIAL | Corridor, introductions, handshake |
+| HQ-PG-0598 | i0105–i0123 | Chapter 380 「ごあいさつ・2」 (“Greetings, 2”) | REVIEWED_MATERIAL | Line-ups; to 1–0 |
+| HQ-PG-0599 | i0125–i0143 | Chapter 381 「呉越同舟」 (“Enemies in One Boat”) | REVIEWED_MATERIAL | To 2–2; the twins' quarrel |
+| HQ-PG-0600 | i0145–i0163 | Chapter 382 「百鬼夜行」 (“Night Parade of a Hundred Demons”) | REVIEWED_MATERIAL | To 3–3 |
+| HQ-PG-0601 | i0165–i0183 | Chapter 383 「スーパースター」 (“Superstar”) | REVIEWED_MATERIAL | To 4–7 |
+| HQ-PG-0602 | i0185–i0203 | Chapter 384 「最強の囮・2」 (“The Strongest Decoy, 2”) | REVIEWED_MATERIAL | To 7–8; the title runs over two pages |
+| HQ-PG-0603 | i0026, i0124, i0144, i0164, i0184 | Profiles of Heitor Santana, Hinata, Miya Atsumu, Sakusa and Nicollas Romero | REVIEWED_MATERIAL | Ages, sizes, weights, “recent worry”, hexagons of ability |
+| HQ-PG-0604 | i0044, i0064 | Sketch of Carvalho's shirt; logo page | NO_MATERIAL_ADDITION |  |
+| HQ-PG-0605 | i0084, i0104 | Notes on the two companies; sketch of the Hirugami family | REVIEWED_MATERIAL | Origin of the company name Schweiden, principle of MSBY; the children of the family |
+| HQ-PG-0606 | i0204–i0205 | Extra: a New Year's dream in Rio; sketch of Ushijima and the “beach ninja” | REVIEWED_MATERIAL | The dream is marked as one on the page |
+| HQ-PG-0607 | i0206–i0211 | Credits, imprint, logo, flaps and boards of the printed book | REVIEWED_MATERIAL | Author's note on the flap (i0209); `i0208` NO_MATERIAL_ADDITION |
+
+No duplicate by file digest, no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0207 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, word for word, with links adapted to this folder.
+
+- Inventory: ¦ HQ-COL-V43 ¦ Main colour V43 ¦ Main candidate ¦
+- Table of volumes: ¦ HQ-COL-V41 to V42 ¦ HQ-WV-0041 to 0042 ¦ ADMITTED; all images inspected: V41 189 (01-02), V42 205 (01-02) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0041` to `HQ-TX-0042`) ¦
+- Chapters: V42 366 to 374. Pages of chapters,
+- HQ-SG-002: HQ-SG-002 is narrowed for V01 to V42.
+- HQ-SG-002, pages: V42 i0002, i0201).
+- HQ-SG-004: and for V02 to V42 without exception
+
+The sign ¦ stands for the border of a table cell.

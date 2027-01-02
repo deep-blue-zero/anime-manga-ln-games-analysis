@@ -257,3 +257,139 @@ Text of the current view at the end of V41, replaced there under `HQ-TX-0042`, w
 - Attack, Kamomedai runs: twice in V41 his early run draws the block and Tanaka scores (i0098–i0104, i0120–i0123; the cases in HQ-C-0040.v15; HQ-CD-0197, HQ-CD-0200, HQ-CD-0215);
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 43
+
+Arguments are in the [volume reading](../readings/HQ_COL_V43_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V43 unless marked V01 to V42.
+
+### Action movements
+
+The points of Hinata's side stand first, in Rio those of Santana and Hinata, in Sendai those of the MSBY Black Jackals. Scores are those of the boards and boxes. Not drawn are the points to 12–11 in Rio and to 3–4 in Sendai; they follow from the next score.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0781 | i0008–i0009 | Rio: the end of a match that Santana and Hinata win by two sets to none | They play again the same day | Nothing but the end is drawn | 4.1 |
+| HQ-A-0782 | i0022–i0025 | First rally of the next match: Carvalho serves, Hinata receives, Santana sets with his forearms, Hinata jumps and hits past the single block of Carvalho, who is still crouching when Hinata is in the air | A point; Santos is down on the sand | Who calls 「ライッ」, probably Hinata | 4.1 |
+| HQ-A-0783 | i0027–i0029 | Third set, one set each: Hinata hits with his knuckles over Carvalho's block; Santana serves out; Carvalho serves out; a ball comes down on the far side at the net | 10–9, 10–10, 11–10, 12–10 | Of the point to 12–10 only the end is drawn | 4.2 |
+| HQ-A-0784 | i0030–i0031 | Carvalho looks at the other side and plays the ball softly to the line past Santana's block; Hinata is there and digs; Santana hits against Carvalho's arms | 13–11 | Whether the place was shown on purpose: HQ-CD-0229 | 4.2; 9 |
+| HQ-A-0785 | i0033–i0034 | Hinata hits; Santos sends the ball back at the first touch, over Santana's head into the far corner | 13–12 | Pedro asks whether it was on purpose; Santos smiles | 4.2 |
+| HQ-A-0786 | i0035–i0037 | After the change of ends the wind stands against Santana and Hinata: Santana's hit is dug, Santos hits, Hinata calls “out”, and the ball drops inside the line | 13–13 | None | 4.2; 8 |
+| HQ-A-0787 | i0037–i0039 | Carvalho's serve drops in the wind before Santana | 13–14 | None | 4.2 |
+| HQ-A-0788 | i0041–i0047 | Santana's pass drifts over the net; Santos calls “Nobody!!”, Carvalho hits at once; Hinata dives and brings the ball up, Santana, diving, sends it back with his foot; Santos sets, Carvalho hits, Hinata digs again | The rally goes on | None | 4.2; 4.3 |
+| HQ-A-0789 | i0048–i0050 | Santana, who had avoided it in matches, sets with his fingers; the ball comes too near the net, and Hinata with one hand loses it against Carvalho's two | 13–15; the match is lost by one set to two (21–19, 19–21, 13–15) | Nobody blames the set | 4.3; 9 |
+| HQ-A-0790 | i0051–i0054 | Santana tells Nice that he will work harder; she proposes to him; the opponents applaud; she thanks Hinata | The proposal is accepted, as the wedding shows (i0055) | None | 4.3 |
+| HQ-A-0791 | i0055–i0058 | Hinata takes leave of Lucio, Santana, Nice, Pedro and three others at the airport in Rio | He flies to Japan; he will apply to a team by a trial, as Pedro reports | None | 4.3 |
+| HQ-A-0792 | i0073–i0076, i0086–i0087 | Hinata meets Kageyama before the toilets; they tease each other, Kageyama strikes out, arm-wrestling is put off; Atsumu comes between them | No agreement and no quarrel | The blow is drawn, its seriousness is not | 4.4; 4.5 |
+| HQ-A-0793 | i0088–i0093 | Ushijima and Hoshiumi declare themselves to Hinata; Sakusa asks the others about vaccination and tells Ushijima that he will not lose today | None | None | 4.5 |
+| HQ-A-0794 | i0097–i0103 | The Adlers are introduced one by one; Bokuto uses his entrance for a show; the teams line up; Hinata and Kageyama shake hands at the net | The match begins | None | 4.5 |
+| HQ-A-0795 | i0114–i0123 | Kageyama serves hard; Hinata dives and brings the ball up; Atsumu sets high and soft; Hinata hits over Ushijima, Hirugami and Romero | 1–0 | Whether the block touched the ball: the line of the ball passes above the hands | 4.6 |
+| HQ-A-0796 | i0128–i0130 | Atsumu stops the cheering with his fist and serves past the side line | 1–1 | None | 4.7 |
+| HQ-A-0797 | i0130–i0131 | Romero serves between Sakusa and Hinata; neither touches the ball | 1–2 | No board; it follows from 2–2 | 4.7 |
+| HQ-A-0798 | i0132–i0133, i0136–i0141 | Romero serves to the same place; both reach for the ball, Sakusa is credited; Hinata runs on, Atsumu sets the very fast ball, Hinata hits past Hirugami and Ushijima; Kageyama gets both arms under it, and it flies back over the net and out | 2–2 | Who calls: Hinata by the tail, his mouth drawn shut | 4.7; 8 |
+| HQ-A-0799 | i0148–i0153 | Bokuto asks the hall to clap and serves; Hoshiumi receives sitting; Ushijima hits from the right past Sakusa and Meian, and Inunaki is thrown back | 2–3 | Who sets; Kageyama by sense | 4.8 |
+| HQ-A-0800 | i0155–i0160 | Hirugami's serve tips over the net; Hinata lifts it overhead; Atsumu sets Sakusa on the left, who hits down the line past three; the ball springs off Kageyama's arms | 3–3 | None | 4.8 |
+| HQ-A-0801 | i0166 | Tomas scores from the middle, seen on a television set in a restaurant | 4–4 | None | 2 |
+| HQ-A-0802 | i0166–i0171 | Hinata's first serve, a jump serve, falls beside Hoshiumi just outside the side line | 4–5 | None | 4.9 |
+| HQ-A-0803 | i0172–i0176 | Hoshiumi serves, Bokuto receives with one leg stretched out, Sakusa hits off Romero's block; Heiwajima reaches the ball with one hand, Hoshiumi dives and plays it on; Romero, his back to the net, turns in the jump and hits down | 4–6 | None | 4.9 |
+| HQ-A-0804 | i0176–i0180 | Hoshiumi's serve touches the net; Tomas and Inunaki keep it up; Hinata returns it in front of Romero, who passes, runs, is set by Kageyama and hits between Tomas and Atsumu | 4–7 | No board; it follows from 5–7 | 4.9 |
+| HQ-A-0805 | i0185–i0192 | Hoshiumi serves, Inunaki passes; Bokuto's hit is touched by the block of Sokolov and Kageyama, Heiwajima digs, Ushijima sets Romero; Hinata has moved back behind a block of three; Romero tips, Hinata reaches the ball in front; Tomas scores by a quick attack | 5–7 | Whether the place was shown on purpose: HQ-CD-0229 | 4.10; 9 |
+| HQ-A-0806 | i0193–i0194 | Sakusa serves; the ball flies off Hoshiumi's arms | 6–7 | None | 4.10 |
+| HQ-A-0807 | i0194–i0200 | Sakusa serves between Romero and Heiwajima; Ushijima sets Hoshiumi, who looks over the defence and hits over the block to the far corner; Hinata takes the ball there with both hands, Atsumu sets, Bokuto scores | 7–7 | As for HQ-A-0805 | 4.10; 9 |
+| HQ-A-0808 | i0200–i0203 | Sakusa serves into the net; first technical time-out; Romero names “Ninja Shoyo”; Sawamura explains the two balls to Azumane | 7–8 | None | 4.10 |
+
+The calls for a ball stand in the table in section 8 of the reading (HQ-C-0048).
+
+### Time
+
+Page order and story order differ; the full table of both is in section 11 of the reading.
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0231 | i0008–i0054 | Rio, a tournament of one day and its end; after V42 i0192–i0197 or near it, before March 2018; no printed date | High for the order within the day |
+| HQ-T-0232 | i0010–i0012 | On blue, told within HQ-T-0231: Hinata at Kenma's house in Japan, before the departure for Rio | Inference; no printed date |
+| HQ-T-0233 | i0045 | On blue, told within HQ-T-0231: a talk with Santana over a meal, before the match | High |
+| HQ-T-0234 | i0055–i0058 | The wedding, then the airport, 「2018年 3月」 (“March 2018”) | High, as printed |
+| HQ-T-0235 | i0059–i0061 | The telephone in Rio and the changing room in Japan, in page order between March and November 2018 | Order of the pages; no printed date |
+| HQ-T-0236 | i0065–i0203 | One day, 「2018年 11月」 (“November 2018”), Saturday the 17th, 16:15 before the introductions (i0097); the first set to 7–8 | High, as printed |
+| HQ-T-0237 | i0078–i0080 | Told on the day of the match: a pub after Hinata's return, and within it a talk in the school gym | High for the order; not dated |
+| HQ-T-0238 | i0074, i0082, i0101, i0126, i0142–i0143 | Brown or dark pictures of earlier volumes: middle school to January of the first year of high school; i0082 is V21 i0174, i0126 takes up V25 i0040 | High |
+| HQ-T-0239 | i0134–i0136 | The twins' quarrel, their second year of high school, as printed beside them; told within the rally for 2–2 | High |
+| HQ-T-0240 | i0165, i0182 | Children before television sets, years earlier; told at the beginning and at the end of chapter 383 | High that it is earlier; not dated |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0328 | The bringer of the ball who shows one place may steer the hit to another | Lucio; Pedro and Nice from him; Sawamura, as a supposition, and Azumane from him | Of the opponents none is shown to think so; Hinata says nothing about it | i0032–i0033, i0202–i0203 |
+| HQ-K-0329 | Hinata is the “Ninja Shoyo” of videos on beach volleyball | Romero, from his son; Kageyama, Hoshiumi and Ushijima from him; the friends in Rio | His own team is not shown to know | i0191, i0201 |
+| HQ-K-0330 | Why Hinata went to the beach and why he chose the Black Jackals: to be set by strong setters in strong places; the strongest team with a trial | Tsukishima; the choice also Yamaguchi and Pedro | Kageyama, so far as shown | i0058, i0078–i0080 |
+| HQ-K-0331 | Ushijima's answer about receiving: one thinks of the next attack | Hinata, from him; the reader now | None named | i0126 (V25 i0040) |
+| HQ-K-0332 | The reason of Hibarida's interest in Atsumu's quick: Hinata has more than one setter | Masumoto, from him | Hinata, so far as shown | i0142 (V29 i0075) |
+| HQ-K-0333 | Hinata's height | Hoshiumi, who had looked it up before he asked; Kageyama saw him do so | None named | i0090 |
+| HQ-K-0334 | The first “Little Giant”, Udai, is in the hall | Akaashi, who came with him | Hinata, Hoshiumi and the former players of Karasuno, so far as shown | i0127, i0149 |
+| HQ-K-0335 | In Hinata's jump more force goes upward, so that the top is reached sooner | Ukai, who is not certain, and Takeda from him; Hinata for the first half (i0023) | That it comes from the sand is not said by Ukai | i0145–i0146 |
+
+HQ-K-0320 (what Washijō expects of Hinata) is unchanged.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0243 | Beach volleyball, as explained here | A third set goes to 15, with a change of ends every five points; a set with the fingers is judged strictly, and a receiver may tell his partner with a word that nobody blocks | Box; Hinata and Santana; Santos | i0029, i0041, i0045 |
+| HQ-G-0244 | Santana and Hinata | Santana sets, as his body and the opponents' serves make it natural; the partners look after each other after an error | Santana, in thought; practice | i0022, i0050 |
+| HQ-G-0245 | V.League | Three divisions; the club that plays at home pays for the day and arranges it; a technical time-out at eight points | Box; Yachi and Tsukishima; the commentator | i0069, i0097, i0200 |
+| HQ-G-0246 | Black Jackals | The club holds open trials; Hinata, in Barnes's position, receives serves, which Barnes does not | Pedro and Yamaguchi; the commentators | i0058, i0079, i0112 |
+| HQ-G-0247 | Black Jackals | An error is answered by teasing that goes round the team | Bokuto, Atsumu, Inunaki, Sakusa | i0171 |
+| HQ-G-0248 | Black Jackals in defence, in the rally for 7–7 | Each man has a task: three block, Inunaki waits for the hard hit, Sakusa for a ball off the block, Hinata for the tip | The labels beside Hoshiumi's look | i0196 |
+| HQ-G-0249 | Adlers | When Kageyama has blocked or is out of reach, Ushijima sets | Practice | i0188, i0195 |
+| HQ-G-0250 | The three school years from Kageyama's to Bokuto's | Called the “monster generation” | The commentator | i0107 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0229 | Why do three hitters send the ball to where Hinata comes? | He shows one place to draw the ball to another: Lucio, i0032, and as a supposition Sawamura, i0202–i0203; honest cover of the nearest danger with a fast start, rival; the others leave the place open, i0196–i0197; speed added to the trick, Lucio, i0033 | Open; HQ-C-0074.v1 |
+| HQ-CD-0230 | Why does the third set in Rio turn? | Wind and sun after the change of ends, i0034–i0039; that the opponents chose the side with this in mind is Hinata's guess, i0039; Santos's hit at the first touch | Joint; the intention is not confirmed |
+| HQ-CD-0231 | Why is the last ball in Rio lost? | The set comes too near the net, i0049; Santana wished to give a better one, i0048; Hinata praises the decision, i0050 | Stated |
+| HQ-CD-0232 | Why does Hinata jump higher and sooner? | The run turned upward, which he understands better on sand, himself, i0023; trained force upward, Ukai, i0146; the hard floor, i0119; the rule is older, V25 i0093 | Joint; that the sand is the cause is stated by him and shown by i0119 |
+| HQ-CD-0233 | Why does the first block in Sendai fail? | Hirugami: he jumped too early, i0125; a high jumper is longer in the air, a sentence of Tsukishima's from the school years, repeated at i0146 | Stated |
+| HQ-CD-0234 | Why does the fast ball pass at 1–2? | Speed beyond that of Inarizaki, Ukai and Tsukishima, i0143; deadly at first sight, Akaashi, i0141 | Joint |
+| HQ-CD-0235 | Why does Osamu give up volleyball? | He had always meant to work with food, i0134; that he makes do with something less, he himself denies | Stated by him |
+| HQ-CD-0236 | Why does Hinata's return at 4–6 fail? | Romero turns pass and run into one movement, i0178–i0180; Kageyama sets him at once | Shown; the commentator says the same |
+
+### Moved out of the root view
+
+Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V42;
+- Situation, second round: 32–30 (V30 i0083; V31 i0116; V33 i0065), and Nekoma beat Sarukawa Kōgyō 25–23, 32–30 (V30 i0126, i0172). On the third day,
+- Situation, third round: Nekoma's points first (V34 i0168; V36 i0067; V37 i0041), and Fukurōdani beat Matsuyama Nishi-shō 25–22, 25–18 (V37 i0067–i0070). In the
+- Situation, end: *At the end of V42* it is 2017. Kageyama is a professional and has played at the Olympic Games of 2016 (V42 i0099–i0100); Hinata, after a year of preparation, trains in Rio de Janeiro on sand, two against two, with a limit of two years set by Washijō and the indoor game as his aim (V42 i0107, i0142, i0164); Oikawa, a professional in Argentina, has won a game beside him there and declared that he will defeat everybody (V42 i0186–i0190). Page order and story order differ (HQ-T-0220 to 0230). The paragraphs on attack, selection and defence below describe Karasuno up to this defeat.
+- Information, counts: for V41 and V42 in HQ-E-1003 and 1035;
+- Information, slow ball: For a slow returned ball no claim is drawn at the four places compared: two fall between players, two are played (V32 i0080–i0081; V34 i0162–i0167; V35 i0032–i0035; HQ-G-0196; HQ-CD-0173).
+- Selection, trips: Two trips to Kantō before October are what the means allow (HQ-G-0055). The men's
+- Defence, Hinata's look: What Hinata learned to look at appears in matches (HQ-A-0383 to 0388, HQ-A-0402; HQ-C-0065; causes, HQ-CD-0159),
+- Defence, Nekoma: Against Nekoma Tsukishima commits a fault above the net (V34 i0158–i0160; HQ-CD-0174), and Hinata's block with Sawamura is lost by a touch of the net (V35 i0063–i0067); what Kenma serves toward the left is now the captain's (V36 i0031; HQ-G-0197).
+- Other teams, sand: On sand: HQ-G-0240 to 0242.
+- Hinata knows: and that how one is seen belongs to the reckoning (0327) ¦
+- Hinata does not know: and expects more of him than anybody (0320) ¦
+- Kageyama knows: that Tsukishima wants the stopped ball again (0297) ¦
+- Kageyama does not know: and Hinata of his years of work (0289) ¦
+- Ukai: with Takeda the beat (0206) ¦
+- Tsukishima: both untold. Akiteru and Yachi:
+- Sugawara, Sawamura, Azumane: is UNRESOLVED (0010) ¦
+- Other schools: that Hinata and Oikawa have met (0323) ¦
+- Open, questions: [section 11 of the V42 reading](../readings/HQ_COL_V42_READING.md#11-exit-state): among them the use of the training on sand for the indoor game, the next meeting of Hinata and Kageyama, and what the third-years do.
+- Open, Hoshiumi: for what Hoshiumi waits; whether the shifts
+- Open, Ushijima's answer: would have ended (V24 i0170); what Ushijima answered Hinata (V25 i0040); Tsukishima's reason
+- Causes: in V06 to V42 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0228 in the partitions).
+- HQ-AA-001: CLOSED for V01 to V42 (`HQ-TX-0001` to `HQ-TX-0042`); open for later volumes
+- HQ-AA-002: segmentation verified for V01 to V42;
+- Attack, high first ball: A high first ball gives a run-up (V33 i0041–i0051; V35 i0033–i0035; HQ-CD-0170).
+- Attack, Azumane: Azumane's hit out of time with the block (V29 i0160–i0162; V33 i0017–i0024), which Nekoma learn to dig from a deeper place (V34 i0131, i0146–i0148; HQ-CD-0135, HQ-CD-0176);
+- Attack, Tanaka: Tanaka's sharp cross-court hit (V30 i0079–i0081; HQ-CD-0154), which later opens the line (V32 i0140–i0143; HQ-CD-0166).
+- Attack, first touch: sets at the first touch (V20 i0184–i0186; V31 i0074–i0075).
+- Defence, overhand pass: fails against floating serves (V30 i0186–i0189; HQ-CD-0157) and succeeds after Kinoshita's shout (V31 i0177–i0180; HQ-CD-0162). Behind Tsukishima's block Sawamura digs Suna's hit (V31 i0152; HQ-CD-0160; HQ-G-0168) and Hinata a ball at 27–27 (V32 i0187–i0189; HQ-CD-0168). The twins' quick is stopped by Tsukishima once (HQ-CD-0149) and at the end by Hinata and Kageyama (V33 i0057–i0065; HQ-CD-0169).
+- Open, Inarizaki: what Kageyama does with the measure of the higher jump (HQ-K-0201); whether Tsukishima's exhaustion returns (HQ-CD-0142). *Persons*
+
+The sign ¦ stands for the border of a table cell.

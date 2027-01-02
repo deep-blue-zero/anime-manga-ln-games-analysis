@@ -312,3 +312,169 @@ Text of the current view at the end of V41, replaced there under `HQ-TX-0042`, w
 - Hirugami and Hakuba: later he and Hakuba see in Hinata what they know from Hoshiumi, one who has long known his weakness (V41 i0091);
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 43
+
+Arguments are in the [volume reading](../readings/HQ_COL_V43_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V43 unless marked V01 to V42.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-222 | Nice Rodrigues | ニース ロドリゲス, i0013 | Nice Rodrigues | Named i0013 | 26, works in a restaurant; girlfriend, later wife of Santana; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-223 | Calros Carvalho; Lucas Santos | カルロス カルバリョ; ルーカス サントス, i0021 | Calros Carvalho; Lucas Santos | Named i0021 | 19, 192 cm, number 2, and 37, 181 cm, number 1; beach players, opponents of Santana and Hinata; “Calros” as printed, the ruby gives Karurosu; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-224 | マルケス, フェルナンデス | In katakana only, i0008 | Marques; Fernandes | Named i0008 | Beaten pair of the match before; Latin forms provisional; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-225 | Nicollas Romero | ニコラス ロメロ, i0108, i0184 | Nicollas Romero | Named i0108 | 30, 191.2 cm, outside hitter of the Schweiden Adlers, number 5, of the Brazilian national team; has a son (i0201); official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-226 | 昼神福郎 | フクロウ ヒルガミ, i0096; ひるがみ ふくろう, i0104 | Hirugami Fukurō | Named i0096 | 29, 197 cm, middle blocker and captain of the Adlers, number 2; elder brother of HQ-SUB-205; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-227 | 昼神招子 | ひるがみ しょうこ, i0104 | Hirugami Shōko | Named i0104, in a sketch | 25, opposite of the 光新薬レッドラビッツ, a women's company team; elder sister of HQ-SUB-205; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-228 | ソコロフ尊人 | ソコロフ たつと, i0108 | Sokolov Tatsuto | Named i0108 | 25, 201 cm, middle blocker of the Adlers, number 7; the Latin form of the family name is provisional; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-229 | 平和島登志郎 | へいわじま としろう, i0109 | Heiwajima Toshirō | Named i0109 | 28, 176 cm, libero of the Adlers, number 1; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-230 | 朱雀万丈 | すざく ばんじょう, i0108 | Suzaku Banjō | Named i0108 | 46, head coach of the Adlers; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-231 | 明暗修吾 | めいあん しゅうご, i0110 | Meian Shūgo | Named i0110 | 29, 196 cm, middle blocker and captain of the MSBY Black Jackals, number 4; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-232 | Adriah Tomas | アドリア トマス, i0110 | Adriah Tomas | Named i0110 | 27, 201 cm, middle blocker of the Black Jackals, number 9; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-233 | 犬鳴シオン | いぬなき シオン, i0111 | Inunaki Shion | Named i0111 | 26, 174 cm, libero of the Black Jackals, number 6; given name printed in katakana, the Latin form is provisional; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-234 | Oriver Barnes; Samson Foster | オリバー バーンズ; サムソン フォスター, i0112 | Oriver Barnes; Samson Foster | Barnes named i0111, Foster i0112 | 31, 207 cm, opposite, number 10, not used in this match; 43, head coach; both of the Black Jackals; “Oriver” as printed; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-235 | 桝本菊多郎 | ますもと きくたろう, i0142 | Masumoto Kikutarō | Named i0142 | 42, of the Japan Volleyball Association, organizer of tournaments; heard Hibarida's remark at the tournament of V29; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-236 | 鷲匠照乃 | わしじょう てらの, i0155 | Washijō Terano | Named i0155 | 79; sits beside HQ-SUB-113; presumably his wife, not said; official spelling: check deferred, earliest after the last main volume |
+| HQ-SUB-237 | 時田; 庄子; 八乙女 | ときた; しょうじ; やおとめ, i0094 | Tokita; Shōji; Yaotome | Named i0094 | Former members of Karasuno's club, younger than Hinata; no given names; official spelling: check deferred, earliest after the last main volume |
+
+**Name records.** HQ-SUB-217 Santana is 197.3 cm tall (i0026). HQ-SUB-008 Shimizu Kiyoko is printed 田中潔子, Tanaka Kiyoko (i0094); the readings keep the given name. HQ-SUB-167 has 24 years and again only the reading おじろ beside the family name (i0091). Of HQ-SUB-069, Washio has the full name 鷲尾辰生, わしお たつき, Washio Tatsuki (i0110–i0111); of HQ-SUB-095, Kawatabi has the full name 川渡瞬己, かわたび しゅんき, Kawatabi Shunki (i0170). Unnamed: the two commentators (i0107), three persons at the airport (i0056), Romero's son (i0201). The young man in the purple jacket at i0178 and i0180 is by hair and clothes HQ-SUB-021 Kunimi (i0163). The man with the telephone at i0101 is probably HQ-SUB-019 Ennoshita.
+
+**Occupations printed in captions in November 2018.** V.League, first division: Hinata (22), Atsumu (23), Bokuto (24), Sakusa (22) with the Black Jackals; Kageyama (21), Ushijima (24), Hoshiumi (23) with the Adlers; Ojiro (24) with the 立花Red falcons; Goshiki (22, also a student) and Kiryū (24) with the Azuma Pharmacy Green Rockets; Komori (23), Washio (24), Suna (22) with EJP Raijin. Lower divisions: Tsukishima (22, student, from next year at the city museum of Sendai; Sendai Frogs), Kindaichi (22, student, from next year with an electrical firm; Tamaden Elephants), Yamagata (23; Hiashi Jidōsha Lions), Ōhira (24) and Nakashima Takeru (24), both with a sports maker and the Kin'iro Sports Jumpers. Other work: Sawamura (23), police; Azumane (23), clothes designer; Sugawara (24), primary-school teacher; Kiyoko (23), sports shop; Tanaka (22), sports instructor; Ennoshita (22), physiotherapist; Kinoshita (22), railway; Narita (23), estate agency; Osamu (23), rice-ball shop; Semi (24), civil servant and musician; Terushima (23), hairdresser in training; Kawatabi (24), travel agency; Akaashi (22), editor of a manga magazine; Udai (26), manga artist; Saeko (27), motorcycle shop and leader of a drum group; Akiteru (27), stationery maker. Students: Yamaguchi, Yachi, Kunimi, Kawanishi, Shirabu, Hirugami Sachirō, Izumi, Sekimukai; Kenma is a student, trader, professional gamer and head of a company (i0010, earlier). Ukai (32), Takeda (35) and Washijō (77, now general director) are still with their clubs; Hibarida (52) coaches the national team. Pages: i0010, i0071, i0077–i0078, i0081, i0083, i0085, i0091–i0092, i0094–i0095, i0098, i0101, i0105–i0113, i0127, i0142, i0145, i0163, i0170, i0176.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0578 | Hinata, in Rio | Makes sleep, food and rest a habit; turns his run upward in the jump; reaches a ball where the hitter did not see him; loses by one set to two, consoles his partner and laughs, i0014–i0019, i0022–i0025, i0030–i0033, i0050, i0054 | Calls a ball out that drops inside (i0036–i0037); has “not at all” mastered sand and wind (i0055); the history of his care he tells nobody | ACTION and CONTEXT | 3; 4.1–4.3 |
+| HQ-CS-0579 | Hinata, in Sendai | “The me who has an upset stomach before a match no longer exists”; an unknown to the public, in the place of Barnes, receives serves; brings up Kageyama's first serve, scores twice, and reaches two balls of Romero and Hoshiumi, i0086, i0112–i0122, i0136–i0141, i0189–i0191, i0196–i0198 | Serves out (i0168–i0170); leaves a serve between himself and Sakusa (i0131); his return to Romero is turned into a point (i0177–i0180); that he lured the hitters is said by others only | ACTION; the purpose in defence is open | 3; 4.5–4.10; 9 |
+| HQ-CS-0580 | Hinata, his aim | In a talk of his school years: he cannot win alone, and wants to become someone who gets to the strong places, so that strong setters let him jump, i0079–i0080 | Names no setter | REVEALED | 4.4; 5 |
+| HQ-CS-0581 | Kageyama | Setter of the champions and of the national team, face of a curry advertisement; asks after Hinata's stomach, calls him “late” and “too soft”; smiles after losing a point; speaks English with Romero, i0066, i0073–i0075, i0086, i0113–i0114, i0123, i0163, i0171, i0201 | No word of trust or of missing anybody; in defence he loses a ball that he thought he had (i0160) | ACTION and CONTEXT | 4.4–4.10; 5 |
+| HQ-CS-0582 | Atsumu | Professional setter, ashamed of a joke that failed; “everybody except the first is last”; means to be able to say at eighty that he had more fun than anyone; sets Hinata first softly and then very fast, i0060, i0109, i0118, i0135–i0138 | Whether he serves his hitters or plays with them is not decided | REVEALED and ACTION | 4.3; 4.6; 4.7; 5 |
+| HQ-CS-0583 | Osamu | Owner of a shop that follows the team; in the second year of high school refused to let his choice be called a compromise, i0071, i0134–i0137 | In part two brothers' rivalry, in which each means to win | REVEALED: a choice, and not a failure | 3; 4.7; 5 |
+| HQ-CS-0584 | Tsukishima | Student with a post at a museum and a place in a second-division team; comes alone, answers Kageyama's entrance with “Hmph”, and explains the speed of the set, i0078–i0080, i0098, i0143 | Gives no reason for going on with volleyball | CONTEXT | 4.4; 4.5; 4.7; 9 |
+| HQ-CS-0585 | Yamaguchi, Yachi | Yamaguchi buys rice balls, is remembered for his serve, tells why Hinata chose the team, and draws the conclusion about the jump; Yachi shouts for Hinata and Kageyama, i0071, i0077–i0079, i0098, i0146 | None | CONTEXT | 4.4; 4.8 |
+| HQ-CS-0586 | Sawamura, Azumane, Sugawara | Meet with a loud greeting; the hall feels like yesterday; Sugawara is close to tears; Sawamura supposes that Hinata lured two hits, i0081–i0082, i0098, i0181, i0202–i0203 | “Unless it is my imagination” | CONTEXT and ACTION | 4.4; 4.5; 4.10; 5 |
+| HQ-CS-0587 | Tanaka and Kiyoko; Ennoshita, Kinoshita, Narita, Nishinoya | Married; the cry “still not used to it” comes from outside the picture; Ennoshita works and watches on the net; of Nishinoya only the name is heard, i0094–i0095 | How the marriage came about is not told | CONTEXT | 4.5 |
+| HQ-CS-0588 | Takeda, Ukai | Takeda is in tears before the match; Ukai explains the jump by trained force upward, and is not certain, i0085, i0143–i0146 | The sand is not named | ACTION | 4.8 |
+| HQ-CS-0589 | Washijō | Greets former pupils; grins at Hinata's jump; finds Ushijima's power polished still further, and agrees that he is cool, i0105–i0106, i0120, i0154–i0155 | What he expects of Hinata is not spoken of | ACTION: an open pleasure | 4.6; 4.8 |
+| HQ-CS-0590 | Ushijima, Hoshiumi | Ushijima announces calmly that he will win, and smiles when his old answer is used; Hoshiumi has waited for Hinata, beats him by nine millimetres and takes the cheers meant for Bokuto, i0083, i0089–i0090, i0126, i0150–i0153 | The nine millimetres are a joke at his cost | ACTION | 4.4; 4.5; 4.7; 4.8 |
+| HQ-CS-0591 | Bokuto, Sakusa | Bokuto demands that the whole hall take his side; Sakusa asks about vaccination, is frank to his setter, and hits a ball with a spin that nobody likes to receive, i0061, i0092–i0093, i0148–i0149, i0158–i0162, i0171 | None | CONTEXT | 3; 4.5; 4.8 |
+| HQ-CS-0592 | Romero | A star whom the players watched as children; serves, hits with his back to the net, turns a ball aimed at him into a point; knows Hinata from his son's videos, i0131, i0165, i0174–i0180, i0201 | His tip and, it may be, Hoshiumi's hit go where Hinata comes | CONTEXT | 4.9; 4.10; 5 |
+| HQ-CS-0593 | Kenma | Pays for Hinata's stay without giving a reason, and will stop when it gets boring; enjoys both the plan against Romero and Romero's answer, i0010–i0012, i0178–i0180 | Says nothing about playing himself | CONTEXT | 3; 4.1; 4.9; 9 |
+| HQ-CS-0594 | Akaashi, Udai | Akaashi had wanted literature and edits manga; Udai's series is about to end; both watch together, i0127, i0141, i0158–i0161 | Neither speaks of his own time as a player | CONTEXT | 4.7; 8 |
+| HQ-CS-0595 | Santana, Nice, Lucio, Pedro | Santana plays for a living and sets with his fingers at the last ball to give a better set; Nice proposes to him after the defeat; Lucio reads Hinata's care and his defence; Pedro knows his plan, i0013–i0019, i0032–i0033, i0048–i0052, i0058 | Santana calls himself useless at the decisive moment | ACTION | 4.1–4.3; 5 |
+| HQ-CS-0596 | Kindaichi and Kunimi; Hirugami Sachirō | The two find Kageyama's smile after an error worth a remark; Hirugami studies veterinary medicine and will watch the recording later, i0098, i0163 | None | CONTEXT | 4.5; 4.8 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0604 | Hinata ↔ Kageyama (updates 0585) | Meet as opponents; tease each other; Hinata tells him that his old self no longer exists, and Kageyama thinks the like of himself, unheard; a handshake with two smiles; “you're late”, “too soft”; no word of trust | i0073–i0076, i0086–i0087, i0102–i0103, i0114, i0123, i0171, i0201 | 4.4–4.6; 5 |
+| HQ-REL-0605 | Hinata → Tsukishima (updates 0572) | Tells him, among insults, why he goes to the beach; Tsukishima's answer is not shown | i0079–i0080 | 4.4; 5 |
+| HQ-REL-0606 | Atsumu ↔ Hinata (updates 0578) | “Our hitter”; the promise of a set is kept twice; Hinata defends his serve against the ranking and is shouted down | i0087, i0109, i0118, i0135–i0138, i0143 | 4.5–4.7; 5 |
+| HQ-REL-0607 | Atsumu ↔ Kageyama (updates 0562) | One says “ours” to the other, who says that he only bought the fight; a look and a smile through the net | i0087, i0143 | 4.5; 4.7 |
+| HQ-REL-0608 | Atsumu ↔ Osamu (updates 0597) | A quarrel over whose way is the success, put off until they are eighty; the look to the stall before the fast set | i0129–i0130, i0133–i0137 | 4.7; 5 |
+| HQ-REL-0609 | Kenma → Hinata (updates 0595) | Sponsors him for no special reason, until it gets boring | i0009–i0012 | 4.1 |
+| HQ-REL-0610 | Santana ↔ Hinata (updates 0602) | The one wants to play a little longer and to give a better set; the other calls him a man who can take the risk at the decisive moment | i0043, i0048–i0051 | 4.2; 4.3 |
+| HQ-REL-0611 | Lucio, Pedro → Hinata (updates 0601) | The one wonders what made him so careful, and explains his defence; the other looks for telepaths and tells of his plan | i0017–i0019, i0032–i0033, i0058 | 4.1–4.3 |
+| HQ-REL-0612 | Nice ↔ Santana; Nice → Hinata | Loves him in victory and defeat, and proposes; thanks Hinata for Santana's happiness | i0052–i0053 | 4.3 |
+| HQ-REL-0613 | Ushijima ↔ Hinata (updates 0350) | Names him in full and will take the win; remembers the question of the camp and its answer | i0089, i0126 | 4.5; 4.7 |
+| HQ-REL-0614 | Hoshiumi → Hinata (updates 0567) | The waiting is over; has looked up his height; “damn”, with a grin | i0083, i0089–i0090, i0120 | 4.4–4.6 |
+| HQ-REL-0615 | Romero → Hinata; → Kageyama | Asks himself who the new one is, then knows the “Ninja Shoyo” of his son's videos; pats the setter's head and calls him Tobio | i0123, i0181, i0201 | 4.6; 4.9; 4.10 |
+| HQ-REL-0616 | Sawamura → Hinata (updates 0588) | “At last he has made a decoy of himself by himself” | i0202–i0203 | 4.10; 9 |
+| HQ-REL-0617 | Washijō → Ushijima; Terano ↔ Washijō | Praises his power; agrees with her that he is cool | i0154–i0155 | 4.8 |
+| HQ-REL-0618 | Tanaka ↔ Kiyoko (updates 0590) | Married; she carries his name | i0094 | 4.5 |
+| HQ-REL-0619 | Kunimi, Kindaichi → Kageyama (updates 0345, 0344) | Notice that he laughs after an error | i0163 | 4.8 |
+| HQ-REL-0620 | Sakusa → Ushijima (updates 0331) | After last year's beating at a tournament he will not lose today; the other wishes him luck | i0093 | 4.5 |
+| HQ-REL-0621 | Akaashi ↔ Udai | Editor and artist; they watch together | i0127, i0158–i0161 | 4.7; 4.8 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0517 | 磨く (“polish”), ピカピカ (“shining”), 磨きがかかる (“be polished”) | Title; Santana of a beloved car and of himself; Washijō of Ushijima | i0006, i0016, i0051, i0154 | 4.1; 4.3; 6 |
+| HQ-L-0518 | 仕事, 趣味, 生活 (“work”, “hobby”, “daily life”), 努力 (“effort”) | Santana and Hinata look for the word for playing | i0015–i0016 | 3; 4.1 |
+| HQ-L-0519 | 見せる, 仕向ける (“let see”, “bring to do”) | Lucio of Hinata's defence; the second again in Hinata's thought of the opponents | i0032, i0039, i0202 | 4.2; 4.10 |
+| HQ-L-0520 | 誘う (“invite, lure”), とうとう (“at last”) | Sawamura, of Hinata | i0202–i0203 | 4.10 |
+| HQ-L-0521 | 最強の囮・2 (“The Strongest Decoy, 2”), 自分で自分を囮にした (“made a decoy of himself by himself”) | Title over Hinata on the sand; Sawamura (extends HQ-L-0488) | i0186, i0203 | 3; 4.10; 6 |
+| HQ-L-0522 | ラスボス (“last boss”) | Title beside Kageyama's face; no character says it | i0076 | 4.4 |
+| HQ-L-0523 | 妖怪 (“monster, goblin”), 妖怪世代, read モンスタージェネレーション | The commentator of three school years; Atsumu of his team (extends HQ-L-0288) | i0107, i0135 | 4.5; 4.7 |
+| HQ-L-0524 | 跳ばしてもらう, 飛ばしてもらう (“be let jump”, “be let fly”) | Hinata of strong setters, with two signs | i0080, i0142 | 4.4; 6 |
+| HQ-L-0525 | 成功者, 妥協 (“the successful one”, “compromise”) | Osamu rejects both | i0134 | 3; 4.7 |
+| HQ-L-0526 | 手玉にとる (“twist round one's finger”) | Atsumu of his “monsters” | i0135 | 4.7; 5 |
+| HQ-L-0527 | 俺は居ない (“the me who … no longer exists”); 高3, read まえ (“before”) | Hinata to Kageyama; Kageyama in thought | i0086, i0114 | 4.5; 4.6; 5 |
+| HQ-L-0528 | 〝上〟へ (“‘upward’”) | Hinata on the sand; Ukai in the hall; earlier the gym, V25 i0093 | i0023, i0146 | 3; 4.1; 4.8 |
+| HQ-L-0529 | 次の攻撃の事だ (“of the next attack”) | Ushijima's answer to the question of V25 i0040 | i0126 | 3; 4.7 |
+| HQ-L-0530 | 来たぞ, おかえり, 遅え (“I'm here”, “welcome back”, “you're late”) | Hinata, his friends, Kageyama | i0123 | 4.6 |
+| HQ-L-0531 | 唯一無二 (“the only one”) | Hibarida: not being it may be good news for Hinata | i0142 | 4.7; 5 |
+| HQ-L-0532 | ニンジャ, 忍者, 仙人 (“ninja”, “hermit with magic powers”) | Nice, Lucio, Santana, Romero (extends HQ-L-0516) | i0033, i0191, i0201 | 4.2; 4.10 |
+| HQ-L-0533 | 1位以外全員ビリ (“everybody except the first is last”) | Atsumu | i0109 | 3; 4.6 |
+| HQ-L-0534 | 俺は今 (“I am now”) | Box beside Hinata's face; whose thought is open | i0182 | 4.9 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0132 | Hinata | Buys vegetables, sleeps eight hours, will not celebrate in advance | Care for himself as a habit, without an opponent present | i0014–i0019 |
+| HQ-O-0133 | Tsukishima and Yamaguchi | A pub, a garish shirt as a present, a question about an absent friend | Interest shown as unwillingness | i0078–i0079 |
+| HQ-O-0134 | Sawamura, Azumane, Sugawara | A greeting in public that one of them finds embarrassing | The old order of the three without volleyball | i0081 |
+| HQ-O-0135 | Osamu at his stall | Sells to strangers and old opponents | Courtesy at work beside the mockery for his brother | i0071, i0127, i0129 |
+| HQ-O-0136 | Hirugami Sachirō, Ennoshita | At work; one will watch later, the other on the net | The match is not the centre of everybody's day | i0095, i0098 |
+| HQ-O-0137 | Washijō and Terano | Two old people agree that a player is cool | Pleasure without judgement of use | i0155 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0129 | Atsumu (extends the rows before) | Shame, mockery, quarrel, declared aim, thought in setting | A calm talk about his hitters | NOT_ASSESSED for modelling |
+| HQ-MC-0130 | Osamu | Quarrel, work, silent looks | His judgement of the match | NOT_ASSESSED for modelling |
+| HQ-MC-0131 | Hinata (extends HQ-MC-0125) | Work, food, defeat, consolation, thought in the jump, the indoor game | His own account of his defence | NOT_ASSESSED for modelling |
+| HQ-MC-0132 | Kageyama | Teasing, play, advertisement, a foreign language | His daily life; his view of Hinata's years abroad | NOT_ASSESSED for modelling |
+| HQ-MC-0133 | Sawamura | Greeting, analysis as a spectator | His work | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V42;
+- Reading status: HQ-SUB-210, 216 and 219, printed in katakana only.
+- Persons, heading: **Persons** (numbers of the series HQ-SUB).
+- Karasuno, third-years: 008 清水潔子, Shimizu Kiyoko, manager, once a hurdler ¦
+- Itachiyama: Iizuna Tsukasa, captain, setter (V42 i0062), of Itachiyama ¦
+- Inarizaki: Riseki Heisuke, first-year, sent in to serve (V31 i0059); 176
+- Kamomedai: 212 Norikura Isao and 213 Tokura Liam, first-year, setter (V42 i0020); 210 Aaron Murphy, head coach (V41 i0007).
+- Rio, heading: ¦ Rio and Argentina (V42) ¦ 215 加藤ルシオ, Katō Lucio, former pupil of Shiratorizawa, Hinata's teacher on the beach (i0106); 216 Pedro, who shares his flat (i0109); 217 Heitor Santana, beach player (i0118); 221 Gabriel and Gino, beach players (i0159); 219 José Blanco, Argentine setter, then coach, Oikawa's model (V17 i0029, unnamed; i0148) ¦
+- Others: 220 (Handa Kōji, in Oikawa's memory); 064 is Natsu, Hinata's sister (V42 i0129).
+- Hinata → Kageyama, numbers: 0531, 0539, 0558, 0571, 0585) ¦ Sure of
+- Hinata → Kageyama: they part with “see you again” (V42 i0114), and later he sees him on a screen ¦
+- Kageyama → Hinata, numbers: 0501, 0539, 0558, 0570, 0585) ¦ Facts
+- Kageyama → Hinata: the threat of V10 i0037 is not withdrawn ¦
+- Tsukishima → Kageyama, Azumane: passes over the stopped Azumane out of anger at the blocker (V40 i0074), and later sends him a very high ball without a word (V40 i0080);
+- Sawamura, numbers: the pair (0166, 0588), Hinata (0575),
+- Sawamura: but looks forward to them (V42 i0070, i0075, i0089) ¦
+- Hinata ↔ Tsukishima, numbers: 0443, 0450, 0560, 0572), Tanaka
+- Hinata ↔ Tsukishima: will not lose to him in stamina (V41 i0127);
+- Akaashi and Bokuto: and weeps before him (V38 i0122); Bokuto
+- Shimizu and Tanaka: Shimizu (0415, 0590: she lets him carry her bag, V42 i0071),
+- Washijō, numbers: 0347, 0569, 0593); Anabara
+- Oikawa and Rio: Hinata ↔ Pedro (0601), his partners (0602), Gabriel and Gino (0603);
+- The twins: Kita ↔ the twins (0597) ¦
+- The twins, content: and the twins contradict (i0058–i0059) ¦
+- Hinata ↔ Kenma: 0507, 0595: a tablet lent unasked, V42 i0014), Lev
+- Sakusa, Miya, numbers: ¦ Sakusa (0331), Chigaya (0332), Miya (0333, 0346, 0379, 0387, 0403, 0447, 0454, 0562, 0578; with
+- Hoshiumi, numbers: ↔ Hinata 0514, 0535, 0567;
+- Atsumu: and crush the two before that (V33 i0075–i0076);
+- Hoshiumi: and waits for him (V41 i0111–i0112, i0174) ¦
+- Others, ties: Kiryū ↔ Bokuto, his old
+- Resting: (0023, 0024, 0094, 0217, 0220, 0330, 0344, 0345, 0410);
+- State at the end of V42: **State at the end of V42** (HQ-CS; the paragraph of the end of V41, with the states of the whole match and the places of earlier ones, stands word for word in the [V41–V45 partition](HQ_CHARACTER_LANGUAGE_V41_V45.md#moved-out-of-the-root-view-1)). *Karasuno at the defeat.* Azumane can admit a fear (0448), has made himself his ally (0534) and calls for the ball after a stop (0549); he finds nobody to blame for the last ball (0564). Tsukishima, at the end of his strength, gives up his place with a cramp and cannot finish his sentence at Sawamura's thanks (0548, 0566). Tanaka, who calls himself ordinary (0381), thinks “invincible” and scores against three (0565). Narita is stopped, set again and hits through; Yamaguchi scores with his first ball (0567). Nishinoya, once afraid (0400), claims the last ball (0565). Sawamura calls the defeat complete, thanks and looks forward (0564); Sugawara names another for a place he could have had (0563); Shimizu lets her bag be carried (0569). Takeda finds defeat no proof of weakness, Ukai wants to raise the limit (0568). Kageyama, who said that he does not get others' feelings (0312), says what this team is to him (0562). Hinata, 164.2 cm, reaching 333 cm (0283), would like to be called “the strongest decoy” and is lost for the match through a fever (0546); he follows it from the taxi and weeps (0560). *Afterwards.* Kageyama is a professional (0562); Yachi studies and tells of the others (0569); what the four third-years do is not said. Hinata goes through bad months in Rio, likes raising levels, is gladdest at a reception and thinks of sets by the next man's hit (0561); that it serves him indoors is not shown. *Nekoma*, beaten. Kenma finds the match fun, does not want it to end, and thanks Kuroo (0480, 0494). *Other teams.* Hoshiumi knows himself weak (0528), will not be buried in his team's evenness (0554), and scores the last point (0574); Hirugami plays unburdened (0535, 0553). Bokuto will be “simply an ace” (0502); Akaashi returns with “as always” (0503, 0508); Kiryū tells his team of a fear (0509). Kita keeps the body made by daily work and stops (0572); Sakusa refuses pity (0573); Udai accepts that he “perhaps made a monster” (0575). Washijō, who owned to an envy (0557), helps Hinata without calling his refusal wrong (0570). Oikawa, a setter in Argentina, finds volleyball fun again and will defeat everybody (0571).
+- Language, last row: (0506, 0511 to 0513, 0515) ¦ Whether beginning again stays fun; which name Hinata keeps ¦
+- Takeda and Ukai: blames himself for having limited Hinata, gives Kageyama a maxim and its limit, and lies to his grandfather about the match with Nekoma (V28 i0100; V33 i0124–i0125); two old men, a promise of boyhood (V33 i0109–i0115), at the end a hand toward a screen (V37 i0055) ¦
+- Kenma and Yamamoto: quarrelled with Yamamoto over 根性 (“guts”); Yaku and Nishinoya thank each other (V33 i0165), and Yaku fears him, untold (V36 i0106) ¦
+- Kageyama ↔ Tsukishima: From a granted wish to a refusal to adjust (V25 i0167–i0171) and a higher ball demanded in the match (V29 i0102–i0105); he owns that he overdid one (V36 i0138), and, told not to run away, gives the stopped ball again, in anger (V39 i0089–i0092); refuses
+- Kuroo and Tsukishima: Teachers of a rival; Kuroo calls himself his teacher, and is thanked (V34 i0020, i0048–i0049); Tsukishima thinks “I can't win”, and scores past him (V36 i0123–i0127);
+- Sugawara: Kageyama finds a set of his perfect and does not say so (V27 i0174); Sugawara infers that Kageyama does not doubt Azumane (V40 i0074); guilt for having overused Azumane; thinks of how often Hinata's receiving has saved the team (V35 i0156); names
+- Tanaka and Yamamoto: a hope refused before it is spoken, and her “disappointed in love” (V30 i0087), said to a companion; Yamamoto must beat Tanaka, his like, and Fukunaga (V35 i0073–i0076) ¦
+- Hirugami: Hirugami his dashing about useless (V38 i0191); later he sees in Hinata one who has long known his weakness (V41 i0091); Hirugami knows
+- HQ-CA-001: established for V01 to V42 only
+
+The sign ¦ stands for the border of a table cell.

@@ -140,3 +140,68 @@ Text of the current view at the end of V41, replaced there under `HQ-TX-0042`, w
 - HQ-VA-003: established for V01 to V41;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 43
+
+Arguments are in the [volume reading](../readings/HQ_COL_V43_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V43 unless marked V01 to V42.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0235 | i0102–i0103 (i0101) | One picture across the last opening of chapter 379: Kageyama and Hinata shake hands at the net, at the same height; the page before has two brown pictures of school days | The reader turns from a boy on the floor below another to two men who smile | None | 4.5; 7 |
+| HQ-VF-0236 | i0119–i0121 | A bare foot in sand stands between two pictures of running shoes on a hard floor; then the jump is one still figure across two pages, with nine upturned faces as its measure | The jump is tied to the sand by the drawing, without a word; he seems to stand in the air | That the sand is the cause is Hinata's own thought only on i0023 | 3; 4.6; 7 |
+| HQ-VF-0237 | i0032, i0197 | A plan from above shows the floor as a hitter knows it, on the beach for Lucio's explanation, in the hall for Hoshiumi's choice | The second rally can be read by the rule of the first | For Hinata's own thinking no plan, sight or label is drawn | 4.2; 4.10; 7 |
+| HQ-VF-0238 | i0196 | Names of tasks are lettered beside the men who perform them, seen past the hitter's face | The defence is shown as the hitter takes it in | One rally only | 4.10; 7 |
+| HQ-VF-0239 | i0133–i0137 | The twins' quarrel is laid into the rally for 2–2, between Atsumu's look and his set; within the quarrel stands a picture of the present team | The set answers the quarrel | That Osamu's face stands between the words of the set is a matter of layout | 4.7; 5 |
+| HQ-VF-0240 | i0178–i0179 | Romero's pass and run are drawn several times in one picture, with a blue and a black line | The eye follows a path | None | 4.9; 7 |
+| HQ-VF-0241 | i0071–i0176 against i0108–i0111 | Captions of one size and type for police, school, shop and first division; the line-ups have strips and epithets | The captions do not rank, the line-ups do | The captions may only satisfy curiosity about old characters | 3; 7; 8 |
+| HQ-VF-0242 | i0041–i0042, i0079–i0080, i0189–i0190, i0197–i0198 | A sentence or an action is cut by the turn of the page: “any ball, from any posture”, “cannot win alone” and the “but”, Romero's look and his tip, Hoshiumi's hit and Hinata's hands (extends HQ-VF-0228) | The turn carries the answer | Serial habit | 4.2; 4.4; 4.10 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0163 | i0039, i0060, i0140, i0182–i0183, i0192 | Boxes and balloons without a certain owner (HQ-D-0001) | Open; list in section 10 of the reading | 8; 9; 10 |
+| HQ-VR-0164 | i0114, i0134, i0136, i0163, i0178, i0190, i0196, i0202–i0203 | Another word as the reading beside characters: “before”, “those two”, “to croak”, “that fellow”, “good”, “feint”, “blowing it away” (extends HQ-VR-0159) | A selection | 6 |
+| HQ-VR-0165 | i0096, i0201, i0203 | English with a small Japanese rendering; announcements of the hall, then talk between Romero and Kageyama | The Rio chapters are printed in Japanese, apart from single words | 6 |
+| HQ-VR-0166 | i0080, i0142 | The same sentence with two signs for the verb, 跳 and 飛 | May be a slip | 6 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0110 | i0062–i0063 | Painted spread, half blue sky and half grey roof; the friends from Rio stand under the mountain in a picture of the Japanese team | The picture joins places that the story separates | 4.4 |
+| HQ-VC-0111 | i0010–i0012, i0045, i0074, i0078–i0080, i0082, i0126, i0134–i0135, i0142 | Blue or black between the panels, or brown pictures, or both together, for what is past (extends HQ-VC-0108) | No code: the past within one page may have both, and a comic or frightened face of the present also stands on dark blue (i0129–i0130) | 7 |
+| HQ-VC-0112 | i0008–i0054, i0119, i0186 | Pale sand against the orange floor; on i0119 both on one page | None | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0213 | i0074–i0075 (V41 i0173) | Four sentences of Kageyama's with their scenes; the last is drawn from behind him, where V41 had his face, and the next picture keeps the place of the viewer | The words are repeated, the picture is not a copy | 4.4 |
+| HQ-VX-0214 | i0023 (V25 i0092–i0093) | The reproach of the drifting jump, and the rule that followed it | The rule is older than the sand | 3; 4.1 |
+| HQ-VX-0215 | i0032 (V42 i0183) | Oikawa's advice on being seen, without its first half | None | 4.2 |
+| HQ-VX-0216 | i0082 (V21 i0174) | Three men in tears | It is the victory, not the last defeat | 4.4 |
+| HQ-VX-0217 | i0126 (V25 i0040) | The question to Ushijima returns, now with the answer | None | 4.7 |
+| HQ-VX-0218 | i0136–i0138, i0142 (V29 i0042–i0043, i0075) | The words of Atsumu's set to Osamu now go with a set to Hinata; Hibarida's remark returns without its last doubt | None | 4.7 |
+| HQ-VX-0219 | i0105, i0186 (V17 i0109; V05 i0189) | Two chapter titles with the sign ・2 | The decoy of V05 stood over Azumane | 4.6; 4.10; 6 |
+| HQ-VX-0220 | i0137, i0197 | A sight, white for the setter's aim and green for the hitter's (extends the line on the ring with four ticks) | The first is used for the meeting of hand and ball, the second for an empty corner | 4.7; 4.10; 7 |
+| HQ-VX-0221 | i0189 | Hinata is drawn twice, grey where he was and in colour where he is (extends HQ-VX-0210) | Shows a movement and not its purpose | 4.10; 10 |
+| HQ-VX-0222 | i0165, i0182 | Children before television sets open the chapter and return at its end above the faces on court | None | 4.9 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V42;
+- Gutters, numbers: 0087 to 0103, 0106, 0108; HQ-VF-0129, 0136)
+- Gutters, cases: and V42, where blue separates whole chapters of the past from a white present (i0086–i0087, i0102–i0108, i0111–i0115, i0121–i0194) ¦ No code:
+- Ring with four ticks: 0062, 0084, 0094, 0144; HQ-VR-0053) ¦ Round a ball, a gap, a body or the intended meeting of hand and ball; last V27 i0021–i0022, i0025 ¦
+- Facing pages, numbers: 0179, 0188, 0189, 0194, 0202, 0203, 0223; HQ-VX-0114)
+- Facing pages, cases: i0120–i0121, or the halves of one sentence, i0150–i0151, i0182–i0183 ¦ No one function ¦
+- Repeated picture, numbers: 0200, 0202, 0203, 0207 to 0209; HQ-VF-0111,
+- Repeated picture, cases: and the words of an unnamed man of V17, now with a name (i0151) ¦
+- Sentence at a page turn: 0216, 0220, 0221, 0228) ¦ In every volume;
+- Lettering without tail, numbers: 0147 to 0149, 0151, 0154, 0158; HQ-VF-0104,
+- Lettering without tail, cases: two boxes beside two faces, V42 i0040 ¦
+- Second figure, numbers: 0186, 0195, 0199, 0210; HQ-VF-0190)
+- Second figure, cases: V40 (i0048, i0101, i0127) and V42 (i0031, i0101, i0181, i0195–i0196), and at V40
+- HQ-VA-001: V01 to V42 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V42 (`HQ-TX-0001` to `HQ-TX-0042`);
+- HQ-VA-003: established for V01 to V42;
+
+The sign ¦ stands for the border of a table cell.
