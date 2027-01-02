@@ -1952,6 +1952,22 @@
       "catalog_note": "Japanese manga project for ベルサイユのばら, a historical shōjo work whose anime, film and stage adaptations are not supplied, analyzing character decisions and development, directed relationships, knowledge and disclosure, rank, title and court office, gender role and presentation, the history, people and events the pages depict and how the work frames court, monarchy, revolution and class, Japanese court, military and period register with French names in katakana, and shōjo page form, treating named history as page evidence never checked against the historical record, keeping adaptations, general historical knowledge and reception out of source evidence, and staying neutral about the work's politics."
     },
     {
+      "series_id": "the-tunnel-to-summer",
+      "stable_slug": "the-tunnel-to-summer",
+      "canonical_title": "The Tunnel to Summer, the Exit of Goodbyes / 夏へのトンネル、さよならの出口",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/the-tunnel-to-summer/",
+      "canonical_entrypoint": "series/the-tunnel-to-summer/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_TUNNEL_TO_SUMMER_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 夏へのトンネル、さよならの出口, analyzing character development, directed relationships, family and household context, narration, focalization and interiority, chronology and the tunnel as a place whose rules and any difference in elapsed time are recorded only as the text establishes them, Japanese register, and illustrations as bounded paratext, with age, consent and sensitive-content framing recorded only at the level of what the text frames, without importing adaptations, translations or the author's other works."
+    },
+    {
       "series_id": "the-window-of-orpheus",
       "stable_slug": "the-window-of-orpheus",
       "canonical_title": "The Window of Orpheus / オルフェウスの窓",
