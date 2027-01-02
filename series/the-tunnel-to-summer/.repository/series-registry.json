@@ -1,0 +1,16 @@
+{
+  "series_id": "the-tunnel-to-summer",
+  "stable_slug": "the-tunnel-to-summer",
+  "canonical_title": "The Tunnel to Summer, the Exit of Goodbyes / 夏へのトンネル、さよならの出口",
+  "media": [
+    "LIGHT_NOVEL"
+  ],
+  "repository_path": "series/the-tunnel-to-summer/",
+  "canonical_entrypoint": "series/the-tunnel-to-summer/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_TUNNEL_TO_SUMMER_BOOTSTRAP_20270102",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light-novel project for 夏へのトンネル、さよならの出口, analyzing character development, directed relationships, family and household context, narration, focalization and interiority, chronology and the tunnel as a place whose rules and any difference in elapsed time are recorded only as the text establishes them, Japanese register, and illustrations as bounded paratext, with age, consent and sensitive-content framing recorded only at the level of what the text frames, without importing adaptations, translations or the author's other works."
+}
