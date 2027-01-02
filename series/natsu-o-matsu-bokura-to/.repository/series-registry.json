@@ -1,0 +1,16 @@
+{
+  "series_id": "natsu-o-matsu-bokura-to",
+  "stable_slug": "natsu-o-matsu-bokura-to",
+  "canonical_title": "Natsu o Matsu Bokura to, Uchuuhikoushi no Hakkotsu Shitai / 夏を待つぼくらと、宇宙飛行士の白骨死体",
+  "media": [
+    "NOVEL"
+  ],
+  "repository_path": "series/natsu-o-matsu-bokura-to/",
+  "canonical_entrypoint": "series/natsu-o-matsu-bokura-to/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_NATSU_O_MATSU_BOKURA_TO_BOOTSTRAP_20270102",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese prose-novel project for the single supplied volume 夏を待つぼくらと、宇宙飛行士の白骨死体, analyzing character decisions and development, directed relationships, knowledge, disclosure and any investigative reasoning, chronology and time, narration and focalization, the handling of death and human remains, and Japanese register, without treating the title's wording, genre expectation, adaptations or outside summaries as source evidence."
+}
