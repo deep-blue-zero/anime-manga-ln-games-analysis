@@ -831,6 +831,22 @@
       "catalog_note": "Japanese manga project for Immoral analyzing character development, directed relationships, secrecy and disclosure, consent, power and in-story norms, Japanese address and register, and page form as edition evidence, under non-explicit content-handling rules and without importing outside synopses or genre expectations."
     },
     {
+      "series_id": "jk-haru-is-a-sex-worker-in-another-world",
+      "stable_slug": "jk-haru-is-a-sex-worker-in-another-world",
+      "canonical_title": "JK Haru Is a Sex Worker in Another World / ＪＫハルは異世界で娼婦になった",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/jk-haru-is-a-sex-worker-in-another-world/",
+      "canonical_entrypoint": "series/jk-haru-is-a-sex-worker-in-another-world/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_JK_HARU_IS_A_SEX_WORKER_IN_ANOTHER_WORLD_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for the complete edition of ＪＫハルは異世界で娼婦になった, with its summer and autumn volumes held as separately placed strands, analyzing character development, directed relationships, movement between worlds, work, money and institutions as the text establishes them, narration, ruby and illustrations, and Japanese register, under a binding content gate for age and consent framing and sexual content handling, without importing adaptations, earlier editions or translations."
+    },
+    {
       "series_id": "kaidanto",
       "stable_slug": "kaidanto",
       "canonical_title": "Kaidanto / いなくなれ、群青",
