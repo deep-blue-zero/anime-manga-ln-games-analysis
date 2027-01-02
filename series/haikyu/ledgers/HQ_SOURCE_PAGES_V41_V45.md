@@ -171,3 +171,41 @@ Text of the current view at the end of V43, replaced there under `HQ-TX-0044`, w
 - HQ-SG-004: and for V02 to V43 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 45
+
+Arguments are in the [volume reading](../readings/HQ_COL_V45_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V45 unless marked V01 to V44.
+
+Witness HQ-WV-0045: identity VERIFIED, admission ADMITTED, SHA-256 `0fef8988dcaa91d36d7cec1c20ea6aeb9fee527be840ea16bf5e02e082c4a0ee`, 264,602,323 bytes, all 229 images inspected on 2027-01-02 by the principal, the specialist and the reviewer. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0622 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Hinata and Kageyama in the shirts of their clubs; title page: the same picture in the shirts of Karasuno |
+| HQ-PG-0623 | i0007–i0025 | Chapter 394 「幸運な我ら」 (“Lucky Us”) | REVIEWED_MATERIAL | Third set, to 22–21; Sakusa |
+| HQ-PG-0624 | i0027–i0045 | Chapter 395 「幸運な我ら・2」 (“Lucky Us, 2”) | REVIEWED_MATERIAL | To 24–23; Ushijima |
+| HQ-PG-0625 | i0047–i0049, i0051–i0069 | Chapter 396 「空腹・2」 (“Empty Stomach, 2”) | REVIEWED_MATERIAL | i0047–i0049 result of a readers' vote, with the title; to 25–23, and the first serve of the fourth set |
+| HQ-PG-0626 | i0071–i0089 | Chapter 397 「つづきからはじめる」 (“Start from Where You Left Off”) | REVIEWED_MATERIAL | Fourth set, to 11–9 |
+| HQ-PG-0627 | i0090–i0107 | Chapter 398 「遠きに行くは必ず邇きよりす」 (“Who Would Go Far Must Begin Close By”) | REVIEWED_MATERIAL | One reception and its explanation; the board shows 13–11 |
+| HQ-PG-0628 | i0109–i0127 | Chapter 399 「化身」 (“Incarnation”) | REVIEWED_MATERIAL | To 18–18 |
+| HQ-PG-0629 | i0129–i0147 | Chapter 400 「妖怪大戦争・2」 (“The Great War of Monsters, 2”) | REVIEWED_MATERIAL | To 25–24 |
+| HQ-PG-0630 | i0148–i0177 | Chapter 401 「約束」 (“Promise”) | REVIEWED_MATERIAL | i0150–i0151 painted; 26–24 and the end of the match; i0176–i0177 in 2021 |
+| HQ-PG-0631 | i0178–i0217, i0221–i0223 | Last chapter 「挑戦者たち」 (“The Challengers”) | REVIEWED_MATERIAL | i0179–i0181 painted; the title is printed on i0223 only; the story ends at i0223, behind thanks and imprint |
+| HQ-PG-0632 | i0026, i0046, i0070, i0108 | Sketches: Iizuna and the dogs, Oikawa and a photograph, the team on the beach; profiles of Heiwajima and Inunaki (i0070) | REVIEWED_MATERIAL | Extras |
+| HQ-PG-0633 | i0218–i0220 | The author's thanks, dated 2020.11, and the imprint | REVIEWED_MATERIAL | They stand before the last three pages of the story |
+| HQ-PG-0634 | i0050, i0128, i0224 | Logo pages | NO_MATERIAL_ADDITION |  |
+| HQ-PG-0635 | i0225–i0229 | Credits, cover, flaps and boards of the printed book | REVIEWED_MATERIAL | Not evidence for the story |
+
+No duplicate by file digest, no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the imprint i0220 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V44, replaced there under `HQ-TX-0045`, word for word, with links adapted to this folder.
+
+- Inventory: ¦ HQ-COL-V45 ¦ Main colour V45 ¦ Main candidate ¦
+- Table of volumes: ¦ HQ-COL-V41 to V44 ¦ HQ-WV-0041 to 0044 ¦ ADMITTED; all images inspected: V41 189 (01-02), V42 205 (01-02), V43 211 (01-02), V44 195 (01-02) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0041` to `HQ-TX-0044`) ¦
+- Chapters: V44 385 to 393. Pages of chapters,
+- HQ-SG-002: HQ-SG-002 is narrowed for V01 to V44.
+- HQ-SG-002, pages: V44 i0002, i0191).
+- HQ-SG-004: and for V02 to V44 without exception
+
+The sign ¦ stands for the border of a table cell.

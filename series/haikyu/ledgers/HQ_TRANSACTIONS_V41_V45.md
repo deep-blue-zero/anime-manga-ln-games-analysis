@@ -246,3 +246,61 @@ Text of the current view at the end of V43, replaced there under `HQ-TX-0044`, w
 - HQ-DEP-A004: evidence complete for V01 to V43 only
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 45
+
+Arguments are in the [volume reading](../readings/HQ_COL_V45_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V45 unless marked V01 to V44.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0045 | HQ-COL-V45 / HQ-WV-0045 | 2027-01-02 | ACCEPTED |
+
+### Record of transaction 0045
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V44 (`HQ-TX-0044`). Exit: end of V45, i0223 for the story and i0229 for the volume. Chapters 394 to 401 and the last chapter |
+| Principal | All 229 page images, the story pages from i0006 on as enlarged facing pairs, and i0006 to i0229 a second time for actions and names; six forecasts frozen before exposure; wrote the reading and the registers. After the review the pages were opened again in enlarged sheets. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V41_V45.md) |
+| Collective-action specialist | All 229 images, partly as composites and partly as facing pairs at full page size, with enlarged single pages; the list, and the pages read at composite size only, are in the packet |
+| Critical reviewer | All 229 images as 115 composites in stage 1, with enlarged pages; then the draft, the freeze, the log and the specialist packet, with pages reopened for the findings, and single pages of earlier volumes |
+| Independence | Specialist packet and the reviewer's observations of stage 1 were written before either saw the draft. The reviewer did not open the principal's notes. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, thirteen major and thirty-two minor findings; forty-two of 129 sampled passages needed a correction. The thirteen major ones were each confirmed on reopened pages before the text was changed; they are listed in section 10 of the reading and in HQ-R-0670. Of the minor ones thirty are adopted. Not followed: the locators proposed for i0204 and i0205 and for the boy on the bicycle (i0215); in part only, that Ennoshita's occupation is not printed, since it is in V43 (i0095). One observation of stage 1 is corrected: the man who thinks of pressure at i0055 is Ukai and not Heiwajima. Specialist, two points not followed: Kageyama as speaker at i0156, and Hinata as caller of both forms of Bokuto's name at i0146 |
+| New claims | None. Two new versions: HQ-C-0040.v16, limited to the match with Kamomedai and lowered; HQ-C-0065.v8, blanket withdrawal after Rio lifted, dormant again (HQ-R-0658, HQ-R-0659). Two proposals are kept as accounts of the reading (HQ-R-0669) |
+| Corrected after the review | Not contained in the draft that the reviewer read: the fifth account; sections 9, 10 and 11 as rewritten; passages in sections 1 to 8; all rows of this volume and the changes of the root registers. Changed statements of the reading are listed with their old wording in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2027-01-02, ACCEPT_WITH_LISTED_FIXES: 13 fixes. Sample of 80 passages, 60 of them not among the 129 of stage 2 and 22 from the late changes: 76 right, three wrong in an act, a count or an order (i0061, i0175, i0200–i0201), which is the limit, and one wrong in what a speaker says (i0036). All 38 rows of the action partition were compared with reopened pages: one wrong (HQ-A-0886). Of 31 other rows none was wrong. All thirteen major findings of stage 2 are settled; on the six points where the principal had not followed the reviewer or the specialist, the reviewer found the principal right. Not checked: partition rows outside the sample, the cover, and some pages of earlier volumes cited in section 11 and in the row of HQ-C-0040.v16. The coordinator opened i0060–i0061, i0174–i0175, i0186–i0187 and i0200–i0201, which bear the reviewer out, and compared the principal's checking log with the tool record: its lines follow their pages, but two of them sum up many sheets each (125 image views in all). All fixes are entered. Since the sample stands at the limit, further single errors of this kind in the unsampled sentences of sections 2 and 4 are to be expected |
+| Outputs | The reading 1.0; the sections on volume 45 in the six partitions for V41 to V45; current views of the six root registers |
+| Retrieval check | After the review sections 2 and 4 to 8 were compared sentence by sentence with enlarged pages, with persons and speakers in a second pass. All rows of the action partition and the rows on identities, states, ties, expressions and ordinary controls were compared with reopened pages after they had been written; of the other rows those named in the working file `action_check.md`, the rest with the compared reading. Not compared: what the last line of that file names, and page locators of earlier volumes in wordings taken over from former versions. The root entries were read against their former wording |
+| Editorial check (contract 15.6) | Sample: the whole text. Two persons are newly entered (HQ-SUB-243, HQ-SUB-244); official spelling: check deferred; the main volumes are finished, sources to be settled. SOURCE_REQUIRED_ANONYMITY: the commentators of 2018 and 2021, fans, the boy on the bicycle. Not read: one name on a Japanese shirt (i0189), and a Canadian name beginning with Wise- (i0189–i0191). AMBIGUOUS_REFERENT left and marked: the speakers listed in section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation; notes on translation stand in section 6 |
+| Disclosures | The principal knows the series in outline from outside this run, its ending included; section 1 of the reading and the freeze say so. Nothing known in that way is used |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0171), HQ-D-0002, HQ-D-0003, HQ-D-0005, HQ-D-0006 and HQ-D-0008; HQ-DEP-0016; HQ-DEP-0033; the twenty-four questions of section 11; the identifications left open in sections 8 and 10. None blocks acceptance |
+| Early checkpoint | Not needed; the regular checkpoint follows directly. Put to it: whether the word “nobody” in HQ-C-0045 still gives a fair picture, and the two clearer tests proposed in V44 (HQ-C-0018, HQ-C-0043) |
+| Next operation | Checkpoint 09 (`HQ-CP-09`), which also freezes the main volumes |
+
+### Character qualification
+
+No row is added and no outcome changes here; reassessment is left to checkpoint 09. Kageyama (HQ-RG-0185) gains a reason for his post, a wish to go on, an invitation and a word on Hinata to a third person (i0124–i0127, i0172–i0173, i0198); an ordinary day is still missing. Hinata (HQ-RG-0184) gains his order of attention before a reception and two states after the match, in 2021 and 2022 (i0094–i0099, i0200–i0205, i0222–i0223). The relationship study of the two (HQ-RG-0188) has the meeting under the net, the tally, a request with a condition and the last exchange (i0164–i0166, i0205, i0216–i0217, i0223). Ushijima (HQ-RG-0089) is shown in doubt, decision and thanks (i0027–i0045); Tendō (HQ-RG-0090), Iwaizumi (HQ-RG-0069) and Oikawa (HQ-RG-0033) in later life (i0028–i0036, i0183–i0184, i0195–i0197). Sakusa and Komori (in HQ-RG-0108) gain most among the deferred subjects: a childhood, a judgement on others and a wish (i0012–i0025). Hoshiumi (HQ-RG-0172), Kindaichi with Kunimi (HQ-RG-0123), Amanai (HQ-RG-0144), Kuroo (HQ-RG-0178), Bokuto (HQ-RG-0174) with Akaashi (HQ-RG-0173), the Miya twins (HQ-RG-0153), Kita (HQ-RG-0154) and Tsukishima (HQ-RG-0186) have single scenes.
+
+### Dependencies
+
+HQ-DEP-0032 is RESOLVED_WITH_ROUTE to HQ-DEP-0033: its trigger is met by HQ-C-0040.v16 and HQ-C-0065.v8, and no portrait or study had been written from the old versions. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 to 8 of V45 have been compared sentence by sentence.
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0033 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v17, HQ-C-0018.v10, HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0040.v16, HQ-C-0045.v6, HQ-C-0047.v13, HQ-C-0067.v2, HQ-C-0074.v1; settled HQ-C-0048.v8, HQ-C-0051.v1; dormant HQ-C-0014.v15, HQ-C-0033.v2, HQ-C-0039.v2, HQ-C-0041.v2, HQ-C-0043.v2, HQ-C-0054.v1, HQ-C-0056.v5, HQ-C-0058.v5, HQ-C-0060.v5, HQ-C-0062.v3, HQ-C-0063.v2, HQ-C-0065.v8, HQ-C-0072.v3 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0187; relationship study HQ-RG-0188; HQ-D-0005 | A new version of any of these claims | Principal of checkpoint 09 | OPEN |
+
+### Moved out of the root view
+
+Text of the current view at the end of V44, replaced there under `HQ-TX-0045`, word for word, with links adapted to this folder.
+
+- Last transaction: ¦ Last transaction ¦ `HQ-TX-0044`, HQ-COL-V44;
+- Readings: [Volume 44](../readings/HQ_COL_V44_READING.md), 1.0 ¦
+- Character qualification, evidence: evidence has grown, in V44, for Kageyama (a childhood and a loss), Bokuto, Akaashi,
+- Debts, dependency: HQ-DEP-0032, which takes the place of HQ-DEP-0031;
+- Debts, names: the comparison of names with official spellings, deferred until the main volumes are finished ¦
+- Next: ¦ Next ¦ HQ-COL-V45, after an accepting verdict on HQ-COL-V44 (`HQ-TX-0044`) ¦
+- H2: 44 of 45 volumes accepted (8746 of 8,975 images)
+- HQ-DEP-A004: evidence complete for V01 to V44 only
+
+The sign ¦ stands for the border of a table cell.

@@ -275,3 +275,82 @@ Text of the current view at the end of V43, replaced there under `HQ-TX-0044`, w
 - HQ-VA-003: Facing pages and page turns established for V01 to V43;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 45
+
+Arguments are in the [volume reading](../readings/HQ_COL_V45_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V45 unless marked V01 to V44.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0252 | i0055 | One thought hangs on seven faces in small panels | They take the cry in the same way, and five of them smile | Hinata has lived in Rio; whether he shares the ignorance of the language is open (HQ-D-0001) | 4.3; 8 |
+| HQ-VF-0253 | i0067–i0068 | Atsumu's serve is struck before the turn and lands after it | The turn holds the ball in the air | Serial habit | 7 |
+| HQ-VF-0254 | i0095–i0097 | A list of things to watch is half covered by the sound of waves; after the turn the net stands on a beach | The reader enters Hinata's attention | A sketch gives the explanation as a joke (i0108) | 4.5; 7 |
+| HQ-VF-0255 | i0098–i0099 | The reception without lettering except for a quiet sound | What the match has waited for happens in silence | None | 4.5; 7 |
+| HQ-VF-0256 | i0149–i0151 | The grandfather's sentence under a picture of the first match; after the turn a painted double page without speech, with the title “Promise” | The two are shown as what was promised | No voice says so; another promise may be meant | 3; 4.8; 7 |
+| HQ-VF-0257 | i0156–i0157 | Hinata's run along the whole net drawn in four positions, three of them in one picture | One movement is measured by eye (compare HQ-VF-0243) | None | 4.8 |
+| HQ-VF-0258 | i0179–i0181 | A painted double page with the teams of the school years in one old hall | A gathering outside the story | No date, no speaker; not evidence that it took place | 4.9 |
+| HQ-VF-0259 | i0206–i0213 | The definition of volleyball from the beginning of V01 runs in boxes under one rally; two pages of it lie over pictures of earlier persons | “Connect” gains the sense of handing on | The persons are chosen by the narrator; this proves no cause | 3; 4.9; 6 |
+| HQ-VF-0260 | i0212–i0213 | Kageyama sets, Hinata strikes past two blockers; of the Japanese side only these two are drawn | The page looks at the pair alone | It may leave runners out (HQ-C-0040) | 4.9; 9 |
+| HQ-VF-0261 | i0216–i0223 | Two fists, then thanks and imprint, then shoes, Rome and the last exchange | The story goes on after its apparent end | No reason for the order is printed; i0216 and i0217 are not followed by a result | 4.9; 7 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0171 | i0037, i0044, i0055, i0093, i0103, i0115, i0127, i0141, i0146, i0157, i0179 | Words without a certain owner (HQ-D-0001) | Open | 4; 8; 9 |
+| HQ-VR-0172 | i0038, i0045, i0061, i0083, i0101, i0115, i0129, i0141 | Another word as the reading beside characters: “it”, “gift”, the second ball, “he”, “this fellow”, “over here”, “here” (extends HQ-VR-0168) | A selection | 6 |
+| HQ-VR-0173 | i0054, i0166–i0167, i0208 | Lines in Portuguese and Spanish with a Japanese gloss | Translated from the gloss | 4.3; 4.8 |
+| HQ-VR-0174 | i0223 | One last balloon with two tails: both say that they will win | None | 4.9; 6 |
+| HQ-VR-0175 | i0071 | The chapter title set like a line in a game menu | None | 4.4 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0116 | i0007, i0013–i0021, i0027–i0036, i0045, i0105 | Dark blue between the panels for what lies outside the running match (extends HQ-VC-0113) | No code: blue also lies behind an explanation during play (i0042); memories stand on dark brown or black (i0084, i0087, i0104) or on white (i0117–i0121); 2021 and 2022 are told on white | 7 |
+| HQ-VC-0117 | i0150–i0151, i0179–i0181 | Painted pages among digitally coloured ones | Whether the author coloured them is not said (HQ-SG-002) | 4.8; 4.9; 7 |
+| HQ-VC-0118 | i0065 | Washijō's sentence in a blue-violet balloon, that of Atsumu's brother in a red one, both beside Hinata | The tint separates two speakers of the past; it belongs to no person | 4.3 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0235 | i0123, i0133, i0134, i0139, i0141, i0147, i0170, i0196 | Banners of school teams beside former players, eight times: Hoshiumi, Sakusa, Bokuto, Ushijima, Atsumu, Hinata, Kuroo, Oikawa | They hang in no hall of the present; Kageyama has none | 7 |
+| HQ-VX-0236 | i0142 | In Hinata's eye a hand before a raised block (extends HQ-VX-0198) | No aim is named; whether the ball touches the hand is open | 4.7; 10 |
+| HQ-VX-0237 | i0087 (V21 i0149–i0150); i0094–i0095 (V20 i0165) | Ushijima's hit that threw Hinata down, and his wish to crush him | This time the second ball is received | 4.4; 4.5 |
+| HQ-VX-0238 | i0085 (V41 i0174); i0104 (V41 i0167) | Hoshiumi's “I am waiting for you”, Takeda's “this moment, too” | The second had another purpose at its first place | 4.4; 4.5 |
+| HQ-VX-0239 | i0118, i0149 (V44 i0061–i0062) | The grandfather's promise of matches and of somebody stronger | No voice joins it to Hinata | 3; 4.6; 4.8 |
+| HQ-VX-0240 | i0065 (V25 i0063–i0064; V32 i0087) | Washijō on hunger, Osamu on eating, over Hinata | Hinata has not heard the first | 4.3 |
+| HQ-VX-0241 | i0140–i0142 (V33 i0056–i0062) | The quick from the back row, once played by the twins against Karasuno | No voice names the older attack; Osamu, who had played it, finds the moment a matter of course | 4.7 |
+| HQ-VX-0242 | i0164 (V24 i0015; V43 i0074) | “I'm going on ahead”, now answered | None | 4.8 |
+| HQ-VX-0243 | i0205 (V01 i0114–i0115) | Tosses depend on reception | Then a refusal, now a condition | 4.9 |
+| HQ-VX-0244 | i0203–i0204 (V42 i0064–i0066) | Hibarida's address to the defeated, with “today” in place of “tomorrow” | His face is beside the words; the first box has no owner | 3; 4.9 |
+| HQ-VX-0245 | i0206–i0212, i0215, i0221 (V01 i0005, i0009) | The definition of volleyball, a boy on a bicycle before a television, two shoes | The boy is another | 4.9 |
+| HQ-VX-0246 | i0156–i0157 (V07 i0161) | “The width of the court”, “to the full” | The speaker of the second part is open | 4.8; 8 |
+| HQ-VX-0247 | i0027, i0048–i0049, i0129 | Three chapter titles with the sign ・2 (extends HQ-VX-0232) | The first repeats the title of the chapter before; the two others take up chapters 219 (V25 i0047) and 379 (V43 i0085) | 1 |
+| HQ-VX-0248 | i0141 | A ring with four ticks in the air where Hinata's hand and Atsumu's set are to meet (extends HQ-VX-0234) | Round a meeting, as at V43 i0137, and not round an aim; other pages of V45 were not searched for it | 4.7 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V44, replaced there under `HQ-TX-0045`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V44;
+- Table, heading: ¦ Feature to test in later volumes ¦ Pattern so far ¦ Caution ¦
+- Pupil, numbers: 0181, 0183, 0194, 0198) ¦
+- Pupil, cases: in V41 the net (i0084) and the ball (i0149) ¦
+- Close view of an eye, cases: alone before a raised block, eight times in official matches, of which five bring a point (HQ-VF-0219, 0224) ¦
+- Gutters, numbers: 0087 to 0103, 0106, 0108, 0111, 0113;
+- Gutters, cases: and V44 (i0052–i0067, i0129–i0131, i0158–i0161) ¦
+- Gutters, caution: and behind the rest of a time-out, V44 i0101;
+- Ring, numbers: 0144, 0220, 0234; HQ-VR-0053) ¦
+- Ring, cases: and i0181–i0182, on a blocker's hand ¦
+- Banners, numbers: 0180, 0185, 0188; HQ-VF-0061, 0086) ¦
+- Banners, cases: and broken on the cover of V36 ¦
+- Facing pages, numbers: 0223, 0235, 0243; HQ-VX-0114) ¦
+- Facing pages, cases: and a run drawn three times (i0010–i0011) ¦
+- Repeated picture, numbers: 0223 to 0227, 0229 to 0233;
+- Repeated picture, cases: and a sentence of V40 divided between two speakers (i0047–i0049) ¦
+- Page turn, numbers: 0244, 0245, 0249) ¦
+- Page turn, cases: a single “of” that leads twenty-one years back, V44 i0051–i0052 ¦
+- Lettering, numbers: 0163, 0167, 0170; HQ-VF-0104, 0182, 0191, 0209, 0211, 0217, 0226, 0248) ¦
+- Lettering, cases: one question halved between the twins, V44 i0127 ¦
+- HQ-VA-001: V01 to V44 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V44 (`HQ-TX-0001` to `HQ-TX-0044`); OPEN beyond ¦
+- HQ-VA-003: Facing pages and page turns established for V01 to V44;
+
+The sign ¦ stands for the border of a table cell.
