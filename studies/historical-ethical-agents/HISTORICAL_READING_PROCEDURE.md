@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-READING
 artifact_type: assessment_protocol
 scope: READINGS_IN_WORDS_WITHOUT_NUMBERS
 generation: HEA-V1
-version: "0.5"
+version: "0.6"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -52,7 +52,7 @@ A program copies as much of it as possible from the ledger. In the trial every e
 
 It leaves out the dossier's own summary of the person and its rival, opposing interpretations, grades of evidence, scores of any kind, and the fact that a row is inherited.
 
-**The claims are tested before the packet is closed.** Two contexts open every claim of the packet at its sources, and neither knows what the other found. A third compares their notes there and corrects in the ledger what would mislead, and one more reads the corrections. This is needed because in the last random sample of the closed dossiers 8 of 69 claims would have misled a reader ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)).
+**The claims are tested before the packet is closed.** Two contexts open every claim of the packet at its sources, and neither knows what the other found. A third compares their notes there and corrects in the ledger what would mislead, and one more reads the corrections. What that reader words is read by another. This is needed because in the last random sample of the closed dossiers 8 of 69 claims would have misled a reader, and in the first two dossiers tested in this way 40 of 123 and 4 of 74 ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#6-what-did-the-test-before-use-find)).
 
 ## 4. The order of the text
 

@@ -131,6 +131,8 @@ In the second random test 8 of 69 claims would still have misled a reader. That 
 
 **Why the first.** A full round would spend most of its work on claims that nobody may ever use, and every correction is new wording that can be wrong in its turn. Testing the claims of one person just before they are used puts the work where a fault would do harm. Meanwhile a reader of the published dossiers has to expect that about one claim in nine misleads in some point. An owner who finds that too many for the public should choose the third or the fourth option, and before D4.
 
+**Added on 2 January 2027, after the answer.** The first test before use found more than this page had led the owner to expect. On Hitler 40 of 123 claims would have misled, one in three, and on Ashoka 4 of 74, one in eighteen. One claim in nine is thus an average, and a dossier on a modern ruler may be much worse ([tests of the checks](TESTS_OF_THE_CHECKS.md#6-what-did-the-test-before-use-find)). The test also cost more: 24 sessions for Hitler and 11 for Ashoka, not about twelve for each. The owner may take the answer up again with these numbers.
+
 ## Only if real people are to receive scores
 
 **The first question is whether real people should receive scores at all.** The study recommends no answer yet. The question can wait until the owner has read the first two readings in words, and until then the eight inherited rows stay as they are. Their label was put off (D8). The commission asks for scores, and the drafts are written for that. After a no, the five decisions below need no answer, except D3 if readings in words are to stand in the atlas. The eight inherited rows then keep their numbers, with or without the label of D8, unless the owner takes them down.

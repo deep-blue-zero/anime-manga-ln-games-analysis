@@ -977,3 +977,24 @@ For this reading the source was printed beside nearly all quotations of file 05.
 **A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count ASH-C012, ASH-C034 and ASH-C037 had small faults. The sentence (Section 6.2 of file 05: "Fussman is not fully convinced, because that sense is rare (p. 643 n. 34).") was sound. Ten changes were entered: five in file 03, four in file 05 and one in file 02.
 
 In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Every new wording has been compared with its source by somebody other than its writer.
+
+## Part K. The test before use, 2 January 2027
+
+Ashoka is one of the first two people who will be described in words ([reading procedure](../../HISTORICAL_READING_PROCEDURE.md)). Before that, every claim on the person is opened again at its sources. Readers who were new to the dossier did this twice for all 74 claims, and neither of the two who read a claim knew what the other had found. A third reader had both sets of notes, decided at the source which faults were real, classed the old words and worded repairs. A fourth compared every repair with its source, and a fifth did the same with what the fourth had worded.
+
+| Claims, 74 | Mislead | Small | Sound |
+| --- | ---: | ---: | ---: |
+| First reading | 0 | 37 | 37 |
+| Second reading | 1 | 32 | 41 |
+| With both notes side by side | 4 | 50 | 20 |
+
+The third readers worded 163 repairs. The fourth readers found 142 right and worded 21 anew. Of those one would still have misled. The fourth readers also added eight of their own. The fifth reader found 28 of these 29 lines right, changed one, which would not have misled, and added two. In all 173 changes were entered: 103 in the ledger, 24 in the monograph and 46 in files 01, 02 and 06. The old words stand in the field `revision` of each entry. No grade of certainty changed. Changed codes and dates: ASH-C007 date from "8 to 27 years after the anointing" to "After the conquest; text of about 256-255 BCE"; ASH-C021 date from "After 12 years from the anointing" to "After 13 years from the anointing"; ASH-C049 agency from "ORDERED" to "DIRECT"; ASH-C067 date from "About 7 to 10 years after the anointing, on different reckonings" to "About 7 to 10 years after the anointing on reckonings from his inscriptions; in the fourth year in the Pali chronicles".
+
+**The four claims that would have misled.** The reason is given in the words of the third reader.
+
+| Claim | What the old entry let a reader believe, or kept back | Changed in files |
+| --- | --- | --- |
+| ASH-C010 | The entry says of Thapar and of Barua that they do not name the king and puts Guruge on the other side only, so a reader believes that no modern author read names the king as the one who kept the text back, and one does. | 01, 02, 03, 05 |
+| ASH-C049 | A reader believed that others burned the women at his command and that he only agreed to the prison. In the text he does the one himself and has the other built. | 02, 03, 05 |
+| ASH-C059 | A reader believed that two separate legends tell of a brother killed to win the throne. Only the Sri Lankan one does; in the northern one a king defends a throne that he has. | 02, 03, 05 |
+| ASH-C074 | A reader believed that only the Sanskrit has the king kill the people of Taxila and that the Chinese has one man die. All three forms of the legend have him kill the people. | 01, 02, 03, 05, 06 |
