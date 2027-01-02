@@ -569,6 +569,22 @@
       "catalog_note": "Japanese manga project for あなたがしてくれなくても, with its numbered Another Story volume held as a separately gated lane, analyzing character development, marriage and directed relationships, knowledge and concealment, intimacy and consent as depicted, Japanese address and register, and viewpoint, monologue and page form as edition evidence without importing the live-action television adaptation."
     },
     {
+      "series_id": "expelled-from-paradise",
+      "stable_slug": "expelled-from-paradise",
+      "canonical_title": "Expelled from Paradise / 楽園追放",
+      "media": [
+        "NOVEL"
+      ],
+      "repository_path": "series/expelled-from-paradise/",
+      "canonical_entrypoint": "series/expelled-from-paradise/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_EXPELLED_FROM_PARADISE_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese prose-novel project for two separately authored 楽園追放 novels, 楽園追放 mission.0 and 楽園追放2.0 楽園残響―Godspeed You―, held as separately gated lanes, analyzing character decisions and development, directed relationships, knowledge and disclosure, the setting's claimed and demonstrated rules, including any life as data, embodiment and artificial minds the prose establishes, continuity between the two novels, narration and focalization, Latin-script, katakana and ruby typography, and Japanese register as edition evidence, without importing the animated film, translations or outside summaries, or letting either novel fill the other's gaps."
+    },
+    {
       "series_id": "fx-fighter-kurumi-chan",
       "stable_slug": "fx-fighter-kurumi-chan",
       "canonical_title": "FX Fighter Kurumi-chan",
