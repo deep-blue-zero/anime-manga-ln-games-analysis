@@ -1,0 +1,16 @@
+{
+  "series_id": "wait-for-me-yesterday-in-spring",
+  "stable_slug": "wait-for-me-yesterday-in-spring",
+  "canonical_title": "Wait For Me Yesterday in Spring / きのうの春で、君を待つ",
+  "media": [
+    "LIGHT_NOVEL"
+  ],
+  "repository_path": "series/wait-for-me-yesterday-in-spring/",
+  "canonical_entrypoint": "series/wait-for-me-yesterday-in-spring/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_WAIT_FOR_ME_YESTERDAY_IN_SPRING_BOOTSTRAP_20270102",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light-novel project for きのうの春で、君を待つ, analyzing character development, directed relationships, narration, focalization and interiority, chronology, memory and any non-linear ordering or displacement of time as the text establishes it, Japanese register, and illustrations as bounded paratext, with age, consent and sensitive-content framing recorded only at the level of what the text frames, without importing adaptations, translations or the author's other works."
+}
