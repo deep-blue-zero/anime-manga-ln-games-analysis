@@ -1,5 +1,15 @@
 # PACTRIH Study Changelog
 
+## 2027-01-02 — Dataset v39 / Interactive Atlas v5
+
+- Publish Miach Mihie (Harmony novel, adult faction leader) with P3 A1 C4 T9 R4 I9 H9.
+- Publish Nuaza (Harmony novel, Baghdad years) with P5 A2 C6 T8 R5 I8 H7.
+- Publish Lin Ling with P8 A7 C7 T5 R7 I3 H3.
+- Publish X (To Be Hero X) with P6 A5 C5 T4 R5 I4 H5.
+- `assessment:to-be-hero-x:lin-ling@animated-series~inherited-v12.r2` supersedes `assessment:to-be-hero-x:lin-ling@animated-series~inherited-v12.r1`. The v12 row is preserved.
+- `assessment:to-be-hero-x:x@animated-series~inherited-v12.r1` supersedes `baseline:x-to-be-hero-x`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 169 profiles. Among profiles already published, the cluster changes for 67 at k=8, 30 at k=10 and 76 at k=12.
+
 ## 2026-12-29 — Interactive Atlas v5 (dataset v38 unchanged)
 
 - Open the map with the eight historical figures only, each labeled. Add factions, all characters, a series or one subject at a time.

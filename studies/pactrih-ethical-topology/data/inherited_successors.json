@@ -192,6 +192,38 @@
         "H": 3
       },
       "description": "Reformer who means to write new rules for everyone and never governs; leaves friends' choices with them, wants no title handed to her and injures gravely only when attacked (Union Year 28 to the ruins)"
+    },
+    {
+      "baseline_id": "baseline:lin-ling",
+      "predecessor_id": "assessment:to-be-hero-x:lin-ling@animated-series~inherited-v12.r1",
+      "assessment_id": "assessment:to-be-hero-x:lin-ling@animated-series~inherited-v12.r2",
+      "csv_character": "Lin Ling",
+      "scores": {
+        "P": 8,
+        "A": 7,
+        "C": 7,
+        "T": 5,
+        "R": 7,
+        "I": 3,
+        "H": 3
+      },
+      "description": "Stand-in hero who gives up a borrowed name in public and offers the woman he loves her way out; uses a city's false grief to free her and bets a hostage child on his own reading"
+    },
+    {
+      "baseline_id": "baseline:x-to-be-hero-x",
+      "predecessor_id": "baseline:x-to-be-hero-x",
+      "assessment_id": "assessment:to-be-hero-x:x@animated-series~inherited-v12.r1",
+      "csv_character": "X (To Be Hero X)",
+      "scores": {
+        "P": 6,
+        "A": 5,
+        "C": 5,
+        "T": 4,
+        "R": 5,
+        "I": 4,
+        "H": 5
+      },
+      "description": "Champion who wants to clock off on time; saves and hears out others without asking anything back, yet moves bodies as he likes and leaves falling men behind"
     }
   ]
 }

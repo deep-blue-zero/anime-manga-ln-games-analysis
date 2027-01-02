@@ -1,9 +1,9 @@
 {
   "schema": "pactrih/projection/v1",
   "generator_version": 1,
-  "dataset_version": "v38",
+  "dataset_version": "v39",
   "atlas_version": "v5",
-  "subjects": 167,
+  "subjects": 169,
   "pca": {
     "method": "sample covariance eigendecomposition; deterministic maximum-pivot Jacobi",
     "axes": [
@@ -19,51 +19,51 @@
     "scaled": false,
     "axes_inverted": false,
     "means": [
-      6.550898203593,
-      5.050898203593,
-      6.874251497006,
-      5.697604790419,
-      6.038922155689,
-      4.700598802395,
-      5.050898203593
+      6.508875739645,
+      4.985207100592,
+      6.840236686391,
+      5.724852071006,
+      6.002958579882,
+      4.763313609467,
+      5.085798816568
     ],
     "eigenvalues": [
-      28.890660442401,
-      13.597442184046,
-      2.737952343046,
-      1.68240346929,
-      0.86947316243,
-      0.494640684084,
-      0.428134734397
+      29.011218271029,
+      13.475111541992,
+      2.685439249835,
+      1.653296306999,
+      0.936449580366,
+      0.489582207194,
+      0.417823665352
     ],
     "components": [
       [
-        -0.417244388505,
-        -0.476841727434,
-        -0.045162202691,
-        0.131621414359,
-        -0.274647648684,
-        0.489630993564,
-        0.513804851264
+        -0.416565199161,
+        -0.475379631364,
+        -0.049502913551,
+        0.138693482834,
+        -0.272276805963,
+        0.489295219924,
+        0.515030823344
       ],
       [
-        0.177625989366,
-        0.130686579336,
-        0.486593222436,
-        0.72689868054,
-        0.32094655834,
-        0.005499863616,
-        0.288406706202
+        0.179982406044,
+        0.131336533835,
+        0.487066723525,
+        0.727182067588,
+        0.322214544692,
+        0.004665007462,
+        0.28369934914
       ]
     ],
     "explained_variance_ratios": [
-      0.593228768336,
-      0.279204204952,
-      0.056219971138,
-      0.034545770939,
-      0.017853399173,
-      0.010156745443,
-      0.008791140018
+      0.596093313363,
+      0.276873029321,
+      0.055177702822,
+      0.03397026848,
+      0.019241223445,
+      0.010059442431,
+      0.008585020138
     ],
     "sign_convention": "largest absolute loading positive; axis-order tie break",
     "coordinate_decimal_places": 6,
@@ -80,16 +80,16 @@
     "palette": "unchanged v3 clusterColors indexed by aligned cluster ID",
     "alignment": {
       "8": {
-        "reference_matches": 57,
+        "reference_matches": 76,
         "reference_subjects": 100,
         "group_to_legacy_label": [
-          8,
+          6,
           2,
-          3,
+          4,
           7,
           1,
-          4,
-          6,
+          8,
+          3,
           5
         ],
         "changed_reference_subjects": [
@@ -98,48 +98,29 @@
           "Kanon Shibuya",
           "Kumiko Ōmae",
           "Lin Ling",
-          "Eve Reese",
-          "Shinei Nouzen",
-          "Genos",
-          "Sung Jinwoo",
-          "Takina Inoue",
           "Queen (To Be Hero X)",
-          "Hitagi Senjougahara",
-          "Reinhard von Lohengramm",
           "Tanya Degurechaff",
-          "Tatsumaki",
-          "Amai Mask",
-          "Garou",
-          "Renegade Shepard",
-          "Hans von Zettour",
-          "Paul von Oberstein",
-          "Ayanokōji Kiyotaka",
-          "Ghostblade",
+          "Majima",
           "Kōenji Rokusuke",
           "Kushida Kikyō",
-          "Hikigaya Hachiman",
-          "Kiriyama Rei",
-          "Hestia (DanMachi)",
+          "X (To Be Hero X)",
+          "Altair (Re:Creators)",
+          "Gendo Ikari (NGE/EoE)",
+          "Adrian Rubinsky",
+          "Psykos",
+          "Schugel",
           "Dean (To Be Hero X)",
           "Daiba Nana (loop-era)",
-          "Yotsuba Koiwai (Yotsuba&!)",
-          "Renge Miyauchi (Non Non Biyori)",
-          "Totoro (My Neighbor Totoro)",
-          "Frank Castle / Punisher (Earth-616 composite)",
+          "Black Legion / Long War (Chaos Space Marines)",
+          "Necron Dynasties — generalized",
           "Go Gunhee",
-          "Komatsu Nana / Hachi",
-          "Nobuo Terashima",
-          "Yasushi Takagi / Yasu",
-          "Reira Serizawa",
-          "Abraham Lincoln",
-          "Deng Xiaoping",
-          "Gamal Abdel Nasser",
-          "Lyndon B. Johnson",
-          "Fidel Castro"
+          "Yan Mo",
+          "Takumi Ichinose",
+          "Reira Serizawa"
         ]
       },
       "10": {
-        "reference_matches": 61,
+        "reference_matches": 71,
         "reference_subjects": 100,
         "group_to_legacy_label": [
           7,
@@ -158,20 +139,12 @@
           "Lucky Cyan",
           "Kanon Shibuya",
           "Kumiko Ōmae",
-          "Saitama",
           "Lin Ling",
-          "Sung Jinwoo",
-          "Takina Inoue",
           "Queen (To Be Hero X)",
           "Hitagi Senjougahara",
           "Tanya Degurechaff",
-          "Garou",
           "Ayanokōji Kiyotaka",
-          "Ghostblade",
           "Majima",
-          "Keyaru / Keyarga",
-          "Late-stage Eren Yeager",
-          "Nanase Tsubasa",
           "Kōenji Rokusuke",
           "Kushida Kikyō",
           "X (To Be Hero X)",
@@ -179,37 +152,35 @@
           "Altair (Re:Creators)",
           "Kiriyama Rei",
           "Hestia (DanMachi)",
+          "Psykos",
           "Dean (To Be Hero X)",
           "Daiba Nana (loop-era)",
-          "Loyalist Space Marines (generalized)",
-          "T'au Empire (Ethereal-led mainstream)",
-          "Hero Killer Stain (late-stage)",
+          "Black Legion / Long War (Chaos Space Marines)",
+          "Necron Dynasties — generalized",
           "Go Gunhee",
-          "Osaki Nana",
+          "Yan Mo",
           "Komatsu Nana / Hachi",
-          "Ren Honjo",
           "Takumi Ichinose",
           "Nobuo Terashima",
           "Yasushi Takagi / Yasu",
-          "Reira Serizawa",
-          "Margaret Thatcher"
+          "Reira Serizawa"
         ]
       },
       "12": {
-        "reference_matches": 61,
+        "reference_matches": 67,
         "reference_subjects": 100,
         "group_to_legacy_label": [
-          6,
+          9,
           2,
-          5,
+          3,
           4,
           1,
           12,
-          3,
           8,
+          5,
           11,
-          9,
           7,
+          6,
           10
         ],
         "changed_reference_subjects": [
@@ -219,39 +190,33 @@
           "Kumiko Ōmae",
           "Lin Ling",
           "Saki Yoshida",
-          "Eve Reese",
-          "Shinei Nouzen",
-          "Genos",
           "Sung Jinwoo",
           "Takina Inoue",
           "Queen (To Be Hero X)",
-          "Hitagi Senjougahara",
+          "Reinhard von Lohengramm",
           "Tanya Degurechaff",
-          "Garou",
-          "Ghostblade",
+          "Renegade Shepard",
+          "Ayanokōji Kiyotaka",
           "Majima",
-          "Keyaru / Keyarga",
-          "Late-stage Eren Yeager",
           "Kōenji Rokusuke",
           "Kushida Kikyō",
-          "Hikigaya Hachiman",
+          "X (To Be Hero X)",
           "Altair (Re:Creators)",
+          "Rin Shima",
           "Umaru Doma",
-          "Kiriyama Rei",
-          "Hestia (DanMachi)",
-          "Adrian Rubinsky",
-          "Schugel",
-          "Loyalist Space Marines (generalized)",
-          "T'au Empire (Ethereal-led mainstream)",
-          "Hero Killer Stain (late-stage)",
+          "Hitori Gotoh",
+          "Asa Takumi (Ikoku Nikki)",
+          "Anya Forger",
+          "Psykos",
+          "Dean (To Be Hero X)",
+          "Daiba Nana (loop-era)",
+          "Yui Hirasawa (K-On!)",
+          "Black Legion / Long War (Chaos Space Marines)",
+          "Necron Dynasties — generalized",
           "Go Gunhee",
-          "Komatsu Nana / Hachi",
+          "Yan Mo",
           "Takumi Ichinose",
-          "Nobuo Terashima",
-          "Yasushi Takagi / Yasu",
-          "Reira Serizawa",
-          "Abraham Lincoln",
-          "Lyndon B. Johnson"
+          "Reira Serizawa"
         ]
       }
     },
@@ -259,7 +224,7 @@
       {
         "left": 133,
         "right": 134,
-        "node": 167,
+        "node": 169,
         "size": 2,
         "sse_increment": [
           0,
@@ -269,7 +234,7 @@
       {
         "left": 56,
         "right": 123,
-        "node": 168,
+        "node": 170,
         "size": 2,
         "sse_increment": [
           0,
@@ -279,7 +244,7 @@
       {
         "left": 94,
         "right": 38,
-        "node": 169,
+        "node": 171,
         "size": 2,
         "sse_increment": [
           1,
@@ -289,7 +254,7 @@
       {
         "left": 40,
         "right": 107,
-        "node": 170,
+        "node": 172,
         "size": 2,
         "sse_increment": [
           1,
@@ -299,7 +264,7 @@
       {
         "left": 55,
         "right": 53,
-        "node": 171,
+        "node": 173,
         "size": 2,
         "sse_increment": [
           1,
@@ -309,7 +274,7 @@
       {
         "left": 160,
         "right": 15,
-        "node": 172,
+        "node": 174,
         "size": 2,
         "sse_increment": [
           1,
@@ -319,7 +284,7 @@
       {
         "left": 5,
         "right": 127,
-        "node": 173,
+        "node": 175,
         "size": 2,
         "sse_increment": [
           1,
@@ -329,7 +294,7 @@
       {
         "left": 142,
         "right": 119,
-        "node": 174,
+        "node": 176,
         "size": 2,
         "sse_increment": [
           1,
@@ -339,7 +304,7 @@
       {
         "left": 164,
         "right": 122,
-        "node": 175,
+        "node": 177,
         "size": 2,
         "sse_increment": [
           5,
@@ -347,9 +312,9 @@
         ]
       },
       {
-        "left": 169,
+        "left": 171,
         "right": 39,
-        "node": 176,
+        "node": 178,
         "size": 3,
         "sse_increment": [
           5,
@@ -359,7 +324,7 @@
       {
         "left": 7,
         "right": 1,
-        "node": 177,
+        "node": 179,
         "size": 2,
         "sse_increment": [
           1,
@@ -369,7 +334,7 @@
       {
         "left": 101,
         "right": 17,
-        "node": 178,
+        "node": 180,
         "size": 2,
         "sse_increment": [
           1,
@@ -379,7 +344,7 @@
       {
         "left": 100,
         "right": 105,
-        "node": 179,
+        "node": 181,
         "size": 2,
         "sse_increment": [
           1,
@@ -389,7 +354,7 @@
       {
         "left": 104,
         "right": 110,
-        "node": 180,
+        "node": 182,
         "size": 2,
         "sse_increment": [
           1,
@@ -399,7 +364,7 @@
       {
         "left": 22,
         "right": 88,
-        "node": 181,
+        "node": 183,
         "size": 2,
         "sse_increment": [
           1,
@@ -409,36 +374,16 @@
       {
         "left": 132,
         "right": 51,
-        "node": 182,
-        "size": 2,
-        "sse_increment": [
-          1,
-          1
-        ]
-      },
-      {
-        "left": 13,
-        "right": 140,
-        "node": 183,
-        "size": 2,
-        "sse_increment": [
-          1,
-          1
-        ]
-      },
-      {
-        "left": 183,
-        "right": 143,
         "node": 184,
-        "size": 3,
+        "size": 2,
         "sse_increment": [
           1,
           1
         ]
       },
       {
-        "left": 23,
-        "right": 28,
+        "left": 167,
+        "right": 83,
         "node": 185,
         "size": 2,
         "sse_increment": [
@@ -447,9 +392,39 @@
         ]
       },
       {
-        "left": 117,
-        "right": 172,
+        "left": 140,
+        "right": 143,
         "node": 186,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 168,
+        "right": 87,
+        "node": 187,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 23,
+        "right": 28,
+        "node": 188,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 117,
+        "right": 174,
+        "node": 189,
         "size": 3,
         "sse_increment": [
           3,
@@ -459,7 +434,7 @@
       {
         "left": 149,
         "right": 121,
-        "node": 187,
+        "node": 190,
         "size": 2,
         "sse_increment": [
           3,
@@ -469,7 +444,7 @@
       {
         "left": 139,
         "right": 116,
-        "node": 188,
+        "node": 191,
         "size": 2,
         "sse_increment": [
           3,
@@ -479,7 +454,7 @@
       {
         "left": 137,
         "right": 138,
-        "node": 189,
+        "node": 192,
         "size": 2,
         "sse_increment": [
           3,
@@ -489,7 +464,7 @@
       {
         "left": 11,
         "right": 114,
-        "node": 190,
+        "node": 193,
         "size": 2,
         "sse_increment": [
           3,
@@ -499,7 +474,7 @@
       {
         "left": 37,
         "right": 36,
-        "node": 191,
+        "node": 194,
         "size": 2,
         "sse_increment": [
           3,
@@ -509,7 +484,7 @@
       {
         "left": 145,
         "right": 144,
-        "node": 192,
+        "node": 195,
         "size": 2,
         "sse_increment": [
           3,
@@ -519,7 +494,7 @@
       {
         "left": 57,
         "right": 106,
-        "node": 193,
+        "node": 196,
         "size": 2,
         "sse_increment": [
           3,
@@ -529,7 +504,7 @@
       {
         "left": 82,
         "right": 96,
-        "node": 194,
+        "node": 197,
         "size": 2,
         "sse_increment": [
           3,
@@ -539,7 +514,7 @@
       {
         "left": 29,
         "right": 30,
-        "node": 195,
+        "node": 198,
         "size": 2,
         "sse_increment": [
           3,
@@ -549,7 +524,7 @@
       {
         "left": 165,
         "right": 115,
-        "node": 196,
+        "node": 199,
         "size": 2,
         "sse_increment": [
           3,
@@ -557,9 +532,9 @@
         ]
       },
       {
-        "left": 174,
+        "left": 176,
         "right": 124,
-        "node": 197,
+        "node": 200,
         "size": 3,
         "sse_increment": [
           3,
@@ -569,7 +544,7 @@
       {
         "left": 163,
         "right": 148,
-        "node": 198,
+        "node": 201,
         "size": 2,
         "sse_increment": [
           3,
@@ -579,7 +554,7 @@
       {
         "left": 130,
         "right": 129,
-        "node": 199,
+        "node": 202,
         "size": 2,
         "sse_increment": [
           3,
@@ -589,7 +564,7 @@
       {
         "left": 155,
         "right": 161,
-        "node": 200,
+        "node": 203,
         "size": 2,
         "sse_increment": [
           3,
@@ -599,7 +574,7 @@
       {
         "left": 84,
         "right": 86,
-        "node": 201,
+        "node": 204,
         "size": 2,
         "sse_increment": [
           3,
@@ -609,7 +584,7 @@
       {
         "left": 0,
         "right": 8,
-        "node": 202,
+        "node": 205,
         "size": 2,
         "sse_increment": [
           3,
@@ -617,59 +592,49 @@
         ]
       },
       {
-        "left": 178,
-        "right": 16,
-        "node": 203,
-        "size": 3,
-        "sse_increment": [
-          5,
-          3
-        ]
-      },
-      {
-        "left": 179,
-        "right": 18,
-        "node": 204,
-        "size": 3,
-        "sse_increment": [
-          5,
-          3
-        ]
-      },
-      {
         "left": 180,
-        "right": 98,
-        "node": 205,
-        "size": 3,
-        "sse_increment": [
-          5,
-          3
-        ]
-      },
-      {
-        "left": 188,
-        "right": 60,
+        "right": 16,
         "node": 206,
         "size": 3,
         "sse_increment": [
-          11,
-          6
+          5,
+          3
         ]
       },
       {
         "left": 181,
-        "right": 162,
+        "right": 18,
         "node": 207,
         "size": 3,
         "sse_increment": [
-          11,
-          6
+          5,
+          3
         ]
       },
       {
-        "left": 200,
-        "right": 52,
+        "left": 182,
+        "right": 98,
         "node": 208,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 13,
+        "right": 186,
+        "node": 209,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 191,
+        "right": 60,
+        "node": 210,
         "size": 3,
         "sse_increment": [
           11,
@@ -677,9 +642,29 @@
         ]
       },
       {
-        "left": 202,
+        "left": 183,
+        "right": 162,
+        "node": 211,
+        "size": 3,
+        "sse_increment": [
+          11,
+          6
+        ]
+      },
+      {
+        "left": 203,
+        "right": 52,
+        "node": 212,
+        "size": 3,
+        "sse_increment": [
+          11,
+          6
+        ]
+      },
+      {
+        "left": 205,
         "right": 3,
-        "node": 209,
+        "node": 213,
         "size": 3,
         "sse_increment": [
           11,
@@ -689,7 +674,7 @@
       {
         "left": 92,
         "right": 103,
-        "node": 210,
+        "node": 214,
         "size": 2,
         "sse_increment": [
           2,
@@ -699,7 +684,7 @@
       {
         "left": 26,
         "right": 25,
-        "node": 211,
+        "node": 215,
         "size": 2,
         "sse_increment": [
           2,
@@ -707,9 +692,9 @@
         ]
       },
       {
-        "left": 167,
+        "left": 169,
         "right": 120,
-        "node": 212,
+        "node": 216,
         "size": 3,
         "sse_increment": [
           2,
@@ -719,7 +704,7 @@
       {
         "left": 125,
         "right": 59,
-        "node": 213,
+        "node": 217,
         "size": 2,
         "sse_increment": [
           2,
@@ -729,7 +714,7 @@
       {
         "left": 166,
         "right": 2,
-        "node": 214,
+        "node": 218,
         "size": 2,
         "sse_increment": [
           2,
@@ -739,7 +724,7 @@
       {
         "left": 78,
         "right": 93,
-        "node": 215,
+        "node": 219,
         "size": 2,
         "sse_increment": [
           2,
@@ -749,7 +734,7 @@
       {
         "left": 126,
         "right": 141,
-        "node": 216,
+        "node": 220,
         "size": 2,
         "sse_increment": [
           2,
@@ -759,7 +744,7 @@
       {
         "left": 80,
         "right": 74,
-        "node": 217,
+        "node": 221,
         "size": 2,
         "sse_increment": [
           2,
@@ -769,7 +754,7 @@
       {
         "left": 156,
         "right": 34,
-        "node": 218,
+        "node": 222,
         "size": 2,
         "sse_increment": [
           2,
@@ -779,7 +764,7 @@
       {
         "left": 46,
         "right": 90,
-        "node": 219,
+        "node": 223,
         "size": 2,
         "sse_increment": [
           2,
@@ -789,7 +774,7 @@
       {
         "left": 158,
         "right": 136,
-        "node": 220,
+        "node": 224,
         "size": 2,
         "sse_increment": [
           2,
@@ -799,7 +784,7 @@
       {
         "left": 44,
         "right": 112,
-        "node": 221,
+        "node": 225,
         "size": 2,
         "sse_increment": [
           2,
@@ -809,7 +794,7 @@
       {
         "left": 152,
         "right": 146,
-        "node": 222,
+        "node": 226,
         "size": 2,
         "sse_increment": [
           17,
@@ -817,9 +802,9 @@
         ]
       },
       {
-        "left": 170,
+        "left": 172,
         "right": 43,
-        "node": 223,
+        "node": 227,
         "size": 3,
         "sse_increment": [
           13,
@@ -827,9 +812,9 @@
         ]
       },
       {
-        "left": 173,
+        "left": 175,
         "right": 128,
-        "node": 224,
+        "node": 228,
         "size": 3,
         "sse_increment": [
           13,
@@ -837,9 +822,9 @@
         ]
       },
       {
-        "left": 186,
+        "left": 189,
         "right": 131,
-        "node": 225,
+        "node": 229,
         "size": 4,
         "sse_increment": [
           9,
@@ -847,9 +832,9 @@
         ]
       },
       {
-        "left": 190,
+        "left": 193,
         "right": 12,
-        "node": 226,
+        "node": 230,
         "size": 3,
         "sse_increment": [
           5,
@@ -859,7 +844,7 @@
       {
         "left": 99,
         "right": 97,
-        "node": 227,
+        "node": 231,
         "size": 2,
         "sse_increment": [
           5,
@@ -869,7 +854,7 @@
       {
         "left": 70,
         "right": 69,
-        "node": 228,
+        "node": 232,
         "size": 2,
         "sse_increment": [
           5,
@@ -879,7 +864,7 @@
       {
         "left": 19,
         "right": 20,
-        "node": 229,
+        "node": 233,
         "size": 2,
         "sse_increment": [
           5,
@@ -887,19 +872,19 @@
         ]
       },
       {
-        "left": 184,
+        "left": 209,
         "right": 89,
-        "node": 230,
+        "node": 234,
         "size": 4,
         "sse_increment": [
-          11,
-          4
+          17,
+          6
         ]
       },
       {
-        "left": 177,
+        "left": 179,
         "right": 6,
-        "node": 231,
+        "node": 235,
         "size": 3,
         "sse_increment": [
           3,
@@ -909,7 +894,7 @@
       {
         "left": 77,
         "right": 65,
-        "node": 232,
+        "node": 236,
         "size": 2,
         "sse_increment": [
           3,
@@ -919,7 +904,7 @@
       {
         "left": 95,
         "right": 102,
-        "node": 233,
+        "node": 237,
         "size": 2,
         "sse_increment": [
           3,
@@ -929,7 +914,7 @@
       {
         "left": 32,
         "right": 113,
-        "node": 234,
+        "node": 238,
         "size": 2,
         "sse_increment": [
           3,
@@ -939,7 +924,7 @@
       {
         "left": 54,
         "right": 91,
-        "node": 235,
+        "node": 239,
         "size": 2,
         "sse_increment": [
           3,
@@ -947,9 +932,9 @@
         ]
       },
       {
-        "left": 175,
-        "right": 208,
-        "node": 236,
+        "left": 177,
+        "right": 212,
+        "node": 240,
         "size": 5,
         "sse_increment": [
           73,
@@ -957,9 +942,9 @@
         ]
       },
       {
-        "left": 191,
+        "left": 194,
         "right": 73,
-        "node": 237,
+        "node": 241,
         "size": 3,
         "sse_increment": [
           19,
@@ -967,9 +952,19 @@
         ]
       },
       {
+        "left": 223,
+        "right": 47,
+        "node": 242,
+        "size": 3,
+        "sse_increment": [
+          10,
+          3
+        ]
+      },
+      {
         "left": 64,
         "right": 31,
-        "node": 238,
+        "node": 243,
         "size": 2,
         "sse_increment": [
           7,
@@ -979,7 +974,7 @@
       {
         "left": 109,
         "right": 79,
-        "node": 239,
+        "node": 244,
         "size": 2,
         "sse_increment": [
           7,
@@ -989,7 +984,7 @@
       {
         "left": 49,
         "right": 58,
-        "node": 240,
+        "node": 245,
         "size": 2,
         "sse_increment": [
           7,
@@ -997,9 +992,9 @@
         ]
       },
       {
-        "left": 203,
+        "left": 206,
         "right": 108,
-        "node": 241,
+        "node": 246,
         "size": 4,
         "sse_increment": [
           43,
@@ -1007,9 +1002,9 @@
         ]
       },
       {
-        "left": 207,
+        "left": 211,
         "right": 85,
-        "node": 242,
+        "node": 247,
         "size": 4,
         "sse_increment": [
           173,
@@ -1017,9 +1012,9 @@
         ]
       },
       {
-        "left": 187,
-        "right": 168,
-        "node": 243,
+        "left": 190,
+        "right": 170,
+        "node": 248,
         "size": 4,
         "sse_increment": [
           15,
@@ -1027,9 +1022,9 @@
         ]
       },
       {
-        "left": 192,
-        "right": 222,
-        "node": 244,
+        "left": 195,
+        "right": 226,
+        "node": 249,
         "size": 4,
         "sse_increment": [
           61,
@@ -1038,8 +1033,8 @@
       },
       {
         "left": 135,
-        "right": 198,
-        "node": 245,
+        "right": 201,
+        "node": 250,
         "size": 3,
         "sse_increment": [
           4,
@@ -1047,9 +1042,9 @@
         ]
       },
       {
-        "left": 217,
+        "left": 221,
         "right": 76,
-        "node": 246,
+        "node": 251,
         "size": 3,
         "sse_increment": [
           4,
@@ -1057,9 +1052,19 @@
         ]
       },
       {
-        "left": 189,
-        "right": 197,
-        "node": 247,
+        "left": 210,
+        "right": 234,
+        "node": 252,
+        "size": 7,
+        "sse_increment": [
+          169,
+          42
+        ]
+      },
+      {
+        "left": 192,
+        "right": 200,
+        "node": 253,
         "size": 5,
         "sse_increment": [
           41,
@@ -1067,9 +1072,9 @@
         ]
       },
       {
-        "left": 224,
-        "right": 220,
-        "node": 248,
+        "left": 228,
+        "right": 224,
+        "node": 254,
         "size": 5,
         "sse_increment": [
           62,
@@ -1078,8 +1083,8 @@
       },
       {
         "left": 154,
-        "right": 229,
-        "node": 249,
+        "right": 233,
+        "node": 255,
         "size": 3,
         "sse_increment": [
           25,
@@ -1087,19 +1092,9 @@
         ]
       },
       {
-        "left": 206,
-        "right": 230,
-        "node": 250,
-        "size": 7,
-        "sse_increment": [
-          353,
-          84
-        ]
-      },
-      {
-        "left": 214,
-        "right": 194,
-        "node": 251,
+        "left": 218,
+        "right": 197,
+        "node": 256,
         "size": 4,
         "sse_increment": [
           17,
@@ -1109,7 +1104,7 @@
       {
         "left": 150,
         "right": 21,
-        "node": 252,
+        "node": 257,
         "size": 2,
         "sse_increment": [
           9,
@@ -1118,8 +1113,8 @@
       },
       {
         "left": 41,
-        "right": 215,
-        "node": 253,
+        "right": 219,
+        "node": 258,
         "size": 3,
         "sse_increment": [
           14,
@@ -1127,9 +1122,9 @@
         ]
       },
       {
-        "left": 228,
+        "left": 232,
         "right": 72,
-        "node": 254,
+        "node": 259,
         "size": 3,
         "sse_increment": [
           29,
@@ -1137,9 +1132,9 @@
         ]
       },
       {
-        "left": 210,
-        "right": 205,
-        "node": 255,
+        "left": 214,
+        "right": 208,
+        "node": 260,
         "size": 5,
         "sse_increment": [
           74,
@@ -1147,9 +1142,9 @@
         ]
       },
       {
-        "left": 245,
+        "left": 250,
         "right": 159,
-        "node": 256,
+        "node": 261,
         "size": 4,
         "sse_increment": [
           79,
@@ -1159,7 +1154,7 @@
       {
         "left": 50,
         "right": 33,
-        "node": 257,
+        "node": 262,
         "size": 2,
         "sse_increment": [
           5,
@@ -1169,7 +1164,7 @@
       {
         "left": 61,
         "right": 71,
-        "node": 258,
+        "node": 263,
         "size": 2,
         "sse_increment": [
           5,
@@ -1177,9 +1172,9 @@
         ]
       },
       {
-        "left": 226,
+        "left": 230,
         "right": 14,
-        "node": 259,
+        "node": 264,
         "size": 4,
         "sse_increment": [
           5,
@@ -1187,9 +1182,9 @@
         ]
       },
       {
-        "left": 171,
-        "right": 212,
-        "node": 260,
+        "left": 173,
+        "right": 216,
+        "node": 265,
         "size": 5,
         "sse_increment": [
           51,
@@ -1199,7 +1194,7 @@
       {
         "left": 9,
         "right": 4,
-        "node": 261,
+        "node": 266,
         "size": 2,
         "sse_increment": [
           11,
@@ -1209,7 +1204,7 @@
       {
         "left": 118,
         "right": 153,
-        "node": 262,
+        "node": 267,
         "size": 2,
         "sse_increment": [
           11,
@@ -1217,19 +1212,9 @@
         ]
       },
       {
-        "left": 10,
-        "right": 47,
-        "node": 263,
-        "size": 2,
-        "sse_increment": [
-          11,
-          2
-        ]
-      },
-      {
-        "left": 243,
-        "right": 213,
-        "node": 264,
+        "left": 248,
+        "right": 217,
+        "node": 268,
         "size": 6,
         "sse_increment": [
           67,
@@ -1237,19 +1222,9 @@
         ]
       },
       {
-        "left": 257,
-        "right": 87,
-        "node": 265,
-        "size": 3,
-        "sse_increment": [
-          17,
-          3
-        ]
-      },
-      {
-        "left": 232,
+        "left": 236,
         "right": 111,
-        "node": 266,
+        "node": 269,
         "size": 3,
         "sse_increment": [
           17,
@@ -1257,9 +1232,9 @@
         ]
       },
       {
-        "left": 233,
+        "left": 237,
         "right": 24,
-        "node": 267,
+        "node": 270,
         "size": 3,
         "sse_increment": [
           17,
@@ -1267,9 +1242,9 @@
         ]
       },
       {
-        "left": 221,
-        "right": 201,
-        "node": 268,
+        "left": 225,
+        "right": 204,
+        "node": 271,
         "size": 4,
         "sse_increment": [
           23,
@@ -1277,9 +1252,9 @@
         ]
       },
       {
-        "left": 225,
-        "right": 199,
-        "node": 269,
+        "left": 229,
+        "right": 202,
+        "node": 272,
         "size": 6,
         "sse_increment": [
           71,
@@ -1287,9 +1262,9 @@
         ]
       },
       {
-        "left": 240,
-        "right": 242,
-        "node": 270,
+        "left": 245,
+        "right": 247,
+        "node": 273,
         "size": 6,
         "sse_increment": [
           95,
@@ -1297,19 +1272,9 @@
         ]
       },
       {
-        "left": 147,
-        "right": 219,
-        "node": 271,
-        "size": 3,
-        "sse_increment": [
-          6,
-          1
-        ]
-      },
-      {
-        "left": 218,
+        "left": 222,
         "right": 35,
-        "node": 272,
+        "node": 274,
         "size": 3,
         "sse_increment": [
           6,
@@ -1317,19 +1282,9 @@
         ]
       },
       {
-        "left": 266,
-        "right": 83,
-        "node": 273,
-        "size": 4,
-        "sse_increment": [
-          19,
-          3
-        ]
-      },
-      {
-        "left": 262,
+        "left": 267,
         "right": 66,
-        "node": 274,
+        "node": 275,
         "size": 3,
         "sse_increment": [
           13,
@@ -1337,9 +1292,9 @@
         ]
       },
       {
-        "left": 255,
-        "right": 185,
-        "node": 275,
+        "left": 260,
+        "right": 188,
+        "node": 276,
         "size": 7,
         "sse_increment": [
           229,
@@ -1349,7 +1304,7 @@
       {
         "left": 68,
         "right": 67,
-        "node": 276,
+        "node": 277,
         "size": 2,
         "sse_increment": [
           7,
@@ -1357,9 +1312,9 @@
         ]
       },
       {
-        "left": 241,
-        "right": 204,
-        "node": 277,
+        "left": 246,
+        "right": 207,
+        "node": 278,
         "size": 7,
         "sse_increment": [
           85,
@@ -1367,9 +1322,9 @@
         ]
       },
       {
-        "left": 247,
-        "right": 182,
-        "node": 278,
+        "left": 253,
+        "right": 184,
+        "node": 279,
         "size": 7,
         "sse_increment": [
           249,
@@ -1377,9 +1332,9 @@
         ]
       },
       {
-        "left": 176,
-        "right": 237,
-        "node": 279,
+        "left": 178,
+        "right": 241,
+        "node": 280,
         "size": 6,
         "sse_increment": [
           15,
@@ -1387,9 +1342,19 @@
         ]
       },
       {
-        "left": 211,
-        "right": 227,
-        "node": 280,
+        "left": 147,
+        "right": 242,
+        "node": 281,
+        "size": 4,
+        "sse_increment": [
+          23,
+          3
+        ]
+      },
+      {
+        "left": 215,
+        "right": 231,
+        "node": 282,
         "size": 4,
         "sse_increment": [
           33,
@@ -1397,9 +1362,9 @@
         ]
       },
       {
-        "left": 274,
-        "right": 157,
-        "node": 281,
+        "left": 262,
+        "right": 187,
+        "node": 283,
         "size": 4,
         "sse_increment": [
           17,
@@ -1407,9 +1372,19 @@
         ]
       },
       {
-        "left": 253,
+        "left": 275,
+        "right": 157,
+        "node": 284,
+        "size": 4,
+        "sse_increment": [
+          17,
+          2
+        ]
+      },
+      {
+        "left": 258,
         "right": 62,
-        "node": 282,
+        "node": 285,
         "size": 4,
         "sse_increment": [
           53,
@@ -1417,9 +1392,9 @@
         ]
       },
       {
-        "left": 216,
-        "right": 248,
-        "node": 283,
+        "left": 220,
+        "right": 254,
+        "node": 286,
         "size": 7,
         "sse_increment": [
           312,
@@ -1427,9 +1402,9 @@
         ]
       },
       {
-        "left": 238,
+        "left": 243,
         "right": 151,
-        "node": 284,
+        "node": 287,
         "size": 3,
         "sse_increment": [
           59,
@@ -1437,19 +1412,19 @@
         ]
       },
       {
-        "left": 271,
-        "right": 196,
-        "node": 285,
+        "left": 244,
+        "right": 269,
+        "node": 288,
         "size": 5,
         "sse_increment": [
-          21,
-          2
+          59,
+          6
         ]
       },
       {
-        "left": 259,
-        "right": 209,
-        "node": 286,
+        "left": 264,
+        "right": 213,
+        "node": 289,
         "size": 7,
         "sse_increment": [
           221,
@@ -1457,9 +1432,9 @@
         ]
       },
       {
-        "left": 258,
-        "right": 278,
-        "node": 287,
+        "left": 263,
+        "right": 279,
+        "node": 290,
         "size": 9,
         "sse_increment": [
           223,
@@ -1467,19 +1442,19 @@
         ]
       },
       {
-        "left": 239,
-        "right": 246,
-        "node": 288,
-        "size": 5,
+        "left": 281,
+        "right": 199,
+        "node": 291,
+        "size": 6,
         "sse_increment": [
-          109,
-          10
+          32,
+          3
         ]
       },
       {
-        "left": 264,
-        "right": 235,
-        "node": 289,
+        "left": 268,
+        "right": 239,
+        "node": 292,
         "size": 8,
         "sse_increment": [
           277,
@@ -1487,9 +1462,9 @@
         ]
       },
       {
-        "left": 244,
+        "left": 249,
         "right": 45,
-        "node": 290,
+        "node": 293,
         "size": 5,
         "sse_increment": [
           185,
@@ -1498,8 +1473,8 @@
       },
       {
         "left": 27,
-        "right": 234,
-        "node": 291,
+        "right": 238,
+        "node": 294,
         "size": 3,
         "sse_increment": [
           37,
@@ -1507,9 +1482,9 @@
         ]
       },
       {
-        "left": 280,
+        "left": 282,
         "right": 81,
-        "node": 292,
+        "node": 295,
         "size": 5,
         "sse_increment": [
           249,
@@ -1517,9 +1492,9 @@
         ]
       },
       {
-        "left": 267,
-        "right": 195,
-        "node": 293,
+        "left": 270,
+        "right": 198,
+        "node": 296,
         "size": 5,
         "sse_increment": [
           391,
@@ -1527,19 +1502,9 @@
         ]
       },
       {
-        "left": 265,
-        "right": 193,
-        "node": 294,
-        "size": 5,
-        "sse_increment": [
-          427,
-          30
-        ]
-      },
-      {
-        "left": 231,
-        "right": 286,
-        "node": 295,
+        "left": 235,
+        "right": 289,
+        "node": 297,
         "size": 10,
         "sse_increment": [
           502,
@@ -1549,7 +1514,7 @@
       {
         "left": 42,
         "right": 75,
-        "node": 296,
+        "node": 298,
         "size": 2,
         "sse_increment": [
           29,
@@ -1557,9 +1522,19 @@
         ]
       },
       {
-        "left": 269,
-        "right": 283,
-        "node": 297,
+        "left": 256,
+        "right": 10,
+        "node": 299,
+        "size": 5,
+        "sse_increment": [
+          293,
+          20
+        ]
+      },
+      {
+        "left": 272,
+        "right": 286,
+        "node": 300,
         "size": 13,
         "sse_increment": [
           4033,
@@ -1567,9 +1542,19 @@
         ]
       },
       {
-        "left": 287,
-        "right": 260,
-        "node": 298,
+        "left": 288,
+        "right": 185,
+        "node": 301,
+        "size": 7,
+        "sse_increment": [
+          111,
+          7
+        ]
+      },
+      {
+        "left": 290,
+        "right": 265,
+        "node": 302,
         "size": 14,
         "sse_increment": [
           3359,
@@ -1577,29 +1562,39 @@
         ]
       },
       {
-        "left": 268,
-        "right": 263,
-        "node": 299,
+        "left": 283,
+        "right": 196,
+        "node": 303,
         "size": 6,
         "sse_increment": [
-          203,
-          12
+          103,
+          6
         ]
       },
       {
-        "left": 250,
-        "right": 270,
-        "node": 300,
+        "left": 252,
+        "right": 273,
+        "node": 304,
         "size": 13,
         "sse_increment": [
-          13267,
+          13411,
           728
+        ]
+      },
+      {
+        "left": 299,
+        "right": 271,
+        "node": 305,
+        "size": 9,
+        "sse_increment": [
+          3383,
+          180
         ]
       },
       {
         "left": 63,
         "right": 48,
-        "node": 301,
+        "node": 306,
         "size": 2,
         "sse_increment": [
           19,
@@ -1607,19 +1602,9 @@
         ]
       },
       {
-        "left": 294,
-        "right": 273,
-        "node": 302,
-        "size": 9,
-        "sse_increment": [
-          907,
-          45
-        ]
-      },
-      {
-        "left": 256,
-        "right": 290,
-        "node": 303,
+        "left": 261,
+        "right": 293,
+        "node": 307,
         "size": 9,
         "sse_increment": [
           2945,
@@ -1627,9 +1612,9 @@
         ]
       },
       {
-        "left": 223,
-        "right": 296,
-        "node": 304,
+        "left": 227,
+        "right": 298,
+        "node": 308,
         "size": 5,
         "sse_increment": [
           637,
@@ -1637,19 +1622,9 @@
         ]
       },
       {
-        "left": 251,
-        "right": 299,
-        "node": 305,
-        "size": 10,
-        "sse_increment": [
-          1277,
-          60
-        ]
-      },
-      {
-        "left": 297,
-        "right": 252,
-        "node": 306,
+        "left": 300,
+        "right": 257,
+        "node": 309,
         "size": 15,
         "sse_increment": [
           2983,
@@ -1657,19 +1632,39 @@
         ]
       },
       {
-        "left": 303,
-        "right": 285,
-        "node": 307,
-        "size": 14,
+        "left": 307,
+        "right": 291,
+        "node": 310,
+        "size": 15,
         "sse_increment": [
-          895,
-          36
+          2083,
+          90
         ]
       },
       {
-        "left": 298,
-        "right": 236,
-        "node": 308,
+        "left": 295,
+        "right": 251,
+        "node": 311,
+        "size": 8,
+        "sse_increment": [
+          947,
+          40
+        ]
+      },
+      {
+        "left": 303,
+        "right": 284,
+        "node": 312,
+        "size": 10,
+        "sse_increment": [
+          733,
+          30
+        ]
+      },
+      {
+        "left": 302,
+        "right": 240,
+        "node": 313,
         "size": 19,
         "sse_increment": [
           3317,
@@ -1677,9 +1672,9 @@
         ]
       },
       {
-        "left": 291,
-        "right": 249,
-        "node": 309,
+        "left": 294,
+        "right": 255,
+        "node": 314,
         "size": 6,
         "sse_increment": [
           25,
@@ -1687,19 +1682,19 @@
         ]
       },
       {
-        "left": 300,
-        "right": 261,
-        "node": 310,
+        "left": 304,
+        "right": 266,
+        "node": 315,
         "size": 15,
         "sse_increment": [
-          346,
-          13
+          5222,
+          195
         ]
       },
       {
-        "left": 304,
-        "right": 282,
-        "node": 311,
+        "left": 308,
+        "right": 285,
+        "node": 316,
         "size": 9,
         "sse_increment": [
           2429,
@@ -1707,9 +1702,9 @@
         ]
       },
       {
-        "left": 275,
-        "right": 277,
-        "node": 312,
+        "left": 276,
+        "right": 278,
+        "node": 317,
         "size": 14,
         "sse_increment": [
           209,
@@ -1717,49 +1712,39 @@
         ]
       },
       {
-        "left": 292,
-        "right": 293,
-        "node": 313,
+        "left": 287,
+        "right": 312,
+        "node": 318,
+        "size": 13,
+        "sse_increment": [
+          12101,
+          390
+        ]
+      },
+      {
+        "left": 296,
+        "right": 274,
+        "node": 319,
+        "size": 8,
+        "sse_increment": [
+          1707,
+          40
+        ]
+      },
+      {
+        "left": 311,
+        "right": 277,
+        "node": 320,
         "size": 10,
         "sse_increment": [
-          156,
-          5
+          1809,
+          40
         ]
       },
       {
-        "left": 284,
-        "right": 272,
-        "node": 314,
-        "size": 6,
-        "sse_increment": [
-          95,
-          3
-        ]
-      },
-      {
-        "left": 276,
-        "right": 281,
-        "node": 315,
-        "size": 6,
-        "sse_increment": [
-          81,
-          2
-        ]
-      },
-      {
-        "left": 302,
-        "right": 288,
-        "node": 316,
-        "size": 14,
-        "sse_increment": [
-          15044,
-          315
-        ]
-      },
-      {
-        "left": 306,
-        "right": 289,
-        "node": 317,
+        "left": 309,
+        "right": 292,
+        "node": 321,
         "size": 23,
         "sse_increment": [
           44943,
@@ -1767,49 +1752,49 @@
         ]
       },
       {
-        "left": 307,
-        "right": 301,
-        "node": 318,
-        "size": 16,
-        "sse_increment": [
-          1651,
-          32
-        ]
-      },
-      {
         "left": 310,
-        "right": 305,
-        "node": 319,
-        "size": 25,
+        "right": 306,
+        "node": 322,
+        "size": 17,
         "sse_increment": [
-          1872,
-          25
+          4448,
+          85
         ]
       },
       {
-        "left": 314,
-        "right": 315,
-        "node": 320,
-        "size": 12,
+        "left": 280,
+        "right": 301,
+        "node": 323,
+        "size": 13,
         "sse_increment": [
-          76,
-          1
+          10659,
+          182
         ]
       },
       {
-        "left": 313,
-        "right": 309,
-        "node": 321,
-        "size": 16,
+        "left": 320,
+        "right": 319,
+        "node": 324,
+        "size": 18,
         "sse_increment": [
-          1543,
-          20
+          2601,
+          40
         ]
       },
       {
         "left": 317,
-        "right": 308,
-        "node": 322,
+        "right": 305,
+        "node": 325,
+        "size": 23,
+        "sse_increment": [
+          14893,
+          207
+        ]
+      },
+      {
+        "left": 321,
+        "right": 313,
+        "node": 326,
         "size": 42,
         "sse_increment": [
           852295,
@@ -1817,33 +1802,33 @@
         ]
       },
       {
-        "left": 320,
-        "right": 316,
-        "node": 323,
-        "size": 26,
+        "left": 325,
+        "right": 314,
+        "node": 327,
+        "size": 29,
         "sse_increment": [
-          604,
-          7
+          56365,
+          667
         ]
       },
       {
-        "left": 312,
-        "right": 295,
-        "node": 324,
-        "size": 24,
+        "left": 326,
+        "right": 315,
+        "node": 328,
+        "size": 57,
         "sse_increment": [
-          1123,
-          10
+          248027,
+          2280
         ]
       },
       {
         "left": 322,
-        "right": 254,
-        "node": 325,
-        "size": 45,
+        "right": 259,
+        "node": 329,
+        "size": 20,
         "sse_increment": [
-          44551,
-          360
+          291847,
+          2040
         ]
       }
     ]
