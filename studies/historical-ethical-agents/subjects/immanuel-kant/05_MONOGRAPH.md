@@ -17,7 +17,7 @@ Language models of one family researched, wrote and checked this account, each s
 
 The sources (`KAN-S`) are described in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), longer readings are in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md), the numbered claims (`KAN-C`) in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl) and the checks in [04_INDEPENDENT_AUDIT.md](04_INDEPENDENT_AUDIT.md). References such as 4:429.10-12 give volume, page and lines of the Academy edition of Kant's writings. The English renderings are the study's own.
 
-**How this account was checked.** Language models of one family did all the work. Some researched and wrote, and others, who had taken no part before, tested the claims at their sources. On 1 January 2027 new readers compared this whole text with the ledger and the sources, because a random test of claims from all the dossiers had failed, and another reader judged each proposed change. [File 04](04_INDEPENDENT_AUDIT.md) records every check and what it found, and its Part J the reading of the whole text. No human reader and no specialist has reviewed the account.
+**How this account was checked.** Language models of one family did all the work. Some researched and wrote, and others, who had taken no part before, tested the claims at their sources. On 1 January 2027 new readers compared this whole text with the ledger and the sources, because a random test of claims from all the dossiers had failed, and another reader judged each proposed change. In a second random test after that, 8 of 69 claims from all the dossiers would still have misled a reader, and the study allows one in ten ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). What it found here is corrected. [File 04](04_INDEPENDENT_AUDIT.md) records every check and what it found, and its Part J the reading of the whole text. No human reader and no specialist has reviewed the account.
 
 Terms of contempt belong to the sources and are quoted where the argument needs them.
 
@@ -113,7 +113,7 @@ The same pages let a criminal become a mere tool of another's choice, who may se
 
 ### 3.6 Property and poverty
 
-In 1793 Kant holds that the equality of subjects goes quite well with the greatest inequality of possessions, so that the poor man's welfare depends on the rich man's will. Birth may close no rank to talent, industry and luck (8:291.34-292.26). In 1797 he gives the state the right to tax those who have means for the upkeep of those who have none, and prefers this to begging (6:326.04-32; KAN-C007). The passage does not say that a poor person can demand help.
+In 1793 Kant holds that the equality of subjects goes quite well with the greatest inequality of possessions, so that the poor man's welfare depends on the rich man's will. Birth may close no rank to talent, industry and luck (8:291.34-292.26). In 1797 he gives the state, as taking over a duty of the people, the right to tax those who have means for the upkeep of those who have none. He prefers this to begging, and also to endowed charities, which might make being poor a livelihood for the lazy (6:325.34-326.32; KAN-C007). The passage does not say that a poor person can demand help.
 
 The *Doctrine of Virtue* goes further among its questions for casuistry. It states that the means of doing good come for the most part from the injustice of the government, and asks whether the rich man's help then deserves to be called beneficence at all (6:454.22-28).
 
@@ -173,7 +173,7 @@ In 1778 the court preacher Crichton, who ran the town's newspaper, did not favou
 
 For a poor Swiss soldier, whom the pastor Lavater had asked him to look up, he paid out an allowance on every payday from the money sent and advanced three Taler so that it should not stop (10:175.35-176.09; KAN-C090). In the university's name he protested against officers who kept or seized young men of humble birth for the army. His reasons were the king's orders, the state's need of trained men and the fears of parents (12:435.31-437.04; KAN-C082).
 
-To the poor of the town he gave fixed yearly sums, and to beggars nothing. Three friends attest the sums, and Wasianski paid them out in the last years. Metzger knew of no gifts outside the family, and tells how Kant once refused, alone in a company, to give to a scholar who had lost his house by fire, perhaps, he adds, from a passing mood (KAN-C092).
+To the poor of the town he gave fixed yearly sums, and to beggars nothing, or by Wasianski's account nothing as a rule (KAN-S37, III. Teil, p. 403). Once, says Borowski, he struck a begging boy with his stick, but the boy did not feel it and ran off laughing (KAN-S35, II. Teil, pp. 231-232). Three friends attest the sums, and Wasianski paid them out in the last years. Metzger knew of no gifts outside the family, and tells how Kant once refused, alone in a company, to give to a scholar who had lost his house by fire, perhaps, he adds, from a passing mood (KAN-C092).
 
 In July 1784 he asked his friend Hippel, who held high office in the town, to have the prisoners near his house sing their hymns less loudly and behind closed windows. Other neighbours had complained too. The prisoners would lose nothing by it, he argued, and he called them hypocrites (10:391.13-29; KAN-C095).
 

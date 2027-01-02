@@ -819,3 +819,7 @@ For this reading the source was printed beside nearly all quotations of file 05.
 | Claims | File | It said | It says |
 | --- | --- | --- | --- |
 | KAN-C071 | 05 | hearers' notes of the mid-1770s say it of all secrets (KAN-C071). | hearers' notes of the mid-1770s say it of all secrets, calling it only pragmatic (KAN-C071). |
+
+**A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count KAN-C007, KAN-C092 and KAN-C094 had small faults. The sentence (Section 3.6 of file 05: "The *Doctrine of Virtue* goes further among its questions for casuistry.") was sound. Nine changes were entered: four in file 03, two in file 05, two in file 02 and one in file 06.
+
+In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Every new wording has been compared with its source by somebody other than its writer.

@@ -1123,3 +1123,13 @@ For this reading the source was printed beside nearly all quotations of file 05.
 | AMI-C039 | 02 | soldiers lose their powers of arrest over civilians. | all soldiers but the Military Police lose their powers of arrest over civilians. |
 | AMI-C011 | 03 | and the men do not claim to have heard an order from him. | and the men do not claim to have heard an order from him. An unnamed Ugandan journalist called the killing one of Marella's 'presidential assignments' and gave no ground (AMI-S46, p. 14). |
 | AMI-C147 | 05 | and killed; its chairman was deported (AMI-C147). | and killed; its chairman was deported and replaced (AMI-C147). |
+
+**A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count AMI-C019, AMI-C043 and AMI-C282 had small faults. The sentence (Section 4 of file 05: "Two of the three others had been condemned for the murder of a doctor.") would have misled a reader. The third reader had called AMI-C043 misleading and the fault of the sentence small. Twelve changes were entered: seven in file 03, three in file 05, one in file 02 and one in file 06.
+
+One mends wording that would have misled. It stands in AMI-C146, the entry on which the drawn sentence rests:
+
+| Claim | File | It said | It says |
+| --- | --- | --- | --- |
+| AMI-C146 | 03 | the signature and the refusal; that he also signed the sentences on the three others is not reported. | the signature and the refusal. That he also confirmed the sentences on the three others is reported by De Volkskrant (9 September 1977: 'Daarnaast bekrachtigde hij nog drie doodvonnissen', besides this he confirmed three more death sentences, to be carried out that day in public). |
+
+In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Where the fourth reader had put in words of its own, the third compared them with the sources. What the third then changed once more, in AMI-C282, one more reader compared and changed again. Three small changes more followed on 2 January 2027: files 02, 05 and 06 now tell of the three other death sentences too. Each was compared with the source by somebody other than its writer.

@@ -17,7 +17,7 @@ Language models of one family researched, wrote and checked this account, each s
 
 Claims (`ASH-C`) are in [03_EVIDENCE_LEDGER.jsonl](03_EVIDENCE_LEDGER.jsonl), sources (`ASH-S`) in [01_SOURCE_BASIS.md](01_SOURCE_BASIS.md), and longer readings in [02_SOURCE_READINGS.md](02_SOURCE_READINGS.md). RE, PE, SE and MRE stand for Rock Edict, Pillar Edict, Separate Edict and Minor Rock Edict. The letter after a number is the section letter in E. Hultzsch's edition of 1925. The English of the edicts is his unless another translator is named, and the brackets inside it are his too. "Year 12" means twelve full years after the king's anointing. Unless another copy is named, RE XIII is quoted from Shahbazgarhi, RE V from Kalsi, the other Rock Edicts from Girnar and PE from Delhi-Topra.
 
-**How this account was checked.** Language models of one family did all the work. Some researched and wrote, and others, who had taken no part before, tested the claims at their sources. On 1 January 2027 new readers compared this whole text with the ledger and the sources, because a random test of claims from all the dossiers had failed, and another reader judged each proposed change. [File 04](04_INDEPENDENT_AUDIT.md) records every check and what it found, and its Part J the reading of the whole text. No human reader and no specialist has reviewed the account.
+**How this account was checked.** Language models of one family did all the work. Some researched and wrote, and others, who had taken no part before, tested the claims at their sources. On 1 January 2027 new readers compared this whole text with the ledger and the sources, because a random test of claims from all the dossiers had failed, and another reader judged each proposed change. In a second random test after that, 8 of 69 claims from all the dossiers would still have misled a reader, and the study allows one in ten ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). What it found here is corrected. [File 04](04_INDEPENDENT_AUDIT.md) records every check and what it found, and its Part J the reading of the whole text. No human reader and no specialist has reviewed the account.
 
 ## 1. The argument
 
@@ -87,7 +87,7 @@ Witnesses outside his government are almost absent. An inscription of about 150 
 
 He took over an empire that was already large. Nearly all its historians, Fussman wrote in 1982, called it centralised (pp. 622-623). Fussman himself describes a power that was absolute at the centre and grew looser with distance. Provincial officers carried out orders as far as local conditions let them, and vassal kings, cities and tribes went on by their own customs (ASH-S29, pp. 640-641). Romila Thapar speaks of "differentiated political control". She counts Kalinga among the core regions, and thinks that on the edges control was probably a matter of keeping trade routes open (ASH-S30, pp. 26-27). An edict had to pass through many officers before it reached a village, where few could have read it.
 
-Megasthenes, a Greek envoy two generations earlier, had already seen officers who built roads and set up a pillar at every ten stadia (ASH-S48, pp. 86-87). A handbook of rule, the *Kauṭilīya*, lists occasions for releasing prisoners and days on which slaughter stops. Its date is disputed, so either may have followed the other (ASH-C018, ASH-C034).
+Megasthenes, a Greek envoy two generations earlier, had already seen officers who built roads and set up a pillar at every ten stadia (ASH-S48, pp. 86-87). A handbook of rule, the *Kauṭilīya*, lists occasions for releasing prisoners and, for a newly conquered country, days on which slaughter stops. Its date is disputed, so either may have followed the other (ASH-C018, ASH-C034).
 
 His means were large: he conquered a country, created a class of officers, and could publish a general rule at will.
 
@@ -179,7 +179,7 @@ Reporters "have to report to me the affairs of the people at any time (and) anyw
 
 ### 6.1 The judges
 
-The first Separate Edict, if it is his, speaks to the judges of the cities, on the two rocks in Kalinga to those of Tosali and Samāpā. It says: *save munise pajā mama* ("All men are my children", E, at Dhauli). As he wishes his own children "complete welfare and happiness", so he wishes it for all (F; ASH-C012). The sentence before it names another aim, his or his officers': "gaining the affection of men" (D).
+The first Separate Edict, if it is his, speaks to the judges of the cities, on the two rocks in Kalinga to those of Tosali and Samāpā. It says: *save munise pajā mama* ("All men are my children", E, at Dhauli). As he wishes his own children "complete welfare and happiness in this world and in the other world", so he wishes it for all (F; ASH-C012). The sentence before it names another aim, his or his officers': "gaining the affection of men" (D).
 
 "It happens in the administration (of justice) that a single person suffers either imprisonment or harsh treatment" (J; "frequently" at Jaugada; Bloch has "torture"; ASH-C013). The next sentence is obscure (K): while others suffer, one prisoner is released by chance (Hultzsch) or killed (Barua, Dhammika). Barua takes J and K as a general rule, but he too finds "tyrannical action" by the judges in the edict (pp. 117 and 201). The king demands impartiality (L) and names what hinders it: "envy, anger, cruelty, hurry, want of practice, laziness, (and) fatigue" (M). He orders the judges to see that "neither undeserved fettering nor undeserved harsh treatment are happening" (Y; ASH-C014). "Undeserved" stands in the order and not in the report (Dhammika has "without cause" there).
 
@@ -207,7 +207,7 @@ RE I says: *[i]dha na kiṃci jīvaṃ ārabhitpā prajūhitavyaṃ* ("Here no l
 
 In year 26 PE V declared a long list of animals inviolable. Parrots, geese, bats, tortoises and porcupines are on it, and it ends with "all the quadrupeds which are neither useful nor edible" (B; ASH-C034). Goats, ewes and sows are protected when they are with young or in milk, and so are their young under six months (C). On set days no fish may be killed or sold (H), and nothing else killed in the elephant park or the fishermen's preserves (I). Forests must not be burnt "either uselessly or in order to destroy (living beings)" (F), and castration and branding are restricted (D, J-K). On most days of the year whoever lived by meat or fish could go on. Hultzsch sees a concession that the king "was obliged to make to the majority of his subjects" (p. li). The king gives no such reason.
 
-The *Kauṭilīya* also stops slaughter on set days, protects females and young (XIII.5), and has a list of protected animals on which four of the same birds stand (II.26; ASH-S36).
+The *Kauṭilīya* also tells a king who has won a new country to stop slaughter on set days and to protect females and young (XIII.5), and it has a list of protected animals on which four of the same birds stand (II.26; ASH-S36).
 
 ### 7.2 His own kitchen
 
@@ -215,7 +215,7 @@ In his kitchen, says RE I, many hundred thousands of animals were formerly kille
 
 The Greek text at Kandahar, dated about two years earlier, already has the king abstaining from living beings. There is no conflict if the animals were killed for members of the household "who refused to turn strict vegetarians", as Hultzsch had supposed before that text was found (p. 2 n. 7). Tieken takes the meals to be the king's own (pp. 11-12). The Aramaic beside the Greek says less, that the king has few animals killed.
 
-Earlier kings, says RE VIII, had gone out to hunt. In year 10 he went on tour to meet brahmans and ascetics, old people and country people, and, on most readings, found more pleasure in it (A-F; ASH-C037).
+Earlier kings, says RE VIII, had gone out to hunt. In year 10 he went to Saṁbodhi (Section 8.2), and on the tour or tours that began with this he met brahmans and ascetics, old people and country people, and, on most readings, found more pleasure in this (A-F; ASH-C037).
 
 ### 7.3 Hunters and fishermen
 

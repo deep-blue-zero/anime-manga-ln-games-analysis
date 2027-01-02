@@ -124,7 +124,7 @@ A prison letter of August 1954, quoted by Farber, insists on a disciplined movem
 
 **Occasion.** A meeting with writers after a film was banned. He admits that he has not seen it and defends the ban.
 
-**Argument.** The Revolution stands for the interests of the whole nation, so nobody can have a right against it. Within it all is allowed: "dentro de la Revolución, todo; contra la Revolución, nada" (CAS-C034). He says that artists who are honest and not revolutionary must have a place, and that each may write what he wishes.
+**Argument.** The Revolution has rights too, the first of them to exist, and it stands for the interests of the whole nation, so nobody can have a right against it. Within it all is allowed: "dentro de la Revolución, todo; contra la Revolución, nada" (CAS-C034). He says that artists who are honest and not revolutionary must have a place, and that each may write what he wishes.
 
 **The ground.** A revolution can only be the work of the need and will of a people, he says, and against the rights of a whole people the rights of its enemies do not count (CAS-C112). The government may be mistaken, but nobody has good reason to distrust its sense of justice.
 
@@ -389,7 +389,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 - **Alternatives.** Ordinary exit by application, without insult.
 - **Constraint and opportunity.** He said that American policy welcomed illegal arrivals and refused visas.
 - **Cost.** Loss of people, presented as a gain.
-- **Consequence.** Many left. Others who asked later were still refused. A mother who left without leave was kept from her two sons for three years (CAS-C105).
+- **Consequence.** Many left. Others who asked later were still refused. A mother who stayed abroad without leave was separated from her two sons for three years, because the state would not let them join her (CAS-C105).
 - **Accounts in conflict.** He defended free choice for or against socialism in the same sentence that denied some people the blood for it. Leaving was allowed when it suited the state and refused when a skilled person asked.
 
 ### 4.21 The tugboat and the summer of 1994

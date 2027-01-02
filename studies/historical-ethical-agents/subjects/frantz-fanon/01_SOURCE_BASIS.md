@@ -199,7 +199,7 @@ Access grades are those of the method. "Family" names the group whose testimony 
 1. **Fanon.** Most of what is known about his motives comes from him. He wrote for readers he wanted to move.
 2. **The FLN.** Its paper and its orders are sources for its claims. It denied killings that historians now place on its side.
 3. **The French state.** It is a party to the war and to his expulsion. Its officials appear here through Marquis and through Fanon's own letters. No French police or intelligence file was opened.
-4. **Colleagues and friends**: Manuellan directly, Cherki through FAN-S11, FAN-S15 and FAN-S27, and Simone de Beauvoir and Claude Lanzmann through FAN-S11. His brother Joby Fanon is known through FAN-S10 and FAN-S27, and Marcel Manville through FAN-S16 and FAN-S27. They agree on courage, severity and devotion. They knew each other, so their agreement is one family's agreement in Tunis and another's in Paris.
+4. **Colleagues and friends**: Manuellan directly, Cherki through FAN-S11, FAN-S15 and FAN-S27, and Simone de Beauvoir and Claude Lanzmann through FAN-S11, with a few lines of Beauvoir's own book. His brother Joby Fanon is known through FAN-S10 and FAN-S27, and Marcel Manville through FAN-S16 and FAN-S27. They agree on courage, severity and devotion. They knew each other, so their agreement is one family's agreement in Tunis and another's in Paris.
 5. **FLN insiders who disagreed**: Mohammed Harbi, Mostefa Lacheraf and Houari Boumediene, all through FAN-S11. Albert Memmi, who criticized him in 1971, is also known only through FAN-S11.
 6. **Opponents and rivals**: Tunisian psychiatrists, and the Angolan MPLA. The first are known through a Tunisian diplomat who heard Fanon's complaint. Neither group's own account was opened.
 7. **Later historians and critics**, some of whom rely on each other. Shatz, Marquis, Bendana, Pellerin, and Rahal and Riceputi all use Cherki.
@@ -244,7 +244,7 @@ Nothing was bypassed. Each refusal was noted and another open copy sought.
 - *Écrits sur l'aliénation et la liberté* (2015, 2018), with the plays, clinical papers, Blida editorials, Tunis lectures and letters.
 - The papers with François Tosquelles (1953) on shock and annihilation therapy (one is quoted at second hand in FAN-S34), with Jacques Azoulay (1954) on the Muslim men's ward, and with Charles Geronimi (1959) on the day hospital.
 - Cherki, *Frantz Fanon. Portrait* (2000); Macey, *Frantz Fanon: A Life* (2000); Joby Fanon, *Frantz Fanon. De la Martinique à l'Algérie et à l'Afrique* (2004); Manuellan, *Sous la dictée de Fanon* (2017).
-- Beauvoir, *La force des choses* (1963), on the meeting in Rome. Lanzmann's memoirs.
+- Beauvoir, *La force des choses* (1963), on the meeting in Rome, of which only a few lines of the English translation were seen in a library's public search. Lanzmann's memoirs.
 - The five texts marked LEAD in section 4.2 (FAN-S05 to FAN-S09), unless the same witnesses are found in a lawful open copy.
 - Peter Geismar's biography, François Tosquelles's recollections, and Memmi's essay of 1971.
 - The readings of Lewis Gordon, Nigel Gibson, Ato Sekyi-Otu, Homi Bhabha and T. Denean Sharpley-Whiting. The first, third and fourth are known here only through FAN-S29, and the last only through FAN-S35. The same is true of the essays by Gwen Bergner and Diana Fuss.

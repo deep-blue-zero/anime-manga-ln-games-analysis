@@ -1198,3 +1198,7 @@ For this reading the source was printed beside nearly all quotations of file 05.
 | Claims | File | It said | It says |
 | --- | --- | --- | --- |
 | IBK-C082 | 05 | Those furthest south, he writes after al-Idrisi, are not counted as human (p. 70). | Those furthest south, he writes, are not counted as human (p. 70). |
+
+**A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count IBK-C013 was sound; IBK-C021 and IBK-C107 had small faults. The sentence (Section 11.3 of file 05: "Others feared bloodshed, lacked strength and prayed for relief from him.") had a small fault. Eight changes were entered: three in file 03, three in file 05, one in file 02 and one in file 06.
+
+In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Every new wording has been compared with its source by somebody other than its writer.

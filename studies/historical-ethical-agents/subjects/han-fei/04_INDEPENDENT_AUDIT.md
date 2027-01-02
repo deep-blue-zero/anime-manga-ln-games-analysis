@@ -823,3 +823,14 @@ For this reading the source was printed beside nearly all quotations of file 05.
 | Claims | File | It said | It says |
 | --- | --- | --- | --- |
 | HAN-C031 | 06 | right proposals are rewarded where no law exists (41.3a) and a teacher | right proposals are rewarded and wrong ones heavily punished where no law exists (41.3a), and a teacher |
+
+**A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count HAN-C051 and HAN-C074 were sound; HAN-C021 would have misled a reader. The sentence (Section 12 of file 05: "A death, a portrait and a book remain.") was sound. The third reader had called the fault of HAN-C021 small. Two changes were entered: one in file 03 and one in file 05.
+
+Two of them mend wording that would have misled:
+
+| Claim | File | It said | It says |
+| --- | --- | --- | --- |
+| HAN-C021 | 03 | The biographer does not say that the charge was true. | The biographer does not say that the charge was true, and he brings it in with the words 李斯、姚賈害之，毀之曰 ("Li Si and Yao Jia wished him ill and defamed him, saying"). |
+| HAN-C021 | 05 | and Li Si and Yao Jia supply a reason not to: | and Li Si and Yao Jia, who in the biographer's words 害之，毀之 ("wished him ill and defamed him"), supply a reason not to: |
+
+In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Every new wording has been compared with its source by somebody other than its writer.

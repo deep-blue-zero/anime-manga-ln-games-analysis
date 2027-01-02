@@ -16,7 +16,7 @@ canonical_home: studies/historical-ethical-agents/RESEARCH_MATRIX.md
 
 One row per person. "Researched", "audited", "integrated" and "closed" are the first four [completion gates](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#8-completion-gates). The last column says what the evidence could support **if** the owner adopts an assessment protocol. It is not an eligibility decision, and nobody has been screened or scored. A name links to its monograph once the dossier is closed.
 
-On 1 January 2027 a random test of all the closed dossiers failed. For that reason every monograph was then read whole once more, beside its ledger and its sources ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md)).
+On 1 January 2027 a random test of all the closed dossiers failed. For that reason every monograph was then read whole once more, beside its ledger and its sources. A second random test after that failed narrowly: 8 of 69 claims would still have misled a reader, and the study allows one in ten. What it found is corrected ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md)).
 
 | Tranche | Person | Dates | Inherited row | Stage | Sources read | Claims | Audit findings | What the evidence could support |
 | ---: | --- | --- | --- | --- | ---: | ---: | --- | --- |

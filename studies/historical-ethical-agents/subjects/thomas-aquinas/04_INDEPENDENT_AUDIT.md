@@ -857,3 +857,13 @@ For this reading the source was printed beside nearly all quotations of file 05.
 | AQU-C079 | 03 | His own quodlibets hold the same view, and so does the Summa | On the first point his own quodlibets hold the same view, and so does the Summa |
 | AQU-C075 | 05 | including heavier punishment than for others, holds for Christian lenders too (a. 2, 4). | including heavier punishment for offences because the money taken is less their own, holds for Christian lenders too (a. 2, 4). |
 | AQU-C075 | 02 | should be punished more heavily than others. What is said of Jews | should be punished more heavily than others for an offence. The ground given is that the money taken from him is less his own. What is said of Jews |
+
+**A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count AQU-C039 and AQU-C080 were sound; AQU-C006 would have misled a reader. The sentence (Section 9 of file 05: "In 1858 the pope's counsel cited him too.") had a small fault. The third reader had called the fault of AQU-C006 small. Four changes were entered: one in file 03, one in file 05, one in file 02 and one in file 06.
+
+One mends wording that would have misled:
+
+| Claim | File | It said | It says |
+| --- | --- | --- | --- |
+| AQU-C006 | 06 | God's command suspends the rule against killing the innocent (AQU-C006, I-II 94.5). | At God's command an innocent person may be killed. He denies that this sets the commandment aside: such a death is due, and the killing no murder (AQU-C006, I-II 94.5, 100.8). |
+
+In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Where the fourth reader had put in words of its own, the third compared them with the sources. What the third then changed once more, in the drawn sentence, one more reader compared.

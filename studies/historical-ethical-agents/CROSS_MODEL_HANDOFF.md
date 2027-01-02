@@ -31,7 +31,7 @@ A separate study is to test how different models apply the shared PACTRIH rubric
 
 The eight unbound values belong to eight of the people in the first kind. Han Fei fits neither of the first two kinds.
 
-**Every person is development-exposed.** The method was revised ten times while these dossiers were being written, and evidence about these people was the reason for many of the changes. None of the 23 can therefore show that the method works on a new person, however well a test on them goes.
+**Every person is development-exposed.** The method was revised eleven times while these dossiers were being written and corrected, and evidence about these people was the reason for many of the changes. None of the 23 can therefore show that the method works on a new person, however well a test on them goes.
 
 ## 2. Cases for whole profiles
 
@@ -82,7 +82,7 @@ Rows 93 to 100 of the dataset carry values for Lincoln, Amin, Hitler, Deng, That
 ## 5. How to build a packet from a dossier
 
 1. **Use the ledger, not the monograph.** Both lie in the person's folder, as `03_EVIDENCE_LEDGER.jsonl` and `05_MONOGRAPH.md`. The monograph argues for a view. The ledger gives each claim with its sources, limits, contrary evidence and agency (whose act it was).
-2. **Take every claim entered on the unit,** and on any other unit of the person's conduct whose dates overlap with it, whoever acted, in date order. Keep all fields except `revision` and `bears_on`. Mark the claims whose present wording only its writer has read, which the last parts of `04_INDEPENDENT_AUDIT.md` list. A person or context that did not build the packet looks for omissions.
+2. **Take every claim entered on the unit,** and on any other unit of the person's conduct whose dates overlap with it, whoever acted, in date order. Keep all fields except `revision` and `bears_on`. Mark the claims whose present wording only its writer has read, which the last parts of `04_INDEPENDENT_AUDIT.md` list. Two readers then open every claim of the packet at its sources, neither knowing what the other found, and a third compares their notes. A person or context that did not build the packet looks for omissions.
 3. **Give both interpretations of the person,** the dossier's own and its strongest rival (listed in `06_READINESS.md`), at equal length, without labels and in random order.
 4. **Leave out** readiness grades, the [candidate](CANDIDATE_REGISTER.md) and [legacy registers](LEGACY_REVIEW_REGISTER.md), the comparison of the dossiers, the method questions that name the person, comments by the study's own checkers, all inherited values, and the fact that there is one.
 5. **Give every model the same bytes.** Record the hash of the packet, the commit of the dossier, the model and its version, the settings and the date.
@@ -136,3 +136,4 @@ A holdout of this kind is new to the rubric and to the method. It is not new to 
 | No ruling on three questions of meaning: lawful compulsion, harm foreseen or allowed, use of people | The owner, [D9](governance/OWNER_DECISIONS.md#d9-three-questions-of-meaning) |
 | No approval to use the dossiers as test cases | The owner, [D11](governance/OWNER_DECISIONS.md#d11-later-tests-and-outside-readers) |
 | No packets exist, and no separate checker has been named | The organizers of the cross-model study |
+| In the last random sample 8 of 69 claims would have misled a reader ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)) | Whoever builds a packet: two readers open each of its claims at the sources, and a third compares their notes |

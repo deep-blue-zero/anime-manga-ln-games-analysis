@@ -14,7 +14,7 @@ canonical_home: studies/historical-ethical-agents/governance/OWNER_DECISIONS.md
 
 # Decisions for the owner
 
-The research needs none of these decisions, and none has been taken. The first seven can be taken now. The other five matter only if real people are to receive PACTRIH scores, and they can wait.
+The research needs none of these decisions, and none has been taken. The first eight can be taken now. The other five matter only if real people are to receive PACTRIH scores, and they can wait.
 
 **Now**
 
@@ -27,6 +27,7 @@ The research needs none of these decisions, and none has been taken. The first s
 | D2, first part | May people be described in words on the seven questions, without scores? | Yes, two people first | `OPEN` | Every such reading |
 | D10 | Which copies of works in copyright may support a claim? | Keep the rule now in use | `OPEN` | Nothing, but a stricter rule should come before D4 |
 | D11 | May the dossiers be used to test other models, and will someone outside check them? | Yes to both | `OPEN` | The comparison of language models |
+| D12 | Are all claims checked once more now? | No. Those of a person are checked before they are used | `OPEN` | Nothing, but a yes should come before D4 |
 
 **Only for scores**
 
@@ -53,9 +54,9 @@ The research needs none of these decisions, and none has been taken. The first s
 
 **For it.** The study exists on one machine only. On GitHub it is safe from loss, outside readers and the comparison of language models (D11) can open it, and the repository's full audit runs only there.
 
-**Against it.** Publication cannot be undone. Real people are described, and no person has compared the dossiers with their sources. In a random test on 1 January 2027, 14 of 69 claims would have misled a reader. Every monograph was then read whole and corrected, and a second test is to show what is left ([tests of the checks](TESTS_OF_THE_CHECKS.md)). Models trained later may have read the dossiers, which makes them weaker test cases for those models.
+**Against it.** Publication cannot be undone. Real people are described, and no person has compared the dossiers with their sources. In a random test on 1 January 2027, 14 of 69 claims would have misled a reader. Every monograph was then read whole and corrected. In a second test, with other claims, it was still 8 of 69, and the study allows one in ten ([tests of the checks](TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). An owner who wants fewer faults first can say so in [D12](#d12-a-further-round-of-checks). Models trained later may have read the dossiers, which makes them weaker test cases for those models.
 
-**Recommended:** yes. Every dossier says who made it and that nobody outside has checked it. An owner who wants a person to read some of it first can wait, and the work stays as it is in local commits. A yes covers what is finished on the day of the push. Later additions, the readings in words above all, are pushed only when the owner has agreed to them.
+**Recommended:** yes. Every dossier says who made it, what the random tests found, and that nobody outside has checked it. An owner who wants a person to read some of it first can wait, and the work stays as it is in local commits. A yes covers what is finished on the day of the push. Later additions, the readings in words above all, are pushed only when the owner has agreed to them.
 
 ### D5. Character agents
 
@@ -75,7 +76,7 @@ A *reading in words* describes a person without scores. Where one period of a li
 
 **How far it is tested.** It was [tried on one invented person](READING_DRY_RUN.md). A checker objected to three sentences in ten. The rules were repaired and the text was written again, and a new checker objected to one in ten. No real person has been described.
 
-**Recommended:** yes, with two people first. Hitler has a long record, and the owner has asked about the row. Ashoka stands for those with questions that have no evidence. The owner may name two others. The session that directs this study has been told the values of Hitler's row, so it will prepare nothing for that text. The owner sees both readings before they are published and before any other is written. They stand in the dossiers; a place in the atlas needs a part of D3. Each person takes about six model sessions, and all 23 about 138.
+**Recommended:** yes, with two people first. Hitler has a long record, and the owner has asked about the row. Ashoka stands for those with questions that have no evidence. The owner may name two others. The session that directs this study has been told the values of Hitler's row, so it will prepare nothing for that text. The owner sees both readings before they are published and before any other is written. They stand in the dossiers; a place in the atlas needs a part of D3. The text takes about six model sessions for each person. Its claims are tested first, which takes about twelve more ([D12](#d12-a-further-round-of-checks)). That makes about 36 sessions for two people and about 410 for all 23.
 
 ### D10. Works in copyright
 
@@ -96,6 +97,19 @@ If the owner prefers the stricter rule, it should be chosen before D4. Afterward
 **As test cases.** A planned study compares how families of language models apply the PACTRIH rubric, and it needs historical cases. **Recommended:** allow it to use the dossiers, always marked as exposed: all 23 people helped to shape the method, so none is a genuine unseen test. The [handoff](../CROSS_MODEL_HANDOFF.md) says what each can still test. Without a yes none may be used.
 
 **Outside readers.** Language models of one family wrote every file and made every check, so they may share blind spots that no check of theirs can show. **Recommended:** let an outside reader whom the owner finds, a specialist or a model of another family, compare twenty central claims from each of the seven [tranches](../CURRENT_STATE_AND_CORPUS_MAP.md#tranches) with their sources, 140 in all. If the owner finds nobody, the files go on saying that no person has checked them.
+
+### D12. A further round of checks
+
+In the second random test 8 of 69 claims would still have misled a reader. That is 12 in a hundred, and the study allows ten ([tests of the checks](TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). By the rule fixed beforehand the owner decides what comes next.
+
+| Option | What is done | Cost |
+| --- | --- | --- |
+| **Check what is used, recommended** | The dossiers stay as they are, and each says what the tests found. Before a person is described in words or scored, two readers open, at its sources, each claim that will be used, and a third compares their notes | Nothing now. Later about twelve model sessions for each person |
+| Check one kind of fault now | By a search for words, about 870 entries say that something is not recorded or not known. Each is compared with the sources that it names. Then a third sample is drawn | About 60 sessions, the third sample included. Only three of the eleven faults were of this kind, so the third sample could well fail too |
+| Check every claim now | Two readers and a third go through all 2,462 claims in the same way. Then a third sample is drawn | About 290 sessions, the third sample included. The whole study so far took about 380 |
+| Read every ledger whole once | One reader opens each claim at its sources, and another judges what is to be changed, as was done with the monographs. Then a third sample is drawn | About 200 sessions, the third sample included. Eight of the nine claims that misled had their fault in the ledger. In the second test one reader alone missed about a quarter of the faulty claims that two together found |
+
+**Why the first.** A full round would spend most of its work on claims that nobody may ever use, and every correction is new wording that can be wrong in its turn. Testing the claims of one person just before they are used puts the work where a fault would do harm. Meanwhile a reader of the published dossiers has to expect that about one claim in nine misleads in some point. An owner who finds that too many for the public should choose the third or the fourth option, and before D4.
 
 ## Only if real people are to receive scores
 

@@ -899,3 +899,18 @@ For this reading the source was printed beside nearly all quotations of file 05.
 | WYM-C076 | 05 | He first approved quick collection of arrears; | His pleas for tax relief unanswered, he approved quick collection of arrears; |
 | WYM-C103, WYM-C095 | 05 | and that all other hill people had come in | and that all hill people outside the gorge had come in |
 | WYM-C063 | 02 | Huang Wan reports that a boatman who was afraid of the prince's men had his ear cut off and that an attendant stayed | Huang Wan reports that Wang cut off the ear of a boatman who was too afraid of the prince's men to set out, and that an attendant stayed |
+
+**A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count WYM-C024 was sound; WYM-C033 had a small fault; WYM-C052 would have misled a reader. The sentence (Section 4.5 of file 05: "He refused orders to keep or return the prisoner and went on with him …") was sound. Nine changes were entered: five in file 03, one in file 05, two in file 02 and one in file 06.
+
+Six of them mend wording that would have misled:
+
+| Claim | File | It said | It says |
+| --- | --- | --- | --- |
+| WYM-C052 | 03 | The letter is undated and its place in the year is inferred from its contents. | The letter is undated. It says that the situation was now settled ("今其大勢亦幸底定") and that the army had come back to Ganzhou a few days before ("數日前已還軍贛州"), so it most likely defends the Litou campaign after its end in the spring of 1518; an earlier return, that of the twelfth month of 1517, is not excluded. |
+| WYM-C052 | 03 | his view shows that restraint was a live option. | his view shows that a milder course was thought of at the time; whether he had said so before the camps fell is not known. |
+| WYM-C052 | 05 | Wang answered in an undated letter that the men of Litou were | Wang answered in an undated letter, written a few days after the army had come home and so most likely when the campaign was over, that the rule was good but that the men of Litou were |
+| WYM-C052 | 06 | Named at the time: the rule quoted by Gu Yingxiang (WYM-C052), terms honestly offered, | Named at the time, though perhaps only when the camps had fallen: the rule quoted by Gu Yingxiang (WYM-C052). Also terms honestly offered, |
+| WYM-C052 | 02 | and, in a letter of that year or the next, the rule quoted by his friend Gu Yingxiang, to punish leaders and disperse the rest (WYM-C052). | and the rule quoted by his friend Gu Yingxiang, to punish leaders and disperse the rest, in a letter that Wang answered after the army had come home, most likely only in the spring of 1518 (WYM-C052). |
+| WYM-C052 | 02 | The same people were described in a private letter of about the same period as | The same people were described in a private letter, most likely of the next spring, when the campaign was over, as |
+
+In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Where the fourth reader had put in words of its own, the third compared them with the sources. What the third then changed once more, in WYM-C052, one more reader compared.

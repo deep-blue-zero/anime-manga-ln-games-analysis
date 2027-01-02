@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-READING
 artifact_type: assessment_protocol
 scope: READINGS_IN_WORDS_WITHOUT_NUMBERS
 generation: HEA-V1
-version: "0.4"
+version: "0.5"
 status: draft_noncurrent
 supersedes: []
 superseded_by: []
@@ -25,7 +25,7 @@ Everyone with a closed dossier can receive one. For a person who cannot receive 
 
 ## 2. Who writes it
 
-Six separate contexts take part. The builder may be the integrator, the session that directs the study, unless it has been told a score of the person. The others have not worked on the person.
+Six separate contexts take part, besides those who test the claims beforehand (Section 3). The builder may be the integrator, the session that directs the study, unless it has been told a score of the person. The others have not worked on the person.
 
 | Context | Task |
 | --- | --- |
@@ -50,7 +50,9 @@ A program copies as much of it as possible from the ledger. In the trial every e
 7. the seven PACTRIH questions with the sections "Reading T" and "Reading I", the text of [D9](governance/PROPOSED_SCORING_RULES.md#2-three-questions-of-meaning-d9), the gates `H3` to `H5` of the [assessment protocol](HISTORICAL_ASSESSMENT_PROTOCOL.md#2-eligibility), and the rule on silence of the [research method](HISTORICAL_RESEARCH_METHOD.md#4-whose-evidence-survives). The gates say how attribution, threats and documents are told. They decide nothing else here; and
 8. this procedure.
 
-It leaves out the dossier's own summary of the person and its rival, opposing interpretations, grades of evidence, scores of any kind, and the fact that a row is inherited. A claim whose present wording only its writer has read is tested at its source before the packet is closed.
+It leaves out the dossier's own summary of the person and its rival, opposing interpretations, grades of evidence, scores of any kind, and the fact that a row is inherited.
+
+**The claims are tested before the packet is closed.** Two contexts open every claim of the packet at its sources, and neither knows what the other found. A third compares their notes there and corrects in the ledger what would mislead, and one more reads the corrections. This is needed because in the last random sample of the closed dossiers 8 of 69 claims would have misled a reader ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)).
 
 ## 4. The order of the text
 

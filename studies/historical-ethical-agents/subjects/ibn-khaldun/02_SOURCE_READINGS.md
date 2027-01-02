@@ -197,7 +197,7 @@ There are gaps as well. He says nothing of the public shaming of 803 or of three
 
 Ibn al-Khatib wrote from Granada on 2 Jumada I 769 (25 December 1367), and the answer followed within months (IBK-S01 pp. 113-116). Both are copies in a later book, but they have their own date and audience.
 
-Ibn al-Khatib reports conquests. At Jaén there was "وقتل المقاتلة، وسبي الذرية" ("the killing of the fighting men and the taking of the children as captives", IBK-S01 p. 110). The answer greets the ruin of the strongholds as a sign from God (IBK-C021). It says that he made the news public "سرورا بعز الإسلام" ("in joy at the glory of Islam", IBK-S01 p. 114).
+Ibn al-Khatib reports conquests. At Jaén there was "وقتل المقاتلة، وسبي الذرية" ("the killing of the fighting men and the taking of the children as captives", IBK-S01 p. 110). The answer greets the recovery of fortresses lost earlier and the ruin of Christian strongholds as a sign from God (IBK-C021). It says that he made the news public "سرورا بعز الإسلام" ("in joy at the glory of Islam", IBK-S01 p. 114).
 
 The same letter turns to himself. It tells of his brother's arrest, the raid on his house and the help of his hosts at Biskra (IBK-S01 pp. 114-115). He calls his way of life a disease and asks for advice as a cure (IBK-C022). He asks God to lead him to cast off "هذه الحظوظ المورطة" ("these entangling fortunes", IBK-S01 p. 115). In the same months he was raising tribes for a war (IBK-C018).
 

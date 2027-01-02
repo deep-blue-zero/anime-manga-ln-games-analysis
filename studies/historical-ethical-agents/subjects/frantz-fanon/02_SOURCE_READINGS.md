@@ -307,11 +307,11 @@ Each episode states what he did, what he is known to have known, what else was o
 
 ### 3.14 Rome (summer of 1961)
 
-- **Agency.** Over several days he talked to Jean-Paul Sartre, Simone de Beauvoir and Claude Lanzmann about his life and the war. He blamed himself for having failed to prevent the deaths of Abane and Patrice Lumumba (FAN-C053). He was horrified by killings among Algerians and called that horror a weakness (FAN-C054).
+- **Agency.** Over several days he talked to Jean-Paul Sartre, Simone de Beauvoir and Claude Lanzmann about his life and the war. He blamed himself for having failed to prevent the deaths of Abane and Patrice Lumumba, who would have lived, he said, if he had forced them to follow his advice (FAN-C053). He was horrified by killings among Algerians and called that horror a weakness (FAN-C054).
 - **Knowledge.** He knew that he was very ill and expected terrible days after independence.
 - **Alternatives and constraints.** He could have put this into the book that was then with his publisher. He told allies in private. They were free to repeat it, and Beauvoir did so after his death.
 - **Cost and consequence.** The confession cost him little at the time. He also pressed Sartre to stop writing until Algeria was free, by a right that he claimed for the Algerians (FAN-C055).
-- **Conflicts and gaps.** The scene is known from two friendly listeners, here through Shatz. FAN-S10 (p. 17) puts it in August.
+- **Conflicts and gaps.** The scene is known from two friendly listeners, here through Shatz. One of them, Beauvoir, also writes that Fanon "defended himself against the future and the present by exaggerating his past feats in a way that astonished us, since their undoubted importance made such inflation unnecessary" (seen only as lines of a library's public search). FAN-S10 (p. 17) puts the scene in August.
 
 ### 3.15 Illness and death (December 1960 to December 1961)
 
@@ -369,7 +369,7 @@ Hannah Arendt wrote in 1969 that only the first chapter of *Les damnés* seemed 
 
 ## 8. What remains untested
 
-- Eight claims about his conduct rest on one essay by Adam Shatz (FAN-S11). Six have no other support: FAN-C030, FAN-C034, FAN-C044, FAN-C053, FAN-C055 and FAN-C100. Two more, FAN-C054 and FAN-C070, rest on that essay and on FAN-S10. Among the eight are his words to the press about Melouza and every sign of private remorse, which comes from one sympathetic listener, Simone de Beauvoir. A single better source could change the picture.
+- Eight claims about his conduct rest on one essay by Adam Shatz (FAN-S11). Five have no other support: FAN-C030, FAN-C034, FAN-C044, FAN-C055 and FAN-C100. FAN-C053 is borne out by a few lines of the English translation of Beauvoir's own book, seen in a library's public search. Two more, FAN-C054 and FAN-C070, rest on that essay and on FAN-S10. Among the eight are his words to the press about Melouza and every sign of private remorse, which comes from one sympathetic listener, Simone de Beauvoir. A single better source could change the picture.
 - What he knew of Melouza in 1957, and when he learned how Abane died. The archives of the FLN and of its intelligence service, and the letters, would be the places to look.
 - The whole run of *El Moudjahid* in both languages, in particular the inside of the number of 29 May 1958 that announced Abane's death, and any piece of his that the volume of 1964 left out.
 - When the introduction to *L'An V* was first printed, and when the letter of resignation was.

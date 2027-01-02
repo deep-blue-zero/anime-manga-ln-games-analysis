@@ -4,7 +4,7 @@ artifact_id: HEA-METHOD-ASSESSMENT
 artifact_type: assessment_protocol
 scope: HISTORICAL_ELIGIBILITY_SCORING_AND_LEGACY_CORRECTION
 generation: HEA-V1
-version: "0.10"
+version: "0.11"
 status: draft_noncurrent
 supersedes: []
 superseded_by: []
@@ -45,7 +45,7 @@ The protocol extends PACTRIH and does not redefine it. The seven constructs, the
 | --- | --- |
 | Shared constructs and scale | `PACTRIH-ASSESSMENT-1.2`, the version in force on `main` when this was written |
 | Level descriptions | None exists yet |
-| Historical method | `PACTRIH-HISTORICAL-0.10-DRAFT`; `PACTRIH-HISTORICAL-1.0` on adoption |
+| Historical method | `PACTRIH-HISTORICAL-0.11-DRAFT`; `PACTRIH-HISTORICAL-1.0` on adoption |
 
 If a revised shared rubric is adopted later, the group of people then being judged (the *cohort*) finishes under the old set of versions, or restarts in full under the new one. A cohort never mixes them.
 
@@ -162,7 +162,7 @@ The integrator, called the *builder* here (another context if the integrator has
 - for each axis, the gaps and the tests that never came, and the kind of archive that survives; and
 - the parent's questions, gates `H3` to `H5`, Section 3, and the level descriptions and [scoring rules](governance/PROPOSED_SCORING_RULES.md) in full, so far as the owner has adopted them.
 
-The packet adds nothing that no claim carries. A context that did not build it checks it against the ledger for omissions and additions, and it is corrected before anyone scores. Claims marked as read by their writer alone may first be tested at source by one more context, which clears the mark or corrects the claim.
+The packet adds nothing that no claim carries. A context that did not build it checks it against the ledger for omissions and additions, and it is corrected before anyone scores. Before this check every claim of the packet is tested at its sources, as Section 3 of the [reading procedure](HISTORICAL_READING_PROCEDURE.md#3-the-packet) says. A claim that was marked because only its writer had read it then loses the mark or is corrected.
 
 It leaves out earlier vectors, other people's scores, the atlas, calibration material, grades of evidence, the method questions, anybody's opinion about scores, and the fact that a profile is inherited. A scorer or adjudicator who has seen any of these is replaced.
 
@@ -170,7 +170,7 @@ The name stays. Hiding it would remove context that the evidence needs, and a we
 
 ## 5. Independent judgment
 
-Seven separate contexts take part: two screeners, packet checker, two scorers (the parent's principal scorer and critic), adjudicator and integrator. Apart from the integrator, none of them has worked on that person or on this protocol, as [Section 6 of the architecture](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#6-execution) requires.
+Seven separate contexts take part, besides those who test the claims of the packet (Section 4): two screeners, packet checker, two scorers (the parent's principal scorer and critic), adjudicator and integrator. Apart from the integrator, none of them has worked on that person or on this protocol, as [Section 6 of the architecture](HISTORICAL_SYNTHESIS_ARCHITECTURE.md#6-execution) requires.
 
 Scorers work in a folder that holds the packet and nothing else. The adjudicator's also holds the locked judgments and any report from a source. Their tool records are inspected before their judgments are opened. A judgment made by a context that opened anything more is discarded unread.
 
@@ -301,3 +301,4 @@ A change states its reason, compares old and new text with evaluators who do not
 | 0.1 to 0.8 | Working drafts | [First](governance/METHOD_REVIEW_01.md) and [second review](governance/METHOD_REVIEW_02.md), the [judgment on the response](governance/METHOD_REVIEW_02_RESPONSE.md#4-judgment-by-a-separate-context) and the [first trial](governance/METHOD_REVIEW_03.md) |
 | 0.9 | `H3` and `H4` reworded; the rules for readings in words moved to a procedure of their own; a rule for punishment as an example; sentences cut that had changed no case | The [second](governance/METHOD_REVIEW_04.md) and [third](governance/METHOD_REVIEW_05.md) trial of the wording, a [dry run](governance/READING_DRY_RUN.md) on an invented person, and the comparison of the dossiers |
 | 0.10 | Gaps filled: who proposes the unit, what follows when screeners differ, who writes the two readings of each axis, `INSUFFICIENT` for scorers, who returns to a source, how wide a span may be. The full wording of D7 and D9 moved to a [file of its own](governance/PROPOSED_SCORING_RULES.md). Terms explained, history cut | A reader who had not taken part tried to use the draft |
+| 0.11 | Every claim of a packet is tested at its sources by two readers before it is used | The second random sample of the closed dossiers, in which 8 of 69 claims would have misled |
