@@ -177,6 +177,22 @@
       "catalog_note": "Japanese light-novel project for All You Need Is Kill, with its manga adaptation held as a separately gated lane, analyzing character development and directed relationships, any repetition of events through death and reset as the text establishes it, memory, foreknowledge and skill carried across repetitions, divergence, battle, war and military institutions, narration, Latin-script, loanword and military-term typography, and Japanese register as edition evidence without importing the live-action film or any other adaptation, translation or fan reference material."
     },
     {
+      "series_id": "an-autumn-in-amber",
+      "stable_slug": "an-autumn-in-amber",
+      "canonical_title": "An Autumn in Amber, a Zero-Second Journey / 琥珀の秋、０秒の旅",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/an-autumn-in-amber/",
+      "canonical_entrypoint": "series/an-autumn-in-amber/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_AN_AUTUMN_IN_AMBER_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 琥珀の秋、０秒の旅, analyzing character development, directed relationships, narration, focalization and interiority, chronology, lived time against clock time and any stopping of time or journey as the text establishes them, Japanese register, and illustrations as bounded paratext, with age, consent and sensitive-content framing recorded only at the level of what the text frames, without importing adaptations, translations or the author's other works."
+    },
+    {
       "series_id": "aobuta",
       "stable_slug": "aobuta",
       "canonical_title": "AoButa",
