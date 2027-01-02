@@ -2,8 +2,8 @@
 title: "Haikyu!! — Visual Form and Colour Rows, Volumes 26–30"
 artifact_id: HQ_VISUAL_COLOUR_V26_V30
 artifact_type: visual_form_colour_register
-version: "1.2"
-version_note: "1.2, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20; before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
+version: "1.3"
+version_note: "1.3, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V26_V30; before it, 1.2, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20; before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -48,7 +48,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V26_READING.md); sectio
 | HQ-VX-0139 | i0029, i0033–i0034 | Steel plates for Date's block (HQ-VX-0133), attacked with hammer and chisel on a title page | In the rallies of chapter 226 the blockers are drawn as persons whose faces wonder | 7 |
 | HQ-VX-0140 | i0023–i0026, i0038–i0041 | Two rallies with the same setter, direction, hitter and pair of blockers, and another run of Hinata's | Futakuchi had just attacked before the second | 3 |
 | HQ-VX-0141 | i0030–i0031 | The word 〝紛れる〟 (“‘to slip in among others’”) beside the runners, and a blocker who notices that number 10 does not dart out, as at V21 i0162 | There no speaker owned the word; here Hinata has said it, i0027 | 6 |
-| HQ-VX-0142 | i0165, i0173 | The banner 飛べ (“fly”) beside Shimizu, who throws down the bag | One of many views of the banner | 4, ch. 232 |
+| HQ-VX-0142 | i0165, i0173 | The banner 飛べ (“fly”) in front of Shimizu, who throws down the bag | One of many views of the banner | 4, ch. 232 |
 
 No modality debt.
 
@@ -104,7 +104,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V28_READING.md); sectio
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VR-0107 | i0141, i0170–i0171, i0181 | Booing as a jagged balloon that cuts into Sugawara's, then as a long violet bar; at the later serves violet again | None | 4.7; 6 |
-| HQ-VR-0108 | i0135, i0173, i0181 | 「ピタ」 (“stop”) for the silence; the drum 「ダン」 (“boom”), cut short to 「ダッ」 (“bam”) as it quickens | That the strokes disturb the server is not said by the drawing | 4.7; 4.9; 6 |
+| HQ-VR-0108 | i0135, i0173, i0181 | 「ピタ」 (“stop”) for the silence; the drum 「ダン」 (“boom”), written closer together as it quickens | That the strokes disturb the server is not said by the drawing | 4.7; 4.9; 6 |
 | HQ-VR-0109 | i0012, i0100, i0138, i0162–i0163 | Sentences without balloon or tail: Sawamura on his tension, Ukai on his lie, Atsumu's insult, Takeda on the challengers | Given by the face beside them; whether the insult is spoken is open; HQ-D-0001 | 4.1; 4.5; 4.7; 4.8; 9 |
 | HQ-VR-0110 | i0036, i0093, i0171 | Dots beside “everybody”, “if we win through” and “with everybody” (extends HQ-VR-0104) | No count | 4.2; 4.5; 4.9 |
 | HQ-VR-0111 | i0173 | A 「!」 over Kageyama as the ball leaves his hand under the beat | He names no cause, i0174 | 3; 4.9 |
@@ -156,7 +156,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); sectio
 | HQ-VX-0154 | i0078 | A palm in Hinata's pupil, as at V24 i0172 | There an ordinary set in practice, one blocker, and a hit past the hand; here a match, two blockers, and a ball off the hands | 4.4; 7 |
 | HQ-VX-0155 | i0020, i0034, i0094 | A darker second figure for a place just left (extends HQ-VX-0137) | A second figure is not a second person | – |
 | HQ-VX-0156 | i0141–i0142, V15 i0116–i0117 | Matsukawa's sentence and block again, now with Hinata's hands | Matsukawa had posted a man on the line; here no agreement is drawn | 4.7 |
-| HQ-VX-0157 | i0173–i0174, V27 i0014 | The carrier bag under a lamp in the car park | At V27 it is told as a lesson, here it comes into the hall | 4.9 |
+| HQ-VX-0157 | i0173–i0174, V27 i0013 | The carrier bag under a lamp in the car park | At V27 it is told as a lesson, here it comes into the hall | 4.9 |
 | HQ-VX-0158 | i0072, V16 i0142 | Hinata's “if I'm there, you're the strongest” | Kageyama had said the like to him, V03 i0145 | 4.4 |
 
 No modality debt.
@@ -191,7 +191,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V30_READING.md); sectio
 | HQ-VX-0159 | i0053, V06 i0159 | Tanaka's confession that he had been scared for an instant printed again as he calls | This time he calls, and is refused | 4.3 |
 | HQ-VX-0160 | i0166–i0167, V04 i0057 | Kenma's answer to Hinata through the net, before he jumps for the last ball | In V04 it is an answer, here the five receivers stand under it | 4.8 |
 | HQ-VX-0161 | i0141, i0146, i0163, i0168 | A darker or paler second figure for a place just left (extends HQ-VX-0155) | At i0146 and i0163 there are several | 4.8 |
-| HQ-VX-0162 | i0001, V09 i0124–i0125 | Tanaka over refuse with a crow, as Kageyama and Hinata stand before refuse under crows on the title pages in V09 | A cover, no part of the story | – |
+| HQ-VX-0162 | i0001, V09 i0124–i0125 | Tanaka over refuse with a crow, as Kageyama and Hinata stand before refuse under crows on a wordless double page in V09 | A cover, no part of the story | – |
 | HQ-VX-0163 | i0122, i0168 | The one more stride, refused with arms stretched from below and made with a jump | The link is the reading's; no page names it | 4.6; 4.8 |
 
 No modality debt.

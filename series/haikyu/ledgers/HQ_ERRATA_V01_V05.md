@@ -2,7 +2,8 @@
 title: "Haikyu!! — Errata of the Comparison with the Pages, Volumes 01–05"
 artifact_id: HQ_ERRATA_V01_V05
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from sample tests and second comparisons (HQ-DEP-0016)"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -16,8 +17,9 @@ last_updated: 2027-01-02
 
 # Errata of the comparison with the pages, volumes 01–05
 
-The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRANSACTIONS_V36_V40.md#worklist-for-hq-dep-0016) and every sentence of section 4 of the readings against the opened page. This file keeps the wording that was replaced, for each correction, with the page and the reason. The sign ¦ stands for the border of a table cell. Digests in [checkpoint 09](../checkpoints/HQ_CP09.md) identify the files before these corrections.
+The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRANSACTIONS_V36_V40.md#worklist-for-hq-dep-0016) and every sentence of section 4 of the readings against the opened page. This file keeps the wording that was replaced, for each correction, with the page and the reason. The sign ¦ stands for the border of a table cell. Rows with a plain number come from the comparison and rows numbered C from the coordinator; together they make the number of corrections stated for a volume. Rows numbered S (sample tests) and Z (second comparison) are counted apart from it. Digests in [checkpoint 09](../checkpoints/HQ_CP09.md) identify the files before these corrections.
 
+**Test of page numbers.** In double pages the edge between two pages is easily misplaced. All 312 corrections of a page number in the errata of V01 to V32 and checkpoints 01 to 04 that were entered before this test were therefore looked at once more, by a further agent, with the page edge marked: 309 were right and three wrong, in volumes 05 (two) and 10 (one). One of the two of volume 05 is entered as row S; the other, in the row of a checkpoint, was put right before that correction was published ([errata](HQ_ERRATA_CP01_CP04.md)).
 
 ## Volume 01
 
@@ -200,3 +202,4 @@ The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRA
 | C2 | other | [HQ_CP01](../checkpoints/HQ_CP01.md), paragraph on three claims of low weight; V05 i0172–i0173 | (in V05 it surrounds Hinata's own target, and the shot is blocked) | (in V05 it surrounds Hinata's own target, and the shot is blocked; a second one, `i0172–i0173`, surrounds the ball of the first freak quick, which scores) | the second crosshair had not been named; the low weight stands. |
 | C3 | speaker | [HQ_CLAIM_EVIDENCE_V01_V05](HQ_CLAIM_EVIDENCE_V01_V05.md), HQ-R-0045; V05 i0207 | The last balloons of the volume are Ukai's (i0207), as section 4.8 says | The last balloons of the volume are Ukai's, the very last of them, which has no tail, only probably (i0207), as section 4.8 says | as Fix 20. |
 | S1 | speaker | [HQ_COL_V05_READING](../readings/HQ_COL_V05_READING.md), 4.3; V05 i0047 | and Sawamura tells him to be quiet (`i0047`) | and Sugawara and Sawamura together tell him to be quiet (`i0047`) | the balloon しゃべるな has two tails, one to each of them. Found in the sample test |
+| S2 | locator | [HQ_CHARACTER_LANGUAGE_V01_V05](HQ_CHARACTER_LANGUAGE_V01_V05.md), row HQ-SUB-057; V05 i0016 | ¦ Futakuchi Kenji ¦ i0065; i0070 ¦ | ¦ Futakuchi Kenji ¦ i0016, by face and hair; i0070 ¦ | he already stands at the net beside Aone on i0016, the picture for which the row of Aone was changed; the number on his shirt there is 2 (entry 71). Found in the sample test |

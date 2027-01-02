@@ -2,8 +2,8 @@
 title: "Haikyu!! — Claim and Evidence Rows, Volumes 06–10"
 artifact_id: HQ_CLAIM_EVIDENCE_V06_V10
 artifact_type: claim_evidence_revision_ledger
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -430,18 +430,18 @@ Evidence rows were checked against the image on 2026-12-27. They add places that
 
 | ID | Page | Kind | Evidence | Argument |
 |---|---|---|---|---|
-| HQ-E-0222 | V06 i0039; V09 i0188–i0189 | OBSERVATION | After Hinata's failed serve and after the collision Kageyama abuses him, 日向ボゲ へたくそ (“Hinata, you idiot, you're hopeless”). Tanaka stops him, ヤメロバカ (“stop it, fool”), and Sawamura limits regret to an instant; in V09 Azumane reassures, others joke, Ukai asks what a call is for | 2.4 |
+| HQ-E-0222 | V06 i0039; V09 i0188 | OBSERVATION | After Hinata's failed serve and after the collision Kageyama abuses him, 日向ボゲ へたくそ (“Hinata, you idiot, you're hopeless”). Tanaka stops him, ヤメロバカ (“stop it, fool”), and Sawamura limits regret to an instant; in V09 Azumane reassures, others joke, Ukai asks what a call is for | 2.4 |
 | HQ-E-0223 | V06 i0079; V09 i0153 | SELF_REPORT | Ukai: the freak quick surprised because it was shown for the first time, as only the first mouthful of beer has its special taste. Hinata: against strong opponents it will not work for ever | 2.2 |
 | HQ-E-0224 | V06 i0062, i0123–i0131 | OBSERVATION | Kageyama expects the sign to serve for a good while; Oikawa explains it in the next match | 2.2 |
 | HQ-E-0225 | V07 i0073; V10 i0035, i0037 | SELF_REPORT | Kageyama had taken being benched as proof that he was 用済み (“no longer needed”). Hinata: without this quick there is no point in being on the court. Kageyama: he tosses to those needed for “winning”, and this has not changed | 2.5, 4 |
 | HQ-E-0226 | V07 i0113–i0115; V10 i0008, i0018–i0020 | OBSERVATION | Kageyama is not convinced of Tsukishima's idea and tries it, since one cannot know before trying; he refuses Hinata's, and also the trial that Sugawara proposes | 3.2 |
 | HQ-E-0227 | V08 i0099–i0100; V10 i0131 | OBSERVATION | To Kunimi in middle school: come in meaning to hit, even as a decoy; Kunimi argues and is not understood. To Tsukishima at the camp: サボったな!? (“you shirked!?”), jump even as a decoy; he concedes with irony, 悪かったよ… (“sorry, then...”) | 3.2 |
 | HQ-E-0228 | V10 i0092–i0093 | OBSERVATION | Kageyama's first stopping toss falls short. Tanaka laughs that this is not like him, Kageyama apologises, Hinata looks on without a word | 2.4 |
-| HQ-E-0229 | V10 i0018, i0020–i0021, i0025, i0028 | OBSERVATION | Sugawara proposes a trial, then says that Kageyama is right; Ukai agrees with them, imagines the attack while Hinata speaks, and wants to see it | 3.4, 3.6 |
+| HQ-E-0229 | V10 i0018, i0020–i0021, i0025, i0028 | OBSERVATION | Sugawara proposes a trial, then says that Kageyama is right; Ukai agrees with them, imagines the attack after Hinata has spoken, and wants to see it | 3.4, 3.6 |
 | HQ-E-0230 | V07 i0045; V10 i0007, i0028 | SELF_REPORT | 打たす (“have someone hit”), promised by Kageyama and welcomed by Hinata; 打たせてもらう (“be allowed to hit”) and 打たされてる (“be made to hit”) of the same dependence in V10 | 3.1, 4 |
 | HQ-E-0231 | V06 i0160; V07 i0135 | SELF_REPORT | Ukai reminds Tanaka that there are six on the court; later Iwaizumi's sentence on the stronger six is shown | 2.6 |
 | HQ-E-0232 | V09 i0185–i0188; V10 i0132–i0136 | OBSERVATION | Calls that give the ball to Azumane are not heeded, and the eye stays on the ball; two calls at once end in a clash; a third time Hinata looks aside, sees Azumane and stops | 2.3 |
-| HQ-E-0233 | V06 i0063; V08 i0131; V09 i0089, i0189; V10 i0040, i0064–i0065, i0132 | OBSERVATION | Said or thought about a person who does not hear it: Sugawara to Sawamura, Oikawa to Iwaizumi, the mother to her employee, Ukai to himself, Hinata to Yachi and to the elder Ukai, Ukai to Takeda | 3.3 |
+| HQ-E-0233 | V06 i0063; V08 i0131; V09 i0089, i0189; V10 i0040, i0064, i0132 | OBSERVATION | Said or thought where the person concerned does not hear it: Sugawara to Sawamura of his own wish to win with his toss, which Kageyama does not hear, Oikawa to Iwaizumi, the mother to her employee, Ukai to himself, Hinata to Yachi and to the elder Ukai, Ukai to Takeda | 3.3 |
 | HQ-E-0234 | V08 i0121 | OBSERVATION | Behind Hinata, at the moment of the last toss, Tanaka is drawn with a raised arm, perhaps another hitter | 2.7 |
 | HQ-E-0235 | V09 i0072, i0114; V10 i0020, i0163 | SELF_REPORT | 要る, 必要 (“be needed”) of a reason, of a setter, of the hitter's will, of what one has besides pride | 4 |
 | HQ-E-0236 | V10 i0073–i0074 | OBSERVATION | Sawamura asks Michimiya for the court after the girls' practice; Azumane says that too many want separate practice for the space | 3.4 |
@@ -504,5 +504,5 @@ The rows and sentences of volumes 06 to 10 were compared with the opened pages o
 | HQ-R-0696 | V06, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 390 sentences, 156 rows; 31 corrections, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-06) | i0029: the ball leaves Aone's hand and Date attack with it; i0119: the thought passes from Ukai to Takeda; i0100: a voice without an owner |
 | HQ-R-0697 | V07, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 411 sentences, 140 rows; 25 corrections and 1 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-07) | i0028, i0070–i0072: Takinoue, not Shimada; i0038: the thought stands beside Kageyama; i0184: no plan before the shout is stated |
 | HQ-R-0698 | V08, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 404 sentences, 144 rows; 51 corrections and 1 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-08) | i0177: the sentence on the words of adults is probably the other teacher's; i0077: the two hands were reversed; i0042: two directions, and no Sawamura |
-| HQ-R-0699 | V09, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 378 sentences, 139 rows; 72 corrections and 1 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-09) | i0095: the question about dinner is Yachi's, and the tears are not denied; i0014–i0015: Shimizu answers Sugawara aloud; i0025: Tanaka answers the boast |
-| HQ-R-0700 | V10, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 420 sentences, 165 rows; 78 corrections and 3 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-10) | i0156: two blockers, and the ball goes off an arm and out; i0101: the last ball goes off Tsukishima's hand; i0082–i0083: one swing, no change of arm |
+| HQ-R-0699 | V09, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 378 sentences, 139 rows; 72 corrections and 2 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-09) | i0095: the question about dinner is Yachi's, and the tears are not denied; i0014–i0015: Shimizu answers Sugawara aloud; i0025: Tanaka answers the boast |
+| HQ-R-0700 | V10, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 420 sentences, 165 rows; 78 corrections and 4 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-10) | i0156: two blockers, and the ball goes off an arm and out; i0101: the last ball goes off Tsukishima's hand; i0082–i0083: one swing, no change of arm |

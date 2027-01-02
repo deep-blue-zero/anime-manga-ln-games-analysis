@@ -2,7 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 21–25"
 artifact_id: HQ_CHARACTER_LANGUAGE_V21_V25
 artifact_type: character_relationship_language_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V21_V25"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V21 to HQ-COL-V25, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V21–V25 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Character, Relationship and Language Rows, volumes 21–25
@@ -82,10 +83,10 @@ Other ties: scoped no change. Between Hinata and Kageyama no word of trust or of
 | HQ-L-0250 | 「〝超至近距離/レシーブ〟」 (“‘reception at / the very shortest range’”) | Ukai's name for Hinata's touch | i0023 | 4.1 |
 | HQ-L-0251 | 「頼む」, 「頼むぞ」 (“please”, “I'm counting on you”) | Yamagata, Narita, Nishinoya, Ushijima: the everyday word of the court | i0032, i0075, i0136, i0197 | 4.10, 9 |
 | HQ-L-0252 | 「否定したい」 (“I want to negate”) | Washijō of Hinata | i0122–i0123 | 4.6 |
-| HQ-L-0253 | 「最後に咲(わら)う/ブロック」 (“the block / that has the last laugh”) | Kuroo of the read block | i0143 | 4.7 |
+| HQ-L-0253 | 「最後に咲(わら)う/ブロック」 (“the block / that *has the last laugh*”) | Kuroo of the read block | i0143 | 4.7 |
 | HQ-L-0254 | 「紛れる」 (“be lost among them”) | Caption on Hinata's run | i0162 | 4.8 |
-| HQ-L-0255 | 「ぶつかれた」 (“managed to be hit”) | Kageyama's correction of “could dig” | i0177 | 4.9 |
-| HQ-L-0256 | 「宣戦布告」 (“declaration of war”) | Title of two chapters, by the pair (V17) and by Ushijima | i0171, i0185 | 4.9 |
+| HQ-L-0255 | 「ぶつかれた」 (“*managed to be hit*”) | Kageyama's correction of “could dig” | i0177 | 4.9 |
+| HQ-L-0256 | 「宣戦布告」 (“declaration of war”) | Title of two chapters, by the pair (V17) and by Ushijima | i0170, i0185 | 4.9 |
 | HQ-L-0257 | 「いつも通り」 (“as always”) | Kuroo, Daishō, Lev | i0207–i0209 | 3, 4.10 |
 | HQ-L-0258 | 「雑食」 (“omnivorous”) | Iwaizumi of Karasuno | i0099 | 4.5 |
 
@@ -132,8 +133,8 @@ Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); sectio
 | HQ-CS-0265 | Kenma | Plans against Bokuto and Akaashi, teaches Lev, sees through Nohebi, is the last to encourage the others, i0039–i0045, i0059, i0077, i0133, i0152, i0187 | He gives no ground for his last sentence; the plan against Akaashi is answered by others | CONDUCT; the encouragement is new | 4, ch. 192–199 |
 | HQ-CS-0266 | Kuroo | Speaks to each in another form; blocks Bokuto once alone and once with Kai; dark when Yaku has gone, i0012, i0043–i0045, i0084, i0113–i0114, i0176–i0177, i0184 | His thought at the injury is not given | CONTINUED | 4, ch. 191, 192, 194, 196, 199 |
 | HQ-CS-0267 | Lev | Calls himself the ace, misses, follows an instruction, wants to be cheered, scores by a hard ball and then praises another, i0053–i0071, i0112–i0114, i0155, i0166–i0171 | The swinging block needs Yaku's dig, i0154; he has not seen what Yaku sees | CONDUCT; a beginning, one ball | 3; 4, ch. 193–199; 5 |
-| HQ-CS-0268 | Yaku | Glides into the paths of the balls, scolds and frees Lev, fetches a lost ball and is hurt, i0024, i0034, i0112, i0125, i0155, i0163–i0179 | Nature of the injury not stated | CONDUCT; out of the match | 4, ch. 191, 198, 199; 5 |
-| HQ-CS-0269 | Yamamoto Taketora | Explains stray thoughts and falls to one, is provoked, dives three times, is struck, hits out, i0010, i0129–i0146, i0161–i0162 | Scores at once after the first taunt and at 16–14, i0133, i0154 | CONDUCT | 4, ch. 191, 197, 198 |
+| HQ-CS-0268 | Yaku | Glides into the paths of the balls, scolds and frees Lev, fetches a lost ball and is hurt, i0024, i0034, i0112, i0124–i0125, i0154–i0155, i0163–i0179 | Nature of the injury not stated | CONDUCT; out of the match | 4, ch. 191, 198, 199; 5 |
+| HQ-CS-0269 | Yamamoto Taketora | Explains stray thoughts and falls to one, is provoked, throws himself forward for three soft balls, is struck, hits out, i0010, i0129–i0146, i0161–i0162 | Scores at once after the first taunt and at 16–14, i0133, i0154 | CONDUCT | 4, ch. 191, 197, 198 |
 | HQ-CS-0270 | Shibayama | Contradicts Lev modestly, vows to be like Yaku, replaces him, loses the first ball, recognizes his former relief, i0033, i0125, i0177–i0184 | One ball only | first sustained thought | 4, ch. 199 |
 | HQ-CS-0271 | Daishō | Provokes, bows and grins; admits his team's lack to himself; dives for a ball like his men; counts Nekoma as kin, i0132–i0147, i0160–i0165, i0175 | No effect of the bows on a call is shown | first sustained evidence | 4, ch. 197–198; 5; 9 |
 | HQ-CS-0272 | Akane and Alisa | One explains and the other asks; at the end the one who asked consoles, i0008–i0186 | The explanations are a supporter's | first evidence | 4 |
@@ -148,7 +149,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); sectio
 | HQ-REL-0302 | Kenma ↔ Lev (updates 0114) | Teaches by facts and a wounding comparison on the coach's order, laughs at him, trusts him with a toss; is feared and obeyed | i0058–i0062, i0069–i0071, i0132 | 4, ch. 193, 197 |
 | HQ-REL-0303 | Yaku ↔ Lev | Scolds, allows five mistakes, worries; the junior says that he relies on him, and praises him first after his own success | i0054, i0112, i0125, i0155, i0171, i0179 | 5 |
 | HQ-REL-0304 | Kuroo → Lev, Yaku, Shibayama | A pleasure promised; a disaster treated as a courtesy; a blow and an instruction to breathe | i0113–i0114, i0176–i0177, i0184 | 4, ch. 196, 199 |
-| HQ-REL-0305 | Kenma ↔ Akaashi | A remark and an evasion through the net; mutual annoyance as setters | i0038, i0080–i0081 | 4, ch. 192, 194 |
+| HQ-REL-0305 | Kenma ↔ Akaashi | A remark and an evasion through the net; Akaashi's annoyance when the balls are sent at him | i0038, i0080–i0081 | 4, ch. 192, 194 |
 | HQ-REL-0306 | Kuroo ↔ Daishō (updates 0299) | Each knows the other's ways; Kuroo sees through the courtesy | i0118, i0120–i0121, i0138, i0152 | 4, ch. 196–198 |
 | HQ-REL-0307 | Daishō → Nekoma; → Yamamoto, Lev, Shibayama | Of one kind with his team; chosen as those who can be provoked or aimed at | i0121, i0132–i0135, i0160–i0165, i0180–i0182 | 3; 4, ch. 197–199 |
 | HQ-REL-0308 | Shibayama → Yaku | Wants one day to be like him | i0125, i0183 | 4, ch. 196, 199 |
@@ -249,7 +250,7 @@ Other ties: scoped no change. Kenma's message to Hinata (HQ-REL-0310) says that 
 | HQ-L-0274 | 価値 (“worth”) | Shibayama of himself; Yaku of a libero | i0014, i0029 | 3 |
 | HQ-L-0275 | 追い風 (“following wind”) | What Nohebi do everything for | i0082 | 3 |
 | HQ-L-0276 | 卑怯 (“foul play”) | A word of praise for Daishō, as Numai thinks, and hated by Numai | i0083 | 4, ch. 203 |
-| HQ-L-0277 | エース (“ace”; extends HQ-L-0264) | Of Yamamoto “in name only”; of Numai by Akane and Ōmizu | i0053, i0069, i0077, i0089 | 4, ch. 202–204 |
+| HQ-L-0277 | エース (“ace”; extends HQ-L-0264) | Of Yamamoto “*in name only*”; of Numai by Akane and Ōmizu | i0053, i0069, i0077, i0089 | 4, ch. 202–204 |
 | HQ-L-0278 | 打たされる (“to be made to hit”) | Kuguri of his last hit | i0132 | 4, ch. 206 |
 
 ### Ordinary controls and model coverage
@@ -315,7 +316,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); sectio
 | HQ-REL-0326 | Ukai → Hinata | Twofold advice, look for what can be done only there and do not take ball collecting lightly; is glad to be asked | i0071, i0119–i0120 | 4, ch. 211, 213 |
 | HQ-REL-0327 | Ukai → Washijō (adds to 0267) | Finds his own method the same in a sense, as a fault | i0089 | 3; 4, ch. 212 |
 | HQ-REL-0328 | Ushijima, Tendō ↔ Hinata (updates 0287) | A question that sets him looking; both find him creepy or disagreeable; Tendō calls the pair goblins, and thinks them of Ushijima's kind | i0084, i0091, i0110, i0139 | 4, ch. 211–214 |
-| HQ-REL-0329 | Goshiki ↔ Hinata | Praise of the straight, wanted and meant; asks why he does not play | i0074–i0076, i0112 | 4, ch. 211, 213 |
+| HQ-REL-0329 | Goshiki ↔ Hinata | Praise of the straight, wanted and meant; Hinata asks him whether he does not play | i0074–i0076, i0112 | 4, ch. 211, 213 |
 | HQ-REL-0330 | Kindaichi ↔ Hinata | Asks why he is so desperate and is told of Kageyama; wants to knock his hit down | i0140, i0173 | 4, ch. 214, 216 |
 | HQ-REL-0331 | Sakusa → Ushijima, Kageyama | Wants to know who stopped the one; is told by the other that he looks more ordinary than expected | i0046, i0148–i0151 | 4, ch. 209, 215 |
 | HQ-REL-0332 | Kageyama ↔ Chigaya | Broccoli No. 2; asks how the toss was and grants the wish; is thought clumsy and seen to make an effort | i0147, i0156 | 4, ch. 215 |
@@ -384,7 +385,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V25_READING.md); sectio
 | HQ-CS-0301 | Azumane | Is not afraid of Date, tries to hit out of time with the block, is stopped or hits out; says what he is trying and what he wants kept, i0097, i0103, i0123, i0143, i0147–i0148, i0164 | No point of his is drawn | A stated trial without success so far | 4, ch. 221–224 |
 | HQ-CS-0302 | Nishinoya | Strong at a hard serve, weak in the overhand pass; saves a feint, is told that he is in the way, is furious, understands, i0080–i0082, i0126–i0133 | None | CONTINUED, with a new detail of play | 4, ch. 220, 222, 223 |
 | HQ-CS-0303 | Hyakuzawa | Feels left behind and tells Hinata that it would have been better to choose him; takes his advice, scores, and does it without prompting on the last day, i0015–i0017, i0021–i0025, i0028 | One kind of ball | CONDUCT, through an opponent's advice | 4, ch. 217, 218 |
-| HQ-CS-0304 | Washijō | Approves of the games of two; asked about Hinata, is silent and then speaks of a hunger for height given “to us”, i0062–i0064 | He names no player and retracts nothing | A statement near his own case, to colleagues | 4, ch. 219; 9 |
+| HQ-CS-0304 | Washijō | Approves of the games of two; when his companions have spoken of Hinata, is silent and then speaks of a hunger for height given “to us”, i0062–i0064 | He names no player and retracts nothing | A statement near his own case, to colleagues | 4, ch. 219; 9 |
 | HQ-CS-0305 | Kindaichi, Kunimi | The one asks how Kageyama is, and the matter of middle school still weighs on him; the other tells him that he did all he could, i0060–i0062 | Of an agreement to refuse the ball nothing is said | FIRST STATEMENT of remorse | 4, ch. 219; 5 |
 | HQ-CS-0306 | Ukai Keishin | Tells Kageyama not to waver about the easy ball, lets the quarrel run, corrects the use of the maxim, asks about the “reverse”, i0108–i0109, i0146, i0162, i0166 | He does not answer the question about the word | CONTINUED | 4, ch. 222–224 |
 | HQ-CS-0307 | Futakuchi | As captain calls for pressure on the opponent by every means; feints, blocks and scores, i0103, i0125, i0142, i0144 | None | NEW OFFICE seen in play | 4, ch. 222, 223 |
@@ -404,8 +405,8 @@ Arguments are in the [volume reading](../readings/HQ_COL_V25_READING.md); sectio
 | HQ-REL-0343 | Hinata ↔ Hyakuzawa (updates 0158) | Advice, because he wants to beat him; it is taken, and they clap hands | i0016–i0025, i0028 | 4, ch. 217 |
 | HQ-REL-0344 | Kindaichi → Kageyama (updates 0023) | Asks a third person how he is; the matter of middle school still weighs on him | i0060–i0062 | 4, ch. 219; 5 |
 | HQ-REL-0345 | Kunimi → Kageyama, Kindaichi (updates 0094) | Does not care about the one and will crush him in the next official match; tells the other that he did all he could | i0061–i0062 | 4, ch. 219; 5 |
-| HQ-REL-0346 | Miya ↔ Kageyama (updates 0333) | Would have him as a hitter; “a serious, obedient, good kid”; Kageyama is a setter, and stares after him | i0056–i0058 | 4, ch. 219 |
-| HQ-REL-0347 | Washijō → Hinata (updates 0324) | Silent at first when asked about him; then “us” and a hunger for height; not said to him | i0063–i0064 | 4, ch. 219; 9 |
+| HQ-REL-0346 | Miya ↔ Kageyama (updates 0333) | Would have him as a hitter; “a serious, obedient, good kid”; Kageyama is a setter, and stares at him | i0056–i0058 | 4, ch. 219 |
+| HQ-REL-0347 | Washijō → Hinata (updates 0324) | Silent at first when his companions speak of him; then “us” and a hunger for height; not said to him | i0063–i0064 | 4, ch. 219; 9 |
 | HQ-REL-0348 | Ukai → Kageyama | Asks about worries, gives him his grandfather's maxim, then sets a limit to it | i0107–i0109, i0162 | 4, ch. 222, 224 |
 | HQ-REL-0349 | Sugawara, Ennoshita → Kageyama (updates 0084, 0185) | Speak of him among themselves: he cannot put everything into words; he knows that he may be wrong | i0138, i0157, i0165 | 4, ch. 223, 224 |
 | HQ-REL-0350 | Hinata → Ushijima (updates 0328) | Asks what he thinks about when he receives; copies his posture; the answer is not printed | i0040–i0044 | 4, ch. 218 |

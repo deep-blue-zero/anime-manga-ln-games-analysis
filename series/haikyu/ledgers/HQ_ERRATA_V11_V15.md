@@ -2,7 +2,8 @@
 title: "Haikyu!! — Errata of the Comparison with the Pages, Volumes 11–15"
 artifact_id: HQ_ERRATA_V11_V15
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from sample tests and second comparisons (HQ-DEP-0016)"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -16,7 +17,7 @@ last_updated: 2027-01-02
 
 # Errata of the comparison with the pages, volumes 11–15
 
-The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRANSACTIONS_V36_V40.md#worklist-for-hq-dep-0016) and every sentence of section 4 of the readings against the opened page. This file keeps the wording that was replaced, for each correction, with the page and the reason. The sign ¦ stands for the border of a table cell. Digests in [checkpoint 09](../checkpoints/HQ_CP09.md) identify the files before these corrections.
+The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRANSACTIONS_V36_V40.md#worklist-for-hq-dep-0016) and every sentence of section 4 of the readings against the opened page. This file keeps the wording that was replaced, for each correction, with the page and the reason. The sign ¦ stands for the border of a table cell. Rows with a plain number come from the comparison and rows numbered C from the coordinator; together they make the number of corrections stated for a volume. Rows numbered S (sample tests) and Z (second comparison) are counted apart from it. Digests in [checkpoint 09](../checkpoints/HQ_CP09.md) identify the files before these corrections.
 
 **Sample tests.** A further agent, which did not see the corrections, tested 40 sentences and 25 rows that had been judged right. Four of the 65 were wrong, one each in volumes 11 (certainty), 12 and 13 (locator) and 15 (picture); three of them stood in rows. The limit set for a block is three. Another agent then tested 25 sentences and 10 rows of each of the four volumes: of the 100 sentences 93 were right, four wrong and three without a statement about a page; the 40 rows were right. Three of the four errors were in volume 11, two of them of act and count. By the rule laid down before, that volume was compared again as a whole by a fresh agent, which was not told what had been changed. It compared 360 sentences and 173 rows and gave 32 corrections, among them one of weight: in V11 `i0042–i0043` the umbrella of the block is whole, and it is the ceiling of the hall that is torn open. Corrections from the samples, and a few that were noticed beside them, are the rows numbered S; those of the second comparison are the rows numbered Z. Volumes 12 to 15 were not compared again, and single small errors remain possible in them.
 

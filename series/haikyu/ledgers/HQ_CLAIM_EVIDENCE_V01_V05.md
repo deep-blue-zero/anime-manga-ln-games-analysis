@@ -2,8 +2,8 @@
 title: "Haikyu!! — Claim and Evidence Rows, Volumes 01–05"
 artifact_id: HQ_CLAIM_EVIDENCE_V01_V05
 artifact_type: claim_evidence_revision_ledger
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -416,7 +416,7 @@ Evidence rows were checked against the image on 2026-12-26. They add places that
 | HQ-E-0108 | V02 i0178–i0179; V03 i0100–i0101 | SELF_REPORT | Sawamura: nothing is left once Hinata is blocked or the reception broken; after March the team must practise attacks that do not lean on the ace, and receiving to cover him | 2.2 |
 | HQ-E-0109 | V02 i0015, i0118 | SELF_REPORT | Hinata on the toss: 信じる (“believe”), first written over a spoken それ (“that”), then plain | 4 |
 | HQ-E-0110 | V02 i0057, i0068 | SELF_REPORT | Hinata thinks that they are one team; later that others can replace him | 2.5 |
-| HQ-E-0111 | V02 i0107–i0108 | OBSERVATION | Tanaka demands the ball aloud; Kageyama sends it to Hinata, who scores | 2.4 |
+| HQ-E-0111 | V02 i0107–i0109 | OBSERVATION | Tanaka demands the ball aloud; Kageyama sends it to Hinata, who scores | 2.4 |
 | HQ-E-0112 | V04 i0018 | SELF_REPORT | Sugawara: even if he is not the first setter he will never give up playing; one play more, as a stopgap or substitute | 3.3 |
 | HQ-E-0113 | V04 i0030, i0032–i0033, i0097, i0108 | SELF_REPORT | The stronger stands on the court (Nishinoya); Ennoshita means to compete; Hinata would not be chosen without the toss; Ukai might have replaced him; Tsukishima warns of it | 2.5 |
 | HQ-E-0114 | V04 i0160–i0161, i0164–i0165 | SELF_REPORT | In one rally Kageyama passes over Hinata's quick as unreliable, then feels called by him | 2.4 |
@@ -424,9 +424,9 @@ Evidence rows were checked against the image on 2026-12-26. They add places that
 | HQ-E-0116 | V05 i0033–i0034 | OBSERVATION | Ukai remembers Nekoma's back-row attack, asks Azumane about his own, and draws and practises it | 2.2 |
 | HQ-E-0117 | V02 i0142–i0143 | OBSERVATION | Oikawa's aimed serves score off Tsukishima, who swears at his failure | 2.6, 3.5 |
 | HQ-E-0118 | V05 i0036, i0175–i0176 | OBSERVATION | Azumane asks for a higher ball further from the net, Tsukishima for one off the net; Kageyama agrees to both, and the second is shown | 3.2 |
-| HQ-E-0119 | V05 i0149–i0150, i0172, i0182–i0185 | OBSERVATION | Oiwake underrates Hinata after the first round and has him marked after two freak quicks | 2.3 |
-| HQ-E-0120 | V01 i0184; V02 i0056, i0106, i0119–i0120 | SELF_REPORT | Sugawara: this is the same as in middle school; later, whoever thinks Kageyama unchanged is mistaken. Kindaichi, Yahaba and Irihata remark that he apologises and fits himself to another | 3.2, 6.1 |
-| HQ-E-0121 | V05 i0130, i0149 | OBSERVATION | Before the second match Date's players want number 10 watched, and Oiwake wants him stopped as thoroughly as the ace | 2.3 |
+| HQ-E-0119 | V05 i0149, i0172, i0182–i0185 | OBSERVATION | Oiwake underrates Hinata after the first round and has him marked after two freak quicks | 2.3 |
+| HQ-E-0120 | V01 i0184; V02 i0056, i0106, i0119–i0120 | SELF_REPORT | Sugawara: this is the same as in middle school; later, whoever thinks Kageyama unchanged is mistaken. Kindaichi and Kunimi remark that he apologises (V02 i0106), Irihata and Kindaichi that he fits himself to another (V02 i0119–i0120); Yahaba says only that this is not the Kageyama he was told of (V02 i0119) | 3.2, 6.1 |
+| HQ-E-0121 | V05 i0130, i0149 | OBSERVATION | Before the second match Moniwa says that number 10 needs watching (i0130), and Oiwake wants him stopped as thoroughly as the ace | 2.3 |
 
 ### Claims
 
@@ -483,4 +483,4 @@ The rows and sentences of volumes 01 to 05 were compared with the opened pages o
 | HQ-R-0692 | V02, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 349 sentences, 129 rows; 35 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-02) | i0022: both eyes shut at contact; i0119: the supposition is Kindaichi's alone; V01 i0005–i0006: the monologue goes on overleaf |
 | HQ-R-0693 | V03, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 389 sentences, 161 rows; 29 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-03) | i0027: a pupil, not a teacher; i0162: Takinoue alone; i0190–i0191: Kenma does not dislike the game, and Hinata asks him a question |
 | HQ-R-0694 | V04, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 411 sentences, 166 rows; 24 corrections, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-04) | i0133: Hinata and Inuoka shout together; i0060–i0062: one rally, not two; i0073: the ball falls to the floor |
-| HQ-R-0695 | V05, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 392 sentences, 158 rows; 40 corrections and 1 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-05) | i0172: Moniwa, not Futakuchi, at the net; i0131: no apology; i0145: Nishinoya faces the team |
+| HQ-R-0695 | V05, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 392 sentences, 158 rows; 40 corrections and 2 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V01_V05.md#volume-05) | i0172: Moniwa, not Futakuchi, at the net; i0131: no apology; i0145: Nishinoya faces the team |

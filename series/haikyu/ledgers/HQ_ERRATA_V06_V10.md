@@ -2,7 +2,8 @@
 title: "Haikyu!! — Errata of the Comparison with the Pages, Volumes 06–10"
 artifact_id: HQ_ERRATA_V06_V10
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from sample tests and second comparisons (HQ-DEP-0016)"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -16,9 +17,11 @@ last_updated: 2027-01-02
 
 # Errata of the comparison with the pages, volumes 06–10
 
-The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRANSACTIONS_V36_V40.md#worklist-for-hq-dep-0016) and every sentence of section 4 of the readings against the opened page. This file keeps the wording that was replaced, for each correction, with the page and the reason. The sign ¦ stands for the border of a table cell. Digests in [checkpoint 09](../checkpoints/HQ_CP09.md) identify the files before these corrections.
+The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRANSACTIONS_V36_V40.md#worklist-for-hq-dep-0016) and every sentence of section 4 of the readings against the opened page. This file keeps the wording that was replaced, for each correction, with the page and the reason. The sign ¦ stands for the border of a table cell. Rows with a plain number come from the comparison and rows numbered C from the coordinator; together they make the number of corrections stated for a volume. Rows numbered S (sample tests) and Z (second comparison) are counted apart from it. Digests in [checkpoint 09](../checkpoints/HQ_CP09.md) identify the files before these corrections.
 
 **Sample tests.** A further agent, which did not see the corrections, tested 40 sentences and 25 rows that had been judged right, and twelve more sentences from V09 `i0160–i0195`, where the log had first been wrong. Four of the 65 were wrong, one each in volumes 07 (act), 08 (person), 09 (one sign of a quotation) and 10 (place); the twelve were right. The limit set for a block is three. Before a second sample was drawn, it was laid down that a volume with two or more errors of act, person, speaker, order or count, or three of any kind, among 25 further sentences would be compared again as a whole. Another agent then tested 25 sentences of each of the four volumes: 97 right, none wrong, three without a statement about a page. No volume was compared again. Single errors of the kind found in the first sample remain possible in all five volumes. The corrections from the samples are the rows numbered S.
+
+**Test of page numbers.** In double pages the edge between two pages is easily misplaced. All 312 corrections of a page number in the errata of V01 to V32 and checkpoints 01 to 04 that were entered before this test were therefore looked at once more, by a further agent, with the page edge marked: 309 were right and three wrong, in volumes 05 (two) and 10 (one). The one of volume 10 is entered as row S, and a wording in volume 09 is made more exact.
 
 ## Volume 06
 
@@ -229,6 +232,7 @@ The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRA
 | C4 | act | [HQ_CLAIM_EVIDENCE_V06_V10](HQ_CLAIM_EVIDENCE_V06_V10.md), HQ-C-0002.v7, limits cell; i0183 | ¦ Nekoma may have prepared Lev, as Ukai supposes; no page shows it ¦ | ¦ Nekoma may have prepared Lev: Ukai says that they were on guard against the quick from the start (i0183), and no page shows the preparation ¦ | as C1; wording, test and confidence of the claim are unchanged. |
 | C5 | translation | [HQ_CP02](../checkpoints/HQ_CP02.md), paragraph “Need”; V09 i0072 | (“do you *need* a reason for not wanting to lose?”) | (“do you need a reason for not wanting to lose?”) | the page has no emphasis dots. |
 | S1 | quotation | [HQ_COL_V09_READING](../readings/HQ_COL_V09_READING.md), V09 i0083 | 「それでも…満足していない…」 (“even so... he isn't satisfied...”) | 「ーそれでも…満足していない…」 (“—even so... he isn't satisfied...”) | the caption opens with a long dash, as in two other quotations of this reading, where it is kept. Found in the sample test |
+| S2 | locator | [HQ_VISUAL_COLOUR_V06_V10](HQ_VISUAL_COLOUR_V06_V10.md), row HQ-VX-0050; V09 i0178, i0187 | open eyes, with the ball at i0178 and i0187 | open eyes, with the ball beside them at i0178 and in the panels below at i0187 | the page numbers are right, but on i0187 the ball is not in the picture of the eye (entry 105, optional). Found in the sample test |
 
 ## Volume 10
 
@@ -317,3 +321,4 @@ The comparison `HQ-DEP-0016` set every ledger row named in the [worklist](HQ_TRA
 | S1 | place | [HQ_VISUAL_COLOUR_V06_V10](HQ_VISUAL_COLOUR_V06_V10.md), row HQ-VR-0035; V10 i0063 | Untailed lines on a dark panel, and over Hinata's face | Untailed lines on a dark panel, and in two balloons beside Hinata | the balloons stand to the right and left of him, not over his face. Found in the sample test |
 | S2 | place | [HQ_COL_V10_READING](../readings/HQ_COL_V10_READING.md), 4.4; V10 i0063 | stands over his face without a tail. | stands on either side of him without a tail. | as Fix 4; the same statement in the reading. Found in the sample test |
 | S3 | other | [HQ_COL_V10_READING](../readings/HQ_COL_V10_READING.md), 4.7; V10 i0124–i0125 | in her time, when the club was strongest, there was a tall player of that name (`i0124–i0125`). | in her time, when the club was strongest, there had been, as she seems to remember, a tall player of that name (`i0124–i0125`). | she says 居た気がするんだよね (“I have a feeling there was”); noticed in the second sample, not counted there as an error. Found in the sample test |
+| S4 | locator | [HQ_COL_V10_READING](../readings/HQ_COL_V10_READING.md), 4.7; V10 i0109 | asks why it must be he (`i0109–i0110`). | asks why it must be he (`i0109`). | refusal and question both stand on i0109; i0110 has only his groan and his silence (entry 110). Found in the sample test |

@@ -2,8 +2,8 @@
 title: "Haikyu!! — Visual Form and Colour Rows, Volumes 06–10"
 artifact_id: HQ_VISUAL_COLOUR_V06_V10
 artifact_type: visual_form_colour_register
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -151,7 +151,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); sectio
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
 | HQ-VX-0049 | i0178 | V08 i0124 p1, the last ball against Aoba Jōsai, printed again in a black frame under the new block | Also recalled at i0157 | 4.10 |
-| HQ-VX-0050 | i0165, i0175; i0178, i0187, i0191 | Shut eyes in the freak quick (V02 i0014–i0015); open eyes, with the ball at i0178 and i0187 | Tied to words at i0176, i0188 and i0191 | 7 |
+| HQ-VX-0050 | i0165, i0175; i0178, i0187, i0191 | Shut eyes in the freak quick (V02 i0014–i0015); open eyes, with the ball beside them at i0178 and in the panels below at i0187 | Tied to words at i0176, i0188 and i0191 | 7 |
 | HQ-VX-0051 | i0124–i0125, i0190–i0191 | HQ-VX-0005: crows on refuse beside an eagle; chick with orange tuft, grown crow, empty nest with a black feather | What becomes of the chick is not drawn | 4.7, 4.10 |
 | HQ-VX-0052 | i0164, i0179 | HQ-VX-0015: Hinata looks at his hand; Lev raises his after the block | None | 7 |
 | HQ-VX-0053 | i0120, i0186 | Hinata in the air beside another who reaches for the same ball, without a call | The parallel is an inference | 4.10 |

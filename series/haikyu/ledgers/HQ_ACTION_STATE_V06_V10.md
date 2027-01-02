@@ -2,8 +2,8 @@
 title: "Haikyu!! — Collective Action and State Rows, Volumes 06–10"
 artifact_id: HQ_ACTION_STATE_V06_V10
 artifact_type: collective_action_state_ledger
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -368,7 +368,7 @@ Arguments are in [checkpoint 02](../checkpoints/HQ_CP02.md); section numbers bel
 
 | ID | Group | Rule, custom or practice | Source of authority | Pages |
 |---|---|---|---|---|
-| HQ-G-0045 | Karasuno's club | Joining, staying and extra practice are left to each person's will; a place on the court is not | Hinata and Shimizu to Yachi, Takeda to the third-years, Sawamura of Tsukishima; Ukai for the last | V08 i0179–i0181; V09 i0090–i0091; V10 i0132, i0141, i0167 |
+| HQ-G-0045 | Karasuno's club | Joining, staying and extra practice are left to each person's will; a place on the court is not | Hinata and Shimizu to Yachi, Takeda to the third-years, Hinata and Sawamura of Tsukishima; Ukai for the last | V08 i0179–i0181; V09 i0090–i0091; V10 i0132, i0141, i0167 |
 
 | ID | Question | Proposed causes | Relation and limits |
 |---|---|---|---|

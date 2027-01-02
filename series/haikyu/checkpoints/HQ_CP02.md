@@ -2,8 +2,8 @@
 title: "Haikyu!! — Checkpoint 02, Colour Edition Volumes 06–10"
 artifact_id: HQ_CP02
 artifact_type: checkpoint
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -162,7 +162,7 @@ A second comparison supports constancy. In middle school he demanded that Kunimi
 
 The question whether Hinata is a partner or an instrument (`HQ-D-0005`) has much more evidence and no settlement. For the instrument stand Kageyama's words at V10 `i0020` and the strangers who credit the setter alone (V09 `i0176`). For the partner stand Hinata's repair of a mistimed toss, which Tanaka names as a rescue (V08 `i0078–i0079`), his refusal to have Kageyama's apology because it would make the choice of him a mistake (V08 `i0139`), and Ukai's vision of the two in one tree (V10 `i0025`).
 
-The word is spoken by Hinata, but not to Kageyama. He tells Yachi that he had felt that they had become 「相棒」 (“partners”), in the past tense (V10 `i0040`). To the elder Ukai, who uses the word himself, he says that Kageyama is an amazing player and will surely be all right, and that he must not be left behind (`i0064–i0065`). Kageyama for his part goes home in silence with a plaster on his face (`i0041`). When they next notice each other's work, they notice it in the flight of one ball: 「前とちがう」 (“different from before”) (`i0096`). The alternative should be reworded. Kageyama treats Hinata as an instrument when the attack is at issue and as an equal when blame is, and Hinata objects to both in the same terms, claiming a share in the act and in its failure.
+The word is spoken by Hinata, but not to Kageyama. He tells Yachi that he had felt that they had become 「相棒」 (“partners”), in the past tense (V10 `i0040`). To the elder Ukai, who uses the word himself, he says that Kageyama is an amazing player and will surely be all right, and that he must not be left behind (`i0064`). Kageyama for his part goes home in silence with a plaster on his face (`i0041`). When they next notice each other's work, they notice it in the flight of one ball: 「前とちがう」 (“different from before”) (`i0096`). The alternative should be reworded. Kageyama treats Hinata as an instrument when the attack is at issue and as an equal when blame is, and Hinata objects to both in the same terms, claiming a share in the act and in its failure.
 
 Others too speak about a person to somebody else: Oikawa explains Kageyama's trust to Iwaizumi (V08 `i0131`), and Yachi's mother tells an employee what she wants of her daughter (V09 `i0089`). The direct word is at least as frequent in the cases found, for instance from Hinata to Kageyama (V08 `i0139`), Yachi to her mother (V09 `i0094–i0095`) and Yamaguchi to Tsukishima (V10 `i0160–i0163`). No general habit is inferred, and a claim proposed on this point is not admitted (`HQ-R-0110`).
 

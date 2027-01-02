@@ -2,7 +2,8 @@
 title: "Haikyu!! — Source and Page Rows, Volumes 16–20"
 artifact_id: HQ_SOURCE_PAGES_V16_V20
 artifact_type: source_paratext_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: Corrected after comparison with the pages (HQ-DEP-0016)."
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V16 to HQ-COL-V20, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V16–V20 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Source and Page Rows, volumes 16–20
@@ -157,7 +158,7 @@ Witness HQ-WV-0020: identity VERIFIED, admission ADMITTED, SHA-256 `c155305a7e9b
 | HQ-PG-0267 | i0129–i0147 | Chapter 178 「こだわり」 (“Insistence”) | REVIEWED_MATERIAL | The title is also that of the volume |
 | HQ-PG-0268 | i0148 | Sketch on Tendō's former hair | NO_MATERIAL_ADDITION | Editorial paratext |
 | HQ-PG-0269 | i0149–i0167 | Chapter 179 「嫌な男」 (“A Disagreeable Man”), with a painting printed sideways | REVIEWED_MATERIAL | i0150 blank but for the logo |
-| HQ-PG-0270 | i0168 | Sketch of Shirabu | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0270 | i0168 | Sketch of Ushijima and Shirabu | NO_MATERIAL_ADDITION | Editorial paratext |
 | HQ-PG-0271 | i0169–i0187 | Chapter 180 「こだわり・2」 (“Insistence, 2”) | REVIEWED_MATERIAL | Last chapter |
 | HQ-PG-0272 | i0188 | Author's note on the two extras, with a sketch | REVIEWED_MATERIAL | The second extra is dated to the early days of the series |
 | HQ-PG-0273 | i0189 | Extra 「番外編」 (“Extra Chapter”), Shiratorizawa in training | REVIEWED_MATERIAL | Kept apart from the main story |

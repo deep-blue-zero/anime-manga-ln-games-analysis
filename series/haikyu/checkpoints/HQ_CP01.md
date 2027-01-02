@@ -2,8 +2,8 @@
 title: "Haikyu!! — Checkpoint 01, Colour Edition Volumes 01–05"
 artifact_id: HQ_CP01
 artifact_type: checkpoint
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -105,7 +105,7 @@ The second long development concerns who knows what, and how it reaches others. 
 
 The match against Date joins these threads. Oiwake orders his players to follow number 10 himself instead of the toss (V05 `i0184–i0185`). This is a sensible response to an attack faster than the eye. It is also what makes an attacker without the ball effective. The decoy thus rests on a decision by the opponents, and the last point of the volume cannot be credited to Karasuno's design alone.
 
-Here a finding of the V05 reading needs a limit. It connected 注目 (“attention”) and 警戒 (“being on guard”), which Ikejiri misses in the first match, with Kageyama's remark that being noticed is good for Hinata. The verbal echo is firm. As an explanation of the second match it is only partial. The first round does draw notice: Date's players want number 10 watched, and Oiwake wants him stopped as thoroughly as the ace (V05 `i0130`, `i0149`). Yet Oiwake takes him for a hitter of ordinary quicks, and has him followed instead of the ball only after two freak quicks (`i0172`, `i0182–i0184`). What binds the block in the last rally is chiefly a threat shown a few minutes earlier.
+Here a finding of the V05 reading needs a limit. It connected 注目 (“attention”) and 警戒 (“being on guard”), which Ikejiri misses in the first match, with Kageyama's remark that being noticed is good for Hinata. The verbal echo is firm. As an explanation of the second match it is only partial. The first round does draw notice: Moniwa of Date says that number 10 needs watching, and Oiwake wants him stopped as thoroughly as the ace (V05 `i0130`, `i0149`). Yet Oiwake takes him for a hitter of ordinary quicks, and has him followed instead of the ball only after two freak quicks (`i0172`, `i0182–i0184`). What binds the block in the last rally is chiefly a threat shown a few minutes earlier.
 
 ### 2.4 Calling
 

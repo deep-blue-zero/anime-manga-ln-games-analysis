@@ -2,8 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 11–15"
 artifact_id: HQ_CHARACTER_LANGUAGE_V11_V15
 artifact_type: character_relationship_language_ledger
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -456,18 +456,18 @@ Arguments are in [checkpoint 03](../checkpoints/HQ_CP03.md); section numbers bel
 | ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
 |---|---|---|---|---|---|
 | HQ-CS-0169 | Sawamura (refines HQ-CS-0161) | Knows his limit and offers a foundation, V13 i0107–i0109; crashes although he had seen Tanaka cover, V14 i0012; apologises first, reckons the score, hands on his charge, V14 i0012–i0014; trusts the deputy, V14 i0160 | Fear and the evening at the desk (V13 i0169) stay without words; mixed record in V15 | CONTINUED, tested | 3.2 |
-| HQ-CS-0170 | Ennoshita (refines HQ-CS-0147) | Explains and hedges since V07 i0050–i0052; flight and return, V04 i0030, V14 i0028–i0035; a plan of his own, V14 i0100–i0101; measures himself by ambition, V14 i0161–i0162 | Others see a deputy who did well; home not shown | REVEALED and CONDUCT | 3.3 |
+| HQ-CS-0170 | Ennoshita (refines HQ-CS-0147) | Explains and hedges since V07 i0051–i0052; flight and return, V04 i0030, V14 i0028–i0035; a plan of his own, V14 i0100–i0101; measures himself by ambition, V14 i0161–i0162 | Others see a deputy who did well; home not shown | REVEALED and CONDUCT | 3.3 |
 | HQ-CS-0171 | Tsukishima and Akiteru (refine HQ-CS-0130, HQ-CS-0151) | Kei asks, calls, trains, learns, without a reason; Akiteru gives up the pretence, invites and jokes, V11 i0180–i0183, V12 i0162, i0170–i0171, i0180, V13 i0032 | The lie is not named | CONTINUED | 3.4 |
 | HQ-CS-0172 | Yamaguchi (refines HQ-CS-0148, HQ-CS-0158) | A safe serve, shame, an excuse, a confession to Yachi, a request, V14 i0051–i0061, i0163, V15 i0063, i0211 | He does not tell Tsukishima; the serve is not seen | CONDUCT | 3.4 |
 | HQ-CS-0173 | Kageyama (refines HQ-CS-0159) | Speaks to Hinata of fear and rank, V12 i0174–i0176, V15 i0064–i0065; asks no hitter for his wish; no praise | The statements concern Oikawa and teams | CONDUCT | 3.1 |
-| HQ-CS-0174 | Ukai Keishin (refines HQ-CS-0168) | His errors belong to the matches: an order that does not help, V14 i0095; anger stopped by a pupil, V14 i0056–i0057; a late insight, V15 i0207–i0210 | Good advice stands beside them, V13 i0099 | CONTINUED | 3.5 |
+| HQ-CS-0174 | Ukai Keishin (refines HQ-CS-0168) | His errors belong to the matches: an order that does not help, V14 i0091, i0095; anger stopped by a pupil, V14 i0056–i0057; a late insight, V15 i0207–i0210 | Good advice stands beside them, V13 i0099 | CONTINUED | 3.5 |
 | HQ-CS-0175 | Kyōtani (refines HQ-CS-0129, HQ-CS-0164) | Returned because he thought the third-years had retired, V12 i0186; obeys Iwaizumi alone, V15 i0137 | Why he plays is not said | REVEALED_NOT_NEW | 3.6 |
 
 ### Directed ties across the block
 
 | ID | From → to | Content at the end of the block | Pages | Argument |
 |---|---|---|---|---|
-| HQ-REL-0204 | Hinata ↔ Kageyama (updates 0196) | What each tells the other has widened, confidence, fear, rank; the quarrel, trust in the person and the threat stay unmentioned | V11 i0087, i0138; V12 i0127, i0174; V13 i0143–i0144; V14 i0073; V15 i0064–i0066 | 3.1 |
+| HQ-REL-0204 | Hinata ↔ Kageyama (updates 0196) | What each tells the other has widened, confidence, fear, rank; the quarrel, trust in the person and the threat stay unmentioned | V11 i0087, i0138; V12 i0127, i0174; V13 i0142, i0144; V14 i0073; V15 i0064–i0066 | 3.1 |
 | HQ-REL-0205 | Yamaguchi ↔ Tsukishima (updates 0181) | From reproach to a shame that he hides and Tsukishima guesses | V10 i0160–i0163; V14 i0163; V15 i0063 | 3.4 |
 | HQ-REL-0206 | Sawamura → Tanaka (updates 0187) | The hurt man takes the fault, and shows him what his return has won | V14 i0012–i0013 | 3.2 |
 

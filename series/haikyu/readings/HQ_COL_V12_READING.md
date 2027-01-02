@@ -2,8 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 12 Deep Reading"
 artifact_id: HQ_COL_V12_READING
 artifact_type: deep_reading
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V26_V30; before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -172,7 +172,7 @@ When the quick begins to score, Takeda is glad that this is again the usual Kara
 
 In the interval Komaki revises his plan as well. One should stop jumping at number 10 without thought and hold the others firmly. Number 10 is out of reach for the block, but so is Hyakuzawa, who infers from this a race for points (`i0128`).
 
-「単体で勝てないならな」 (“if you can't win with one unit”), the elder Ukai answers the boy who asks whether one is lost without the minus tempo, 「数を増やせばいいんだよ」 (“you just increase the number”) (`i0130`). The panels that carry the two halves of his sentence show first one shoe, then several pairs of shoes starting to move. On the left-hand page Azumane, Tsukishima, Tanaka and Sawamura are running, Kageyama has the ball, and over the picture stands 「1stテンポの 同時多発位置差攻撃!!!」 (“the synchronised first-tempo attack!!!”, the kanji meaning “simultaneous multiple position-difference attack”) (`i0131`). Tanaka scores. Hinata is not among the four, and the rotation of that moment has the libero in his place. Komaki thinks that number 10 alone was trouble enough (`i0132`).
+「単体で勝てないならな」 (“if you can't win with one unit”), the elder Ukai answers the boy who asks whether one is lost without the minus tempo, 「数を増やせばいいんだよ」 (“*you just increase the number*”) (`i0130`). The panels that carry the two halves of his sentence show first one shoe, then several pairs of shoes starting to move. On the left-hand page Azumane, Tsukishima, Tanaka and Sawamura are running, Kageyama has the ball, and over the picture stands 「1stテンポの 同時多発位置差攻撃!!!」 (“the synchronised first-tempo attack!!!”, the kanji meaning “simultaneous multiple position-difference attack”) (`i0131`). Tanaka scores. Hinata is not among the four, and the rotation of that moment has the libero in his place. Komaki thinks that number 10 alone was trouble enough (`i0132`).
 
 Hyakuzawa's reaction is the counterweight. 「獲り返します」 (“I'll take it back”) (`i0132`). A later thought without a balloon is set over his chest and his swing: that he is close to a beginner is a fact; but he can score; technique has nothing to do with it; 「叩き落とせ!!!」 (“smash it down!!!”) (`i0133–i0134`). He scores. At match point Sawamura and Tanaka share the thought that at the first carelessness he would have them by the back, and the panel shows him before flames (`i0135`).
 

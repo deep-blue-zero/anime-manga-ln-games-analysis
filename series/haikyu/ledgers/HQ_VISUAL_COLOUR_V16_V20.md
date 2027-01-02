@@ -2,8 +2,8 @@
 title: "Haikyu!! — Visual Form and Colour Rows, Volumes 16–20"
 artifact_id: HQ_VISUAL_COLOUR_V16_V20
 artifact_type: visual_form_colour_register
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrections from sample tests and second comparisons (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -60,7 +60,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-VF-0083 | i0038–i0039 | The long set drawn across two pages from right to left, circles marking the ball's way | The eye follows the length of the set | Circles are also used for other balls | 4.2, 7 |
 | HQ-VF-0084 | i0054–i0062 | The last ball in many narrow panels: wish, order without balloon, hand in the eye, ring, burst; a page turn between Oikawa's eyes and the ball on the floor | The guess, the aim and the result are kept apart | Serial habit before a decisive ball | 4.3 |
-| HQ-VF-0085 | i0074–i0076 | Three blows on the back without a word, then four players in one row, bowing | Consolation is neither spoken nor denied | None | 4.4 |
+| HQ-VF-0085 | i0074–i0076 | Three blows on the back without a word, then four players upright in one row, and the bow of the whole team | Consolation is neither spoken nor denied | None | 4.4 |
 | HQ-VF-0086 | i0082–i0083 | Crows on a blue daytime sky, during a talk indoors; the white eagle stands only in the words | The picture belongs to Oikawa's sentence | The picture could also be the narrator's | 4.4, 7 |
 | HQ-VF-0087 | i0093–i0101 | Roots in a dark hall and on a dark road, until a door opens on light | A slow decline is given a body; its end comes from outside | A drawn metaphor; no character speaks of roots | 4.5, 7 |
 | HQ-VF-0088 | i0183–i0187 | Six calls and one larger, a balloon with a call, then a silent look, a grey double, a dive, the ball rising | The rally is broken off at a success | Serial habit at the end of a volume | 4.9 |
@@ -82,7 +82,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); sectio
 | HQ-VX-0094 | i0059, i0161 | Ring with four strokes over an aim, first the hitter's, then the defenders'; extends the row of V08 i0121 | In V08 it marked the meeting of toss and hand | 7 |
 | HQ-VX-0095 | i0013, i0095, i0173, i0185 | A pale second figure in the place just left; one of them in full colour (Nishinoya, i0185) | At i0013 and i0095 it shows speed only; at i0173 a corrected place, at i0185 a drawing back whose motive is open | 4.1, 4.5, 4.9, 7 |
 | HQ-VX-0096 | i0058, i0162 | A hand, then a ball, mirrored in an open eye | Sight does not secure success: the ball at i0163 is lost | 4.3, 4.8 |
-| HQ-VX-0097 | i0082–i0083, i0084 | Crows as a flock; extends HQ-VX-0090 | Here the image is an opponent's | 4.4 |
+| HQ-VX-0097 | i0082–i0083 | Crows as a flock; extends HQ-VX-0090 | Here the image is an opponent's | 4.4 |
 
 No modality debt.
 
@@ -147,7 +147,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); sectio
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
 | HQ-VX-0102 | i0007, i0031, i0079 | A crescent on the evening before the final; a full moon over Nishinoya | The title of V18 named the night before the full moon; the pages do not explain either title | 6 |
-| HQ-VX-0103 | i0008–i0009 | Painting of Ushijima in a garden among animals and Tsukishima by a rubbish bin on which a crow sits | Neighbour of HQ-VX-0099; above them the head of a huge eagle and its wings | 4.1 |
+| HQ-VX-0103 | i0008–i0009 | Painting of Ushijima in a garden among animals and Tsukishima by a rubbish bin on which a crow sits | Neighbour of HQ-VX-0099; behind Ushijima a huge eagle, whose head reaches over to Tsukishima's page | 4.1 |
 | HQ-VX-0104 | i0027, i0186 | Ball mirrored in the enlarged eye at i0027; at i0186 enlarged eyes with nothing mirrored in them (extends HQ-VX-0100) | At i0186 the eye sees too late | 4.1, 4.9 |
 | HQ-VX-0105 | i0167 | The banner of V05 (V05 i0040–i0041) recalled beside the word “jump” | Only the elder Ukai's sentence joins them | 4.8 |
 
@@ -167,13 +167,13 @@ Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); sectio
 
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
-| HQ-VR-0078 | i0014, i0016, i0022–i0023, i0060, i0080–i0082, i0139–i0140, i0163–i0165, i0175–i0177 | Words without balloon: some with an owner by content or place, some without a sure one | Argued case by case; HQ-D-0001 | 6 |
+| HQ-VR-0078 | i0014, i0016, i0023, i0060, i0080–i0082, i0139–i0140, i0163–i0165, i0175–i0177 | Words without balloon: some with an owner by content or place, some without a sure one | Argued case by case; HQ-D-0001 | 6 |
 | HQ-VR-0079 | i0127, i0172, i0180 | The base text names or numbers a person, the ruby gives “that fellow” or “this fellow” (extends HQ-VR-0076) | None | 6 |
 | HQ-VR-0080 | i0085 | 「打つ、方っ!!!」 (“the hitting, / side!!!”): a remembered phrase cut by a comma and set over the jump | The phrase is that of V11 i0143 | 4.4, 7 |
 
 | ID | Pages | Colour in this edition | Limit | Argument |
 |---|---|---|---|---|
-| HQ-VC-0059 | i0084, i0089–i0092, i0106, i0141–i0145 | Deep blue bands round memories, purple balloons for the father within one of them | Extends HQ-VC-0057; no code | 7 |
+| HQ-VC-0059 | i0084, i0089–i0092, i0106–i0107, i0141–i0145 | Deep blue bands round memories, purple balloons for the father within one of them | Extends HQ-VC-0057; no code | 7 |
 | HQ-VC-0060 | i0084 with V11 i0143 | Tanaka's purple shirt of V11 is dark green in one panel and black in the next | Colouring does not prove another scene | 7 |
 
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
@@ -193,6 +193,6 @@ Arguments are in [checkpoint 04](../checkpoints/HQ_CP04.md); section numbers bel
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
 | HQ-VX-0111 | V17 i0020; V18 i0135, i0140; V20 i0064 | Evidence in small balloons or crowded panels that corrects or completes a claim collected from large ones: calls that hold, a count of the block, a word of praise | The boast at V16 i0142 and the stop at V19 i0027–i0037 are prominent pages; search both kinds before a list is called complete | 5 |
-| HQ-VX-0112 | V19 i0007 and i0031–i0032; i0089 and i0093–i0094; i0126 and i0132–i0133; i0188 and i0193–i0195 | A talk is shown, a rally is played, and the content is told when it takes effect; extends HQ-VF-0095 | Each of the four is followed by a play that succeeds at least in part, so the order does not prove that preparation succeeds | 5 |
+| HQ-VX-0112 | V19 i0007 and i0031–i0032; i0089 and i0093–i0094; i0126 and i0132–i0133; i0188 and i0193–i0195 | A talk is shown (at i0126 no talk, but a look between Ukai and Sawamura), a rally is played, and the content is told when it takes effect; extends HQ-VF-0095 | Each of the four is followed by a play that succeeds at least in part, so the order does not prove that preparation succeeds | 5 |
 
 Pale second figures, dark grounds and the ring have no fixed meaning (V17 i0013, i0059, i0161; V18 i0061, i0080, i0082, i0161; V20 i0058, i0123). The scene of V11 i0142–i0143 is drawn again at V20 i0084 with other shirt colours (HQ-VC-0060). Balloon tints and the other rows: scoped no change.

@@ -2,8 +2,8 @@
 title: "Haikyu!! — Claim and Evidence Rows, Volumes 11–15"
 artifact_id: HQ_CLAIM_EVIDENCE_V11_V15
 artifact_type: claim_evidence_revision_ledger
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -444,9 +444,9 @@ Evidence rows were checked against the image on 2026-12-27. They add places that
 
 | ID | Page | Kind | Evidence | Argument |
 |---|---|---|---|---|
-| HQ-E-0342 | V12 i0092–i0093; V14 i0094–i0095 | OBSERVATION | Advice that is followed and does not help. Sugawara calls to Hinata to push the ball in (押し込め, “push it in”), he does, and the ball is lost. Ukai orders two blockers instead of three against Nakashima, the players obey, and the next such ball is lost | 2.5 |
+| HQ-E-0342 | V12 i0092–i0093; V14 i0091, i0094–i0095 | OBSERVATION | Advice that is followed and does not help. Sugawara calls to Hinata to push the ball in (押し込め, “push it in”), he does, and the ball is lost. Ukai orders two blockers instead of three against Nakashima, the players obey, and the next such ball is lost | 2.5 |
 | HQ-E-0343 | V13 i0076–i0085 | OBSERVATION | Narita, who has practised with Sugawara for some months, does Hinata's work in the middle and scores twice while Hinata and Kageyama are off the court | 2.4 |
-| HQ-E-0344 | V05 i0204–i0205; V13 i0202–i0203; V14 i0114; V15 i0168–i0169, i0188–i0190 | OBSERVATION | Hinata runs or jumps while one other hitter attacks, in three volumes before V15; in V15 he is one of three, then of five | 2.2 |
+| HQ-E-0344 | V05 i0202–i0204; V13 i0202–i0203; V14 i0114; V15 i0168–i0169, i0188–i0190 | OBSERVATION | Hinata runs or jumps while one other hitter attacks, in three volumes before V15; in V15 he is one of three, then of five | 2.2 |
 | HQ-E-0345 | V11 i0028 | SELF_REPORT | Tsukishima to Hinata, who practises without Kageyama: 〝相棒〟はどうしたのさ (“what happened to your ‘partner’?”) | 3.1 |
 | HQ-E-0346 | V12 i0186 | SELF_REPORT | Kyōtani on his return: 何だよ まだ3年居んのかよ (“what, the third-years are still here?”); he had thought that they had retired after the defeat in the qualifiers. A teammate recalls his quarrel with older players | 3.6 |
 | HQ-E-0347 | V14 i0111–i0115 | SELF_REPORT | Before the rebound Hinata thinks —打てば捕まる (“— if I hit it I'll be caught”), weighs a feint and a shot off the block, and decides to rebuild. Sugawara asks whether it was meant, Tsukishima credits the camp and calls it luck, Kageyama asks where he picked it up | 2.1, 6.2 |
@@ -457,7 +457,7 @@ Evidence rows were checked against the image on 2026-12-27. They add places that
 | HQ-E-0352 | V12 i0098–i0099; V13 i0107–i0109; V14 i0100–i0101; V15 i0033 | SELF_REPORT | Statements on the contribution of one who cannot do the whole: 百沢を活かす為の仕事 (“the work that brings Hyakuzawa into play”); 〝土台〟なら作ってやれる (“a ‘foundation’ I can make for you”); Ennoshita's division of the back; the coach's reduced task for Koganegawa | 2.3 |
 | HQ-E-0353 | V15 i0134–i0137 | OBSERVATION | After Kyōtani's snatched ball Iwaizumi speaks first of danger; Oikawa permits him his way on a condition; he answers only Iwaizumi, to whom he has lost every contest | 2.6, 3.6 |
 | HQ-E-0354 | V14 i0028–i0035, i0160–i0162 | SELF_REPORT | Ennoshita: he ran away, came back because not playing was harder, and leaves open for whom which is better; he judges himself without guts for the captaincy. After the match Sawamura praises his last receive, and alone he condemns his relief | 3.3 |
-| HQ-E-0355 | V13 i0168–i0169 | OBSERVATION | While Tanaka and Hinata sleep Sawamura sits at a desk with books; a row of dots and no word | 3.2 |
+| HQ-E-0355 | V13 i0169 | OBSERVATION | While Tanaka and Hinata sleep Sawamura sits at a desk with books; a row of dots and no word | 3.2 |
 | HQ-E-0356 | V14 i0163; V15 i0062–i0064 | SELF_REPORT | Yamaguchi leaves with an excuse that Tsukishima does not believe; later the same day, before the semi-final, he tells Yachi, and not Tsukishima, that they might have won if he had made the serve that he missed in the summer | 3.4 |
 
 ### Claims

@@ -2,8 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 01–05"
 artifact_id: HQ_CHARACTER_LANGUAGE_V01_V05
 artifact_type: character_relationship_language_ledger
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -375,7 +375,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 | HQ-SUB-054 | 中島猛 | なかしま たける i0015 | Nakashima Takeru | i0015 | Wakutani-minami third-year |
 | HQ-SUB-055 | 茂庭要 | もにわ かなめ i0069, i0148 | Moniwa Kaname | probably i0065; i0069 | Date Technical third-year, captain, setter, number 2 |
 | HQ-SUB-056 | 青根高伸 | あおね たかのぶ i0070, i0168 | Aone Takanobu | i0016; i0070 | Date Technical second-year, middle blocker, number 7; probably the number 7 of V03 i0076 |
-| HQ-SUB-057 | 二口堅治 | ふたくち けんじ i0070, i0188 | Futakuchi Kenji | i0065; i0070 | Date Technical second-year, wing spiker, number 6 |
+| HQ-SUB-057 | 二口堅治 | ふたくち けんじ i0070, i0188 | Futakuchi Kenji | i0016, by face and hair; i0070 | Date Technical second-year, wing spiker, number 6 |
 | HQ-SUB-058 | 鎌先 / 笹谷 / 小原 / 作並 | かまさき / ささや / おばら / さくなみ i0151 | Kamasaki / Sasaya / Obara / Sakunami | i0151 | Date Technical; numbers 1, 3, 12 and 13; Obara jumps in the last rally, Sakunami is the libero |
 | HQ-SUB-059 | 追分 | おいわけ i0149 | Oiwake | i0149 | Head coach of Date Technical |
 | HQ-SUB-060 | 溝口 | みぞぐち i0136 | Mizoguchi | i0108, probably i0081 from behind; i0136 | Aoba Jōsai's coach under Irihata; appearances in earlier volumes not traced |
@@ -449,9 +449,9 @@ Arguments are in [checkpoint 01](../checkpoints/HQ_CP01.md); section numbers bel
 
 | ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
 |---|---|---|---|---|---|
-| HQ-CS-0038 | Sawamura | Arranges, conceals and sets terms, V01 i0084; names what is missing, V02 i0179; assigns the ace the last ball, V03 i0101; stands behind Hinata, V04 i0109; softens a rule for Michimiya, V05 i0030 | Own fear not shown; that he was the last to be blocked in March, V03 i0078, he does not mention at V03 i0100–i0101 | CONTINUED | 3.4 |
-| HQ-CS-0039 | Shimizu | Unremarked work in every volume, V03 i0182, V04 i0035, i0176; declines an invitation in order to finish the banner, V05 i0036, i0040–i0043 | Reasons and most speech missing | CONTINUED | 3.5 |
-| HQ-CS-0040 | Tsukishima | Three signs of a stake: swears at a lost reception, V02 i0143; remembers Oikawa's advice, V05 i0038; asks for a toss that suits him, V05 i0175 | Manner constant; no reason given | REVEALED_NOT_NEW | 3.5 |
+| HQ-CS-0038 | Sawamura | Sets terms, V01 i0084–i0085; looks on in silence when the broken mop is found, V02 i0180; names what is missing, V02 i0179; assigns the ace the last ball, V03 i0101; stands behind Hinata, V04 i0109; softens a rule for Michimiya, V05 i0030 | Own fear not shown; that he was the last to be blocked in March, V03 i0078, he does not mention at V03 i0100–i0101 | CONTINUED | 3.4 |
+| HQ-CS-0039 | Shimizu | Work that is seldom spoken of, V03 i0182, V04 i0035, i0176, with the exception of the banner, for which she is praised, V05 i0041; declines an invitation because she has something to do, V05 i0036; that it is the banner is an inference | Reasons and most speech missing | CONTINUED | 3.5 |
+| HQ-CS-0040 | Tsukishima | Three signs of a stake: swears at a lost reception, V02 i0143; remembers Oikawa's words 「ちゃんと生き残ってよ?」 (“do survive, will you?”), V05 i0038; asks for a toss that suits him, V05 i0175 | Manner constant; no reason given | REVEALED_NOT_NEW | 3.5 |
 | HQ-CS-0041 | Sugawara (refines HQ-CS-0032) | Accepts the second place and prepares for chances to play, V04 i0018, V05 i0036 | Silent at the line-up, V05 i0133 | ROLE | 3.3 |
 
 ### Expressions across the block
@@ -459,8 +459,8 @@ Arguments are in [checkpoint 01](../checkpoints/HQ_CP01.md); section numbers bel
 | ID | Expression | Use | Pages | Argument |
 |---|---|---|---|---|
 | HQ-L-0051 | Demands for the ball: 居るぞ (“I'm here”), もう一本 (“one more”), 持って来い (“bring it here”), バック (“back”) | Answered, answered and blocked, or followed by a toss to another; once a silent presence is taken for a call, V04 i0164 | V01 i0167; V02 i0107; V03 i0078, i0104–i0105; V04 i0164; V05 i0157, i0201 | 2.4 |
-| HQ-L-0052 | 信じる / 信用 / 信頼 (“believe” / “confidence” / “trust”), extends HQ-L-0012 and HQ-L-0034 | 信じる: Hinata in the air. 信用: Hinata of the toss, in a denial. 信頼: of relationships by Ukai and Hinata, denied by Kageyama; of the toss by Nekomata | V02 i0015–i0016, i0118; V03 i0122, i0131; V04 i0067, i0106 | 4 |
-| HQ-L-0053 | 東峰さん / 旭さん (“Azumane-san” / “Asahi-san”) | Kageyama / Tanaka and Nishinoya | V05 i0036, i0033, i0157 | 4 |
+| HQ-L-0052 | 信じる / 信用 / 信頼 (“believe” / “confidence” / “trust”), extends HQ-L-0012 and HQ-L-0034 | 信じる: Hinata of the toss that he hits without looking, said on the floor (V02 i0015, i0118), and Kageyama in his demand 信じて跳べ (“believe and jump”, V02 i0016). 信用: Hinata of the toss, in a denial. 信頼: of relationships by Ukai and Hinata, denied by Kageyama; of the toss by Nekomata | V02 i0015–i0016, i0118; V03 i0122, i0131; V04 i0067, i0106 | 4 |
+| HQ-L-0053 | 東峰さん / 旭さん (“Azumane-san” / “Asahi-san”) | Kageyama / Tanaka and Nishinoya | V05 i0036, i0032, i0157 | 4 |
 
 ### Model coverage
 

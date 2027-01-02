@@ -2,8 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 10 Deep Reading"
 artifact_id: HQ_COL_V10_READING
 artifact_type: deep_reading
-version: "1.1"
-version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -178,7 +178,7 @@ In the evening Yamaguchi asks him, in a roundabout way, whether he does no pract
 
 ### 4.7 Gymnasium 3 (i0105–i0120)
 
-**What the first session shows.** Tsukishima refuses politely, and then asks why it must be he (`i0109–i0110`). Kuroo observes that a middle blocker might want to practise blocking a little, and Tsukishima enters, annoyed (`i0109–i0111`). Bokuto, whose own teammates flee his endless practice, beats him repeatedly. Then comes a ball that Tsukishima reads correctly, 「ストレート…!!」 (“straight...!!”); Bokuto himself calls the block 「賢く!且つ冷静!!」 (“clever! and cool!!”), and adds 「―でも!!」 (“—but!!”). The ball goes through the hands and down behind the blocker (`i0113`). Bokuto names the lack without tact. The 〝読み〟 (“reading”) is good, but the block is 「弱々しい」 (“feeble”), as if the arms might snap (`i0116`).
+**What the first session shows.** Tsukishima refuses politely, and then asks why it must be he (`i0109`). Kuroo observes that a middle blocker might want to practise blocking a little, and Tsukishima enters, annoyed (`i0109–i0111`). Bokuto, whose own teammates flee his endless practice, beats him repeatedly. Then comes a ball that Tsukishima reads correctly, 「ストレート…!!」 (“straight...!!”); Bokuto himself calls the block 「賢く!且つ冷静!!」 (“clever! and cool!!”), and adds 「―でも!!」 (“—but!!”). The ball goes through the hands and down behind the blocker (`i0113`). Bokuto names the lack without tact. The 〝読み〟 (“reading”) is good, but the block is 「弱々しい」 (“feeble”), as if the arms might snap (`i0116`).
 
 Kuroo supplies a comparison. In a double block he leaves the straight line to Tsukishima, reaches across to the other line and puts the ball down (`i0114–i0115`). The success depends on the partner who closes his side, though Tsukishima is told only that his own block is weak.
 
