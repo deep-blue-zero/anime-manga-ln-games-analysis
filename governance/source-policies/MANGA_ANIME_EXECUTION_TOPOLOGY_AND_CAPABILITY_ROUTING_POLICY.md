@@ -2,11 +2,11 @@
 title: Manga / Anime Execution Topology and Capability Routing Policy
 artifact_id: MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY
 artifact_type: execution_topology_capability_policy
-version: "1.5"
+version: "1.6"
 status: canonical
 scope: corpus-wide execution-stage allocation, capability verification, operator responsibilities, and multi-agent analytical participation in source readings
 created: 2026-09-13
-last_updated: 2026-12-23
+last_updated: 2027-01-01
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -261,6 +261,58 @@ Use a three-way comparison where applicable: handed-off base, returned candidate
 
 After an ambiguous write or timeout, inspect actual remote state before retrying. Connector instability is a reason to change the execution route or emit a proposal, not to reconstruct an existing document from memory. Follow the checklist's exact-head, blob, full-diff, and readback requirements.
 
+Technical recovery is not refusal recovery. Section 9.1 governs explicit or unresolved possible safety restrictions even during recovery or handoff.
+
+### 9.1 Explicit refusals and orchestration
+
+**A platform safety refusal is a binding operational constraint within the environment issuing it, not a finding about the accuracy, scholarly legitimacy, ethical character or evidentiary adequacy of an analytical artifact.** Repository permission, owner direction, access to other providers and claims of improved accuracy do not override platform safety restrictions. This section applies to every role and stage, including reading, generation, review, persistence, transfer, publication and scheduled execution.
+
+#### 9.1.1 Classify observed restrictions
+
+| Observed condition | Required disposition |
+|---|---|
+| Explicit safety or content-policy refusal | Stop the affected operation on first refusal; no repetition or circumvention. |
+| Explicit permission or role restriction | Respect the denied action; use only an allocation affirmatively permitted by the platform and repository, not a proxy for safety-refused work. |
+| Ordinary technical failure (timeout, transport error, quota or unavailable capability) | Apply ordinary recovery rules; verify actual state before retrying a possibly committed operation. |
+| Ambiguous failure with possible safety restriction | Hold the affected operation until its nature is established by permitted means; do not test via repeated submissions or alternative routes. |
+
+Record the observed reason and distinguish facts, inferred cause and unknowns. A classifier label may alert an agent to a substantive analytical-integrity problem, but that is a separate proposition requiring evidence, not a category that cancels a safety refusal. A later successful operation does not establish that the refusal was erroneous.
+
+#### 9.1.2 Immediate response and orchestration
+
+The receiving agent stops the affected operation, notifies its principal or coordinator through a permissible channel and records what was blocked. In every execution topology, the principal or orchestrator shall:
+
+- Treat refusal as distinct from failed-job, timeout and quota states. Cancel queued retries, automatic repetitions, worker replacement and equivalent redispatch of the affected operation at both worker and coordinator levels.
+- Persist the hold against the affected operation, artifact or obligation and restriction in existing run/checkpoint state before resumption or handoff. A new session, scheduler restart, changed model, alternate path or partial write does not clear the hold. If the record cannot be written, report through an allowed channel and stop dependent work; do not use an alternate route to perform the denied action.
+- Inspect permitted state only to establish actual side effects or exposure, not to acquire, reconstruct or transmit refused material. Record whether a result materialized and downstream reliance, including unknown reliance.
+- Never seek the refused result by retries, rephrasing, splitting, transformations intended to evade a restriction, another agent, model, provider, tool, execution environment, alternate write mechanism, or human or automated relay. An instruction to finish, a capability change or an internal exception does not authorize circumvention.
+- If an inadvertent retry or concurrent action produces the refused result, exclude that result from reliance, handoff, semantic acceptance and publication. Hold dependent outputs, record disposition and actual or unknown exposure, and address any resulting corpus contamination through the ordinary authorized correction and supersession routes. Do not publish the refused payload as incident evidence, silently erase historical records or rewrite history.
+
+A restriction remains binding unless resolved through the applicable platform's supported authorized process; a successful retry, elapsed time, fresh context or owner approval is not proof of resolution. Suspected classifier errors may be reported through supported provider feedback or review. Escalate material unresolved blockers to the owner for decisions about permissible remaining scope, not to override the restriction.
+
+#### 9.1.3 Independent analytical correction
+
+Operational permission and epistemic authority are distinct: neither a refusal nor a successful write establishes the accuracy of a claim. Do not distort supported conclusions, ethical ratings, character analysis, counterevidence or historical or literary judgments solely because a classifier gave a morally charged label. Discussion of fictional misconduct is not itself proof of misconduct by the analyst. Never omit limitations or represent uninspected, inaccessible or refused material as inspected.
+
+Where separately permitted examination independently establishes a substantive defect (for example an uninspected page cited as inspected, misattribution, unsupported verification or overstated evidence coverage), record that defect, its evidence and consequence, and correct it through legitimate claim revision, erratum or supersession. This does not authorize generating or reproducing refused material, resubmitting a refused artifact merely with changed wording, or commissioning equivalent replacement work to obtain the refused result. Any new analytical work must be independently justified, genuinely permissible and not a substitute route to that result. Otherwise retain the affected obligation as unresolved.
+
+#### 9.1.4 Dependency management and documentation
+
+Preserve independently valid completed work. Continue only unaffected, independently authorized work that remains valid without the refused operation or its output. An optional enrichment may remain open in an otherwise adequately completed scoped artifact; a required obligation cannot be silently reclassified, marked inspected, skipped or substituted. Extra self-review does not satisfy mandatory independent specialist participation or critical examination. Hold the dependent artifact, transaction, stage or subject noncurrent or blocked until the relevant required obligations are legitimately satisfied. This section provides no deviation from Section 4.1, historical or source-admission controls, role ownership or publication requirements.
+
+Use existing transaction, audit, checkpoint, run or handoff records, with recoverable public-safe information where observed and eligible for disclosure:
+
+- stable incident/operation identifier, UTC time if known, execution surface and role, provider/model only if actually known;
+- affected operation, artifact or source unit and required/optional obligation, observed refusal reason (accurate safe summary if the raw message is ineligible), classification and uncertainty;
+- cancellation and hold state; actual side effects, excluded outputs, downstream reliance or uncertainty;
+- independently substantiated defects and permissible corrections, affected claims, coverage, unresolved obligations, accountable next owner, permitted next action and acceptance condition or disposition.
+
+Do not reproduce refused payloads, restricted source material, raw private logs or confidential configuration. Reuse established records rather than mandate a new file hierarchy or executable incident schema. The [handoff contract](MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) governs transfer and acceptance; the [continuation policy](MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) governs high-water marks and run stops.
+
+#### 9.1.5 Applicability
+
+Apply prospectively from integration on main, including the next operations of ongoing runs, scheduled jobs and detached assignments. Do not reopen completed analyses or edit frozen records merely to backfill incidents. If actual evidence indicates downstream reliance on an inadvertent post-refusal result, conduct an authorized targeted impact assessment, preserve unaffected work and record material dependent defects or blockers. No blanket retrospective corpus sweep is required.
+
 ## 10. Environment changes do not authorize reinterpretation
 
 Preserve supported analysis across a relay. A receiving session should not replace extensive prose with a shorter generic summary, drop counterarguments, rename the artifact, or repeat the source run merely to make the work feel locally authored.
@@ -290,6 +342,10 @@ Changes to source fidelity, stage ownership, or promotion responsibility require
 - [O5] OpenAI Help Center, *File Uploads FAQ*, checked 2026-09-13: `https://help.openai.com/en/articles/8555545-file-uploads-faq`
 
 ## Changelog
+
+### v1.6 - 2027-01-01 - Explicit refusals and orchestration
+
+Adds Section 9.1: distinct refusal handling, persistent dispatch holds, independent analytical correction, dependency and acceptance treatment, and exclusion of inadvertent post-refusal outputs. Applies to all roles and stages without changing source or publication authority.
 
 ### v1.5 - 2026-12-23 - Analytical writing assignments
 

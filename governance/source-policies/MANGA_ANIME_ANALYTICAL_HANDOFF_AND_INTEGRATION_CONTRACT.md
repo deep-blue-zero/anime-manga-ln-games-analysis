@@ -2,16 +2,16 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.8"
+version: "1.11"
 status: canonical
 scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
-last_updated: 2026-12-29
+last_updated: 2027-01-01
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md
-drafted_against_commit: 3b16421dec2d0f8dc91088c981791eb87b348dc9
+drafted_against_commit: a003f5ddb170ffee450e7854e21a79c0a78e4964
 supersedes: null
 superseded_by: null
 ---
@@ -119,6 +119,8 @@ For example, a pause may support a bounded timing observation while bodily hesit
 
 Required unresolved evidence blocks the corresponding completion claim. Optional enrichment does not block an otherwise adequate scoped artifact. The producer may not silently convert REQUIRED into OPTIONAL to declare success. Scope changes require the authority applicable to the project and explicit recording.
 
+For consequential refusals, preserve the public-safe incident reference, hold state, affected obligation and actual coverage from [topology Section 9.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration). Use `PENDING`, `PARTIAL` or `UNAVAILABLE` as applicable; neither a refusal nor an excluded post-refusal result establishes completed evidence inspection or independent review. Transfer only permitted material, never refused payloads or restricted raw logs. Record downstream reliance or unknown exposure.
+
 ## 7. Claim revision and preservation
 
 Transfer enough of the argument to preserve its intellectual content: reasons, significant evidence, alternative explanations, disconfirming cases, developmental states, and limitations. Do not treat locators as decorative citations that can be dropped in a stylistic rewrite.
@@ -151,6 +153,8 @@ Before altering a live target, the receiver:
 
 Receipt acceptance is not semantic approval of every claim. The receiver still performs its assigned analysis and the relevant acceptance review. Tool success or a model's own confidence cannot substitute for this check.
 
+A receiving session must recover active refusal holds and dependent obligations before resuming. Accepting custody of a permitted partial handoff does not clear a refusal, authorize redispatch or certify a dependent stage. Identify the allowable next action and keep mandatory obligations blocked under topology Section 9.1.
+
 ## 10. Concurrency and stale-base handling
 
 Where the target has advanced since dispatch, compare the handed-off base, returned candidate, and current target. Do not overwrite newer ledger rows, later source progress, or concurrent specialist corrections with stale whole-file content.
@@ -170,6 +174,8 @@ For AV integration, verify the actual inspection route and whether new findings 
 For a substantive sequential source reading, acceptance also establishes the criteria of topology Section 4.1.6. A multi-agent review receipt is evidence of process, not of correctness.
 
 Passing a repository validator is necessary where required, but it is not a literary-quality certificate.
+
+Refusal-related acceptance is dependency-specific. Exclude inadvertent post-refusal outputs, identify and resolve any downstream contamination, and accept only independently valid outputs with every required obligation met. A classifier label supplies no substantive finding; an allowed write does not prove fidelity or independence. Required independent review cannot be replaced by self-review. Do not promote a candidate with any outstanding required refusal-related obligation; optional unresolved enrichment may remain open within the declared scope under Section 6.
 
 ## 12. Publication receipt and promotion
 
@@ -225,6 +231,16 @@ Do not resolve an identity the evidence treats as inference; keep it marked as i
 
 **Japanese name readings and official spellings.** Treat the written name, its Japanese reading, and its official Latin-script or English spelling as separate, evidence-bearing facts. For each newly introduced or substantively revised name, preserve the original script exactly as attested; verify the kana reading using source furigana/ruby, an attributable official Japanese name/profile listing, or an unambiguous spoken identification of that same person in authorized material. An ordinary kanji reading, dictionary, automated transcription, fan database, or model inference is not proof of a personal-name reading. A spoken witness establishes only what can actually be heard and attributed, not the spelling by itself.
 
+**Required official spelling check.** Check each newly introduced or substantively revised character name and each subject of a new or substantively revised monograph or operational model, even when the spelling is inherited. Commissioned rereads and modernization passes cover the characters in their assigned scope. Apply the same check before discovery enrollment or substantive name or identity revision. Reuse a reviewed record that matches the subject and scope unless new evidence calls it into question. No retrospective sweep is required.
+
+For each required check without adequate reviewed evidence, actively seek an official Latin-script or English rendering within the access and knowledge limits below. Check the applicable original publication and licensed edition first where accessible, then the publisher's or creator's official profiles, official franchise or adaptation sites, and other licensed material as needed. Search by the attested original form where possible. Inspect the underlying reference. Search snippets and fan sources are leads only. An applicable verified form suffices absent a material conflict. A spelling attested only in an adaptation may guide display when the correspondence is already established and no better applicable form is available. Attribute it to that adaptation and leave the original edition's spelling unverified.
+
+**Blind and prospective readings.** Readers must not search or open results, profiles or links that could reveal excluded information. Where the assignment permits, a detached verifier outside the blind reading may check authorized naming metadata for a form already disclosed to the reader. Return only the supplied key, safe spelling or reading and verification status. Withhold even a spelling that would reveal a concealed identity, alias connection or later disclosure. Keep citations, URLs, search material and any revealing rationale outside the reader's accessible context until release. The verifier must not contribute exposed knowledge to independent interpretation or judgment. Stricter packet or access restrictions prevail.
+
+If no safe route exists, retain the attested form or a boundary-safe description. Record deferral and the earliest permitted review point without revealing restricted details. At that point the responsible integrator completes the check or records remaining access limits. Preserve frozen readings and document any accidental exposure and its effect on independence before claiming blind results.
+
+**Record and disposition.** In the existing evidence or acceptance record (discovery notes for enrollment), cite the reviewed record or identify the references checked, their scope and the outcome. Distinguish a verified form, conflicting forms, an unsuccessful search and a check blocked or deferred by access or knowledge limits. An unsuccessful search establishes only what was found in the sources consulted. Carry pending checks into handoff under section 6. Keep sensitive details separate until release.
+
 Prefer an official English or Latin-script spelling verified for the applicable work, medium, continuity and edition (for example, the licensed light-novel spelling for that light-novel subject). An approved verified kana reading may be romanized consistently when no official spelling is verified; label it as project transliteration, not official localization. Record the forms, whether each is verified, transliterated, disputed or unknown, and an exact source locator or attributable official metadata reference in the existing project name/identity ledger, reading or acceptance record. Official naming metadata establishes only the named form, not narrative admission, identity across adaptations or any new character fact. Do not acquire otherwise unauthorized sources, consult future narrative material to settle a prospective name, or silently resolve conflicting readings/spellings. Preserve disagreements with source/continuity qualifiers and use the source-script name or an unambiguous descriptive reference while unresolved. A descriptive reference is not an invented name.
 
 Keep established identities and their identifiers stable; apply the registry-specific rules in [Character discovery: name evidence](../../characters/README.md#name-evidence-and-stable-identifiers). If a spelling or reading correction changes identity or attribution, use the substantive correction route rather than an editorial substitution.
@@ -248,9 +264,9 @@ Where existing authority and protections permit the edit, a repair that only res
 Before semantic acceptance, authority promotion, or integration of substantial analytical prose, perform a bounded editorial check. Include the following name-and-reference check and review the same sample against sections 15.7–15.10.
 
 1. Sample the introduction or synopsis, at least one substantial middle section, and the concluding synthesis or exit state. For long, character-intensive documents, extend the sample to every major relationship and any section where actors could be confused.
-2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary? For newly introduced or substantively revised Japanese names, check the recorded original form, reading, official spelling or labeled transliteration, source locator, and unresolved status against section 15.2; a name is not verified merely by repeated use.
+2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary? For newly introduced or substantively revised Japanese names, check the recorded original form, reading, official spelling or labeled transliteration, source locator, and unresolved status against section 15.2; a name is not verified merely by repeated use. For subjects covered by the required spelling check, confirm the record or reviewed reference covers the assigned scope, including inherited spellings. Check the basis for fallback, any conflicts, separation of blind readers from restricted metadata and the disposition of due or pending checks. A bare transliteration label does not establish that a search occurred.
 3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
-4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. If the work under review contains a translation-sensitive quotation as defined in section 15.8, select one and check whether the commentary explains how the choice of wording affects the claim. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
+4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration and the priority of analytical clarity over literary ornament in section 15.9. Check whether a reader can identify the actors, the analytical proposition and its evidentiary basis without decoding mannered diction, figurative language or a cryptic heading. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. If the work under review contains a translation-sensitive quotation as defined in section 15.8, select one and check whether the commentary explains how the choice of wording affects the claim. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
 5. For sustained argument, trace a central judgment through a concrete detail to its implications and strongest material qualification. For shorter records, check that the wording preserves attribution, uncertainty and limits. For standalone operational character models, include the [model review](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md#editorial-review) in this same sample, within the scope of the work.
 6. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
 
@@ -300,6 +316,16 @@ Write substantial analysis across the corpus in an impersonal, thesis-driven sch
 
 **Write with a discernible judgment.** Name the actor and use direct verbs. State supported conclusions plainly and place uncertainty beside the proposition it qualifies. Give headings enough substance to orient the reader. A precise contrast, a change of pace or a brief concluding sentence can make a difficult inference memorable. The preceding analysis must earn that emphasis. Avoid conversational asides, repeated declarations of importance, stock reversals and strings of abstract labels. A strong conclusion tells the reader what the evidence changes about the opening claim.
 
+**Prioritize analytical clarity over literary ornament.** Write in contemporary, natural scholarly English. Sophistication should reside in the interpretation, explanatory reasoning and treatment of evidence rather than in affected diction or rhetorical complexity.
+
+Avoid purple prose, unnecessarily archaic or mannered expressions, cryptic headings, theatrical narration and figurative language that obscures an otherwise straightforward analytical proposition. Identify characters, actions, motives, relationships and narrative functions explicitly where doing so improves comprehension.
+
+Metaphor, rhetorical questions, irony and aesthetic judgments are permissible when they materially contribute to the analysis. They should not substitute for an explicit analytical conclusion or require the reader to reconstruct the analyst's intended meaning.
+
+When clarity and literary elegance conflict, prioritize clarity. This does not require simplistic prose, mechanical sentence structures or the elimination of disciplinary terminology. Preserve analytical depth, nuance and a distinctive scholarly voice.
+
+**Worked editorial example.** The [Kanon leadership synthesis](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/02_KANON_CENTER_LEADERSHIP_VOICE_AND_DECENTERING.md) describes her classmates in S1E09 with the sentence, "Here at last is a public admirably equipped to understand an artist's troubles." A clearer formulation in context is: "Kanon's classmates encounter a version of the same creative difficulty she faces as the group's lyricist. Neither the classmates tasked with suggesting a name nor Kanon can yet articulate a distinctive group identity. Kanon tells these classmates that the other members rely on her too much. The group expects her to express in lyrics what her classmates struggle to capture in a name." The revision states the participants, shared problem and interpretive significance rather than relying on the reader to decode the ironic characterization of a public and an artist. It does not establish that the classmates themselves recognize or sympathize with Kanon's predicament. This is an example of exposition, not a new finding or authorization to edit the cited synthesis. Keep the example and its link outside blind or restricted assignments unless permitted by their scope.
+
 #### Stylistic exemplar
 
 The reference is [*Hikigaya Hachiman — Narration, Self-Deception, and Growth*, V2](../../series/oregairu/V2%20Analysis/05%20Specialist%20Synthesis/02_HIKIGAYA_HACHIMAN_NARRATION_SELF_DECEPTION_AND_GROWTH.md) (full-series spoilers). Section 2 distinguishes detecting possible interest, judging how likely it is and allowing it to guide action. Section 7 shows how a familiar explanation can retain its force within a narrower range. Section 12 tracks two related capacities developing at different rates. Section 23 turns the argument's own assumptions into questions that could weaken it. Section 25 returns to the opening problem with a more precise answer.
@@ -333,6 +359,18 @@ Source transcripts, raw evidence fields, machine syntax and creative passages re
 This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
 
 ## Changelog
+
+### v1.11 - 2027-01-01 - Refusals and dependent acceptance
+
+Sections 6, 9 and 11 preserve refusal holds and dependent obligations in handoffs and semantic acceptance.
+
+### v1.10 - 2026-12-31 - Clarity over literary ornament
+
+Sections 15.6 and 15.9 explicitly prioritize intelligible, contemporary scholarly prose over ornament, provide a worked editorial example and extend the existing bounded review to clarity of analytical propositions. Preserve the existing evidentiary, stylistic and applicability safeguards; no retrospective conversion is authorized.
+
+### v1.9 - 2026-12-31 - Official spelling checks and blind readings
+
+Sections 15.2 and 15.6 require a documented official spelling check, define safe verification and deferral for restricted readings, and preserve source boundaries, stable identifiers and frozen work.
 
 ### v1.8 - 2026-12-29 - Translation-sensitive quotations
 

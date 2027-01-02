@@ -64,6 +64,8 @@ Procedure and accuracy are not interchangeable. A procedurally compliant artifac
 
 The operational correction and conflict procedure is in `governance/policies/CHANGE_INTEGRATION_CHECKLIST.md` under "Analytical corrections and procedural conflicts". Sequential-lock and terminal-closure semantics, including how corrections proceed after source admission closes, are in Section 3.8 of `governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md`.
 
+Platform safety refusals are operational restrictions, not internal procedural conflicts for which the owner can grant an exception under Section 4.2. The [execution topology refusal procedure](source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration) governs classification, dispatch stops, independent analytical correction and unresolved obligations in every role. A refusal is not itself an analytical finding.
+
 ## 5. Repository hierarchy
 
 The top-level layout is in [`REPOSITORY_STRUCTURE.md`](REPOSITORY_STRUCTURE.md). `studies/` is the approved namespace for comparative, taxonomy, and other non-series analytical projects.
@@ -211,6 +213,8 @@ Stop and request owner direction when:
 - the user request does not authorize the proposed write.
 
 Do not repair authority ambiguity by guessing, copying to both systems, or choosing whichever system is easiest to edit.
+
+On an explicit or unresolved possible safety refusal, stop the affected operation and apply [topology Section 9.1](source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration). Escalate a required blocked obligation; neither owner direction nor ordinary recovery authority lifts a platform restriction. Only unaffected authorized work allowed by that procedure may continue.
 
 ## 13. Ongoing verification
 

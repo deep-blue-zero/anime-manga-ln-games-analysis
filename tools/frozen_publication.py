@@ -1,4 +1,4 @@
-"""Exact, owner-merged bindings for retrospective noncurrent publication.
+"""Exact, owner-merged bindings for retrospective publication and canonical first issue.
 
 This does not authorize source admission. Only grants already on fetched main
 can distinguish their byte-bound publication files from new sequential work.
@@ -12,12 +12,97 @@ from typing import Any, Mapping
 
 from character_index_core import (
     DomainError, GitSnapshot, _restricted_yaml_load, decode_json,
-    validate_repository_path,
+    parse_authority_front_matter, validate_repository_path,
 )
 
 
 CONTROL = "governance/repository-controls/project-initiation-gate.json"
 FIELD = "frozen_generation_publications"
+EDITION_FIELD = "canonical_reading_editions"
+
+
+def _validate_editions(editions: Any, grants: Mapping[str, Any]) -> None:
+    """Each edition pairs exact new paths with one independently bound archive."""
+    if not isinstance(editions, dict):
+        raise DomainError("expected an object keyed by frozen publication manifest")
+    reserved = [scope for grant in grants.values() for scope in grant["scope_prefixes"]]
+    for manifest, edition in editions.items():
+        grant = grants.get(manifest)
+        if not grant or len(grant["scope_prefixes"]) != 1:
+            raise DomainError(f"{manifest}: one reviewed archive prefix required")
+        if not isinstance(edition, dict) or set(edition) != {
+            "manifest_sha256", "generation", "destination_prefix", "authorization", "readings",
+        }:
+            raise DomainError(f"{manifest}: invalid canonical edition fields")
+        if (edition["manifest_sha256"] != grant["manifest_sha256"]
+                or edition["generation"] not in grant["generations"]):
+            raise DomainError(f"{manifest}: edition does not identify the reviewed generation")
+        if not isinstance(edition["authorization"], str) or not edition["authorization"].strip():
+            raise DomainError(f"{manifest}: owner authorization missing")
+        prefix = edition["destination_prefix"]
+        if (not isinstance(prefix, str) or not prefix.endswith("/")
+                or not prefix.startswith(grant["project_root"]) or grant["canonical_entrypoint"].startswith(prefix)
+                or any(prefix.startswith(p) or p.startswith(prefix) for p in reserved)):
+            raise DomainError(f"{manifest}: distinct edition directory required within the same project")
+        validate_repository_path(prefix[:-1])
+        reserved.append(prefix)
+        if not isinstance(edition["readings"], dict) or not edition["readings"]:
+            raise DomainError(f"{manifest}: exact reading paths and digests required")
+        for relative, digest in edition["readings"].items():
+            validate_repository_path(relative)
+            if not relative.endswith(".md") or not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
+                raise DomainError(f"{manifest}: invalid canonical reading binding for {relative!r}")
+
+
+def _document(snapshot: GitSnapshot, path: str, status: str) -> tuple[dict, bytes]:
+    entry = snapshot.get(path)
+    if entry is None or not entry.qualifies_as_evidence:
+        raise DomainError(f"{path}: missing or nonregular edition document")
+    authority = parse_authority_front_matter(entry.data, path)
+    if authority is None or authority.status != status:
+        raise DomainError(f"{path}: expected {status} authority")
+    front, body = entry.data[4:].split(b"\n---\n", 1)
+    return _restricted_yaml_load(front.decode("utf-8"), path), body
+
+
+def _new_edition_paths(
+    snapshot: GitSnapshot, main_commit: str, grant: Mapping[str, Any],
+    edition: Mapping[str, Any], candidate_edition: Any, artifacts: set[str],
+) -> set[str]:
+    """Recognize first issue only. Never exempt a replacement or later edit."""
+    prefix = edition["destination_prefix"]
+    targets = {prefix + name for name in edition["readings"]}
+    if not targets.intersection(snapshot.entries):
+        return set()
+    if GitSnapshot.from_commit(snapshot.root, main_commit, paths=targets).entries:
+        return set()
+    if candidate_edition != edition:
+        raise DomainError("canonical edition must retain the prior main decision")
+    entrypoint = grant["canonical_entrypoint"]
+    current, _ = _document(snapshot, entrypoint, "canonical")
+    generation = edition["generation"]
+    if current.get("authority_generation") != generation:
+        raise DomainError(f"{entrypoint}: canonical map must name the adopted generation")
+    for relative, expected in edition["readings"].items():
+        archived = grant["scope_prefixes"][0] + relative
+        target = prefix + relative
+        if archived not in artifacts:
+            raise DomainError(f"{archived}: no verified original reading")
+        before, body = _document(snapshot, archived, "draft_noncurrent")
+        after, issued = _document(snapshot, target, "canonical")
+        if hashlib.sha256(snapshot.entries[target].data).hexdigest() != expected:
+            raise DomainError(f"{target}: canonical reading digest changed")
+        if (before.get("artifact_type") != "deep_reading" or before.get("generation") != generation
+                or before.get("authority_generation") != generation
+                or any(not isinstance(value, str) or not value.strip() for value in (
+                    before.get("artifact_id"), before.get("source_boundary"), after.get("authority_scope"),
+                ))):
+            raise DomainError(f"{target}: expected a generation-qualified reading with scope and boundary")
+        allowed = dict(before, status="canonical", do_not_use_as_current_authority=False,
+                       do_not_use_as_literary_evidence=False, authority_scope=after["authority_scope"])
+        if after.get("do_not_use_as_literary_evidence") is not False or after != allowed or body != issued:
+            raise DomainError(f"{target}: only authority metadata may differ from the frozen reading")
+    return targets
 
 
 def publication_grants(control: Mapping[str, Any]) -> tuple[dict, list[str]]:
@@ -72,6 +157,11 @@ def publication_grants(control: Mapping[str, Any]) -> tuple[dict, list[str]]:
                     raise DomainError("invalid provenance file binding")
         except (DomainError, TypeError, ValueError) as exc:
             errors.append(f"{label}: {exc}")
+    if not errors:
+        try:
+            _validate_editions(control.get(EDITION_FIELD, {}), raw)
+        except (DomainError, TypeError, ValueError) as exc:
+            errors.append(f"{CONTROL}.{EDITION_FIELD}: {exc}")
     return ({} if errors else raw), errors
 
 
@@ -187,6 +277,13 @@ def frozen_publication_paths(
                     if path.endswith(".md"):
                         _noncurrent(entry.data, path, grant["generations"])
                 accepted.setdefault(root, set()).update(bindings)
+                edition = control.get(EDITION_FIELD, {}).get(manifest_path)
+                if edition is not None:
+                    accepted[root].update(_new_edition_paths(
+                        snapshot, main_commit, grant, edition,
+                        candidate_control.get(EDITION_FIELD, {}).get(manifest_path),
+                        {artifact["path"] for artifact in artifacts},
+                    ))
             except (DomainError, TypeError, ValueError, UnicodeDecodeError) as exc:
                 errors.append(f"{label}: {exc}")
     except (DomainError, TypeError, ValueError, UnicodeDecodeError) as exc:
