@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 45 Deep Reading"
 artifact_id: HQ_COL_V45_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: section 11, question 3 on Hinata and Udai (HQ-R-0688, checkpoint 09); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -406,7 +407,7 @@ The main volumes end with these questions unanswered; beside each stands the pag
 |---|---|---|
 | 1 | Who won Japan–Argentina, and who the final of 2022? How did the matches with Serbia and Canada end? | `i0213–i0217`; `i0223`; `i0188`; `i0191` |
 | 2 | Whom did Washijō mean by “us”, and what does he think of the man Hinata has become? | `i0065`; `i0185` |
-| 3 | Did Hinata and Udai ever speak with each other? | `i0167`; `i0205` |
+| 3 | Did Hinata and Udai speak with each other in 2018 or later? | `i0167`; `i0205` |
 | 4 | Did Hinata show places in defence on purpose, and does a hitter who has been warned aim at them? | V43 `i0202–i0203`; here `i0095` |
 | 5 | What does he answer to a hitter who notices that he is being dodged? | V44 `i0181–i0184` |
 | 6 | Were the Adlers' few quick attacks a plan? | V44 `i0096–i0100` |

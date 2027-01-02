@@ -209,3 +209,22 @@ Text of the current view at the end of V44, replaced there under `HQ-TX-0045`, w
 - HQ-SG-004: and for V02 to V44 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Checkpoint 09
+
+Arguments are in [checkpoint 09](../checkpoints/HQ_CP09.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED (pending).
+
+Checkpoint 09 reopened 166 of the block's 1,029 images as pairs of facing pages: V41 16, V42 16, V43 20, V44 32 and V45 82. Of earlier volumes eighteen images were opened: V10 i0060–i0061, V25 i0060–i0063, i0108–i0109 and i0162–i0163, V28 i0078–i0079, V38 i0144–i0145 and i0148–i0149, V39 i0088–i0089. The list is in [section 1.2](../checkpoints/HQ_CP09.md#12-pages-reopened). Page mapping, component classes and legibility: scoped no change.
+
+### Moved out of the root view at checkpoint 09
+
+The following lines stood in the root register, version 1.9, and were replaced or removed there. They are kept word for word, with links adapted to this folder. Where a line was changed only by an addition, it is printed here too.
+
+- HQ-SH-050: HQ-SH-050 ¦ 2027-01-02 ¦ Checkpoint 08 (`HQ-CP-08`) ¦ Page range of HQ-PG-0510 corrected (HQ-R-0604); no other change of mapping, component or legibility; list of reopened images in the V36–V40 partition; history rows merged
+- HQ-SH-051: HQ-SH-051 ¦ 2027-01-02 ¦ Volume 41 integrated under `HQ-TX-0041` ¦ Page rows HQ-PG-0564 to HQ-PG-0577 in the V41–V45 partition, opened with this volume; no duplicate, no exclusion, no legibility debt
+- HQ-SH-052: HQ-SH-052 ¦ 2027-01-02 ¦ Volume 42 integrated under `HQ-TX-0042` ¦ Page rows HQ-PG-0578 to HQ-PG-0591 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-053: HQ-SH-053 ¦ 2027-01-02 ¦ Volume 43 integrated under `HQ-TX-0043` ¦ Page rows HQ-PG-0592 to HQ-PG-0607 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-054: HQ-SH-054 ¦ 2027-01-02 ¦ Volume 44 integrated under `HQ-TX-0044` ¦ Page rows HQ-PG-0608 to HQ-PG-0621 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-055: HQ-SH-055 ¦ 2027-01-02 ¦ Volume 45 integrated under `HQ-TX-0045` ¦ Page rows HQ-PG-0622 to HQ-PG-0635 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt
+
+The sign ¦ stands for the border of a table cell.

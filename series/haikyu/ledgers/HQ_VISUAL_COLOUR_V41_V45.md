@@ -354,3 +354,28 @@ Text of the current view at the end of V44, replaced there under `HQ-TX-0045`, w
 - HQ-VA-003: Facing pages and page turns established for V01 to V44;
 
 The sign ¦ stands for the border of a table cell.
+
+## Checkpoint 09
+
+Arguments are in [checkpoint 09](../checkpoints/HQ_CP09.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED (pending).
+
+Form, colour, lettering and recurrence: scoped no change at the checkpoint. Section 5 compares features over the block and names as limits what rests on the accepted rows alone.
+
+### Moved out of the root view at checkpoint 09
+
+The following lines stood in the root register, version 1.9, and were replaced or removed there. They are kept word for word, with links adapted to this folder. Where a line was changed only by an addition, it is printed here too.
+
+- HQ-VH-044: HQ-VH-044 ¦ 2026-12-28 ¦ Checkpoint 07 (`HQ-CP-07`) ¦ One form row; two rows of the current view extended; disposition in the transaction partition
+- HQ-VH-045: HQ-VH-045 ¦ 2026-12-28 ¦ Volume 36 integrated under `HQ-TX-0036` ¦ Six form, five lettering, two colour and four recurrence rows in the V36–V40 partition
+- HQ-VH-046: HQ-VH-046 ¦ 2026-12-28 ¦ Volume 37 integrated under `HQ-TX-0037` ¦ Four form, three lettering, two colour and three recurrence rows in the V36–V40 partition
+- HQ-VH-047: HQ-VH-047 ¦ 2026-12-28 ¦ Volume 38 integrated under `HQ-TX-0038` ¦ Five form, three lettering, two colour and four recurrence rows in the V36–V40 partition
+- HQ-VH-048: HQ-VH-048 ¦ 2026-12-28 ¦ Volume 39 integrated under `HQ-TX-0039` ¦ Six form, three lettering, two colour and three recurrence rows in the V36–V40 partition
+- HQ-VH-049: HQ-VH-049 ¦ 2026-12-28 ¦ Volume 40 integrated under `HQ-TX-0040` ¦ Six form, three lettering, two colour and four recurrence rows in the V36–V40 partition
+- HQ-VH-050: HQ-VH-050 ¦ 2027-01-02 ¦ Checkpoint 08 (`HQ-CP-08`) ¦ One form row, on the isolated eye; the line on close views of an eye extended, the old line kept in the V36–V40 partition
+- HQ-VH-051: HQ-VH-051 ¦ 2027-01-02 ¦ Volume 41 integrated under `HQ-TX-0041` ¦ Eight form, four lettering, three colour and six recurrence rows in the V41–V45 partition, opened with this volume
+- HQ-VH-052: HQ-VH-052 ¦ 2027-01-02 ¦ Volume 42 integrated under `HQ-TX-0042` ¦ Seven form, five lettering, three colour and six recurrence rows in the V41–V45 partition
+- HQ-VH-053: HQ-VH-053 ¦ 2027-01-02 ¦ Volume 43 integrated under `HQ-TX-0043` ¦ Eight form, four lettering, three colour and ten recurrence rows in the V41–V45 partition; one line of the current view new
+- HQ-VH-054: HQ-VH-054 ¦ 2027-01-02 ¦ Volume 44 integrated under `HQ-TX-0044` ¦ Nine form, four lettering, three colour and twelve recurrence rows in the V41–V45 partition
+- HQ-VH-055: HQ-VH-055 ¦ 2027-01-02 ¦ Volume 45 integrated under `HQ-TX-0045` ¦ Ten form, five lettering, three colour and fourteen recurrence rows in the V41–V45 partition
+
+The sign ¦ stands for the border of a table cell.

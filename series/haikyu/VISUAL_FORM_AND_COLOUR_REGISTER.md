@@ -2,7 +2,7 @@
 title: "Haikyu!! — Visual Form and Colour Register"
 artifact_id: HQ_VISUAL_REGISTER
 artifact_type: visual_form_colour_register
-version: "1.9"
+version: "1.10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -42,7 +42,7 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V45, the last main volume; reconciled in checkpoints [01](checkpoints/HQ_CP01.md), [02](checkpoints/HQ_CP02.md), [03](checkpoints/HQ_CP03.md), [04](checkpoints/HQ_CP04.md), [05](checkpoints/HQ_CP05.md), [06](checkpoints/HQ_CP06.md), [07](checkpoints/HQ_CP07.md) and [08](checkpoints/HQ_CP08.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](ledgers/HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](ledgers/HQ_VISUAL_COLOUR_V26_V30.md), [V31–V35](ledgers/HQ_VISUAL_COLOUR_V31_V35.md), [V36–V40](ledgers/HQ_VISUAL_COLOUR_V36_V40.md) and [V41–V45](ledgers/HQ_VISUAL_COLOUR_V41_V45.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](ledgers/HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
+Frontier: end of V45, the last main volume; reconciled in checkpoints [01](checkpoints/HQ_CP01.md), [02](checkpoints/HQ_CP02.md), [03](checkpoints/HQ_CP03.md), [04](checkpoints/HQ_CP04.md), [05](checkpoints/HQ_CP05.md), [06](checkpoints/HQ_CP06.md), [07](checkpoints/HQ_CP07.md) and [08](checkpoints/HQ_CP08.md); checkpoint [09](checkpoints/HQ_CP09.md) awaits its verdict. Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](ledgers/HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](ledgers/HQ_VISUAL_COLOUR_V26_V30.md), [V31–V35](ledgers/HQ_VISUAL_COLOUR_V31_V35.md), [V36–V40](ledgers/HQ_VISUAL_COLOUR_V36_V40.md) and [V41–V45](ledgers/HQ_VISUAL_COLOUR_V41_V45.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](ledgers/HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
 
 | Feature | Pattern in V01 to V45 | Caution |
 |---|---|---|
@@ -93,15 +93,5 @@ Colour identifies schools and separates sides by bibs; colouring errors occur (V
 | HQ-VH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_VISUAL_COLOUR_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
 | HQ-VH-003 to HQ-VH-037 | 2026-12-26 to 2026-12-28 | Volumes 01 to 30 integrated under `HQ-TX-0001` to `HQ-TX-0030`; checkpoints 01 to 05 (`HQ-CP-01` to `HQ-CP-05`) | Form, lettering, colour and recurrence rows in the six partitions; dispositions in the transaction partitions; the single rows in the V26–V30 partition |
 | HQ-VH-038 to HQ-VH-043 | 2026-12-28 | Checkpoint 06 (`HQ-CP-06`) and volumes 31 to 35 integrated under `HQ-TX-0031` to `HQ-TX-0035` | Form, lettering, colour and recurrence rows in the V26–V30 and V31–V35 partitions; the single rows in the V31–V35 partition |
-| HQ-VH-044 | 2026-12-28 | Checkpoint 07 (`HQ-CP-07`) | One form row; two rows of the current view extended; disposition in the transaction partition |
-| HQ-VH-045 | 2026-12-28 | Volume 36 integrated under `HQ-TX-0036` | Six form, five lettering, two colour and four recurrence rows in the V36–V40 partition |
-| HQ-VH-046 | 2026-12-28 | Volume 37 integrated under `HQ-TX-0037` | Four form, three lettering, two colour and three recurrence rows in the V36–V40 partition |
-| HQ-VH-047 | 2026-12-28 | Volume 38 integrated under `HQ-TX-0038` | Five form, three lettering, two colour and four recurrence rows in the V36–V40 partition |
-| HQ-VH-048 | 2026-12-28 | Volume 39 integrated under `HQ-TX-0039` | Six form, three lettering, two colour and three recurrence rows in the V36–V40 partition |
-| HQ-VH-049 | 2026-12-28 | Volume 40 integrated under `HQ-TX-0040` | Six form, three lettering, two colour and four recurrence rows in the V36–V40 partition |
-| HQ-VH-050 | 2027-01-02 | Checkpoint 08 (`HQ-CP-08`) | One form row, on the isolated eye; the line on close views of an eye extended, the old line kept in the V36–V40 partition |
-| HQ-VH-051 | 2027-01-02 | Volume 41 integrated under `HQ-TX-0041` | Eight form, four lettering, three colour and six recurrence rows in the V41–V45 partition, opened with this volume |
-| HQ-VH-052 | 2027-01-02 | Volume 42 integrated under `HQ-TX-0042` | Seven form, five lettering, three colour and six recurrence rows in the V41–V45 partition |
-| HQ-VH-053 | 2027-01-02 | Volume 43 integrated under `HQ-TX-0043` | Eight form, four lettering, three colour and ten recurrence rows in the V41–V45 partition; one line of the current view new |
-| HQ-VH-054 | 2027-01-02 | Volume 44 integrated under `HQ-TX-0044` | Nine form, four lettering, three colour and twelve recurrence rows in the V41–V45 partition |
-| HQ-VH-055 | 2027-01-02 | Volume 45 integrated under `HQ-TX-0045` | Ten form, five lettering, three colour and fourteen recurrence rows in the V41–V45 partition |
+| HQ-VH-044 to HQ-VH-055 | 2026-12-28 to 2027-01-02 | Checkpoints 07 and 08 (`HQ-CP-07`, `HQ-CP-08`) and volumes 36 to 45 integrated under `HQ-TX-0036` to `HQ-TX-0045` | Form, lettering, colour and recurrence rows in the V31–V35, V36–V40 and V41–V45 partitions; the single rows in the V41–V45 partition |
+| HQ-VH-056 | 2027-01-02 | Checkpoint 09 (`HQ-CP-09`) | No new row; history rows merged |

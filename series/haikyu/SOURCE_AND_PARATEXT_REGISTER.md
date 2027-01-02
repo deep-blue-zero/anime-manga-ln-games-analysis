@@ -2,7 +2,7 @@
 title: "Haikyu!! — Source and Paratext Register"
 artifact_id: HQ_SOURCE_REGISTER
 artifact_type: source_paratext_register
-version: "1.9"
+version: "1.10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -180,9 +180,5 @@ The source custodian proposes identity corrections; one series integrator owns t
 | HQ-SH-038 to HQ-SH-043 | 2026-12-28 | Checkpoint 06 (`HQ-CP-06`) and volumes 31 to 35 integrated under `HQ-TX-0031` to `HQ-TX-0035` | Page rows HQ-PG-0426 to HQ-PG-0490 in the V31–V35 partition; no legibility debt; the single rows in the V31–V35 partition |
 | HQ-SH-044 | 2026-12-28 | Checkpoint 07 (`HQ-CP-07`) | No change of mapping, component or legibility; list of reopened images in the V31–V35 partition; history rows merged |
 | HQ-SH-045 to HQ-SH-049 | 2026-12-28 | Volumes 36 to 40 integrated under `HQ-TX-0036` to `HQ-TX-0040` | Page rows HQ-PG-0491 to HQ-PG-0563 in the V36–V40 partition; one duplicate, V37 i0128; no exclusion, no legibility debt |
-| HQ-SH-050 | 2027-01-02 | Checkpoint 08 (`HQ-CP-08`) | Page range of HQ-PG-0510 corrected (HQ-R-0604); no other change of mapping, component or legibility; list of reopened images in the V36–V40 partition; history rows merged |
-| HQ-SH-051 | 2027-01-02 | Volume 41 integrated under `HQ-TX-0041` | Page rows HQ-PG-0564 to HQ-PG-0577 in the V41–V45 partition, opened with this volume; no duplicate, no exclusion, no legibility debt |
-| HQ-SH-052 | 2027-01-02 | Volume 42 integrated under `HQ-TX-0042` | Page rows HQ-PG-0578 to HQ-PG-0591 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt |
-| HQ-SH-053 | 2027-01-02 | Volume 43 integrated under `HQ-TX-0043` | Page rows HQ-PG-0592 to HQ-PG-0607 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt |
-| HQ-SH-054 | 2027-01-02 | Volume 44 integrated under `HQ-TX-0044` | Page rows HQ-PG-0608 to HQ-PG-0621 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt |
-| HQ-SH-055 | 2027-01-02 | Volume 45 integrated under `HQ-TX-0045` | Page rows HQ-PG-0622 to HQ-PG-0635 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt |
+| HQ-SH-050 to HQ-SH-055 | 2027-01-02 | Checkpoint 08 (`HQ-CP-08`) and volumes 41 to 45 integrated under `HQ-TX-0041` to `HQ-TX-0045` | Page range of HQ-PG-0510 corrected (HQ-R-0604); page rows HQ-PG-0564 to HQ-PG-0635 in the V41–V45 partition; no duplicate, no exclusion, no legibility debt; the single rows in the V41–V45 partition |
+| HQ-SH-056 | 2027-01-02 | Checkpoint 09 (`HQ-CP-09`) | No change of mapping, component or legibility; list of reopened images in the V41–V45 partition |

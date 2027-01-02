@@ -768,3 +768,50 @@ Text of the current view at the end of V44, replaced there under `HQ-TX-0045`, w
 - HQ-CA-001: established for V01 to V44 only ¦ OPEN for later volumes ¦
 
 The sign ¦ stands for the border of a table cell.
+
+## Checkpoint 09
+
+Arguments are in [checkpoint 09](../checkpoints/HQ_CP09.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED (pending).
+
+Identities, states, directed ties, expressions, ordinary controls and model coverage: scoped no change at the checkpoint. The reopened pages agree with the rows used in sections 3 and 4. That Hinata and Udai spoke in January 2013 is in the rows of V38; question 3 in the reading of V45 had overlooked it (HQ-R-0688). The census of readiness is in the [transaction partition](HQ_TRANSACTIONS_V41_V45.md#character-and-specialist-qualification).
+
+### Moved out of the root view at checkpoint 09
+
+The following lines stood in the root register, version 1.9, and were replaced or removed there. They are kept word for word, with links adapted to this folder. Where a line was changed only by an addition, it is printed here too.
+
+- Language to follow, introduction: **Language to follow** (numbers of the series HQ-L; the glosses of every expression, and its uses, are in the table of version 1.6 in the V26–V30 partition; nine older rows, on use, trust, certainty, worth, fear, repetition, order, sight and nicknames, stand at the end of the V35 section of the V31–V35 partition).
+- HQ-CH-050: HQ-CH-050 ¦ 2027-01-02 ¦ Checkpoint 08 (`HQ-CP-08`) ¦ One expression and one coverage row; ties, states and expressions of the current view shortened; replaced lines kept in the V36–V40 partition; disposition in the transaction partition
+- HQ-CH-051: HQ-CH-051 ¦ 2027-01-02 ¦ Volume 41 integrated under `HQ-TX-0041` ¦ Fourteen state, seventeen tie, fifteen expression, five ordinary and five coverage rows in the V41–V45 partition, opened with this volume; two new persons, one of them outside the story
+- HQ-CH-052: HQ-CH-052 ¦ 2027-01-02 ¦ Volume 42 integrated under `HQ-TX-0042` ¦ Eleven new persons in ten rows; eighteen state, twenty-two tie, twenty-two expression, six ordinary and five coverage rows in the V41–V45 partition
+- HQ-CH-053: HQ-CH-053 ¦ 2027-01-02 ¦ Volume 43 integrated under `HQ-TX-0043` ¦ Twenty-one new persons in sixteen rows; nineteen state, eighteen tie, eighteen expression, six ordinary and five coverage rows in the V41–V45 partition
+- HQ-CH-054: HQ-CH-054 ¦ 2027-01-02 ¦ Volume 44 integrated under `HQ-TX-0044` ¦ Five new persons; twenty state, eighteen tie, seventeen expression, five ordinary and five coverage rows in the V41–V45 partition
+- HQ-CH-055: HQ-CH-055 ¦ 2027-01-02 ¦ Volume 45 integrated under `HQ-TX-0045` ¦ Two new persons; twenty-four state, twenty-five tie, twenty-one expression, six ordinary and five coverage rows in the V41–V45 partition
+
+The sign ¦ stands for the border of a table cell.
+
+### Table of expressions moved out of the root view
+
+Word for word from version 1.9 of the root register.
+
+| Expression | Point to watch |
+|---|---|
+| 合わせる (“to fit, adjust”) (0291 to 0293, 0304, 0318 to 0320); ここまで来い (“come up to here”) (0352); 次もくれ (“give me the next one too”) (0382); 打たしたる (“I'll let you hit”) (0383); 脅迫, read しんらい (“threat”, read “trust”) (0378) | Whether making it easy or asking for more is what a setter owes, and who asks after a failed ball |
+| 王様 (“king”) (0294); 良いコ (“good boy”) (0286, 0302); ケンカ (“quarrel”) (0300) | Whether the name shames Kageyama again; said without that in V25, V26 and V39 |
+| 根性 (“guts”), 普通 (“ordinary”) and others (0358 to 0361, 0363); 必殺技 (“certain-kill technique”), マネする (“imitate”) and others (0344, 0347 to 0350, 0353); 余裕 (“room to spare”) and others (0354, 0355, 0390) | Who grants himself a quality and who refuses it; who owns a way of playing; what a routine depends on |
+| 慣れる, 平常心 (“get used to”, “calm”) and others (0306, 0308, 0315 to 0317, 0321, 0322); 反復・継続・丁寧 (“repetition, continuation, care”) (0369); 平常, 毎日 (“as always”, “every day”) (0370); 〝拍子〟, 静寂 (“‘beat’”, “silence”) (0338, 0339) | Whether habit helps, and is a wish, a norm or a practice; whose rhythm governs a serve |
+| 最前線, 他人 (“the very front line”, “strangers”) and others (0307, 0309, 0311, 0313, 0314, 0328); 小さいのに (“although he's small”) (0331, 0332); 挑戦者 (“challenger”) (0335, 0368) | Who counts as standing in the contest; whether the place takes sides; who explains a success by overcoming height |
+| 〝結果〟 (“‘result’”) (0376); もったいねえ (“it's a waste”) (0372); ヒーロー (“hero”) (0373, 0392); 奇蹟 (“miracle”) (0379) and others (0374, 0375, 0377, 0380, 0381, 0385) | What is lost by fear; who calls whom a hero; what a result is explained by |
+| はやさ, ゆっくり, 楽 (“speed”, “slowly”, “ease”) (0387 to 0389); その瞬間, もう一回 (“that moment”, “once more”) (0393, 0394); others (0391, 0395 to 0397) | Whether slowness is praised again; what cannot be repeated |
+| 師匠, 導 (“teacher”, “guide”) (0398); 面白い (“interesting”) (0399, 0408, 0412); お見合い (“a matchmaking meeting”) (0402) and others (0400, 0401, 0403 to 0407) | Who teaches whom; what Kenma does when something is no longer interesting; whether a slow ball is claimed |
+| 道, and 時間 read みち (“way”; “time”, read “way”) (0409); 助走距離 (“run-up distance”) (0415; its places from V06 on, 0421); 使える (“can use”) (0413); がんばる, 粘り (“try hard”, “persistence”) (0414, 0416) and others (0410, 0411, 0417 to 0420) | Who takes a way from whom and who makes one; what trying cannot do |
+| たーのしー, 別に (“this is fun”, “nothing special”) (0422, 0423); 〝師〟, 相棒 (“‘teacher’”, “partner”) (0425, 0426); 怖い (“scary”) (0427); 0424, 0428 to 0433 | Whether fear is praise |
+| 終わらないでほしい, 面白かった (“I don't want it to end”, “that was interesting”) (0434); ありがとう (“thank you”) (0436); お陰, ただの (“thanks to”, “simply”) (0437, 0438); 大罪 (“great crime”) (0440); others (0435, 0439, 0441 to 0445) | Who owes a success, or a lost ball, to whom |
+| 楽しい, 楽 (“fun”, “easy”) (0450); いつも通り (“as always”) (0447); 自惚れろ (“be conceited”) (0449); 認知 (“recognition”) (0456); 不動 (“immovable”) (0458); others (0446, 0448, 0451 to 0455, 0457) | What “fun” demands; who takes notice of whom |
+| マーク (“mark”) (0459); 振り向かす (“make turn round”) (0460); 損 (“a rotten deal”) (0461); 選択 (“choice”) (0464); others (0462, 0463, 0465 to 0468) | Who is singled out, and what it does to him |
+| 足枷 (“shackles”) (0469); 決めたい, 決めなきゃ (“I want to score”, “I must score”), said for Azumane by others (0479); 一点 (“one point”) (0472); 繋がる (“be connected”) (0473); others (0470, 0471, 0474 to 0478) | Whether one lays the demand on oneself down or carries it, and whether he says it himself |
+| 思考 (“thought”) (0480); 調子 (“form of the day”) (0482); 万全 (“perfect condition”) (0484); 最強の囮 (“the strongest decoy”) (0488); 俺たち (“us”) (0489); others (0481, 0483, 0485 to 0487, 0490 to 0494) | Whether fitness becomes part of Hinata's play; who gives him the name |
+| なにもの (“what will you be?”) (0495); 惜敗, 完敗 (“narrow”, “complete defeat”) (0497); 筋肉 (“muscle”) (0498); 期待 (“expect”) (0503); またな (“see you again”) (0504); others (0496, 0499 to 0502, 0505) | What a loser keeps; who expects what of whom |
+| レベル上げ (“raising levels”) (0507); できた (“I did it”) (0508); 楽しいは来てしまう (“fun just comes”) (0509); 初心 (“first intention”, “a beginner's state”) (0510); 倒す, 全員 (“defeat”, “everybody”) (0514); ニンジャ (“ninja”) (0516); others (0506, 0511 to 0513, 0515) | Whether beginning again stays fun; which name Hinata keeps |
+| 見せる, 誘う (“let see”, “lure”) (0519, 0520); 自分で自分を囮にした (“made a decoy of himself by himself”) (0521); 跳ばしてもらう (“be let jump”) (0524); 妥協 (“compromise”) (0525); 手玉にとる (“twist round one's finger”) (0526); 俺は今 (“I am now”) (0534); others (0517, 0518, 0522, 0523, 0527 to 0533) | Whether Hinata himself calls it a lure; who serves whom, setter or hitter; who is called a success |
+| 自由 (“free”) (0535); もっと強い誰か (“somebody even stronger”) (0538); 教えてもらった (“I was taught”) (0541); 思い出 (“memory”) (0545); ただの, 普通の (“just a”, “ordinary”) (0546); 平等 (“equal”) (0547); others (0536, 0537, 0539, 0540, 0542 to 0544, 0548 to 0551) | Who calls himself free, taught or ordinary, and whom he tells it |
+| 運が良い (“have luck”) (0552); いつ終わってもいい (“it's all right whenever it ends”) (0553); もっとやろうぜ (“let's play more”) (0561); 継続中 (“still going on”) (0564); 何者 (“what are you?”) (0569); つなぐ (“connect”) (0570); 今日も (“today, too”) (0572); others (0554 to 0560, 0562, 0563, 0565 to 0568, 0571) | What is a wish and what a claim; who is connected with whom |

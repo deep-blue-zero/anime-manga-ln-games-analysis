@@ -2,13 +2,13 @@
 title: "Haikyu!! — Current State and Corpus Map"
 artifact_id: HQ_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.55"
+version: "1.56"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: HQ-INITIAL
-authority_scope: "Accepted INITIAL foundation, byte-verified source inventory, active run HQ-RUN-20261226-COL-V01-V45 and accepted readings of V01–V45"
+authority_scope: "Accepted INITIAL foundation, byte-verified source inventory, completed run HQ-RUN-20261226-COL-V01-V45 and accepted readings of V01–V45 with checkpoints 01 to 09"
 source_boundary: "Japanese colour-edition main V01–V45 admitted and closed; 10th Chronicle and Final Guidebook byte-verified, held for a separate later admission"
 created: 2026-11-07
 last_updated: 2027-01-02
@@ -30,7 +30,7 @@ project_initialization:
     - CLAIM_EVIDENCE_AND_REVISION_LEDGER.md
     - CHECKPOINT_AND_HANDOFF_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: HQ-CP-09
+  next_permitted_operation: NONE
 sequential_execution:
   run_id: HQ-RUN-20261226-COL-V01-V45
   mode: continuous_sequential
@@ -38,9 +38,10 @@ sequential_execution:
   authorized_start: HQ-COL-V01
   terminal_boundary: HQ-COL-V45
   committed_high_water_mark: HQ-COL-V45
-  next_candidate_operation: HQ-CP-09
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
+  evaluation_readiness: PENDING_ANALYSIS
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
 
@@ -48,7 +49,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 **Haikyu!! / ハイキュー!!**, credited in source metadata to **古舘春一**, has the canonical root `series/haikyu/`. This is its single current retrieval surface. The INITIAL foundation passed independent review (`HQ-GR-0001`), and the source, capability and authorization checks passed (`HQ-GR-0002`). Accepted readings run from V01 to V45.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner authorized run `HQ-RUN-20261226-COL-V01-V45`: `continuous_sequential`, HQ-COL-V01 to HQ-COL-V45, no confirmation between volumes, a checkpoint at least every five volumes. Volumes closed: 45 of 45. The next permitted operation is `HQ-CP-09`. The authorization and its limits are recorded in the [checkpoint register](CHECKPOINT_AND_HANDOFF_REGISTER.md#run-authorization-and-gate-reviews).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner authorized run `HQ-RUN-20261226-COL-V01-V45`: `continuous_sequential`, HQ-COL-V01 to HQ-COL-V45, no confirmation between volumes, a checkpoint at least every five volumes. Volumes closed: 45 of 45. The run is completed at its boundary, HQ-COL-V45, with the acceptance of checkpoint 09 (`HQ-CP-09`), which freezes the state of the main volumes. No operation of this run is left, and the lock stays open only as the record of this authorization: the companion publications need an admission of their own. The authorization and its limits are recorded in the [checkpoint register](CHECKPOINT_AND_HANDOFF_REGISTER.md#run-authorization-and-gate-reviews).
 
 ## Source scope and uncertainty
 
@@ -130,14 +131,15 @@ Read the [analytical method](HQ_ANALYTICAL_METHOD.md) and [synthesis architectur
 | HQ-COL-V43 | 375–384 | 211/211 | [reading](readings/HQ_COL_V43_READING.md) | [HQ-TX-0043](ledgers/HQ_TRANSACTIONS_V41_V45.md) |
 | HQ-COL-V44 | 385–393 | 195/195 | [reading](readings/HQ_COL_V44_READING.md) | [HQ-TX-0044](ledgers/HQ_TRANSACTIONS_V41_V45.md) |
 | HQ-COL-V45 | 394–401 and the last chapter | 229/229 | [reading](readings/HQ_COL_V45_READING.md) | [HQ-TX-0045](ledgers/HQ_TRANSACTIONS_V41_V45.md) |
+| HQ-CP-09 | V41–V45 | all of the block | [checkpoint 09](checkpoints/HQ_CP09.md) | [HQ-CP-09](ledgers/HQ_TRANSACTIONS_V41_V45.md) |
 
 No monograph, specialist study or synthesis exists.
 
-The [standing source-reading configuration](HQ_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at the first separately authorized unit. The `HQ-TX` transaction retains the contribution evidence and its disposition.
+The [standing source-reading configuration](HQ_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) was applied to every volume. The `HQ-TX` transaction retains the contribution evidence and its disposition.
 
 ## Next operation and resumption
 
-The next operation is checkpoint 09 (`HQ-CP-09`), for volumes 41 to 45, which also freezes the main volumes. Checkpoint 08 (`HQ-CP-08`), for volumes 36 to 40, is accepted. Resume from the last accepted `HQ-TX` record. Chronicle and Final Guidebook content stays closed until this main-only checkpoint is accepted; that phase needs its own admission record and run state.
+The sequential run has no next operation. Its evaluation readiness is `PENDING_ANALYSIS`, because the portraits, the studies and the synthesis are still to be written. [Checkpoint 09](checkpoints/HQ_CP09.md) is the frozen main-only state of all 45 volumes. The work that remains is listed in its section 9: the comparison of older rows and sentences with their pages (`HQ-DEP-0016`, `HQ-DEP-0034`), the check of official spellings, two specialist studies, the portraits found due in the census, and the continuous synthesis. None of it is done yet. The Chronicle and the Final Guidebook are not admitted; the separate phase that the owner has authorized for them needs its own admission record and run state before any of their content is opened.
 
 Architecture and full-series integration use PREMIUM_QUALITY_FIRST to reduce high-cost propagation of false action order, ensemble-state loss and edition conflation. Sequential interpretation uses SUBSTANTIVE_ANALYSIS; checkpoints, monographs, retrospective specialist studies and reconstruction use DEEP_SYNTHESIS; stable indexing uses BOUNDED_STANDARD; hashes use ROUTINE_FAST. Actual model settings are not invented.
 
