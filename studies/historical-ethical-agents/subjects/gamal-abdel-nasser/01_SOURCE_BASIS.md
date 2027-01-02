@@ -190,7 +190,7 @@ His widow dated her first page 24 September 1973 and says that her youngest son 
 
 | ID | Work | Class | Access | Edition and link | Family |
 | --- | --- | --- | --- | --- | --- |
-| NAS-S28 | Two state papers on the killing of Shuhdi ʿAtiya: message of the state security prosecution and inquiry of the public prosecution, June and July 1960, and judgment of a Cairo civil court, November 1974 | P2 in a later edition | ORIGINAL | Printed in Rifʿat al-Saʿid, *al-Jarima* (The crime), preface dated Cairo, April 1984, [scan]((address of a private copy, taken out before publication)) | H |
+| NAS-S28 | Two state papers on the killing of Shuhdi ʿAtiya: message of the state security prosecution and inquiry of the public prosecution, June and July 1960, and judgment of a Cairo civil court, November 1974 | P2 in a later edition | ORIGINAL | Printed in Rifʿat al-Saʿid, *al-Jarima* (The crime), preface dated Cairo, April 1984, read in a private upload on the Internet Archive | H |
 | NAS-S47 | Fathi ʿAbd al-Fattah, *Shuyuʿiyyun wa-Nasiriyyun* (Communists and Nasserists), Cairo, 1975 | R1 | LEAD | No lawful copy or extract found | H |
 | NAS-S31 | ʿAbd al-Munʿim al-Ghazali, *Baraʾat Khamis wa-l-Baqri* (The innocence of Khamis and al-Baqri) | R1 and documents | LEAD | No lawful copy or extract found | H |
 | NAS-S58 | Sunallah Ibrahim, "Etoile d'août... vingt ans après", *Peuples méditerranéens* 74-75 (January-June 1996), pp. 293-304 | R1 | ORIGINAL, in French | [Library copy, archive.org](https://archive.org/details/peuplesmditerran1996pari) | H |

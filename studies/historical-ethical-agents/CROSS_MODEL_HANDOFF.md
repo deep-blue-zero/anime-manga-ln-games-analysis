@@ -18,7 +18,7 @@ Language models of one family did all the research, writing and checking describ
 
 A separate study is to test how different models apply the shared PACTRIH rubric. It asks seven questions about a person: P (others treated as persons), A (consent and refusal honoured), C (promises and duties kept at a cost), T (ends beyond self and circle), R (own faults and premises examined), I (people used as means) and H (serious harm inflicted or accepted). This file tells the study's organizers what 23 dossiers on historical people can offer, and what they cannot.
 
-**Nothing has been launched.** No packet (the evidence that a model would receive) has been built or sent, no model has been asked for a reading, and nobody has written down an expected answer. The shared rubric is still a draft, and this study has not opened it. Use of any case below needs the owner's approval.
+**Nothing has been launched.** No packet (the evidence that a model would receive) has been built or sent, no model has been asked for a reading, and nobody has written down an expected answer. The shared rubric is still a draft, and this study has not opened it. Use of any case below needs the owner's approval. On 2 January 2027 the owner put that question off ([D11](governance/OWNER_DECISIONS.md#d11-later-tests-and-outside-readers)), so for now none may be used.
 
 ## 1. Four kinds of case
 
@@ -134,6 +134,6 @@ A holdout of this kind is new to the rubric and to the method. It is not new to 
 | It is not decided whether the shared rubric's descriptions of low, middle and high readings also serve for historical people | The owner, [D6](governance/OWNER_DECISIONS.md#d6-descriptions-of-the-levels) |
 | No rule for divided conduct | The owner, [D7](governance/OWNER_DECISIONS.md#d7-divided-conduct) |
 | No ruling on three questions of meaning: lawful compulsion, harm foreseen or allowed, use of people | The owner, [D9](governance/OWNER_DECISIONS.md#d9-three-questions-of-meaning) |
-| No approval to use the dossiers as test cases | The owner, [D11](governance/OWNER_DECISIONS.md#d11-later-tests-and-outside-readers) |
+| No approval to use the dossiers as test cases. The question was put off on 2 January 2027 | The owner, [D11](governance/OWNER_DECISIONS.md#d11-later-tests-and-outside-readers) |
 | No packets exist, and no separate checker has been named | The organizers of the cross-model study |
 | In the last random sample 8 of 69 claims would have misled a reader ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)) | Whoever builds a packet: two readers open each of its claims at the sources, and a third compares their notes |

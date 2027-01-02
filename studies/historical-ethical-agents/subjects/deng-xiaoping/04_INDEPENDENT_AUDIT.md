@@ -39,7 +39,7 @@ Part A was completed and saved on 2026-12-30, before `01_SOURCE_BASIS.md`, `02_S
 | R10 | *Foreign Relations of the United States, 1977-1980*, XIII, [document 205](https://history.state.gov/historicaldocuments/frus1977-80v13/d205), [206](https://history.state.gov/historicaldocuments/frus1977-80v13/d206), [207](https://history.state.gov/historicaldocuments/frus1977-80v13/d207), 29-30 January 1979 | P1; ORIGINAL (American record of interpreted talk) | Yes |
 | R11 | The same volume, [document 212](https://history.state.gov/historicaldocuments/frus1977-80v13/d212) (oral message, February 1979), [264](https://history.state.gov/historicaldocuments/frus1977-80v13/d264) and [265](https://history.state.gov/historicaldocuments/frus1977-80v13/d265) (Mondale talks, 27-28 August 1979), [278](https://history.state.gov/historicaldocuments/frus1977-80v13/d278) (Han Nianlong, 4 October 1979), [292](https://history.state.gov/historicaldocuments/frus1977-80v13/d292) (Harold Brown, 8 January 1980) | P1; ORIGINAL | Outside |
 | R12 | *FRUS 1977-1980*, XXII, [document 83](https://history.state.gov/historicaldocuments/frus1977-80v22/d83), 21 February 1980 (Sihanouk) | P1; ORIGINAL | Outside |
-| R13 | Li Peng's diary of 1989, collated copy, [archive.org]((address of a private copy, taken out before publication)): 25 and 27 April, 17 and 19 May, 3-4 June, late June | P2 with retrospective parts; ORIGINAL through machine-read text | Outside |
+| R13 | Li Peng's diary of 1989, collated copy, archive.org (private upload): 25 and 27 April, 17 and 19 May, 3-4 June, late June | P2 with retrospective parts; ORIGINAL through machine-read text | Outside |
 | R14 | Zhao Ziyang's defence before the Fourth Plenum, June 1989, archive.org copy | P2; ORIGINAL through machine-read text | Outside |
 | R15 | Tiananmen Mothers, note to the map of the dead (nineteenth year), and Ding Zilin's 1994 preface | P3; ORIGINAL | Group listed, text self-chosen |
 | R16 | Human Rights Watch, *World Report 1989* and *1990*, China chapters | R2 of its time; ORIGINAL | 1990 listed, 1989 outside |
@@ -185,6 +185,7 @@ DEN-C064 is ESTABLISHED on four sources that all come from the party. This is ac
 
 - 2026-12-31: A.7 lists the Chinese *Selected Works* and the official life as not opened. Parts of volumes 2 and 3 and the chronology were reached in Stage B through the dossier's links. They agree with the English passages quoted in Part A.
 - 2026-12-31: Part A did not record the direction of 30 March 1979 to deal "sternly" with organizers, although that speech is in R09. It was noticed in Stage B (DEN-A01).
+- 2027-01-02: Row R13 in A.1 had a link to the copy of the diary. It was taken out, because the copy is a private upload (method, Section 12). The row now says so.
 
 ### B.8 Standing of this audit
 

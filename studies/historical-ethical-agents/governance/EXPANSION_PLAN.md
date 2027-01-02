@@ -16,7 +16,7 @@ canonical_home: studies/historical-ethical-agents/governance/EXPANSION_PLAN.md
 
 This plan says what the first 23 subjects leave out, who might fill the gaps, what keeps the existing dossiers sound, and which sources would improve them most.
 
-**Nobody listed here is authorized for research, and no decision is asked for now.** The sources named are leads that nobody has opened.
+**Nobody listed here is authorized for research, and no decision is asked for now.** The sources named for them in Section 2 are leads that nobody has opened.
 
 ## 1. What the first roster leaves out
 
@@ -65,10 +65,10 @@ A closed dossier is finished for its present sources. Nothing is rechecked on a 
 | Event | What is done |
 | --- | --- |
 | A source that a dossier names as missing becomes open | The claims that it could change are read against it. A new reader tests every changed claim |
-| A copy is withdrawn, or its rights turn out to be doubtful | A source-rights repair, followed by a check, as Section 12 of the [method](../HISTORICAL_RESEARCH_METHOD.md) says |
+| A copy is withdrawn | The claim still cites the work by title, edition and page. The source basis says that the copy is gone, and another is looked for |
 | A reader challenges a claim | The claim is tested at source, and the answer is recorded in the dossier's audit file (04) whichever way it goes |
 | A specialist or a model of another family finds a fault | The same. If more than two of twenty claims that they read would mislead, each dossier in which one was found goes back to a full check |
-| In a random sample of closed dossiers more claims mislead than the limit allows | The kinds of fault are looked for in every dossier, and a new sample is drawn. If that fails too, the owner decides, as Section 9 of the [method](../HISTORICAL_RESEARCH_METHOD.md) says. This is the state since 1 January 2027 ([D12](OWNER_DECISIONS.md#d12-a-further-round-of-checks)) |
+| In a random sample of closed dossiers more claims mislead than the limit allows | The kinds of fault are looked for in every dossier, and a new sample is drawn. If that fails too, the owner decides, as Section 9 of the [method](../HISTORICAL_RESEARCH_METHOD.md) says. Both samples of January 2027 failed, and the owner decided that the claims on a person are tested before they are used ([D12](OWNER_DECISIONS.md#d12-a-further-round-of-checks)) |
 | A new version of the method changes how evidence is read | The version table says which dossiers are affected. The others are left alone |
 | A dossier is about to be used for a judgment | Two readers open, at its sources, every claim that will be used, and a third compares their notes |
 
@@ -76,11 +76,11 @@ One date is known. Cuttings from the Kenyan press on Amin's years of exile are h
 
 One known gap has already mattered. Most of Nasser's closed minutes, long interviews and long speeches have only been searched by keyword. On 1 January 2027 a reader came by chance on an order of his that stood four pages before a passage already used. Reading these texts whole comes first when his dossier is opened again, and before it is used for a judgment.
 
-**Order of work once the owner has decided.** The study can be published as soon as the owner agrees ([D4](OWNER_DECISIONS.md#d4-publication)). Readings in words can be written as soon as the first part of [D2](OWNER_DECISIONS.md#d2-first-part-readings-in-words) allows them, and are published when the owner has agreed to them. For numbers, rulings on D6, D7 and D9 come next, then scoring trials on invented cases, then the inherited rows, then those of the 15 people without a row whose evidence can be judged. People beyond the 23 come last, because each later dossier costs as much as an earlier one and the scale is still untested.
+**Order of work.** On 2 January 2027 the owner agreed to publication ([D4](OWNER_DECISIONS.md#d4-publication)) and to readings in words of Hitler and Ashoka ([D2](OWNER_DECISIONS.md#d2-first-part-readings-in-words)). These two are published when the owner has read them and agreed, and the owner then says whether others follow. For numbers, rulings on D6, D7 and D9 come next, then scoring trials on invented cases, then the inherited rows, then those of the 15 people without a row whose evidence can be judged. People beyond the 23 come last, because each later dossier costs as much as an earlier one and the scale is still untested.
 
 ## 5. Sources that would add most
 
-None of these works was used in full. Most were closed to the study, or only a copy of doubtful standing was found. A library loan or a purchase would open most of them. The list is ordered by person and not by importance.
+None of these works was used in full. Most were closed to the study, or the only copy found had been put online by a private person. Since 2 January 2027 such a copy may be read and cited ([D10](OWNER_DECISIONS.md#d10-works-in-copyright)), so some of these works are now within reach. A library loan or a purchase would open most of the others. The list is ordered by person and not by importance.
 
 | Person | Work or record | What it could change |
 | --- | --- | --- |
@@ -100,10 +100,10 @@ None of these works was used in full. Most were closed to the study, or only a c
 | Margaret Thatcher | Charles Moore, *Margaret Thatcher: The Authorized Biography*, three volumes | It could change both contested claims, on the Westland leak (THA-C048) and the Oman contract (THA-C070), where what officials told Moore is known only through press reports. |
 | Margaret Thatcher | Margaret Thatcher, *The Downing Street Years* | It could show whether she called any major policy of hers mistaken, which no text searched so far does (THA-C049). |
 | Margaret Thatcher | Sir Richard Scott, report of the inquiry into the export of defence equipment to Iraq (February 1996) | It could bring in an episode left aside because this report was not read, and so test on one more subject the study's first proposition, on how open she was about her means. |
-| Gamal Abdel Nasser | ʿAbd al-Latif al-Baghdadi, *Mudhakkirat* (Memoirs), 2 vols. (1977) | A lawful copy would let the study weigh again the charge that Nasser had the explosions of March 1954 set off (NAS-C013, weak), and who proposed the reported killing plan of July 1952 (NAS-C084, weak). |
-| Gamal Abdel Nasser | Khalid Mohieddin, *Memories of a Revolution* (1995), in Arabic *Wa-l-an atakallam* (1992) | A lawful copy could show in full how he describes Nasser's vote on two workers hanged in 1952, on which Baghdadi is reported to contradict him (NAS-C006, contested). |
-| Gamal Abdel Nasser | Muhammad Naguib, memoirs in Arabic, and his English *Egypt's Destiny* (1955) | They could show how he describes the vote on two workers hanged in 1952, and whether he means Nasser by the minister under whose pressure he signed, as a newspaper explains (NAS-C006, contested). |
-| Fidel Castro | *50 testimonios urgentes* (Miami, Ediciones Universal, 1987) | A lawful copy would let the study weigh again a second report of violence by his own hand, beside the single one kept (CAS-C120, weak), and statements on blood taken from condemned men (CAS-C115, weak). |
+| Gamal Abdel Nasser | ʿAbd al-Latif al-Baghdadi, *Mudhakkirat* (Memoirs), 2 vols. (1977) | It was read once and given up over copyright. Put back, it lets the study weigh again the charge that Nasser had the explosions of March 1954 set off (NAS-C013, weak), and who proposed the reported killing plan of July 1952 (NAS-C084, weak). |
+| Gamal Abdel Nasser | Khalid Mohieddin, *Memories of a Revolution* (1995), in Arabic *Wa-l-an atakallam* (1992) | It was read once and given up over copyright. It could show in full how he describes Nasser's vote on two workers hanged in 1952, on which Baghdadi is reported to contradict him (NAS-C006, contested). |
+| Gamal Abdel Nasser | Muhammad Naguib, memoirs in Arabic, and his English *Egypt's Destiny* (1955) | The Arabic memoirs were read once and given up over copyright. Put back, they could show how he describes the vote on two workers hanged in 1952, and whether he means Nasser by the minister under whose pressure he signed, as a newspaper explains (NAS-C006, contested). |
+| Fidel Castro | *50 testimonios urgentes* (Miami, Ediciones Universal, 1987) | It was read once and given up over copyright. Put back, it lets the study weigh again a second report of violence by his own hand, beside the single one kept (CAS-C120, weak), and statements on blood taken from condemned men (CAS-C115, weak). |
 | Fidel Castro | *Le Monde*, late April 1971, on the arrest of Heberto Padilla | It could show whether the paper reported him as saying that he had ordered the poet's arrest himself, which the study knows only from a report of a report (CAS-C098, weak). |
 | Fidel Castro | Fidel Castro, the full letters from prison | They could show whether he examined a fault of his own in the years of insurgency, for which no text was found, and what surrounds his words on destroying factions (CAS-C012). |
 | Idi Amin | Henry Kyemba, *A State of Blood* (1977) | It could separate what he saw from what he heard, and so show on what ground he charges Amin with the deaths of Dora Bloch (AMI-C042, contested) and Archbishop Luwum (AMI-C046, unresolved). |

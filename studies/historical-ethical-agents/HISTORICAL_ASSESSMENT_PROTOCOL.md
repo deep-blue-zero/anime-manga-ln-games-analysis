@@ -17,7 +17,7 @@ canonical_home: studies/historical-ethical-agents/HISTORICAL_ASSESSMENT_PROTOCOL
 
 **This draft is not in force. Nobody may be screened, scored or corrected under it.** It proposes how an audited historical dossier could support a PACTRIH profile of a real person, what may be said about people whose evidence cannot support one, and how the eight inherited historical rows could be reassessed. To judge one person, read Sections 1 to 5 and 8, and Section 6 if the person has an old row.
 
-One part needs no scale, and the owner could allow it now: readings in words, under a [procedure of their own](HISTORICAL_READING_PROCEDURE.md). **The part with numbers is not ready for adoption.** The owner first has to supply three things:
+One part needs no scale: readings in words, under a [procedure of their own](HISTORICAL_READING_PROCEDURE.md). On 2 January 2027 the owner allowed them for two people first, Hitler and Ashoka ([D2](governance/OWNER_DECISIONS.md#d2-first-part-readings-in-words)). **The part with numbers is not ready for adoption.** The owner first has to supply three things:
 
 1. a reviewed text that says in words what separates low, middle and high readings on each axis ([D6](governance/OWNER_DECISIONS.md#d6-descriptions-of-the-levels));
 2. a rule for conduct that differs between groups of people ([D7](governance/OWNER_DECISIONS.md#d7-divided-conduct)); and
@@ -182,7 +182,7 @@ The adjudicator uses the parent's kinds of disagreement (`EVIDENTIARY`, `INTERPR
 
 After adjudication, each axis has a **credible span**: from the lowest to the highest value that either scorer or the adjudicator did not exclude. A span wider than three points reopens `H7` for that axis (three is a proposal, to be fixed before the trials). The screeners judge it again, and if two substantially different readings still fit the facts equally well, the profile receives no numbers.
 
-**Readings in words.** Everyone with a closed dossier can receive a reading of all seven axes in words, under a [procedure of its own](HISTORICAL_READING_PROCEDURE.md) and with its own packet. It needs no level descriptions and no ruling on D7 or D9. Numbers are added only to a complete profile. Ten of the 23 people have an axis without evidence, and for them the words are the result.
+**Readings in words.** Where the owner allows it, a person with a closed dossier can receive a reading of all seven axes in words, under a [procedure of its own](HISTORICAL_READING_PROCEDURE.md) and with its own packet. It needs no level descriptions and no ruling on D7 or D9. Numbers are added only to a complete profile. Ten of the 23 people have an axis without evidence, and for them the words are the result.
 
 Contexts of one model family are recorded as `SAME_MODEL_FAMILY`. Two such contexts reading identical bytes are close to two readings by one instrument. Their agreement is not validation, and it is not a cross-model result.
 
@@ -215,7 +215,7 @@ A difference of half a point is never described as a correction, whichever label
 
 If every difference lies `WITHIN_CREDIBLE_SPAN`, the proposal says first that the evidence allows the old vector too, and the owner weighs a documented profile against continuity. If the owner declines a new profile, the sealed vector stays on record as "sealed, not adopted" and is not shown in the atlas. A row is never replaced for the sake of change. The owner may choose another rule: an old row could be kept whole when the new evidence excludes none of its seven values. That favours continuity, and it lets numbers without recorded evidence decide what is published.
 
-If the owner declines a withdrawal, the row keeps its numbers and carries the label in [D8](governance/OWNER_DECISIONS.md#d8-inherited-rows-without-evidence).
+If the owner declines a withdrawal, the row keeps its numbers, and it carries the label in [D8](governance/OWNER_DECISIONS.md#d8-inherited-rows-without-evidence) if the owner has allowed that label by then.
 
 6. **Say what is unknown.** Every disposition says that the inherited row recorded neither period nor reasons. It also names the kind of difference, once for the row: source correction, difference of scope, expanded evidence, interpretive disagreement, difference of method, or legacy assertion without support. It is the last of these unless an old reason is recovered.
 7. **Do not reopen an axis** because the comparison is surprising. If a factual error is found after opening, all seven axes are judged again by new scorers and a new adjudicator, who see no old value, and the result gets a new seal.
@@ -269,10 +269,10 @@ A number attached to a real person can wrong the dead, their victims and their d
 
 Five rules go with it.
 
-1. Every profile, in numbers or in words, names the people harmed by the conduct that it cites and links to their testimony where it exists. It also says what kind of archive it rests on, such as recordings, state papers, printed books, inscriptions or later tradition.
+1. Every profile, in numbers or in words, names the people harmed by the conduct that it cites. Where testimony of theirs exists, the profile cites it. It also says what kind of archive it rests on, such as recordings, state papers, printed books, inscriptions or later tradition.
 2. No historical profile is described by a fictional neighbour or by the name of a cluster. The atlas does not compare R or I across kinds of archive, because recordings bring out more than books do.
 3. Each release names a public route by which any reader, including a relative or survivor, can challenge a claim. A challenge is answered from the sources and recorded.
-4. An inherited historical row with no recorded evidence is labelled as such, whatever is decided about scoring ([D8](governance/OWNER_DECISIONS.md#d8-inherited-rows-without-evidence)).
+4. An inherited historical row with no recorded evidence is to be labelled as such, whatever is decided about scoring. The owner put this off on 2 January 2027 ([D8](governance/OWNER_DECISIONS.md#d8-inherited-rows-without-evidence)), so for now no row has the label.
 5. A grade of evidence is never shown beside a name without the words that it grades the evidence and not the person.
 
 ## 9. Records and release

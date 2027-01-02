@@ -5,23 +5,23 @@ artifact_type: assessment_protocol
 scope: READINGS_IN_WORDS_WITHOUT_NUMBERS
 generation: HEA-V1
 version: "0.5"
-status: draft_noncurrent
+status: active_provisional
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: studies/historical-ethical-agents/HISTORICAL_READING_PROCEDURE.md
 ---
 
-# Readings in words (draft for the owner's decision)
+# Readings in words (allowed for two people first)
 
-**This draft is not in force, and no reading of a real person has been written.** The owner can allow it without deciding anything about numbers ([D2](governance/OWNER_DECISIONS.md#d2-first-part-readings-in-words)). An earlier form was tried on an invented person, and the text was then written again under repaired rules. The [report](governance/READING_DRY_RUN.md) shows what went wrong, what was changed, and what a reading looks like.
+**On 2 January 2027 the owner allowed readings in words of two people first, Hitler and Ashoka** ([D2](governance/OWNER_DECISIONS.md#d2-first-part-readings-in-words)). For anyone else this procedure is not in force. The permission decides nothing about numbers. An earlier form was tried on an invented person, and the text was then written again under repaired rules. The [report](governance/READING_DRY_RUN.md) shows what went wrong, what was changed, and what a reading looks like.
 
 ## 1. What a reading is
 
 A reading in words describes what the evidence shows of a person's conduct on the seven PACTRIH questions. It has no numbers, no verdict and no word of level, and it ranks the person against nobody. It needs no scale and no ruling on the open questions in [D7](governance/OWNER_DECISIONS.md#d7-divided-conduct) and [D9](governance/OWNER_DECISIONS.md#d9-three-questions-of-meaning), because it says where they arise and leaves them open.
 
-Everyone with a closed dossier can receive one. For a person who cannot receive numbers it is the only result. It becomes file 07 of the dossier.
+Everyone with a closed dossier could receive one, if the owner allows it. For a person who cannot receive numbers it is the only result. It becomes file 07 of the dossier.
 
 ## 2. Who writes it
 

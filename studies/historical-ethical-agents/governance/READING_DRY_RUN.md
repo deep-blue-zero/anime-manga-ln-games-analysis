@@ -14,7 +14,7 @@ canonical_home: studies/historical-ethical-agents/governance/READING_DRY_RUN.md
 
 # Trial of the reading procedure on an invented person
 
-**The person, the country, the events and every source below are invented.** The [procedure](../HISTORICAL_READING_PROCEDURE.md) is a draft for the owner, and no reading of a real person has been written. This page says how the trial went, what it changed, and what came out of it.
+**The person, the country, the events and every source below are invented.** When this page was written, the [procedure](../HISTORICAL_READING_PROCEDURE.md) was a draft for the owner, and no reading of a real person existed. This page says how the trial went, what it changed, and what came out of it.
 
 ## 1. What was done
 
@@ -59,7 +59,7 @@ The context that had settled the two readings wrote this text again under the ch
 
 ### Emrik Dessard, Warden of Ostrell, 211 to 223: a reading in words
 
-**The person, the country and every source are invented. This is an example of a procedure that is not in force.**
+**The person, the country and every source are invented. This is an example of a procedure that was not in force when the text was written.**
 
 > This reading describes documented conduct under seven headings. It does not measure guilt, suffering or human worth. Recognition shown to some people does not offset its denial to others. Where no words of the people harmed were found, the reading says so first. It was written by separate sessions of one language model. No historian has reviewed it.
 

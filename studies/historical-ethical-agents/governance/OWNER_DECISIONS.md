@@ -14,20 +14,20 @@ canonical_home: studies/historical-ethical-agents/governance/OWNER_DECISIONS.md
 
 # Decisions for the owner
 
-The research needs none of these decisions, and none has been taken. The first eight can be taken now. The other five matter only if real people are to receive PACTRIH scores, and they can wait.
+On 2 January 2027 the owner answered eight of the fourteen questions listed below. Five answers follow the recommendation, one goes further than it (D10), and two questions are put off. The other six are open: whether real people should receive PACTRIH scores at all, and five that matter only if they should. Nobody is scored.
 
-**Now**
+**Answered on 2 January 2027**
 
-| ID | Question | Recommended | Status | What waits for it |
+| ID | Question | Recommended | Status | What follows |
 | --- | --- | --- | --- | --- |
-| D1 | Does the study get a folder and a branch of its own? | Yes | `OPEN` | Publication |
-| D4 | May the study be published on GitHub? | Yes | `OPEN` | Publication |
-| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `OPEN` | The merge |
-| D8 | Are the eight inherited rows labelled as having no recorded evidence? | Yes | `OPEN` | Nothing |
-| D2, first part | May people be described in words on the seven questions, without scores? | Yes, two people first | `OPEN` | Every such reading |
-| D10 | Which copies of works in copyright may support a claim? | Keep the rule now in use | `OPEN` | Nothing, but a stricter rule should come before D4 |
-| D11 | May the dossiers be used to test other models, and will someone outside check them? | Yes to both | `OPEN` | The comparison of language models |
-| D12 | Are all claims checked once more now? | No. Those of a person are checked before they are used | `OPEN` | Nothing, but a yes should come before D4 |
+| D1 | Does the study get a folder and a branch of its own? | Yes | `ACCEPTED` | The names stay as they are |
+| D4 | May the study be published on GitHub? | Yes | `ACCEPTED` | One draft PR |
+| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `ACCEPTED` | PR #1298, which is merged before the study |
+| D8 | Are the eight inherited rows labelled as having no recorded evidence? | Yes | `DEFERRED` | The rows stay as they are, without a label |
+| D2, first part | May people be described in words on the seven questions, without scores? | Yes, two people first | `ACCEPTED` | Hitler and Ashoka are described first |
+| D10 | Which copies of works in copyright may support a claim? | Keep the rule then in use | `DECIDED`, otherwise than recommended | Any copy open to everyone may support a claim that cites the work, books on private uploads included. Evidence given up under the older rule may return |
+| D11 | May the dossiers be used to test other models, and will someone outside check them? | Yes to both | `DEFERRED` | No dossier may serve as a test case, and nobody outside is asked |
+| D12 | Are all claims checked once more now? | No. Those of a person are checked before they are used | `ACCEPTED` | The claims on Hitler and Ashoka are tested first |
 
 **Only for scores**
 
@@ -40,15 +40,21 @@ The research needs none of these decisions, and none has been taken. The first e
 | D2, second part | Is the draft protocol for scores adopted? | Not yet | `OPEN` |
 | D3 | May schemas, tools and atlas be changed to hold historical records? | When the scoring trials have passed | `OPEN` |
 
-## To be decided now
+## Answered on 2 January 2027
+
+The answer stands first in each section. Below it is the question as it was put to the owner.
 
 ### D1. Home and slug
+
+**Answer:** yes.
 
 **Recommended:** the folder `studies/historical-ethical-agents/` with a branch of the same name. A yes accepts the proposed registry entry in `.repository/study-registry.json`. Research without scores can then be merged without the rules for score releases. Another name would cost a renamed folder and a new path in the head of every file.
 
 **Alternative:** a folder inside the PACTRIH study. It needs no registry entry. But the scheduled PACTRIH assessor works on that study's branch, and only one of the two could proceed at a time. The folder also could not have its own hold against scoring.
 
 ### D4. Publication
+
+**Answer:** yes, for what is finished on the day of the push. Later additions, the readings in words above all, are pushed only when the owner has agreed to them.
 
 **What a yes does.** The work is pushed to `studies/historical-ethical-agents` and offered as one draft PR, which only the owner can release for merging. The repository is public, so everybody can read the study from the moment of the push. It contains no score.
 
@@ -60,15 +66,21 @@ The research needs none of these decisions, and none has been taken. The first e
 
 ### D5. Character agents
 
+**Answer:** yes. The line is proposed in PR #1298.
+
 The study's entry page carries a hold that keeps the PACTRIH assessor and the reconstruction evaluator away. It does not bind the character discovery agent, which searches `studies/` for characters. **Recommended:** one line in that agent's policy that excludes this folder, because its subjects are real people. It is a small PR of its own, and it has to be merged before the study. Without it the agent may enter real people in the character registry, and the entries would have to be withdrawn.
 
 ### D8. Inherited rows without evidence
+
+**Answer:** put off. The rows stay on display as they are.
 
 Lincoln, Amin, Hitler, Deng, Thatcher, Nasser, Johnson and Castro have scores on public display that record no evidence, period or reasons. **Recommended:** label them in the atlas, for example: "Inherited estimate. No evidence, period or reasons were recorded for these numbers." This decides nothing about future scores. A yes here also authorizes the small change to the atlas, which is part of D3.
 
 A stronger step would leave the eight rows out of comparisons, map and clusters until they are reassessed. Other profiles would then move on the map, so it would need a release of its own.
 
 ### D2, first part: readings in words
+
+**Answer:** yes, Hitler and Ashoka first. The owner reads both texts before anything else is described.
 
 A *reading in words* describes a person without scores. Where one period of a life has the best evidence, as with Lincoln's presidency, it covers only that period. For each of the seven questions it says what the person did, to whom and under what pressure, what they had been told, where occasions differ or sources disagree, and what no record shows. It uses no word of level, praise or blame about the person, Hitler included, and ranks the person against nobody. It needs no scale and none of the decisions D3, D6, D7 and D9. The rules are in a short [procedure](../HISTORICAL_READING_PROCEDURE.md).
 
@@ -80,13 +92,17 @@ A *reading in words* describes a person without scores. Where one period of a li
 
 ### D10. Works in copyright
 
-The study reads only what is open to everyone. Some open copies were put online by private people without a sign of permission.
+**Answer:** a book that a private person has put online may support a claim, as long as the claim cites it. This is the third option below, with the duty to cite added. The rule is in [Section 12 of the method](../HISTORICAL_RESEARCH_METHOD.md#12-source-access-storage-and-rights). Its conditions are the study's own: the copy is open to everyone and does not come from a shadow library (a site that exists to share books without leave); a copy from a library, a publisher or the holder of the rights comes first; a private scan is checked before it is used; and a privately uploaded book is cited with the name of the site and without a link.
+
+**What follows.** Claims that had been moved, narrowed or taken out under the older rule can have their evidence back, above all those on Nasser, whose record had become milder without it. Each passage is read again first, and a reader who did not write the change tests it. Books that were left unopened for the same reason may now be read too. That would be new research, and the [expansion plan](EXPANSION_PLAN.md#5-sources-that-would-add-most) lists the most useful ones.
+
+**The question as it was put.** The study reads only what is open to everyone. Some open copies were put online by private people without a sign of permission.
 
 | Option | Rule | Cost |
 | --- | --- | --- |
 | Stricter | No such copy is used, whether book, article or translation | More testimony would be lost, press articles included |
-| **Now in use, recommended** | A book in copyright on a private upload supports no claim. An article is cited from its publisher where that copy is open. Otherwise a copy elsewhere may be cited, and the entry says so | Books and articles are treated differently. Several dossiers lost claims or audit findings, among them testimony from memoirs |
-| Looser | Any public copy may be read, and the entry says what it is | Findings would rest on copies made without leave |
+| **In use until then, recommended** | A book in copyright on a private upload supports no claim. An article is cited from its publisher where that copy is open. Otherwise a copy elsewhere may be cited, and the entry says so | Books and articles are treated differently. Several dossiers lost claims or audit findings, among them testimony from memoirs |
+| **Looser, chosen by the owner** | Any public copy may be read, and the entry says what it is | Findings would rest on copies made without leave |
 
 One exception can be reversed by itself. Jules Bloch's *Les inscriptions d'Asoka* (Paris 1950) stays, although the copy is a private upload, because Bloch died in 1953 and the French term has run out. It may still be protected elsewhere, and no claim rests on it alone. The record of changes still holds short quotations from copies that were given up, because it says what was removed. The rule is a working convention and not legal advice.
 
@@ -94,11 +110,15 @@ If the owner prefers the stricter rule, it should be chosen before D4. Afterward
 
 ### D11. Later tests and outside readers
 
+**Answer:** put off. Until the owner takes this up again, no dossier serves as a test case, and the files go on saying that no person has checked them.
+
 **As test cases.** A planned study compares how families of language models apply the PACTRIH rubric, and it needs historical cases. **Recommended:** allow it to use the dossiers, always marked as exposed: all 23 people helped to shape the method, so none is a genuine unseen test. The [handoff](../CROSS_MODEL_HANDOFF.md) says what each can still test. Without a yes none may be used.
 
 **Outside readers.** Language models of one family wrote every file and made every check, so they may share blind spots that no check of theirs can show. **Recommended:** let an outside reader whom the owner finds, a specialist or a model of another family, compare twenty central claims from each of the seven [tranches](../CURRENT_STATE_AND_CORPUS_MAP.md#tranches) with their sources, 140 in all. If the owner finds nobody, the files go on saying that no person has checked them.
 
 ### D12. A further round of checks
+
+**Answer:** as recommended, the first option below.
 
 In the second random test 8 of 69 claims would still have misled a reader. That is 12 in a hundred, and the study allows ten ([tests of the checks](TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). By the rule fixed beforehand the owner decides what comes next.
 
@@ -113,7 +133,7 @@ In the second random test 8 of 69 claims would still have misled a reader. That 
 
 ## Only if real people are to receive scores
 
-**The first question is whether real people should receive scores at all.** The study recommends no answer yet. The question can wait until the owner has read the first two readings in words, and until then the eight inherited rows keep their numbers with the label of D8. The commission asks for scores, and the drafts are written for that. After a no, the five decisions below need no answer, except D3 if readings in words are to stand in the atlas. The eight inherited rows then keep their numbers with the label of D8, unless the owner takes them down.
+**The first question is whether real people should receive scores at all.** The study recommends no answer yet. The question can wait until the owner has read the first two readings in words, and until then the eight inherited rows stay as they are. Their label was put off (D8). The commission asks for scores, and the drafts are written for that. After a no, the five decisions below need no answer, except D3 if readings in words are to stand in the atlas. The eight inherited rows then keep their numbers, with or without the label of D8, unless the owner takes them down.
 
 - **For scores:** the eight rows would get recorded evidence, be replaced, or be withdrawn. People could be compared question by question with each other and, once characters follow the same rule (D7), with characters.
 - **Against:** ten of the 23 cannot receive one under the draft. Those who can are mostly rulers with large archives. A number can wrong the dead and their victims as it cannot wrong a character. And each test of the draft rules so far has found serious faults.

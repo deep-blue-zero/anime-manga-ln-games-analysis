@@ -306,7 +306,7 @@ Distance has several sides, and they do not move together.
 
 **Private letters.** In two letters of April 1961, one known in single lines, Arendt sorted the people in and around the court in Jerusalem by origin, with contempt, in the dossier's word, for those from the East. Nothing of the kind was found in her printed report, and in May, amid contempt for the country, she wrote well of army and police (ARE-C108). Such words show what she thought, not how she treated the people meant. People whose letters are lost look milder by comparison (MQ-12).
 
-**Archives.** Besides the reasons in Section 2, a gap can mean that nobody may look, as with Castro's private papers. Fifteen sources on Nasser, memoirs of fellow officers among them, had been read only in private uploads. Under the study's rule on copyright fourteen of them were replaced by lawful ones or given up, and of the fifteenth only state papers that it prints were kept. The record became milder. That is a result of what could be read lawfully and not a finding about him.
+**Archives.** Besides the reasons in Section 2, a gap can mean that nobody may look, as with Castro's private papers. Fifteen sources on Nasser, memoirs of fellow officers among them, had been read only in private uploads. Under the rule on copyright that was then in force, fourteen of them were replaced or given up, and of the fifteenth only state papers that it prints were kept. The record became milder. That was a result of the rule and not a finding about him. On 2 January 2027 the owner allowed such copies ([D10](governance/OWNER_DECISIONS.md#d10-works-in-copyright)). The evidence has not been put back yet, so what this comparison says of Nasser still rests on the milder record.
 
 ## 7. How stable the readings were
 

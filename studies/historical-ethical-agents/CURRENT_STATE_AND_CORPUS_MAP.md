@@ -28,7 +28,7 @@ This study researches 23 real people, political leaders and thinkers from Zhou C
 
 | To | Read |
 | --- | --- |
-| Decide what only the owner can decide | [Owner decisions](governance/OWNER_DECISIONS.md) |
+| See what the owner has decided, and what is open | [Owner decisions](governance/OWNER_DECISIONS.md) |
 | See who is covered, and open a dossier | [Research matrix](RESEARCH_MATRIX.md) |
 | See what the dossiers show when they are read together | [Comparison](HISTORICAL_COMPARISON.md) |
 | Know what could happen to the eight inherited rows | [Legacy register](LEGACY_REVIEW_REGISTER.md) |
@@ -36,13 +36,13 @@ This study researches 23 real people, political leaders and thinkers from Zhou C
 | Understand how sources are read | [Research method](HISTORICAL_RESEARCH_METHOD.md) |
 | Know where evidence is kept and what depends on what | [Architecture](HISTORICAL_SYNTHESIS_ARCHITECTURE.md) |
 | Review the proposed scoring rules (draft, not in force) | [Assessment protocol](HISTORICAL_ASSESSMENT_PROTOCOL.md), with two [rules in full](governance/PROPOSED_SCORING_RULES.md) |
-| See how a person could be described without numbers (draft, not in force) | [Reading procedure](HISTORICAL_READING_PROCEDURE.md), and a [dry run on an invented person](governance/READING_DRY_RUN.md) |
+| See how a person is described without numbers (allowed for two people first) | [Reading procedure](HISTORICAL_READING_PROCEDURE.md), and a [dry run on an invented person](governance/READING_DRY_RUN.md) |
 | Follow open problems in the constructs | [Method questions](governance/METHOD_QUESTIONS.md) |
 | Read what separate reviews found wrong with the method | [First](governance/METHOD_REVIEW_01.md) and [second review](governance/METHOD_REVIEW_02.md), with the [first](governance/METHOD_REVIEW_01_RESPONSE.md) and [second response](governance/METHOD_REVIEW_02_RESPONSE.md) |
 | Read how the draft rules did on invented cases | [First](governance/METHOD_REVIEW_03.md), [second](governance/METHOD_REVIEW_04.md) and [third trial](governance/METHOD_REVIEW_05.md), each with an answer beside it |
 | See how reliable the checks of the dossiers are | [Tests of the checks](governance/TESTS_OF_THE_CHECKS.md) |
 | Look up how the 23 names were fixed | [Names](governance/NAMES.md) |
-| Use a dossier as a test case for other models | [Handoff](CROSS_MODEL_HANDOFF.md) |
+| See what the dossiers could test in other models (put off, so none may be used now) | [Handoff](CROSS_MODEL_HANDOFF.md) |
 | Choose later people, or keep the corpus current | [Expansion and continuity](governance/EXPANSION_PLAN.md) |
 | Find identities, units and links to inherited rows | [Subject registry](registry/subjects.jsonl) |
 
@@ -62,6 +62,7 @@ project_initialization:
 historical_research:
   state: active
   basis: owner commission of 2026-12-30
+  readings_in_words: ALLOWED_FOR_TWO_PEOPLE_FIRST
   assessment_protocol: DRAFT_NOT_ADOPTED
   formal_screening_or_scoring: NOT_AUTHORIZED
 ```
@@ -87,9 +88,12 @@ All 23 people shaped the method while it was being used. None can be presented a
 | Item | State |
 | --- | --- |
 | Dossiers | 23 of 23 closed. Every dossier was audited and checked by contexts that had not written it. All of them belong to one family of language models |
-| Errors that are left | On 1 January 2027 a random sample found that 14 of 69 claims would have misled a reader. Every monograph was then read whole beside its ledger and its sources, and 2,501 changes were entered. In a second sample, drawn after that, it was still 8 of 69, and the study allows one in ten. What the sample showed is corrected, but the rest of the corpus probably holds faults at about the same rate ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Whether to check further is for the owner to decide ([D12](governance/OWNER_DECISIONS.md#d12-a-further-round-of-checks)) |
-| Method and architecture | Research method 1.11, architecture 1.2. Two separate reviews and three trials of the wording on invented cases, all answered |
-| Assessment protocol | Draft 0.11, not in force. Readings in words have a draft procedure of their own and need only the owner's word (D2). Numbers need decisions D6, D7 and D9, and then scoring trials on invented cases |
+| Errors that are left | On 1 January 2027 a random sample found that 14 of 69 claims would have misled a reader. Every monograph was then read whole beside its ledger and its sources, and 2,501 changes were entered. In a second sample, drawn after that, it was still 8 of 69, and the study allows one in ten. What the sample showed is corrected, but the rest of the corpus probably holds faults at about the same rate ([tests of the checks](governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). There is no further full round. The claims on a person are tested before that person is described or scored ([D12](governance/OWNER_DECISIONS.md#d12-a-further-round-of-checks)) |
+| Method and architecture | Research method 1.12, architecture 1.2. Two separate reviews and three trials of the wording on invented cases, all answered |
+| Assessment protocol | Draft 0.11, not in force. Readings in words have a procedure of their own, which the owner has allowed for two people first (D2). Numbers need decisions D6, D7 and D9, and then scoring trials on invented cases |
 | Screening and scores | None. No inherited value was known to anyone who researched, wrote or audited a dossier. On 1 January 2027, after the dossier on Hitler was closed, the owner told the integrator the values of Hitler's row; since then the integrator has entered 20 changes of wording in the monograph on him, 13 in his files after the first random test, 173 after the whole reading and 10 after the second test, which others had worded and judged. Its own words there are half a sentence in one ledger entry (HIT-C066), taken from the monograph, and notes on these checks. Readers who knew no value compared the changed wording, and no grade changed ([register](LEGACY_REVIEW_REGISTER.md)) |
-| Next, by the owner | [Eight decisions can be taken now](governance/OWNER_DECISIONS.md): D1, D4 and D5 to publish and merge the study, D8 to label the inherited rows, the first part of D2 to allow readings in words, D10 on copies of works in copyright, D11 on later tests and outside readers, and D12 on a further round of checks. The others matter only if scores are wanted |
-| Next, once decided | Readings in words; if scores are wanted, then scoring trials on invented cases, the inherited rows, and others whose evidence allows a score ([order of work](governance/EXPANSION_PLAN.md#4-keeping-the-corpus-sound)) |
+| Evidence given up over copyright | Claims on Nasser, Castro, Deng and Thatcher had lost evidence, and seven findings of the audit on Amin had been left out in whole or part, because the evidence had been read in books that private persons had put online. On 2 January 2027 the owner allowed such books as long as they are cited ([D10](governance/OWNER_DECISIONS.md#d10-works-in-copyright)). None of it has been put back yet. A dossier stands without this evidence until the dossier itself says that it is back, and until then the record of Nasser is milder than the sources |
+| Publication | One draft PR from the branch `studies/historical-ethical-agents`. PR #1298, which keeps the character discovery agent out of this folder, has to be merged before it |
+| Next, by the study | The evidence given up over copyright is read again and put back. The claims on Hitler and Ashoka are tested at their sources, and then the two are described in words. None of this is pushed until the owner has agreed to it, and the two texts only after the owner has read them |
+| Next, by the owner | Merge PR #1298 and then this study, and read the two texts when they are ready. On 2 January 2027 the owner [answered eight questions](governance/OWNER_DECISIONS.md) and put two of them off: a label for the inherited rows (D8), and test cases and outside readers (D11). The others matter only if scores are wanted |
+| Next, if scores are wanted | Scoring trials on invented cases, then the inherited rows, then others whose evidence allows a score ([order of work](governance/EXPANSION_PLAN.md#4-keeping-the-corpus-sound)) |

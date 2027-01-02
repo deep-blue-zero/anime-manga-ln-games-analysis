@@ -33,7 +33,7 @@ The corpus exists to support ethical comparison that a historian or philosopher 
 | `HISTORICAL_RESEARCH_METHOD.md` | How sources are read and claims are made | Versioned |
 | `HISTORICAL_SYNTHESIS_ARCHITECTURE.md` | This document | Versioned |
 | `HISTORICAL_ASSESSMENT_PROTOCOL.md` | Eligibility, independent scoring and correction. Draft until adopted | Versioned |
-| `HISTORICAL_READING_PROCEDURE.md` | How a person is described on the seven questions without numbers. Draft until the owner allows it | Versioned |
+| `HISTORICAL_READING_PROCEDURE.md` | How a person is described on the seven questions without numbers. Allowed for two people first | Versioned |
 | `HISTORICAL_COMPARISON.md` | What the dossiers show when they are read together. No scores and no ranking | Written once all dossiers are closed |
 | `registry/subjects.jsonl` | One line per person: names, dates, units considered, link to an inherited dataset row, stage reached | Mutable; IDs permanent |
 | `governance/OWNER_DECISIONS.md` | Decisions only the owner can make, with consequences | Mutable |
@@ -95,7 +95,7 @@ source basis ──> readings + ledger ──> independent audit ──> monogra
 - The audit begins before the auditor sees the readings, as the method's Section 9 requires.
 - A monograph is written from audited claims. A claim added while it is written is marked `NOT_AUDITED` in the ledger, and with a dagger in the monograph, until a check has opened it.
 - A dossier can be published before anyone is scored, and may never lead to a score.
-- A reading in words (file 07) can follow a closed dossier as soon as the owner allows it. It does not wait for what numbers need: descriptions of the levels, trials, and changes to the PACTRIH tools.
+- A reading in words (file 07) can follow a closed dossier where the owner allows it. It does not wait for what numbers need: descriptions of the levels, trials, and changes to the PACTRIH tools.
 - Cross-subject comparison waits until the dossiers it uses are closed.
 
 ## 5. Reading contract
@@ -113,7 +113,7 @@ The repository lets a project start only when a method, an architecture, an entr
 | Synthesis | `DEEP_SYNTHESIS` | Files 05–06, ledger corrections | The same |
 | Closing check, and each further check | `SUBSTANTIVE_ANALYSIS` | A new part at the end of file 04, with corrections in the other files | The same |
 | Sorter of the corrections, two readers of file 06, two editorial readers, readers who test claims before they are used | `SUBSTANTIVE_ANALYSIS` | As Sections 9 and 14 of the method say | The same |
-| Source-rights repair | `SUBSTANTIVE_ANALYSIS` | Moves claims to lawful copies or takes them out. A new reader then tests every changed claim | The same |
+| Source-rights repair | `SUBSTANTIVE_ANALYSIS` | Until 2 January 2027 it took claims off books that private persons had put online. Since then it puts that evidence back after reading it again. A new reader then tests every changed claim | The same |
 | Screeners, packet checker, scorers, adjudicator | `PREMIUM_QUALITY_FIRST` | As the assessment protocol says. None of them has worked on that person or on that protocol before | As that protocol says |
 | Integrator | `DEEP_SYNTHESIS` | Method, registry, matrix, cross-subject questions, acceptance | The old numbers of the eight inherited rows, until independent judgments are sealed. It has been told those of row 95, so another context prepares that packet ([register](LEGACY_REVIEW_REGISTER.md)) |
 
@@ -150,7 +150,7 @@ Section 2 says where each finding stands. An ambiguity in a construct, noted in 
 
 - **PACTRIH assessor.** The entrypoint declares an evaluation hold over the whole study, so its queue leaves these subjects out. Its protocol also excludes historical people. It must not ingest these files.
 - **Reconstruction evaluator.** The same hold applies.
-- **Character discovery agent.** A hold does not affect discovery, and these people are not characters. The owner is asked to exclude the root ([decision D5](governance/OWNER_DECISIONS.md#d5-character-agents)).
+- **Character discovery agent.** A hold does not affect discovery, and these people are not characters. The owner agreed on 2 January 2027 to exclude the root, which takes one line in that agent's policy ([decision D5](governance/OWNER_DECISIONS.md#d5-character-agents)).
 - **Shared-rubric project.** Its drafts are not read or used here. Construct questions go to [method questions](governance/METHOD_QUESTIONS.md), marked with the subjects that exposed them, so those subjects are not later presented as unseen test cases.
 
 ## 11. Amendment
