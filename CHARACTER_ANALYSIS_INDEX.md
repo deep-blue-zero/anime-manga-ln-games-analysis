@@ -70,7 +70,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
 | [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 23 |
-| [`the-eternal-zero`](characters/index/the-eternal-zero.md) | 10 |
+| [`the-eternal-zero`](characters/index/the-eternal-zero.md) | 12 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`the-rose-of-versailles`](characters/index/the-rose-of-versailles.md) | 11 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
@@ -109,6 +109,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Airi](characters/index/project-sekai.md#airi) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:airi@game` | — |
 | [Aisha Greyrat](characters/index/mushoku-tensei.md#aisha) | Japanese light-novel continuity | `mushoku-tensei:aisha@light-novel` | — |
 | [Aisha Kanbatta](characters/index/birdie-wing.md#aisha-kanbatta) | Birdie Wing television anime | `birdie-wing:aisha-kanbatta@television-anime` | アイシャ・カンバッタ |
+| [Aizawa Kaiha](characters/index/the-eternal-zero.md#aizawa-kaiha) | Japanese manga | `the-eternal-zero:aizawa-kaiha@manga` | 愛澤海波; あいざわ かいは |
 | [Aizawa Shota](characters/index/my-hero-academia.md#aizawa-shota) | My Hero Academia manga | `my-hero-academia:aizawa-shota@manga` | — |
 | [Akagiri Hibana](characters/index/idol-x-idol-story.md#hibana-akagiri) | IDOL x IDOL STORY! Japanese manga | `idol-x-idol-story:hibana-akagiri@japanese-manga` | 赤桐火花; Akagiri Hibana |
 | [Akari](characters/index/yuru-camp.md#akari) | Japanese manga | `yuru-camp:akari@manga` | チビイヌ子; あかり |
@@ -1205,6 +1206,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Takagaki Kaede](characters/index/the-idolmaster.md#takagaki-kaede) | Cinderella Girls mobile games | `the-idolmaster:takagaki-kaede@cinderella-girls-mobile-games` | — |
 | [Takane Yasuko](characters/index/fx-fighter-kurumi-chan.md#takane-yasuko) | Japanese manga | `fx-fighter-kurumi-chan:takane-yasuko@manga` | 高根やす子; Takane Yasuko; FX堕天使あふぃちゃん; あふぃちゃん |
 | [Takao](characters/index/azur-lane.md#takao) | Azur Lane mobile game | `azur-lane:takao@mobile-game` | — |
+| [Takayama Ryuji](characters/index/the-eternal-zero.md#takayama-ryuji) | Japanese manga | `the-eternal-zero:takayama-ryuji@manga` | 高山隆司; たかやま りゅうじ |
 | [Takeda](characters/index/ntr-netsuzou-trap.md#takeda) | Japanese manga mainline | `ntr-netsuzou-trap:takeda@manga` | — |
 | [Takeda Miho](characters/index/idoly-pride.md#takeda-miho) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:takeda-miho@v2-cross-media` | — |
 | [Takei](characters/index/tomozaki.md#takei) | Bottom-Tier Character Tomozaki light novel | `tomozaki:takei@light-novel` | 竹井 |

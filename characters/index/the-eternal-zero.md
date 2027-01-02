@@ -6,6 +6,32 @@ Reviewed analysis subjects in the `the-eternal-zero` namespace of the [Character
 
 ## Reviewed entries
 
+<a id="aizawa-kaiha"></a>
+
+### Aizawa Kaiha
+
+- Entity ID: `the-eternal-zero:aizawa-kaiha`
+- Entity aliases:
+  - 愛澤海波 (ja, ORIGINAL_SCRIPT) — As printed in the pages.
+  - あいざわ かいは (ja, SPELLING) — Kana reading from printed ruby, V02 c11 i0086, as recorded in the person ledger identity row.
+
+#### Subject: Japanese manga
+
+- Analysis subject ID: `the-eternal-zero:aizawa-kaiha@manga`
+- Series: `the-eternal-zero`
+- Continuity: `the-eternal-zero-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-readings`: MANGA VOLUME V02, V03, V04; continuity `the-eternal-zero-manga`
+- Reviewed current evidence:
+  - [`person-ledger` — People and relationship ledger: ETZ-P0034](../../series/the-eternal-zero/ETZ_PERSON_RELATIONSHIP_LEDGER.md)
+  - [`reading-v02` — Volume 02 deep reading: Aizawa Kaiha](../../series/the-eternal-zero/readings/ETZ_V02_DEEP_READING.md)
+  - [`reading-v03` — Volume 03 deep reading: Aizawa Kaiha](../../series/the-eternal-zero/readings/ETZ_V03_DEEP_READING.md)
+  - [`reading-v04` — Volume 04 deep reading: Aizawa Kaiha](../../series/the-eternal-zero/readings/ETZ_V04_DEEP_READING.md)
+
 <a id="hasegawa-umeo"></a>
 
 ### Hasegawa Umeo
@@ -240,6 +266,31 @@ Reviewed analysis subjects in the `the-eternal-zero` namespace of the [Character
   - [`reading-v03` — Volume 03 deep reading: Saeki Kentaro](../../series/the-eternal-zero/readings/ETZ_V03_DEEP_READING.md)
   - [`reading-v04` — Volume 04 deep reading: Saeki Kentaro](../../series/the-eternal-zero/readings/ETZ_V04_DEEP_READING.md)
   - [`reading-v05` — Volume 05 deep reading: Saeki Kentaro](../../series/the-eternal-zero/readings/ETZ_V05_DEEP_READING.md)
+
+<a id="takayama-ryuji"></a>
+
+### Takayama Ryuji
+
+- Entity ID: `the-eternal-zero:takayama-ryuji`
+- Entity aliases:
+  - 高山隆司 (ja, ORIGINAL_SCRIPT) — As printed in the pages.
+  - たかやま りゅうじ (ja, SPELLING) — Kana reading from printed ruby, V03 c17 i0032, as recorded in the person ledger identity row.
+
+#### Subject: Japanese manga
+
+- Analysis subject ID: `the-eternal-zero:takayama-ryuji@manga`
+- Series: `the-eternal-zero`
+- Continuity: `the-eternal-zero-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-readings`: MANGA VOLUME V03, V04; continuity `the-eternal-zero-manga`
+- Reviewed current evidence:
+  - [`person-ledger` — People and relationship ledger: ETZ-P0016](../../series/the-eternal-zero/ETZ_PERSON_RELATIONSHIP_LEDGER.md)
+  - [`reading-v03` — Volume 03 deep reading: Takayama Ryuji](../../series/the-eternal-zero/readings/ETZ_V03_DEEP_READING.md)
+  - [`reading-v04` — Volume 04 deep reading: Takayama Ryuji](../../series/the-eternal-zero/readings/ETZ_V04_DEEP_READING.md)
 
 <a id="living-grandfather"></a>
 
