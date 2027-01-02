@@ -49,6 +49,12 @@ AUTHORITY_KEYS = {
     "superseded_by",
     "do_not_use_as_current_authority",
 }
+# Projects whose subjects are real people. Automation made for fictional
+# characters skips them: nobody in them is enrolled, reconstructed or scored, and
+# none of their files is evidence about a character. They remain analytical
+# projects for everything else, such as routing, authority and validation. The
+# rule is specified in ``characters/README.md``, "Real people".
+REAL_PEOPLE_ROOTS = ("studies/historical-ethical-agents/",)
 ANALYTICAL_DIMENSIONS = {
     "BEHAVIOR",
     "PSYCHOLOGY",
@@ -268,7 +274,7 @@ def evidence_set_digest(entries: Sequence[Mapping[str, Any]]) -> tuple[str, byte
             validate_anchor(anchor)
         if not isinstance(path, str):
             raise DomainError(f"evidence entry {index}: repository_path is not a string")
-        validate_evidence_path(path)
+        validate_character_evidence_path(path)
         key = (subject, evidence_id)
         if key in seen:
             raise DomainError(f"duplicate evidence identity: {subject}#{evidence_id}")
@@ -316,6 +322,20 @@ def validate_repository_path(path: str, roots: tuple[str, ...] | None = None) ->
 
 def validate_evidence_path(path: str) -> None:
     validate_repository_path(path, ("series/", "studies/"))
+
+
+def concerns_real_people(path: str) -> bool:
+    """Whether a path belongs to a project that character automation must skip."""
+
+    return path.startswith(REAL_PEOPLE_ROOTS)
+
+
+def validate_character_evidence_path(path: str) -> None:
+    """An evidence path that may also support a claim about a fictional character."""
+
+    validate_evidence_path(path)
+    if concerns_real_people(path):
+        raise DomainError(f"{path}: a study of real people is never evidence about a character")
 
 
 def validate_anchor(anchor: str) -> None:
@@ -1095,7 +1115,7 @@ def validate_discovery_records(
             try:
                 if not isinstance(path, str):
                     raise DomainError("repository_path is not a string")
-                validate_evidence_path(path)
+                validate_character_evidence_path(path)
             except DomainError as exc:
                 errors.append(f"{item_label}: {exc}")
                 path = None

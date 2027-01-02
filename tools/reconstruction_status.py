@@ -38,6 +38,7 @@ from character_index_core import (
     DomainError,
     GitSnapshot,
     ReconstructionEvaluation,
+    concerns_real_people,
     coverage_projection,
     discovery_commit_snapshot,
     evaluate_reconstruction_assessments,
@@ -507,7 +508,8 @@ def evidence_gaps(
     Superseded, historical and draft candidates are only counted. A third
     list, ``partially_cited``, names the files the row cites only at anchors,
     so a reviewer can check whether the rest of the file also bears on the
-    subject. Lists put files with more reasons first, then more mentions.
+    subject. Projects about real people are never scanned. Lists put files
+    with more reasons first, then more mentions.
 
     Mentions, links and names find candidates; they never establish that a
     file is about the subject, that it is reviewed analysis, or that it should
@@ -538,6 +540,8 @@ def evidence_gaps(
     markdown: dict[str, list[str]] = {}
     for path in sorted(snapshot.entries, key=lambda value: value.encode("utf-8")):
         entry = snapshot.entries[path]
+        if concerns_real_people(path):
+            continue
         if path.startswith(("series/", "studies/")) and path.endswith(".md") and entry.qualifies_as_evidence:
             parts = path.split("/")
             if len(parts) >= 3:
