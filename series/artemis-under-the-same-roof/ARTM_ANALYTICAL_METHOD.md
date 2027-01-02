@@ -23,7 +23,7 @@ The source is the Japanese collected edition of 屋根の下のアルテミス, 
 
 This method analyzes the supplied collected volume. It does not import any adaptation, translation, magazine or app serialization, retailer or publisher description, or web synopsis. None of those was checked for existence or content. Where an analyst has encountered any of them, they disclose that exposure before each unit and test their reading against it as a contamination risk, not as evidence.
 
-The [architecture](ARTM_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, a bound witness, owner confirmation that the copy's recorded access scope permits the use, verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
+The [architecture](ARTM_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, a bound witness, owner confirmation that the copy's recorded access scope permits the use (given on 2026-12-12 for the retained volume 1 copy; ARTM-SRC-03 in the [source inventory](ARTM_SOURCE_INVENTORY.md)), verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
 
 ## Title, genre and allusion discipline
 

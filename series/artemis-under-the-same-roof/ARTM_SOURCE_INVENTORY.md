@@ -26,13 +26,17 @@ The audit records no publisher field from the package itself, no imprint or labe
 
 ## Recorded access scope
 
-The audit records the copy's access scope as a retailer **free-volume** grant, verified on 2026-11-17 with a recorded expiry of 2026-11-18 (end of day, Japan time). This bootstrap does not assess what that scope permits after its expiry or whether continued analytical use of the retained copy falls within it. That is a source-domain question for the owner. Until the owner confirms it, the witness cannot advance beyond IDENTITY_BOUND, and no admission may be requested.
+The audit records the copy's access scope as a retailer **free-volume** grant, verified on 2026-11-17 with a recorded expiry of 2026-11-18 (end of day, Japan time). The 2026-12-11 bootstrap did not assess what that scope permits after its expiry or whether continued analytical use of the retained copy falls within it. It left that source-domain question to the owner: until the owner confirmed it, the witness could not advance beyond IDENTITY_BOUND and no admission could be requested.
+
+On 2026-12-12 the owner confirmed that the retained copy of volume 1 (ARTM-JP-V01-W01) may be used for a future authorized reading. ARTM-SRC-03 is therefore satisfied (event ARTM-SRC-E02). The 2026-11-18 grant end stays as historical provenance: the confirmation is not a renewal of that grant, covers only this retained copy and says nothing about any other copy. It is not binding, admission, inspection or run authorization. The witness stays LISTED; once an authorized operator binds it, this confirmation supplies the access-scope basis for ACCESS_SCOPE_CONFIRMED, while inspection-route verification, admission and any run still need their own evidence and authorization. No EPUB was opened for this update.
+
+The repository's CI reviewer stated on the bootstrap pull request (PR 871) that the retained EPUB's Drive checksum had been verified against the recorded manifest. That is the reviewer's statement; this update did not re-verify it, and the checksum itself stays in the governed evidence plane.
 
 ## Witness rows
 
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
-| ARTM-JP-V01-W01 | Main | V01 | Japanese tankobon EPUB (retailer free-volume access scope) | LISTED | NONE / NONE |
+| ARTM-JP-V01-W01 | Main | V01 | Japanese tankobon EPUB (retailer free-volume access scope, ended 2026-11-18; retained-copy use owner-confirmed 2026-12-12) | LISTED | NONE / NONE |
 
 Volume 1 is the only supplied volume, not a claim about the series' extent, current volume count or completion. Whether later volumes exist was not checked. A later volume would need its own acquisition in the source domain, a new witness row and its own access verification.
 
@@ -50,7 +54,7 @@ Private source IDs, hashes, paths, retailer identifiers, access records and rece
 |---|---|---|
 | ARTM-SRC-01 | One package listed, content unreviewed | No narrative or completeness claim |
 | ARTM-SRC-02 | Immutable witness binding, image order and chapter map pending | Bind the alias, actual spine order and chapter crosswalk |
-| ARTM-SRC-03 | Free-volume access scope recorded, expiry 2026-11-18 passed | Owner confirms whether the retained copy may be used before any admission |
+| ARTM-SRC-03 | SATISFIED 2026-12-12: owner confirmed the retained copy may be used for a future authorized reading; free-volume grant end (2026-11-18) kept as historical provenance, not renewed | Covers only the retained ARTM-JP-V01-W01 copy; not binding, admission or run authorization; any other copy needs its own access verification |
 | ARTM-SRC-04 | Layout and colour unverified | Verify pages, spreads and colour inserts before any form claim |
 | ARTM-SRC-05 | Apparatus unclassified | Separate covers, inserts, introductions, afterwords, notices and previews, with spoiler horizons |
 | ARTM-SRC-06 | Single supplied volume; series extent unchecked | No series-level trajectory or completion claim; later volumes need new witnesses |
@@ -67,5 +71,6 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | Event | Date | Transition | Basis |
 |---|---|---|---|
 | ARTM-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-11-16 audit manifest, 2026-11-17 propagation manifest and live folder listing |
+| ARTM-SRC-E02 | 2026-12-12 | ARTM-SRC-03: free-volume scope recorded, expiry passed, owner confirmation pending → SATISFIED by owner confirmation of retained-copy use; witness stays LISTED, nothing admitted or inspected | Owner's confirmation of 2026-12-12, recorded 2027-01-02; CI reviewer's PR 871 checksum statement noted, not re-verified; no EPUB opened |
 
 No source lock, page map or reading exists.

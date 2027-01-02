@@ -25,11 +25,11 @@ Delivered: entrypoint, method, architecture, source inventory, person/relationsh
 Distinct design choices:
 
 - One source lane with a single supplied volume; longitudinal claims are bounded to the volume 1 horizon and forecasts beyond it stay untestable until a later witness is admitted.
-- The recorded free-volume access scope, whose window ended on 2026-11-18, is a separate gate: the owner confirms whether the retained copy may be used before any admission.
+- The recorded free-volume access scope, whose window ended on 2026-11-18, is a separate gate: the owner confirms whether the retained copy may be used before any admission. The owner gave that confirmation on 2026-12-12 for a future authorized reading, and the gate is recorded as satisfied at ARTM-SRC-03 in the [source inventory](ARTM_SOURCE_INVENTORY.md). The grant end stays as historical provenance; the confirmation is not a renewal and covers no other copy, and admission remains a separate, unmade decision.
 - The title's cohabitation cue and its mythological name are held as hypotheses. A shared-space situation class and allusion records exist so the first reading can confirm or retire them from located evidence.
 - Comic or symbolic rendering is a presentation channel, not literal or clinical state evidence.
 - Genre convention, outside synopses, previews and any adaptation are named as the main contamination risks, with an exposure disclosure and checkpoint test.
 
 Receiver checks: full files and bytes, current governance drift, source and access-scope boundary, authority and initiation fields, links and exact author preflight. The auditor should test for genre or mythological assumptions in the design, overreach from rendering to psychology, loss of substantial argument in ledgers, and any statement about people or plot. None is asserted beyond the title.
 
-Pending: owner confirmation of the access scope, independent semantic review of this foundation, immutable source and layout verification, any owner-authorized run, actual model or testing evidence, and the repository audit and integration.
+Pending: independent semantic review of this foundation, immutable source and layout verification, any owner-authorized run, actual model or testing evidence, and the repository audit and integration. Owner confirmation of the access scope, pending at bootstrap, was given on 2026-12-12 (ARTM-SRC-03).
