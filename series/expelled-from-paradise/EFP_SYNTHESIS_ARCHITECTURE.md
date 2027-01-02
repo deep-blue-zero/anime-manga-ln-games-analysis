@@ -4,7 +4,7 @@ series: expelled-from-paradise
 artifact_id: EFP_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: EFP-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL two-lane prose-novel longitudinal architecture and derived-use contract"
 source_boundary: "Japanese prose-novel lanes M0 (mission.0) and R2 (2.0): import and Drive propagation metadata verified; no narrative admitted or inspected"
@@ -23,7 +23,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 EFP-G1 is the single project at `series/expelled-from-paradise/`, routed by [the current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). It pairs [the analytical method](EFP_ANALYTICAL_METHOD.md) with this architecture; no earlier architecture exists or is superseded.
 
-The source is two Japanese prose novels sharing the title element 楽園追放: 楽園追放 mission.0 (lane M0) and 楽園追放2.0 楽園残響―Godspeed You― (lane R2). None has been inspected. The supplied records carry no creator or publisher; general knowledge, not checked here, names different authors for the two books and describes them as tie-ins set before and after a 2014 animated film that is not supplied. The intended corpus explains character decisions and development, directed relationships, who knows what and when, the setting's claimed and demonstrated rules (including any life as data, embodiment and artificial minds the prose establishes), how each novel relates to the other, how the narration discloses and withholds, ordinary life alongside crisis, and Latin-script, katakana and ruby typography and Japanese register, without importing the film, outside summaries or genre expectation, and without letting either novel fill the other's gaps.
+The source is two Japanese prose novels sharing the title element 楽園追放: 楽園追放 mission.0 (lane M0) and 楽園追放2.0 楽園残響―Godspeed You― (lane R2). None has been inspected. The supplied records carry no creator or publisher. Public bibliography (EFP-SRC-E02 in the source inventory) credits the published works to different authors and describes M0 as the official prequel and R2 as the official sequel novel of the 2014 animated film, which is not supplied; the publication relation is M0 → the unsupplied film → R2. The intended corpus explains character decisions and development, directed relationships, who knows what and when, the setting's claimed and demonstrated rules (including any life as data, embodiment and artificial minds the prose establishes), how each novel relates to the other, how the narration discloses and withholds, ordinary life alongside crisis, and Latin-script, katakana and ruby typography and Japanese register, without importing the film, outside summaries or genre expectation, and without letting either novel fill the other's gaps.
 
 The titles and the general-knowledge premise suggest a science-fiction story about a virtual society, embodiment and leaving a paradise. This architecture is designed to serve such a premise if the text bears it out and to be revised at the first-unit review if it does not (§8).
 
@@ -31,9 +31,9 @@ Canonical authority is INITIAL procedure only. No literary finding, character mo
 
 ## 2. Evidence topology and artifact homes
 
-The [source inventory](EFP_SOURCE_INVENTORY.md) owns two witness aliases in two lanes, the lane-order control, witness verification, edition questions and source gaps. Each novel is a prospective primary witness for its own lane after authorized admission. Paratext (covers, title pages, tables of contents, epigraphs, any illustrations, afterwords, commentaries, publisher material) stays component-specific. The film, other adaptations, translations, other editions, outside summaries and audio are excluded; a further edition, lane or medium would need new witness rows and a comparison gate before any merged claim.
+The [source inventory](EFP_SOURCE_INVENTORY.md) owns two witness aliases in two lanes, the public bibliography and the publication-level lane-order control, witness and edition verification, edition questions and source gaps. Each novel is a prospective primary witness for its own lane after authorized admission. Paratext (covers, title pages, tables of contents, epigraphs, any illustrations, afterwords, commentaries, publisher material) stays component-specific. The film, other adaptations, translations, other editions, outside summaries and audio are excluded; a further edition, lane or medium would need new witness rows and a comparison gate before any merged claim.
 
-The two lanes are separate works, not volumes of one. Evidence stays attributed to its lane. A cross-lane claim (that a person, place, term, rule or event in one novel corresponds to one in the other) is a correspondence claim with its own support in both lanes, recorded in the continuity records and tested at the cross-lane continuity gate (§6). Neither lane supplies, corrects or resolves the other's evidence.
+The two lanes are separate works, not volumes of one. By publication they stand on either side of the unsupplied film, so they are not two consecutive complete witnesses of one story either. Evidence stays attributed to its lane. A cross-lane claim (that a person, place, term, rule or event in one novel corresponds to one in the other) is a correspondence claim with its own support in both lanes, recorded in the continuity records and tested at the cross-lane continuity gate (§6). Neither lane supplies, corrects or resolves the other's evidence.
 
 Day-one homes: method, architecture, source inventory, [person/relationship ledger](EFP_PERSON_RELATIONSHIP_LEDGER.md), [world, continuity and narration ledger](EFP_WORLD_CONTINUITY_AND_NARRATION_LEDGER.md), [claim ledger](EFP_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](EFP_BOOTSTRAP_REVIEW.md) and routing descriptor.
 
@@ -46,7 +46,7 @@ Future `readings/` holds each novel's full argument. `checkpoints/` freezes actu
 | Duty | Implementation |
 |---|---|
 | 5.1 Scope/authority | §1 and entrypoint; no narrative or run authority inferred |
-| 5.2 Source model | §2 and source inventory; two separately gated lanes, title-numbering lane order as a control, paratext classes, excluded film/adaptation/translation/summary |
+| 5.2 Source model | §2 and source inventory; two separately gated lanes, publication-level lane order (M0 → unsupplied film → R2) as a control, edition bound at inspection, paratext classes, excluded film/adaptation/translation/summary |
 | 5.3 Sequential output | Method complete-novel contract; full prose plus every cumulative home; required [current-unit story synopsis](EFP_ANALYTICAL_METHOD.md#current-unit-story-synopsis) |
 | 5.4 Infrastructure | Person, world/continuity/narration and claim ledgers with typed schemas and history |
 | 5.5 Character/relationships | §5 and reconstruction §7 |
@@ -118,10 +118,10 @@ Production order: source binding and authorized OPEN run → M0 reading with syn
 | Gate | Acceptance condition |
 |---|---|
 | Bootstrap | Source-specific pair, controls and schemas; CLOSED, no run |
-| Admission | Exact witness, verified lane order and ordered spine map, adequate Japanese text route with ruby and script preserved, owner scope and OPEN state |
+| Admission | Exact witness with its edition bound from the colophon and apparatus, lane order confirmed against the bound editions (publication relation already recorded at EFP-SRC-E02), ordered spine map, adequate Japanese text route with ruby and script preserved, owner scope and OPEN state |
 | Unit completion | Full causal, narrational and counterreading prose, section coverage, presupposition records, required updates, framing-gate flags and exit freeze |
 | First-unit architecture review | Premise, genre, setting, narrative mode and narrator, chapter grammar of the locator, script and ruby handling and paratext classes checked against the first accepted novel; world-rule, embodiment and presupposition homes confirmed, revised or retired with a recorded reason |
-| Cross-lane continuity | Before the second novel is admitted: entering horizon from the first lane recorded as analyst knowledge only; correspondence and divergence schemas confirmed. After it: every cross-lane identity, term, rule and event correspondence supported in both lanes; divergences and silences recorded, not harmonized; no evidence moved between lanes |
+| Cross-lane continuity | The publication relation is M0 → the unsupplied 2014 film → R2, not two consecutive complete witnesses: the first lane's exit is not the second lane's entering state, the second lane's references to the intervening film are presupposition records, and no gap between the lanes is bridged from the film, its novelization or memory. The publishers' prequel and sequel descriptions establish no story chronology, cross-lane identity or continuity, and no continuity is identified with any later film. Before the second novel is admitted: entering horizon from the first lane recorded as analyst knowledge only; correspondence and divergence schemas confirmed. After it: every cross-lane identity, term, rule and event correspondence supported in both lanes; divergences and silences recorded, not harmonized; no evidence moved between lanes |
 | Presupposition audit | Every presupposed item listed with its lane, wording and disposition (established in the same lane, corresponded in the other lane, or UNRESOLVED_AT_BOUNDARY); none filled from the film or memory |
 | Age and sensitive-content framing | Ages recorded only as stated; every flagged occurrence recorded at framing level only, reported to the owner and absent from any description, scenario, model or example |
 | Sequential completion | Actual authorized coverage of both supplied novels; not a franchise-completion claim |
@@ -161,6 +161,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2027-01-02 | INITIAL two-lane prose-novel architecture; each novel a separately gated lane with a cross-lane continuity gate; narration, disclosure and cross-lane responsibilities mandatory; world-rule, embodiment and presupposition homes conditional on first-unit review; age and sensitive-content framing gate; film and outside summaries excluded; no narrative claims |
+| 1.1 | 2027-01-02 | Lane order rests on public bibliography (EFP-SRC-E02): publication relation M0 → unsupplied 2014 film → R2, not two consecutive complete witnesses; edition bound at admission; cross-lane gate bars bridging the film gap and identifies no continuity with a later film; name evidence routed through handoff §15.2 in the method and person ledger; media NOVEL, lock CLOSED and all other gates unchanged |
 
 ## 9. Execution and retrieval
 

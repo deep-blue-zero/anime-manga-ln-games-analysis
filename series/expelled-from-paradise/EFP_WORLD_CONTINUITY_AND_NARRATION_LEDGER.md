@@ -62,7 +62,7 @@ Append consequential records within the accepted novel transaction. Reclassify w
 | EFP-SA-001 | No prose section, paratext or image of either lane inspected | NOT_INSPECTED | Actual mapped TEXT and STILL_IMAGE inspection |
 | EFP-SA-002 | Premise, setting, setting rules and genre unverified | NOT_ASSESSED | First-unit review confirms, revises or retires the world-rule and placement schemas |
 | EFP-SA-003 | Narrative mode and narrator of each lane unverified | NOT_ASSESSED | Narration segments recorded from the first admitted unit; each lane described on its own terms |
-| EFP-SA-004 | The two novels' relation to each other and to the unsupplied film unverified | NOT_ASSESSED | Cross-lane continuity gate before and after the second admission; presupposition audit at source completion |
+| EFP-SA-004 | The two novels' narrative relation to each other and to the unsupplied film unverified; publication relation M0 → unsupplied 2014 film → R2 recorded at EFP-SRC-E02 | NOT_ASSESSED | Cross-lane continuity gate before and after the second admission; no gap bridged across the film; presupposition audit at source completion |
 | EFP-SA-005 | Script, ruby, dash and exact code-point preservation in the inspection route unverified | NOT_ASSESSED | Verify before any wording, script, ruby or typography claim |
 | EFP-SA-006 | Layout, illustrations and image-rendered text unverified; M0's larger package unexplained | NOT_ASSESSED | Classify spine members and resources before any paratext or image claim |
 | EFP-SA-007 | Film, other adaptations, translations and summaries not admitted | SOURCE_SCOPE_LIMIT | No external rule, event or edition-variant claim; any expansion separately governed |
@@ -70,3 +70,4 @@ Append consequential records within the accepted novel transaction. Reclassify w
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | EFP-SH-001 | 2027-01-02 | Initialized world-rule, placement, presupposition, cross-lane continuity, disclosure, narration, script/ruby, typography, paratext and pattern schemas | No rule, presupposition, continuity, disclosure, narration or form finding |
+| EFP-SH-002 | 2027-01-02 | EFP-SA-004 notes the publication relation from public bibliography (EFP-SRC-E02) | Narrative relation still NOT_ASSESSED; no continuity finding |

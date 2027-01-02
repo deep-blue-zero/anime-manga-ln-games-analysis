@@ -20,7 +20,7 @@ do_not_use_as_current_authority: false
 |---|---|
 | Claims / questions / predictions | 0 / 0 / 0 |
 | Admitted source horizon | NONE |
-| Lane order verified | NO (title numbering only) |
+| Lane order verified | PUBLICATION LEVEL ONLY (EFP-SRC-E02: M0 → unsupplied 2014 film → R2); held editions, story chronology and cross-lane identity unverified |
 | Cross-lane claims | 0 |
 | Film, adaptation, translation or summary claims | OUT_OF_SCOPE |
 
@@ -42,4 +42,4 @@ No literary rows exist.
 
 A rule, embodiment, continuity, presupposition, disclosure or narration inference names the lane and witness and links the relevant records plus the full argument. A narrator's or machine's account is not direct world or mind evidence; keep alternatives. The film, outside summaries, genre expectation, the other lane and the titles' wording cannot silently enter claims.
 
-Append material changes with the accepted novel, never automatic confirmations. A warrant summary is retrieval, not replacement prose. Before synthesis, reconcile names, lanes, cross-lane correspondences, knowledge, embodiment, directionality, narrator attribution, world-rule layers, presupposition dispositions, question dispositions and counterexamples. A changed central premise, or a verified lane order that differs from the title numbering, triggers review of dependent arguments, while earlier freezes keep their historical scope.
+Append material changes with the accepted novel, never automatic confirmations. A warrant summary is retrieval, not replacement prose. Before synthesis, reconcile names, lanes, cross-lane correspondences, knowledge, embodiment, directionality, narrator attribution, world-rule layers, presupposition dispositions, question dispositions and counterexamples. A changed central premise, or bound editions or a story chronology that depart from the recorded publication relation, triggers review of dependent arguments, while earlier freezes keep their historical scope.
