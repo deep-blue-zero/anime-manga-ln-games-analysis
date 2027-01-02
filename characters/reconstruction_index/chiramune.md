@@ -153,7 +153,7 @@ Recorded assessments of subjects in the `chiramune` namespace of the [Character 
 
 #### Assessment `chiramune-misaki-nagisa-light-novel-monograph-v09-5-reading-20261228-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `chiramune:misaki-nagisa`
 - Scope: continuity `chiramune-light-novel`
 - Source boundary: Both REVIEWED items curated on Misaki Nagisa's discovery row at basis\_commit, read in full: the cumulative character monograph through Volume 09.5 \(series/chiramune/04 Character Analysis/Misaki Nagisa/CHIRAMUNE\_MISAKI\_CHARACTER\_MONOGRAPH.md, active\_provisional, generation V0.1, mutable\_active\) and section 3 of the Volume 09.5 supplemental reading, on the chapter 波打ち際の青 \(canonical\). Neither carries the literary-evidence marker. The monograph integrates that chapter, so for the adolescent material the two are one line of evidence. The adult material rests on the monograph alone. The monograph's boundary is the Japanese main Volumes 01-09 and the narrative supplements through Volume 09.5; for her adult conduct it cites V04, V06.5, V07, V08 and V09.5. Sections 5 and 9 of the V09.5 reading, other volume readings and the sport synthesis are not curated on her row; they were read only to look for conflicts and to bound gaps, and no claim rests on them. The evaluator inspected no primary source.
@@ -161,7 +161,7 @@ Recorded assessments of subjects in the `chiramune` namespace of the [Character 
 - Basis commit: `5e926ac52eda9de26a468f977c07079cf3a86dba`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `1685906e85e0099414bf1ed7bd2c66889d6715c4cd597a36d7c99764c6ffa65e`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `CROSS_SCENARIO` condition: Adult: a captain or strong player has been deciding for teammates in secret, for a good end. Expect her to name the method as the fault, even where the diagnosis is right, and return the decision to the team \(V04 p-0025\#p0088-p0100\). Moderate to low confidence; one scene.
   - `CROSS_SCENARIO` condition: Adult: one player outgrows a partner who wants reassurance. Expect her to keep the partner's role, refuse to slow the stronger player, and tell the partner to find a weapon of her own \(V08 p-0013\#p0927-p1105, p-0015\#p0002-p0187\). Moderate to low confidence; one pair of players.
@@ -194,6 +194,7 @@ Recorded assessments of subjects in the `chiramune` namespace of the [Character 
 - Evidence at basis commit:
   - [`chiramune:misaki-nagisa@light-novel#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5e926ac52eda9de26a468f977c07079cf3a86dba/series/chiramune/04%20Character%20Analysis/Misaki%20Nagisa/CHIRAMUNE_MISAKI_CHARACTER_MONOGRAPH.md)
   - [`chiramune:misaki-nagisa@light-novel#v09-5-reading-chapter-1`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5e926ac52eda9de26a468f977c07079cf3a86dba/series/chiramune/02%20Sequential%20Readings/CHIRAMUNE_V09_5_SUPPLEMENTAL_READING.md#3-chapter-1--%E6%B3%A2%E6%89%93%E3%81%A1%E9%9A%9B%E3%81%AE%E9%9D%92)
+- Stale reason: reconstruction\_status.py work-queue at main c8f0ffa24d625549975c78c6eda52deec9f9a10f reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1270 \(character discovery, merged at 01f0b566290aa5390440f5e8bbbf59e4b06aa594\) added the reviewed evidence item v09-5-reading-chapter-3 to the discovery row of chiramune:misaki-nagisa@light-novel and extended its coverage. The cited evidence is not disputed, but the assessment no longer covers the subject's curated evidence. The claims remain historical at basis\_commit, and the subject returns for reassessment.
 
 ### Subject `chiramune:nazuna-ayase@light-novel`
 

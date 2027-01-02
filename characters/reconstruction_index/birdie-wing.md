@@ -894,7 +894,7 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 
 #### Assessment `birdie-wing-reika-shikishima-television-anime-monograph-20261228-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `birdie-wing:reika-shikishima`
 - Scope: continuity `birdie-wing-television-anime`
 - Source boundary: The one REVIEWED item curated on Reika Shikishima's discovery row at basis\_commit, read in full: the canonical character monograph \(series/birdie-wing/synthesis/characters/BW\_REIKA\_SHIKISHIMA\_CHARACTER\_MONOGRAPH.md, version 1.0, complete authority quartet, no literary-evidence marker\). Its boundary is the 25 admitted episodes of the Japanese television anime, BW-E01-BW-E25. It finds her on screen only in BW-E17, BW-E19, BW-E20 and BW-E24, and in one spoken report in BW-E25. Its behavioral profile states that it is not a reconstruction model and has not been tested, and its confidence labels were not adopted. The episode readings and the project ledgers are not curated on her row; passages on her were read only to look for conflicts and to bound gaps, and no claim rests on them. The evaluator inspected no primary source.
@@ -902,7 +902,7 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 - Basis commit: `5e926ac52eda9de26a468f977c07079cf3a86dba`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `f163ded25e9b1e3314d8151baa8677333e0fea4a9564821690a051e0662125c8`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: State the stage and the listener: family talk \(BW-E19\), tournament day and press \(BW-E20\), or the day of the missed cut \(BW-E24\).
   - `DIALOGUE` condition: To Amane: plain, warm and teasing, with 雨音 and casual feminine endings. To the press: です/ます, credit to the winner and no excuses. To a rival: friendly, with ちゃん.
@@ -935,6 +935,7 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
   - `unsampled-life` (evidence gap): Her parents and siblings, exact kinship with Amane's mother, start as a professional, coach, friends, home, tastes and romantic life are not shown, nor is any meeting with a sponsor.
 - Evidence at basis commit:
   - [`birdie-wing:reika-shikishima@television-anime#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5e926ac52eda9de26a468f977c07079cf3a86dba/series/birdie-wing/synthesis/characters/BW_REIKA_SHIKISHIMA_CHARACTER_MONOGRAPH.md)
+- Stale reason: reconstruction\_status.py work-queue at main c8f0ffa24d625549975c78c6eda52deec9f9a10f reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1270 \(character discovery, merged at 01f0b566290aa5390440f5e8bbbf59e4b06aa594\) added the reviewed evidence items character-relationship-ledger, reading-bw-e19 and reading-bw-e20 to the discovery row of birdie-wing:reika-shikishima@television-anime and extended its coverage. The cited evidence is not disputed, but the assessment no longer covers the subject's curated evidence. The claims remain historical at basis\_commit, and the subject returns for reassessment.
 
 ### Subject `birdie-wing:reiya-amuro@television-anime`
 

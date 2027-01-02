@@ -171,7 +171,7 @@ Recorded assessments of subjects in the `attack-on-titan` namespace of the [Char
 
 #### Assessment `attack-on-titan-hange-zoe-manga-command-ledgers-volume-readings-20261228-02`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `attack-on-titan:hange-zoe`
 - Scope: continuity `attack-on-titan-manga`
 - Source boundary: The fifteen REVIEWED items curated on attack-on-titan:hange-zoe@manga at basis\_commit, in every section or row that names Hange. Under series/attack-on-titan/: the canonical synthesis of Levi, Erwin and Hange \(04 Specialist Synthesis/AOT\_08\_LEVI\_ERWIN\_HANGE\_COMMAND\_SACRIFICE\_AND\_SUCCESSION.md, 'AOT\_08'\); the canonical volume readings of V19, V21, V27, V28, V32 and V33, for their Hange passages only; the canonical frozen prediction register, cited at section 9; and six active\_provisional ledgers: behavior and decisions \(BD\), relationship-conditioned behavior \(RB\), Japanese voice, model readiness, everyday life \(EL\), and the prospective adjudication ledger. Under studies/: section 6 of the active\_provisional PACTRIH dossier. New since the predecessor: the dossier, the everyday-life ledger and the six readings. All Attack on Titan items are one project's work on one reading of the Japanese volumes V01-V34, and AOT\_08 and the ledgers were built from the volume readings, so the readings let claims be traced to scenes but are not a second witness. The dossier derives from AOT\_08 and three readings without new page inspection; its scores were not adopted. Written manga only, no anime. The evaluator inspected no primary source.
@@ -179,7 +179,7 @@ Recorded assessments of subjects in the `attack-on-titan` namespace of the [Char
 - Basis commit: `9689e146a68edfda1cc7e16caf74025b789d088d`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `f02c400ae12b6e3f629d8d2391acfe604efc636b2593454b69fade220819e197`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative lines only, never quotation, at a named state from V19 to V33.
   - `DIALOGUE` condition: Technical explanation or command to comrades: show, name, then state the limits and what is not yet known.
@@ -233,6 +233,7 @@ Recorded assessments of subjects in the `attack-on-titan` namespace of the [Char
   - [`attack-on-titan:hange-zoe@manga#aot-v33-deep-reading`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9689e146a68edfda1cc7e16caf74025b789d088d/series/attack-on-titan/02%20Sequential%20Readings/AOT_V33_DEEP_READING.md)
   - [`attack-on-titan:hange-zoe@manga#pactrih-v13-ethical-assessment`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9689e146a68edfda1cc7e16caf74025b789d088d/studies/pactrih-ethical-topology/audits/ASSESSMENTS_COMMAND_AND_HEROES.md#6-hange-zo%C3%AB-command-arc)
 - Supersedes: `attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01`
+- Stale reason: reconstruction\_status.py work-queue at main c8f0ffa24d625549975c78c6eda52deec9f9a10f reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1270 \(character discovery, merged at 01f0b566290aa5390440f5e8bbbf59e4b06aa594\) added the reviewed evidence items aot-v22-deep-reading, aot-v29-deep-reading and aot-v31-deep-reading to the discovery row of attack-on-titan:hange-zoe@manga and extended its coverage. The cited evidence is not disputed, but the assessment no longer covers the subject's curated evidence. The claims remain historical at basis\_commit, and the subject returns for reassessment.
 
 <a id="attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01"></a>
 
