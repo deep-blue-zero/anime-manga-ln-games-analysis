@@ -1365,6 +1365,22 @@
       "catalog_note": "post-cutover Git-native analytical root; source witnesses remain outside Git unless separately admitted through the governed evidence boundary."
     },
     {
+      "series_id": "rebel-robotica",
+      "stable_slug": "rebel-robotica",
+      "canonical_title": "RE:BEL ROBOTICA / レベルロボチカ",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/rebel-robotica/",
+      "canonical_entrypoint": "series/rebel-robotica/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_REBEL_ROBOTICA_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for RE:BEL ROBOTICA―レベルロボチカ― and the separately authored RE:BEL ROBOTICA 0, held as two gated prose lanes, analyzing character decisions and development, directed relationships, narration and focalization, the setting's claimed and demonstrated rules including any machines or artificial persons the prose establishes, Japanese register and title wordplay, and illustrations as bounded paratext, without importing adaptations, translations, outside summaries or the title's wording as source evidence."
+    },
+    {
       "series_id": "redo-of-healer",
       "stable_slug": "redo-of-healer",
       "canonical_title": "Redo of Healer",
