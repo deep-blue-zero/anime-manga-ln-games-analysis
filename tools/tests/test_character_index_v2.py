@@ -145,6 +145,42 @@ def record(
     }
 
 
+class RealPeopleTests(unittest.TestCase):
+    """Studies of real people are no source for the character registry."""
+
+    DOSSIER = "studies/historical-ethical-agents/subjects/a-person/05_MONOGRAPH.md"
+    OTHER_STUDY = "studies/historical-ethical-agents-in-fiction/05_MONOGRAPH.md"
+
+    def errors(self, path: str, *, included: bool) -> list[str]:
+        return validate_discovery_records(
+            [record("example:alice@anime", evidence_path=path, included=included)],
+            {"series": [{"series_id": "example"}]},
+            snapshot=snapshot((path, authority_bytes())),
+        )
+
+    def test_a_row_cannot_cite_a_study_of_real_people(self):
+        for included in (True, False):
+            self.assertTrue(any("real people" in error for error in self.errors(self.DOSSIER, included=included)))
+
+    def test_only_the_listed_folder_is_excluded(self):
+        self.assertEqual(self.errors(self.OTHER_STUDY, included=True), [])
+
+    def test_an_evidence_set_cannot_hold_one(self):
+        entry = {"analysis_subject_id": "example:alice@anime", "evidence_id": "profile", "anchor": None,
+                 "artifact_sha256": "0" * 64, "repository_path": self.DOSSIER}
+        with self.assertRaisesRegex(DomainError, "real people"):
+            evidence_set_digest([entry])
+        evidence_set_digest([{**entry, "repository_path": self.OTHER_STUDY}])
+
+    def test_the_study_keeps_its_own_authority_metadata(self):
+        new = self.DOSSIER.replace("05_MONOGRAPH", "05_MONOGRAPH_V2")
+        old_data = authority_bytes("superseded").replace(b"series/example/NEXT.md", new.encode())
+        new_data = authority_bytes().replace(b"supersedes: []", f"supersedes: [{self.DOSSIER}]".encode())
+        graph = AuthorityGraph(snapshot((self.DOSSIER, old_data), (new, new_data)))
+        self.assertEqual(graph.errors, [])
+        self.assertTrue(graph.current_eligible(new))
+
+
 class LiveCurationTests(unittest.TestCase):
     def candidate(self, series_id="blue-archive"):
         evidence_path = f"series/{series_id}/ANALYSIS.md"
