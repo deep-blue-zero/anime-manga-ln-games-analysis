@@ -20,7 +20,7 @@ do_not_use_as_current_authority: false
 
 | Control | Current state | Limit |
 |---|---|---|
-| Author, edition, genre and standalone status verified | NONE | Transliterated author string and general-knowledge identification only |
+| Author, edition, genre and standalone status verified | NONE for the held copy | Transliterated author string in the manifests; the published work's bibliography and LIGHT_NOVEL media from the publisher's catalog (source inventory TNW-SRC-E02); genre and standalone status unchecked |
 | Setting-rule records | 0 | No claimed or demonstrated rule recorded |
 | Time/season records | 0 | No story time, season or chronology finding; the title's unending winter is paratext only |
 | Reality-frame records | 0 | No scene classified as waking, dream, memory or other |
@@ -60,9 +60,9 @@ Quote status is EXACT_VERIFIED/WORKING_TRANSCRIPTION/PARAPHRASE. Text extraction
 
 Every claim separates what the text depicts, what the narrator, a speaker or a document asserts and what the analyst infers. A rule stated by one character or by the narrator is that voice's account; it becomes DEMONSTRATED only when a depicted event shows it operating, and general only when demonstrations and checked exceptions support it. LABEL records an in-world name for a place, practice, season or phenomenon without implying a mechanism. A statement that time is stopped or repeating, or that winter does not end, is a setting-rule proposition like any other. A scene's frame is recorded as the text marks it; an undetermined frame stays UNDETERMINED until the text settles it, and events inside a dream, memory or imagined scene join waking states only through an accepted placement or an explicit connection in the text. A clue receives prospective credit only if it was flagged in a freeze made before the disclosure; otherwise it is RETROSPECTIVE. Narrated withholding is a disclosure choice, not an event. The title never gives a textual occurrence its meaning. Patterns start only after recurrence; a familiar genre device or lyrical habit may be routine design rather than meaning specific to this work.
 
-A content flag records that material exists and how the text frames it, nothing more. Raising one stops work on that sequence until the owner directs otherwise; the flag's disposition is appended, never overwritten.
+A content flag records that material exists and how the text frames it, nothing more. Raising one stops work on that sequence until the owner directs otherwise; the flag's disposition is appended, never overwritten. An owner disposition is permissible disposition only under [topology §9.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration): it settles whether and within what permissible scope the sequence is handled, and is never a waiver of the method's [age and minor-safety gate](TNW_ANALYTICAL_METHOD.md#age-and-minor-safety-gate) or its FRAMING_ONLY level, nor of a runtime, platform or model safety refusal, which stops the affected operation under that section and is recorded as a hold, not lifted by the disposition.
 
-Append consequential records within the accepted unit transaction. Reclassify with `revision_id | prior_record | date | old/new | reason/source_basis | affected_claims`, keeping the original description. A changed witness or extraction route invalidates unverified wording, ruby and typography claims until mapped. At each checkpoint, test whether an outside summary, the author's other books, the general-knowledge author identification, genre expectation or the title's wording has shaped any rule, time, frame, disclosure, narration or imagery claim, reread setting-rule, time/season, frame, disclosure and narration records at their own horizons, confirm age-gate compliance, and downgrade what the text does not support.
+Append consequential records within the accepted unit transaction. Reclassify with `revision_id | prior_record | date | old/new | reason/source_basis | affected_claims`, keeping the original description. A changed witness or extraction route invalidates unverified wording, ruby and typography claims until mapped. At each checkpoint, test whether an outside summary, the author's other books, publisher catalog copy or grouping, genre expectation or the title's wording has shaped any rule, time, frame, disclosure, narration or imagery claim, reread setting-rule, time/season, frame, disclosure and narration records at their own horizons, confirm age-gate compliance, and downgrade what the text does not support.
 
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
@@ -71,9 +71,10 @@ Append consequential records within the accepted unit transaction. Reclassify wi
 | TNW-SA-003 | Narrative mode, narrator and any change of narrator unverified | NOT_ASSESSED | Narration segments recorded from the first unit; reviewed at each unit that shifts voice or frame |
 | TNW-SA-004 | Ruby, emphasis and exact code-point preservation in the inspection route unverified | NOT_ASSESSED | Verify before any wording, ruby or typography claim |
 | TNW-SA-005 | Layout, illustrations and image-rendered text unverified; large package size unexplained | NOT_ASSESSED | Classify spine members and resources before any paratext or image claim |
-| TNW-SA-006 | Cast and ages unknown | AGE_GATE_ACTIVE | Ages recorded only as stated; content flags raised and owner-dispositioned under the gate |
+| TNW-SA-006 | Cast and ages unknown | AGE_GATE_ACTIVE | Ages recorded only as stated; content flags raised and owner-dispositioned under the gate, within topology §9.1 permissible scope only |
 | TNW-SA-007 | Translations, adaptations, summaries and the author's other works not admitted | SOURCE_SCOPE_LIMIT | No external rule, event or edition-variant claim; any expansion separately governed |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | TNW-SH-001 | 2027-01-02 | Initialized setting-rule, time/season, reality-frame, place, placement, disclosure, narration, imagery, ruby, typography, paratext, content-flag and pattern schemas | No rule, time, frame, disclosure, narration, form or content finding |
+| TNW-SH-002 | 2027-01-02 | Owner disposition of content flags bounded to topology §9.1 permissible scope; checkpoint contamination test names publisher catalog copy | No rule, time, frame, disclosure, narration, form or content finding |
