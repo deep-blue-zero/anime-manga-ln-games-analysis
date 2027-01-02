@@ -393,3 +393,150 @@ Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, w
 - Open, Inarizaki: what Kageyama does with the measure of the higher jump (HQ-K-0201); whether Tsukishima's exhaustion returns (HQ-CD-0142). *Persons*
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 44
+
+Arguments are in the [volume reading](../readings/HQ_COL_V44_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V44 unless marked V01 to V43.
+
+### Action movements
+
+The points of the MSBY Black Jackals, Hinata's side, stand first. “Inferred” marks a score that no board, table or box of the page prints; it follows from the next or the last printed one. Not drawn are, among others, the points to 18–18, 22–20, 6–6, 9–9, 16–18, 21–24, 11–10, 18–13 and 20–16.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0809 | i0009–i0010 | Bokuto's hit comes down on the Adlers' side; then Ushijima hits off Bokuto's hand | 16–16 | The score before is not drawn | 2 |
+| HQ-A-0810 | i0010–i0015 | Romero serves, Sakusa receives; Hinata runs along the net; Atsumu sets in the jump, Meian hits between Hirugami and Ushijima | 17–16 | None | 4.1 |
+| HQ-A-0811 | i0017 | Sakusa hits past Kageyama and Sokolov | 19–18 | 17–17 to 18–18 not drawn | 2 |
+| HQ-A-0812 | i0018–i0021 | Hinata serves in; Kageyama sets Ushijima, who hits off the block; Atsumu saves and falls, calls Hinata; Hinata reaches the ball with one hand and sets backwards with both; Atsumu hits from the right | 20–18, inferred | None | 4.1 |
+| HQ-A-0813 | i0024 | Hinata hits from the back row off a block of three | 21–18 | Set and setter not drawn | 4.1 |
+| HQ-A-0814 | i0035–i0036 | Sokolov's serve curves; Hinata receives overhead on his knees; Tomas scores by a quick attack | 23–20 | The caller of “Hinata!” | 4.2 |
+| HQ-A-0815 | i0036–i0040 | Romero hits; the ball strikes Bokuto's chest, who pushes it up and calls for the left; Atsumu tips it over with one hand as the second contact | 24–20 | None | 4.2 |
+| HQ-A-0816 | i0040–i0043 | Kageyama sets Ushijima in the back row; Hinata stands in the line behind the block; the ball bursts off him into the hall | 24–21 | With what part of the body Hinata touches it | 4.2; 9 |
+| HQ-A-0817 | i0044–i0049 | Kageyama's serve clips the net; Atsumu gets one arm under it; Hinata jumps with the arm of a hitter and sets with both hands; Bokuto hits past Hirugami and Ushijima | 25–21, end of the first set | When Hinata decided to set | 4.2; 9 |
+| HQ-A-0818 | i0072–i0073 | Second set: Ushijima serves at Hinata, who receives; Tomas scores through the middle | 7–6 | The points before | 4.4 |
+| HQ-A-0819 | i0074–i0078 | Bokuto is blocked and covers his own ball; Hinata hits from behind, Kageyama touches; Hoshiumi hits between two blockers | 7–7, inferred | Who sets Hoshiumi; Kageyama by sense | 4.4 |
+| HQ-A-0820 | i0079 | Kageyama sets Romero on the left, who hits over Atsumu's block | A point of the Adlers; score not printed | Caller of “Nicollas!” | 4.4 |
+| HQ-A-0821 | i0080–i0081 | Kageyama serves between Hinata and Sakusa; nobody touches the ball | 9–10 | None | 4.4 |
+| HQ-A-0822 | i0081–i0083 | Kageyama serves short into the same gap; Hinata gets it up; Sakusa hits off the block; Hoshiumi digs far behind; Kageyama sends the ball with one hand over the whole net; Romero scores | 9–11 | None | 4.4 |
+| HQ-A-0823 | i0084–i0088 | Kageyama serves, Sakusa receives, Hinata hits, Heiwajima digs; the ball floats to the net; four Adlers run; Kageyama raises his hands and takes them away | 9–12 | His reason is given by watchers only | 4.4 |
+| HQ-A-0824 | i0090–i0092 | Kageyama serves at Hinata, who receives; Bokuto scores from the right, straight | 10–12, inferred | None | 4.5 |
+| HQ-A-0825 | i0092–i0093 | Atsumu's serve; nobody touches it | 17–18 | The points between 10–12 and 16–18 | 4.5 |
+| HQ-A-0826 | i0094–i0096 | Hoshiumi receives Atsumu's serve; Romero hits off the block, Hinata keeps the ball up; Hoshiumi digs Meian's quick attack; Hirugami scores through the middle | 17–19, inferred | None | 4.5 |
+| HQ-A-0827 | i0097–i0099 | Kageyama serves hard; the ball flies off Hinata straight to the Adlers; Hirugami scores through the middle | 17–20 | None | 4.5 |
+| HQ-A-0828 | i0100, i0104–i0106 | Kageyama's serve clips the net, Inunaki gets it up; Heiwajima digs the return; Kageyama, running, sets Hirugami, who scores a third time through the middle | 17–21, inferred | Who hits for the Jackals | 4.5 |
+| HQ-A-0829 | i0109 | Hoshiumi hits from the left off the block | 21–25, end of the second set | 17–21 to 21–24 not drawn | 4.6 |
+| HQ-A-0830 | i0112–i0114 | Third set: Kageyama serves, Hinata receives with difficulty; Hirugami blocks Meian's quick attack | 0–1 | That the bench ordered it is the commentators' guess | 4.6 |
+| HQ-A-0831 | i0115 | Kageyama serves to the other side; nobody touches the ball | 0–2 | None | 4.6 |
+| HQ-A-0832 | i0116–i0117 | Kageyama serves to the same side; Inunaki dives and gets it up; Atsumu sets Meian again through the middle | 1–2 | Caller of “Wan!”, probably Hinata | 4.6 |
+| HQ-A-0833 | i0118–i0120 | Atsumu takes six steps and serves hard, Romero gets it up; Ushijima's hit is touched by the block; Inunaki plays it on; Atsumu sets Bokuto on the left, who scores | 2–2, inferred | None | 4.6 |
+| HQ-A-0834 | i0121–i0122 | Four steps, a floating serve; it comes off Hoshiumi | 3–2, inferred | None | 4.6 |
+| HQ-A-0835 | i0123–i0125 | Four steps, a hard serve out of the same motion; it comes off Romero's raised hands | 4–2 | None | 4.6 |
+| HQ-A-0836 | i0127, i0132–i0134 | The same motion, a serve with spin that bends between Hoshiumi and Heiwajima; nobody touches it | 5–2; time-out of the Adlers | None | 4.7 |
+| HQ-A-0837 | i0136–i0137 | Four steps, a floating serve at Ushijima, who gets it up; Kageyama sets Hoshiumi, who scores off Hinata's hand | 5–3 | None | 4.7 |
+| HQ-A-0838 | i0137–i0140 | Romero serves, Sakusa receives low and short; Atsumu slides under the ball and sets it overhand behind him over the whole width; Bokuto scores from the right | 6–3, inferred | None | 4.7 |
+| HQ-A-0839 | i0142–i0145 | Atsumu takes six steps and serves hard past Romero into the corner | 13–10, inferred | 6–3 to 12–10 not drawn | 4.7 |
+| HQ-A-0840 | i0150–i0153 | Hoshiumi receives Atsumu's serve; Romero hits, Sakusa keeps the ball up; Atsumu sets Bokuto, whose hit down the line has grazed the antenna | 13–11 | None | 4.8 |
+| HQ-A-0841 | i0154–i0155 | Romero serves, Hinata gets it up sideways; Bokuto hits sharply crosscourt | 14–11, inferred | None | 4.8 |
+| HQ-A-0842 | i0162–i0166 | Sokolov's quick attack, Inunaki digs; Hinata sets from outside the court, too short; Bokuto lets the ball fall and hits it behind his body past three blockers | 18–14 | None | 4.8 |
+| HQ-A-0843 | i0170 | Bokuto scores from the left | 20–17 | 18–14 to 19–17 not drawn | 4.9 |
+| HQ-A-0844 | i0171–i0177 | Atsumu serves short; Hoshiumi, called by Ushijima, receives; the hit of the Adlers is touched; Atsumu with one hand, then Inunaki play the ball on; Bokuto aims at the hands of the block; Hirugami and Romero pull theirs away | 20–18, the ball is out | None | 4.9 |
+| HQ-A-0845 | i0179–i0184 | Hinata hits from the left, Kageyama digs, Heiwajima sets; Hoshiumi aims at Hinata's hand; Hinata draws his hands back; Hoshiumi changes his grip and hits hard | 20–19; the volume ends here | The serve and its reception; whether the ball touches Hinata | 4.9 |
+| HQ-A-0846 | i0055–i0056 | Miwa gives up volleyball, because she does not want to cut her hair; Kazuyo leaves the judgement to her | She stops | When exactly | 4.3 |
+| HQ-A-0847 | i0060–i0062 | Kageyama, in his fourth school year, serves softly at 20–12 in order to go on playing; Kazuyo asks and promises stronger opponents | None shown at once | Whether the match was won | 4.3 |
+| HQ-A-0848 | i0063–i0067 | In his middle-school years the grandfather is in hospital and dies; Kageyama practises alone | Solitude | His mourning is drawn and not worded | 4.3; 9 |
+| HQ-A-0849 | i0089, i0101–i0102 | In a time-out Atsumu tells Hinata that Karasuno woke Kageyama | Hinata apologises, with a question mark | That it was so: one speaker | 4.5; 9 |
+| HQ-A-0850 | i0129–i0131 | Atsumu complains to Osamu about the new serve, and eats the new rice | Osamu gives no encouragement | None | 4.7 |
+| HQ-A-0851 | i0158–i0161 | Fukurōdani lose the final of the spring tournament to a school written 一林; Konoha takes the blame for the last toss, Bokuto for the last hit; Konoha takes leave of him | 18–25, 25–21, 26–24, 23–25, 13–15 | The rallies | 4.8 |
+
+The calls for a ball stand in the table in section 8 of the reading (HQ-C-0048).
+
+### Time
+
+Page order and story order differ; the full table of both is in section 11 of the reading.
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0241 | i0007–i0187, except as below | The match of 17 November 2018, from 16–16 in the first to 20–19 in the third set, told in order | High |
+| HQ-T-0242 | i0052–i0067 | On blue, told between the first and the second set: Kageyama's life from 「(だいたい)21年と1か月前」 (“(roughly) 21 years and 1 month before”) to the first day at Karasuno | High for the order; single scenes by captions of age or school year |
+| HQ-T-0243 | i0101–i0102 | On blue at i0101 only: continues the time-out of i0089 and lies before the play of i0090–i0100, which is told first | High |
+| HQ-T-0244 | i0031–i0032 | Told by Azumane in the hall: a talk with Nishinoya while Azumane was still at school | High that it is earlier; no date |
+| HQ-T-0245 | i0129–i0131 | On blue: an evening before the match, a day after the new rice has come | High for the order; no date |
+| HQ-T-0246 | i0149 | On blue: Atsumu and Bokuto on the first day in one club, before Hinata's entry | High for the order; no date |
+| HQ-T-0247 | i0158–i0161 | On blue: the lost final, last day of the tournament of Hinata's first year, later than the quarter-final of V38 | High |
+| HQ-T-0248 | i0169, i0180 | On blue at i0169, on white at i0180: Hirugami Sachirō and Hoshiumi towards the end of school, after a letter of admission; told at the beginning of chapter 393 and again within the rally for 20–19 | High for the order; no date |
+| HQ-T-0249 | i0019, i0022, i0025, i0033, i0047, i0051, i0067, i0079, i0085, i0090, i0102–i0103, i0118, i0135, i0139, i0141, i0157, i0178–i0179, i0185 | Pictures of earlier volumes within the match; sources in section 11 and in the sections on the pages | High where the earlier page is named; i0118 not traced |
+| HQ-T-0250 | i0146–i0147 | Kita in the field at evening, 2018 by his age; told after 13–10 | Whether on the day of the match is not said |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0336 | The hitters of the Adlers know that Kageyama can set from anywhere, and he knows that they know | The commentator says so; the hitters act on it | The Jackals understand it only after the point | i0085–i0089 |
+| HQ-K-0337 | Karasuno let Kageyama notice that he may play his own way | Atsumu, as his conclusion; Hinata from him | Kageyama is not shown to know of this talk; Atsumu does not know of what Kageyama had been afraid | i0101–i0102 |
+| HQ-K-0338 | The hitters wait for the best toss; he was taught it | Kageyama, in thought | Nobody is told | i0102–i0104 |
+| HQ-K-0339 | Whoever gets strong will meet somebody stronger | Kageyama, from his grandfather; the reader | His teammates, so far as shown | i0062, i0068–i0069 |
+| HQ-K-0340 | The Adlers thin out the middle in order to widen the block | Tsukishima, as a supposition; Yamaguchi and Yachi from him (i0099) | The blockers of the Jackals, so far as shown | i0096, i0099 |
+| HQ-K-0341 | The sand has changed Hinata's balance | Kageyama, as his conclusion, untold | Hinata, so far as shown | i0072–i0073 |
+| HQ-K-0342 | The quick attacks of the Jackals are more frequent than usual and have been read | Atsumu, by his own inference; the commentators | None named | i0114, i0117 |
+| HQ-K-0343 | The steps before Atsumu's serve no longer tell the kind of serve | Receivers and watchers, after the third serve | Before it nobody of the Adlers is shown to know | i0123–i0126, i0134 |
+| HQ-K-0344 | The Adlers guard the line because Bokuto is in form | Bokuto, by himself; Akaashi had expected that he sees too much | None named | i0153–i0155 |
+| HQ-K-0345 | Nishinoya is in Italy and catches marlin | Azumane; Sawamura and Sugawara from him | Hinata, so far as shown | i0027–i0031 |
+| HQ-K-0346 | Akaashi could not say “please don't blame yourself” and did not want to | Akaashi; the reader | Bokuto, so far as shown | i0160 |
+| HQ-K-0347 | The other sees the hands: Hinata that Hoshiumi aims at them, Hoshiumi that Hinata has noticed it | Each of the two; Nakashima reconstructs it | None named | i0181–i0184 |
+
+HQ-K-0320 (what Washijō expects of Hinata), HQ-K-0328 (the shown place) and HQ-K-0334 (Udai in the hall) are unchanged.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0251 | Kitagawa Bird | A team of mothers, trained by Kazuyo; his grandchildren come along | Caption; the scenes | i0052–i0054 |
+| HQ-G-0252 | Miwa's school team | Short hair is an unwritten rule; who does not comply leaves | Miwa | i0056 |
+| HQ-G-0253 | Black Jackals | When the setter and the libero cannot set, Hinata sets | Yachi; practice | i0019–i0023, i0162–i0163 |
+| HQ-G-0254 | Adlers | All hitters run also for a ball that is about to cross the net | Practice; the commentator | i0085–i0089 |
+| HQ-G-0255 | Adlers | Against Atsumu's serves of four steps Ushijima joins the receivers | The commentator; practice | i0135–i0137 |
+| HQ-G-0256 | Blockers of both sides | Hands are pulled back before a hit that is meant to go out from them | Practice; Tsukishima, Kawatabi and Nakashima | i0176–i0177, i0182–i0184 |
+| HQ-G-0257 | Rules and terms explained here | A commit block jumps with the hitter and not with the ball; a ball that grazes the antenna is out; 2段トス is a set from far away from the setter's place | Notes beside the panels | i0114, i0153, i0175 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0237 | Why does Ushijima score at 24–21 although Hinata stands right? | Power against position, the commentator and Sawamura, i0042–i0043; that Hinata showed this place on purpose is said by nobody | Stated |
+| HQ-CD-0238 | Why does the ball of 9–12 fall? | Four runs and a setter who is believed able to set from there, the commentator, i0089; the choice not to touch, Sugawara, i0088; Heiwajima's dig towards the net, i0084–i0085 | Joint; Kageyama's reason is not worded |
+| HQ-CD-0239 | Why does the middle open at 17–18 to 17–21? | A plan to widen the block by few quick attacks, Tsukishima, i0099; strong hitters at the sides, so that the side is used anyway, Yamaguchi, i0095 | Effect drawn (i0096, i0099, i0105); purpose open |
+| HQ-CD-0240 | Why is Meian's quick attack stopped once and then not? | Many quick attacks had been read, i0114, i0117; the order of the bench is a guess; repeating it holds the blockers in the middle, Atsumu and Kageyama, i0117, i0120 | Stated by both setters |
+| HQ-CD-0241 | Why does the third serve score? | The same four steps lead the receiver forward for a floating ball, the commentator and Sawamura, i0126, i0134; Romero finds himself too far forward, i0124 | Stated |
+| HQ-CD-0242 | Why does Bokuto hit out at 13–11 and then score? | Too good a form, Akaashi, i0153; the line is guarded because of this form, Bokuto, i0154 | Stated |
+| HQ-CD-0243 | Why does Hinata's withdrawal fail where Hirugami's succeeded? | Hoshiumi notices that he has been noticed and goes back to the hard hit, Nakashima, i0184; the grip changes after the hands have moved, i0182 | Stated by a watcher; the drawing agrees |
+| HQ-CD-0244 | Why does Kageyama play as he likes? | Karasuno answered him, Atsumu, i0101; he was taught that the hitters wait for the best toss, himself, i0102–i0104; his present hitters drive him, the boxes of i0085 | Joint; `HQ-C-0067`, `HQ-C-0012` |
+| HQ-CD-0245 | Why does Kageyama practise alone in middle school? | The grandfather's illness and death, i0063–i0066; teammates who have had enough for the day, i0065 | Shown, not worded; `HQ-C-0039` |
+| HQ-CD-0246 | Why does Atsumu learn a third serve? | He saw Orlov do it and found it cool, himself, i0130; that he had to do it is what Osamu misses | Stated by him |
+| HQ-CD-0247 | Why is the final of Fukurōdani lost? | The last toss was too short, Konoha; an ordinary ace must score from it, Bokuto | Each accuses himself; the page does not decide |
+
+### Moved out of the root view
+
+Text of the current view at the end of V43, replaced there under `HQ-TX-0044`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V43;
+- Course of events, end: *At the end of V43* it is 17 November 2018. Hinata has lost the last match shown in Rio by one set to two (V43 i0049–i0050) and returned in spring. In Sendai he plays
+- Course of events, score: the Adlers lead 8–7 in the first set (V43 i0200). Page order and story order differ (HQ-T-0220 to 0240).
+- Attack, later match: Without him Tanaka scores past three (V42 i0021–i0022; HQ-CD-0223), and a run of four ends unhit in a cramp (V42 i0033–i0034).
+- Information, counts of calls: for V41 to V43 in HQ-E-1003, 1035 and 1068;
+- Selection, order of the team: Ukai turns the order twice against Inarizaki, for the serve and then for the block (V30 i0020–i0021; V31 i0139–i0143; HQ-G-0156, HQ-G-0165).
+- Defence, against Inarizaki: Behind Tsukishima's block Sawamura digs Suna's hit (HQ-CD-0160; HQ-G-0168) and Hinata a ball at 27–27 (HQ-CD-0168). The twins' quick is stopped by Tsukishima once (HQ-CD-0149) and at the end by Hinata and Kageyama (HQ-CD-0169). Against Nekoma two blocks are lost by a fault and a touch at the net (HQ-CD-0174; V35 i0063–i0067); what Kenma serves toward the left is the captain's (HQ-G-0197). What a side does with the man aimed at: HQ-A-0535. Against a ceiling serve two equal claims let a ball fall (V27 i0131; HQ-G-0142).
+- Other teams, clubs of 2018: With the Adlers Ushijima sets when Kageyama cannot (HQ-G-0249), and Romero turns a ball meant to stop him into a point (HQ-A-0804; HQ-CD-0236). League and generation: HQ-G-0245, 0250.
+- Knowledge, Hinata knows: what Ushijima thinks of when receiving (0331) ¦
+- Knowledge, Hinata does not know: that Udai is in the hall (0334) ¦
+- Knowledge, Kageyama knows: from Romero, the name “Ninja Shoyo” (0329) ¦ On what ground
+- Knowledge, Kageyama does not know: and Hinata of his years of work (0289); why Hinata went to the beach (0330) ¦
+- Knowledge, Tsukishima: and Hinata's “moment” (0245), both untold; why Hinata went to the beach (0330).
+- Knowledge, the three former third-years: that Hinata drew two hits by showing another place (0328) ¦
+- Knowledge, Akaashi: that he had fancied to control Bokuto (0283) and was afraid (0284) ¦
+- Knowledge, other schools: Masumoto: why Hibarida cared for Atsumu's quick (0332) ¦
+- Open, link and questions: [section 11 of the V43 reading](../readings/HQ_COL_V43_READING.md#11-exit-state): among them whether Hinata himself calls his play a lure, how Kageyama answers the change in him, and how the set ends.
+- Open, causes: The causes of the main turns in V06 to V43 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0236 in the partitions).
+- HQ-AA-001: CLOSED for V01 to V43 (`HQ-TX-0001` to `HQ-TX-0043`);
+- HQ-AA-002: Page map and segmentation verified for V01 to V43;
+
+The sign ¦ stands for the border of a table cell.

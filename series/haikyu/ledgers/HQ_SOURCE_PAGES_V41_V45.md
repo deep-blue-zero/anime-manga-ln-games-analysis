@@ -133,3 +133,41 @@ Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, w
 - HQ-SG-004: and for V02 to V42 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 44
+
+Arguments are in the [volume reading](../readings/HQ_COL_V44_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V44 unless marked V01 to V43.
+
+Witness HQ-WV-0044: identity VERIFIED, admission ADMITTED, SHA-256 `f5ec3e21d71fedc46eb7c4a02446fa31a1606015d6eb1242bfc88470f0606f46`, 221,754,083 bytes, all 195 images inspected on 2027-01-02 by the principal, the specialist and the reviewer, as 98 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0608 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Hinata, Sakusa, Atsumu, Bokuto; title page: Kageyama as a child, hand in hand with his grandfather, from behind |
+| HQ-PG-0609 | i0007–i0025 | Chapter 385 「「テンションが上がると同時に悔しさも感じます」」 (“‘I get excited and at the same time I feel frustrated’”) | REVIEWED_MATERIAL | First set, to 21–18; the title stands in quotation marks |
+| HQ-PG-0610 | i0027–i0029, i0031–i0049 | Chapter 386 「自由」 (“Free”) | REVIEWED_MATERIAL | i0027 to i0029 painted; to 25–21 |
+| HQ-PG-0611 | i0051–i0069 | Chapter 387 「最強の敵」 (“The Strongest Enemy”) | REVIEWED_MATERIAL | Kageyama's life, on blue from i0052 to i0067; the title is printed on i0069; it is that of the volume |
+| HQ-PG-0612 | i0071–i0089 | Chapter 388 「最強の敵・2」 (“The Strongest Enemy, 2”) | REVIEWED_MATERIAL | Second set, to 9–12 |
+| HQ-PG-0613 | i0090–i0107 | Chapter 389 「コート上の王様・2」 (“King of the Court, 2”) | REVIEWED_MATERIAL | To 17–21 |
+| HQ-PG-0614 | i0109–i0127 | Chapter 390 「最強の挑戦者・2」 (“The Strongest Challengers, 2”) | REVIEWED_MATERIAL | 21–25; third set to 4–2 |
+| HQ-PG-0615 | i0129–i0147 | Chapter 391 「思い出なんか」 (“Things Like Memories …”) | REVIEWED_MATERIAL | To 13–10; rice field |
+| HQ-PG-0616 | i0149–i0167 | Chapter 392 「ただのスター」 (“Just a Star”) | REVIEWED_MATERIAL | To 18–14; the lost final of Fukurōdani |
+| HQ-PG-0617 | i0169–i0187 | Chapter 393 「一番乗りの男」 (“The Man Who Got There First”) | REVIEWED_MATERIAL | To 20–19; the main story ends at i0187 |
+| HQ-PG-0618 | i0026, i0050, i0108, i0128, i0148, i0188 | Profiles of Meian and Hirugami Fukurō, Ushijima, Kageyama, Sokolov and Tomas, Bokuto, Hoshiumi | REVIEWED_MATERIAL | Ages, sizes, weights, “recent worry” |
+| HQ-PG-0619 | i0070, i0168, i0189 | Sketches: an egg on the curry; Onaga and the word “ordinary”; Enaga and Yamamoto Akane | REVIEWED_MATERIAL | Extras |
+| HQ-PG-0620 | i0030, i0192 | Logo pages | NO_MATERIAL_ADDITION |  |
+| HQ-PG-0621 | i0190–i0191, i0193–i0195 | Credits, imprint, flaps and boards of the printed book | REVIEWED_MATERIAL | Author's note on the flap (i0193) |
+
+No duplicate by file digest, no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0191 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V43, replaced there under `HQ-TX-0044`, word for word, with links adapted to this folder.
+
+- Inventory: ¦ HQ-COL-V44 ¦ Main colour V44 ¦ Main candidate ¦
+- Table of volumes: ¦ HQ-COL-V41 to V43 ¦ HQ-WV-0041 to 0043 ¦ ADMITTED; all images inspected: V41 189 (01-02), V42 205 (01-02), V43 211 (01-02) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0041` to `HQ-TX-0043`) ¦
+- Chapters: V43 375 to 384. Pages of chapters,
+- HQ-SG-002: HQ-SG-002 is narrowed for V01 to V43.
+- HQ-SG-002, pages: V43 i0002, i0207).
+- HQ-SG-004: and for V02 to V43 without exception
+
+The sign ¦ stands for the border of a table cell.

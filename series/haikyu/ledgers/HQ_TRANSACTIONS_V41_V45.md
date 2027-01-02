@@ -192,3 +192,57 @@ Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, w
 - HQ-DEP-A004: evidence complete for V01 to V42 only
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 44
+
+Arguments are in the [volume reading](../readings/HQ_COL_V44_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V44 unless marked V01 to V43.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0044 | HQ-COL-V44 / HQ-WV-0044 | 2027-01-02 | ACCEPTED |
+
+### Record of transaction 0044
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V43 (`HQ-TX-0043`). Exit: end of V44, i0187 for the story and i0195 for the volume. Chapters 385 to 393 |
+| Principal | 195/195 page images as 98 composites, with enlarged single pages; six forecasts frozen before exposure; wrote the reading and the registers. After the review the pages were opened again in enlarged sheets, the story pages i0130 to i0187 twice. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V41_V45.md) |
+| Collective-action specialist | All 195 images as 98 composites, with enlarged single pages; the list is in the packet |
+| Critical reviewer | All 195 images as 98 composites in stage 1, with enlarged single pages; then the draft, the freeze, the log and the specialist packet, with pages reopened for the findings, and single pages of earlier volumes |
+| Independence | Specialist packet and the reviewer's observations of stage 1 were written before either saw the draft. Two limits: a part of the stage 1 observations was written from working notes, after the reading and not page by page; and early in stage 2 the reviewer opened the first 29,000 bytes of the principal's notes by mistake, to about i0114, so that agreement with the draft up to there is not fully independent. No finding rests on those notes. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, nine major and twenty-four minor findings; twenty-eight of eighty-five sampled entries had to be corrected or completed. The nine major ones were each confirmed on reopened pages before the text was changed; they are listed in section 10 of the reading and in HQ-R-0656. The minor ones are adopted, with three differences: the third set of Hinata's is counted as one that leads to a point, although the hitter saved it; no number of pictures is given for i0102–i0103; the caller at i0079 stays open. Specialist, two points not followed: the ball of i0042 as passing through Hinata's arms, and Kageyama as caller at i0079 |
+| New claims | None, and no new version. The draft's new version of HQ-C-0018 and its new claim HQ-C-0075 are withdrawn; the number 0075 stays free. HQ-C-0039 is reopened and dormant again (HQ-R-0646 to HQ-R-0649, HQ-R-0655) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 8, 9, 10 and 11 as rewritten, passages in sections 1, 2 and 4 to 7, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2027-01-02, ACCEPT_WITH_LISTED_FIXES: ten fixes. Sample of 52 passages, at least thirty of them not among the 85 entries of stage 2: one wrong in an order (i0047–i0049), none in an act, count or speaker. All rows of the action partition were compared with reopened pages: none wrong in an act, order, count, score or speaker; two time rows named a page as blue that is not (HQ-T-0243, HQ-T-0248), and one cause was worded too generally (HQ-CD-0245). Of 26 other rows, 20 from groups that the principal had not compared, two were wrong (HQ-E-1080, HQ-VC-0113), in two partitions. All nine major findings of stage 2 are settled. Not checked: rows outside the sample unless their pages lay open, most cited pages of earlier volumes, covers, flaps, credits and five pages of extras (i0026, i0050, i0070, i0108, i0128), and the moved wording of the roots beyond a search by script. The coordinator opened i0046–i0049 and i0064–i0065, compared the principal's checking log with the tool record (170 image views, log lines after their pages), and entered all fixes |
+| Verdict received | Pending |
+| Outputs | The reading 1.0; the sections on volume 44 in the six partitions for V41 to V45; current views of the six root registers |
+| Retrieval check | After the review sections 1, 2 and 4 to 8 were compared sentence by sentence with enlarged pages, with persons and speakers in a second pass. All rows of the action partition were compared with reopened pages after they had been written; of the other rows those named in the working file `action_check.md`, the rest with the compared reading. Not compared: what the last line of that file names, and page locators of earlier volumes in wordings taken over from former versions. The root entries were read against their former wording |
+| Editorial check (contract 15.6) | Sample: the whole text. Five persons are newly entered (HQ-SUB-238 to HQ-SUB-242); official spelling: check deferred, earliest after the last main volume. SOURCE_REQUIRED_ANONYMITY: the commentators, the man on the Adlers' bench in the red shirt, Romero's family. Not read: the school written 一林, and the given name of Inubata. AMBIGUOUS_REFERENT left and marked: the lists in sections 8 and 10. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | The principal knows the series in outline from outside this run, later parts included; section 1 of the reading and the freeze say so. Nothing known in that way is used |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0167); HQ-DEP-0016; HQ-DEP-0032; the identifications left open in section 10. None blocks acceptance |
+| Early checkpoint | Not needed. No claim changes its wording, and none rests on this volume alone. Two tests are proposed to checkpoint 09 for a clearer wording (HQ-C-0018, HQ-C-0043) |
+| Next operation | HQ-COL-V45; section 11 of the reading lists nine questions for it |
+
+### Character qualification
+
+No row is added and no outcome changes. Kageyama (HQ-RG-0185) gains most: a family, a childhood, a loss and boxes of his own (i0052–i0069, i0071–i0073, i0090, i0102–i0104); his daily life in 2018 is still missing. Hinata (HQ-RG-0184) is shown in play only (i0018–i0021, i0035, i0041–i0049, i0163, i0181–i0184). The relationship study of the two (HQ-RG-0188) gains Atsumu's story and the pictures of eight companions, and no word between them (i0101–i0107). Bokuto (HQ-RG-0174) has his farewell from Konoha and his address to the old team (i0149–i0167), and Akaashi (HQ-RG-0173) a sentence that he did not say (i0160). The Miya twins (HQ-RG-0153) are seen in the shop, and Kita (HQ-RG-0154) in his field (i0129–i0131, i0141–i0147). Hoshiumi (HQ-RG-0172) and Hirugami Sachirō (HQ-RG-0169) have a talk outside the game and Hoshiumi's thought before a hit (i0169, i0179–i0187). Azumane (HQ-RG-0171) and Nishinoya (HQ-RG-0149) are told in one scene (i0027–i0032). Ukai (HQ-RG-0046) judges a former pupil (i0076–i0081); Washijō (HQ-RG-0114), Udai (HQ-RG-0176) and Tsukishima (HQ-RG-0186) have single sentences (i0034, i0177–i0179). Reassessment is left to checkpoint 09.
+
+### Dependencies
+
+No claim changes its version, so that the trigger of HQ-DEP-0032 is not met; it stays OPEN, with the list entered for V43. HQ-C-0039.v2 was reopened and is dormant again in the same wording. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 to 8 of V44 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V43, replaced there under `HQ-TX-0044`, word for word, with links adapted to this folder.
+
+- Last transaction: ¦ Last transaction ¦ `HQ-TX-0043`, HQ-COL-V43;
+- Readings: [Volume 43](../readings/HQ_COL_V43_READING.md), 1.0 ¦
+- Character qualification: whose match is now finished, Akaashi (0173), since V43 seen at work,
+- Character qualification, evidence: evidence has grown, in V43, for Hinata, Kageyama, the Miya twins, Washijō, Udai (0176), Hoshiumi and Hirugami,
+- Next: ¦ Next ¦ HQ-COL-V44, after an accepting verdict on HQ-COL-V43 (`HQ-TX-0043`) ¦
+- H2: 43 of 45 volumes accepted (8551 of 8,975 images)
+- HQ-DEP-A004: evidence complete for V01 to V43 only
+
+The sign ¦ stands for the border of a table cell.

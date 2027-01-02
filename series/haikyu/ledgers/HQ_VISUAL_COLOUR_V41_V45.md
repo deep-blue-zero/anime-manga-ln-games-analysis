@@ -205,3 +205,73 @@ Text of the current view at the end of V42, replaced there under `HQ-TX-0043`, w
 - HQ-VA-003: established for V01 to V42;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 44
+
+Arguments are in the [volume reading](../readings/HQ_COL_V44_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V44 unless marked V01 to V43.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0243 | i0010–i0011 | Hinata's run along the net is drawn three times across an opening, with three Adlers who look up | The reader follows him and, like the block, misses the man who hits | None | 4.1 |
+| HQ-VF-0244 | i0027–i0029 | “What???” stands before the turn, the painted picture of the harpoon after it | The turn carries the answer (extends HQ-VF-0242) | Serial habit | 4.2; 7 |
+| HQ-VF-0245 | i0051–i0052 | The caption of the lost set ends in a single “of”, and the next page goes on with “(roughly) 21 years and 1 month before” | One sentence leads from the match into a childhood | None | 4.3; 7 |
+| HQ-VF-0246 | i0063–i0067 | The grandfather's illness and death in small pictures with few words; the boy is drawn alone again and again | A loss without a sentence of mourning | That solitude began only now is not said | 4.3; 9 |
+| HQ-VF-0247 | i0085–i0088 | Four hitters in large faces above a small court; then two hands raised and taken away | The expectation is larger than the act | None | 4.4 |
+| HQ-VF-0248 | i0127 | One question is divided between the twins' faces | Whose thought it is stays open (HQ-D-0001) | Layout | 4.6 |
+| HQ-VF-0249 | i0161–i0162 | Konoha's leave-taking before the turn, Konoha with a glass in a bar after it | Nearly six years in one turn | None | 4.8; 7 |
+| HQ-VF-0250 | i0167, i0187 | Faces one under another: eight of the old team, and five of the tall players | In the first those who look, in the second those who are addressed | The likeness is one of layout; no page joins them | 4.8; 4.9 |
+| HQ-VF-0251 | i0182–i0183 | Two close pictures of a hand on a ball between the withdrawn hands and the blow | The change of mind is shown before it is explained (i0184) | None | 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0167 | i0015, i0025, i0033, i0085, i0106, i0127, i0184 | Words without a certain owner (HQ-D-0001) | Open | 4; 8; 9 |
+| HQ-VR-0168 | i0084–i0087, i0101, i0127, i0134, i0141, i0155, i0161, i0167, i0184, i0186 | Another word as the reading beside characters: “this fellow”, “that fellow”, “he”, “you people”, “our place”, “everybody”, “this way”, “this sight”, “monster”, “routine”, “handicap” (extends HQ-VR-0164) | A selection | 6 |
+| HQ-VR-0169 | i0173, i0182 | A call and a word cut into pieces over several panels, in the time in which the ball flies | None | 4.9; 6 |
+| HQ-VR-0170 | i0163, i0166 | The rules of the ace, once the print on a shirt (V22 i0089), as lettering between the pictures; the third beside Hinata | Whose thought it is is not shown | 4.8 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0113 | i0008, i0032, i0052–i0067, i0101, i0129–i0131, i0141, i0149, i0158–i0161, i0169 | Dark blue between the panels for what lies outside the running match (extends HQ-VC-0111) | No code: at i0101 it is the rest of a time-out of the same match | 7 |
+| HQ-VC-0114 | i0107, i0110 | Crown and red robe for Kageyama, seen by Hinata | The red is an addition of the edition, as far as known (HQ-SG-002) | 3; 4.5 |
+| HQ-VC-0115 | i0027–i0029 | A page in the hall in the manner of a watercolour, then a painted double page of sea and spray | Whether the author coloured it is not said | 4.2 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0223 | i0019 (V25 i0037) | Hinata's resolve to be able to do everything, laid between two looks at Tsukishima | He cannot have heard it | 4.1 |
+| HQ-VX-0224 | i0025 (V41 i0114–i0117) | Hibarida's sentence, now beside Hinata; the words “with solid ability” are gone | In V41 the last words lay over Hoshiumi | 4.1 |
+| HQ-VX-0225 | i0033 (V42 i0077); i0047–i0049 (V40 i0020) | Takeda's promise; Hinata's sentence on being free | The second half is given to another speaker than in V40 | 4.2 |
+| HQ-VX-0226 | i0051 (V01 i0120); i0067 (V01 i0131, i0167); i0090 (V01 i0038) | Pictures of V01: the encouraging Sugawara, the dropped toss, “I'm here!!!”, “we haven't lost yet” | The last is now answered by Kageyama | 4.3; 4.5 |
+| HQ-VX-0227 | i0085, i0103 (V32 i0166) | “Give me the next one too”, twice | None | 4.4; 4.5 |
+| HQ-VX-0228 | i0107, i0110 (V01 i0131–i0132) | Crown and robe of the king, now among hitters | Then he stood alone | 4.5 |
+| HQ-VX-0229 | i0135, i0139, i0141 (V32 i0007, i0027–i0028) | Sentences of Inarizaki and the lesson for children | None | 4.7 |
+| HQ-VX-0230 | i0157 (V22 i0086); i0163 (V22 i0089) | Number 37 of Bokuto's weaknesses; the rules of the ace | None | 4.8 |
+| HQ-VX-0231 | i0178–i0179 (V39 i0066–i0067); i0185 (V28 i0060) | Udai to Akiteru; Hoshiumi's question to the journalist | None | 4.9 |
+| HQ-VX-0232 | i0071, i0090, i0109 (V01 i0132; V31 i0047) | Three chapter titles with the sign ・2 | One of them repeats the title of the chapter before | 6 |
+| HQ-VX-0233 | i0181 (i0137) | The ball off Hinata's hand returns before the second duel | None | 4.9 |
+| HQ-VX-0234 | i0077, i0181–i0182 | A sight in the eye of the hitter: on a gap, then on Hinata's hand (extends HQ-VX-0220) | The word “dodge” explains only the second | 4.4; 4.9 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V43, replaced there under `HQ-TX-0044`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V43;
+- Gutters, numbers: 0106, 0108, 0111; HQ-VF-0129, 0136)
+- Gutters, cases: and V43 (i0010–i0012, i0045, i0074, i0078–i0080, i0126, i0134–i0135) ¦
+- Gutters, caution: blue behind advice that is no memory, V41 i0053;
+- Ring: 0144, 0220; HQ-VR-0053)
+- Ring, cases: and i0197, round an empty corner ¦
+- Crown: (HQ-VX-0042, 0046, 0065, 0072, 0090, 0135; HQ-VF-0133) ¦ Oikawa's image of Kageyama, V06 and V07; lifted off, V08; a towel and then red velvet, V25 i0162, i0173–i0174 ¦
+- Facing pages: 0223, 0235; HQ-VX-0114)
+- Facing pages, cases: in V43 a handshake under the net (i0102–i0103) ¦
+- Repeated picture: 0207 to 0209, 0213 to 0219; HQ-VF-0111,
+- Repeated picture, cases: and two chapter titles with the sign ・2 (i0105, i0186) ¦
+- Page turn: 0220, 0221, 0228, 0242)
+- Page turn, cases: and the ball that goes on after it, V36 i0175–i0176 ¦
+- Lettering: 0151, 0154, 0158, 0163; HQ-VF-0104, 0182, 0191, 0209, 0211, 0217, 0226)
+- Lettering, cases: “I am now” over the faces of one and then of seven, V43 i0182–i0183 ¦
+- HQ-VA-001: V01 to V43 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V43 (`HQ-TX-0001` to `HQ-TX-0043`);
+- HQ-VA-003: Facing pages and page turns established for V01 to V43;
+
+The sign ¦ stands for the border of a table cell.
