@@ -1,0 +1,16 @@
+{
+  "series_id": "the-dangers-in-my-heart",
+  "stable_slug": "the-dangers-in-my-heart",
+  "canonical_title": "The Dangers in My Heart / 僕の心のヤバイやつ",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/the-dangers-in-my-heart/",
+  "canonical_entrypoint": "series/the-dangers-in-my-heart/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_DANGERS_IN_MY_HEART_BOOTSTRAP_20270102",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for 僕の心のヤバイやつ analyzing character development, directed relationships, viewpoint and interiority as the pages present them, school and family context, Japanese register and page form from the supplied collected volumes, under a minor-protection content gate and without importing the anime adaptation, outside synopses or title-derived expectations."
+}
