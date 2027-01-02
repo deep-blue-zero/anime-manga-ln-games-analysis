@@ -33,7 +33,7 @@ UNIT_CODES = {0: "Character", 1: "Faction", 2: "Historical Agent"}
 # publish_release.py updates DATASET_VERSION, COUNTS and PINS together.
 DATASET_VERSION = "v39"
 ATLAS_VERSION = "v5"
-COUNTS = {"Character": 154, "Faction": 7, "Historical Agent": 8}
+COUNTS = {"Character": 157, "Faction": 7, "Historical Agent": 8}
 BASELINE_COUNTS = {"Character": 85, "Faction": 7, "Historical Agent": 8}
 BASELINE_ROWS = 100
 EXPECTED_ROWS = sum(COUNTS.values())
@@ -43,10 +43,10 @@ BASELINE_PINS = {
     "interactive/atlas.html": (33741, "e2c491c34ee6f47e2dd0bebfec5f21eef09baf38236c5aacb3645c7ca38429d6"),
 }
 PINS = {
-    "data/inherited_successors.json": (8451, "0dd29f897a83f0ba031c7c29fe8bff9ba3d81e709146d1a16bfcb9dde323bfd3"),
-    "data/pactrih_scores.csv": (28212, "8d2ffd154375342b328ef8e47dfd9a7e2b86c58f5467ab3fc582efc033bed9ae"),
-    "interactive/atlas.html": (68410, "7720fd450b479ddeb42131cbe14e45fc5454da5ac93141092338a65f619a750e"),
-    "audits/projection_metadata.json": (32086, "b732a6faa59710741b3b867f9bd409589de1b4aee5884942dae25623b0d05e01"),
+    "data/inherited_successors.json": (8451, "0904efcafaa63c4c2eca9131350ca88c9bcf7255f7ee7a8f4ce4731879ea7355"),
+    "data/pactrih_scores.csv": (28957, "9054bda8c9eb3ee9cc8b44eb616fa72b5508419e1e8e11703c3c70dd273f7623"),
+    "interactive/atlas.html": (69239, "b2b3c2bed04f2c1bd9672cb0fefc82f18c42c1f6daab27a811f2d54d6caaa540"),
+    "audits/projection_metadata.json": (32685, "d89d9cf7f701cd27e2638b344c0aeaaef4b589c35b5817bf7143f942246cd59a"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
     "data/series_index.json": (5426, "fafab3183b1afb3ee3601b05536deb7c9fa9f01f34d1de4420bf35b47da42004"),
 }
