@@ -288,6 +288,22 @@ class SequenceTests(PactrihCase):
         self.refuse("never evidence", self.screening(
             evidence=evidence, evidence_set_sha256=pm.evidence_digest(PROFILE, evidence)))
 
+    def test_studies_of_real_people_are_neither_evidence_nor_leads(self):
+        excluded = "studies/historical-ethical-agents/subjects/person/05_MONOGRAPH.md"
+        scanned = "studies/other-study/person/05_MONOGRAPH.md"
+        evidence = [{**self.evidence()[0], "repository_path": excluded}]
+        self.refuse("real people", self.screening(
+            evidence=evidence, evidence_set_sha256=pm.evidence_digest(PROFILE, evidence)))
+        for path in (excluded, scanned):
+            self.put(path, TEXT)
+        commit = self.commit("two studies")
+
+        class Unenrolled(pm.State):
+            def discovery_at(self, _commit):
+                return {}
+
+        self.assertEqual(pm.unenrolled_leads(Unenrolled(self.root, commit), self.base), [scanned])
+
 
 class LifecycleTests(PactrihCase):
     target = "assessment:person-1"
