@@ -36,7 +36,7 @@ project_initialization:
 
 Canonical root `series/artemis-under-the-same-roof/`; identity Artemis Under the Same Roof / 屋根の下のアルテミス, creator metadata 裏谷なぎ, publisher record 講談社 (Kodansha). ARTM-G1 is INITIAL procedural authority only; independent foundation review remains required. Canonical metadata is not owner approval or literary analysis.
 
-One Japanese EPUB (main series V01) is metadata-verified, unadmitted and uninspected. The import audit records it as obtained under a retailer free-volume access scope whose recorded window ended on 2026-11-18; whether continued use of the retained copy falls within that scope is unassessed and must be settled by the owner before admission. Witness binding, image and chapter mapping, layout and colour, and Japanese inspection capability remain pending. One supplied volume is not a claim about the series' extent or completion.
+One Japanese EPUB (main series V01) is metadata-verified, unadmitted and uninspected. The import audit records it as obtained under a retailer free-volume access scope whose recorded window ended on 2026-11-18. On 2026-12-12 the owner confirmed that the retained copy may be used for a future authorized reading, which satisfies the access-scope gate (ARTM-SRC-03 in the [source inventory](ARTM_SOURCE_INVENTORY.md)). The grant end stays as historical provenance; the confirmation is not a renewal of that grant, says nothing about any other copy and is neither admission nor run authorization. Witness binding, image and chapter mapping, layout and colour, and Japanese inspection capability remain pending. One supplied volume is not a claim about the series' extent or completion.
 
 | Home | Responsibility |
 |---|---|
@@ -50,7 +50,7 @@ One Japanese EPUB (main series V01) is metadata-verified, unadmitted and uninspe
 
 Adaptations (if any exist; none were checked), translations, serialization, retailer or publisher blurbs and web synopses are excluded. The main contamination risks are title-derived genre expectations and imported mythology; both are disclosed and tested at each unit and checkpoint. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
-Next work is independent foundation review, owner confirmation of the source's access scope, and repository validation. A narrative run needs owner-defined units, verified sources and gates, and consistent OPEN fields. Publication does not authorize it.
+Next work is independent foundation review and repository validation; the owner's confirmation of the source's access scope is recorded (2026-12-12). A narrative run needs owner-defined units, verified sources and gates, and consistent OPEN fields. Publication does not authorize it.
 
 For future authorized readings, the [standing configuration](ARTM_SYNTHESIS_ARCHITECTURE.md#independent-page-and-relationship-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
 

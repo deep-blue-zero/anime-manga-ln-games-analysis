@@ -4,7 +4,7 @@ series: artemis-under-the-same-roof
 artifact_id: ARTM_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ARTM-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL one-lane collected-volume manga longitudinal architecture and derived-use contract"
 source_boundary: "Japanese main-series volume 01 import-audit and Drive propagation metadata verified; no narrative admission or inspection"
@@ -29,7 +29,7 @@ Canonical authority is INITIAL procedure only. No literary finding, character mo
 
 ## 2. Evidence topology and artifact homes
 
-The [source inventory](ARTM_SOURCE_INVENTORY.md) owns one witness alias in one lane, witness verification, the recorded access scope and source gaps. Volume 1 is the prospective primary witness after owner confirmation of its access scope and authorized admission. Apparatus (covers, colour inserts, character introductions, afterwords, bonus pages, publisher or retailer notices and previews) stays component-specific; a preview of a later volume is quarantined later-horizon material. Adaptations, translations, serialization, blurbs and web synopses are excluded.
+The [source inventory](ARTM_SOURCE_INVENTORY.md) owns one witness alias in one lane, witness verification, the recorded access scope and source gaps. Volume 1 is the prospective primary witness after owner confirmation of its access scope and authorized admission; the owner confirmed on 2026-12-12 that its retained copy may be used (ARTM-SRC-03), and admission remains undecided. Apparatus (covers, colour inserts, character introductions, afterwords, bonus pages, publisher or retailer notices and previews) stays component-specific; a preview of a later volume is quarantined later-horizon material. Adaptations, translations, serialization, blurbs and web synopses are excluded.
 
 Day-one homes: method, architecture, source inventory, [person/relationship ledger](ARTM_PERSON_RELATIONSHIP_LEDGER.md), [visual form and motif ledger](ARTM_VISUAL_FORM_AND_MOTIF_LEDGER.md), [claim ledger](ARTM_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](ARTM_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, expression and qualification schemas, with a shared-space situation class. The visual form and motif ledger exists because page composition recurs in every chapter and because the title's allusion needs one place where any in-text invocation is recorded and tested. Neither replaces full prose.
 
@@ -103,12 +103,12 @@ At character and specialist readiness, record each assessed person as a Qualific
 
 Check witness, apparatus class and render basis before interpreting a discrepancy. Then verify source layer, wording, attribution, chronology and frame. Distinguish comic exaggeration, different context, reader disclosure, self-presentation, preview or apparatus material and genuine inconsistency. Never "correct" manga analysis from a title cue, genre convention, outside synopsis or remembered adaptation.
 
-Production order: owner access-scope confirmation and source binding → authorized OPEN run → ordered volume readings with synchronized person, visual-form and claim state → semantic checkpoints → source completion audit → longitudinal reconciliation → role-gap and specialist readiness → studies → convergence → declared-scope synthesis → validation → freeze.
+Production order: owner access-scope confirmation (satisfied 2026-12-12) and source binding → authorized OPEN run → ordered volume readings with synchronized person, visual-form and claim state → semantic checkpoints → source completion audit → longitudinal reconciliation → role-gap and specialist readiness → studies → convergence → declared-scope synthesis → validation → freeze.
 
 | Gate | Acceptance condition |
 |---|---|
 | Bootstrap | Source-specific pair, controls and schemas; CLOSED, no run |
-| Source access confirmation | Owner confirms the retained copy may be used given its recorded free-volume access scope |
+| Source access confirmation | Owner confirms the retained copy may be used given its recorded free-volume access scope. SATISFIED by the owner's 2026-12-12 confirmation for a future authorized reading (ARTM-SRC-03); not a renewal of the grant and no other copy covered |
 | Admission | Exact witness and ordered map, adequate image/Japanese route, owner scope and OPEN state |
 | Unit completion | Full causal and counterreading prose, page coverage, required updates and exit freeze |
 | Sequential completion | Actual authorized coverage; one supplied volume is not series completion |
@@ -147,6 +147,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-11 | INITIAL one-lane collected-volume architecture; title and allusion cues held as hypotheses; access-scope gate; no narrative claims |
+| 1.1 | 2027-01-02 | Source access confirmation gate recorded as satisfied by the owner's 2026-12-12 confirmation of retained-copy use; grant end kept as provenance; lock CLOSED, admission and all other gates unchanged |
 
 ## 9. Execution and retrieval
 
