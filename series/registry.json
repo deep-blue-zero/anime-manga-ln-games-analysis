@@ -1238,6 +1238,22 @@
       "catalog_note": "Japanese prose-novel project for 宮島未奈's three 新潮社 books beginning with 成瀬は天下を取りにいく, analyzing character development and directed relationships around the figure the titles name, how each story's narrator or focal character sees that figure, declared undertakings and their pursuit, place, community and story time as the text establishes them, narration and Japanese register including any regional speech, without treating the titles' wording, publicity, reviews, adaptations, translations or the analyst's knowledge of real places and events as source evidence."
     },
     {
+      "series_id": "natsu-o-matsu-bokura-to",
+      "stable_slug": "natsu-o-matsu-bokura-to",
+      "canonical_title": "Natsu o Matsu Bokura to, Uchuuhikoushi no Hakkotsu Shitai / 夏を待つぼくらと、宇宙飛行士の白骨死体",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/natsu-o-matsu-bokura-to/",
+      "canonical_entrypoint": "series/natsu-o-matsu-bokura-to/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_NATSU_O_MATSU_BOKURA_TO_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for the single supplied volume 夏を待つぼくらと、宇宙飛行士の白骨死体, analyzing character decisions and development, directed relationships, knowledge, disclosure and any investigative reasoning, chronology and time, narration and focalization, the handling of death and human remains, and Japanese register, without treating the title's wording, genre expectation, adaptations or outside summaries as source evidence."
+    },
+    {
       "series_id": "no-game-no-life",
       "stable_slug": "no-game-no-life",
       "canonical_title": "No Game No Life / ノーゲーム・ノーライフ",
