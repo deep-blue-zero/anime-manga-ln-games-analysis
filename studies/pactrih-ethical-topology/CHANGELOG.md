@@ -1,5 +1,19 @@
 # PACTRIH Study Changelog
 
+## 2027-01-02 — Dataset v39 / Interactive Atlas v5
+
+- Publish Akihiro Ruka (Days with My Stepsister LN, V11–V17) with P7 A7 C7 T5 R6 I4 H2.
+- Publish Kudo Eiha (Days with My Stepsister LN, V03–V11 and side volume) with P6 A4 C4 T5 R5 I5 H2.
+- Publish Miach Mihie (Harmony novel, adult faction leader) with P3 A1 C4 T9 R4 I9 H9.
+- Publish Nuaza (Harmony novel, Baghdad years) with P5 A2 C6 T8 R5 I8 H7.
+- Publish Onitsuka Natsumi (Love Live! Superstar!! TV, S2E01–S3E12) with P6 A4 C4 T3 R5 I6 H3.
+- Publish Grace (Sayonara Lara anime, exiled witch, 1780–E10) with P5 A3 C5 T5 R5 I7 H6.
+- Publish Lin Ling with P8 A7 C7 T5 R7 I3 H3.
+- Publish X (To Be Hero X) with P6 A5 C5 T4 R4 I4 H5.
+- `assessment:to-be-hero-x:lin-ling@animated-series~inherited-v12.r2` supersedes `assessment:to-be-hero-x:lin-ling@animated-series~inherited-v12.r1`. The v12 row is preserved.
+- `assessment:to-be-hero-x:x@animated-series~inherited-v12.r1` supersedes `baseline:x-to-be-hero-x`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 173 profiles. Among profiles already published, the cluster changes for 44 at k=8, 21 at k=10 and 70 at k=12.
+
 ## 2026-12-29 — Interactive Atlas v5 (dataset v38 unchanged)
 
 - Open the map with the eight historical figures only, each labeled. Add factions, all characters, a series or one subject at a time.
