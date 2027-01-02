@@ -1,0 +1,79 @@
+---
+title: "Birdie Wing · BW-E20 · S02E07 retrospective checkpoint"
+artifact_id: "BW-RECON-01/BW-E20/EPISODE-CHECKPOINT"
+artifact_type: episode_checkpoint
+series: birdie-wing
+version: "2.1"
+status: draft_noncurrent
+generation: BW-RECON-01
+authority_generation: BW-RECON-01
+authority_scope: "Private retrospective candidate for the owner’s separate decision"
+source_boundary: "Japanese television sequence BW-E01 through BW-E20 inclusive"
+created: 2026-12-28
+last_updated: 2026-12-30
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
+---
+
+# BW-E20 · S02E07 · Retrospective checkpoint
+
+[Read the episode](BW_E20_DEEP_READING.md) · [Evidence](../../BW_EVIDENCE_AND_CLAIM_LEDGER_PART_2.md#e20) · [Play](../../BW_COMPETITIVE_STATE_LEDGER.md#e20) · [People](../../BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#e20)
+
+## Preserved historical boundaries
+
+The two immutable pairs use the original filenames BW_E20_ENTERING_FREEZE.md and BW_E20_CHECKPOINT.md under series/birdie-wing/episodes/e20/. G is the Gemini generation. A is the private BW-ASTRA-63 generation. The private handoff binds the exact trees, admission revisions, later edits and all historical ledger deltas. This document neither opens a run nor supplies a third entering record.
+
+| Source | Commit and blob | SHA-256 |
+| --- | --- | --- |
+| G · entering freeze | `e154a40b747bf50a5fa25d692521db2ac7a89362` `b22778be4f5312239d301c29600ea1aa7c5083a7` | `ca0b03ebf94065ec16b02d6ae78283827aba99950dc83c3a720c9a46beaad2ca` |
+| G · checkpoint | `e154a40b747bf50a5fa25d692521db2ac7a89362` `388c4dfaffaf854ba1165c07b0e93314b3b8fda3` | `962d2216d3a89ee9f2eb38c91d505c907b0ebaaaec512e0c011d08713cd19f09` |
+| A · entering freeze | `b127a7a4ed1d549ff431907500a21f27c871c81a` `4f9234a0138fbd36a818a437fbbaa58aee9741f0` | `3d8d8efca062d21c7a97fd2b94f74eb7e87f42ecaec6d5f6a3df077d09595bd0` |
+| A · checkpoint | `b127a7a4ed1d549ff431907500a21f27c871c81a` `9ad6d3660bde4bc6ab5d132032bfefb9e570855b` | `b0b22fda21b54319e59a3ff0be210a7fb1cf97ae45abfa9b94e2733f9fb0ab83` |
+
+## Inspected material
+
+BW-E20-W01 [0,1421.005) seconds. Main Japanese audio, separate calibrated picture sequence. All 24 overlapping minute packets inspected by I, 1,422 labelled picture samples at nominal one per second, 192 × 108, 24 kHz mono for the ordered pass. 173 targeted stereo returns requested. Supplementary frame runs and sound intervals, including any transport exclusions, are individually recorded in coverage/e20.json in the audit. W01 to V01 by frame order with maximum measured timestamp difference 500 μs. No continuous video perception claimed.
+
+| Observer | Pre-comparison record SHA-256 | Seal UTC |
+| --- | --- | --- |
+| I | 8c1b5b2f807faefa3e66078056a2ec857e3aa254bc6c7b1cc3b96415733b4935 | 2026-12-28T02:09:25+00:00 |
+| S | 4a59c51964595aeb678a964570ea85cb18e08a9023ea59dc31e83950ee491a81 | 2026-12-20T05:13:42.6616524Z |
+| R | 80d6d8249d8271b0279fdd6d2dd5a8af6141aa2ae1ed08cdf6e1d9b7ff31641c | 2026-12-20T04:53:04.5913042Z |
+
+## At the close of episode twenty
+
+At Maihama Country the Japan Women’s Open goes to Aoi Amawashi, fifteen, first year, first attempt, amateur. After +4, −8 with no bogey, −7, she stood alone second at −11. Last day −10 by reconstruction for 267 and −21. Reika Shikishima on three consecutive days of −5 led by four, gained one more at four on the fourth day and kept that gap through fourteen. Different holes even before the rain. Aoi credits Shining Wings, plays driver from turf. Eagle against bogey on fifteen, eagle against inferred par on sixteen, birdie to take the outright lead on seventeen. Four metres by call to win on eighteen. No secure final figure for Reika, ultimate margin, commercial decision, penalty, new luminous shot name, length of driver, precise timing of caddie clearance, certain suspension or exact relation of the luminous opening stroke to day two scoring. 〔04–08,10–18,21–28,31–71,75–76〕
+
+Reiya Amuro admits slipping out and watches from his hospital bed after the outing. Urges the pleasure of competing. Kinue Jingūji with him, almost certainly also behind the chair, no visible sling at bedside. No clinical update, verified account of permission, paternity discussion, evidence of what she understood about the two families or further indication of symptoms in Aoi. News to coach first on tomorrow’s agenda. Question of Aoi’s parentage pending. No access to that visit at this boundary. Seira Amawashi celebrates with Kutsugi, no new directive. 〔17,19–21,43,50,54,65–71,79,98–99〕
+
+Aoi thanks Amane Shinjō publicly and calls her partner in victory. Amane objects to attention, values help with school, qualifications and her mother’s circumstances. Weather training by report, plan and interventions before play, success in excess of one estimate, no proof of perfect forecast. Aoi knew of freedom conditional on going professional. Describes intentions to take leave and to tour, stimulated by competition with Reika and meeting Eve. Amane asks to stay as exclusive caddie, invokes Reika’s proposal, wins agreement on thirty percent of prize money. Plans for an Athena golfing contract distinct. Reika already holds data from Amane, purpose disputed, permission, actual use and Aoi’s knowledge open. No signature, payment, leave, tour start, release, new agreement with Reika or demonstrated equality of resources. Aoi accepts Amane’s plea for the majors, declares love in a rush. Amane objects to the embrace and rebuffs prospects for such love. Last physical outcome unseen. 〔01–03,07,18,32–59,69,72–101,127–128 · E19/18,23–26〕
+
+Alan Harvey with Eve and Ichina Saotome in the air. Eve and Ichina at Luminous Club in Scotland. Ichina reports Japan result, proposes a pace after earlier diagram work. Eve wants to win the European Ladies Open to play Aoi professionally. Victory required on her Arios route, recommendation, equipment and exclusivity undertakings distinct from actual sponsorship performance and access to a named opponent. An apparent Blue Bullet flies past them. Leo Millafoden wants to take on the daughter of Kazuhiko Hodaka through Aisha Khambatta, his favored student. Aisha likely golfer, Leo still possible. Ichina within earshot of Leo’s kinship claim. Eve addresses her by name and gets an explicit reaction. No comparable response to the ancestry claim, confirmation of full memory, overt design to hit anyone, verified entrant roll, finding on products, victory or automatic meeting. No new disclosure concerning Michael Burton, Alan’s history, Rose, the wreck, Catherine or Rimelda. 〔29–30,102–126 · E18/10–15 E19/04,53–56〕
+
+## Source, inspection and review
+
+BW-E20-W01, S02E07, [0,1421.005) Japanese. Ordered overlapping sampled picture and heard sound windows including credits and return. Pictures for pages 19–22 retrieved again separately after sound. Stereo returns [0,87) and [174,1421.005) with overlap and repeats. C1–324 at zero shift for location. Native returns cover identities, expressions, hands, speech changes, marks, flight, line, water, board, pressure, credits, coda and last pictures. Earlier episode returns for reuse and emblem. See private coverage and interval logs for individual frames, crops, displays and sound measurements. No extension of motion continuity to gaps in the returns. 〔01–128〕
+
+Historical entries, full readings, exits, material reviews and ledger changes compared after sealing the integrator’s first account. Prior exposure preserved. Amend that account especially on slotting the opening stroke, attribution of the sound of admiration at fourteen, reading full power at fifteen, group under umbrellas, timing of commercial language, the visible side of the pink phone, arrival of the challenger, relation between hearing and responding to a name. Rehearing after R2 included simultaneous objections, the price, the cry and answer, the two expressions of intent in Scotland. A truncated supplementary hotel display was recovered separately. Separate blind selections from challenges after proposal. R2 has selected through the ending. 〔01–08,31,37–42,56,75–79,103–125〕
+
+§15.6. Read back cast, graphics, conversation, competitive rows, family terms, offscreen attributions and naming turns. 敷島零華 (Reika Shikishima), 矩継麻琴 (Kutsugi), 姫川みずほ (Mizuho Himekawa), 伊勢芝九葉 (Kuyō Iseshiba). アイシャ・カンバッタ (Aisha Khambatta, surname also transcribed Kanbatta). Keep Kōran and Nada Minami separate. Sekitō by sign and sound, 関藤 (Sekitō) from cue. The man with the phone is the likely addressee. Descriptive reference to second man, caller, bibbed attendant, group under white umbrellas, photographers and attributed poster (SOURCE_REQUIRED_ANONYMITY). Keep 大里桃子 apart from possible namesake Momo, reserve readings for both lower rows and distinguish studio questioner from any unproved credit (AMBIGUOUS_REFERENT). Titles for boss, coach, patient, young mistress, professional and relative do work in dialogue (JUSTIFIED_ROLE_REFERENCE). Distinguish Reika and Reiya, Aoi’s and Amane’s mothers, open declarations, unshared knowledge, past instruction and represented thought (KNOWLEDGE_BOUNDARY_REQUIRED). 〔10–21,24,34–36,43,50,54–58,61–62,67–84,92–104,114–128〕
+
+## Historical forecasts and decisions
+
+| Owner and ID | Original lines | Confidence | Test and failure condition | Reconciliation | Reason at this horizon | Evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| G · BW-E20-FC-01 | F57 D162 K53–54 E382 | unstated | Material Open advance through cut or weekend contention, outcomes of the named shot, or tournament or professional decision. Absence of all qualifying advances disconfirms. | STRENGTHEN | Conclusive via final-day contest and win. Weekend implies clearance. Likely a further view of the named shot, no firm hole. Club play explicit. No independent requirement or result for registration, commercial decision or release from family terms. | 04–08,11,13–28,31–71,75–79,85,92–99 |
+| G · BW-E20-FC-02 | F58 D163 K55 E382 | unstated | European progression by arrival or play, present return or entry of teacher and pupil, or renewed action by Michael, Alan, Charlotte, Catherine or Rimelda. Absence of all qualifying advances disconfirms. | PRESERVE | All three routes. Venue, Leo and Aisha in the present, Alan on plane. Neither registration nor play is required for this result. No further affirmative inference about expense, sponsorship performance or the other four people. | 29–30,104–121 |
+| G · BW-E20-FC-03 | F59 D156,164 K45 E382 | unstated | Material progression by deterioration, hospital aftermath or confrontation concerning Reiya, pressure for or confirmation of paternity or knowledge by Kinue, family conflict after phone call or Aoi clinical update. Absence of all qualifying advances disconfirms. | REVISE | G marks disconfirmed strictly. On balance support the expressly listed hospital aftermath alone. Reiya admits slipping away and arranges to cheer from his room, visibly back in bed exercising that limit. A reversal in access after attendance. A narrower test requiring fresh clinical information would fail. No further crisis, test, other family action listed or proof of a breach. The planned report does not explicitly defer a paternity discussion. The original win condition came from Aoi. | 18–21,43,50,54,65,70,79,99 |
+| G · BW-E20-FC-04 | F60 D156,165 K46,61–63 E382 | unstated | Active development via Eve Rainbow or Aoi luminous technique or Wings in official competition, new lion crest, or specified disclosure about kinship, Alan, Rose or fire. Negative list drops Wings by name, leaving live Rainbow Bullet or Shining Shot, crest or listed discovery. Absence of all qualifying advances disconfirms. | REVISE | G confirms on the first branch for continuation and Wings. Retain support via the explicit official Wings test alone, the fuller specification of what counts and expressly credited by Aoi. A fresh named stroke would remain open under the shorter wording. No need to force a second shot name or count the unseen hitter as Eve. No new firm crest, certification of historical totals or qualifying mystery. Exposure to Kazuhiko’s name concerns a different person from the criterion. No reason to infer hearing by Michael or descent from Michael learned by Ichina. | 04–08,29–30,36–42,52–53,104–121 |
+| A · BW-CL-0099 → R1 | F46 K60 E1114,1424 | moderate conditional | After victory, Aoi asks Reiya directly about biological fatherhood at first informed free opportunity while unresolved. Knowingly passing one fails. Exclude pre-win, imagined or unavailable chance and third-party resolution. | PRESERVE | Open. Victory achieved. Planned report, no subsequent meeting yet. Fear of loss, illness and opportunity matter. No prior speech made audible by later pledge to watch. | 19–21,43,50,54,63–71,99 |
+| A · BW-CL-0086 → R4 | F44 K61 E1101,1418 | low to moderate | Aoi presses again or seeks another route to play Eve at first informed actionable free choice after refusal. Yielding a known usable route fails. Exclude hope, reprise, others’ action, ignorance and constrained or imposed play. | PRESERVE | Open. More golf partly because of Eve is positive evidence of inclination. Trust and family pressure still bear. Neither the Open win nor a proposed professional career offers a specific, usable alternative meeting. | 21–24,63–71,85–89,98,104–107 |
+| A · BW-CL-0069 → R9 | F45 K62 E1084,1411 | low to moderate | First free disagreement with a playing partner, safer route available. Expect Eve to urge direct cup attempt. Choosing safety without advocacy fails. Exclude thought, agreement, caddie advice, solo play and compulsion. | PRESERVE | Open dormant. Hard leave weighs against. Caddie proposing attack, Aoi’s choices and an unidentified player’s show of force supply no occasion for this test. | 29–30,33–43,52–55,104–121 |
+| A · BW-CL-0065 → R5 | F47 K63 | closed unconfirmed | Eve presses to oppose Aoi or objects to losing chance at original first freely answerable understood pairing proposal. Assent without either fails. | PRESERVE | Remains unconfirmed at E12. Neither credit image nor new wish to play as pros supplies missing earlier terms. | 102,104–107 |
+| A · BW-CL-0091 → R1 | F47 K63 | closed supported | Ichina takes concrete step to go at first free informed chance after call. Freely declining or knowingly losing opportunity fails. Exclude promises alone and others’ actions. | PRESERVE | Supported by E18 acts. Further evidence of travel, planning and continuing interest carries no new forecast credit. | 29–30,104–107,113,122–123 |
+
+## Acceptance record
+
+The independent second pass followed the sealed observation and the integrator proposal. R2 returned thirteen challenges after blind selection through E25. I inspected alternate frames and heard the Scottish, practice and hotel passages again. All five R2 numerical results reproduced, links in the independent return. Changes include the changing temporal form of the stroke, the directed calls, score, student captain, bargaining, access, two echoed assurances, emblem, hearing and forecast criteria. §15.6 keeps printed-only lower rows, assigned speakers and horizons apart. R2 retested all thirteen responses. Score, frame replacements, historical forecasts and reconstruction survived. I repaired how Kuyō cites Aoi’s eleven under, Amane’s line judgment, the strain in Aoi’s vow, several ambiguous references, the scope of the proposed Athena arrangement, the timing of Eve’s expectation and the answers to Leo. Additional comparisons now indexed. In preserved reply 3 the cut at v7555 includes trees against sky, and in reply 4 the prior report concerns illness and strain. R2 tested the earlier revision. The integrator has seen E21 in the interval and excludes it as evidence for E20. Integrator readback of these local changes, cumulative test to follow. 〔01–128〕
