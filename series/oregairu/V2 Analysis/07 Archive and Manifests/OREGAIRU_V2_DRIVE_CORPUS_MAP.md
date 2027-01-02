@@ -19,27 +19,38 @@ next_artifact: OREGAIRU_V2_COMPLETION_AND_EXPANSION_STATUS.md
 
 ## Current operations added 2026-12-26
 
-The [release and edition register](../../Extension%202026/Admission.md) records the completed PR 195 receipt. Older release and acquisition notes below retain their dated scope. The original V2 analytical boundary and checkpoints remain fixed.
+The [release and edition register](../../Extension%202026/Admission.md) records completion of the V2 release in PR 195. The October directions below, including the proposed next artifact and acquisition steps, belong to that earlier record. For the 30 December discovery entries and current assignments use OR26 below. The original V2 analytical boundary and checkpoints remain fixed.
 
-**OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. Next collect independent R/T findings. No successor is current.
+**OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. The [main audit](../../Extension%202026/Audit.md) and [targeted decisions](../../Extension%202026/Hearing.md) are available for review. [Production](../../Extension%202026/Production.md) identifies the first 41 character studies and 34 proposed models. Consult [Corrigenda](../../Extension%202026/Corrigenda.md) and [the review decisions](../../Extension%202026/Judgments.md) for qualifications. Work continues on the outstanding assignments, revisions and source returns before testing. The run record distinguishes the earlier publication hold from the ordinary admission route following PR #1114. No successor is current.
 
-**X26** is the separately authorized sequential extension under the existing V2 analytical method 2.1 and synthesis architecture 2.3 with the [extension amendment](../../Extension%202026/Method.md) and [state index](../../Extension%202026/State.md). Its scope is K01–03, A01–04 and the anniversary mook T only. All new continuity decisions remain confined to the corresponding lane.
+Read [the T24 corrections](../../Extension%202026/Corrections24.md) with the main audit and Toki comparisons. The proposal gives no reading for 大町小町. D13 includes V13 S26 P517–518. At V13 S34 P266–270 distinguish the instruction, single spoken confirmation and nod.
+
+```yaml
+macrp_run:
+  run_id: OR26
+  pass_state: active
+  evaluation_readiness: PENDING_ANALYSIS
+  run_record_path: series/oregairu/Extension 2026/Run.md
+```
+
+**X26** is the separately authorized sequential extension under the existing V2 analytical method 2.1 and synthesis architecture 2.3 with the [extension amendment](../../Extension%202026/Method.md) and [state index](../../Extension%202026/State.md). Its scope is K01–03, A01–04 and the anniversary mook T only. All new continuity decisions remain confined to the corresponding lane. X26 reached [T](../../Extension%202026/T.md). No further reading is authorized. PR #1114 established the active A04 frontier on main before this final admission under initiation §3.9.4. The next work uses the reviewed evidence for synthesis and separate reconstruction.
 
 `SEQUENTIAL_ANALYSIS_LOCK = OPEN`
 
 ```yaml
 project_initialization:
   sequential_analysis_lock: OPEN
-  next_permitted_operation: T
+  next_permitted_operation: NONE
 sequential_execution:
   mode: continuous_sequential
   unit_type: publication
   authorized_start: K01
   terminal_boundary: T
-  committed_high_water_mark: A04
-  next_candidate_operation: T
+  committed_high_water_mark: T
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
+  evaluation_readiness: PENDING_ANALYSIS
 ```
 
 ## First-read status and authority

@@ -23,6 +23,7 @@ The starting frontier has no accepted extension event. V2 Checkpoints A–E and 
 | A02 | [On Parade](A02.md) | A03 | No fictional transition between contributions |
 | A03 | [Yui Side](A03.md) | A04 | No fictional transition between contributions |
 | A04 | [All Stars](A04.md) | T | No fictional transition to the anniversary mook |
+| T | [Toki](T.md) | NONE | No further unit. No change to fictional time from the retrospective |
 
 ## K01 · Exit at the lift
 
@@ -173,3 +174,23 @@ The [All-Stars reading](A04.md) with its integrated rulings and comparisons cont
 | A04-S16 | .08–15, S1–11 and S33–56. Signed reflections, title design, apparatus, professional profiles and fourteen catalogue pages. | P. Use the separate inset signatures in .04. S33–39 yield publication testimony and attribution constraints. Advertisements, notices, the judge's reviews and staff copy are time-bound. No other medium admitted. |
 
 **Exit.** A04-S10–15 extend late ordinary life in one authorial supplement. Reassess all five participants in that lane. Preserve the limited evidence about two further officers. A04-S1–9 supply comparisons for the separate anthology synthesis. No guest imagination, production anecdote or physical resemblance revises a numbered relationship. Proceed to T without an inherited fictional present.
+
+## T · What the anniversary can change
+
+Use [the unit decision](T.md) with [the section record](Treading.md), [T.V01–26](Tchecks.md), [SPT](Tspec.md) and [CRA–CRC](Treview.md). S1–125 are the 125 fixed-layout leaves. There are 77 headings, 76 distinct destinations. S116 holds two. Unnumbered and unindexed matter is included. The following are changes in the available account of the works. Only an independently located episode can affect fictional state.
+
+| State key | Evidence at T | Scope and retrieval limit |
+|---|---|---|
+| T-S1 | .01–03, .48, .63, .67 and S124. Recombination of figures, nineteen frontispiece displays and twelve anthology illustrations linked to the earlier witnesses. | Visual and publication history. Earlier content with a new caption or crop is still one image occurrence. No depicted anniversary marriage. |
+| T-S2 | .04–18. Seventeen retrospective profiles with selected language. Voice, framing and ownership recovered separately. T.V01–03 and T.V26 return the claims to their earlier settings. | Use the essay as writing, commentary as commentary, an extraction from two turns as two turns. Friendship, jealousy, effort, a rationale heard by one person and labels used by others need their local qualifications. |
+| T-S3 | .19–38. A 21-row calendar, eighteen guides, eighteen Playback displays. T.V04–08 test date, placement, speaker, alternatives, institutional duties and discrepancies. | The office that permits, the student who volunteers and the party who can evaluate success can be different. Preserve the swap at tennis, the misplaced lesson, the gap between request and consent, the two proms and the several times under V14.5. |
+| T-S4 | .40–43. Guide to branches, summarized disc bonuses, accounts of K01 and K02 and scheduled K03. T.V09–11 distinguish the two races, the differently specified rumors and a supposedly first meeting. | Use actual K chapters and the linked occurrences in the correspondence record. No evidence for the contents of the supplied third volume by anticipation. The excluded novels have no state here. |
+| T-S5 | .44–47. Twenty-six story cards plus covers and illustration credits. T.V12 tests placement and attribution. | Watari has the final position in each book. Read the four contributions independently, and each guest separately. The identity of the two writers at S125 cannot be projected onto individual unsigned cards. |
+| T-S6 | .39, .49–58. Products, history, adaptations, packaging, publicity, events and pictures. T.V13–15 test reuse and the potential for conflating earlier and later forms. | A launch date, volume number, campaign role, date on a design and joke in a caption each answer a different question. No other media admitted. |
+| T-S7 | .59–65. Three people on the early books and their direction, two on adaptation, three cast replies, two audiobook replies and two manga replies with commemorative drawings. | T.V16–18. Keep the editor's recollection, author's report, illustrator's account, interviewer's analogy and audience response distinct. The writer's report of adding exchanges cannot select missing words. |
+| T-S8 | .66. Fifteen attributed contributors. A recollection of a small gesture, habits of reading, imitation, changing explanations, composition and disagreement over resemblance to a hero. | T.V19. An allusion can be verified in prose. The measured effects and any correspondence with people outside these accounts are unavailable. No conclusions about everyone who read the books. |
+| T-S9 | .68–70. Early rehabilitation plan, writer's specimen and a five-part outline. Who would know the gift's recipient, invent a criticism or substitute in a match changes between versions. | T.V20–22. The outline neither controls the book nor supplies the material of the final conversation. Keep the anonymous closing comments distinct. |
+| T-S10 | .71–76. Five alternative histories, partial knowledge, birthdays, audiences, conduct, relationships and samples of speech. | T.V22–26. No club record amended, earlier biography completed, classroom laughter assigned or professional identity corrected from these plans. |
+| T-S11 | .77. Imprint, cooperation and publication apparatus, including two different editors with the same family name across the volume. | Verify the represented edition. Treat missing interviewer allocations, miniature lettering and the extent of revision to the plans as limits. |
+
+**Exit.** Eight transactions complete at T. The publication admits no usable new fictional state of its own for a reconstruction. A test occasioned by commentary can still recover stronger evidence from the separately admitted prose. The source of such a change must be the passage that supports it. No further unit is authorized. Proceed to cross-source assessment, with the main freeze intact.

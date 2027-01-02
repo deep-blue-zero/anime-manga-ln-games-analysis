@@ -1,0 +1,84 @@
+---
+series: OREGAIRU
+artifact_type: macrp_targeted_evidence_record
+scope: OR26 T1 and T2 · main, terrace and wager only
+generation: V2-extension-1
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+---
+
+# Who can answer and who can decide
+
+## Boundary and record
+
+The two deficiencies in [Run](Run.md) concern information available to a listener and standing to decide a collective matter. Both require the order of turns, unspoken material between them and a check on who was actually present. This is retrospective extraction under MACRP-T. Use the main Japanese EPUBs in [Admission](Admission.md), raw paragraph ordinals including blanks, TEXT only. Each diagnostic selects one continuous exchange from its approach to the end of contact. Select everyone with a material opportunity to intervene, including the recipients of incomplete turns. Stop when the grounds for an answer, the extent of assent and the remaining uncertainty can be separately specified for each. Earlier arrangements enter only as recalled here. The ride, earlier contest terms, later uses of the promise, and retellings cannot decide contemporaneous access. Other units remain outside these diagnostics. No new book reading, general search for a cause or extension of chronology follows.
+
+The principal inspected **all 439 positions, 430 with text**, including the contextual material on either side of the disputed utterances. The two specialist returns are [RA1](RA1.md) and [RB1](RB1.md). [Fid26](Fid26.md) and [Rival26](Rival26.md) give separate source and counterexample reviews. Initial observations precede their assigned comparisons. Their local observations, evidence fields, opposing readings, estimates and citation sets remain attached to each decision below. Critical decisions concern these claims and sampled input models only. The principal also checked the external routes outside the critics' packets. All four accounts and the principal share the same two witnesses, with POST_REVEAL exposure. Confidence is high for turn order and speech channel, moderate for implications and low for exclusivity of motives. All here are proposed analytical revisions. No promotion.
+
+### Occurrences and joins
+
+Use the following main occurrence keys for *all* citations of these events, including the specified V2 routes, the audit and the later models. The same action seen through different turns or embedded in a recollection retains its key. The observation ID is the contributor's finding plus local E and, where necessary, the paragraph. Quoted turns, narrated acts and the occurrence of interior language are direct observations in Hachiman's account. His reconstruction of a motive and participants' claims about themselves are attributed. Interpretations and near transfer are inferences. A modal rival remains a hypothesis unless the record leaves it unresolved. No other participant has access to private language on this evidence. These characters act under their own control.
+
+| Key | Main witness and event | Local E aliases | Baseline join |
+|---|---|---|---|
+| M11.31a | V11 S31 P1–167, text/part0029.html. Walk from the wheel and negotiation on the terrace. | RA1 1, RB1 1–3, Fid26 1, Rival26 1 | V11-E127–162, HEN-094, 096–097, CS-HAC/YUK/YUI-04, RS-TRI-04 and linked dyads, RIE-061–063. The naming argument in HEN-095 has a local analogue at P74–79. |
+| M13.34a | V13 S34 P3–23, item/xhtml/p-0034.xhtml. Summons amid classmates after the weekend. | Fid26 2, Rival26 2 opening | Same member. P5 reports the preceding day's maintenance only. |
+| M13.34b | P24–61, Yui in the corridor then teacher and pupil continuing alone. | Fid26 3, Rival26 2 continuation | ELP-HIR-119 P59 belongs to the late invitation. |
+| M13.34c | P65–164, reception room with Yukino's mother and Hiratsuka. | RA1 2, RB1 4, Fid26 4, Rival26 3 | [V13 rows 111–115](V13loc.md). |
+| M13.34d | P168–187, council room. | RA1 3, RB1 5, Fid26 5, Rival26 4 | ELP-IRO-047 P173. |
+| M13.34e | P191–272, approach to the clubroom, exchange and departure. | RA1 4, RB1 6, Fid26 6, Rival26 5 | V13 rows 116–126, HEN-112, CS-HAC-05, CS-YUK-06, RS-HY-05, RS-TRI-05, RIE-074 and DA-08. |
+
+## T1 · Hachiman's refusal and the replies available to Yui and Yukino
+
+**The problem starts before the interruption.** At P8–33 Yui leads, Yukino prompts the hesitant Hachiman, and a joking answer about going home gives way to Yui's specification of the three. Yukino asks what she means. Yui turns to Hachiman instead. P34 names thanks, P38 asks about the consultation, P39–40 receives a faint reply, P43 presses the packet into his hand. The remembered earlier consultation at P41 remains an earlier occurrence. The effort discerned in the uneven cookies belongs to Hachiman. Yukino asks about making them alone and voices praise. Yui's voluntary gift is a SITUATIONAL_CHOICE. No stable preference is at stake. His doubt about a further meaning and regret at her expression are private on either side of P60's assertion about thanks already received.
+
+At P63–79 Yui reasserts the description, turns away and says 全部ほしい (want everything). Hachiman's analogy to a soliloquy concerns expectation of response. He strains to hear. After her turn back, a decision and a probable last request coexist with his doubt that all three have the same thing in mind. P82 initiates touch before her assertion of knowing the answer. P88 embeds Yukino's faint わからない (I don't know) in narration. Yui releases her arm. P89 is tentative. P94 conditions the bid on winning. Taking the hand at P106 renews contact after the earlier release of the arm. Asking an actual question leaves room for an answer even as Yui's framing and physical approach increase pressure. Anticipation of refusal is compatible with hope of assent.
+
+**Hachiman interrupts.** He stalls at P97–99. P100–105 gives attraction to an excuse and suspicion of the result. Yui asks Yukino, who starts twice. P111–114 locates two private objections, to another person taking over Yukino's future and to leaving Yui's self-condemnation standing. At P115–119 he deliberately prevents completion. His stated objection assigns responsibility for the problem to Yukino. The narration places Yui opposite him. Both have access to this much. His argument for her judgment has cost Yukino the very next words.
+
+| Raw P | Available from outside | Withhold from asserted listener knowledge |
+|---|---|---|
+| 120–127 | The additional charge at 124, a pause, Yukino's trembling mouth, Yui's small nod. | The assigned kindness and strength, his reliance and fear of repaying kindness falsely. The surf complicates reception of the charge. Its target cannot simply be fixed as Yui personally. |
+| 128–137 | Refusal of ambiguous answers and cozy mutual accommodation at 128, then fragmentary effort, suffering, struggle and an unfinished first person at 133. | The desired alternative, acknowledgment of imposing an ideal, fear of lying to someone dear and demand for an answer without evasion. P134 denies confidence in how much of the last fragment carries. |
+| 138–144 | Yui anticipates that kind of response in her own account. Smile and reciprocal nods follow. | Recognition of his stance is strong. A plan to elicit it, exact hearing and his tentative hope of overlap are distinct questions. The drop at 140 is probably on Yui's cheek by proximity. The possessor is unexpressed. |
+| 145–165 | Yukino looks between both, objects to presumption, names Hachiman in recalling his outstanding request, then advances toward both and asks for a hearing. Yui acknowledges the reminder and subsequently invites speech. | The target of P147 is unmarked. His intervention and gaze favor him, the proposal implicates Yui too. P149 does a different job. No completed answer to P107, exact content of the new request, spoken assent from Hachiman or durable settlement follows. |
+
+The imperative at P147 ends in 決めないで (don't decide). Its brevity and the first-person possessive are usable cues. Predicting an adjacent interruption mistakes a compressed account for the dialogue. The shift to a question inviting a hearing at P157 keeps contact possible. At this horizon a hearer may infer an ideal behind the objection. Providing that hearer with Hachiman's self-indictment as a confession would remove the need for such inference.
+
+**Routing decision.** The primary locator ledger L223 and L243 cannot reach these late turns with a range ending at V11-E096. V11 L1533 locates E096 in part0021, in Haruno's earlier contrast. L1564–1599 puts E127–162 in part0029. The paragraph suffix in this table counts nonempty positions. P2 is empty. Thus Yui's EX-YUI-04 L1357 at 64, 68 and 72 reaches raw P65, 69 and 73. The Yukino study's E158 and E160 correctly reach P147 and P157. HEN-094 joins E148–149, HEN-096 joins E153, and HEN-097 telescopes E147 and E158. Preserve those identifiers. Mark the first two recognitions private and reopen the interval in the third. The route error and the speech error have different causes.
+
+## T2 · Three different senses in which a decision can hold
+
+**A decision to proceed.** P11–38 gives public summons, a quick departure, Yui's offer to accompany, an aborted turn and request for contact. Hachiman's wish to bear the last exposure himself remains private. At P39–61 Hiratsuka has a different audience. Hachiman allows that things have largely gone to plan and that he can proceed without favorable odds. He gives no estimate of them. Her invitation follows. The later meeting contains neither a representative of Yui nor a contest verdict. The mother sees the decoy at P82, Hiratsuka supplies unmanaged risk and revisions, Hachiman redirects his appeal to persuasion and supplies his name despite the teacher's restraining touch. His calibrated courtesy, step and joke about recovery are available, the calculation and revulsion are inward. The undertaking to speak with parents at P151 and latitude over how to convey the revised plan at P157 establish limited powers. The notification to Iroha follows her intervention as he leaves. P172 gives work under pressure to the deputy. P173 gives a snack to Iroha. No other council-room occupant is shown receiving the following clubroom conversation.
+
+**A contested award.** Hachiman sits in his usual place. Yukino hesitates and sits nearest the window. At P211–232 he reports the revised plan and adds defeat. She credits his method. He ascribes foresight to her. She specifies a doubtful premise and describes expecting him to manage somehow. His joke about trust, her surprise at that expectation and her retrospective 依存していた (had been depending) allow reliance without detailed foreknowledge. His renewed claim for her win appeals to the plan actually going forward. His nods concern that result. His desire to end the discussion remains private.
+
+At P233 she declares the contest over and requests compliance. He raises the total at P235. Her appeal to the special terms stirs recognition. He disputes interpretation. The invitation at P240 puts a decision back in his hands without naming its object. P241–244 supplies his incompatibility between deciding for her and honoring her autonomy. He infers she let misunderstandings stand to reach this point. It would take stronger evidence to attribute their creation to her. P245 speaks of Yui's participation in the contest and the teacher's discretion as judge. Repetition and a broken continuation, with urgency at P246, support an effort to buy time. The procedural point survives. The wording can admit a broader ethical criticism. It cannot itself be his reply to P266.
+
+**An undertaking.** His voice trails off at P248. Yukino describes the unprecedented pleasure of time together at P249. He lowers his arm at P250. Only then does she elaborate on new experiences and reliance at P251 and judge the relationship against her sense of his wishes at P253. She credits help at P255 and proposes an ending at P257. He privately inventories reasons for contact as exhausted and treats codependence as dissolved. That verdict has no diagnostic standing. P261 concedes, P263 offers whatever he can do, P264 strengthens the vow inwardly. At P266–270 she asks him to fulfill Yui's request. He checks whether that is Yukino's own wish. She confirms. He accepts and leaves. The contrast between お願い (request) and 願い (wish) tracks two roles. The request belongs to the absent person. The wish here belongs to Yukino. Hachiman undertakes performance. A consultation with Yui is a plausible next means. It does not exhaust the language of fulfillment.
+
+An agreed concession between two is compatible with unresolved total standing. A proposal may risk allocating a future while leaving open the narrower reading that Yui should actually be asked. Hachiman assents to the undertaking, Yui supplies neither a specification nor a waiver in this room. No personal entitlement to a particular relationship follows. Preserve that tension in both recipients' states and in any future account of who wanted the result.
+
+## Adjudication by frozen finding
+
+The decision codes below distinguish evidentiary disposition from the proposed treatment of the affected claim. **C** means INDEPENDENT_CONFIRMATION, **S** INCREASED_SPECIFICITY, **A** ADDED_CONTEXT, **M** MATERIAL_CORRECTION, **X** NEW_COUNTEREXAMPLE, **V** RIVAL_INTERPRETATION, **O** UNRESOLVED_CONFLICT, **J** REJECTED_INFERENCE, **L** PERSISTENT_LIMITATION and **N** NEW_EVIDENCE. Transitions are **p** PRESERVE, **s** STRENGTHEN, **r** REVISE, **d** DOWNGRADE, **j** REJECT, **o** OPEN or a dash for no prior claim. Severity concerns the stated use. It can differ from a specialist's recommendation or a model audit that tested a weaker reading. No row edits a frozen claim.
+
+Each listed ID receives the decision in its row, with the original detailed references and rival attached. Only the specified proposal receives that decision. E.g. confirmation of an observation confers no new weight on the occurrence. RA, RB, F and V in this table expand to RA1, RB1, Fid26 and Rival26. For grouped numbers apply the prefix to each.
+
+| Finding | Decision | Principal disposition and downstream scope |
+|---|---|---|
+| RA 01a, F 03, V 25 | M r · major for a literal turn | Yukino L444, Study 03 L479 and HEN-097. Keep promptness once she has the floor. Disallow an adjacent interruption. Attach the qualified possessor at P140. |
+| RA 01b, V 03 | S r · minor | Character states L267. Preserve Hachiman as salient and objection as potentially applying to both. Do not specify the withheld answer. |
+| RA 01c, V 02, 26 | S s · major in application | Separate H4's self-assessment from the two listeners' access. H4 alone supplies no proven instruction to leak it. The full speech claim in V11 L753 and E153 does warrant correction. |
+| RA 01d, F 01, V 01 | S s · minor | Keep YU4 initiative and pressure. Use actual order of thanks, memory query, transfer, touch and release. Withhold a common itemization or exclusive design to provoke. |
+| RA 01e | M r · minor | The principal resolves both critics' external routing limits by inspecting the V11 table. Repair the locator ledger's reach separately from counting convention. |
+| RB 01 | M r · major | Correct the literal reading and timing as in [Late L11a](Late.md). CS-HAC-04 and RS-TRI-04 can describe reader access. No blanket retraction of recognition. |
+| F 02 | C p · keep | Confirm the split at P120, 124, 128, 133–137 and the consequences for possible hearing. |
+| RA 02a, RB 02, V 27 | M r · major | Relationship L247, 547, character states L186, dependency L771–785 and Study 03 L640–648. Restore order, retain the ethical problem as inference, correct attribution of an explicit general principle. |
+| RA 02b, F 06, V 07 | C p · keep | Preserve H5 and EX-YUK-06's space for disagreement, her self-description and an actual undertaking. His self-assessment and her view need not converge. |
+| F 04, V 04 | A s · minor | Separate sites, authority and social opportunities. Credit the additional council notification. Keep the seat qualification. |
+| F 05, V 05, 06, 28 | S s · major in application | Distinguish declaration, request for compliance and later content. Respect, delay and reliance can coexist. No exchange of vows among three. |
+
+The decision applies alongside [Checkpoints 21 and 26](Checkpoints.md), [Ledgers 30 and 38–39](Ledgers.md), [Portraits 12 and 31](Portraits.md), [Consent 08](Consent.md), [Leads 16–17](Leads.md) and [Revisions 08](Revisions.md). T1 and T2 meet the stated extraction stop. Both specialist comparisons, both independent critiques and principal reinspection cover the diagnostic claims. The adverse cases limit transfer even within the main story. Later model testing, independent acceptance and any owner action remain separate. Neither diagnostic alone warrants a wider rereading.
