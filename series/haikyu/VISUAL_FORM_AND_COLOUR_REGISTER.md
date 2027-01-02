@@ -2,7 +2,7 @@
 title: "Haikyu!! — Visual Form and Colour Register"
 artifact_id: HQ_VISUAL_REGISTER
 artifact_type: visual_form_colour_register
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "INITIAL-generation register rules and current view, plus the rows accepted through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V01–V45 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. 10th Chronicle and Final Guidebook are a separately admitted lane"
 created: 2026-11-07
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 ---
 
 # Visual form and colour register
@@ -42,14 +42,14 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V40; reconciled in checkpoints [01](checkpoints/HQ_CP01.md), [02](checkpoints/HQ_CP02.md), [03](checkpoints/HQ_CP03.md), [04](checkpoints/HQ_CP04.md), [05](checkpoints/HQ_CP05.md), [06](checkpoints/HQ_CP06.md) and [07](checkpoints/HQ_CP07.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](ledgers/HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](ledgers/HQ_VISUAL_COLOUR_V26_V30.md), [V31–V35](ledgers/HQ_VISUAL_COLOUR_V31_V35.md) and [V36–V40](ledgers/HQ_VISUAL_COLOUR_V36_V40.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](ledgers/HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
+Frontier: end of V40; reconciled in checkpoints [01](checkpoints/HQ_CP01.md), [02](checkpoints/HQ_CP02.md), [03](checkpoints/HQ_CP03.md), [04](checkpoints/HQ_CP04.md), [05](checkpoints/HQ_CP05.md), [06](checkpoints/HQ_CP06.md), [07](checkpoints/HQ_CP07.md) and [08](checkpoints/HQ_CP08.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](ledgers/HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](ledgers/HQ_VISUAL_COLOUR_V26_V30.md), [V31–V35](ledgers/HQ_VISUAL_COLOUR_V31_V35.md) and [V36–V40](ledgers/HQ_VISUAL_COLOUR_V36_V40.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](ledgers/HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
 
 | Feature to test in later volumes | Pattern so far | Caution |
 |---|---|---|
 | The abandoned toss redrawn (HQ-VX-0001, 0006, 0024, 0134) | Kageyama's private picture in V01, shared at V02 i0163, last the crack in the floor, V25 i0159 | Rarity is no measure of recovery; whose memory V02 i0163 is stays open |
 | The view beyond the net, and the wall (HQ-VX-0003, 0014, 0029, 0033, 0036, 0063, 0071, 0085, 0133, 0139; HQ-VF-0072, 0081) | Hinata's view in V01 and V02; blocks as umbrella, dish, iron slabs, plates and steel, last V26 i0029, i0033–i0034 | Azumane had scored without it, V05 i0160 |
 | Pupil reflecting ball, hand or person (HQ-VX-0002, 0007, 0026, 0035, 0056, 0057, 0064, 0068, 0075, 0096, 0100, 0104, 0107, 0125, 0127, 0136, 0143, 0154, 0179, 0181, 0183, 0194, 0198) | In every block since V01; in V24 and V25 what Hinata watches as a collector, in V27 i0071 a hitter's hand, in V29 i0078 a palm before he hits off the block, in V34 i0060 a hand before he turns the ball away, in V35 i0084 a hand before he hits past it and out, in V36 a hand, a ball and two raised arms (i0037, i0064, i0160), in V39 hands in Hoshiumi's eye three times before a ball off a hand (i0053, i0103, i0160), in V40 a hitter in the eye of a blocker (i0110, i0173) | What the one who looks thinks is often not given; it is explained at V06 i0130 and V20 i0145 |
-| Close view of an eye; eyes shut or open; the court as Hinata sees it (HQ-VX-0021, 0050; HQ-VF-0062) | With learning in V04, in contest in V05, named in words in V09, a darkened court with the free floor lit in V13 | Frequent anyway; count only with a changed action or words |
+| Close view of an eye; eyes shut or open; the court as Hinata sees it (HQ-VX-0021, 0050; HQ-VF-0062, 0219) | With learning in V04, in contest in V05, named in words in V09, a darkened court with the free floor lit in V13; alone before a raised block, seven times in official matches, of which four bring a point (HQ-VF-0219) | Frequent anyway; count only with a changed action or words |
 | Black or blue gutters and grounds (HQ-VX-0004, 0013, 0019, 0025, 0037, 0040, 0089; HQ-VC-0044, 0045, 0047, 0049, 0051, 0054, 0059, 0061, 0068, 0069, 0072, 0073, 0075, 0077, 0081, 0082, 0084, 0087 to 0103; HQ-VF-0129, 0136) | Memory, concentration, defeat; blue is the usual sign of memory from V05 on; V32 has blue paper for scenes not seen before, black frames for reprinted panels; so have V33 (i0109–i0115; i0124–i0125), V34 (i0045, i0173; i0041, i0138), V35 (i0097, i0165–i0171; i0115) and, with blue also for a moment of play, V36 (i0014–i0015, i0073–i0083; i0009, i0174), V37 (i0132–i0139, i0169–i0176; i0030) V38 (i0069–i0070, i0076–i0078, i0158–i0159; i0021, i0109, i0186–i0187), V39 (i0027; dark at the marking of Azumane and Tanaka, i0084, i0094, i0163, i0166) and V40 (i0031–i0043, i0068, i0171–i0174) | No code: a dream without any sign, V26 i0089–i0092; blue behind an evening that is no memory, V28 i0092–i0100, white behind another, V30 i0089–i0097 |
 | Ground of a single colour (HQ-VX-0032; HQ-VC-0024) | Behind decisive hits, V02 to V05; dark behind a toss or a feint, V06 and V07 | Also behind a serve that is received, V05 i0156 |
 | Crosshair or ring with four ticks (HQ-VX-0011, 0020, 0028, 0043, 0062, 0084, 0094, 0144; HQ-VR-0053) | Round a ball, a gap, a body or the intended meeting of hand and ball; last V27 i0021–i0022, i0025 | Aim is the most that all cases share |
@@ -98,3 +98,4 @@ Colour identifies schools and separates sides by bibs; colouring errors occur (V
 | HQ-VH-047 | 2026-12-28 | Volume 38 integrated under `HQ-TX-0038` | Five form, three lettering, two colour and four recurrence rows in the V36–V40 partition |
 | HQ-VH-048 | 2026-12-28 | Volume 39 integrated under `HQ-TX-0039` | Six form, three lettering, two colour and three recurrence rows in the V36–V40 partition |
 | HQ-VH-049 | 2026-12-28 | Volume 40 integrated under `HQ-TX-0040` | Six form, three lettering, two colour and four recurrence rows in the V36–V40 partition |
+| HQ-VH-050 | 2027-01-02 | Checkpoint 08 (`HQ-CP-08`) | One form row, on the isolated eye; the line on close views of an eye extended, the old line kept in the V36–V40 partition |

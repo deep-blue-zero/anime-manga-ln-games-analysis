@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 40 Deep Reading"
 artifact_id: HQ_COL_V40_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: section 11, answer 6 on why Udai stopped (HQ-R-0608, checkpoint 08); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Edition-bounded sequential reading of Japanese colour-edition Volume 40 (HQ-COL-V40 / HQ-WV-0040) at its own frontier"
 source_boundary: "HQ-COL-V40 / HQ-WV-0040, image occurrences i0001–i0187, read after accepted HQ-COL-V01 to HQ-COL-V39; no later volume or companion publication admitted"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -340,7 +341,7 @@ The specialist wrote an account of the play from the pages before seeing a draft
 
 **Who knows what.** Karasuno are not shown to know of the trap in the block as such; Tsukishima lays the blame on his own pass. Besides Hoshiumi two teammates now know that Hirugami was once ready to stop; only the reader knows that he sees no way for himself beyond high school and that the word “shackles” is his. Nobody has told Azumane that Hirugami knows him so well. That Tsukishima reads the gaze is known on court to nobody, as far as shown; that he drew back his arm the commentators see (`i0175`).
 
-**Questions of volume 39.** (1) Azumane finds his way, in chapters 352 to 354, helped by his classmates, Nishinoya and Ukai's exercise. (2) The rotten deal: Daishō calls it tasty, Mika apologises. (3) Hinata's failure to function lasts until `i0105`. (4) Hirugami's turning to him: `i0142`. (5) The name is used of Hoshiumi in Tsukishima's thought only (`i0168`). (6) Why Udai stopped: not found. (7) Without the two tall blockers: Tsukishima was off from 17–17 to 19–18. (8) “About time”: nothing.
+**Questions of volume 39.** (1) Azumane finds his way, in chapters 352 to 354, helped by his classmates, Nishinoya and Ukai's exercise. (2) The rotten deal: Daishō calls it tasty, Mika apologises. (3) Hinata's failure to function lasts until `i0105`. (4) Hirugami's turning to him: `i0142`. (5) The name is used of Hoshiumi in Tsukishima's thought only (`i0168`). (6) Why Udai stopped: nothing new; he had said it to Hinata before the match, other things that he wanted to do, and that nobody had asked for him (V38 `i0148`). (7) Without the two tall blockers: Tsukishima was off from 17–17 to 19–18. (8) “About time”: nothing.
 
 **Open questions.**
 

@@ -2,7 +2,7 @@
 title: "Haikyu!! — Current State and Corpus Map"
 artifact_id: HQ_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.49"
+version: "1.50"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Accepted INITIAL foundation, byte-verified source inventory, active run HQ-RUN-20261226-COL-V01-V45 and accepted readings of V01–V40"
 source_boundary: "Japanese colour-edition main V01–V40 admitted and closed; V41–V45 byte-verified and authorized, not yet admitted; 10th Chronicle and Final Guidebook byte-verified, held for a separate later admission"
 created: 2026-11-07
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 project_initialization:
   status: canonical
   architecture_lifecycle: INITIAL
@@ -124,6 +124,7 @@ Read the [analytical method](HQ_ANALYTICAL_METHOD.md) and [synthesis architectur
 | HQ-COL-V38 | 332–340 | 197/197 | [reading](readings/HQ_COL_V38_READING.md) | [HQ-TX-0038](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
 | HQ-COL-V39 | 341–349 | 203/203 | [reading](readings/HQ_COL_V39_READING.md) | [HQ-TX-0039](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
 | HQ-COL-V40 | 350–357 | 187/187 | [reading](readings/HQ_COL_V40_READING.md) | [HQ-TX-0040](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
+| HQ-CP-08 | V36–V40 | all of the block | [checkpoint 08](checkpoints/HQ_CP08.md) | [HQ-CP-08](ledgers/HQ_TRANSACTIONS_V36_V40.md) |
 
 No monograph, specialist study or synthesis exists.
 
@@ -131,7 +132,7 @@ The [standing source-reading configuration](HQ_SYNTHESIS_ARCHITECTURE.md#indepen
 
 ## Next operation and resumption
 
-The next operation is the complete `HQ-COL-V41` transaction. Resume from the last accepted `HQ-TX` record. Chronicle and Final Guidebook content stays closed until HQ-COL-V45 and the main-only checkpoint are accepted; that phase needs its own admission record and run state.
+The next operation is the complete `HQ-COL-V41` transaction. Checkpoint 08 (`HQ-CP-08`), for volumes 36 to 40, is accepted; checkpoint 09 is due after `HQ-COL-V45`. Resume from the last accepted `HQ-TX` record. Chronicle and Final Guidebook content stays closed until HQ-COL-V45 and the main-only checkpoint are accepted; that phase needs its own admission record and run state.
 
 Architecture and full-series integration use PREMIUM_QUALITY_FIRST to reduce high-cost propagation of false action order, ensemble-state loss and edition conflation. Sequential interpretation uses SUBSTANTIVE_ANALYSIS; checkpoints, monographs, retrospective specialist studies and reconstruction use DEEP_SYNTHESIS; stable indexing uses BOUNDED_STANDARD; hashes use ROUTINE_FAST. Actual model settings are not invented.
 

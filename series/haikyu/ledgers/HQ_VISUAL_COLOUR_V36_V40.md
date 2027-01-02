@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V36 to HQ-COL-V40, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V36–V40 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 ---
 
 # Visual Form and Colour Rows, volumes 36–40
@@ -273,5 +273,24 @@ Text of the current view at the end of V39, replaced there under `HQ-TX-0040`, w
 - Roots, cases: (i0104–i0105, i0131, i0140–i0141, i0149) ¦ An echo
 - HQ-VA-001: V01 to V39 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V39 (`HQ-TX-0001` to `HQ-TX-0039`);
 - HQ-VA-003: established for V01 to V39;
+
+The sign ¦ stands for the border of a table cell.
+
+## Checkpoint 08
+
+Arguments are in [checkpoint 08](../checkpoints/HQ_CP08.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0219 | V12 i0140; V29 i0077; V34 i0060; V35 i0084; V36 i0037, i0099, i0160 | Hinata's eye stands alone before a raised block. In the later six cases a hand, or net and arms, are drawn in iris and pupil; at V36 i0099 the hand is small and in thin lines, and the gap is lit beside the eye | It says that he looks. Four of the seven balls bring a point, two are dug, one goes out, so that it announces no success | V12 i0140 rests on its accepted rows and was not opened again; V29 and V35 likewise. Hoshiumi has the same device (V39 i0053, i0103, i0160) | 5; 6.2 |
+
+Colour, lettering and recurrence: scoped no change at the checkpoint.
+
+### Moved out of the root view at checkpoint 08
+
+The following lines stood in the root register, version 1.8, and were replaced or removed there. They are kept word for word, with links adapted to this folder. Where a line was changed only by an addition, it is printed here too.
+
+- Frontier: Frontier: end of V40; reconciled in checkpoints [01](../checkpoints/HQ_CP01.md), [02](../checkpoints/HQ_CP02.md), [03](../checkpoints/HQ_CP03.md), [04](../checkpoints/HQ_CP04.md), [05](../checkpoints/HQ_CP05.md), [06](../checkpoints/HQ_CP06.md) and [07](../checkpoints/HQ_CP07.md). Page lists for every feature: [V01–V05](HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](HQ_VISUAL_COLOUR_V26_V30.md), [V31–V35](HQ_VISUAL_COLOUR_V31_V35.md) and [V36–V40](HQ_VISUAL_COLOUR_V36_V40.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
+- Close view of an eye; eyes shut or open; the court as Hinata sees it (: Close view of an eye; eyes shut or open; the court as Hinata sees it (HQ-VX-0021, 0050; HQ-VF-0062) ¦ With learning in V04, in contest in V05, named in words in V09, a darkened court with the free floor lit in V13 ¦ Frequent anyway; count only with a changed action or words
 
 The sign ¦ stands for the border of a table cell.
