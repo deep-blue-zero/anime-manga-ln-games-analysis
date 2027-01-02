@@ -21,8 +21,8 @@ On 2 January 2027 the owner answered eight of the fourteen questions listed belo
 | ID | Question | Recommended | Status | What follows |
 | --- | --- | --- | --- | --- |
 | D1 | Does the study get a folder and a branch of its own? | Yes | `ACCEPTED` | The names stay as they are |
-| D4 | May the study be published on GitHub? | Yes | `ACCEPTED` | One draft PR |
-| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `ACCEPTED` | PR #1298, merged on 2 January 2027. A second small PR waits for the owner ([D5](#d5-character-agents)) |
+| D4 | May the study be published on GitHub? | Yes | `ACCEPTED` | One draft PR. Corrections are pushed to it when they are finished |
+| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `ACCEPTED` | PR #1298 and PR #1311, both merged on 2 January 2027 ([D5](#d5-character-agents)) |
 | D8 | Are the eight inherited rows labelled as having no recorded evidence? | Yes | `DEFERRED` | The rows stay as they are, without a label |
 | D2, first part | May people be described in words on the seven questions, without scores? | Yes, two people first | `ACCEPTED` | Hitler and Ashoka are described first |
 | D10 | Which copies of works in copyright may support a claim? | Keep the rule then in use | `DECIDED`, otherwise than recommended | Any copy open to everyone may support a claim that cites the work, books on private uploads included. Evidence given up under the older rule is back |
@@ -56,6 +56,8 @@ The answer stands first in each section. Below it is the question as it was put 
 
 **Answer:** yes, for what is finished on the day of the push. Later additions, the readings in words above all, are pushed only when the owner has agreed to them.
 
+**Added later the same day.** Corrections are pushed to the draft PR when they are finished. The readings in words still wait until the owner has read them.
+
 **What a yes does.** The work is pushed to `studies/historical-ethical-agents` and offered as one draft PR, which only the owner can release for merging. The repository is public, so everybody can read the study from the moment of the push. It contains no score.
 
 **For it.** The study exists on one machine only. On GitHub it is safe from loss, outside readers and the comparison of language models (D11) can open it, and the repository's full audit runs only there.
@@ -68,7 +70,7 @@ The answer stands first in each section. Below it is the question as it was put 
 
 **Answer:** yes. The line has stood on `main` since 2 January 2027 (PR #1298).
 
-**Correction, 2 January 2027.** The next paragraph says that the hold keeps the PACTRIH assessor away. It keeps it from scoring anybody here. But the assessor also makes a list of files that nobody has assigned to a case yet, and once the study is merged, 24 of its files would stand on that list. A review of the draft PR found this, and a run of the assessor's own program confirmed it. One more line in the assessor's policy and in its prompt would leave this folder out. It is ready as a small PR of its own and waits for the owner's word.
+**Correction, 2 January 2027.** The next paragraph says that the hold keeps the PACTRIH assessor away. It keeps it from scoring anybody here. But the assessor also makes a list of files that nobody has assigned to a case yet, and 24 files of this study would have stood on it after the merge. A review of the draft PR found this, and a run of the assessor's own program confirmed it. PR #1311, merged the same day, closed the gap. The programs of all three character agents now leave out [studies of real people](../../../characters/README.md#real-people), and this is at present the only one.
 
 The study's entry page carries a hold that keeps the PACTRIH assessor and the reconstruction evaluator away. It does not bind the character discovery agent, which searches `studies/` for characters. **Recommended:** one line in that agent's policy that excludes this folder, because its subjects are real people. It is a small PR of its own, and it has to be merged before the study. Without it the agent may enter real people in the character registry, and the entries would have to be withdrawn.
 

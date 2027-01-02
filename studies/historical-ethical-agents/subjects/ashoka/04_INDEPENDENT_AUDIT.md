@@ -1035,6 +1035,8 @@ One session searched the dossier for groups of people and affairs that no claim 
 
 It accepted two claims as they were (ASH-C078 and ASH-C083), corrected four and refused none. Of the lines it accepted 21 and reworded 17, and it added 18. ASH-C080 and two lines would have misled. They left out what Pillar Edict VI F sets above the honours. Six older claims got one more fact each, and 13 other proposals were left out. No grade of certainty changed. One grade in file 06 did: for the question I in the northern portrait it is now EVIDENCE_LIMITED and no longer EVIDENCE_MISSING, because two scenes bear on it. The session that coordinates the study then compared the four corrected claims, the six facts and the 35 reworded or added lines with the sources. It changed ASH-C053 and two lines, because the text does not say that the two gifts of alms went to the order. It also replaced the link for ASH-S47, which had led to a print with only the first part of the book.
 
+Some matters that the reference works name still have no claim. They show nothing of how he treated people, or the book was not opened: the eighty-four thousand shrines, the relics, the tree of awakening that he cuts down in one story, the peoples to whom his father sends him as a prince, and later stories of cities and temples in Kashmir and Nepal.
+
 Pages without a name are those of Hultzsch 1925.
 
 | Claim | What was missing | What stands now, and where the evidence comes from | Certainty |
@@ -1051,3 +1053,16 @@ Pages without a name are those of Hultzsch 1925.
 | ASH-C069 | The two Aramaic stones at Laghman, and how two scholars read them | Dupont-Sommer, pp. 163 and 166. Itō, through Kubota, p. 446 | Established |
 | ASH-C071 | A sentence on a brother that is meant in earnest | Xuanzang (Beal II, pp. 91-93) | Established for the texts |
 | ASH-C074 | That the people of Taxila live in another version | Xuanzang (Beal I, pp. 142-143) | Established for the texts |
+
+## Part N. Claims made clearer for the reading, 2 January 2027
+
+The two writers work from a packet that a program copies from the claims. One session built it and another compared it with them. In eight claims they found something missing that a reader needs, such as a doubt that stood in another claim alone, or the sense of a foreign word. It was put in, and one of the two sessions read each change. No statement and no grade of certainty changed, and the old words stand in the field `revision`.
+
+| Claim | What was missing | What stands now |
+| --- | --- | --- |
+| ASH-C007, ASH-C068 | That Tieken counts the two Separate Edicts among the texts that may be later | The doubt, with its page (ASH-S38, p. 37) |
+| ASH-C010, ASH-C063 | The sense of *Lipikara* and of *ahiṃsā* | A few words of explanation beside each |
+| ASH-C019 | That the warning to the forest peoples is the usual reading of a disputed sentence | The note on Rock Edict XIII N says so and names the forest peoples |
+| ASH-C048 | That the date is that of the text | "Text of about 256-255 BCE" |
+| ASH-C053 | Whose word it is that the half fruit is the last thing he controls | His own, and that of the elder of the order. His minister then calls him lord of the earth, and he gives the earth too |
+| ASH-C066 | Five claims that rest on doubted inscriptions, four of them only in part | ASH-C030, ASH-C042, ASH-C065, ASH-C075 and ASH-C079 are named |

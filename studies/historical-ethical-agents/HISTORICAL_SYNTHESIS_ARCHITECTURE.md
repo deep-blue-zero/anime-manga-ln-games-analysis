@@ -148,9 +148,7 @@ Section 2 says where each finding stands. An ambiguity in a construct, noted in 
 
 ## 10. Neighbouring agents
 
-- **PACTRIH assessor.** The entrypoint declares an evaluation hold over the whole study, so its queue leaves these subjects out. Its list of files without a case would still name some of them, until one more line is added ([decision D5](governance/OWNER_DECISIONS.md#d5-character-agents)). Its protocol also excludes historical people. It must not ingest these files.
-- **Reconstruction evaluator.** The same hold applies.
-- **Character discovery agent.** A hold does not affect discovery, and these people are not characters. Since 2 January 2027 a line in that agent's policy excludes the root ([decision D5](governance/OWNER_DECISIONS.md#d5-character-agents)).
+- **Character agents.** These people are not characters. Since 2 January 2027 the programs of the discovery agent, the reconstruction evaluator and the PACTRIH assessor leave out every [study of real people](../../characters/README.md#real-people), and this study is on their list ([decision D5](governance/OWNER_DECISIONS.md#d5-character-agents)). Its entrypoint also declares an evaluation hold over the whole study, and the assessor's own protocol excludes historical people.
 - **Shared-rubric project.** Its drafts are not read or used here. Construct questions go to [method questions](governance/METHOD_QUESTIONS.md), marked with the subjects that exposed them, so those subjects are not later presented as unseen test cases.
 
 ## 11. Amendment

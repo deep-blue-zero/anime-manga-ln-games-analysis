@@ -389,7 +389,7 @@ All 23 people were used to shape the method, its codes and the register of quest
 
 ## 9. Limits
 
-- The sources were not opened for this comparison, except for eighty-two sentences in its first five checks and a few more in the last. Each statement is as good as the entry behind it. Every entry has been read by somebody other than its writer. For most of the last changes after the whole reading, to about 180 entries or to sentences that rest on them, this was only the context that directs the study, which read them beside the quoted source. The two random tests show how little such reading guarantees (Section 7).
+- The sources were not opened for this comparison, except for eighty-two sentences in its first five checks and a few more in the last. Each statement is as good as the entry behind it. Every entry has been read by somebody other than its writer. For most of the changes right after the whole reading, to about 180 entries or to sentences that rest on them, this was only the context that directs the study, which read them beside the quoted source. The two random tests show how little such reading guarantees (Section 7).
 - Many pairs set unlike situations side by side. The text names the difference and cannot remove it.
 - What separates two questions, and what the seven do not see, are readings. Another reader could name another feature.
 - People who left no papers, and about whom nobody wrote, are missing by necessity. Those who paid for the acts described are heard only where somebody kept their words.
