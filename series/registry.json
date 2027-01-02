@@ -1158,6 +1158,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "naruse",
+      "stable_slug": "naruse",
+      "canonical_title": "Naruse / 成瀬は天下を取りにいく",
+      "media": [
+        "NOVEL"
+      ],
+      "repository_path": "series/naruse/",
+      "canonical_entrypoint": "series/naruse/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_NARUSE_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese prose-novel project for 宮島未奈's three 新潮社 books beginning with 成瀬は天下を取りにいく, analyzing character development and directed relationships around the figure the titles name, how each story's narrator or focal character sees that figure, declared undertakings and their pursuit, place, community and story time as the text establishes them, narration and Japanese register including any regional speech, without treating the titles' wording, publicity, reviews, adaptations, translations or the analyst's knowledge of real places and events as source evidence."
+    },
+    {
       "series_id": "no-game-no-life",
       "stable_slug": "no-game-no-life",
       "canonical_title": "No Game No Life / ノーゲーム・ノーライフ",
