@@ -144,6 +144,22 @@
       "catalog_note": "Japanese light-novel cycle 春夏秋冬代行者; seasonal offices, protection and obligation, focalized disclosure and the distinct Dance and Archer books."
     },
     {
+      "series_id": "ai-toka-koi-toka-kudaranai",
+      "stable_slug": "ai-toka-koi-toka-kudaranai",
+      "canonical_title": "Ai toka Koi toka, Kudaranai / 愛とか恋とか、くだらない。",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/ai-toka-koi-toka-kudaranai/",
+      "canonical_entrypoint": "series/ai-toka-koi-toka-kudaranai/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_AI_TOKA_KOI_TOKA_KUDARANAI_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 愛とか恋とか、くだらない。, analyzing character development and directed relationships, the stance toward 愛 and 恋 that the title voices and how the text attributes, tests or revises it, narration and focalization, naming, address and Japanese register, and illustrations as edition evidence, holding the title's cues as hypotheses, recording ages only as the text states them, and handling age, consent and sensitive framing at the level of what the text frames, with owner flags, without importing any adaptation, translation or outside synopsis."
+    },
+    {
       "series_id": "all-you-need-is-kill",
       "stable_slug": "all-you-need-is-kill",
       "canonical_title": "All You Need Is Kill",
