@@ -1494,6 +1494,22 @@
       "catalog_note": "Japanese manga anthology analysis with independent story identities, source-bounded character and relationship interpretation, and evidence-led collection comparison."
     },
     {
+      "series_id": "shimoneta",
+      "stable_slug": "shimoneta",
+      "canonical_title": "Shimoneta / 下ネタという概念が存在しない退屈な世界",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/shimoneta/",
+      "canonical_entrypoint": "series/shimoneta/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_SHIMONETA_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 下ネタという概念が存在しない退屈な世界, with its EX volume held as a separately placed lane, analyzing character development and directed relationships, the regulation of expression and public morals as the text establishes it, enforcement, surveillance and organized resistance, comedy, satire and wordplay, narration, ruby, masking characters and typography, and Japanese register as edition evidence, under a minor-protection gate that records sexual content handling only at the level of framing and without importing the anime or any other adaptation, translations or fan reference material."
+    },
+    {
       "series_id": "shine-post",
       "stable_slug": "shine-post",
       "canonical_title": "SHINE POST",
