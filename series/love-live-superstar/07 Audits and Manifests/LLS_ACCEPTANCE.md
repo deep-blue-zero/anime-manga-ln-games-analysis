@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-R-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.1'
-date: '2026-12-26'
+version: '1.2'
+date: '2027-01-01'
 status: canonical
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -23,7 +23,7 @@ do_not_use_as_literary_evidence: true
 
 > **R · Reconciled television edition** Current edition on integration. Japanese television S1E01–S3E12 only, full spoilers. [Corpus map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) · [Evidence basis](LLS_PHASE_A_PRODUCTION.md)
 
-[Read the edition](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_RELEASE.md) · [Compare the two readings](../08%20Full-Series%20Synthesis%20and%20Release/comparative_reference/LLS_CROSS_READING.md) · [Rules and limits](LLS_ACCEPTANCE_01_RULES.md) · [Cases and answers](LLS_ACCEPTANCE_02_USE.md) · [Handoff](#for-the-designated-evaluator) · [S3E12 correction](#mei-and-shiki-at-practice)
+[Read the edition](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_RELEASE.md) · [Compare the two readings](../08%20Full-Series%20Synthesis%20and%20Release/comparative_reference/LLS_CROSS_READING.md) · [Rules and limits](LLS_ACCEPTANCE_01_RULES.md) · [Cases and answers](LLS_ACCEPTANCE_02_USE.md) · [Handoff](#for-the-designated-evaluator) · [S3E12 correction](#mei-and-shiki-at-practice) · [Version 1.2](#editorial-revision-version-12)
 
 **Decision for Phase A.** The television evidence supports 23 individual portraits and 23 separate reconstructions. Thirty other entries remain deferred. The [qualification record](LLS_CHARACTER_MONOGRAPH_QUALIFICATION.md) gives the reasons. All fourteen specialist studies, the four evidence guides, the shared relationship study and the [full essay](../08%20Full-Series%20Synthesis%20and%20Release/core_synthesis_documents/LLS_TELEVISION_SYNTHESIS.md) have decisions here. Together with qualification and this record the edition has 68 assignments. Two appendices belong to this review. Use the latest amendment under each heading. A decision about an earlier text explains the revision history.
 
@@ -3960,3 +3960,151 @@ Both keys in a row have the stated action. Each final column identifies the pair
 **Frozen candidates · annotate here only.** In I, MODEL L210 and L226, M-CHISATO L311 and RC-CHISATO L252 support the condition and the resulting pair. A report of prior discussion gives no list of participants. In T, the existing exception A-T-S3E12-01 at REVIEW L1587 governs the reversal in MODEL L315. M-CHISATO L347 and RC-CHISATO L277 describe agreement. The corrected portrait leaves Chisato’s access open. Keep all other I and T counterparts at their original horizons. The change to the reconciled text supplies no new evidence at those earlier boundaries. The exception travels with the earlier study.
 
 **Publication · update.** The dependency index and inventory carry this decision and the revised file identities. The release freeze and series map identify the audited edition separately. No further analytical change follows from this check. Discovery and reconstruction owners retain any registry work or capability judgment.
+
+## Editorial revision, version 1.2
+
+**1 January 2027 · R 1.2 · wording only · prepared for publication.** This revision restates version 1.1 in plain, impersonal scholarly English under [section 15](../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) of the handoff contract. It makes no new claim, reading or source admission, and it assigns no new claim number. Version 1.1 is recovered at [`7927e37`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/tree/7927e379263916ced42dddfc474e8f8bd4e2447b/series/love-live-superstar). The revision was prepared on a local branch. Its publication, pull request, repository audit and merge are pending at the date of this entry.
+
+### What was edited
+
+| Class | Documents | Lines edited, of the lines with text in the analysis |
+| --- | ---: | ---: |
+| Studies | 14 | 2,604 of 2,732 |
+| Portraits | 23 | 3,058 of 3,154 |
+| Individual models | 23 | 3,259 of 3,738 |
+| Shared study | 1 | 273 of 357 |
+| Full essay | 1 | 595 of 651 |
+| Evidence guides | 4 | 904 of 1,076 |
+| Release guide and comparison of the two readings | 2 | 93 of 141 |
+
+The [qualification record](LLS_CHARACTER_MONOGRAPH_QUALIFICATION.md), this record above the present section, and both appendices are retained word for word as records of decisions and trials, except for one passage in the use appendix, which now says where the tested copies of the models are. The [inventory](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_INVENTORY.json) lists every assignment with the number of lines edited and the digests of both versions. The television summary at the top of the corpus map was restated in the same way and gained one paragraph on version 1.2. T, I, the episode readings, the claim ledgers, the source locks and the earlier freezes were not touched.
+
+**Lines and citations.** No line was added, removed or divided in an edited document, so the line numbers used above and in the dependency index still hold. Claim numbers, cue and frame references, times, links, Japanese quotations, confidence labels and state labels were compared line by line with version 1.1, and every difference was either removed or explained. No relative link in the series is broken.
+
+**Headings.** 1,590 headings now say what their section covers. Each keeps its old address through an anchor on the same line, so links to the earlier headings still work. Titles keep the old wording and add a description where one was needed.
+
+**Renderings.** English renderings that version 1.1 already had were kept, including places where two documents render the same Japanese differently. English was added where a quotation had none. Ten renderings changed, each toward what the Japanese says: J L143 and V L101 (ちいちゃん, “Chii-chan”), J L275 and RC-SUNNY-YUUNA L165 (久しぶり, “long time no see”), M-NATSUMI L161, M-TOMARI L207, M-SUNNY-YUUNA L79, RC-MENGMENG L215 and L218, and S10 L70. The largest is 恋の話？ in the portrait of Hijirisawa Yuna (L79), from “A love story?” to “Is it about love?”
+
+**Models.** The 23 individual models and the shared study were edited for presentation only. The [trials](LLS_ACCEPTANCE_02_USE.md) tested version 1.0, and each model says so and links to that version. The edited wording has not been tested. No rule, state, confidence, exception or forecast was added or withdrawn.
+
+### Checks
+
+**Meaning.** The text was edited in 118 sections. Each was then compared with its original, line by line, by a separate context that had not edited it and was not given the editor’s reasons. These checks reported 1,230 findings. 88 of them were changes to what the text claims. Every finding was repaired or answered in writing. After these checks, eight remaining rhetorical questions in S03 and S05 and one phrase in the portrait of Yoneme Mei were restated, and those lines were compared with the original again. Repairs in which an editor had made a claim more correct than the original were reversed, and the points were listed below.
+
+**First reading.** A trial showed that an edited document could pass the comparison and still name people, contest rounds or recordings as if the reader knew them. The 23 portraits, the 14 studies and the full essay (38 documents) were therefore read by new contexts that saw only the edited text. They reported 754 places. An editor looked for each missing identification in the project’s own records, in most cases the records that the same paragraph cites, and added it where the record gives it. The changed lines were compared with the original and the records once more, which gave 164 further findings, all settled. The same readers then read the text again. 53 places are still unclear, at least in part. In most of them neither the record nor version 1.1 settles what is meant, and a guess would have changed the claim. They are [listed by line](#places-that-stay-open).
+
+**Names and references.** Findings of this kind were mostly AMBIGUOUS_REFERENT and UNNECESSARY_GENERICIZATION, such as “the two girls” or “the friend” where several people are present, and the name was supplied where the cited record gives it. JUSTIFIED_ROLE_REFERENCE was kept where an office matters (president, chair, deputy). KNOWLEDGE_BOUNDARY_REQUIRED and SOURCE_REQUIRED_ANONYMITY were kept for unseen callers, uncertain speakers, the guide in Shanghai before she is identified and the man in the Shibuya household. No finding of INCORRECT_IDENTITY_OR_ATTRIBUTION was corrected silently. Those found in version 1.1 are listed below.
+
+**Spelling.** On 1 January 2027 the names of the eleven members were compared with the [member pages](https://lovelive-sif2.bushimo.jp/member/liella/kanon/) of the official game *Love Live! School Idol Festival 2*. All eleven agree with the edition. Only the spellings were taken. For the other twelve subjects no official Latin spelling was found in a source that could be reached, and the franchise site refused access. They keep the project transliterations.
+
+**Limits of these checks.** The editors and the checking contexts are instances of the same language model. Their readings are separate, but they can share a blind spot, and no human has reviewed the edited text. No picture, sound or caption file was opened. Questions about the source were answered only from the written records.
+
+### Points for a separate correction
+
+The revision keeps the following statements as version 1.1 has them. Each needs a decision under the correction procedure, with the record in view. Lines are the same in versions 1.1 and 1.2. Keys complete the prefix `LLS-A-R-`. Two contexts that had not made the list compared every row with the text and the records, and twelve entries were corrected or removed.
+
+#### Statements that disagree with a cited record or with another passage of the edition
+
+| Key · line | What the text says | What stands against it | Confidence |
+| --- | --- | --- | --- |
+| J · 200 | Mei protests to Margarete about being seen to cry in S3E12. | V4338, CR4292 and J L252 have Mei challenge Margarete about Margarete’s own tears (E473–477). | Fairly high |
+| RC-CHISATO · 453 | Chisato hears about Kanon’s earlier visit to Hokkaido at the training camp. | The portrait of Chisato and the independent reading of S2E10 (L129) place the talk in the clubroom meeting that plans the camp. | Fairly high |
+| M-SHIKI · 253 | Shiki helps Natsumi along on the day of the qualifier in S2E08. | The independent reading places the help before the transition to the day of the performance. | Fairly high |
+| M-NATSUMI · 283 | Tomari is asked to reckon the chances of the dream in S3E04. | CR3157 has Tomari raise the question herself. | Fairly high |
+| M-TOMARI · 368 | Natsumi anticipates objections about the novelty of her drink in S3E08. | CR3637, the voice ledger (L4053) and M-NATSUMI L363 have her anticipate a lack of novelty. CR3700 says only “criticism of novelty.” | Fairly high |
+| M-MEI · 159 | 気にしないって言ってるぞ is rendered “they say don’t worry about it.” | The plain negative gives “they say they don’t mind,” which RC-MEI L369 uses. | High |
+| M-MEI · 353 | Mei comes from behind as the gloves join, before the fist, in S3E03. | CR3014 places it after the fist. | Fairly high |
+| M-MEI · 395 | Mei’s embarrassment gives the second-years’ secret away in S3E04. | CR3077 and M-MEI L363 have Natsumi tell the seniors first. | Fairly high |
+| M-SUMIRE · 221 | Sumire gives the same assurance, 当たり前でしょ, in S1E10 and S1E12. | The record of S1E10 has 当然でしょ. The comparison of the two assurances stands. | Fairly high |
+| M-SUMIRE · 345 | Keke thinks that she has found Sumire a playmate in S2E11. | The reconciliation of S2E11 (L64) and the independent reading (L213) have Keke glad that Sumire has one. They do not say that Keke found her. | High |
+| M-KEKE · 169 | The competition in S1E12 takes place “the next day,” after the exchange at the shrine. | The independent reading (L99, L157) and the episode reading (section 7.2) put the exchange early on the day of the competition itself. | Fairly high |
+| M-KINAKO · 296, 330 | The place of Kinako’s discovery in S3E10 is called a classroom. | M-KINAKO L322, the independent reading (L132–133) and the deep reading of S3E10 (L93, L151) call it the music room. | High |
+| RC-TOMARI · 140 | Tomari hears the commotion at home in S3E05. | RC-TOMARI L92 says that the place is unconfirmed (CR3230, CR3324). | High |
+| RC-NATSUMI · 126 | The poses and the move from the tripod stand under the label “Change of role at the festival.” | CR1789 places them at the training camp. | High |
+| RC-KANON-MOTHER · 153, 177 | Kanon is “very probably,” and then “almost certainly,” the speaker of “carefree” in S2E12. | Both statements rest on Q06. | High that they disagree |
+| S01 · 182 | Kanon cannot bear to see Keke coming to terms with an ending in S3E06. | S02 (L338), S03 (L600) and S10 (L160) say that the sight is Keke lying to herself. CR3403, which S01 cites, does not name the sight, and S12 L400 leaves it unnamed. | Moderate |
+| S08 · 88 | The number of 47 schools stands in the headline of the article on the win in Tokyo. | CR2235 and the reconciliation of S2E11 (L20) place the number in the article. The headline that they quote has no such number. | Fairly high |
+| M-MEI · 79 | There is no evidence that the picture of Mei in the audience goes farther than Shiki’s showing of it. | The independent reading of S2E05 (L181) identifies Mei’s chat icon with the crying figure with a light stick from S2E04, and M-MEI L159 describes that icon. | Fairly high |
+| S04 · 379 | The difficulty on the roof in S3E09 lies in getting the exercise to go right. | The reconciliation of S3E09 (L22) has the trouble come while the exercise is going right. | Moderate |
+| MODEL · 337 | Kinako makes no bid for center in S2E12. | The study’s own corrections say that this denial goes too far. RC-KINAKO L152 and L97 differ in the same way. | High |
+| MODEL · 365 | できるかな… is rendered “can we?” | The corrections say that the Japanese states no subject. | High |
+| MODEL · 369 | The song still needs Shiki to finish it in S3E03. | The corrections in the study (L73) say that Mei asks for help with the song but never makes Shiki necessary for finishing it. What requires Shiki is the way of standing at center. | High |
+| MODEL · 405, 517 | Shiki borrows 姉者 over the picture of Tomari, and advises Natsumi in another room, in S3E08. | The corrections in the study (L85) place the advice outside the house. Part of it is heard over the view of Tomari, and the picture is back outside when Shiki says 姉者 (CR3687, CR4638). | High |
+| MODEL · 553 and RC-KEKE · 412 | Mao credits Yuna with suggesting the call in S2E09. | The corrections in both models say that Yuna suggested making contact, and that the medium and the caller are unknown. | High |
+| MODEL · 553 and RC-KEKE · 412 | Yuna calls on others to cheer in S2E12. | The corrections say that she announces that she will cheer. | High |
+| MODEL · 617, 621 | L617 calls the man in the Shibuya household the mother’s husband, and L621 speaks of “the marriage.” | The corrections in the study (L109) ask for “Kanon’s father,” without the assumption of a marriage. | High |
+
+#### Statements firmer, looser or narrower than the cited record
+
+| Key · line | Point | Confidence |
+| --- | --- | --- |
+| S04 · 207, S02 · 204, M-KINAKO · 142–144 and M-NATSUMI · 97–99 | The texts treat the match with *Starlight Prologue* in S2E06 as found. CR1613 and CR1817 leave the title open, and the later comparison (Q14) supports the texts. | Low that action is needed |
+| S10 · 123 | 卒業するんだよ、私たち rests on one independent hearing. Neither caption record has it, and CR3960 does not quote it. The paragraph does not say so. | High |
+| S10 · 119 | The line speaks of a question about the visit in S3E09. In the record Margarete tells Kanon to come, Kanon refuses twice, and Natsumi forbids a question about that (CR3779–3780). | Low |
+| S10 · 109 | The text favors いや and does not name the rival hearing いえ, which CR4366 calls credible. | High |
+| S08 · 113 | Margarete plays an example on the phone. CR3622 and CR3683 leave the operator unidentified. | Moderate |
+| S01 · 246 | “The rest of the five are leaving” counts Kanon among the eight. | Low to moderate |
+| S01 · 322 | CR2261 records permission for Margarete to return, and the text describes an arrangement. | Low to moderate |
+| S02 · 182 | The order of Mei’s hurt and the ban on 向いてない can be misread (S2E04 D510–520). | Low to moderate |
+| S02 · 288 | CR2605 shows the application form presented, without a handover. | Low to moderate |
+| S03 · 552 | CR2576 may concern the effort of all eight, and the text speaks of the older members. | Low |
+| S03 · 644 | That Chisato cannot hear Kanon’s worries is firmer than CR4072 and CR4154. | Low to moderate |
+| S05 · 68 | The voice reading the comment is stated once as fact and once as “very likely” (CR2241). | Low |
+| S05 · 146 | “By way of a song” and the one passerby who stays are firmer than CR2588 and CR2669. | Low to moderate |
+| S05 · 236, 246 | The independent reading places the eight at the side or behind a door for part of the number. | Low |
+| S05 · 504, 554 | L504 calls Tomari’s push “wordless.” The independent reading of S3E09 (L125) gives her a short えい with it. L554 puts Natsumi’s name close to Tomari’s in depth, as CR3827 does, and CR3771 has the two names at different depths. | Low |
+| S06 · 317 | Tomari says that she likes school idols. The text says that she likes being one. | Fairly high |
+| S14 · 36, 113 | Kinako holds the presidency at the end of S3E10 (CR3994) and still uses the title of incoming president in S3E11 (CR4756). The study states both without comment. | Low |
+| S12 · 318 | Kanon is placed at the takoyaki truck. CR2296 identifies no seller. | Low |
+| M-KANON · 95 and RC-KANON · 225 | Kanon says on the boat that tune and choreography are ready. The texts say “on the island.” | Fairly high |
+| M-SUMIRE · 121 | CR0382 does not assign names to the two voices. The independent reading does. | Low |
+| M-REN · 33 | Saya is “likely” the one who brings the dessert (CR3897). | Low |
+| M-REN · 115 | The listeners are schoolmates from the other course, and the text says “classmates.” | Fairly high |
+| M-REN · 229 | Ren has heard the notebook read. No cited row shows her reading it. | Moderate |
+| M-REN · 263 | The schedule does not assign every event to Ren (CR1892). | Low to moderate |
+| M-REN · 317 | “A value of zero” is the portrait’s phrase. Chisato says that winning as five would have no meaning. | Moderate |
+| M-REN · 323 | 嫌いじゃなかったはずです is rendered a little too strongly. | Moderate |
+| M-REN · 365 | The second-years want to be relied on after the seniors leave (CR3147). | Moderate |
+| M-KINAKO · 60 | The text follows CR1040 for the thought over the balcony. The independent reading gives part of it to Kinako. | Low that action is needed |
+| M-KINAKO · 172 | “How much better” goes further than the unfinished sentence in CR1137. | Moderate |
+| M-KINAKO · 196 | The text leaves a third bid for center open. CR2310 does not count one. | Low that action is needed |
+| M-NATSUMI · 61 | The reading cited reports figures in the calculator view. The reconciliation supports the text. | Low |
+| M-TOMARI · 410 | Margarete’s nerves are stated as fact. CR3742 and CR3804 have them as Tomari’s suggestion. | Moderate |
+| M-TOMARI · 486 | Two people are taking office, or three if Kinako is counted. | Low |
+| M-WIEN · 345 | Keke “has made a commitment to try” before Kanon’s intervention in S3E06. The record gives the pledge at that point to Kanon (CR3405, CR3430, I S3E06 L200), and Keke’s own promise to do her best belongs to the morning (CR3396). | Moderate |
+| M-WIEN · 115 | “Has shown the soloist” can suggest her image on the façade, which CR2213 excludes. | Moderate |
+| M-SUNNY-YUUNA · 65 | The Japanese speaks of doing something for somebody. The text says “singing.” | Fairly high |
+| M-SUNNY-MAO · 67 | Sumire says that the collapse was within expectations. The text says that the hosts could have expected it. | Moderate |
+| M-SUNNY-MAO · 99 | “Just” refers to a call one episode earlier. | Moderate |
+| M-REN-FATHER · 61 | Saya’s pride is in helping Ren, who is protecting the school (CR0826). | Moderate |
+| M-SAYA · 77 | Saya and Chibi stand in the corridor outside the room with the piano, which the record does not call Ren’s own. | Moderate |
+| M-SAYA · 87 and RC-SAYA · 166 | “Second book” may be a closed notebook numbered 2 (CR3991). | Low |
+| M-MENGMENG · 73, 117 | The tickets do not identify their recipients, and the request reaches visitors from two clubs. | Low |
+| RC-HANA · 122 | “Friendships” stands for “wonderful encounters” (CR1929). | High, little weight |
+| RC-HEADMISTRESS · 285 and RC-HANA · 122 | The framed picture is “very likely” or “likely” Hana. CR4373 has “plausible” and CR4643 “probable.” | High, little weight |
+| RC-NATSUMI · 124 | Two occasions in S2E06 are compressed into one sequence. | Moderate |
+| RC-SUMIRE · 182 | The sentence gives one half of Sumire’s admission in CR2293. | High, little weight |
+| RC-SUMIRE · 330 | Margarete’s win at Yoyogi is mentioned without the later result in Tokyo. | Fairly high |
+| RC-KEKE · 300 | Keke states a wish. The text says that she explains it. | Low to moderate |
+| RC-CHISATO · 385 | The shift of focus comes before the exchange with Margarete (CR2259). The edited text gives no order. | Low |
+| RC-CHISATO · 469 and FULL · 1118 | Sumire is the favored speaker of the reply, not the certain one (CR4261). | Fairly high |
+| RC-SHIKI · 394 | “Quarrel” is stronger than CR1927. | Moderate |
+| RC-MEI · 127 | The difficulty named in the record is that of keeping up with practice. | Moderate |
+| MODEL · 387 | That Mei chose her company every day is Shiki’s account (CR1415). | Moderate |
+| FULL · 598 | The short time that Tomari mentions may lie ahead of her (CR2709). | Low |
+| FULL · 680 | The fountain is treated as the place of the childhood scene. CR3101 leaves this open. | Moderate |
+| P · 38 | The music that breaks off is Kanon’s headphone music in the independent reading. | Moderate |
+| P · 448 | “What it took to get in” may be a misreading of testimony given at the school entrance. | Moderate |
+| P · 263 | The five who have yet to agree include Ren herself. | Low |
+| J · 52 | Keke says 好きなのに before Kanon does, and the row does not mention it. | Low |
+| J · 106 | No cited row mentions a balcony for Keke’s call, and the cited reconciliation (L49) speaks of Keke’s room. The independent reading of S3E11 has the balcony at L142, which the paragraph does not cite. | Low that action is needed |
+
+#### Citations whose place or range is incomplete
+
+MODEL L165 (the support stands in the second group), S05 L750 (the refusals are in S3E07 CR3511–3512 and CR3534–3535), S08 L145 (the talk on the landing is S2E01 D140–154), S11 L50 (the spoken lines are at I S2E04 L185 and L191) and S11 L119 (the claim made by the picture is at I S2E06 L136). RC-TOMARI L92 refers to a line by its number in the version that was tested.
+
+Some identifications added in this revision rest on project records that the paragraph itself does not cite. The clearest cases are S01 L174 (S3E05 CR3228, CR3236–3237), S03 L94 (S1E04 CR0251), S05 L378 (S3E06 CR3397, CR3402) and S07 L271 (CR2535, which the study cites at L162). No citation was added to those paragraphs.
+
+#### Places that stay open
+
+A first-time reader could not say with certainty what these lines refer to or conclude. The wording keeps what version 1.1 says. FULL L332, L374, L382, L456, L536, L574, L598, L618, L640, L740, L838, L842, L912, L1016, L1136, L1140; M-CHISATO L169, L279; M-KEKE L289; M-KINAKO L146, L330; M-MEI L91, L285; M-MENGMENG L51, L167; M-NATSUMI L397, L427; M-REN L201, L349, L467; M-REN-FATHER L81; M-SAYA L57, L59, L95; M-SHIKI L483, L561; M-TOMARI L368; M-WIEN L191, L345, L545; S01 L328; S02 L224, L432, L434; S03 L48, L302; S05 L124, L458; S06 L136; S10 L188; S11 L58; S12 L136, L400; S13 L184.
