@@ -2,7 +2,8 @@
 title: "Haikyu!! — Visual Form and Colour Rows, Volumes 06–10"
 artifact_id: HQ_VISUAL_COLOUR_V06_V10
 artifact_type: visual_form_colour_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Visual Form and Colour Rows, volumes 06–10
@@ -68,7 +69,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); sectio
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VR-0022 | i0141 | Two kinds of type divide one train of thought between Tsukishima and Kageyama | No tail | 4.6 |
-| HQ-VR-0023 | i0074–i0076, i0151, i0163, i0185 | Wishes and phrases without balloon or tail; Yamaguchi's smaller than the setters' | HQ-D-0001 | 4.4, 4.7, 4.8 |
+| HQ-VR-0023 | i0074–i0076, i0151, i0163, i0184 | Wishes and phrases without balloon or tail; Yamaguchi's smaller than the setters' | HQ-D-0001 | 4.4, 4.7, 4.8 |
 | HQ-VR-0024 | i0059 | A call cut by the page edge, so that its speaker is not fixed | Sugawara likelier, not established | 4.3 |
 | HQ-VR-0025 | i0089, i0169 | Tail and remembered face decide the speaker: Hinata asks, Kageyama answers; Ukai's words, completed by Hinata | Both were first misread | 4.5, 4.8 |
 
@@ -128,17 +129,17 @@ Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); sectio
 | ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
 |---|---|---|---|---|---|
 | HQ-VF-0040 | i0098–i0099 | Poster printed sideways across both pages, with Hinata's head over a corner | The reader has to turn the book and stops, as the poster is meant to make people stop | Only case so far | 4.6 |
-| HQ-VF-0041 | i0124–i0125, i0138–i0139 | One wordless picture across facing pages: two grounds; three strangers | Extends HQ-VF-0036 to pictures without action | None | 4.7, 7 |
+| HQ-VF-0041 | i0124–i0125, i0138–i0139 | One wordless picture across facing pages: two grounds; the middle one of three strangers in a row of three panels | Extends HQ-VF-0036 to pictures without action | None | 4.7, 7 |
 | HQ-VF-0042 | i0190–i0191 | One narrow panel across the fold, Hinata on one page and Kageyama on the other | The fold separates the two within one panel | Serial habit possible | 4.10, 7 |
 | HQ-VF-0043 | i0185→i0186 | Sugawara's surprise before its reason; the turn shows two players in the air | Extends HQ-VF-0034 | None | 4.10 |
-| HQ-VF-0044 | i0145→i0146, i0162→i0163, i0168→i0169 | Sentence continued on the next page: the ace's pride; “because I'm Nekoma's ace”; “stability, or” | HQ-VF-0015 | i0168–i0169 are facing pages | 4.8, 4.9 |
+| HQ-VF-0044 | i0145→i0146, i0162→i0163, i0168→i0169 | Sentence continued on the next page: the ace's pride; “because I'm Nekoma's ace”; “stability, or” | HQ-VF-0015 | i0162–i0163 and i0168–i0169 are facing pages | 4.8, 4.9 |
 
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VR-0030 | i0190–i0191 | Untailed lettering in the second person; no face near | HQ-D-0001: Nekomata, narration, or a voice given to Hinata's wish | 6 |
 | HQ-VR-0031 | i0094, i0190 | The same imperative: in a field of rays that fits a thought; bare, larger, over a head seen from behind | The frames differ, so that the repetition is of the word | 3.4, 4.5 |
 | HQ-VR-0032 | i0162, i0168 | Tails and continuations that correct a first impression: Hinata praises Lev's spike; Lev, not Hinata, learns the term “broad” | None | 4.9 |
-| HQ-VR-0033 | i0171 | One sentence in white balloons over four Nekoma players | Same question as at i0168–i0169 | 6 |
+| HQ-VR-0033 | i0171 | One sentence in white balloons over Lev of Nekoma, the leading players of Shinzen, Fukurōdani and Ubugawa, and Hinata from behind | Same question as at i0168–i0169 | 6 |
 
 | ID | Pages | Colour in this edition | Limit | Argument |
 |---|---|---|---|---|
@@ -150,7 +151,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); sectio
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
 | HQ-VX-0049 | i0178 | V08 i0124 p1, the last ball against Aoba Jōsai, printed again in a black frame under the new block | Also recalled at i0157 | 4.10 |
-| HQ-VX-0050 | i0165, i0175; i0178, i0187, i0191 | Shut eyes in the freak quick (V02 i0014–i0015); open eyes with the ball | Tied to words at i0176, i0188 and i0191 | 7 |
+| HQ-VX-0050 | i0165, i0175; i0178, i0187, i0191 | Shut eyes in the freak quick (V02 i0014–i0015); open eyes, with the ball at i0178 and i0187 | Tied to words at i0176, i0188 and i0191 | 7 |
 | HQ-VX-0051 | i0124–i0125, i0190–i0191 | HQ-VX-0005: crows on refuse beside an eagle; chick with orange tuft, grown crow, empty nest with a black feather | What becomes of the chick is not drawn | 4.7, 4.10 |
 | HQ-VX-0052 | i0164, i0179 | HQ-VX-0015: Hinata looks at his hand; Lev raises his after the block | None | 7 |
 | HQ-VX-0053 | i0120, i0186 | Hinata in the air beside another who reaches for the same ball, without a call | The parallel is an inference | 4.10 |
@@ -165,15 +166,15 @@ Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); sectio
 | ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
 |---|---|---|---|---|---|
 | HQ-VF-0045 | i0025 | Ukai's supposition as a picture: the pair in the crown of a leafless tree among crows | Shows what is only imagined, and shows both boys | It is a panel, not a full page; neither boy hears it | 4.2 |
-| HQ-VF-0046 | i0119→i0120, i0137→i0138 | A thought continued over the page turn: suffering afterwards; the ace | HQ-VF-0044 | i0100–i0101, the one exception, are facing pages | 4.7, 4.8 |
+| HQ-VF-0046 | i0119→i0120, i0137→i0138 | A train of words continued over the page turn: suffering afterwards, said half aloud; the ace | HQ-VF-0044 | i0100–i0101, the one exception, are facing pages | 4.7, 4.8 |
 | HQ-VF-0047 | i0117, i0150 | A silent view of a back before a smiling answer: Tsukishima, Akiteru | The later scene comes first | No sign that the younger copies the elder | 7 |
-| HQ-VF-0048 | i0163, i0169 | Yamaguchi's cry over nearly two pages, then again from farther off | Changes the distance, not the words | One exclamation mark fewer | 3.4 |
+| HQ-VF-0048 | i0162–i0163, i0169 | Yamaguchi's cry over nearly two pages, then again from farther off | Changes the distance, not the words | One exclamation mark fewer | 3.4 |
 | HQ-VF-0049 | i0162 | A page of moments of several players round the cry | Examples for the reader | Some are inner speech that Yamaguchi cannot know | 4.11 |
 
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VR-0034 | i0136, i0162 | 〝俺のボールだ〟 (“‘that's my ball’”) without a tail and in quotation marks, Azumane's mouth closed | HQ-D-0001: bearing put into words, thought, or Hinata's impression | 4.8, 6 |
-| HQ-VR-0035 | i0009, i0063 | Untailed lines on a dark panel, and over Hinata's face | The second very probably the elder Ukai's | 4.4, 6 |
+| HQ-VR-0035 | i0009, i0063 | Untailed lines on a dark panel, and in two balloons beside Hinata | The second very probably the elder Ukai's | 4.4, 6 |
 | HQ-VR-0036 | i0137–i0138 | Captions after the thought of an older man at the side | Most naturally his; not certain | 4.8 |
 | HQ-VR-0037 | i0182–i0183 | Dense hatching on Tsukishima's arms, as on Kuroo's (i0115); none on Sawamura's | None | 4.12 |
 | HQ-VR-0038 | i0135 | ピリッ (a prickle) at Hinata's neck; the ball in his pupils, then not | Cause not stated | 4.8 |
@@ -181,7 +182,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); sectio
 | ID | Pages | Colour in this edition | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VC-0033 | i0124–i0125, i0143–i0145, i0147–i0158 | Navy gutters for the past, dissolved into white at i0158 | Extends HQ-VC-0031 | 7 |
-| HQ-VC-0034 | i0159, i0181 | Tinted balloons for remembered speech, violet and green | Extends HQ-VC-0032; no constant colour | 7 |
+| HQ-VC-0034 | i0159, i0181 | Tinted balloons for remembered speech, pink and green | Extends HQ-VC-0032; no constant colour | 7 |
 | HQ-VC-0035 | i0136, i0162 | Haze round Azumane red, then violet | No fixed value | 7 |
 | HQ-VC-0036 | i0094 | Ball in the eye blue and yellow, ball in play red and green | Possibly an error of the colouring; not interpreted | 7 |
 

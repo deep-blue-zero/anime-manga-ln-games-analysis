@@ -2,7 +2,8 @@
 title: "Haikyu!! — Claim and Evidence Rows, Volumes 06–10"
 artifact_id: HQ_CLAIM_EVIDENCE_V06_V10
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Claim and Evidence Rows, volumes 06–10
@@ -163,7 +164,7 @@ Propagation: HQ-CS-0052 to HQ-CS-0055, HQ-CS-0058, HQ-REL-0082 to HQ-REL-0088 an
 
 ### Disputes
 
-No new dispute. HQ-D-0001: i0076, i0141, i0151 and i0185 are added as lettering without a tail. HQ-D-0003: Kindaichi and Kunimi see Kageyama with a teammate (i0096) and say nothing of the refused toss. HQ-D-0005: for Hinata as partner, Sugawara's “you too are the strongest, with Hinata” (i0102–i0103). HQ-D-0002, HQ-D-0006 and HQ-D-0008: no new evidence.
+No new dispute. HQ-D-0001: i0076, i0141, i0151 and i0184 are added as lettering without a tail. HQ-D-0003: Kindaichi and Kunimi see Kageyama with a teammate (i0096) and say nothing of the refused toss. HQ-D-0005: for Hinata as partner, Sugawara's “you too are the strongest, with Hinata” (i0102–i0103). HQ-D-0002, HQ-D-0006 and HQ-D-0008: no new evidence.
 
 ### Forecasts
 
@@ -204,7 +205,7 @@ Evidence rows were checked against the image on 2026-12-27 (still image, enlarge
 | HQ-E-0177 | i0154–i0156 | OBSERVATION, SELF_REPORT | Sawamura for stopping, Sugawara's question, the answer | 4.8 |
 | HQ-E-0178 | i0165–i0167 | SELF_REPORT | Kageyama's standard for a toss, and Hinata's limit to it | 4.8 |
 | HQ-E-0179 | i0170–i0174 | OBSERVATION, INFERENCE by a character | The final's last ball; Ukai on worked-out strength and force; the sentence on results, probably Oikawa's | 4.8 |
-| HQ-E-0180 | i0175–i0182 | OBSERVATION | Interview, the teacher's objection, Takeda's motive and statement of the cost, the decision | 4.8 |
+| HQ-E-0180 | i0175–i0182 | OBSERVATION | Interview, the teacher's objection, a reason of uncertain speaker, Takeda's statement of the cost, the decision | 4.8 |
 | HQ-E-0181 | i0183–i0185 | OBSERVATION | Ukai on the result as a fact of the present; the captain's aim and one shout | 4.8 |
 
 Earlier pages reopened for these rows: V01 i0082–i0083; V02 i0012–i0013; V05 i0010–i0011, i0044–i0045.
@@ -217,7 +218,7 @@ Earlier pages reopened for these rows: V01 i0082–i0083; V02 i0012–i0013; V05
 | HQ-C-0008.v4 | Tanaka's rule makes everyone on this side of the net an ally. Errors in official matches are met with help and a limit on regret; an actual error, Yamaguchi's, with a renewed demand. The last ball of the lost match is denied the name of an error, and Kageyama's self-blame is refused. Blame by a teammate was not found in V08 i0126–i0187 | high for the cases, moderate for effect | HQ-E-0165, 0175 | How an error that decides a match is borne stays open, since the captain says that this was none | An error that decides a match is met with blame or loss of place |
 | HQ-C-0010.v5 | Neither of the pair states trust in the other as a person. In V08 the word is used of Kageyama by Oikawa and Iwaizumi; his own words speak of his teammates' strength, and as a quotation | high as attributed | HQ-E-0171, 0174 | The quotation may be his way of saying it | Kageyama or Hinata uses the word of the other |
 | HQ-C-0012.v7 | A hitter's wish counts in Kageyama's judgement of a toss; in V07 he asked two hitters and changed a toss on trial. No page of V08 i0007–i0187 shows him asking a hitter about a toss; he asks after Hinata's condition once | high for the bounded negative, moderate for the comparison | HQ-E-0164, 0167, 0178 | A match near its end leaves little room for talk | He asks again, or a reasoned wish is ignored |
-| HQ-C-0013.v4 | The pair's attack has usually succeeded from poor balls that Kageyama reaches, in V08 from a deflected one. It failed at V02 i0104; the failure at V08 i0119–i0123 proves little about poor passes, since the pass was only a little off, the toss exact and the block forewarned | moderate | HQ-E-0166, 0173 | Few cases | Further attacks from poor passes |
+| HQ-C-0013.v4 | The pair's attack has usually succeeded from poor balls that Kageyama reaches, in V08 from a deflected one. It failed at V02 i0104; the failure at V08 i0119–i0123 proves little about poor passes, since the pass was only a little off, the toss exact and the block forewarned | moderate | HQ-E-0166, 0173 | Few cases. Of the three reasons the first is weaker than stated: the spectator who calls the pass a little off adds that it does not reach the setter (i0119) | Further attacks from poor passes |
 | HQ-C-0014.v8 | Sugawara accepts Kageyama as first setter and seeks chances to play. Without playing in V08 he decides to stay for the spring championship, although his place is weak and the school advises against it; he had already said that he does not play for a benefit | high | HQ-E-0177, 0180 | Loyalty to his friends | He gives up playing, or claims the first place again |
 | HQ-C-0035.v3 | Ukai, Oikawa and Ennoshita measure a setter by what he draws from his hitters, and Sugawara shares the idea. Oikawa's wording now includes whatever sort of player it may be, and he applies it to one who saves his strength | high for the statements, moderate for the history | HQ-E-0168, 0169 | That he had not acted so before is not shown | Oikawa fails to draw on a player, or gives another measure |
 | HQ-C-0039.v2 | The careers of Oikawa and Kageyama have the same elements. The same omission by the same player is met by them in two ways; each is read through a ball given to his closest partner | high for the cases, moderate for a deliberate arrangement | HQ-E-0168, 0173, 0174; V07 i0141–i0144 | Kageyama is a middle-school pupil in the one memory, Oikawa a third-year in the other; no character draws the comparison | A further account of either that gives a different cause |
@@ -284,7 +285,7 @@ Evidence rows were checked against the image on 2026-12-27 (still image, enlarge
 | HQ-E-0194 | i0162–i0164, i0168 | OBSERVATION | Hinata's praise, Lev's claim and definition, Yamamoto's objection, “with my own hand”, Lev's announcement | 4.9 |
 | HQ-E-0195 | i0165, i0168–i0169 | OBSERVATION, lettering without tail | A quick that scores; Naoi's praise; Nekomata's doubt | 4.9 |
 | HQ-E-0196 | i0166–i0168 | OBSERVATION | Lev calls for a ball meant for the left and is given it | 4.9, 4.10 |
-| HQ-E-0197 | i0175–i0179, i0183 | OBSERVATION, INFERENCE by a character | Quick past Lev; observation of the shut eyes; block after a late start; Ukai's two reasons and his supposition of watchfulness | 4.10 |
+| HQ-E-0197 | i0175–i0179, i0183 | OBSERVATION, INFERENCE by a character | Quick past Lev; observation of the shut eyes; block after a late start; Ukai's two reasons and his statement that Nekoma were on guard | 4.10 |
 | HQ-E-0198 | i0180–i0182 | OBSERVATION | Kageyama's remedy, Kenma's forecast of it, a decoy that works and does not help | 4.10 |
 | HQ-E-0199 | i0183–i0184 | OBSERVATION | Ukai's order for the moment, his doubt; Hinata's shiver and wish to be stronger | 4.10 |
 | HQ-E-0200 | i0185–i0189 | OBSERVATION, SELF_REPORT, INFERENCE by a character | Short second ball, calls, eye on the ball, collision; Hinata's account; Ukai's impression; three looks | 4.10 |
@@ -296,7 +297,7 @@ Earlier pages reopened for these rows: V02 i0012–i0015; V04 i0104–i0107; V08
 
 | ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
 |---|---|---|---|---|---|
-| HQ-C-0002.v7 | Expecting the freak quick was not enough in V02 to V07; a forecast of the setter's choice, a call and three timely jumps were enough once in V08. In V09 one blocker, beaten by it once, started late and stopped it without a forecast being drawn; he had announced it. It scored four times, once grazed | high for the cases | HQ-E-0187, 0193, 0194, 0195, 0197 | Nekoma may have prepared Lev, as Ukai supposes; no page shows it | It scores regularly against such a blocker, or a changed form of it does |
+| HQ-C-0002.v7 | Expecting the freak quick was not enough in V02 to V07; a forecast of the setter's choice, a call and three timely jumps were enough once in V08. In V09 one blocker, beaten by it once, started late and stopped it without a forecast being drawn; he had announced it. It scored four times, once grazed | high for the cases | HQ-E-0187, 0193, 0194, 0195, 0197 | Nekoma may have prepared Lev: Ukai says that they were on guard against the quick from the start (i0183), and no page shows the preparation | It scores regularly against such a blocker, or a changed form of it does |
 | HQ-C-0012.v8 | A hitter's wish counts in Kageyama's judgement of a toss; in V07 he asked two hitters. No page was found in V08 or V09 on which he asks a hitter's wish. In V09 Hinata makes one request, granted with a word, and one announcement, not answered | high for the bounded negative, moderate for the comparison | HQ-E-0187, 0198, 0201 | Hinata's wishes come unasked | He asks again, or ignores or refuses the announcement |
 | HQ-C-0018.v4 | Hitting remains Hinata's measure. He now considers the title of ace on Lev's definition by points, which he quotes without “the most” and to which he adds “with my own hand”. He does not call himself the ace | moderate | HQ-E-0192, 0194, 0199 | A quotation is no acceptance | He claims the title, or returns to the decoy's role by his own word |
 | HQ-C-0022.v2 | Hinata's looking at the ball began with him in V04, where Ukai interpreted it and Kageyama made it possible. In V09 the decision about the fast quick is again his own, after a doubt older than the block and against two other plans of the same day | high for the sequence | HQ-E-0193, 0198, 0199, 0201 | What suggested open eyes is not said. The collision is another act and no step towards it | Kageyama or another makes it possible, refuses it, or proves to have suggested it |
@@ -358,7 +359,7 @@ Evidence rows were checked against the image on 2026-12-27 (still image, enlarge
 | HQ-E-0210 | i0065, i0084, i0092–i0095, i0121 | OBSERVATION | The toss that is to stop: designed, met once against a bottle, too short, too long, beyond the arm | 4.5, 4.6, 4.8 |
 | HQ-E-0211 | i0072–i0077, i0097–i0099 | OBSERVATION | Work of the others with its lenders, and its failures in a set | 4.5, 4.6 |
 | HQ-E-0212 | i0110–i0118 | OBSERVATION, INFERENCE by a character | Taunt, first session, talent of another kind; Kuroo's reading of it | 4.7 |
-| HQ-E-0213 | i0119–i0120, i0159 | SELF_REPORT in thought | “Just a club”; suffering afterwards; the lie he made his brother tell | 4.7, 4.10 |
+| HQ-E-0213 | i0119–i0120, i0159 | SELF_REPORT, said to himself (i0119–i0120) and in thought (i0159) | “Just a club”; suffering afterwards; the lie he made his brother tell | 4.7, 4.10 |
 | HQ-E-0214 | i0132–i0133 | OBSERVATION | Two calls at the same moment and a clash | 4.8 |
 | HQ-E-0215 | i0134–i0137 | OBSERVATION | Named receiver; ball in the eyes, sting, eyes turned aside, look back; lettering without tail; hit past three | 4.8 |
 | HQ-E-0216 | i0137–i0138 | INFERENCE by a character | An older man at the side on tension, lawlessness and the ace | 4.8 |
@@ -483,7 +484,7 @@ Evidence rows were checked against the image on 2026-12-27. They add places that
 | HQ-R-0106 | HQ-C-0003.v1, 0005.v1, 0007.v2, 0010.v6, 0011.v5, 0013.v4, 0017.v3, 0026.v2, 0028.v1, 0031.v3, 0034.v1, 0035.v5, 0036.v2, 0037.v1, 0039.v2, 0042.v1, 0043.v1, 0044.v2, 0045.v1, 0046.v1 | PRESERVE | Unchanged; tested on the pages listed in section 1 of the checkpoint or, where no page was reopened, against the readings | Section 6.1 |
 | HQ-R-0107 | Erratum to [V06 reading](../readings/HQ_COL_V06_READING.md) and [V08 reading](../readings/HQ_COL_V08_READING.md), section 9, entry HQ-C-0008 | QUALIFICATION; readings unchanged | The entries name help and omit the abuse that the V06 reading itself reports | HQ-E-0222 |
 | HQ-R-0108 | Erratum to [V10 reading](../readings/HQ_COL_V10_READING.md) | QUALIFICATION; reading unchanged | Not mentioned there: Sawamura's request to Michimiya (i0073), Kageyama's reproach to Tsukishima (i0131), the ring at i0024, i0092 and i0094 | HQ-E-0227, 0236; HQ-VX-0062 |
-| HQ-R-0109 | Erratum to [V08 reading](../readings/HQ_COL_V08_READING.md), section 4.8, and to HQ-REL-0103, V08 i0177 | QUALIFICATION; reading and row unchanged | 大人の言葉が 彼らの言い訳になってはいけませんから (“because the words of adults must not become their excuse”) is given there to Takeda as his motive. The tail of the balloon points to nobody drawn in the panel, and the next words, …ハイ 僕も (“...yes, I too”), are Takeda's answer. The speaker is uncertain and more probably the colleague | V08 i0176–i0177 |
+| HQ-R-0109 | Erratum to [V08 reading](../readings/HQ_COL_V08_READING.md), section 4.8, and to HQ-REL-0103, V08 i0177 | QUALIFICATION; reading and row corrected in the comparison HQ-DEP-0016 | 大人の言葉が 彼らの言い訳になってはいけませんから (“because the words of adults must not become their excuse”) is given there to Takeda as his motive. The tail of the balloon points to nobody drawn in the panel, and the next words, …ハイ 僕も (“...yes, I too”), are Takeda's answer. The speaker is uncertain and more probably the colleague | V08 i0176–i0177 |
 | HQ-R-0110 | HQ-C-0050.v1 | REJECT: not admitted | The cases are selected and direct statements are not fewer: besides the seven places named in the row, V08 i0139, i0181; V09 i0034, i0091; V10 i0020, i0028, i0037, i0053, i0072. As worded the claim could hardly fail. HQ-E-0233 stays as an observation | Places named |
 
 Settled or historical, no longer in the root view: HQ-C-0003, 0013, 0017, 0021, 0026, 0028, 0031, 0034, 0036, 0037 and 0040, each in its current version.
@@ -493,3 +494,15 @@ Propagation: HQ-CS-0083, HQ-CS-0084, HQ-CS-0089, HQ-REL-0118, HQ-REL-0119 and HQ
 ### Disputes and forecasts
 
 HQ-D-0005 is reworded: Kageyama treats Hinata as an instrument when the attack is at issue and as an equal when blame is (3.3); it stays open. HQ-D-0001, 0002, 0003, 0006 and 0008: scoped no change, open. No forecast was added. HQ-F-0021 to HQ-F-0045 are closed; 19 were supported, one largely and one with a change, three in part, and one was half refuted. Limited credit because of prior familiarity.
+
+## Comparison HQ-DEP-0016
+
+The rows and sentences of volumes 06 to 10 were compared with the opened pages on 2027-01-02, by one agent for each volume, in a separate context. No claim changes its wording, test or confidence. Three cells beside claims are corrected: the limits of HQ-C-0002.v7 (Ukai states, and does not suppose, that Nekoma were on guard) and of HQ-C-0013.v4 (one of its three reasons is weaker than stated), and the disposition of HQ-R-0109, whose qualification had never been carried into the reading. Italics in translations stand only for emphasis dots on the page; the others are removed. The coordinator opened twenty-five pages for the gravest corrections, and they bear these out.
+
+| Revision | Object | Disposition | Extent | Gravest corrections |
+|---|---|---|---|---|
+| HQ-R-0696 | V06, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 390 sentences, 156 rows; 31 corrections, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-06) | i0029: the ball leaves Aone's hand and Date attack with it; i0119: the thought passes from Ukai to Takeda; i0100: a voice without an owner |
+| HQ-R-0697 | V07, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 411 sentences, 140 rows; 25 corrections, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-07) | i0028, i0070–i0072: Takinoue, not Shimada; i0038: the thought stands beside Kageyama; i0184: no plan before the shout is stated |
+| HQ-R-0698 | V08, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 404 sentences, 144 rows; 51 corrections, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-08) | i0177: the sentence on the words of adults is probably the other teacher's; i0077: the two hands were reversed; i0042: two directions, and no Sawamura |
+| HQ-R-0699 | V09, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 378 sentences, 139 rows; 72 corrections, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-09) | i0095: the question about dinner is Yachi's, and the tears are not denied; i0014–i0015: Shimizu answers Sugawara aloud; i0025: Tanaka answers the boast |
+| HQ-R-0700 | V10, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 420 sentences, 165 rows; 78 corrections, old and new wording in the [errata](HQ_ERRATA_V06_V10.md#volume-10) | i0156: two blockers, and the ball goes off an arm and out; i0101: the last ball goes off Tsukishima's hand; i0082–i0083: one swing, no change of arm |

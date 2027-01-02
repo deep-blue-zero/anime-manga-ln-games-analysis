@@ -2,7 +2,8 @@
 title: "Haikyu!! — Collective Action and State Rows, Volumes 06–10"
 artifact_id: HQ_ACTION_STATE_V06_V10
 artifact_type: collective_action_state_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Collective Action and State Rows, volumes 06–10
@@ -52,7 +53,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V06_READING.md); sectio
 | ID | Pages | Relation | Confidence |
 |---|---|---|---|
 | HQ-T-0026 | i0007–i0085 | 2 June: end of the second round, Aoba Jōsai's match, evening and night | High |
-| HQ-T-0027 | i0087–i0189 | The next day: third round, first set, unfinished | High, i0077, i0079 |
+| HQ-T-0027 | i0085 (lower part), i0087–i0189 | The next day: third round, first set, unfinished | High, i0077, i0079, i0085 |
 | HQ-T-0028 | i0190–i0191 | After the match with Date, printed after the later match | High; hour not stated |
 | HQ-T-0029 | i0150, i0171, i0177 | Kageyama and Oikawa at middle school; Oikawa in the stand in Kageyama's last year there | High for the order |
 
@@ -66,7 +67,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V06_READING.md); sectio
 | HQ-K-0041 | Azumane likes a high toss away from the net | Kageyama from Azumane, V05 i0036, and from Sugawara | — | i0050 |
 | HQ-K-0042 | Sugawara would have liked to win with his own toss | Sawamura | Others not shown | i0063–i0064 |
 | HQ-K-0043 | Date's third-years weep after the farewell | Futakuchi, Aone | That they were overheard: the third-years, so far as shown | i0190–i0191 |
-| HQ-K-0044 | Something about Oikawa on the recording | Ukai | The reader | i0085 |
+| HQ-K-0044 | Something about a player on the recording whom the page does not name | Ukai | The reader | i0085 |
 
 HQ-K-0031 is extended: the weapons known to Aoba Jōsai now include the sign that tells the two quicks apart.
 
@@ -105,7 +106,7 @@ Scores are Karasuno first.
 | HQ-A-0083 | i0008–i0015 | Sugawara restores the voices; Sawamura receives, Tanaka's hit is dug; Sugawara and Tsukishima change places, Tsukishima stops Iwaizumi | 12–20 | The change of places is shown only afterwards | 4.1 |
 | HQ-A-0084 | i0016–i0019 | Tsukishima's safe serve, a perfect reception, Matsukawa's quick; Hinata waits and blocks | 13–20 | Whether the weak serve was planned is Irihata's thought | 4.1 |
 | HQ-A-0085 | i0020–i0025 | Quick announced by Sugawara's fingers; Hinata hits behind him | 14–20 | None | 4.1 |
-| HQ-A-0086 | i0027–i0031 | Oikawa serves between Tanaka and Nishinoya, who both claim the ball; then short before Sugawara and Hinata | 15–22, 15–23 at last | None | 4.2 |
+| HQ-A-0086 | i0027–i0031 | Oikawa serves between Tanaka and Nishinoya, who both claim the ball; then short before Sugawara and Hinata | 15–22 before the two serves, 15–24 after them (board at i0032) | None | 4.2 |
 | HQ-A-0087 | i0034–i0040 | Sawamura claims, Azumane yields; Hinata's weak direct ball; he then stops Kindaichi, and the ball flies out over the far end, untouched by Watari | 15–25, first set lost | That Watari does not touch it follows from picture and score | 4.2 |
 | HQ-A-0088 | i0053–i0063 | Two men receive; Sawamura digs Oikawa's first serve, Sugawara sets Tanaka | 3–2 | Caller at i0059 not fixed | 4.3 |
 | HQ-A-0089 | i0069–i0078 | Balls pass over Sugawara's block; Tanaka, then Hinata blocked | 14–13, 14–15, 15–17 | Points between not all drawn | 4.4 |
@@ -146,7 +147,7 @@ HQ-K-0040 is closed: Kageyama heard of the new sign from Sugawara between the se
 | ID | Group | Rule, custom or practice | Source of authority | Pages |
 |---|---|---|---|---|
 | HQ-G-0027 | Karasuno, against Oikawa's serve | Two men receive and settle beforehand who takes the ball between them; the others only cover the short serve | Ukai | i0055–i0056 |
-| HQ-G-0028 | Match rules | A libero may not set overhand in front of the attack line for an attack; a break is a point on one's own serve | Shimada | i0071–i0072, i0157 |
+| HQ-G-0028 | Match rules | A libero may not set overhand in front of the attack line for an attack; a break is a point on one's own serve | Takinoue | i0071–i0072, i0157 |
 | HQ-G-0029 | Aoba Jōsai | Think and talk; watch Hinata's eyes instead of his words, and remember that he is a decoy | Mizoguchi; Matsukawa, Oikawa | i0152 |
 
 Bounded case, no claim: of the serves into a gap that are drawn, two equal claims fail (i0029–i0030), one claim with one withdrawal succeeds (i0034–i0035), and the rule settled beforehand holds at i0059–i0060. No counterexample found in i0029–i0185; the sample is small.
@@ -159,7 +160,7 @@ Bounded case, no claim: of the serves into a gap that are drawn, two equal claim
 | HQ-CD-0032 | What makes the second set? | Reception by two; Kageyama's serve; new sign and changed rhythm; the toss changed for Tsukishima; the last block | Contributory; no single cause isolated |
 | HQ-CD-0033 | What changes Kageyama's conduct? | Hinata, Ennoshita, Sugawara, Azumane, Tsukishima, his own watching; Oikawa names Sugawara alone (i0144) | Contributory; Kageyama gives no account |
 | HQ-CD-0034 | Why do two blockers go with Hinata at i0181? | His run; his call; the wording of the old sign | Not separable on the page |
-| HQ-CD-0035 | Why does the ball go to Azumane at i0182? | A plan formed before the shout; the order to use the width | High for the plan, his own report |
+| HQ-CD-0035 | Why does the ball go to Azumane at i0182? | The pipe, which he knew to be due; the order to use the width | High for the first, his own report; when he decided is not said |
 
 ## Volume 08
 
@@ -275,16 +276,16 @@ HQ-K-0050 is unchanged: no page of i0007–i0191 shows Kageyama or Hinata learni
 | ID | Group | Rule, custom or practice | Source of authority | Pages |
 |---|---|---|---|---|
 | HQ-G-0034 | Fukurōdani training group | Joint practice of schools of the Tokyo region; entry through a connection; a lap of diving for each lost set | Coaches' relations; custom of the camp | i0010–i0011, i0140, i0147 |
-| HQ-G-0035 | Karasuno High School | A failed examination means a make-up lesson at the weekend, before any club trip | School; vice-principal | i0021–i0022 |
+| HQ-G-0035 | Karasuno High School | A failed examination means a make-up lesson at the weekend, before any club trip | School; vice-principal | i0021–i0023 |
 | HQ-G-0036 | Karasuno | Attack signs shown by hand and named by the setter at once | Captain and setter | i0037–i0038 |
-| HQ-G-0037 | Karasuno, means | Contact (Nekomata, Takeda), teaching (Sugawara, Tsukishima, Yamaguchi, Ennoshita, Yachi), donations (Yachi's poster, with Hinata as its figure; Kageyama is asked too, and his part is not shown), transport (Tanaka's idea, Saeko's van) | Several people, most of them not on court for it | i0010–i0011, i0031–i0055, i0096–i0101, i0136–i0137 |
+| HQ-G-0037 | Karasuno, means | Contact (Nekomata, Takeda), teaching (Sugawara, Tsukishima, Yamaguchi, Ennoshita, Yachi), donations (Yachi's poster, with Hinata as its figure; a request to Kageyama is announced too, and his part is not shown), transport (Tanaka's idea, Saeko's van) | Several people, most of them not on court for it | i0010–i0011, i0031–i0055, i0096–i0101, i0136–i0137 |
 | HQ-G-0038 | Shiratorizawa | Strangers may watch, since being seen does not weaken; university teams as practice opponents | Ushijima | i0109, i0113 |
 
 ### Causes
 
 | ID | Question | Accounts | State |
 |---|---|---|---|
-| HQ-CD-0040 | Why is the freak quick stopped at i0178? | Lev's height and reaction; Nekoma's practice and watchfulness, by Ukai's supposition (i0179, i0183); Lev's own announcement (i0164) | Recovery after a late start is drawn; preparation is not |
+| HQ-CD-0040 | Why is the freak quick stopped at i0178? | Lev's height and reaction; Nekoma's practice and watchfulness, by Ukai's account (i0179, i0183); Lev's own announcement (i0164) | Recovery after a late start is drawn; preparation is not |
 | HQ-CD-0041 | Why do Hinata and Azumane collide? | Sawamura's short ball; Hinata watches only the ball; calls unheeded; a wish for the ace's ball | The first three are shown or stated; the last is Ukai's impression |
 | HQ-CD-0042 | Why does Hinata decide to open his eyes? | Doubt since the first evening, after a win (i0153, i0157); the block; the collision; the talk about aces | The doubt is older than the block; what suggested the remedy is not said |
 | HQ-CD-0043 | Why do Hinata and Kageyama fail one examination each? | Answers entered one line out of place; reliance on memorising against questions of comprehension | As reported, i0133–i0134 |
@@ -299,26 +300,26 @@ Scores are Karasuno first.
 
 | ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
 |---|---|---|---|---|---|
-| HQ-A-0125 | i0010 | End of the set against Nekoma begun in V09 | 18–25 | Most of the set | 2 |
+| HQ-A-0125 | i0009–i0010 | End of the set against Nekoma begun in V09 | 18–25 | Most of the set | 2 |
 | HQ-A-0126 | i0033–i0038 | Trial of the watched quick at night; Yachi throws, Kageyama tosses, Hinata swings | Three attempts drawn, none hit cleanly; many more indicated (i0034–i0035); quarrel and fight | Number of attempts | 4.3 |
-| HQ-A-0127 | i0054–i0059 | Attacks of third, second and first tempo by neighbours at the elder Ukai's against Hinata as blocker | He is late, just in time, and on the ground | None | 4.4 |
-| HQ-A-0128 | i0082–i0084 | Hinata hits a short toss after changing his arm; Kageyama drops a ball on a bottle | Both succeed, apart from each other | No page combines the two | 4.5 |
+| HQ-A-0127 | i0054–i0059 | Attacks of third, second and first tempo by neighbours at the elder Ukai's against Hinata as blocker | Third: he is above the tape and the ball hits his face; second: he is just in time and touches the ball; first: he is still on the ground | None | 4.4 |
+| HQ-A-0128 | i0082–i0084 | Hinata still hits a short toss; Kageyama drops a ball on a bottle | Both succeed, apart from each other | No page combines the two | 4.5 |
 | HQ-A-0129 | i0092–i0093 | First toss meant to stop, in a set at Shinzen | Too short, falls to the floor | None | 4.6 |
 | HQ-A-0130 | i0094–i0095 | Second toss, too long; Hinata plays it left-handed over the tape | Drops inside the far court | Point very probable; no board | 4.6 |
-| HQ-A-0131 | i0097–i0101 | Azumane's jump serve; synchronised attack with Sugawara's toss; Sugawara's dig and Nishinoya's jump toss; last hit past the block of Sawamura and Tsukishima | Out; toss passes the hitters; ball missed; 12–25 | None | 4.6 |
+| HQ-A-0131 | i0097–i0101 | Azumane's jump serve; synchronised attack with Sugawara's toss; Sugawara's dig and Nishinoya's jump toss; last hit off the hand of Tsukishima, with very probably Sawamura beside him | Out; toss passes the hitters; ball missed; 12–25 | None | 4.6 |
 | HQ-A-0132 | i0113–i0115 | Gymnasium 3: Bokuto hits through Tsukishima's block; Kuroo blocks across while Tsukishima holds the straight line | One hit, one block | Order of further balls | 4.7 |
 | HQ-A-0133 | i0121 | Sets of the second day; a ball passes Hinata's arm | 15–25, 16–25, 14–25 | Which players in each | 4.8 |
 | HQ-A-0134 | i0132–i0133 | Against Ubugawa: two calls for one ball, and Sawamura and Nishinoya run for it | They clash | Fate of the ball; the callers are not shown | 4.8 |
-| HQ-A-0135 | i0134–i0137 | Kageyama digs, Tanaka plays the second ball one-handed and names Azumane; Hinata stops; Azumane hits against three blockers | Ball passes the block | Landing and score not drawn; cause of Hinata's stopping open | 4.8 |
-| HQ-A-0136 | i0179 | Third day against Fukurōdani: Bokuto hits over Hinata and Sawamura | 6–11 | None | 4.12 |
-| HQ-A-0137 | i0181–i0184 | At 8–14 Tsukishima and Sawamura jump, Tsukishima's hands forward over the net; Bokuto turns a full swing into a tip; Nishinoya dives | Ball falls on Karasuno's side | No touch by a blocker; no board afterwards | 4.12 |
+| HQ-A-0135 | i0133–i0137 | Kageyama digs, Tanaka plays the second ball one-handed and names Azumane; Hinata stops; Azumane hits against three blockers | Ball passes the block | Landing and score not drawn; cause of Hinata's stopping open | 4.8 |
+| HQ-A-0136 | i0179 | Third day against Fukurōdani: Bokuto hits past Hinata and Sawamura | 6–11 | None | 4.12 |
+| HQ-A-0137 | i0180–i0184 | At 8–14 Tsukishima and Sawamura jump, Tsukishima's hands forward over the net; Bokuto turns a full swing into a tip; Nishinoya dives | Ball falls on Karasuno's side | No touch by a blocker; no board afterwards | 4.12 |
 
 ### Time
 
 | ID | Pages | Relation | Confidence |
 |---|---|---|---|
 | HQ-T-0044 | i0007–i0041 | Second day of the camp near Tokyo, continued from HQ-T-0042, and the night after the return | High |
-| HQ-T-0045 | i0042–i0065 | The following day, without practice: the two advisers | High |
+| HQ-T-0045 | i0041–i0065 | The following day, without practice: the two advisers | High |
 | HQ-T-0046 | i0067–i0085 | About two weeks of separate practice, to the summer holidays | High for the order |
 | HQ-T-0047 | i0087–i0185 | First three days of a week's camp at Shinzen in Saitama | High |
 | HQ-T-0048 | i0143–i0145, i0148–i0158 | Primary-school years of Tsukishima and Yamaguchi; Akiteru's years at Karasuno, the last in the second year of the small number 10, very probably the Little Giant | High for the order |

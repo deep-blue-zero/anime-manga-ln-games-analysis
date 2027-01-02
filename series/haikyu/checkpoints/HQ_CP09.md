@@ -2,7 +2,8 @@
 title: "Haikyu!! — Checkpoint 09, Colour Edition Volumes 41–45, and Freeze of the Main Volumes"
 artifact_id: HQ_CP09
 artifact_type: checkpoint
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: two routing sentences corrected, in sections 1.2 and 9.4, after the documentary review on the pull request"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -159,7 +160,7 @@ An image may have been reopened at more than one checkpoint, so the sum counts o
 | V44 | `i0030–i0033` Q, `i0040–i0043`, `i0046–i0047`, `i0060–i0061` Q, `i0088–i0089`, `i0098–i0099`, `i0102–i0105`, `i0152–i0153`, `i0156–i0157`, `i0160–i0161`, `i0168–i0169` Q, `i0178–i0179`, `i0182–i0183` | The case against `HQ-C-0074`; the set out of a hit; the thinned middle; what Kageyama was taught; Hirugami's plan; Udai on his own play |
 | V45 | `i0012–i0015` Q, `i0020–i0025`, `i0044–i0045` Q, `i0060–i0065`, `i0082–i0085`, `i0094–i0099`, `i0102–i0103`, `i0108–i0109`, `i0114–i0117`, `i0126–i0127`, `i0130–i0131`, `i0142–i0143`, `i0154–i0161`, `i0164–i0169`, `i0172–i0173` Q, `i0184–i0187` Q, `i0190–i0201`, `i0204–i0205`, `i0210–i0213`, `i0222–i0223` | Sections 2 and 4 of the reading against the sheets: act, order, count and speaker |
 
-Of volume 45, whose sample at acceptance had reached the limit of permitted errors, 82 images were compared with sections 2 and 4. No wrong act, order, count or speaker was found. That does not clear the pages that were not opened. The one error found in the block stands in section 11.
+Of volume 45, whose sample at acceptance had reached the limit of permitted errors, 82 images were compared with sections 2 and 4. No wrong act, order, count or speaker was found. That does not clear the pages that were not opened. The one error found in this reopening is a later slip, apart from the sample errors known at acceptance; it stood in question 3 of section 11 of the reading of volume 45, and is recorded in section 6.5.
 
 **How reliable the block is.** The corrections made while drafting and the errors found in the last sample have to be seen together.
 
@@ -682,4 +683,4 @@ The readers of the companion publications may take these with them. For each it 
 
 ### 9.4 What follows
 
-The main run ends with the acceptance of this checkpoint. After that the order is: comparison of the older rows, the two studies, the portraits in the order of 8.3, and then the continuous synthesis. The companion publications are a separate lane and need an admission of their own.
+The main run ends with the acceptance of this checkpoint. After that the order is: comparison of the older rows, the check of the official spellings of names (section 9.1), the two studies, the portraits in the order of 8.3, and then the continuous synthesis. The companion publications are a separate lane and need an admission of their own.

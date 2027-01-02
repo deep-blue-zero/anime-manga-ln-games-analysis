@@ -2,8 +2,8 @@
 title: "Haikyu!! — Transactions and Checkpoints, Volumes 36–40"
 artifact_id: HQ_TRANSACTIONS_V36_V40
 artifact_type: checkpoint_handoff_register
-version: "1.1"
-version_note: "1.1, 2027-01-02: worklist for HQ-DEP-0016, lines of V01–V05 closed"
+version: "1.2"
+version_note: "1.2, 2027-01-02: worklist for HQ-DEP-0016, lines of V06–V10 closed; before it, 1.1, 2027-01-02: worklist for HQ-DEP-0016, lines of V01–V05 closed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -384,11 +384,11 @@ One line is closed when every row and sentence named in it has been compared wit
 | V03 | HQ-E-0040–0062, and the rows under “Volume 3” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 389 sentences, 161 rows, 29 corrections, HQ-R-0693 ([errata](HQ_ERRATA_V01_V05.md#volume-03)) |
 | V04 | HQ-E-0063–0087, and the rows under “Volume 4” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 411 sentences, 166 rows, 24 corrections, HQ-R-0694 ([errata](HQ_ERRATA_V01_V05.md#volume-04)) |
 | V05 | HQ-E-0088–0107, and the rows under “Volume 5” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 392 sentences, 158 rows, 40 corrections, HQ-R-0695 ([errata](HQ_ERRATA_V01_V05.md#volume-05)) |
-| V06 | HQ-E-0122–0142, and the rows under “Volume 6” in the partitions of characters, action, form and source pages | 4.1–4.9 | Every row with its page; section 4 sentence by sentence | open |
-| V07 | HQ-E-0143–0162, and the rows under “Volume 7” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | open |
-| V08 | HQ-E-0163–0181, and the rows under “Volume 8” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | open |
-| V09 | HQ-E-0182–0201, and the rows under “Volume 9” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | open |
-| V10 | HQ-E-0202–0221, and the rows under “Volume 10” in the partitions of characters, action, form and source pages | 4.1–4.12 | Every row with its page; section 4 sentence by sentence | open |
+| V06 | HQ-E-0122–0142, and the rows under “Volume 6” in the partitions of characters, action, form and source pages | 4.1–4.9 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 390 sentences, 156 rows, 31 corrections, HQ-R-0696 ([errata](HQ_ERRATA_V06_V10.md#volume-06)) |
+| V07 | HQ-E-0143–0162, and the rows under “Volume 7” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 411 sentences, 140 rows, 25 corrections, HQ-R-0697 ([errata](HQ_ERRATA_V06_V10.md#volume-07)) |
+| V08 | HQ-E-0163–0181, and the rows under “Volume 8” in the partitions of characters, action, form and source pages | 4.1–4.8 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 404 sentences, 144 rows, 51 corrections, HQ-R-0698 ([errata](HQ_ERRATA_V06_V10.md#volume-08)) |
+| V09 | HQ-E-0182–0201, and the rows under “Volume 9” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 378 sentences, 139 rows, 72 corrections, HQ-R-0699 ([errata](HQ_ERRATA_V06_V10.md#volume-09)) |
+| V10 | HQ-E-0202–0221, and the rows under “Volume 10” in the partitions of characters, action, form and source pages | 4.1–4.12 | Every row with its page; section 4 sentence by sentence | done 2027-01-02: 420 sentences, 165 rows, 78 corrections, HQ-R-0700 ([errata](HQ_ERRATA_V06_V10.md#volume-10)) |
 | V11 | HQ-E-0237–0257, and the rows under “Volume 11” in the partitions of characters, action, form and source pages | 4.1–4.11 | Every row with its page; section 4 sentence by sentence | open |
 | V12 | HQ-E-0258–0279, and the rows under “Volume 12” in the partitions of characters, action, form and source pages | 4.1–4.12 | Every row with its page; section 4 sentence by sentence | open |
 | V13 | HQ-E-0280–0299, and the rows under “Volume 13” in the partitions of characters, action, form and source pages | 4.1–4.10 | Every row with its page; section 4 sentence by sentence | open |

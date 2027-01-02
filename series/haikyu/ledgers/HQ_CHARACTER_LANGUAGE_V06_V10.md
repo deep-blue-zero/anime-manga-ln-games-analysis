@@ -2,7 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 06–10"
 artifact_id: HQ_CHARACTER_LANGUAGE_V06_V10
 artifact_type: character_relationship_language_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Character, Relationship and Language Rows, volumes 06–10
@@ -33,7 +34,7 @@ No new subject row is needed.
 | ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
 |---|---|---|---|---|---|
 | HQ-CS-0042 | Kageyama | Follows a hitter's demand at match point, i0050; later counts blockers and quickens his tosses, i0176–i0184; taken off, i0187 | Several fast tosses still score; no hitter complains to him | STATE and CONDUCT | 3.1, 4.3, 4.9 |
-| HQ-CS-0043 | Hinata | Offers himself as decoy beside scoring, i0014; relies on Azumane after his own error, i0039; claims Kageyama's defeat for himself, i0188–i0189 | Freed from receiving because he receives badly, i0079 | CONDUCT | 4.1, 4.2, 4.9 |
+| HQ-CS-0043 | Hinata | Offers himself as decoy beside scoring, i0014; relies on Azumane after his own error, i0039; claims Kageyama's defeat for himself, i0188–i0189 | Freed from receiving with Tsukishima, as a division of labour, i0079 | CONDUCT | 4.1, 4.2, 4.9 |
 | HQ-CS-0044 | Azumane | Blocked several times, calls each time, wins the last point and shares it, i0024–i0058 | The net gives the last bounce; a lasting change is not claimed | CONDUCT | 4.3 |
 | HQ-CS-0045 | Sugawara | Wants to win with his own toss, i0063; author of the sign; sent in, i0187 | No ball played | REVEALED, then ROLE | 4.5, 4.9 |
 | HQ-CS-0046 | Tanaka | Target of three serves; confesses that he did not call; scores on the next ball, i0147–i0169 | He sees the block so well only sometimes, i0172 | CONDUCT; first sustained evidence | 4.8 |
@@ -50,7 +51,7 @@ No new subject row is needed.
 | HQ-REL-0069 | Kageyama → Azumane (updates 0060) | Three tosses in one rally, the last to his taste | i0040–i0050 | 4.3 |
 | HQ-REL-0070 | Azumane → teammates | “I'm the ace, but you are the heroes” | i0058 | 4.3 |
 | HQ-REL-0071 | Hinata → Kageyama (updates 0058) | Forbids him to lose to anyone before he has beaten him himself | i0188–i0189 | 4.9 |
-| HQ-REL-0072 | Sugawara → Kageyama and Hinata (updates 0061) | Serves them with sign and advice; replaces Kageyama gently; worries about him, then about both breaking at once | i0063, i0178, i0187 | 4.5, 4.9 |
+| HQ-REL-0072 | Sugawara → Kageyama and Hinata (updates 0061) | Serves them with sign and advice; replaces Kageyama gently; worries about him, then about both breaking at once | i0063, i0178, i0187–i0188 | 4.5, 4.9 |
 | HQ-REL-0073 | Sawamura → Sugawara | Glad that he still means to fight | i0064 | 4.5 |
 | HQ-REL-0074 | Oikawa → Kageyama (updates 0025) | Grants him genius and means to use his weakness; refused him instruction at middle school | i0131, i0150, i0175–i0180 | 4.8, 4.9 |
 | HQ-REL-0075 | Kageyama → Oikawa (updates 0026) | Admiration, imitation, the wish to surpass | i0107, i0109, i0171 | 4.6, 4.9 |
@@ -77,7 +78,7 @@ Other ties: scoped no change. Kindaichi denies a grievance about Kageyama (i0120
 | HQ-L-0061 | 信じてる / 信頼 (“believe” / “trust”), extends HQ-L-0052 | Oikawa to his team; Ukai of the setter's toss; Oikawa's question about Tsukishima | i0057, i0095, i0180 | 4.3, 4.6 |
 | HQ-L-0062 | 繋ぐ (“connect, keep in play”) | Azumane: to keep the ball alive leads to a win | i0022 | 4.1 |
 | HQ-L-0063 | コイツ (“this one”) in ruby, extends HQ-L-0050 | Over Oikawa's name in Irihata's thought, over Kageyama's in Sugawara's | i0096, i0187 | 6 |
-| HQ-L-0064 | Names of the quick: 変人, 神業, トンデモ, びっくり, 超 (“freak”, “miracle”, “outrageous”, “surprise”, “super”) | Karasuno; Oikawa; Shimada and Takinoue; Irihata; Aoba Jōsai's reserves | i0012, i0062, i0101, i0131 | 6 |
+| HQ-L-0064 | Names of the quick: 変人, 神業, トンデモ, びっくり, 超 (“freak”, “miracle”, “outrageous”, “surprise”, “super”) | Karasuno; Oikawa; Shimada and Takinoue; Irihata; a voice without a tail | i0012, i0062, i0100, i0131 | 6 |
 
 ### Ordinary controls and model coverage
 
@@ -202,7 +203,7 @@ No new subject row is needed.
 | HQ-REL-0100 | Sawamura → Yamaguchi | Cuts off his apology and asks for the next serve | i0041 | 4.2 |
 | HQ-REL-0101 | Shimada ↔ Yamaguchi | Teacher and pupil; passes on the old coach's sentence on strength and enjoyment | i0025, i0043, i0157–i0159 | 4.2, 4.8 |
 | HQ-REL-0102 | Sugawara → Sawamura | Asks whether that is his real feeling, and stays in any case | i0155–i0156 | 4.8 |
-| HQ-REL-0103 | Takeda → the third-years | Will not let adults' words become their excuse; states the cost and leaves the choice | i0177–i0181 | 4.8 |
+| HQ-REL-0103 | Takeda → the third-years | Agrees to speak with them soon; states the cost and leaves the choice; the sentence that adults' words must not become their excuse is more probably the other teacher's (HQ-R-0109) | i0177–i0181 | 4.8 |
 | HQ-REL-0104 | Hinata → Sugawara | Wishes him to stay and does not ask it of him | i0177–i0179 | 4.8 |
 | HQ-REL-0105 | Iwaizumi → Oikawa (updates 0091) | Makes his missed serve good, rebukes him for looking past the opponent, asks how he knew | i0089, i0093, i0130, i0137 | 4.5, 4.6 |
 
@@ -212,8 +213,8 @@ Other ties: scoped no change.
 
 | ID | Expression | Use | Pages | Argument |
 |---|---|---|---|---|
-| HQ-L-0076 | 次 (“next”), extends HQ-L-0068 | Of a serve, of the right to play on, of a reception, of the next chance for a quick, of a goal | i0041, i0045, i0106, i0131, i0135, i0183 | 6 |
-| HQ-L-0077 | もう一回, もう一度 (“once more”), extends HQ-L-0055 | Hinata in the rally and the second-years at lunch; the captain in the formal wording | i0072, i0075, i0153, i0185 | 6 |
+| HQ-L-0076 | 次 (“next”), extends HQ-L-0068 | Of a serve, of the right to play on, of a reception, of the next chance for a quick, of the next team, of a goal | i0041, i0045, i0106, i0131, i0135, i0183 | 6 |
+| HQ-L-0077 | もう一回, もう一度 (“once more”), extends HQ-L-0055 | Hinata in the rally and Tanaka at lunch; the captain in the formal wording | i0072, i0075, i0153, i0185 | 6 |
 | HQ-L-0078 | 信頼 (“trust”) | Oikawa and Iwaizumi of Kageyama; Kageyama does not use the word in this volume | i0131, i0137 | 4.6 |
 | HQ-L-0079 | 絶対に and 可能性がある (“definitely” and “possible”) | Oikawa's two grades of forecast | i0137 | 4.6 |
 | HQ-L-0080 | 読む (“read”) | Of tosses and of a person; 完全に読まれた (“was completely read”) is Kageyama's word | i0137, i0139 | 6 |
@@ -243,10 +244,10 @@ Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); sectio
 
 | ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
 |---|---|---|---|---|---|
-| HQ-SUB-061 | 谷地仁花 | やち ひとか i0049, i0106 | Yachi Hitoka | i0003; i0049 | Karasuno first-year, class 5; second manager from i0102 |
+| HQ-SUB-061 | 谷地仁花 | やち ひとか i0049, i0106 | Yachi Hitoka | i0003; i0049 | Karasuno first-year, class 5; second manager from i0101 |
 | HQ-SUB-062 | 灰羽リエーフ | はいば りえーふ i0154, i0158, i0170 | Haiba Lev | i0140; i0154 | Nekoma first-year, middle blocker, number 11, 194 cm; began in high school |
-| HQ-SUB-063 | 田中冴子 | たなか さえこ i0040, i0046 | Tanaka Saeko | i0039; i0040 | Elder sister of HQ-SUB-007, 21, former pupil of Karasuno |
-| HQ-SUB-064 | 夏 | なっ, in 夏っちゃん, i0042 | probably Natsu; full reading not printed | i0042 | Hinata's small sister |
+| HQ-SUB-063 | 田中冴子 | たなか さえこ i0040, i0046 | Tanaka Saeko | i0040, only heard at i0039; i0040 | Elder sister of HQ-SUB-007, 21, former pupil of Karasuno |
+| HQ-SUB-064 | 夏 | な, in 夏っちゃん, i0042 | probably Natsu; full reading not printed | i0042 | Hinata's small sister |
 | HQ-SUB-065 | unnamed | none | none | i0087 | Yachi's mother; has the firm 谷地クリエイト (“Yachi Create”); with her a male employee |
 | HQ-SUB-066 | 栄吉 | えいきち i0151 | Eikichi | i0151 | Blocker of Shinzen; only this name |
 
@@ -327,8 +328,8 @@ Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); sectio
 | HQ-SUB-069 | 猿杙, 小見, 尾長, 鷲尾, 木葉 | さるくい, こみ, おなが, わしお, このは i0091 | Sarukui, Komi, Onaga, Washio, Konoha | i0091 | Fukurōdani's other starters; Komi is the libero |
 | HQ-SUB-070 | 月島明光 | つきしま あきてる i0148 | Tsukishima Akiteru | i0120 unnamed, very probably; i0148 | Elder brother of HQ-SUB-009; member of Karasuno's club, never a regular; seen only in memory |
 | HQ-SUB-071 | 川田 | かわだ i0156 | Kawada | i0156 | Third-year regular of Karasuno in Akiteru's time |
-| HQ-SUB-072 | 小笠原優, 小笠原大樹, 小野寺町子, 梅沢道子 | おがさわら ゆう, ひろき, おのでら まちこ i0067; うめざわ みちこ i0079 | Ogasawara Yū and Hiroki, Onodera Machiko, Umezawa Michiko | i0067; i0079 | Neighbours who play at the elder Ukai's |
-| HQ-SUB-073 | 猛 | たける i0051 | Takeru | i0051 | Oikawa's nephew |
+| HQ-SUB-072 | 小笠原優, 小笠原大樹, 小野寺町子, 梅沢道子 | おがさわら ゆう, ひろき, おのでら まちこ i0067; うめざわ みちこ i0079 | Ogasawara Yū and Hiroki, Onodera Machiko, Umezawa Michiko | i0045 unnamed (Yū); i0067; i0079 | Neighbours who play at the elder Ukai's |
+| HQ-SUB-073 | 猛 | たける i0051 | Takeru | i0044 unnamed; i0051 | Oikawa's nephew |
 
 **Name records.** HQ-SUB-027: full name 烏養一繋, うかい いっけい, Ukai Ikkei (i0066), 69, grandfather of HQ-SUB-032; teaches children and neighbours in his yard. The Little Giant remains unnamed; the small number 10 of i0156, called 〝小さな大エース〟 (“the little great ace”), is very probably he. Unnamed in V10: the older man at the side of the court (i0137), Tsukishima's classmate and his brother (i0154–i0156), the two players of Shinzen (i0098).
 
@@ -342,7 +343,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); sectio
 | HQ-CS-0086 | Yamaguchi | Turns from follower to critic of his friend; practises his serve, i0079, i0160–i0163 | Asks advice first; his own serve fails at i0162 | CONDUCT | 4.9, 4.11 |
 | HQ-CS-0087 | Azumane | From a vague fear of being eaten to 「負けるつもりは無い」 (“no intention of losing”), and a hit that restores order, i0010, i0131, i0136–i0137 | His serve still fails | REVEALED; CONDUCT | 4.1, 4.8 |
 | HQ-CS-0088 | Ukai | Joins the opponents of the change, then wants it; says that he does not know how; fetches advice; names the solution, i0021, i0025, i0028, i0065 | His warning about places goes to Takeda only | CONDUCT | 4.2 to 4.4 |
-| HQ-CS-0089 | Sugawara | Advises against the change, sets for the reserves and the synchronised attack, teaches Nishinoya, praises Hinata, i0020, i0072, i0095, i0098 | His toss fails in the set drawn | CONTINUED | 5.4 |
+| HQ-CS-0089 | Sugawara | Advises against the change, sets for the reserves and the synchronised attack, teaches Nishinoya, praises Hinata, i0020, i0072, i0081, i0095, i0098 | His toss fails in the set drawn | CONTINUED | 5.4 |
 | HQ-CS-0090 | Oikawa | Turns the measure of a hundred per cent to the hitter's wish, with declared pleasure in Kageyama's trouble, i0052–i0053 | Motive mixed | CONTINUED | 4.4 |
 | HQ-CS-0091 | Bokuto | Direct, tireless, ready to say what is lacking and what gave him pleasure; avoids a block and denies fleeing, i0116, i0172–i0176, i0183–i0184 | Seen for three days | first sustained evidence | 4.7, 4.11, 4.12 |
 | HQ-CS-0092 | Akiteru | Accepts the title of ace that his brother offers, maintains it, is found in the stand, i0150, i0153, i0158 | Known from memories only; his own thoughts are not given | first evidence | 4.10 |
@@ -355,7 +356,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); sectio
 | HQ-REL-0118 | Hinata → Kageyama (updates 0106) | Hates being apologised to for his own defeat; felt him to be a partner; is sure of his ability | i0019, i0040, i0064 | 4.2 to 4.4 |
 | HQ-REL-0119 | Kageyama → Hinata (updates 0107) | His will is not needed; would not toss to one who misses; then works at the toss he wants; notices that he has changed | i0008, i0020, i0037, i0084, i0095–i0096 | 5.2 |
 | HQ-REL-0120 | Yachi → the pair | Throws the balls, fetches help, starts their practice again | i0034, i0038, i0111–i0112 | 5.2 |
-| HQ-REL-0121 | Oikawa ↔ Kageyama (updates 0096) | Asked for help with a bow; gives it as a rebuke | i0050–i0054 | 4.4 |
+| HQ-REL-0121 | Oikawa ↔ Kageyama (updates 0096) | Asked for help with a bow; gives it as a rebuke | i0050–i0053 | 4.4 |
 | HQ-REL-0122 | Ukai Ikkei → Ukai; → Hinata | Scolds and enables; teacher of the first tempo | i0047–i0065 | 4.4 |
 | HQ-REL-0123 | Tsukishima → Akiteru, and back | Admiration that supplies the title; a lie kept up for him; guilt | i0150–i0159 | 4.10 |
 | HQ-REL-0124 | Yamaguchi → Tsukishima, and back (updates 0064, 0012) | Envy and admiration since childhood, then a reproach; admiration returned without assent | i0143–i0145, i0160–i0170 | 4.9, 4.11 |
@@ -375,10 +376,10 @@ Other ties: scoped no change.
 | HQ-L-0097 | 打たせてもらう, 打たされてる, つかせた (“be allowed to hit”, “be made to hit”, “made him tell”) | Hinata, Ukai, Tsukishima: who acts and who lets or makes | i0007, i0028, i0159 | 6 |
 | HQ-L-0098 | 意志, 意思 (“will”, “intention”) | Kageyama's prohibition and his report; Sugawara; Hinata | i0020, i0049, i0052, i0063 | 6 |
 | HQ-L-0099 | 100％ (“a hundred per cent”), extends HQ-L-0057 | Kageyama against the wish, Oikawa for it; Bokuto's 120 of his own strength | i0020, i0052, i0175 | 4.2, 4.4 |
-| HQ-L-0100 | カッコ悪い, カッコいい (“uncool”, “cool”) | Tsukishima of boys and in the stand, Yamaguchi of him, he of Yamaguchi, Hinata of skill | i0143–i0144, i0158, i0160, i0164–i0165, i0169 | 6 |
+| HQ-L-0100 | カッコ悪い, カッコいい (“uncool”, “cool”) | Tsukishima of boys and in the stand, Yamaguchi of him, he of Yamaguchi, Hinata of skill | i0144–i0145, i0158, i0160, i0164–i0165, i0169 | 6 |
 | HQ-L-0101 | 喰われる, 貪り尽くす, 雑食 (“be eaten”, “devour”, “omnivorous”), extends HQ-L-0086 | Azumane, Takeda, Nekomata | i0010, i0085, i0100 | 4.6, 6 |
 | HQ-L-0102 | 置いてくる, 置いてかれる (“leave it there”, “be left behind”) | Kageyama of the toss; Hinata and Azumane of themselves | i0064, i0076, i0092 | 4.4, 4.5 |
-| HQ-L-0103 | たかが部活 (“just a club”) | V01 to Hinata's face; now to himself, in thought, and in a question to the captains, which Bokuto takes up | V01 i0145; i0119, i0159, i0171, i0175 | 4.7, 4.11 |
+| HQ-L-0103 | たかが部活 (“just a club”) | V01 to Hinata's face; now said to himself, then in thought, and in a question to the captains, which Bokuto takes up | V01 i0145; i0119, i0159, i0171, i0175 | 4.7, 4.11 |
 | HQ-L-0104 | 必死 (“desperately”) | Tsukishima of his brother and to the captains | i0159, i0171 | 4.11 |
 | HQ-L-0105 | 伸びしろ (“room to grow”) | Takeda of weakness | i0011 | 4.1 |
 | HQ-L-0106 | 相棒 (“partner”) | Hinata of the past, the elder Ukai in the present | i0040, i0064 | 4.3, 4.4 |
