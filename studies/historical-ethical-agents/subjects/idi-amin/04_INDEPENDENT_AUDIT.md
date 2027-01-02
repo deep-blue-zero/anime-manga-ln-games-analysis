@@ -1133,3 +1133,47 @@ One mends wording that would have misled. It stands in AMI-C146, the entry on wh
 | AMI-C146 | 03 | the signature and the refusal; that he also signed the sentences on the three others is not reported. | the signature and the refusal. That he also confirmed the sentences on the three others is reported by De Volkskrant (9 September 1977: 'Daarnaast bekrachtigde hij nog drie doodvonnissen', besides this he confirmed three more death sentences, to be carried out that day in public). |
 
 In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Where the fourth reader had put in words of its own, the third compared them with the sources. What the third then changed once more, in AMI-C282, one more reader compared and changed again. Three small changes more followed on 2 January 2027: files 02, 05 and 06 now tell of the three other death sentences too. Each was compared with the source by somebody other than its writer.
+
+## Part J. Evidence put back, 2 January 2027
+
+Until 1 January 2027 David Martin's *General Amin* supported no claim, because the audit had read it in a private upload. On 2 January 2027 the owner of the study allowed such copies, as long as the claim cites them. One reader read the passages again in the edition of 1978 (AMI-S50) and worded 39 entries and 154 lines. The search for second witnesses also brought newspapers in private uploads (AMI-S51) and two open works on Karamoja (AMI-S52, AMI-S53).
+
+Second readers, trusting none of this, opened the same pages. Thirteen entries and 68 lines stood. They worded 24 entries and 78 lines anew, struck out two entries and eight lines, and added two entries and six lines. By their judgment 11 of the 39 entries and 27 of the 154 lines would have misled.
+
+Third readers compared the second readers' words with the pages. Of 110 items 67 stood and 43 changed, about half of these only shortened. Three would have misled. AMI-C119 said that Amin "had" Miria Obote telephone her husband and left out that her sister and the children were taken with her. Its sentence in file 02 did not say that she was back in Uganda when he threatened her. AMI-C046 had both news agencies say that Apollo Lawoko saw the archbishop and the two ministers go in, and only Reuter has that.
+
+34 claims change, five are new, and 99 stay, so the ledger has 138. No grade changes.
+
+Many of Martin's stories have one informant without a name, or none that he mentions. A claim that rests on one of them alone is WEAK. The International Commission of Jurists drew on his material in 1974. Where its report tells the same, it is not counted as a second witness.
+
+The newspapers brought a witness near the death of Archbishop Luwum, Apollo Lawoko. What he saw and what he only heard are kept apart. Of Kassim Obura's words on other murders there are two versions, that he had seen Amin commit them and that he knew of them. Which is right is not known.
+
+Not seen: Lawoko's memoir, the transcript of April 1987, the book of the International Commission of Jurists of 1977, of which a library search shows single lines, and the first edition of Martin's book.
+
+| Claim | What came back | What stands now | Certainty before and after |
+| --- | --- | --- | --- |
+| AMI-C006 | Against him: villagers said he ordered captives killed | In the limits, as hearsay | WELL_SUPPORTED, unchanged |
+| AMI-C007 | Both ways: one prisoner dates killing at Makindye from 17 February; guards were told to admit no soldiers | In statement and limits | ESTABLISHED, unchanged |
+| AMI-C008 | Both ways: told of two officers beaten by soldiers, he promised a hospital; no transport came | In the limits, without a source | WELL_SUPPORTED, unchanged |
+| AMI-C009, AMI-C095 | Against him: he ended an inquiry; almost all who trusted his guarantee at Gulu were killed | In the support, without a source | WELL_SUPPORTED, unchanged |
+| AMI-C011, AMI-C012 | Against him: the court-martial pretext matched his own announcement; he denied a massacre on 12 February; by hearsay he knew of one death | In both claims | ESTABLISHED and WELL_SUPPORTED, unchanged |
+| AMI-C014, AMI-C240 | Both ways, by Martin: "Finish him", from people "around Amin"; Kiwanuka had agreed to join Obote in overthrowing him | Reported, not shown; the air base killing belongs to 1974 | WELL_SUPPORTED and WEAK, unchanged |
+| AMI-C035, AMI-C036, AMI-C037 | Both ways: an official said he hurried the commission; Martin says its report was released | In limits or contrary evidence | ESTABLISHED, WELL_SUPPORTED and WELL_SUPPORTED, unchanged |
+| AMI-C038 | Against him: an earlier denial, on seven of the dead | In support | WELL_SUPPORTED, unchanged |
+| AMI-C044, AMI-C291, not on the list | Both ways. The bishops' letter in full says that State Research had been given the power to arrest and kill at will, and that Amin had become hard to reach. It does not question the right to search and arrest, and it thanks him for his public respect for religious leaders | The letter is dated 10 February. Both statements are unchanged | WELL_SUPPORTED, unchanged |
+| AMI-C046 | Both ways. Against him: by Reuter, Lawoko saw the archbishop and two ministers go into an office where Amin was waiting. Outside it he heard Amin accuse them, then blows and shots. For him: no report has Lawoko say that he saw who fired, and by an English report Obura admitted knowledge of killings by Amin, where Dutch papers had him say that he had seen them | The statement has Lawoko. The limits say who he was, that he had been tried for plotting against Amin and set free, and give both versions of Obura's words. Who ordered or fired is not known | UNRESOLVED, unchanged |
+| AMI-C047, AMI-C149, AMI-C245, AMI-C289, AMI-C296, AMI-C299, not on the list | Against him: Lawoko's account. For AMI-C289 also Martin's report that prisoners at Naguru believed the orders to kill to come from Amin. He does not say how they knew | The statements are unchanged. The limits point to Lawoko, and say that he is not known to have heard an order or to have said who began the purge | WELL_SUPPORTED, WELL_SUPPORTED, ESTABLISHED, ESTABLISHED, CONTESTED and WELL_SUPPORTED, unchanged |
+| AMI-C052, AMI-C110 | Against him: a diplomat knew Ondoga's captors as his bodyguards | Days corrected | WELL_SUPPORTED, unchanged |
+| AMI-C056, AMI-C086 | Against him: women remembered soldiers cutting clothing from them | In AMI-C086 | WELL_SUPPORTED, unchanged |
+| AMI-C059, AMI-C279 | Neither way: a list of 571 dead. For him: Maliyamungu's "no other President but me" | In the limits | WELL_SUPPORTED and ESTABLISHED, unchanged |
+| AMI-C117, AMI-C118, AMI-C119 | Both ways: Kenya handed men over, an officer denied it; he forced Miria Obote to telephone her husband, let her leave, and threatened her later | As reports | WELL_SUPPORTED, unchanged |
+| AMI-C147, AMI-C298 | Both ways: he promoted an officer who had shot a pupil; a protest was kept from him | In limits | WELL_SUPPORTED and ESTABLISHED, unchanged |
+| AMI-C280 | Against his forces: unit, place, cause; no order alleged | One line of evidence | WEAK, unchanged |
+| AMI-C300, AMI-C306, new | Against him: his bodyguards fetched Byakika, who had telephoned him; Kiggala was shot | No order to kill known | new, WEAK and WELL_SUPPORTED |
+| AMI-C301, new | Against him: soldiers killed people at Nawaikorot who protested against the dress ban, probably in 1971 | From people of Karamoja through anthropologists, and Martin. One thesis, citing nothing, has Amin order it | new, WELL_SUPPORTED |
+| AMI-C303, new | Against him: officers told him of 500 skeletons | Martin cites one, unnamed | new, WEAK |
+| AMI-C305, new | Both ways. Against him: Lawoko said that he had seen Amin take part in killing prisoners at the State Research Centre in 1977. For him: many, Lawoko said, held that Amin took no part | One named witness. He counts three cases. One is the archbishop's, where he heard the end from outside the office. For the others no second witness is known | new, WEAK |
+
+### Wording that only its writer has read
+
+None from this round. Where the third readers used words of their own, the context that directs the study compared these with the pages.

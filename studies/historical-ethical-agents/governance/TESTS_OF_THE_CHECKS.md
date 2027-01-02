@@ -16,7 +16,7 @@ canonical_home: studies/historical-ethical-agents/governance/TESTS_OF_THE_CHECKS
 
 The dossiers were researched, audited and checked by separate sessions of one family of AI models. This file tests how far such checks can be trusted. The [method](../HISTORICAL_RESEARCH_METHOD.md) says in Section 9 what follows. No human and no model of another family took part, so a fault that all of these sessions overlook would not show.
 
-**In short.** One check is not enough. It misses faults, tends to judge those that it finds too mildly, and four in ten of the entries that it repaired were changed again by the next reader. Therefore repairs are read by somebody new, until no more than one claim in ten carries wording that only its writer has read. Faults remain. In a random test 14 of 69 claims would have misled a reader. Every monograph was then read whole and corrected, and in a second test, with other claims, it was still 8 of 69. The study allows one misleading claim in ten (Section 5). That rate is an average. When all claims on two people were tested, 40 of 123 on Adolf Hitler would have misled, and 4 of 74 on Ashoka (Section 6).
+**In short.** One check is not enough. It misses faults, tends to judge those that it finds too mildly, and four in ten of the entries that it repaired were changed again by the next reader. Therefore repairs are read by somebody new, until no more than one claim in ten carries wording that only its writer has read. Faults remain. In a random test 14 of 69 claims would have misled a reader. Every monograph was then read whole and corrected, and in a second test, with other claims, it was still 8 of 69. The study allows one misleading claim in ten (Section 5). That rate is an average. When all claims on two people were tested, 40 of 123 on Adolf Hitler would have misled, and 4 of 74 on Ashoka (Section 6). New entries do no better before they are tested: of 97 that were worded with the source open, 35 would have misled (Section 7).
 
 ## 1. Are checkers fair to their own corrections?
 
@@ -220,6 +220,21 @@ In eight of the nine claims the fault stood in the entry of the ledger itself. T
 **What follows.** The rule stands: nobody is described or scored before the claims on them have been tested in this way. It costs more than [D12](OWNER_DECISIONS.md#d12-a-further-round-of-checks) had foreseen, about twelve sessions for each person. Ashoka took 11 and Hitler 24. If a third reader took up only the claims that one of the first two has called misleading or marked, most of the gain would remain: here 42 of the 44 claims would have been found.
 
 **What did not go as planned.** The context that directs the study has been told Hitler's inherited scores. It therefore wrote nothing on him. Programs divided the lists, joined the repairs and entered them. Where two lists changed the same words, a program united the page numbers, and a reader at the source decided on the one sentence. The monograph on Hitler grew by 586 words, 4.5 in a hundred, and that on Ashoka by 233, or 2.2 in a hundred. The method allows about two (Section 9), and nothing was cut in exchange.
+
+## 7. What did the tests of the returned evidence find?
+
+**What was done.** Evidence on five people had been given up or left unused, because the books had been read in private uploads. On 2 January 2027 the owner allowed such books ([D10](OWNER_DECISIONS.md#d10-works-in-copyright)), and the evidence was put back. One reader opened the passages again and worded the new entries of the ledger, with the sentences that rest on them in the other files. A second reader opened the same pages and judged each of them. A third compared with the pages whatever the second had worded.
+
+| Person | Entries worded | Stood | Would have misled | Sentences worded | Would have misled |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deng Xiaoping | 10 | 3 | 3 | 42 | 9 |
+| Margaret Thatcher | 1 | 0 | 1 | 6 | 2 |
+| Fidel Castro | 17 | 6 | 5 | 74 | 6 |
+| Gamal Abdel Nasser | 30 | 8 | 15 | 185 | 32 |
+| Idi Amin | 39 | 13 | 11 | 154 | 27 |
+| All | 97 | 30 | 35 | 461 | 76 |
+
+**One in three again.** The first readers had the page open when they wrote. Even so 35 of their 97 entries would have misled, 36 in a hundred, and 76 of their 461 sentences, 16 in a hundred. The third readers then went through 276 passages that the second readers had worded. Of these 14 would still have misled, 5 in a hundred. So a text that only its writer has read is not safe, even when it is new and the source lies beside it, and one reading by somebody else removes most of the danger but not all of it.
 
 ## Appendix: the 104 corrections
 

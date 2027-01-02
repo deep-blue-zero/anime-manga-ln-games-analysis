@@ -306,7 +306,7 @@ Distance has several sides, and they do not move together.
 
 **Private letters.** In two letters of April 1961, one known in single lines, Arendt sorted the people in and around the court in Jerusalem by origin, with contempt, in the dossier's word, for those from the East. Nothing of the kind was found in her printed report, and in May, amid contempt for the country, she wrote well of army and police (ARE-C108). Such words show what she thought, not how she treated the people meant. People whose letters are lost look milder by comparison (MQ-12).
 
-**Archives.** Besides the reasons in Section 2, a gap can mean that nobody may look, as with Castro's private papers. Fifteen sources on Nasser, memoirs of fellow officers among them, had been read only in private uploads. Under the rule on copyright that was then in force, fourteen of them were replaced or given up, and of the fifteenth only state papers that it prints were kept. The record became milder. That was a result of the rule and not a finding about him. On 2 January 2027 the owner allowed such copies ([D10](governance/OWNER_DECISIONS.md#d10-works-in-copyright)). The evidence has not been put back yet, so what this comparison says of Nasser still rests on the milder record.
+**Archives.** Besides the reasons in Section 2, a gap can mean that nobody may look, as with Castro's private papers. A rule of the study can make a gap too. Fifteen sources on Nasser, memoirs of fellow officers among them, had been read only in private uploads, and under the rule on copyright that was in force until 2 January 2027 nearly all of their evidence was given up. The record of him became milder. The owner then allowed such copies ([D10](governance/OWNER_DECISIONS.md#d10-works-in-copyright)), and the evidence is back in his dossier and in those of Amin, Castro, Deng and Thatcher.
 
 ## 7. How stable the readings were
 
@@ -332,14 +332,14 @@ In the table an entry counts as corrected if it, or a sentence resting on it, ha
 | Socrates | 82 | 8 of 14 | 9 of 23 | 32 | 23 | 29 | 24 |
 | Fidel Castro | 123 | 75 of 121 | 45 of 121 | 26 | 10 | 69 | 54 |
 | Friedrich Nietzsche | 108 | 71 of 108 | 13 of 91 | 15 | 5 | 52 | 39 |
-| Idi Amin | 133 | 73 of 133 | 17 of 133 | 26 | 13 | 104 | 75 |
+| Idi Amin | 138 | 73 of 133 | 17 of 133 | 26 | 13 | 104 | 75 |
 | Abraham Lincoln | 122 | 28 of 74 | 69 of 76 | 23 | 9 | 55 | 43 |
 | Niccolò Machiavelli | 122 | 36 of 122 | 13 of 122 | 34 | 18 | 54 | 38 |
 | Ibn Khaldun | 109 | 34 of 109 | 55 of 109 | 18 | 7 | 35 | 26 |
 | Immanuel Kant | 107 | 46 of 107 | 25 of 107 | 22 | 11 | 49 | 32 |
-| Gamal Abdel Nasser | 102 | 51 of 102 | 27 of 103 | 31 | 26 | 68 | 56 |
+| Gamal Abdel Nasser | 103 | 51 of 102 | 27 of 103 | 31 | 26 | 68 | 56 |
 | Hannah Arendt | 138 | 52 of 108 | 21 of 30 | 68 | 30 | 80 | 65 |
-| Sum | 2,463 | | | 674 | 291 | 1,206 | 885 |
+| Sum | 2,469 | | | 674 | 291 | 1,206 | 885 |
 
 **Wording was unstable.** Eighteen closing checks opened nearly every entry that their dossier then had, and 814 of 1,907 needed a correction, 43 in a hundred. Fourteen second checks did the same, and 412 of 1,511 needed one, 27 in a hundred. Repaired entries were no safer: 370 of 892 had to be changed again by the next reader, partly for older faults. In Lincoln's dossier a third check opened all 122 entries once more and still found fifteen that would have misled. In Arendt's, most of what her papers added had been read by one reader only. A third check compared 109 entries with the papers again and corrected 79.
 

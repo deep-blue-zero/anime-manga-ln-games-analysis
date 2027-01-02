@@ -113,7 +113,7 @@ The repository lets a project start only when a method, an architecture, an entr
 | Synthesis | `DEEP_SYNTHESIS` | Files 05–06, ledger corrections | The same |
 | Closing check, and each further check | `SUBSTANTIVE_ANALYSIS` | A new part at the end of file 04, with corrections in the other files | The same |
 | Sorter of the corrections, two readers of file 06, two editorial readers, readers who test claims before they are used | `SUBSTANTIVE_ANALYSIS` | As Sections 9 and 14 of the method say | The same |
-| Source-rights repair | `SUBSTANTIVE_ANALYSIS` | Until 2 January 2027 it took claims off books that private persons had put online. Since then it puts that evidence back after reading it again. A new reader then tests every changed claim | The same |
+| Source-rights repair | `SUBSTANTIVE_ANALYSIS` | Until 2 January 2027 it took claims off books that private persons had put online. Then it read that evidence again and put it back. A second context tests every changed claim at the page, and a third compares what the second has worded | The same |
 | Screeners, packet checker, scorers, adjudicator | `PREMIUM_QUALITY_FIRST` | As the assessment protocol says. None of them has worked on that person or on that protocol before | As that protocol says |
 | Integrator | `DEEP_SYNTHESIS` | Method, registry, matrix, cross-subject questions, acceptance | The old numbers of the eight inherited rows, until independent judgments are sealed. It has been told those of row 95, so another context prepares that packet ([register](LEGACY_REVIEW_REGISTER.md)) |
 
