@@ -11,9 +11,9 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 2 January 2027** for dataset v39 and Atlas v5. The SHA-256 of [the tested file](../interactive/atlas.html) is `b2b3c2bed04f2c1bd9672cb0fefc82f18c42c1f6daab27a811f2d54d6caaa540`. A changed atlas needs a new check.
+**Passed on 2 January 2027** for dataset v39 and Atlas v5. The SHA-256 of [the tested file](../interactive/atlas.html) is `d0ec600231fa01906f6a9c328554a14e933cb76a82cacaafed6037fa12e2a664`. A changed atlas needs a new check.
 
-[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0. It reported no page or console errors and no requests beyond the file itself. An agent then looked at screenshots of the opening view, one added series, two added series, the PCA cluster view, X's history panel and the phone layout. The dark color scheme was last looked at in the v38 build, which used the same template. An earlier draft of v39 with 169 profiles was checked first. This record covers only the file named above, which replaced it.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0. It reported no page or console errors and no requests beyond the file itself. An agent then looked at screenshots of the opening view, one added series, the PCA cluster view, X's history panel, the four-subject comparison and the phone layout. The dark color scheme was last looked at in the v38 build, which used the same template. Two earlier drafts of v39, with 169 and 172 profiles, were checked first. This record covers only the file named above, which replaced them.
 
 ## Inherited histories
 
@@ -24,19 +24,19 @@ The test checked the history panels of all twelve inherited characters with a re
 | Chisato Nishikigi | 9 7 9 7 7 3 4 | 10 9 10 8 8 1 3 | 8.0 / 8.0 | 6, 7, 9 |
 | Takina Inoue | 7 4 7 4 5 6 8 | 7 7 7 7 7 4 7 | 5.5 / 5.5 | 6, 7, 6 |
 | Rin Shima | 8 8 7 2 6 1 1 | 9 10 7 2 8 1 0 | 8.0 / 4.5 | 7, 8, 5 |
-| Majima | 4 2 5 7 3 8 9 | 4 2 6 9 5 7 9 | 3.0 / 6.0 | 4, 4, 3 |
+| Majima | 4 2 5 7 3 8 9 | 4 2 6 9 5 7 9 | 3.0 / 6.0 | 3, 5, 3 |
 | Go Gunhee | 8 7 8 9 6 4 4 | 9 9 10 10 9 3 5 | 7.5 / 8.5 | 6, 7, 9 |
 | Sung Jinwoo | 7 4 7 6 5 7 8 | 8 8 8 8 7 4 7 | 5.5 / 6.5 | 6, 7, 6 |
 | Kōenji Rokusuke | 4 5 5 2 3 4 5 | 6 8 5 2 6 4 3 | 4.5 / 3.5 | 5, 6, 7 |
-| Lin Ling | 8 7 7 5 7 3 3 | 9 9 8 8 8 1 2 | 7.5 / 6.0 | 7, 5, 11 |
-| Ayanokōji Kiyotaka | 4 2 3 5 5 9 8 | 6 3 5 7 8 8 5 | 3.0 / 4.0 | 4, 4, 3 |
+| Lin Ling | 8 7 7 5 7 3 3 | 9 9 8 8 8 1 2 | 7.5 / 6.0 | 7, 4, 11 |
+| Ayanokōji Kiyotaka | 4 2 3 5 5 9 8 | 6 3 5 7 8 8 5 | 3.0 / 4.0 | 3, 5, 3 |
 | Kanon Shibuya | 8 6 7 5 6 2 1 | 10 9 9 8 9 1 1 | 7.0 / 6.0 | 7, 8, 4 |
 | Queen (To Be Hero X) | 7 6 6 8 5 2 3 | 7 5 9 10 8 5 6 | 6.5 / 7.0 | 7, 8, 4 |
 | X (To Be Hero X) | 6 5 5 4 4 4 5 | 8 9 7 5 8 2 5 | 5.5 / 4.5 | 5, 6, 7 |
 
-An agent looked at a screenshot of X's panel, which shows the current review above the original v12 scores and their description. Lin Ling is the first inherited character with two reviews. An agent read the text of that panel from the page. It shows the current review (8 7 7 5 7 3 3), then the earlier review (8 7 7 5 7 2 3) under its own ID and description, then the original v12 scores. For the other ten an agent read the current scores, means and cluster labels from the page, and the test rechecked their history panels.
+An agent looked at a screenshot of X's panel, which shows the current review above the original v12 scores and their description. Lin Ling and Rin Shima each have two reviews. An agent read the text of both panels from the page. Lin Ling's shows the current review (8 7 7 5 7 3 3), then the earlier review (8 7 7 5 7 2 3) under its own ID and description, then the original v12 scores. Rin Shima's has the same order. For the other nine an agent read the current scores, means and cluster labels from the page, and the test rechecked their history panels.
 
-An agent read the nearest neighbors of the seven reviews added in this release from the page.
+An agent read the nearest neighbors of the eight reviews added in this release from the page.
 
 | Character | Nearest neighbors |
 | --- | --- |
@@ -44,21 +44,22 @@ An agent read the nearest neighbors of the seven reviews added in this release f
 | Miach Mihie | Yan Mo (1.41), Majima (3.00), Psykos (3.46), Black Legion (3.74), John Paul (4.00) |
 | X (To Be Hero X) | Leen (2.00), Elaina (2.65), Saya (2.65), Reira Serizawa (2.83), Kōenji Rokusuke (3.00) |
 | Lin Ling | Saki Yoshida (1.73), Fujita Kotone (1.73), Momoi Airi (1.73), Tenma Tsukasa (1.73), Shinichi Okazaki (2.00) |
-| Grace | Louis Miller (1.41), Kushida Kikyō (3.32), Remedios Custodio (3.32), Sung Jinwoo (3.46), Takina Inoue (3.61) |
+| Grace | Louis Miller (2.00), Kushida Kikyō (3.00), Adrian Rubinsky (3.32), Clavis Shepherd (3.46), Hinami Aoi (3.46) |
 | Akihiro Ruka | Lin Ling (2.00), Motoya Kitsukawa (2.00), Fujita Kotone (2.24), Laios (2.45), Shinonome Akito (2.45) |
-| Onitsuka Natsumi | Kushida Kikyō (2.00), Elaina (2.65), Kyoichi Otomo (2.65), Reira Serizawa (3.16), Kogane Mochiko (3.16) |
+| Onitsuka Natsumi | Kushida Kikyō (2.00), Kudo Eiha (2.45), Elaina (2.65), Kyoichi Otomo (2.65), Reira Serizawa (3.16) |
+| Kudo Eiha | Onitsuka Natsumi (2.45), Kushida Kikyō (2.83), Reira Serizawa (2.83), Heanna Sumire (2.87), Asumi Ogasawara (3.00) |
 
 ## Projection
 
-The release appends five rows to v38 and replaces the current vectors of X and Lin Ling. Among the profiles already published, the cluster label changes for 72 at k = 8, 57 at k = 10 and 76 at k = 12. The refit over 172 profiles causes this. It is not ethical change. Apart from X and Lin Ling, no published score changed.
+The release appends six rows to v38 and replaces the current vectors of X and Lin Ling. Among the profiles already published, the cluster label changes for 44 at k = 8, 21 at k = 10 and 70 at k = 12. The refit over 173 profiles causes this. It is not ethical change. Apart from X and Lin Ling, no published score changed.
 
 ## Views and controls
 
 - The map opens with the eight historical figures and nothing else. Each is labeled, every label is inside the plot, and no figure hides another. Lyndon B. Johnson and Margaret Thatcher have equal coordinates and stand side by side.
 - Each of the 66 series was added and removed in both projections. The number of marks and labels was right each time, and all were inside the plot. In the PCA view, adding a series moved no existing point.
-- All 48 combinations of projection, color mode, cluster count and group passed. The atlas displayed 157 characters, 7 factions and 8 historical agents, and the marker shapes distinguished the three units.
-- Search found all 72 scoped names, and each search added one subject to the map. The four-subject comparison, its radar, neighbor selection, tooltip and clearing worked.
-- The label counts were 0 for none, 4 for selected, 39 for priority and 172 for all.
+- All 48 combinations of projection, color mode, cluster count and group passed. The atlas displayed 158 characters, 7 factions and 8 historical agents, and the marker shapes distinguished the three units.
+- Search found all 73 scoped names, and each search added one subject to the map. The four-subject comparison, its radar, neighbor selection, tooltip and clearing worked.
+- The label counts were 0 for none, 4 for selected, 39 for priority and 173 for all.
 - At a phone width of 390 pixels, with one series added, the page did not scroll sideways and every mark and label was inside the plot.
 
 ## Half points
