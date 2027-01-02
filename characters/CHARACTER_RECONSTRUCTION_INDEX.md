@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 394; `STALE` 40; `SUPERSEDED` 79
+- Recorded totals: `CANDIDATE` 396; `STALE` 39; `SUPERSEDED` 80
 
 ## Namespaces
 
@@ -32,7 +32,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
-| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 13 | 17 |
+| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 13 | 18 |
 | [`delicious-in-dungeon`](reconstruction_index/delicious-in-dungeon.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genocidal-organ`](reconstruction_index/genocidal-organ.md) | 3 | 4 |
@@ -77,7 +77,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`uma-musume`](reconstruction_index/uma-musume.md) | 3 | 3 |
 | [`wandering-witch`](reconstruction_index/wandering-witch.md) | 1 | 1 |
 | [`wuthering-waves`](reconstruction_index/wuthering-waves.md) | 2 | 2 |
-| [`yuru-camp`](reconstruction_index/yuru-camp.md) | 3 | 4 |
+| [`yuru-camp`](reconstruction_index/yuru-camp.md) | 4 | 5 |
 
 ## Recorded assessments
 
@@ -164,7 +164,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `cornered-mouse:natsuki@manga` | [`cornered-mouse-natsuki-manga-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-natsuki-manga-monograph-20261031-01) | `CANDIDATE` | `E` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cornered-mouse:okamura-tamaki@manga` | [`cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01) | `CANDIDATE` | `D` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cosmic-princess-kaguya:sakayori-iroha@film` | [`cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01`](reconstruction_index/cosmic-princess-kaguya.md#cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01) | `CANDIDATE` | `C` | `37420811a01fed356ae09d34a57531c8a19292d4` |
-| `days-with-my-stepsister:akihiro-ruka@original-light-novels` | [`days-with-my-stepsister-akihiro-ruka-light-novels-monograph-ledger-20261228-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-akihiro-ruka-light-novels-monograph-ledger-20261228-01) | `STALE` | `C` | `bfed5f5a4d77f5eba21029482042b5501a85fc1c` |
+| `days-with-my-stepsister:akihiro-ruka@original-light-novels` | [`days-with-my-stepsister-akihiro-ruka-light-novels-monograph-ledger-readings-20270102-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-akihiro-ruka-light-novels-monograph-ledger-readings-20270102-01) | `CANDIDATE` | `C` | `098e198c112cecf26e51addf5c99ceed4ef58a3b` |
+| `days-with-my-stepsister:akihiro-ruka@original-light-novels` | [`days-with-my-stepsister-akihiro-ruka-light-novels-monograph-ledger-20261228-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-akihiro-ruka-light-novels-monograph-ledger-20261228-01) | `SUPERSEDED` | `C` | `bfed5f5a4d77f5eba21029482042b5501a85fc1c` |
 | `days-with-my-stepsister:fujinami-kaho@original-light-novels` | [`days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-03`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-03) | `CANDIDATE` | `C` | `951404ef267ee972de4d42ade8aadae6c36f19dd` |
 | `days-with-my-stepsister:kaneko-mayu@original-light-novels` | [`days-with-my-stepsister-kaneko-mayu-light-novels-monograph-ledger-readings-20270102-03`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-kaneko-mayu-light-novels-monograph-ledger-readings-20270102-03) | `CANDIDATE` | `C` | `f65d88b6907e1408047015e7ad6c20e333822831` |
 | `days-with-my-stepsister:kaneko-mayu@original-light-novels` | [`days-with-my-stepsister-kaneko-mayu-light-novels-monograph-ledger-20261229-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-kaneko-mayu-light-novels-monograph-ledger-20261229-01) | `SUPERSEDED` | `C` | `47e21ad30b2dd60c8405e17db8453f05a71b2b9a` |
@@ -596,3 +597,4 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-document04-20261123-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-document04-20261123-01) | `SUPERSEDED` | `C` | `7784263021a705eb404494d08711dfc22a6f8d89` |
 | `yuru-camp:kagamihara-nadeshiko@manga` | [`yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01`](reconstruction_index/yuru-camp.md#yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01) | `STALE` | `C` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
 | `yuru-camp:shima-rin@manga` | [`yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01`](reconstruction_index/yuru-camp.md#yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01) | `STALE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
+| `yuru-camp:toba@manga` | [`yuru-camp-toba-manga-monograph-20270102-01`](reconstruction_index/yuru-camp.md#yuru-camp-toba-manga-monograph-20270102-01) | `CANDIDATE` | `C` | `098e198c112cecf26e51addf5c99ceed4ef58a3b` |
