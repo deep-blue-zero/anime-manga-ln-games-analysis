@@ -1840,6 +1840,22 @@
       "project_initiation_gate": "REQUIRED"
     },
     {
+      "series_id": "the-mimosa-confessions",
+      "stable_slug": "the-mimosa-confessions",
+      "canonical_title": "The Mimosa Confessions / ミモザの告白",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/the-mimosa-confessions/",
+      "canonical_entrypoint": "series/the-mimosa-confessions/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_MIMOSA_CONFESSIONS_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for ミモザの告白, analyzing character development and directed relationships, self-presentation, naming and address, disclosure and the responses of peers, families and school as the text establishes them, narration and focalization, illustrations and Japanese register, holding the title's cues and any general-knowledge premise as hypotheses, recording ages only as the text states them, and handling age, consent and sensitive framing at the level of what the text frames, with owner flags, without importing any adaptation, translation or outside synopsis."
+    },
+    {
       "series_id": "the-ramparts-of-ice",
       "stable_slug": "the-ramparts-of-ice",
       "canonical_title": "The Ramparts of Ice / 氷の城壁",
