@@ -22,7 +22,7 @@ On 2 January 2027 the owner answered eight of the fourteen questions listed belo
 | --- | --- | --- | --- | --- |
 | D1 | Does the study get a folder and a branch of its own? | Yes | `ACCEPTED` | The names stay as they are |
 | D4 | May the study be published on GitHub? | Yes | `ACCEPTED` | One draft PR |
-| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `ACCEPTED` | PR #1298, which is merged before the study |
+| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `ACCEPTED` | PR #1298, merged on 2 January 2027 |
 | D8 | Are the eight inherited rows labelled as having no recorded evidence? | Yes | `DEFERRED` | The rows stay as they are, without a label |
 | D2, first part | May people be described in words on the seven questions, without scores? | Yes, two people first | `ACCEPTED` | Hitler and Ashoka are described first |
 | D10 | Which copies of works in copyright may support a claim? | Keep the rule then in use | `DECIDED`, otherwise than recommended | Any copy open to everyone may support a claim that cites the work, books on private uploads included. Evidence given up under the older rule may return |
@@ -66,7 +66,7 @@ The answer stands first in each section. Below it is the question as it was put 
 
 ### D5. Character agents
 
-**Answer:** yes. The line is proposed in PR #1298.
+**Answer:** yes. The line has stood on `main` since 2 January 2027 (PR #1298).
 
 The study's entry page carries a hold that keeps the PACTRIH assessor and the reconstruction evaluator away. It does not bind the character discovery agent, which searches `studies/` for characters. **Recommended:** one line in that agent's policy that excludes this folder, because its subjects are real people. It is a small PR of its own, and it has to be merged before the study. Without it the agent may enter real people in the character registry, and the entries would have to be withdrawn.
 
