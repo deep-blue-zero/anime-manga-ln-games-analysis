@@ -1920,6 +1920,22 @@
       "catalog_note": "Japanese light-novel project for ミモザの告白, analyzing character development and directed relationships, self-presentation, naming and address, disclosure and the responses of peers, families and school as the text establishes them, narration and focalization, illustrations and Japanese register, holding the title's cues and any general-knowledge premise as hypotheses, recording ages only as the text states them, and handling age, consent and sensitive framing at the level of what the text frames, with owner flags, without importing any adaptation, translation or outside synopsis."
     },
     {
+      "series_id": "the-neverending-winter",
+      "stable_slug": "the-neverending-winter",
+      "canonical_title": "The Neverending Winter, the Land of Broken Dreams / 終わらない冬、壊れた夢の国",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/the-neverending-winter/",
+      "canonical_entrypoint": "series/the-neverending-winter/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_NEVERENDING_WINTER_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for the single supplied volume 終わらない冬、壊れた夢の国, analyzing character decisions and development, directed relationships, knowledge and disclosure, the setting's claimed and demonstrated rules, time, season and chronology, the status of dreams, memory and waking reality, narration and focalization, ruby and typography, and Japanese register, without treating the title's wording, the transliterated author string, publisher catalog copy, the author's other books, genre expectation, translations or outside summaries as source evidence."
+    },
+    {
       "series_id": "the-ramparts-of-ice",
       "stable_slug": "the-ramparts-of-ice",
       "canonical_title": "The Ramparts of Ice / 氷の城壁",
