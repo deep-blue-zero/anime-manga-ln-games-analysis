@@ -2,7 +2,8 @@
 title: "Haikyu!! — Collective Action and State Rows, Volumes 01–05"
 artifact_id: HQ_ACTION_STATE_V01_V05
 artifact_type: collective_action_state_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V01 to HQ-COL-V05, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V01–V05 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 ---
 
 # Collective Action and State Rows, volumes 01–05
@@ -217,7 +218,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-A-0032 | i0012–i0019, i0027 | Ukai weighs the setters; Sugawara asks him to choose Kageyama if that wins, and to use him whenever needed | Kageyama starts | Whether the request moved Ukai, who already leaned that way (i0014) | 4.1 |
 | HQ-A-0033 | i0057–i0062 | Azumane's short pass; Kageyama runs back; quick to Hinata; later Hinata draws two and Azumane hits | Points for Karasuno | None | 4.3 |
-| HQ-A-0034 | i0068–i0076 | Time-out at 9–12: Kenma's plan; three blockers shifted to one side, Inuoka chases Hinata alone, the others cover the other hitters | First touch goes out (14–11), later ones are saved by Yaku | Nobody shown warning Hinata | 4.4 |
+| HQ-A-0034 | i0068–i0076 | Time-out at 9–12: Kenma's plan; three blockers shifted to one side, Inuoka chases Hinata alone, the others cover the other hitters | The first ball that Inuoka touches falls to the floor (14–11), later ones are saved by Yaku | Nobody shown warning Hinata | 4.4 |
 | HQ-A-0035 | i0076–i0077, i0156–i0157 | Kenma feigns a toss and pushes the ball over | Point, twice | None | 4.4, 4.9 |
 | HQ-A-0036 | i0078–i0079 | Tanaka saves a feint, Nishinoya bumps, Kageyama calls and hits a straight | Point | Attacker of the feint not identified | 4.4 |
 | HQ-A-0037 | i0080–i0082 | Kenma glances right, Tsukishima follows, the ball goes left | Tsukishima deceived; Kageyama sees how | Spiker not identified | 4.4 |
@@ -290,14 +291,14 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-A-0048 | i0095–i0104 | Against Tokonami Kageyama uses Tanaka, then Sawamura puts up a high ball for Azumane, then Hinata scores with the ordinary quick | Three points by three hitters | The contact at i0099 is not drawn; Sawamura by pose, call and rings | 4.4 |
 | HQ-A-0049 | i0109–i0114 | Tokonami's time-out; the girls' match and theirs drawn as one rally; Ikejiri digs, number 9 sets, a teammate scores past Hinata | Point for Tokonami | Hitter probably the captain | 4.4 |
-| HQ-A-0050 | i0115–i0116 | Karasuno's anger at the lost point; last rally, two blockers go with Hinata, Sawamura hits | 25–12, 25–14 | None | 3.1, 4.4 |
+| HQ-A-0050 | i0115–i0117 | Karasuno's anger at the lost point; last rally, two blockers go with Hinata, Sawamura hits | 25–12, 25–14 | None | 3.1, 4.4 |
 | HQ-A-0051 | i0135–i0138 | Sugawara bows to Hinata and Kageyama and asks them to open the ace's path | They answer with looks only | Azumane is not shown being told | 4.5 |
 | HQ-A-0052 | i0143–i0146 | Nishinoya's dive and promise to guard everybody's back | The team loosens; Ukai smiles | None | 4.5 |
 | HQ-A-0053 | i0152–i0155 | Ordinary quick to Hinata; Aone, shaken off, arrives; Hinata tips past his hand | 1–0 | None | 4.6 |
 | HQ-A-0054 | i0156–i0158 | Kageyama's serve goes to the libero; Nishinoya digs, Tanaka sets, Azumane's back-row hit blocked by three | 1–1; Azumane asks for the next ball | None | 4.6 |
 | HQ-A-0055 | i0159–i0160 | Tanaka blocked, but Aone touches the net; then Azumane hits off two blockers | 2–1, 3–1 | Sawamura as second touch probable | 4.6 |
-| HQ-A-0056 | i0161–i0163 | Hinata aims at a gap below Aone's arm; the arm closes it | 3–2 | None | 4.6 |
-| HQ-A-0057 | i0170–i0173, i0181–i0183, i0191 | Freak quick three times; Aone and Futakuchi on the floor at the first two, Aone's fingers on the ball at the third | Three points | None | 4.7, 4.8 |
+| HQ-A-0056 | i0161–i0164 | Hinata aims at a gap below Aone's arm; the arm closes it | 3–2 | None | 4.6 |
+| HQ-A-0057 | i0170–i0173, i0181–i0183, i0191 | Freak quick three times; Aone on the floor at the first two, with Moniwa at the net at the first and Futakuchi at the second, Aone's fingers on the ball at the third | Three points | None | 4.7, 4.8 |
 | HQ-A-0058 | i0175–i0176 | Tsukishima asks for a toss off the net and gets it | Point | None | 4.7 |
 | HQ-A-0059 | i0183–i0186 | Oiwake's time-out: mark number 10 himself when he may attack; serve boldly | The order loses its condition as it passes on | None | 4.7 |
 | HQ-A-0060 | i0192–i0193 | Delayed ordinary quick: Futakuchi and Aone jump while Hinata waits | Point | How the choice was shared before the toss | 4.8 |

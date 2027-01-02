@@ -2,7 +2,8 @@
 title: "Haikyu!! — Transactions and Checkpoints, Volumes 06–10"
 artifact_id: HQ_TRANSACTIONS_V06_V10
 artifact_type: checkpoint_handoff_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Transactions and Checkpoints, volumes 06–10
@@ -80,7 +81,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); sectio
 | Outputs | The reading 1.0; Volume 07 rows in six partitions; current views of the six root registers |
 | Retrieval check | In integration the principal reopened i0010–i0011, i0014–i0015, i0020–i0021, i0028–i0035, i0038–i0043, i0058–i0061, i0064–i0065, i0072–i0079, i0082–i0085, i0088–i0089, i0096–i0123, i0130–i0137, i0140–i0145, i0148–i0191, enlarged where a tail or a hand matters. Other quotations rest on the checks made while drafting |
 | Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5 to 11. New full names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the two young women in the stand; the caller at i0059. INCORRECT_IDENTITY_OR_ATTRIBUTION repaired: speakers at i0089 and i0169, the hands at i0142. AMBIGUOUS_REFERENT repaired: whose score stands first at i0173 and i0177. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
-| Debts | HQ-D-0001 (with i0076, i0141, i0151, i0185), HQ-D-0003, HQ-D-0006 and HQ-D-0008; the caller at i0059; points of the second set that are not drawn. None blocks acceptance |
+| Debts | HQ-D-0001 (with i0076, i0141, i0151, i0184), HQ-D-0003, HQ-D-0006 and HQ-D-0008; the caller at i0059; points of the second set that are not drawn. None blocks acceptance |
 | Early checkpoint | Not needed: no earlier claim is overturned, and checkpoint 02 is due after V10 |
 | Next operation | HQ-COL-V08, after acceptance and the frontier update by the run coordinator |
 

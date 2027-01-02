@@ -2,7 +2,8 @@
 title: "Haikyu!! — Checkpoint 02, Colour Edition Volumes 06–10"
 artifact_id: HQ_CP02
 artifact_type: checkpoint
-version: "1.0"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Reconciliation of the accepted readings and registers of HQ-COL-V06 to HQ-COL-V10 with the state reconciled in checkpoint 01, at the end of V10; interim synthesis, not a source reading"
 source_boundary: "HQ-COL-V01 to HQ-COL-V10 (HQ-WV-0001 to HQ-WV-0010), 1,980 page images, of which 969 belong to the block V06 to V10; no later volume or companion publication admitted"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -161,7 +162,7 @@ A second comparison supports constancy. In middle school he demanded that Kunimi
 
 The question whether Hinata is a partner or an instrument (`HQ-D-0005`) has much more evidence and no settlement. For the instrument stand Kageyama's words at V10 `i0020` and the strangers who credit the setter alone (V09 `i0176`). For the partner stand Hinata's repair of a mistimed toss, which Tanaka names as a rescue (V08 `i0078–i0079`), his refusal to have Kageyama's apology because it would make the choice of him a mistake (V08 `i0139`), and Ukai's vision of the two in one tree (V10 `i0025`).
 
-The word is spoken by Hinata, but not to Kageyama. He tells Yachi that he had felt that they had become 「相棒」 (“partners”), in the past tense (V10 `i0040`). To the elder Ukai, who uses the word himself, he says that Kageyama is an amazing player and will surely be all right, and that he must not be left behind (`i0064–i0065`). Kageyama for his part goes home in silence with a plaster on his face (`i0041`). When they next notice each other's work, they notice it in the flight of one ball: 「前とちがう」 (“*different* from before”) (`i0096`). The alternative should be reworded. Kageyama treats Hinata as an instrument when the attack is at issue and as an equal when blame is, and Hinata objects to both in the same terms, claiming a share in the act and in its failure.
+The word is spoken by Hinata, but not to Kageyama. He tells Yachi that he had felt that they had become 「相棒」 (“partners”), in the past tense (V10 `i0040`). To the elder Ukai, who uses the word himself, he says that Kageyama is an amazing player and will surely be all right, and that he must not be left behind (`i0064`). Kageyama for his part goes home in silence with a plaster on his face (`i0041`). When they next notice each other's work, they notice it in the flight of one ball: 「前とちがう」 (“different from before”) (`i0096`). The alternative should be reworded. Kageyama treats Hinata as an instrument when the attack is at issue and as an equal when blame is, and Hinata objects to both in the same terms, claiming a share in the act and in its failure.
 
 Others too speak about a person to somebody else: Oikawa explains Kageyama's trust to Iwaizumi (V08 `i0131`), and Yachi's mother tells an employee what she wants of her daughter (V09 `i0089`). The direct word is at least as frequent in the cases found, for instance from Hinata to Kageyama (V08 `i0139`), Yachi to her mother (V09 `i0094–i0095`) and Yamaguchi to Tsukishima (V10 `i0160–i0163`). No general habit is inferred, and a claim proposed on this point is not admitted (`HQ-R-0110`).
 
@@ -195,7 +196,7 @@ The block repairs a defect named in checkpoint 01. A school day follows the defe
 
 ## 4. Japanese, address and written voice
 
-**Need.** Checkpoint 01 followed 居る (“to be there”). The block's most connected words are 要る and 必要 (“to be needed”). They are said of persons: Kageyama's 用済み (“no longer needed”) of himself (V07 `i0073`), Ushijima's 「俺に尽くせない セッターは」「白鳥沢には 要らない」 (“a setter who can't devote himself to me / isn't needed at Shiratorizawa”), where 俺 (“me”) is given the reading エース (“ace”) (V09 `i0114`), Kageyama's 〝勝ち〟に必要な奴 (“those needed for ‘winning’”) (V10 `i0037`). They are said of a faculty, the will that the quick does not need (V10 `i0020`). And they are said of reasons: 「負けたくないことに 理由って要る?」 (“do you *need* a reason for not wanting to lose?”), asks Hinata (V09 `i0072`), and Yamaguchi's cry a volume later has the same verb, 「プライド以外に何が要るんだ!!!」 (“what do you need besides *pride*!!!”) (V10 `i0163`). The words are common, and no page connects them; they are an expression to follow and not a claim.
+**Need.** Checkpoint 01 followed 居る (“to be there”). The block's most connected words are 要る and 必要 (“to be needed”). They are said of persons: Kageyama's 用済み (“no longer needed”) of himself (V07 `i0073`), Ushijima's 「俺に尽くせない セッターは」「白鳥沢には 要らない」 (“a setter who can't devote himself to me / isn't needed at Shiratorizawa”), where 俺 (“me”) is given the reading エース (“ace”) (V09 `i0114`), Kageyama's 〝勝ち〟に必要な奴 (“those needed for ‘winning’”) (V10 `i0037`). They are said of a faculty, the will that the quick does not need (V10 `i0020`). And they are said of reasons: 「負けたくないことに 理由って要る?」 (“do you need a reason for not wanting to lose?”), asks Hinata (V09 `i0072`), and Yamaguchi's cry a volume later has the same verb, 「プライド以外に何が要るんだ!!!」 (“what do you need besides pride!!!”) (V10 `i0163`). The words are common, and no page connects them; they are an expression to follow and not a claim.
 
 **Allowing and making.** The causative carries the change described in 3.1. 打たす (“have someone hit”) is a promise in V07. 打たせてもらう (“be allowed to hit”) and 打たされてる (“be made to hit”) describe the same dependence from two sides in V10. The verb that the setters use of their art, 引き出す (“draw out”), belongs here too. It has the hitter's strength as its object, and leaves open whose intention it serves. This is why Kageyama can use Ukai's and Oikawa's measure against Hinata, and Oikawa can turn it round.
 
@@ -203,7 +204,7 @@ The block repairs a defect named in checkpoint 01. A school day follows the defe
 
 **Address.** Rank continues to be kept in grammar. Tsukishima asks Azumane and the two captains politely for things that are not polite. Kageyama bows to Oikawa and uses full polite forms while he remains his declared rival. Among equals there is less protection: Yamaguchi's reproach keeps the affectionate ツッキー (“Tsukki”) beside カッコ悪い (“uncool”) (V10 `i0160`).
 
-**Unowned lettering.** `HQ-D-0001` has gained cases in every volume of the block. One pattern can be stated without assigning voices. A sentence spoken by one person may be printed again beside another's action: Sugawara's words beside Kageyama's tosses (V07 `i0115`), Oikawa's beside his practice (V10 `i0071`), Azumane's 〝俺のボールだ〟 (“‘that's *my* ball’”) among Yamaguchi's examples, although Azumane never said it aloud (V10 `i0136`, `i0162`). The second printing does not show that the person beside it is thinking the words; in the last case he could not have heard them.
+**Unowned lettering.** `HQ-D-0001` has gained cases in every volume of the block. One pattern can be stated without assigning voices. A sentence spoken by one person may be printed again beside another's action: Sugawara's words beside Kageyama's tosses (V07 `i0115`), Oikawa's beside his practice (V10 `i0071`), Azumane's 〝俺のボールだ〟 (“‘that's my ball’”) among Yamaguchi's examples, although Azumane never said it aloud (V10 `i0136`, `i0162`). The second printing does not show that the person beside it is thinking the words; in the last case he could not have heard them.
 
 ## 5. Page form and colour
 

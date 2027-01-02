@@ -2,7 +2,8 @@
 title: "Haikyu!! — Source and Page Rows, Volumes 01–05"
 artifact_id: HQ_SOURCE_PAGES_V01_V05
 artifact_type: source_paratext_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V01 to HQ-COL-V05, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V01–V05 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 ---
 
 # Source and Page Rows, volumes 01–05
@@ -35,7 +36,7 @@ Witness HQ-WV-0001: identity VERIFIED, admission ADMITTED, all 193 images inspec
 | HQ-PG-0007 | i0151–i0170 | Chapter 6 中学のハナシ (“A Middle-School Story”) | REVIEWED_MATERIAL | i0170 profile of Sugawara |
 | HQ-PG-0008 | i0171–i0189 | Chapter 7 〝持たざる者〟のことば (“The Words of ‘One Who Has Not’”) | REVIEWED_MATERIAL | Story of the volume ends at i0189 |
 | HQ-PG-0009 | i0190–i0193 | Colophon, spine and flaps, inner cover | REVIEWED_MATERIAL | Paratext; first edition 2012, digital edition 2022 |
-| HQ-PG-0010 | i0006–i0007 | True two-page picture | REVIEWED_MATERIAL | Crowd in black uniforms |
+| HQ-PG-0010 | i0006–i0007 | True two-page picture | REVIEWED_MATERIAL | Crowd, most of them in black uniforms; one player in orange, a girl in school dress |
 | HQ-PG-0011 | i0042–i0043 | True two-page picture with inset panels | REVIEWED_MATERIAL | Hinata's last hit |
 
 Character profiles are editorial paratext. Their scores and measurements are not known to the characters. No duplicate, exclusion or unreadable page. Legibility debt: names on the scoreboard at i0153 and i0189.
@@ -53,7 +54,7 @@ Witness HQ-WV-0002: identity VERIFIED, admission ADMITTED, all 203 images inspec
 | HQ-PG-0014 | i0027–i0048 | Chapter 9 コンビ誕生。 (“A Duo Is Born.”) | REVIEWED_MATERIAL | i0027 painted; i0048 profile of Yamaguchi |
 | HQ-PG-0015 | i0049–i0072 | Chapter 10 小心者の緊張 (“A Faint-Heart's Nerves”) | REVIEWED_MATERIAL | i0072 profile of Shimizu |
 | HQ-PG-0016 | i0073–i0092 | Chapter 11 再会と大失敗 (“A Reunion and a Great Failure”) | REVIEWED_MATERIAL | i0092 profile of Takeda |
-| HQ-PG-0017 | i0093–i0112 | Chapter 12 通常運転 (“Normal Operation”) | REVIEWED_MATERIAL | i0112 comic strip |
+| HQ-PG-0017 | i0093–i0112 | Chapter 12 通常運転 (“Normal Operation”) | REVIEWED_MATERIAL | i0112 humorous drawing |
 | HQ-PG-0018 | i0113–i0134 | Chapter 13 面白いチーム (“An Interesting Team”) | REVIEWED_MATERIAL | i0113 painted; i0134 profile of Ennoshita |
 | HQ-PG-0019 | i0135–i0154 | Chapter 14 VS大王様 (“Against the Great King”) | REVIEWED_MATERIAL | i0154 profile of Oikawa |
 | HQ-PG-0020 | i0155–i0174 | Chapter 15 化学変化 (“Chemical Change”) | REVIEWED_MATERIAL | i0174 profile of Kindaichi |

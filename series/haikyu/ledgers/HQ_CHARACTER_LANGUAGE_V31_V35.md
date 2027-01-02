@@ -2,7 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 31–35"
 artifact_id: HQ_CHARACTER_LANGUAGE_V31_V35
 artifact_type: character_relationship_language_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V31_V32"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V31 to HQ-COL-V35, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V31–V35 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 ---
 
 # Character, Relationship and Language Rows, volumes 31–35
@@ -39,7 +40,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V31_READING.md); sectio
 | HQ-CS-0401 | Kinoshita | Serves aces in his head, 25 and 28; sees the old habit and says so; serves, is received and scored against; calls his hope to be a hero a mistake; shouts the step from the bench, is pointed at and weeps, i0016, i0053, i0119, i0158–i0167, i0177–i0185 | Why he weeps is not said | KNOWLEDGE and RELATIONSHIP: a use of the practice that he had not looked for | 3; 4.8; 4.9 |
 | HQ-CS-0402 | Azumane | Does not know what to call to Nishinoya; says in the pause what he cannot do and what he will do; scores three times after it, i0015, i0120–i0121, i0134, i0153, i0181 | One hit is dug by Atsumu (i0141) | CONTINUED: speaks of his limits; new is the promise | 4.1; 4.6; 5 |
 | HQ-CS-0403 | Tsukishima | Is passed by Suna again and again, closes one side, and thanks him for hitting as he had thought; holds a block that counts only when it stops to be out of date, i0022–i0025, i0113–i0118, i0151–i0157 | The plan over two sets is Kuroo's inference (“probably”) | REVEALED in part; UNRESOLVED since when | 4.8 |
-| HQ-CS-0404 | Kita | Does the same things every day because they feel good; had no shirt at middle school, first played in a match in his third year; wept over the shirt and asked whether it too is a result; steadies the second-years by questions, looks and two balls kept up, i0085–i0104, i0110, i0125, i0131 | Whether he weeps because he has been seen is not said; he wants no applause (i0097) | REVEALED | 3; 4.4–4.7 |
+| HQ-CS-0404 | Kita | Does the same things every day because they feel good; had no shirt at middle school, is said to have first played in a match in his third year; wept over the shirt and asked whether it too is a result; steadies the second-years by questions, looks and two balls kept up, i0085–i0104, i0110, i0125, i0131 | Whether he weeps because he has been seen is not said; he wants no applause (i0097) | REVEALED | 3; 4.4–4.7 |
 | HQ-CS-0405 | Suna | Leads blockers with the turn of his trunk and praises Tsukishima as a good one; fears hands that cover him; slackens when victory is in sight, by Kita's judgement; finds that he himself may have been led, i0023–i0025, i0033–i0038, i0110, i0113, i0148–i0157 | His hits scored three times before the one that was dug | KNOWLEDGE | 4.1; 4.2; 4.8 |
 | HQ-CS-0406 | Ojiro | Scores by three hits in one rally, receives, waits and hits out; is taken off for a turn; is stopped by Kageyama alone and scores again, i0031, i0040–i0045, i0055–i0058, i0072, i0077, i0144, i0162 | That he is irritated is Karasuno's supposition | CONTEXT | 4.2–4.4; 4.7 |
 | HQ-CS-0407 | Miya Atsumu | Aims at Nishinoya because it feels good to beat the strong; would like to serve hard after Kageyama's aces and is held to the float; teases his brother before a serve that goes out, i0009, i0079, i0124–i0125, i0176 | What he wants beyond this match is not told | CONTINUED | 4.1; 4.4; 4.6 |
@@ -60,7 +61,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V31_READING.md); sectio
 | HQ-REL-0431 | Kurosu → Kita | Noticed him at middle school; calls not being surprised the greatest praise for him; is not shown telling him so | i0092–i0093, i0097, i0101, i0110 | 3; 4.5 |
 | HQ-REL-0432 | Kita's grandmother → Kita | Somebody is always watching; sits in the stand | i0087, i0100–i0101, i0105–i0106 | 3; 4.5 |
 | HQ-REL-0433 | Miya Atsumu ↔ Osamu (updates 0402) | Teases him before a serve that goes far out; calls him to set when he has taken the first ball | i0077, i0079, i0141 | 4.4; 5 |
-| HQ-REL-0434 | Suna ↔ Tsukishima | Praises him as one who can be led, thanks him for the easy hits, and is thanked in return | i0024–i0025, i0156–i0157 | 4.1; 4.8 |
+| HQ-REL-0434 | Suna ↔ Tsukishima | Praises him as one who can be led, thanks him for the easy hits, and is thanked in return | i0024–i0025, i0034–i0036, i0156–i0157 | 4.1; 4.8 |
 | HQ-REL-0435 | Kuroo → Tsukishima (updates 0298) | Credits him with a patience that he himself would not have, and says it to Kenma | i0154–i0156 | 4.8 |
 | HQ-REL-0436 | Nishinoya's grandfather → Nishinoya | Put him to every trial; taught him that fear is a waste, since one does not find out | i0171–i0175 | 4.9 |
 | HQ-REL-0437 | Hinata → Kageyama (updates 0394) | Has a name for his calm and explains it to teammates; envies his ace | i0065, i0069 | 4.3 |
@@ -170,10 +171,10 @@ Arguments are in the [volume reading](../readings/HQ_COL_V32_READING.md); sectio
 | HQ-L-0380 | 昨日, 思い出 (“yesterday”, “memories”) | Kurosu of what must not be protected; lettering over a rally, on a page that begins with the twins, digested; the banner; the boxes beside Hibarida, one ball that stirs when remembered | i0028, i0040, i0045, i0066 | 3; 4.2; 6 |
 | HQ-L-0381 | 飯食うみたいに, 腹減る (“as if he were eating”, “getting hungry”) | Osamu of Hinata; the twins of themselves | i0086–i0087, i0101 | 4.4; 4.5 |
 | HQ-L-0382 | 次もくれ (“give me the next one too”) | Hinata after a failed set; printed again under Kageyama's thought | i0166–i0167, i0181 | 4.8; 4.9 |
-| HQ-L-0383 | 打たしたる (“I'll let you hit”) | A former national setter to a frightened boy; what Atsumu finds cool | i0009–i0010 | 4.1; 6 |
+| HQ-L-0383 | 打たしたる (“*I'll let you hit*”) | A former national setter to a frightened boy; what Atsumu finds cool | i0009–i0010 | 4.1; 6 |
 | HQ-L-0384 | 天才, 才能, バケモン (“genius”, “talent”, “monster”) (extends HQ-L-0287) | Reserves of the twins; Kita, no insult, but excellence from the start is a rude thought; he grants monsters | i0161–i0163, i0168 | 4.8 |
 | HQ-L-0385 | 愛 (“love”) | The title of chapter 279 and Osamu's measure of the difference between equals | i0007, i0017 | 4.1 |
-| HQ-L-0386 | 居ろよ (“be there”) (extends HQ-L-0181) | Beside Tsukishima, of Hinata, unspoken | i0188 | 4.9 |
+| HQ-L-0386 | 居ろよ (“*be there*”) (extends HQ-L-0181) | Beside Tsukishima, of Hinata, unspoken | i0188 | 4.9 |
 
 ### Ordinary controls and model coverage
 

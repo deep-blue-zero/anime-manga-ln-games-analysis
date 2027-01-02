@@ -2,7 +2,8 @@
 title: "Haikyu!! — Source and Page Rows, Volumes 06–10"
 artifact_id: HQ_SOURCE_PAGES_V06_V10
 artifact_type: source_paratext_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V06_V10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Source and Page Rows, volumes 06–10
@@ -103,7 +104,7 @@ Witness HQ-WV-0009: identity VERIFIED, admission ADMITTED, all 195 images inspec
 | HQ-PG-0102 | i0067–i0086 | Chapter 75 〝村人B〞 (“‘Villager B’”) | REVIEWED_MATERIAL | i0086 sketch |
 | HQ-PG-0103 | i0087–i0106 | Chapter 76 クリエイター (“Creator”) | REVIEWED_MATERIAL | i0098–i0099 one picture across both pages, printed sideways; i0106 profile of Yachi |
 | HQ-PG-0104 | i0107–i0130 | Chapter 77 王者との対峙 (“Facing the Champion”) | REVIEWED_MATERIAL | i0124–i0125 one picture across both pages; i0130 author's thanks with sketch |
-| HQ-PG-0105 | i0131–i0150 | Chapter 78 レッツゴートーキョー!!本番!! (“Let's Go Tokyo!! For Real!!”) | REVIEWED_MATERIAL | i0138–i0139 one picture across both pages; i0150 sketch |
+| HQ-PG-0105 | i0131–i0150 | Chapter 78 レッツゴートーキョー!!本番!! (“Let's Go Tokyo!! For Real!!”) | REVIEWED_MATERIAL | i0138–i0139 a row of three panels, the middle one across the fold; i0150 sketch |
 | HQ-PG-0106 | i0151–i0170 | Chapter 79 〝センターエース〟 (“‘Centre Ace’”) | REVIEWED_MATERIAL | i0170 profile of Haiba Lev |
 | HQ-PG-0107 | i0171–i0191 | Chapter 80 『欲』 (“Desire”) | REVIEWED_MATERIAL | i0172–i0173 painted picture across both pages; i0174 series logo; i0190–i0191 one panel across the fold |
 | HQ-PG-0108 | i0192–i0195 | Colophon, flaps and spine with author's comment, inner cover | REVIEWED_MATERIAL at i0193; the rest NO_MATERIAL_ADDITION | Paratext |

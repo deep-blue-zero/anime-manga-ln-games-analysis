@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 02 Deep Reading"
 artifact_id: HQ_COL_V02_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Edition-bounded sequential reading of Japanese colour-edition Volume 02 (HQ-COL-V02 / HQ-WV-0002) at its own frontier"
 source_boundary: "HQ-COL-V02 / HQ-WV-0002, image occurrences i0001–i0203, read after accepted HQ-COL-V01; no later volume or companion publication admitted"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -38,7 +39,7 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 | i0073–i0091 | Chapter 11 | REVIEWED_MATERIAL |
 | i0092 | Profile of Takeda | REVIEWED_MATERIAL |
 | i0093–i0111 | Chapter 12 | REVIEWED_MATERIAL |
-| i0112 | Comic strip on Takeda's bow | REVIEWED_MATERIAL |
+| i0112 | Humorous drawing of Takeda's bow | REVIEWED_MATERIAL |
 | i0113–i0133 | Chapter 13, with painted title page | REVIEWED_MATERIAL |
 | i0134 | Profile of Ennoshita | REVIEWED_MATERIAL |
 | i0135–i0153 | Chapter 14 | REVIEWED_MATERIAL |
@@ -109,7 +110,7 @@ The rival is right about the inequality. Kageyama knows the plan and Hinata some
 
 **What is done.** Before the first toss the page moves into Kageyama's attention. He repeats to himself 「―見ろ」 (“—look”), and the things to be looked at are named: the block, the ball, Hinata's position, his next move, the top of his jump (`i0010`). The page prints again Sugawara's words of V01 `i0187`, that with such eyes he cannot fail to see his own teammates. That these words help to produce the accuracy is an inference from their place just before it. His pupil, which in volume 1 reflected a ball and then Hinata, now reflects both (`i0011`).
 
-The page turns, and the ball is in Hinata's palm under the word 「ドンピシャ!!!」 (“dead on!!!”) (`i0012`). Then Sawamura, who faced him across the net, supplies what had been missing: 「日向… 目え瞑ってたぞ…」 (“Hinata... had his eyes *shut*...”) (`i0014`). The reader, who saw Hinata only from above and behind, learns it when the players do. A success that had looked like Kageyama's becomes a joint one after the event.
+The page turns, and the ball is in Hinata's palm under the word 「ドンピシャ!!!」 (“dead on!!!”) (`i0012`). Then Sawamura, who faced him across the net, supplies what had been missing: 「日向… 目え瞑ってたぞ…」 (“Hinata... had his eyes *shut*...”) (`i0014`). The reader, who saw Hinata from above and behind, and before the contact once from the front with his eyes in shadow (`i0011`), learns it when the players do. A success that had looked like Kageyama's becomes a joint one after the event.
 
 **Why he could do it.** Kageyama had asked Hinata not to look at the toss. Closing the eyes is Hinata's own addition, and he has a reason: 「目え開けてるとどうしてもボールに目が行くから…」 (“if I keep them open, my eyes go to the ball whatever I do...”) (`i0015`). Kageyama is the most shocked: 「100%信じるなんてできるか普通!?」 (“who can normally believe one hundred per cent!?”). Hinata shouts back 「だって今 信じる以外の方法わかんねえもん!!」 (“but right now I don't know any other way than believing!!”). The verb 信じる (“believe”) carries the reading それ (“that”). What the ear would catch is “other than that”, and the writing says what “that” is. This is not a declaration of confidence in a friend. It is the answer of a beginner who has run out of techniques. Later Sugawara makes the point as an analysis: Kageyama's real worth came out 「日向がまだへたくそで打てなかったからこそ」 (“precisely because Hinata was still bad and *couldn't hit*”) (`i0036`).
 
@@ -123,7 +124,7 @@ Tsukishima has understood that Hinata is worth two blockers and calls Yamaguchi.
 
 What follows takes up the problem of the first volume. A small player who jumps at the same moment as a tall one loses. The answer is not more height: 「「1秒」速く 頂へ!!」 (“‘one second’ faster, to the top!!”) (`i0021`). It is the highest place 「いまこの瞬間だけ」 (“only at this instant”), while Tsukishima's arm is still rising beside his (`i0022`).
 
-The opening monologue of volume 1 now returns over a small picture of the Yukigaoka match: the wall, and the question what the view beyond it is like. At 「おれ独りでは 決して見ることのできない」 (“that I could never see alone”) the picture is of Kageyama, his hands still raised from the toss. Then 「これが」 (“this is”), and on the left-hand page 「頂の景色」 (“the view from the top”) (`i0022–i0023`). In V01 the monologue broke off at 「独りではないのなら、」 (“but if I am not alone,”). The view is its missing conclusion, and Kageyama's face stands for the condition.
+The opening monologue of volume 1 now returns over two small pictures: the wall over the Yukigaoka match, and the question what the view beyond it is like over an outstretched hand. At 「おれ独りでは 決して見ることのできない」 (“that I could never see alone”) the picture is of Kageyama, his hands still raised from the toss. Then 「これが」 (“this is”), and on the left-hand page 「頂の景色」 (“the view from the top”) (`i0022–i0023`). In V01 the monologue passed from 「独りではないのなら、」 (“but if I am not alone,”) over the page to 「見えるかもしれない景色―」 (“a view I might be able to see—”) (V01 `i0005–i0006`). The view that was only possible there is now seen, and Kageyama's face stands for the condition.
 
 The view itself is modest: a school gymnasium with sun in the windows, two club members watching at the side, Tsukishima below, Sawamura waiting, the ball leaving the hand. The volume's title is thus attached to a practice match in front of a handful of people. The word 頂 also changes its reading. On the way up it, or the letters MAX, is read てっぺん, the colloquial “very top” (`i0010`, `i0021`). At the arrival it is いただき, the summit of a mountain. English “top” does for both and loses the change of level.
 
@@ -137,7 +138,7 @@ The cry that follows, 「―オシ!!!」 (“—yes!!!”), is one balloon with 
 
 Sugawara then states the reversal exactly: 「日向がトスに合わせるんじゃなく トスを完璧に日向に合わせる… 日向がどこに跳んだとしても。」 (“it isn't Hinata who matches the toss; he matches the toss perfectly to Hinata... wherever Hinata jumps.”) (`i0036`). Sawamura's arithmetic follows: added skills would give 10+10=20, but these two give 10×10=100. He speaks of each drawing out the other's ability to the utmost (`i0037`), although his own cartoon had made one of them the other's weapon.
 
-**A handshake.** Hinata offers Tsukishima his hand because one shakes hands before and after a match, and because he is about to be a 仲間 (“comrade”), which the ruby reads チームメイト (“teammate”): 「嬉しくねえけどっ」 (“not that I'm happy about it”) (`i0038`). Tsukishima lets his hand be seized rather than giving it (`i0039`).
+**A handshake.** Hinata offers Tsukishima his hand because one shakes hands before and after a match, and because he is about to be a 仲間 (“comrade”), which the ruby reads チームメイト (“teammate”): 「嬉しくねえけどっ」 (“not that I'm happy about it”) (`i0038`). Tsukishima does not give his: Hinata leaps at it, and a scuffle follows; whether the hands meet is not drawn (`i0039`).
 
 Asked by Sawamura how it was, Tsukishima says 「……別に… どうでも。」 (“......nothing... I don't care either way.”). Losing to an elite 〝王様〟 (“King”) is no surprise for 〝庶民〟 (“commoners”). Sawamura says 「その割に」 (“considering that,”), and after the page turn, smiling, 「ちゃんと本気だったじゃん」 (“you were properly serious, weren't you”) (`i0039–i0040`). In volume 1 本気 (“serious”) was a recognition given by one person to another. Tsukishima is the first who receives it as an exposure, and he does not reply.
 
@@ -149,15 +150,15 @@ Asked by Sawamura how it was, Tsukishima says 「……別に… どうでも。
 
 **Two setters on the slope.** Kageyama runs after him: 「次はちゃんと実力でレギュラーとります!」 (“next time I'll take the regular place properly, by ability!”) (`i0053`). Kageyama names what he lacks. One thing is 〝経験〟 (“experience”). The other will hardly come out: 「ほ…他のメンバーからの… し…し… 信頼とか……」 (“tr... tr... trust and so on... from the other members......”) (`i0054`).
 
-The trust in question is the team's trust in Sugawara, not anything between Kageyama and Hinata. At `i0016` Kageyama could say 「信頼関係」 (“relationship of trust”) in order to deny it. Here, where he admits needing it, he can barely pronounce the word. To 「俺 負けません!」 (“I won't lose!”) Sugawara answers after a pause 「…うん」「俺も負けない」 (“...yes. I won't lose either”). When Tanaka will not be calmed, Sugawara is as plain about the cost: 「そりゃあ悔しいけど…」 (“of course I'm bitter about it...”) (`i0056`). The public reason of `i0051` was not false, but it was incomplete.
+The trust in question is the team's trust in Sugawara, not anything between Kageyama and Hinata. At `i0016` Kageyama could say 「信頼関係」 (“relationship of trust”) in order to deny it. Here, where he admits needing it, he can barely pronounce the word. To 「俺 負けません!」 (“I won't lose!”) Sugawara answers after a pause 「…うん」「俺も負けない」 (“...yes. I won't lose either”). When Tanaka will not be calmed, Sugawara is as plain about the cost: 「…そりゃあ悔しいけど…」 (“...of course I'm bitter about it...”) (`i0056`). The public reason of `i0051` was not false, but it was incomplete.
 
-**Buns.** The team eats steamed buns from the captain's bag outside the Sakanoshita shop. Hinata looks at the crowd: 「…そうか バレー部か…ここに居るみんな…」「同じ チームなんだ」 (“...I see, the volleyball club... everyone who's here... is the same *team*”) (`i0057`). A small inset recalls him alone in a gymnasium. The verb 居る (“to be there”), shouted over a net in the first volume, is used here of people who are only sharing food. It is the plainest statement that his old want has been met.
+**Buns.** The team eats steamed buns from the captain's bag outside the Sakanoshita shop. Hinata looks at the crowd: 「…そうか バレー部か…ここに居る みんな…」「バレー部なんだ」「同じ」「同じ チームなんだ」 (“...I see, the volleyball club... everyone who's here... is the volleyball club”, “the same”, “the same *team*”) (`i0057`). A small inset recalls him alone in a gymnasium. The verb 居る (“to be there”), shouted from the air beside the net in the first volume (V01 `i0167`), is used here of people who are only sharing food. It is the plainest statement that his old want has been met.
 
 **The decoy and the touch.** Inside the shop Sawamura asks Kageyama where Hinata should play, with Sugawara at the table. The scene breaks off at Kageyama's 「…俺は―」 (“...I—”) (`i0058`). Next day Hinata stands in the middle on the board, and Yamaguchi is the only first-year left out (`i0059`). Kageyama persuades Hinata that being a decoy is splendid, and then adds, without noticing the effect, 「お前が機能しなきゃ 他の攻撃も総崩れになると思え」 (“if you don't function, take it that every other attack collapses too”) (`i0063`).
 
-The plan for the block is made by two people. Tanaka objects that a short player who has to jump higher completes his block later. Kageyama answers 「…ハイ だから」 (“...yes, and that is why”): Hinata should not try to strike the ball down but 〝触る〟 (“*touch*”) it, so that it can be picked up for a counter-attack (`i0064`).
+Three people speak about the plan for the block. Tanaka objects that a short player who has to jump higher completes his block later. Kageyama answers 「…ハイ だから」 (“...yes, and that is why”): Hinata should not try to strike the ball down but 〝触る〟 (“*touch*”) it, so that it can be picked up for a counter-attack (`i0064`).
 
-**A fear nobody asks about.** Hinata's nerves are played as comedy. Their content appears once, in thought. He looks at Yamaguchi and the second-years who are not playing: 「おれの代わりが居る…!!」 (“there are people to replace me...!!”) (`i0068`). At Yukigaoka he had no team. Now he has one, and 居る names the danger that comes with it: a place among others can be taken away. Nobody asks him what he is afraid of. Kageyama does so only after the disaster.
+**A fear nobody asks about.** Hinata's nerves are played as comedy. Their content appears in his thoughts. He thinks of Yamaguchi and the second-years who are not playing: 「おれの代わりが居る…!!」 (“there are people to replace me...!!”) (`i0068`). At Yukigaoka he had no team. Now he has one, and 居る names the danger that comes with it: a place among others can be taken away. Nobody asks him what he is afraid of. Kageyama does so only after the disaster.
 
 ### 4.5 “Everyone on this side of the net” (i0073–i0111)
 
@@ -189,25 +190,25 @@ The word 本気 has moved again. Hinata's seriousness is praised because it is u
 
 **What Hinata makes of it.** In a time-out he tells Sawamura that in his first match, with an improvised team, he thought that he had to do everything himself. Now 「おれよりずーっと上手い選手が周りに居るから」 (“there are players around me who are far, far better than me”), and what he can do is 「信じて跳ぶこと」 (“believe, and jump”) (`i0118`). At `i0068` the others were a threat, and here they are a relief.
 
-**The opponents' analysis.** The fullest account of the attack is given on the other bench. Yahaba and Kindaichi suppose that a spiker has appeared who can match Kageyama's unreasonable tosses. Irihata corrects them: 「影山がスパイカーに合わせてるんだ」 (“it's Kageyama who is *matching the spiker*”) (`i0119`). What he finds remarkable in the spiker, hardly better than a beginner, is that he jumps 「100%影山のトスを信じて」 (“believing one hundred per cent in Kageyama's toss”) without watching the ball (`i0120–i0121`).
+**The opponents' analysis.** The fullest account of the attack is given on the other bench. Yahaba complains that this is not the Kageyama he was told of, and Kindaichi supposes that a spiker has appeared who can match Kageyama's unreasonable tosses. Irihata corrects them: 「影山がスパイカーに合わせてるんだ」 (“it's Kageyama who is *matching the spiker*”) (`i0119`). What he finds remarkable in the spiker, hardly better than a beginner, is that he jumps 「100%影山のトスを信じて」 (“believing one hundred per cent in Kageyama's toss”) without watching the ball (`i0120–i0121`).
 
 His assistant regrets that the school did not manage to recruit Kageyama. Irihata doubts it would have been the same player: 「…烏野だったから…」「あの5番が居たからこその…」「今の影山なのかもしれない」 (“...because it was *Karasuno*... precisely because that number 5 was there... perhaps that is what makes Kageyama what he is now”) (`i0122`). This is an outsider's guess, marked as one, and neither of the two hears it.
 
-**Quarrelling allies.** Sawamura, who hits Kageyama's toss for the first time that day, finds that the ball does not come to where one hopes, it 〝既に在る〟 (“*is already there*”) (`i0123`). The verb is 在る, used of things, whereas a person's being there is 居る.
+**Quarrelling allies.** Sawamura, who that day hits Kageyama's toss in a match for the first time, finds that the ball does not come to where one hopes, it 〝既に在る〟 (“*is already there*”) (`i0123`). The verb is 在る, used of things, whereas a person's being there is 居る.
 
-When Tsukishima comes to the front row, he and Kageyama quarrel over who should stay out of whose way, with Ennoshita pleading between them. Tanaka shouts from behind: 「敵はネットの向こうだっフーの!!」 (“the enemy's across the net, I tell you!!”) (`i0124`). The author of the rule applies it here to two people who dislike each other. They jump, stop a spike by Iwaizumi, one of Aoba's third-years, and quarrel about whose hand it was (`i0125`). Cooperation needs a common side and a common task, and does without liking.
+When Tsukishima comes to the front row, he and Kageyama quarrel over who should stay out of whose way, with Ennoshita pleading between them. Tanaka shouts from behind: 「敵はネットの向こうだっつーの!!」 (“the enemy's across the net, I tell you!!”) (`i0124`). The author of the rule applies it here to two people who dislike each other. They jump, stop a spike by Iwaizumi, one of Aoba's third-years, and quarrel about whose hand it was (`i0125`). Cooperation needs a common side and a common task, and does without liking.
 
-Irihata sums up five players, each with a strength and a defect, and finds the team 「ちぐはぐで 危うくて」 (“mismatched and precarious”) and 面白い (“interesting”) (`i0126–i0129`). He leaves out Ennoshita, who peeps into the corner feeling neglected; a caption adds 「縁下も居るよ!」 (“Ennoshita is here too!”) (`i0127`). The joke has a factual side: the reception that made the first successful quick attack possible was his (`i0107`).
+Irihata names a strength and a defect in Tanaka and in Tsukishima, calls Sawamura the captain who widely covers a defence full of holes, sees a near amateur as the axis of an ever-changing attack, and finds the team 「ちぐはぐで 危うくて」 (“mismatched and precarious”) and 面白い (“interesting”) (`i0126–i0129`). He leaves out Ennoshita, who peeps into the corner feeling neglected; a caption adds 「縁下も居るよ!」 (“Ennoshita is here too!”) (`i0127`). The joke has a factual side: the reception that made the first successful quick attack of this match possible was his (`i0107`).
 
 ### 4.7 The ball that must first arrive (i0130–i0146)
 
 Between sets Sugawara is relieved that Aoba has nobody who serves like Kageyama, and Sawamura agrees, for Karasuno's reception is nothing to boast of (`i0130`). The missing server walks in on the next pages. Kageyama learned serving and blocking by watching Oikawa, his senior in middle school (`i0132–i0133`).
 
-At 24–21 he comes on to serve. Under the talk of attack he sets the volume's second condition: 「いくら攻撃力が高くてもさ…」「その〝攻撃〟まで繋げなきゃ意味無いんだよ?」 (“however strong your attack is... it means nothing unless you can *connect* as far as that attack, you know?”) (`i0138–i0139`). 繋ぐ (“to connect”) was printed on the ball on the first story page of V01. He points at Tsukishima, whom he has seen receive badly, and serves at him with such force that the ball ends in the gallery (`i0140–i0141`).
+At 24–21 he comes on to serve. Under the talk of attack he sets the volume's second condition: 「いくら攻撃力が高くてもさ…」「その〝攻撃〟まで繋げなきゃ意味無いんだよ?」 (“however strong your attack is... it means nothing unless you can *connect* as far as that attack, you know?”) (`i0138–i0139`). 繋ぐ (“to connect”) was printed on the ball on the first story page of V01. He points at Tsukishima, whom he has seen receive badly, and serves at him with such force that the ball ends in the gallery (`i0139–i0141`).
 
-After the second ace Tsukishima bends over and swears under his breath, 「くそっ…」 (“damn...”) (`i0143`). Hinata thinks 「…月島 いつも意地悪できらいだ」「…けど なんか なんか、」 (“...Tsukishima is always nasty and I can't stand him... but somehow, somehow,”). He does not find the word, and shouts at Oikawa to aim at him instead. When Tsukishima objects, Hinata turns on him with an argument that is not his own: 「ネットの〝こっちっ側〟に居る全員!!」「もれなく「味方」なんだぞ!!」 (“everyone who is on *this side* of the net is, without exception, an ‘ally’!!”) (`i0144`).
+After the second ace Tsukishima bends over and swears under his breath, 「くそっ…」 (“damn...”) (`i0143`). Hinata thinks 「…月島 いつも意地悪できらいだ」「…けど なんか なんか、」 (“...Tsukishima is always nasty and I can't stand him... but somehow, somehow,”). He does not find the word, and shouts at Oikawa to aim at him too. When Tsukishima objects, Hinata turns on him with an argument that is not his own: 「ネットの〝こっちっ側〟に居る全員!!」「もれなく「味方」なんだぞ!!」 (“everyone who is on *this side* of the net is, without exception, an ‘ally’!!”) (`i0144`).
 
-Tsukishima's face shows only annoyance, and no effect of the sentence is shown. What helps is Sawamura's rearrangement: everyone moves back, Tsukishima goes to the sideline, and Sawamura covers most of the floor himself, as a diagram of the areas makes clear (`i0144–i0145`). Oikawa answers in the idiom of V01 `i0089`, 「…でもさ 一人で全部は―」「守れないよ!!」 (“...but one person can't defend *everything*!!”). He still finds Tsukishima in his narrow strip. But accuracy costs him force, as Sugawara calls out, and Tsukishima gets the ball up (`i0145`). It crosses the net as an easy ball for Aoba. His second 「くそっ…!」 (“damn...!”) (`i0146`) follows a serve that he has got up, but not well. The word stands as contrary evidence against his 「どうでも。」 (“I don't care either way.”) of `i0039`.
+Tsukishima's face shows only annoyance, and no effect of the sentence is shown. What helps is Sawamura's rearrangement: everyone moves back, Tsukishima goes to the sideline, and Sawamura takes by far the largest area himself, as a diagram of the areas makes clear (`i0144–i0145`). Oikawa answers in the idiom of V01 `i0089`, 「…でもさ 一人で全部は―」「守れないよ!!」 (“...but one person can't defend *everything*!!”). He still finds Tsukishima in his narrow strip. But accuracy costs him force, as Sugawara calls out, and Tsukishima gets the ball up (`i0145`). It crosses the net as an easy ball for Aoba. His second 「くそっ…!」 (“damn...!”) (`i0146`) follows a serve that he has got up, but not well. The word stands as contrary evidence against his 「どうでも。」 (“I don't care either way.”) of `i0039`.
 
 At the gate Oikawa repeats the condition to everybody: 「全ての始まりのレシーブがグズグズじゃあ すぐ限界が来るんじゃない?」 (“if the reception that everything starts from is a mess, won't you soon hit your limit?”) (`i0170`). This is his maxim and also his plan. The match does not prove it in that form. Kageyama attempts the quick attack after a bad reception and misses narrowly (`i0103–i0105`), and the winning point follows a reception that went over the net. What the pages support is narrower: the pair need a ball that somebody has brought under control, and both captains regard reception as the weakest place in getting it.
 
@@ -229,11 +230,11 @@ The rally is credited afterwards to one attack. Its parts are as follows.
 
 The touch is what Kageyama had prescribed for Hinata's blocking (`i0064`). The rally thus carries out a plan made in answer to Tanaka's objection, and one of the three opponents at the net is held by a player who does not get the ball. Speed, precision and Aoba's early confidence all contribute, and the pages do not weigh them.
 
-**Eyes.** At `i0014` Hinata's eyes are reported shut, and at `i0021` they are drawn so. At `i0022` one of them opens as the ball meets his hand. At `i0105` he swings with shut eyes at a ball that is too high. At `i0151` they are wide open. The ball crosses in front of his face so close that it covers one eye, and he is not looking at it. His gaze is fixed past it on the far court, where Oikawa stands. The ball then strikes the floor beside Oikawa, who has not moved (`i0152`). What remains constant is that Hinata does not follow the ball.
+**Eyes.** At `i0014` Hinata's eyes are reported shut, and at `i0021` they are drawn so. At `i0022` both are shut while the ball is on his hand, and one is open in the last panel. At `i0105` he swings with shut eyes at a ball that is too high. At `i0151` they are wide open. The ball crosses in front of his face so close that it covers one eye, and he is not looking at it. His gaze is fixed past it on the far court, where Oikawa stands. The ball then passes Oikawa, who has not moved from his place, and strikes the floor behind him (`i0152`). What remains constant is that Hinata does not follow the ball.
 
 The open eyes can be taken in two ways. Perhaps only the drawing has changed, in order to bring the two opponents face to face. Or Hinata has discovered a use for not having to watch the ball: his eyes are free for the opponents. The second is an inference from one rally, supported by Irihata's remark (`i0120–i0121`) and by the open eyes when he is a decoy (`i0114`). Nobody in the volume says so.
 
-The next chapter begins with the same rally from Kageyama's place; it is not another point. 「〝一歩〟」「〝一瞬〟」 (“‘one step’, ‘one instant’”): whoever is even slightly late can no longer catch up with Hinata. 「追いつけるのは、」 (“what can catch up is,”), and after the page turn, 「ボールだけだ!!」 (“only the ball!!”) (`i0155–i0156`). In middle school his ball outran his teammates. Here somebody outruns everyone, and the ball is what keeps up.
+The next chapter begins with the same rally from Kageyama's place; it is not another point. 「〝一歩〟」「〝一瞬〟……」 (“‘one step’, ‘one instant’......”): whoever is even slightly late can no longer catch up with Hinata. 「追いつけるのは、」 (“what can catch up is,”), and after the page turn, 「ボールだけだ!!」 (“only the ball!!”) (`i0155–i0156`). In middle school his ball outran his teammates. Here somebody outruns everyone, and the ball is what keeps up.
 
 ### 4.9 Takeda's speech and the washroom (i0157–i0168)
 
@@ -259,11 +260,11 @@ The key words of the complaint have been used on the preceding pages in other se
 
 Both expressions are everyday idiom, as Sugawara's remark shows, and no one in the story puts the scenes side by side. For the reader the sequence is still telling. Kageyama, who had told Hinata to do his utmost not to drag him down (V01 `i0091`), had himself been said to drag his team down, and Karasuno's senior grants as a right what Kageyama and Kindaichi had both treated as a fault. This does not make the middle-school players wrong. Hinata lacks skill; what they complain of is another kind of burden.
 
-**No reconciliation.** Kageyama opens his mouth with one syllable, 「…お」 (“...uh”), and is cut off: 「謝ったりすんなよ!!!」 (“don't you go apologising!!!”) (`i0164`). That he meant to apologise is Kindaichi's assumption. It is a likely one, since Kageyama has begun the conversation. Kindaichi will not apologise either, and by saying so admits that there might be something to apologise for. Kageyama answers four times with a bare 「おう」 (“right”).
+**No reconciliation.** Kageyama opens his mouth with one syllable, 「………お」 (“.........uh”), and is cut off: 「謝ったりすんなよ!!!」 (“don't you go apologising!!!”) (`i0164`). That he meant to apologise is Kindaichi's assumption. It is a likely one, since Kageyama has begun the conversation. Kindaichi will not apologise either, and by saying so admits that there might be something to apologise for. Kageyama answers four times with a bare 「おう」 (“right”).
 
 「次は絶対に俺達が勝つ!!」 (“next time *we* are definitely going to win!!”), says Kindaichi. Hinata, singing a song about the toilet, blunders in and hides. Then Kageyama calls Kindaichi by name once more: 「次 戦う時も」「勝つのは俺達だ」 (“next time we fight, too, the ones who win will be *us*”) (`i0165–i0166`). At `i0016` he used 俺達 (“we”) only to say what did not exist between them. Now he answers Kindaichi's “we” with his own.
 
-It is the opponent who notices. 「……影山」「〝俺達〟って言ったよ」 (“......Kageyama... said ‘*we*’”), Kindaichi tells Kunimi. He always used to talk 「一人で戦ってるみたいな」 (“as if he were fighting by himself”) (`i0167`). He ends with 「…くそ」 (“...damn”) and, a page later, 「なんか悔しいな」 (“it's galling, somehow”) (`i0168`), which he does not explain. That the change came too late for him is a likely reason, and it is an inference.
+It is the opponent who notices. 「………影山」「〝俺達〟って言ったよ」 (“.........Kageyama... said ‘*we*’”), Kindaichi tells Kunimi. He always used to talk 「一人で戦ってるみたいな」 (“as if he were fighting by himself”) (`i0167`). He ends with 「…くそ」 (“...damn”) and, a page later, 「なんか悔しいな」 (“it's galling, somehow”) (`i0168`), which he does not explain. That the change came too late for him is a likely reason, and it is an inference.
 
 ### 4.10 Who is missing (i0173–i0197)
 
@@ -348,7 +349,7 @@ Four moments tell against Tsukishima's indifference: the shirt thrown off (`i003
 
 **The crosshair.** A crosshair drawn round the ball appears when the scene is Kageyama's (`i0029`, `i0036`, `i0156`) and in Hinata's recollection (`i0186`). A likely effect is to make a toss look like aimed fire, in keeping with Sawamura's launcher and with the second rival.
 
-**Black.** Black gutters surround Kageyama's concentration in the present (`i0010–i0013`) and the block at `i0148`, as well as the memory at `i0163`. The device marks intensity or isolation, and does not by itself mean the past.
+**Black.** Black gutters surround Kageyama's concentration in the present (`i0011`; a black panel at `i0010`, one black bar at `i0013`) and the block at `i0148`, as well as the memory at `i0163`. The device marks intensity or isolation, and does not by itself mean the past.
 
 **The abandoned toss** is redrawn once, at `i0163`, small and in a corner, after the account of what the teammates had said. In volume 1 it always came as Kageyama's private picture. It now stands in a scene that two people share.
 
@@ -366,7 +367,7 @@ Four moments tell against Tsukishima's indifference: the shirt thrown off (`i003
 
 **Practice and result.** Oikawa played for a few points of a practice match. The victory should not be taken as showing that Karasuno is the stronger team.
 
-**Limits.** The following cannot be settled from these pages: whose memory `i0163` is, and whether Kageyama heard; whether the last toss of the middle-school final was refused by agreement; who passes the ball to Kageyama before the last toss; who scores the last point of the second set (`i0128`), though Hinata's arm is the one that has just swung; whether Hinata's open eyes are a new skill; the voices at `i0019` and `i0108`; the cause of Nishinoya's suspension; how many older members are missing; and the identity of the person Takeda telephones. The scene in black and orange uniforms that opened volume 1 recurs only as something imagined while a strategy is being explained, with Hinata as number 10 and Sawamura as number 1 (`i0062`, `i0064`). Its place in time remains open.
+**Limits.** The following cannot be settled from these pages: whose memory `i0163` is, and whether Kageyama heard; whether the last toss of the middle-school final was refused by agreement; who passes the ball to Kageyama before the last toss; who scores the last point of the second set (`i0128`), though Hinata's arm is the one that has just swung; whether Hinata's open eyes are a new skill; the voices at `i0019` and `i0108`; the cause of Nishinoya's suspension; how many older members are missing; and the identity of the person Takeda telephones. The scene in black and orange uniforms that opened volume 1 recurs only as something imagined while a strategy is being explained, with Hinata as number 10 and Sawamura as number 1 (`i0062`, `i0064`; the same uniforms also on the explanatory page `i0060`). Its place in time remains open.
 
 ## 9. Claims
 

@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V36 to HQ-COL-V40, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V36–V40 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 ---
 
 # Source and Page Rows, volumes 36–40
@@ -66,7 +66,7 @@ Witness HQ-WV-0037: identity VERIFIED, admission ADMITTED, SHA-256 `d235d229941b
 | HQ-PG-0507 | i0067–i0086 | Chapter 326 「午後」 (“Afternoon”), with a sketch | REVIEWED_MATERIAL | The other courts, and the next pairings |
 | HQ-PG-0508 | i0087–i0106 | Chapter 327 「バレーの虫たち」 (“Those Mad about Volleyball”), with a sketch | REVIEWED_MATERIAL | Between the rounds |
 | HQ-PG-0509 | i0107–i0126 | Chapter 328 「負けられない戦い」 (“A Fight That Can't Be Lost”), with a sketch | REVIEWED_MATERIAL | Quarter-final, 1–0 to 2–1 for Mujinazaka |
-| HQ-PG-0510 | i0127–i0148 | Chapter 329 「全国三大エース」 (“The Nation's Three Great Aces”), with a profile of Kiryū | REVIEWED_MATERIAL | To 11–9; Kiryū in middle school |
+| HQ-PG-0510 | i0127, i0129–i0148 | Chapter 329 「全国三大エース」 (“The Nation's Three Great Aces”), with a profile of Kiryū | REVIEWED_MATERIAL | To 11–9; Kiryū in middle school |
 | HQ-PG-0511 | i0128 | Logo page inside chapter 329 | DUPLICATE | Byte for byte i0044 |
 | HQ-PG-0512 | i0149–i0168 | Chapter 330 「エースのさだめ」 (“An Ace's Lot”), with an author's page | REVIEWED_MATERIAL | 11–10 to 18–12 |
 | HQ-PG-0513 | i0169–i0187 | Chapter 331 「エースのめざめ」 (“An Ace's Awakening”) | REVIEWED_MATERIAL | Akaashi's memory; to 18–14 |
@@ -203,5 +203,23 @@ Text of the current view at the end of V39, replaced there under `HQ-TX-0040`, w
 - HQ-SG-002: HQ-SG-002 is narrowed for V01 to V39.
 - HQ-SG-002, pages: V39 i0002, i0199).
 - HQ-SG-004: and for V02 to V39 without exception
+
+The sign ¦ stands for the border of a table cell.
+
+## Checkpoint 08
+
+Arguments are in [checkpoint 08](../checkpoints/HQ_CP08.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+Checkpoint 08 reopened 292 of the block's 971 images as pairs of facing pages: V36 46, V37 46, V38 40, V39 62 and V40 98. Of earlier volumes sixteen images were opened: V10 i0154–i0157, V27 i0020–i0023 and i0164–i0165, V34 i0060–i0063 and i0144–i0145. The list is in [section 1](../checkpoints/HQ_CP08.md#1-receipt). HQ-PG-0510 is corrected (HQ-R-0604). Page mapping, component classes and legibility: otherwise scoped no change.
+
+### Moved out of the root view at checkpoint 08
+
+The following lines stood in the root register, version 1.8, and were replaced or removed there. They are kept word for word, with links adapted to this folder. Where a line was changed only by an addition, it is printed here too.
+
+- HQ-SH-045: HQ-SH-045 ¦ 2026-12-28 ¦ Volume 36 integrated under `HQ-TX-0036` ¦ Page rows HQ-PG-0491 to HQ-PG-0501 in the V36–V40 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-046: HQ-SH-046 ¦ 2026-12-28 ¦ Volume 37 integrated under `HQ-TX-0037` ¦ Page rows HQ-PG-0502 to HQ-PG-0516 in the V36–V40 partition; one duplicate, i0128, no exclusion, no legibility debt
+- HQ-SH-047: HQ-SH-047 ¦ 2026-12-28 ¦ Volume 38 integrated under `HQ-TX-0038` ¦ Page rows HQ-PG-0517 to HQ-PG-0532 in the V36–V40 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-048: HQ-SH-048 ¦ 2026-12-28 ¦ Volume 39 integrated under `HQ-TX-0039` ¦ Page rows HQ-PG-0533 to HQ-PG-0548 in the V36–V40 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-049: HQ-SH-049 ¦ 2026-12-28 ¦ Volume 40 integrated under `HQ-TX-0040` ¦ Page rows HQ-PG-0549 to HQ-PG-0563 in the V36–V40 partition; no duplicate, no exclusion, no legibility debt
 
 The sign ¦ stands for the border of a table cell.

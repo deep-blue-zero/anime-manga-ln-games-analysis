@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 39 Deep Reading"
 artifact_id: HQ_COL_V39_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: section 11, who knows that the former Little Giant is watching, and question 5 (HQ-R-0603); outcome of HQ-F-0193 in section 9 (HQ-R-0602); checkpoint 08; nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Edition-bounded sequential reading of Japanese colour-edition Volume 39 (HQ-COL-V39 / HQ-WV-0039) at its own frontier"
 source_boundary: "HQ-COL-V39 / HQ-WV-0039, image occurrences i0001–i0203, read after accepted HQ-COL-V01 to HQ-COL-V38; no later volume or companion publication admitted"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -346,7 +347,7 @@ Dormant `HQ-C-0054`. *Test:* “how the former player usually scored is describe
 | `HQ-F-0190` Karasuno bring the block to react to Hinata, or use it that it does not | Supported: `i0125–i0129`, `i0140–i0147` |
 | `HQ-F-0191` The first set ends in this volume, and Karasuno lose it | Supported: 20–25, `i0109` |
 | `HQ-F-0192` Tsukishima's block is set beside Hirugami's | Supported in part: Kuroo's “duel of blocks” (`i0030`); no judgement which is better |
-| `HQ-F-0193` The name “little giant” is taken up | Supported in part: in the titles, and as “little big ace” (`i0050`, `i0073`); between Hinata and Hoshiumi not found |
+| `HQ-F-0193` The name “little giant” is taken up | Not supported: what was frozen was that it is taken up between Hinata and Hoshiumi, or by Udai about them. It stands in the titles; “little big ace” (`i0050`, `i0073`) is another name. Corrected at checkpoint 08 (`HQ-R-0602`) from “supported in part” |
 | `HQ-F-0194` The tiredness of a named player of Karasuno touches a point | Not supported (`i0131`, `i0185`) |
 
 ## 10. Independent contributions and adjudication
@@ -365,7 +366,7 @@ Before seeing the draft the collective-action specialist submitted a packet and 
 
 **Situation.** Kamomedai lead by one set, 20–25. In the second it stands 13–13, with Karasuno to serve. Tsukishima and Kageyama are at the net together; Hinata, Azumane and Sawamura are behind. Karasuno have used one time-out in this set. Fukurōdani are in the semi-final.
 
-**Who knows what.** Of Karasuno Takeda names the dedicate shift and Ukai explains it (`i0083`); the release is named only at Date Tech. Karasuno are not shown to know that the last ball of the first set had startled Hoshiumi and Hirugami. Hoshiumi and Hinata are not shown to know that the former Little Giant is watching.
+**Who knows what.** Of Karasuno Takeda names the dedicate shift and Ukai explains it (`i0083`); the release is named only at Date Tech. Karasuno are not shown to know that the last ball of the first set had startled Hoshiumi and Hirugami. Hoshiumi is not shown to know that the former Little Giant is watching; Hinata had met him before the match (V38 `i0145–i0151`).
 
 **Questions of volume 38.** (1) How Karasuno make Hirugami take notice: by breadth, in the place where he stands (`i0125–i0143`). (2) Being ignored: the same words as in volume 26; once followed, he resents being only the lure. (3) The name between Hinata and Hoshiumi: not found. (5) Tiredness decides no drawn point. (7) Akaashi's rule: only his result is shown. To “about time” (4) and the brothers (6) nothing is added.
 
@@ -375,7 +376,7 @@ Before seeing the draft the collective-action specialist submitted a packet and 
 2. Is it a rotten deal? The volume ends on the question and gives no answer.
 3. What do Kamomedai do in order that Hinata “does not function”?
 4. Does Hirugami ever turn round to Hinata, not only as a blocker to a runner?
-5. Do Hinata and Hoshiumi come back to the name, and does either learn who is in the stand?
+5. Do Hinata and Hoshiumi come back to the name, and does Hoshiumi learn who is in the stand?
 6. Why did Udai stop, and does what he says about skill belong to it?
 7. Can Karasuno do without the two tall blockers for the rest of the set?
 8. What did Kageyama mean by “about time” (V38 `i0153`)?

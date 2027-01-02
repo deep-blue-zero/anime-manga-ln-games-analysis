@@ -2,7 +2,8 @@
 title: "Haikyu!! — Claim and Evidence Rows, Volumes 31–35"
 artifact_id: HQ_CLAIM_EVIDENCE_V31_V35
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V31_V32"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V31 to HQ-COL-V35, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V31–V35 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 ---
 
 # Claim and Evidence Rows, volumes 31–35
@@ -32,7 +33,7 @@ Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was s
 | HQ-E-0734 | i0018, i0119, i0177 | OBSERVATION, STATEMENT, THOUGHT | The step back, drawn, printed again, and named; 「練習で失敗してた時のクセが出てたよ西谷」 (“the habit from when you failed in practice was showing, Nishinoya”) | 4.1; 4.6; 4.9; 9 |
 | HQ-E-0735 | i0035, i0152 | OBSERVATION | Sawamura in the line of Suna's hit, beaten and then clean | 3; 4.2; 4.8 |
 | HQ-E-0736 | i0045, i0049–i0050, i0071–i0072 | STATEMENT, THOUGHT | Ukai's refusal of a time-out and his reckoning with small irritation; Shimada's 「蓄積されてる」 (“being accumulated”) and 「ハズだ!!」 (“supposedly!!”); Ojiro's hit out | 3; 4.3; 4.4 |
-| HQ-E-0737 | i0061–i0063 | STATEMENT | The boo and Kita's 「稲荷崎に入れるだけのサーブなんか要らんねん」 (“at Inarizaki we've no use for a serve that merely goes in”) | 4.3; 9 |
+| HQ-E-0737 | i0061–i0063 | STATEMENT | The boo and Kita's 「稲荷崎に入れるだけのサーブなんか要らんねん」 (“at Inarizaki we've no use for a serve that *merely goes in*”) | 4.3; 9 |
 | HQ-E-0738 | i0031, i0074, i0081, i0088, i0132, i0161, i0168 | OBSERVATION | One named receiver who loses the ball; six balls at or between two men without a call, five kept in play, one fallen | 8; 9 |
 | HQ-E-0739 | i0076, i0140–i0143 | OBSERVATION, STATEMENT | Hinata's hit after the direct set is dug; the prepared touch is answered by Osamu's jump set | 4.4; 4.7; 9 |
 | HQ-E-0740 | i0088–i0093 | STATEMENT, OBSERVATION | Kita's question about the flow, two balls kept up, 「決して〝スター〟やないけど空気をシメる奴」 (“by no means a ‘star’, but one who tightens the air”) | 4.5 |
@@ -44,7 +45,7 @@ Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was s
 | HQ-E-0746 | i0131 | STATEMENT | Kita's reason for the float | 4.7 |
 | HQ-E-0747 | i0133, i0170–i0175 | THOUGHT, STATEMENT | 「—そうか/俺は今/こわいとおもっている」 (“—I see. / Right now I / am thinking that I'm afraid”); the account of his childhood | 4.7; 4.9; 9 |
 | HQ-E-0748 | i0139–i0140, i0143–i0145 | STATEMENT, OBSERVATION | The reasons for the new order; the place in the middle given up; Kageyama's block | 4.7; 9 |
-| HQ-E-0749 | i0150–i0157 | STATEMENT, THOUGHT | 「いつだって/1VS6」 (“it's always / one versus six”); 「止めてナンボのブロックなんて/古いですから」 (“because a block that only counts when it stops / is out of date”); Kuroo's “probably”; Suna's thought 「意図的にずっとクロスだけ塞いできたのか?」 (“has he deliberately been closing nothing but the cross all along?”) | 3; 4.8; 9 |
+| HQ-E-0749 | i0150–i0157 | STATEMENT, THOUGHT | 「いつだって/1VS6」 (“it's always / *one versus six*”); 「止めてナンボのブロックなんて/古いですから」 (“because a block that only counts when it stops / is out of date”); Kuroo's “probably”; Suna's thought 「意図的にずっとクロスだけ塞いできたのか?」 (“has he deliberately been closing nothing but the cross all along?”) | 3; 4.8; 9 |
 | HQ-E-0750 | i0158–i0165, i0167 | OBSERVATION, THOUGHT, STATEMENT | Kinoshita's serve, his thought on heroes, Sugawara's blow and promise | 4.8; 4.9; 9 |
 | HQ-E-0751 | i0173, i0177–i0181 | STATEMENT, OBSERVATION | The talk of V26, the shout 「西谷/前ッ」 (“Nishinoya / forward!”), the step and the raised hands, the last point | 4.9; 9 |
 | HQ-E-0752 | i0181–i0185 | OBSERVATION | The turned head, the pointing hand, two fists, the tears, the title | 3; 4.9; 7 |
@@ -114,23 +115,23 @@ Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was s
 
 | ID | Page | Kind | Evidence | Argument |
 |---|---|---|---|---|
-| HQ-E-0753 | i0009–i0010, i0013, i0023–i0024 | STATEMENT, OBSERVATION | 「打たしたる」 (“I'll let you hit”) to a frightened boy; the question why hitters cannot score; 「よりいっぱいのモンで支えたんねん/セッターやもん」 (“I support it with more things; / I'm the setter, after all”) | 4.1; 6 |
+| HQ-E-0753 | i0009–i0010, i0013, i0023–i0024 | STATEMENT, OBSERVATION | 「打たしたる」 (“*I'll let you hit*”) to a frightened boy; the question why hitters cannot score; 「よりいっぱいのモンで支えたんねん/セッターやもん」 (“I support it with *more* things; / I'm the setter, after all”) | 4.1; 6 |
 | HQ-E-0754 | i0016–i0017 | THOUGHT, STATEMENT | Ojiro on two who keep up with each other; 「侑の方が俺よりちょびっとだけバレーボール愛しとるからな」 (“it's just that Atsumu loves volleyball a tiny bit more than I do”) | 4.1 |
-| HQ-E-0755 | i0028–i0029 | STATEMENT, OBSERVATION | Kurosu's 「今日/挑戦しいや」 (“today, / try something”), and Riseki's ace | 3; 4.2 |
-| HQ-E-0756 | i0054–i0056 | OBSERVATION, THOUGHT, STATEMENT | Hands over the net, the sign of the referee, 「今オーバーネットを誘ったな」 (“just now he enticed them into reaching over the net”) in the heads of Kenma and Kageyama, the rule explained | 4.3 |
+| HQ-E-0755 | i0028–i0029 | STATEMENT, OBSERVATION | Kurosu's 「今日/挑戦しいや」 (“*today*, / try something”), and Riseki's ace | 3; 4.2 |
+| HQ-E-0756 | i0054–i0056 | OBSERVATION, THOUGHT, STATEMENT | Hands over the net, the sign of the referee, 「今オーバーネットを誘ったな」 (“just now he *enticed* them into reaching over the net”) in the heads of Kenma and Kageyama, the rule explained | 4.3 |
 | HQ-E-0757 | i0063–i0068 | OBSERVATION | Sawamura alone in the block, Hinata's reception, the silent faces, the boxes on a rare ball, Kageyama's 「ナイスレシーブ」 (“nice receive”) | 3; 4.3; 9 |
 | HQ-E-0758 | i0071–i0074 | OBSERVATION, STATEMENT, THOUGHT | The lettering over three pictures: toss low, run and jump without room, block on the straight; six hitters; the announcer's praise; 「完ぺき」 (“perfect”), taken back | 4.4; 9 |
 | HQ-E-0759 | i0083–i0085, i0106, i0115 | STATEMENT, THOUGHT, OBSERVATION | Ukai's rule, the boast, the denial, the laughter; what Sawamura makes of it; what Anabara sees from outside | 3; 4.4; 4.5; 4.6 |
 | HQ-E-0760 | i0086–i0087, i0101 | STATEMENT | 「—10番も/飯食うみたいにバレーしよる」 (“—number 10, too, / plays volleyball as if he were eating”); the hunger of the twins | 3; 4.4; 4.5 |
 | HQ-E-0761 | i0095–i0097 | OBSERVATION, STATEMENT | The quick above Tsukishima's hand; 「俺が見誤った俺のミスだ」 (“I misjudged it, it's my mistake”); 「で/いけんのか」 (“so, / can you do it?”); Sawamura's call | 3; 4.5; 9 |
-| HQ-E-0762 | i0106–i0109 | THOUGHT, OBSERVATION | 「俺は仲間を守るために居るんじゃない/俺達全員/点を獲るために居る」 (“I'm not here to protect my teammates. / All of us / are here to take points”); he receives and then scores from the back row | 4.5; 9 |
+| HQ-E-0762 | i0106–i0109 | THOUGHT, OBSERVATION | 「俺は仲間を守るために居るんじゃない/俺達全員/点を獲るために居る」 (“I'm not here to protect my teammates. / All of *us* / are here to take points”); he receives and then scores from the back row | 4.5; 9 |
 | HQ-E-0763 | i0053, i0112, i0129, i0138 | STATEMENT | Tanaka's 「一時 俺に上げる本数を減らしてくれ」 (“for a while, give me fewer balls”), Kageyama's 「いいえ」 (“no”) and 「田中さんの攻撃が必要です」 (“Tanaka-san, your attack is needed”) | 3; 4.6; 4.7; 9 |
 | HQ-E-0764 | i0138–i0141 | THOUGHT, STATEMENT | Kageyama's judgement of form and situation; 「スパイカーに/選択肢を。」 (“for the hitter: / options.”); Ukai on the block drawn to the cross; the “threat” read “trust” | 4.7; 9 |
 | HQ-E-0765 | i0161–i0163, i0168 | STATEMENT | Kita on people who do one to twenty; 「〝天才〟は悪口やないしな」 (“‘genius’ is no insult, after all”); to think them excellent from the start is rude | 3; 4.8 |
 | HQ-E-0766 | i0163–i0167 | OBSERVATION, STATEMENT, THOUGHT | The set that is short by five centimetres, the foot, 「文句を言えよ」 (“go on, complain”), 「次もくれ」 (“give me the next one too”); Atsumu moved | 3; 4.8; 9 |
 | HQ-E-0767 | i0173–i0177 | OBSERVATION, STATEMENT | The float off Sawamura's fingers; 「奇蹟はいらねえんスよ」 (“we don't need a miracle, you know”); what has been repeated is done once more | 3; 4.9 |
 | HQ-E-0768 | i0180–i0185 | OBSERVATION, THOUGHT, STATEMENT | A ball taken from the top of the net; the wish not to lose to Hinata; Atsumu's sentence that he does not trust the setter and only thinks that the ball will come | 4.9; 9 |
-| HQ-E-0769 | i0186–i0189 | OBSERVATION, THOUGHT | The ball past Tsukishima's arms; 「でも/無理だから」 (“but / it's impossible, so”) and 「居ろよ」 (“be there”); Hinata brings it up; Anabara gives up the word “fluke” | 4.9; 9 |
+| HQ-E-0769 | i0186–i0189 | OBSERVATION, THOUGHT | The ball past Tsukishima's arms; 「でも/無理だから」 (“but / it's impossible, so”) and 「居ろよ」 (“*be there*”); Hinata brings it up; Anabara gives up the word “fluke” | 4.9; 9 |
 | HQ-E-0770 | i0029, i0081, i0113, i0152, i0173; the pages named in the table of section 8 | OBSERVATION | Balls between two or more without a call, and twelve balls with a name called for them, all kept up | 8; 9 |
 
 Earlier pages reopened for these rows and for the reading: V01 i0114, i0115, i0123, i0124, i0126, i0127; V07 i0083; V11 i0014, i0082, i0083; V13 i0107 to i0109; V19 i0135; V21 i0104; V24 i0041, i0042, i0072, i0084, i0134, i0163; V25 i0024, i0035, i0164, i0167 to i0171; V26 i0010, i0014, i0083, i0085; V27 i0174; V28 i0064; V29 i0021, i0102, i0103, i0149; V30 i0023, i0025; V31 i0063, i0142, i0156.
@@ -153,7 +154,7 @@ No claim is new. Two proposals were considered and not entered; they have no num
 | HQ-R-0470 | HQ-C-0048.v6 | PRESERVE; tests not met. Second volume of the block V31 to V35 | Twelve balls with a name called, all kept up; own claims alone at i0093, i0094, i0163, all clean; a claim broken off at i0059 without harm. Two balls fall untouched between two men without a call (i0029, i0081); without a call one is kept up (i0113) and two are touched and lost (i0152, i0173). Uncertain: i0179 | HQ-E-0770 |
 | HQ-R-0471 | HQ-C-0010.v14 | PRESERVE; test not met | After a failed set Hinata asks for the next ball, although Kageyama expects a complaint. No word of trust passes between the two; that it is no trust is Atsumu's sentence | HQ-E-0766, 0768 |
 | HQ-R-0472 | HQ-C-0040.v13, HQ-C-0047.v9 | PRESERVE; tests not met | Attacks of several runners are dug (i0019, i0075–i0076) or missed (i0095); Hinata scores three times with a hit and is dug at i0135 and i0161. Who held which blocker is not shown, and no hand is named as an aim | i0053, i0107–i0109, i0157, i0183 |
-| HQ-R-0473 | HQ-C-0008.v9 | PRESERVE; test not met | Azumane is reproached by nobody but himself; Tsukishima forbids Kageyama to apologize; a renewed demand is the answer of much of the volume | HQ-E-0759, 0761, 0763 |
+| HQ-R-0473 | HQ-C-0008.v9 | PRESERVE; test not met | Azumane and Tanaka are reproached by nobody but themselves; Tsukishima forbids Kageyama to apologize; a renewed demand is the answer of much of the volume | HQ-E-0759, 0761, 0763 |
 | HQ-R-0474 | HQ-C-0014.v14, HQ-C-0018.v10, HQ-C-0033.v2, HQ-C-0063.v1 | PRESERVE; tests not met | 0018: his loudest joy follows a receive in a lost rally; that he would be content without deciding a point is not shown. The others are not touched | HQ-E-0759 |
 | HQ-R-0475 | HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0045.v6, HQ-C-0067.v2 | PRESERVE; tests not met | 0035: Atsumu once blamed hitters for sets that he found good (i0013), nobody blames a setter because a set was easy. 0038: Ōmimi's closed cross and Ukai's advice of V26 serve one side each. 0045: no reason given. 0067: an elder hitter accepts a refusal, and “king” returns only in a chapter title | i0013, i0037, i0131, i0138–i0139 |
 | HQ-R-0476 | Dormant HQ-C-0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0060.v3, 0062.v3 | PRESERVE as dormant; not touched | Oikawa watches Kageyama on a telephone and runs off (i0148), and gives no account of either career | None |
@@ -490,7 +491,7 @@ The full wording of the preserved claims stands in the [V26–V30 partition](HQ_
 | HQ-R-0525 | Proposal: a call that holds costs the side its attack | NOT ENTERED | Hinata receives and then hits himself in V32 and V34; of the seven rallies of V35 Karasuno win five. It is one plan in one set, and the price is one player's share. HQ-A-0638 stands as an observation | HQ-E-0831; section 2.6 |
 | HQ-R-0526 | Checkpoint 06, sections 7.2 and 7.3: means become dependable by being shared and repeated; what is new works once and is then answered | NEITHER ENTERED | Eight means followed from first to later use: two agree with the second sentence, none with the first without a counterexample | Section 2.2 |
 | HQ-R-0527 | Proposal: time decides between hitter, setter, receiver and opponent | NOT ENTERED as a claim | The thread is printed from V33 to V35 and is kept as an observation; the points of V35 do not support a claim on what decides | HQ-E-0826; sections 2.3, 7.2 |
-| HQ-R-0528 | Errata of the block | CHECKED | No plain slip was found on the 188 reopened images of V31 to V35. Two additions in rows, none in the texts: the source of Kuroo's principle (V34, 4.9) and the earlier places of the run-up words | HQ-E-0826, 0827; section 6.3 |
+| HQ-R-0528 | Errata of the block | CHECKED | No plain slip was found on the 188 reopened images of V31 to V35 (the full comparison of V31 under HQ-DEP-0016 on 2027-01-02 did find some, see its errata). Two additions in rows, none in the texts: the source of Kuroo's principle (V34, 4.9) and the earlier places of the run-up words | HQ-E-0826, 0827; section 6.3 |
 | HQ-R-0529 | Root registers | COMPACTED | Current views of claims, characters and action rewritten in shorter form, history rows merged; the replaced lines stand word for word in the partitions under “Moved out of the root view” | [Record of checkpoint 07](HQ_TRANSACTIONS_V31_V35.md#record-of-checkpoint-07) |
 | HQ-R-0530 | HQ-C-0057.v7 | CONDITION MET, examined, stays CLOSED | A blocker who waits meets a second feigned hit twice. Tsukishima goes with it both times and is beaten, which agrees with the claim; he does not stay down, which would have spoken against it. Osamu may choose in the air, so that “feigned” is the reader's word. Two balls against one blocker add no more than two cases. Reopens if Tsukishima, waiting, stays down before a further hit of this kind | V31 i0141–i0142; V32 i0060–i0063; section 6.1 |
 
@@ -524,3 +525,12 @@ The following lines stood in the root register, version 1.7. They are kept word 
 - HQ-EH-043: HQ-EH-043 ¦ 2026-12-28 ¦ Volume 35 integrated under `HQ-TX-0035` ¦ Nineteen evidence rows and twelve dispositions in the V31–V35 partition; HQ-C-0047.v10 in place of v9, none new, one proposal refused; five forecasts closed; disposition in the transaction partition
 
 The sign ¦ stands for the border of a table cell.
+
+## Comparison HQ-DEP-0016
+
+Section 4 of the reading of volume 31 and the late corrected sentences of section 4 of volume 32 were compared with the opened pages on 2027-01-02, by one agent for each volume, in a separate context. Volumes 33 to 35 are not part of this comparison; HQ-DEP-0034 names what is open there. No claim changes its statement, test or confidence. At V31 i0175 the answer to the frightened boy is given to his grandfather as the nearer reading, and not as certain. Italics in translations stand only for emphasis dots on the page; headwords and lists of expressions carry none. The coordinator opened the pages of the gravest corrections, and they bear these out.
+
+| Revision | Object | Disposition | Extent | Gravest corrections |
+|---|---|---|---|---|
+| HQ-R-0721 | V31, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 438 sentences; 54 corrections and 1 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V31_V32.md#volume-31) | i0088 and i0092: only Inarizaki's own bench says that Kita causes the change; i0052: the answer is Nishinoya's; i0155–i0156: Kuroo's limit comes first |
+| HQ-R-0722 | V32, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 392 sentences; 27 corrections and 1 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V31_V32.md#volume-32) | i0083: the self-reproach is Tanaka's and Azumane's; i0085: the earlier pictures show the morning drill, not the practice match; V26 i0083–i0085: no page says “for hours” |

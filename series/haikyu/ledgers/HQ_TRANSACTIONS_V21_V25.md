@@ -2,7 +2,8 @@
 title: "Haikyu!! — Transactions and Checkpoints, Volumes 21–25"
 artifact_id: HQ_TRANSACTIONS_V21_V25
 artifact_type: checkpoint_handoff_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V21_V25"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V21 to HQ-COL-V25, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V21–V25 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Transactions and Checkpoints, volumes 21–25
@@ -180,7 +181,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); sectio
 | Collective-action specialist | All 99 composites; fifty-six of them a second time; twenty-three pages enlarged. No earlier volume. Did not open the other participants' folders |
 | Critical reviewer | All 99 composites in stage 1, most of i0002 to i0185 twice; then the draft, the freeze and the specialist packet. Sample of twenty-five passages: 21 right, 3 wrong, 1 slightly inaccurate; the three wrong ones concern a contact with the ball. Earlier pages: those behind the comparisons of the draft with V01, V10, V17, V18, V20, V21 and V23 |
 | Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
-| Findings and dispositions | Reviewer: no critical, seven major and eighteen minor findings; the major ones were settled on reopened pages, and all are accepted. M1, two balls counted as clean gains have first struck the floor, i0124, i0134; every contact in the text was looked at again. M2, the main account is no longer named after the “lost child” but after judgements passed on each of the pair without the other; “learning to look” leads for Hinata's chapters. M3, what Washijō and Saitō say is kept apart from what the reader supposes, and the older test of HQ-C-0060 is reported as met in its second half. M4, the roots of V17 stand for a slow loss of the way; here an echo of form. M5, HQ-C-0047 is revised. M6, inference and statement are kept apart in the scenes in Tokyo, and Hibarida is named, i0145. M7, Goshiki asks Hinata whether he will not play, i0112. Specialist: section 10 of the reading |
+| Findings and dispositions | Reviewer: no critical, seven major and eighteen minor findings; the major ones were settled on reopened pages, and all are accepted. M1, two balls counted as clean gains have first struck the floor, i0124, i0134; every contact in the text was looked at again. M2, the main account is no longer named after the “lost child” but after judgements passed on each of the pair without the other; “learning to look” leads for Hinata's chapters. M3, what Washijō and Saitō say is kept apart from what the reader supposes, and the older test of HQ-C-0060 is reported as met in its second half. M4, the roots of V17 stand for a slow loss of the way; here an echo of form. M5, HQ-C-0047 is revised. M6, inference and statement are kept apart in the scenes in Tokyo, and Hibarida is named, i0145. M7, Goshiki asks Hinata whether he will not play, i0112 (this finding was itself wrong: Hinata asks Goshiki; corrected on 2027-01-02 under HQ-DEP-0016). Specialist: section 10 of the reading |
 | New claims | HQ-C-0065, in the narrow form proposed by the reviewer. HQ-C-0066, a proposal of the draft, is not entered (HQ-R-0349) |
 | Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, and thirty entries listed by hand, with old and new wording, in the working file `late_changes.md`. None changes a score or the winner of a point |
 | Reviewer's verdict | ACCEPTED |
@@ -304,7 +305,7 @@ Arguments are in [checkpoint 05](../checkpoints/HQ_CP05.md); section numbers bel
 | HQ-RG-0118 | HQ-SUB-043 Yaku (replaces HQ-RG-0100 for him) | DEFERRED_EVIDENCE, near to a change | Teaching aloud, reliance, injury, return, V22 i0125, i0154–i0155, i0172–i0179; V23 i0129–i0134 | What being out of the match meant to him, in his own words | Nekoma's next match |
 | HQ-RG-0119 | HQ-SUB-067 Bokuto (replaces HQ-RG-0094 for him) | QUALIFIED_PENDING, raised | Camps with teaching, collapse and return, V10 to V12; an official match with a miss, a lost stroke and his own account of it, V22 i0050–i0052, i0086–i0090 | A defeat seen from inside, since the lost final is told in a report; life outside the game | A match that counts and goes badly |
 | HQ-RG-0126 | HQ-SUB-068 Akaashi (replaces HQ-RG-0094 for him) | DEFERRED_EVIDENCE, near to a change | Request, plan and unseen joy, V22 i0091–i0096; conduct towards Bokuto in the camps, V10 to V12. If he qualifies, the portrait is to be written beside Bokuto's | Why he does it, in his own words or thought; life outside the game | A match that counts and goes badly, or a reason given by him |
-| HQ-RG-0120 | HQ-SUB-125 Daishō (replaces HQ-RG-0099 for him) | QUALIFIED_PENDING, raised; short closed sequence | Insult, courtesy, a doctrine in thought and as a question, V22 i0132–i0165; V23 i0082; defeat, V23 i0128–i0136; the way home, V23 i0137–i0139 | History; courtesy when it costs something. HQ-SUB-132 Numai and 130 Kuguri stay DEFERRED_EVIDENCE under HQ-RG-0099 | Reappearance, or the final census |
+| HQ-RG-0120 | HQ-SUB-125 Daishō (replaces HQ-RG-0099 for him) | QUALIFIED_PENDING, raised; short closed sequence | Insult, courtesy, a doctrine in thought and as a question, V22 i0132–i0165; V23 i0082; defeat, V23 i0128–i0136; the talk with Mika, V23 i0137–i0139 | History; courtesy when it costs something. HQ-SUB-132 Numai and 130 Kuguri stay DEFERRED_EVIDENCE under HQ-RG-0099 | Reappearance, or the final census |
 | HQ-RG-0121 | HQ-SUB-062 Lev, with HQ-SUB-042 Shibayama (replaces HQ-RG-0098) | DEFERRED_EVIDENCE, near to a change | As in HQ-RG-0098; the two reasons why he was not told, V23 i0133–i0134 | Why either plays; Lev with Yaku behind him again; one ordinary scene of Shibayama's | Nekoma's next match |
 | HQ-RG-0122 | HQ-SUB-099 Koganegawa and HQ-SUB-103 Goshiki (replaces HQ-RG-0105; for Koganegawa beside HQ-RG-0109) | DEFERRED_EVIDENCE, grown | Effort, a fault owned, admiration of another setter, V24, V25; hunger for praise, envy, a charge, V21 i0196–i0198, V24 i0112 | Aims and history of Koganegawa; an ordinary scene of either | Reappearance, or the final census |
 | HQ-RG-0123 | HQ-SUB-020 Kindaichi with HQ-SUB-021 Kunimi (replaces HQ-RG-0110) | DEFERRED_EVIDENCE, near to a change | As in HQ-RG-0110 | Their own account of the refusal of middle school | A further scene on that matter, or the final census |

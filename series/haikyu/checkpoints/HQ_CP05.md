@@ -2,7 +2,8 @@
 title: "Haikyu!! — Checkpoint 05, Colour Edition Volumes 21–25"
 artifact_id: HQ_CP05
 artifact_type: checkpoint
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V21_V25"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Reconciliation of the accepted readings and registers of HQ-COL-V21 to HQ-COL-V25 with the state reconciled in checkpoints 01 to 04, at the end of V25; interim synthesis, not a source reading"
 source_boundary: "HQ-COL-V01 to HQ-COL-V25 (HQ-WV-0001 to HQ-WV-0025), 5,009 page images, of which 991 belong to the block V21 to V25; no later volume or companion publication admitted"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -85,7 +86,7 @@ This shape has a consequence for every general statement about the block. For ab
 
 ### 2.2 Attack
 
-The final is decided by a form of attack that Karasuno have used since V11 and that opponents know. Four hitters and Hinata run; three can block (V21 `i0163`). New is Hinata's part in it. He slows his own run from the tempo of the quick to that of the others, 「紛れる」 (“be lost among them”) being the volume's word for what he wants (V21 `i0162`), and Kageyama notices the change while he is setting. Checkpoint 04 asked whether the quick scores while others are drawn running. The block still gives no such case. Hinata scores among several runners once, and he does so by giving up the quick. Where the quick keeps its tempo and somebody runs in front of it, Shiratorizawa stop it (V21 `i0144–i0147`). When it scores in V25, through the middle of Date's block, a second figure in grey stands beside him on the page. By hair and place it is Hinata himself a moment earlier (V25 `i0112–i0114`).
+The final is decided by a form of attack that Karasuno have used since V11 and that opponents know. Four hitters and Hinata run; three can block (V21 `i0163`). New is Hinata's part in it. He slows his own run from the tempo of the quick to that of the others, 「紛れる」 (“be lost among them”) being the volume's word for what he wants (V21 `i0162`), and Kageyama notices the change while he is setting. Checkpoint 04 asked whether the quick scores while others are drawn running. The block still gives no such case. Hinata scores among several runners once, and he does so by giving up the quick. Where the quick keeps its tempo and somebody runs in front of it, Shiratorizawa touch it and play on (V21 `i0144–i0149`). When it scores in V25, through the middle of Date's block, a second figure in grey stands beside him on the page. By hair and place it is Hinata himself a moment earlier (V25 `i0112–i0114`).
 
 In the match with Date the attack fails for a reason that nobody at Karasuno puts into words during the set. Date's three blockers wait in the middle, and Kageyama finds that he has been made to choose anything but the centre (V25 `i0119`). Hinata as a lure does not draw them away from Azumane at the first ball (V25 `i0102–i0104`). Most points of that set are left out, so that no rate can be given.
 
@@ -134,7 +135,7 @@ The test is met, and one sentence of the old wording is refuted: that without a 
 
 *Bokuto's miss* (V22 `i0050–i0052`). Bokuto himself names a court without a gap. The same picture contains a second condition that he does not name: Akaashi has had to stretch for the pass. The claim that an ordered defence makes a hitter miss is therefore supported by the hitter's word and not isolated by the page. In the same match Nekoma's order is complete, and Bokuto scores against it three times at the end.
 
-*The dig at the end of the match with Nohebi* (V23 `i0117–i0119`). Lev's still arms, Kai beside him, the place where Shibayama stands, and Kuguri's fear of being stopped once more come together. Kuguri later says that he was made to hit there (V23 `i0133`). To give the ball to the arms alone would repeat the mistake that the volume describes, of looking only at the net.
+*The dig at the end of the match with Nohebi* (V23 `i0117–i0119`). Lev's still arms, Kai beside him, the place where Shibayama stands, and Kuguri's fear of being stopped once more come together. Kuguri later says that he was made to hit there (V23 `i0132`). To give the ball to the arms alone would repeat the mistake that the volume describes, of looking only at the net.
 
 *The set lost to Tokonami* (V24 `i0129–i0132`). Three first-years are absent, and Karasuno lose 24–26. The pages show serves practised at a risk and penalties for missing, and they do not say that the absence decided it. This is a correlate.
 
@@ -184,7 +185,7 @@ Yaku's absence shows what he had been. Shibayama says that he had once felt reli
 
 ### 3.7 Nohebi, the camps and Date
 
-Daishō is shown from outside as a man who insults and bows, and from inside, by a thought or a text close to it, as someone for whom nothing in a match is certain and everything is done for a wind that may rise (V23 `i0082`). After the defeat he walks home with Mika, who had left him and now finds that he looked good (V23 `i0137–i0139`). Numai dislikes the word that his captain takes as praise (V23 `i0083`), and Kuroo, of all people, defends the losers' real strength against spectators who enjoy their defeat (V23 `i0135`).
+Daishō is shown from outside as a man who insults and bows, and from inside, by a thought or a text close to it, as someone for whom nothing in a match is certain and everything is done for a wind that may rise (V23 `i0082`). After the defeat he sits on a bench when Mika comes to him, his former girlfriend, and tells him that he looked good (V23 `i0137–i0139`). Numai dislikes the word that his captain takes as praise (V23 `i0083`), and Kuroo, of all people, defends the losers' real strength against spectators who enjoy their defeat (V23 `i0135`).
 
 At the camp of the prefecture Hyakuzawa takes one piece of advice from Hinata and makes it a habit (V25 `i0020–i0036`), Goshiki lives for praise, and Koganegawa owns a fault in the evening and asks for practice. In Tokyo Miya has the clearest creed: whoever cannot hit his sets is just a piece of junk (V25 `i0056`). At Date Futakuchi, now captain, drives the pressure on the opponent (V25 `i0142`), and Koganegawa stands still in admiration of the other setter while the rally goes on (V25 `i0140`). Kyōtani and Aoba's other players, apart from Kindaichi and Kunimi, are absent from the block. Kindaichi asks after Kageyama, and Kunimi tells him that he did all he could (V25 `i0060–i0062`). Hinata names the toss that nobody hit, and Kindaichi is silent; why it was refused neither of the two says.
 
@@ -194,7 +195,7 @@ Akane and Alisa carry a large part of the explanation in V22 and V23. Akane name
 
 ### 3.9 Ordinary life
 
-After the thin yield of the previous block ordinary life returns, though in small portions. There are the restaurant in which some of the winners fall asleep (V21 `i0189`), the hundred serves at Shiratorizawa on the evening of the farewell (V21 `i0200`), the measuring of heights and reaches in Karasuno's gymnasium (V23 `i0159–i0164`), the shop in which Hinata, who has not been invited, buys a traveller's toothbrush (V24 `i0016`), the washing of bibs, the tavern, and the walk home of Mika and Daishō. They were reopened because they could overturn a picture built from matches, and they qualify it in one respect. Rank persists there and is negotiated by other means, by food and a bed that the uninvited does not get (V24 `i0109`) and by small services. About the school work, families or means of Karasuno's players the block again says almost nothing.
+After the thin yield of the previous block ordinary life returns, though in small portions. There are the restaurant in which some of the winners fall asleep (V21 `i0189`), the hundred serves at Shiratorizawa on the evening of the farewell (V21 `i0200`), the measuring of heights and reaches in Karasuno's gymnasium (V23 `i0159–i0164`), the shop in which Hinata, who has not been invited, buys a traveller's toothbrush (V24 `i0016`), the washing of bibs, the tavern, and the talk of Mika and Daishō at a bench. They were reopened because they could overturn a picture built from matches, and they qualify it in one respect. Rank persists there and is negotiated by other means, by food and a bed that the uninvited does not get (V24 `i0109`) and by small services. About the school work, families or means of Karasuno's players the block again says almost nothing.
 
 ## 4. Japanese language, address and written voice
 
@@ -357,7 +358,7 @@ The criterion of [checkpoint 01](HQ_CP01.md#81-criterion) is kept: evidence from
 | **Kuroo** | QUALIFIED_PENDING, raised (`HQ-RG-0117`) | Teaching with reasons, V11 `i0031–i0036`; a past; a silence and two reasons for it; a defence of the opponent | Home; school | Nekoma's next match |
 | **Bokuto** | QUALIFIED_PENDING, raised (`HQ-RG-0119`) | Camps, collapse and return, V10 to V12; an official match with a miss, a lost stroke and his own account of it, V22 `i0050–i0052`, `i0090` | A defeat seen from inside; life outside the game | A match that counts and goes badly |
 | Akaashi | DEFERRED_EVIDENCE, near (`HQ-RG-0126`); to be portrayed with Bokuto if qualified | Diagnosis, request, plan and unseen joy, V22 `i0091–i0096` | Why he does it, in his own words or thought; life outside the game | The same match, or a reason given by him |
-| **Daishō** | QUALIFIED_PENDING, raised, short closed sequence (`HQ-RG-0120`) | Insult, courtesy, doctrine, defeat, the way home with Mika | History | Reappearance, or final census |
+| **Daishō** | QUALIFIED_PENDING, raised, short closed sequence (`HQ-RG-0120`) | Insult, courtesy, doctrine, defeat, the talk with Mika | History | Reappearance, or final census |
 | Yaku | DEFERRED_EVIDENCE, near (`HQ-RG-0118`) | Teaching aloud, reliance, injury, return | What being out of the match meant to him, in his own words | Nekoma's next match |
 | Lev with Shibayama | DEFERRED_EVIDENCE, near (`HQ-RG-0121`) | A change by insight; relief, shame, a call, a dig | Why either plays; Lev with Yaku behind him again; an ordinary scene of Shibayama's | Nekoma's next match |
 | Kindaichi with Kunimi | DEFERRED_EVIDENCE, near (`HQ-RG-0123`) | Remorse and a verdict on it, V25 `i0060–i0062` | Their own account of the refusal | A further scene on that matter |

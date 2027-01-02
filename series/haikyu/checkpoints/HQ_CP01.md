@@ -2,7 +2,8 @@
 title: "Haikyu!! — Checkpoint 01, Colour Edition Volumes 01–05"
 artifact_id: HQ_CP01
 artifact_type: checkpoint
-version: "1.0"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrected after comparison with the pages (HQ-DEP-0016); before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V01_V05"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Reconciliation of the accepted readings and registers of HQ-COL-V01 to HQ-COL-V05 at the end of V05; interim synthesis, not a source reading"
 source_boundary: "HQ-COL-V01 to HQ-COL-V05 (HQ-WV-0001 to HQ-WV-0005), 1,011 page images; no later volume or companion publication admitted"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-02
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -104,7 +105,7 @@ The second long development concerns who knows what, and how it reaches others. 
 
 The match against Date joins these threads. Oiwake orders his players to follow number 10 himself instead of the toss (V05 `i0184–i0185`). This is a sensible response to an attack faster than the eye. It is also what makes an attacker without the ball effective. The decoy thus rests on a decision by the opponents, and the last point of the volume cannot be credited to Karasuno's design alone.
 
-Here a finding of the V05 reading needs a limit. It connected 注目 (“attention”) and 警戒 (“being on guard”), which Ikejiri misses in the first match, with Kageyama's remark that being noticed is good for Hinata. The verbal echo is firm. As an explanation of the second match it is only partial. The first round does draw notice: Date's players want number 10 watched, and Oiwake wants him stopped as thoroughly as the ace (V05 `i0130`, `i0149`). Yet Oiwake takes him for a hitter of ordinary quicks, and has him followed instead of the ball only after two freak quicks (`i0172`, `i0182–i0184`). What binds the block in the last rally is chiefly a threat shown a few minutes earlier.
+Here a finding of the V05 reading needs a limit. It connected 注目 (“attention”) and 警戒 (“being on guard”), which Ikejiri misses in the first match, with Kageyama's remark that being noticed is good for Hinata. The verbal echo is firm. As an explanation of the second match it is only partial. The first round does draw notice: Moniwa of Date says that number 10 needs watching, and Oiwake wants him stopped as thoroughly as the ace (V05 `i0130`, `i0149`). Yet Oiwake takes him for a hitter of ordinary quicks, and has him followed instead of the ball only after two freak quicks (`i0172`, `i0182–i0184`). What binds the block in the last rally is chiefly a threat shown a few minutes earlier.
 
 ### 2.4 Calling
 
@@ -203,7 +204,7 @@ Three patterns recur often enough to argue from, and each has counterexamples. F
 
 **Eyes.** A figure reflected in a pupil is Kageyama's in V01 and V02 and Hinata's once in V05. The reopened pages with Kenma's eyes have white highlights and no figure. Close views of eyes are frequent throughout, and an eye drawn large does not by itself mean that something has been learned. Only cases accompanied by a changed action or by words should be counted, such as Kenma in V04 and Hinata at V04 `i0104`.
 
-Three claims rest on memorable pages only and are held at low weight: that Kageyama's crosshair expresses his treatment of Hinata as a projectile (in V05 it surrounds Hinata's own target, and the shot is blocked), that crows appear when Karasuno's reputation is at stake (none was found in the Date match), and that a field of a single colour marks a turning point (it stands behind decisive hits in V02, V03 and at V05 `i0204`, but a violet ground also accompanies a serve that Date receive at V05 `i0156`).
+Three claims rest on memorable pages only and are held at low weight: that Kageyama's crosshair expresses his treatment of Hinata as a projectile (in V05 it surrounds Hinata's own target, and the shot is blocked; a second one, `i0172–i0173`, surrounds the ball of the first freak quick, which scores), that crows appear when Karasuno's reputation is at stake (none was found in the Date match), and that a field of a single colour marks a turning point (it stands behind decisive hits in V02, V03 and at V05 `i0204`, but a violet ground also accompanies a serve that Date receive at V05 `i0156`).
 
 The edition says in every volume that the author's colour originals are combined with digital colouring from his drawings, and does not say which page is which. Colour therefore identifies sides, balls and times within this witness. No argument about the author's intention, or about a black-and-white version, may be drawn from it.
 

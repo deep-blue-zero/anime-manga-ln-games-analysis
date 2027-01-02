@@ -2,7 +2,8 @@
 title: "Haikyu!! — Collective Action and State Rows, Volumes 11–15"
 artifact_id: HQ_ACTION_STATE_V11_V15
 artifact_type: collective_action_state_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V11 to HQ-COL-V15, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V11–V15 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Collective Action and State Rows, volumes 11–15
@@ -30,14 +31,14 @@ Scores are Karasuno first.
 |---|---|---|---|---|---|
 | HQ-A-0138 | i0012–i0014 | Third day against Nekoma, 15–18: easy ball, Nishinoya passes, Kageyama tosses in a longer arc, Hinata tips over Lev | The ball falls on Nekoma's floor; he refuses the praise | Why the toss changed: Ukai's conjecture, or plain inaccuracy | 4.1 |
 | HQ-A-0139 | i0031–i0032 | Gymnasium 3: Kuroo's instruction, repeated by Tsukishima, who stops Hinata | Ball comes down on Hinata's side | None | 4.2 |
-| HQ-A-0140 | i0040–i0044 | Gymnasium 3, 15–16 on Hinata's side: Akaashi saves with one hand, Bokuto sends the ball up, Hinata hits upward off Lev's fingers before three blockers | Block-out, point | How exactly it was aimed; he calls the hit a fluke | 4.2 |
+| HQ-A-0140 | i0040–i0044 | Gymnasium 3, 15–16 on Hinata's side: Akaashi saves with one hand, Bokuto sends the ball up, Hinata hits upward off Lev's fingers before three blockers | Block-out, point | How exactly it was aimed; he calls it a fluke that he struck them | 4.2 |
 | HQ-A-0141 | i0061–i0063 | Last set against Fukurōdani: Nishinoya receives, Kageyama tosses, Hinata tips over Akaashi and Onaga | Point | Kageyama had not been told | 4.3 |
 | HQ-A-0142 | i0081–i0086 | New quick, after 8–10: Nishinoya passes, Hinata starts early, Kageyama decides against it, the question, the toss that stops, hit past Akaashi | Point | What held Akaashi | 4.4 |
 | HQ-A-0143 | i0097 | New quick again | Too short, falls | None | 4.5 |
 | HQ-A-0144 | i0098–i0102 | Kageyama digs, Nishinoya jump-tosses from behind the line, Azumane hits from the back past two blockers | Just out | None | 4.6 |
 | HQ-A-0145 | i0103–i0106 | Easy ball, Nishinoya passes, Sawamura calls, Azumane, Tsukishima, Sawamura and Tanaka run together; Kageyama tosses to Tanaka in the back row | Point, 13–15 | Which runner held which blocker | 4.6 |
 | HQ-A-0146 | i0109–i0110 | A further toss by Nishinoya | Not drawn; 18–19 on the board | End of the rally | 4.6 |
-| HQ-A-0147 | i0111–i0115 | Bokuto serves into Konoha's head, 19–19; Tanaka serves at him; Bokuto hits into a block of three, asks again and does not clear the net | 20–19 | Influence of the block on the second hit | 4.7 |
+| HQ-A-0147 | i0111–i0115 | Bokuto serves into the net close past Konoha's head, 19–19; Tanaka serves at him; Bokuto hits into a block of three, asks again and does not clear the net | 20–19 | Influence of the block on the second hit | 4.7 |
 | HQ-A-0148 | i0116–i0121 | Bokuto leaves the attack; the others score, Akaashi with a second-touch attack | 22–24 | Most rallies | 4.7 |
 | HQ-A-0149 | i0122–i0123 | Tsukishima stops Konoha alone, both arms over the net | 23–24 | None | 4.7 |
 | HQ-A-0150 | i0123–i0127, i0130 | Azumane serves for safety, Komi passes, Onaga jumps in the middle, Tsukishima turns late, Akaashi tosses behind himself, Bokuto hits through the gap between Kageyama and Tsukishima | 23–25 | Whether attention, decoy or pass decided; no touch drawn | 4.7 |
@@ -78,7 +79,7 @@ HQ-K-0050 is unchanged: no page of i0007–i0187 shows Kageyama learning why he 
 | HQ-G-0047 | Karasuno | Nobody in the team would blame one who tries to serve for the win | Ukai, in general form | i0135 |
 | HQ-G-0048 | Fukurōdani | The ace is relieved when he collapses, the others score, praise restores him | Custom of the team; Akaashi directs | i0113–i0133 |
 | HQ-G-0049 | Camp of the five schools | 64 sets for each school on the table of the last morning; a penalty for each set lost; guests teach one another in the evenings | Custom of the camp | i0036, i0051, i0137 |
-| HQ-G-0050 | Qualifiers of the prefecture | August: the field is reduced to eight. October: these and eight seeded teams, one winner to the national tournament. A team of the last sixteen in the summer is excused from the first match | Takeda and Ukai | i0139, i0169–i0170 |
+| HQ-G-0050 | Qualifiers of the prefecture | August: the field is reduced to eight. October: these and eight seeded teams, one winner to the national tournament. A team of the last sixteen in the summer is excused from the first match | Takeda and Ukai; Sugawara for the excused match | i0139, i0169–i0170 |
 
 ### Causes
 
@@ -101,7 +102,7 @@ Scores are Karasuno first.
 | ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
 |---|---|---|---|---|---|
 | HQ-A-0153 | i0023–i0025 | First serve against Ōgiminami: Azumane's jump serve | Untouched, between two receivers | None | 4.1 |
-| HQ-A-0154 | i0027–i0029 | At 16–11 Sawamura reads a feint; Azumane's hit is touched and kept up; Tsukishima leaves the middle and blocks on the other side with Kageyama | Point by the block | End of the first rally | 4.2 |
+| HQ-A-0154 | i0027–i0029 | At 16–11 Sawamura reads a feint; Azumane's hit is kept up by the libero; Tsukishima leaves the middle and blocks on the other side with Kageyama | Point by the block | End of the first rally | 4.2 |
 | HQ-A-0155 | i0033–i0040 | Set point: Towada hits, Nishinoya digs, Hinata jumps sideways past the block | 25–16 | Towada's memory is set into the rally | 4.2 |
 | HQ-A-0156 | i0034–i0036 | Memory, 6–24 in the second set against Shiratorizawa: Towada stands, Akimiya runs and dives | Ball missed by a hand, 6–25 | None | 4.2 |
 | HQ-A-0157 | i0050–i0058 | 22–13 to 25–13: Kageyama serves an ace; the next reception flies off; Towada saves and lands in the bench; Yokote sends it over; Nishinoya digs, Hinata passes, Tanaka hits, Yokote digs, Towada hits, Azumane receives, Kageyama tosses, Hinata's quick | 25–13 | Who calls “left” at i0055 | 4.3 |
@@ -178,7 +179,7 @@ Scores are Karasuno first.
 | HQ-A-0173 | i0039–i0041 | Bobata digs Tanaka's hit, Futamata kicks the ball up, a middle player hits at once | Past Kageyama's block, point | Hitter probably Iizaka | 4.2 |
 | HQ-A-0174 | i0044–i0049 | Net serve: Tanaka with one hand, Hinata with one hand beside the gallery railing, then his foot against the wall, Nishinoya with his fist | Falls between Tsuchiyu and Futamata, point | None | 4.2 |
 | HQ-A-0175 | i0060, i0062–i0063 | Higashiyama and Futamata dive for one ball after two calls; later Higashiyama tosses from the back row and Futamata, the setter, hits | A collision; 17–17 | The voice at i0060 is probably the coach's | 4.3 |
-| HQ-A-0176 | i0068–i0076 | Kageyama blocks Futamata's second-ball hit with his face; nosebleed; Sugawara and, two pages later, Narita replace the pair | 20–17, then both off | None | 4.3, 4.4 |
+| HQ-A-0176 | i0068–i0076 | Kageyama blocks Futamata's second-ball hit with his face; nosebleed; Sugawara and, one page later, Narita replace the pair | 20–17, then both off | None | 4.3, 4.4 |
 | HQ-A-0177 | i0079–i0086 | Narita scores twice from Sugawara; four run at once, and Sugawara tosses backwards to Sawamura | 24–21 | None | 4.4 |
 | HQ-A-0178 | i0086–i0094 | Jōzenji copy the four-man attack; Futamata sets, Terushima swings past the ball | 25–21, first set | None | 4.4 |
 | HQ-A-0179 | i0101–i0107 | Failed quick; Sawamura sends the ball over; Futamata digs, Tsuchiyu reaches, Terushima hits; Sawamura receives; Kageyama and Hinata repeat the quick | First point of the second set | Who touched the failed ball | 4.5 |
@@ -192,7 +193,7 @@ Scores are Karasuno first.
 | HQ-A-0187 | i0178–i0187 | Against Wakutani: Nakashima gets his arms to the first quick; Nakashima receives, Hanayama sets, Kawatabi comes round and hits past Tanaka | 1–0, 1–1 | None | 4.9 |
 | HQ-A-0188 | i0188–i0192 | Shiraishi digs Hinata's quick; Nakashima hits the edge of one of Hinata's hands before a block of three | 1–2 | Who passes to Nakashima | 4.9 |
 | HQ-A-0189 | i0196–i0203 | Nakashima off the block; quick at Akiu's body; Tanaka digs, Kageyama sets, Azumane hits through two while the middle blocker follows Hinata | 14–15, 15–15, 16–15 | None | 4.10 |
-| HQ-A-0190 | i0209–i0213 | Sawamura serves; Kawatabi, Hanayama, Naruko; Tanaka digs; Azumane hits, Akiu digs; Nakashima off three blockers; Sawamura punches the ball up in a dive, Nishinoya reaches it with one arm; a crash; the ball falls from the tape | Point for Karasuno; Sawamura lies on the floor | Third touch, contact, partner, condition, printed score | 4.10 |
+| HQ-A-0190 | i0209–i0213 | Sawamura serves; Kawatabi, Hanayama, Naruko; Tanaka digs; Azumane hits, Akiu digs; Nakashima off three blockers; Sawamura punches the ball up in a dive, Nishinoya reaches it with both arms stretched out; a crash; the ball falls from the tape | Point for Karasuno; Sawamura lies on the floor | Third touch, contact, partner, condition, printed score | 4.10 |
 
 ### Time
 
@@ -221,7 +222,7 @@ For HQ-K-0060, the content of what Hinata sees is now drawn (i0143, i0145); that
 |---|---|---|---|---|
 | HQ-G-0056 | Jōzenji | Freedom to improvise rests on two-against-two practice; each player may set, hit and receive | Anabara | i0052–i0053, i0059–i0060, i0111 |
 | HQ-G-0057 | Karasuno | At doubtful last balls the front players drop back and receive; an exception is accepted when it succeeds | Ukai; Sawamura gives the order | i0099, i0115, i0138 |
-| HQ-G-0058 | Jōzenji | A manager may criticise the way of playing in a time-out, after apologising to the coach | Misaki, on Okudake's request | i0123–i0127, i0154 |
+| HQ-G-0058 | Jōzenji | A manager may criticise the way of playing in a time-out; she apologises to the coach only afterwards, when he asks what is the matter | Misaki, on Okudake's request | i0123–i0127, i0154 |
 | HQ-G-0059 | Wakutani | One tall blocker goes with Hinata, the others narrow the course for the receivers | Shimada's and Ukai's descriptions | i0200–i0201 |
 
 ### Causes
@@ -289,7 +290,7 @@ Scores are Karasuno first. HQ-A-0190 is completed by HQ-A-0191.
 | HQ-G-0060 | Karasuno | The better receivers of hard hits guard the straight side, Ennoshita stands deep in the middle for balls off the block; its limit appears when Nishinoya is off the court (i0139) | Ennoshita's proposal, accepted by Azumane; success not promised | i0097, i0101 |
 | HQ-G-0061 | Karasuno | No block of three against Nakashima, so as not to widen the target | Ukai, carried onto the court by Nishinoya | i0091 |
 | HQ-G-0062 | Karasuno | A serve hit to win and missed is answered with “next one”; extends HQ-G-0047 | Nishinoya; Ukai's promise of the summer | i0136–i0137 |
-| HQ-G-0063 | Karasuno | Those who fled are taken back when they ask; kindness alone is said not to do | Sawamura; the former captain Kurokawa | i0033–i0034 |
+| HQ-G-0063 | Karasuno | Those who fled are taken back: Ennoshita asks, the two others are beckoned in by Sawamura; kindness alone is said not to do | Sawamura; the former captain Kurokawa | i0033–i0034 |
 | HQ-G-0064 | Karasuno | A blow to the head is examined before anything else | Takeda | i0010–i0011 |
 
 ### Causes
@@ -335,7 +336,7 @@ Scores are Date first in HQ-A-0209 to HQ-A-0213 and Karasuno first from HQ-A-021
 | HQ-A-0230 | i0182–i0184 | Sugawara for Tsukishima; his serve to Kyōtani; Kindaichi's quick saved by Sugawara; Hinata off Kindaichi's hands | 15–17 | None | 4.10 |
 | HQ-A-0231 | i0187–i0191 | Second serve to Kyōtani; Sawamura digs Iwaizumi; Sugawara sets, Kageyama comes from the back and hits down the line | 16–17 | Past or off Iwaizumi's hand | 4.10 |
 | HQ-A-0232 | i0194–i0198 | Hanamaki takes over Kyōtani's receive, Kyōtani scores; Tsukishima for Sugawara; Tanaka past Kyōtani's block; Azumane stops Kyōtani, Oikawa saves a feint, Watari sets in the air, Kyōtani scores | 16–18, 17–18, 17–19 | The setter at i0195 is not drawn | 4.11 |
-| HQ-A-0233 | i0199–i0206 | Kindaichi digs Hinata; Kyōtani past two; pause; Kindaichi serves out; Hinata looks at Matsukawa and Kyōtani scores; Kyōtani's ace | 17–20, 18–20, 18–21, 18–22 | None | 4.11 |
+| HQ-A-0233 | i0199–i0206 | Kindaichi digs Hinata; Kyōtani past two; pause; Kindaichi serves into the net; Hinata looks at Matsukawa and Kyōtani scores; Kyōtani's ace | 17–20, 18–20, 18–21, 18–22 | None | 4.11 |
 
 ### Time
 
@@ -363,7 +364,7 @@ Scores are Date first in HQ-A-0209 to HQ-A-0213 and Karasuno first from HQ-A-021
 | ID | Group | Rule, custom or practice | Source of authority | Pages |
 |---|---|---|---|---|
 | HQ-G-0065 | Date Technical | The new setter attempts nothing difficult and carries the ball from high to high; the libero brings it there | The coach Oiwake | i0031–i0033 |
-| HQ-G-0066 | Date Technical | The third blocker joins although he collides; the fault is borne by the one who did not hold | Aone | i0025–i0026 |
+| HQ-G-0066 | Date Technical | The third blocker joins although he collides; the fault is borne by the one who did not hold | Aone | i0024–i0026 |
 | HQ-G-0067 | Aoba Jōsai | A serve at full force is asked for; one merely put in play counts as a miss | The players, in jest | i0077–i0081 |
 | HQ-G-0068 | Aoba Jōsai | Any player sets when the setter cannot | Practice, as others see it | i0020, i0113, i0154, i0198 |
 | HQ-G-0069 | Aoba Jōsai | Danger to a teammate is punished before a lost ball | Iwaizumi, confirmed by Oikawa | i0135 |
@@ -376,7 +377,7 @@ Scores are Date first in HQ-A-0209 to HQ-A-0213 and Karasuno first from HQ-A-021
 |---|---|---|---|
 | HQ-CD-0068 | Why do Date lose the last ball? | Koganegawa's open arms (Iwaizumi, and the page); Iwaizumi's refusal of the cautious set | Contributory, i0043, i0051–i0052 |
 | HQ-CD-0069 | Why does the second quick succeed after the first is blocked? | Hinata now sees the block (inferred from Kageyama's diagnosis); a better toss | Contributory; not stated, i0100–i0105 |
-| HQ-CD-0070 | Why does Oikawa's serve at 23–22 go out? | He raised the force on purpose and took the risk (Sawamura's thought) | Inference of a character, i0121–i0123 |
+| HQ-CD-0070 | Why does Oikawa's serve at 23–22 go out? | Perhaps he raised the force on purpose, even at a risk (Sawamura's question to himself) | Inference of a character, i0121–i0123 |
 | HQ-CD-0071 | Why is Kyōtani effective late in the set? | Sets, exemption and decoys arranged by others; he is a slow starter (Irihata); the opponents expect another hitter | Contributory; whether the whole set was planned so stays open, i0140, i0194–i0209 |
 | HQ-CD-0072 | Why is Hinata's back-row attack blocked? | Oikawa judged the moment as Kageyama did (his own account) | Account of a character after the event, i0169–i0170 |
 | HQ-CD-0073 | Why do two points fall on Sugawara's serve? | The serve aimed at Kyōtani (Mizoguchi); Kageyama as an additional hitter | Contributory, i0182–i0190 |

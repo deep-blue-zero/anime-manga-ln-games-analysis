@@ -2,7 +2,8 @@
 title: "Haikyu!! — Checkpoint 07, Colour Edition Volumes 31–35"
 artifact_id: HQ_CP07
 artifact_type: checkpoint
-version: "1.0"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V31_V32; before it, 1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V26_V30"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Reconciliation of the accepted readings and registers of HQ-COL-V31 to HQ-COL-V35 with the state reconciled in checkpoints 01 to 06, at the end of V35; interim synthesis, not a source reading"
 source_boundary: "HQ-COL-V01 to HQ-COL-V35 (HQ-WV-0001 to HQ-WV-0035), 6,975 page images, of which 985 belong to the block V31 to V35; no later volume or companion publication admitted"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -200,7 +201,7 @@ No word passes between them in the match, and each works out the other. Kenma in
 
 Kuroo is a teacher across the net. He had shown Tsukishima the block that now stops his own team, calls himself his teacher, and is thanked (V34 `i0020`, `i0040–i0049`). Tsukishima finds volleyball interesting once in a while, a judgement that he had refused in the summer. The old question, whether he will ever tell anyone why he plays, is no nearer to an answer (`HQ-C-0045`).
 
-One link was not made in the readings. In V31 Kuroo, watching from the stand, thinks: 「バレーは点を取られて当然の競技/失点を無くすなんて不可能/どんな攻撃も完全攻略なんて無え」 (“volleyball is a sport in which it is a matter of course that points are taken from you; / to do away with lost points is impossible; / no attack can be completely conquered”) (V31 `i0155`). In V34 Kenma gives the team its measure, two or three points less of Hinata's ten, and names the source: Kuro too had said that for no play is there a complete solution (V34 `i0180`). The plan of the second set is thus built on a principle of the friend's, which the reader had been shown as a thought three volumes earlier. Its use is new: the one takes it as a reason to be patient with what gets through, the other as a reason to be content with a part.
+One link was not made in the readings. In V31 Kuroo, watching from the stand, thinks: 「バレーは点を取られて当然の競技/失点を無くすなんて不可能/どんな攻撃も完全攻略なんて無え」 (“volleyball is a sport in which it is *a matter of course that points are taken from you*; / to do away with lost points is impossible; / no attack can be completely conquered”) (V31 `i0155`). In V34 Kenma gives the team its measure, two or three points less of Hinata's ten, and names the source: Kuro too had said that for no play is there a complete solution (V34 `i0180`). The plan of the second set is thus built on a principle of the friend's, which the reader had been shown as a thought three volumes earlier. Its use is new: the one takes it as a reason to be patient with what gets through, the other as a reason to be content with a part.
 
 ### 3.7 Tanaka, Azumane, Sawamura
 
@@ -240,7 +241,7 @@ Three persons use words of use of one another in V34 and V35. The commentator co
 
 ### 4.4 Orders, requests and refusals
 
-Kageyama's shout at the open set, 「オラ!/とべ!!」 (“come on! / jump!!”) (V35 `i0177`), is a bare order to somebody of his own year. His polite forms to Tanaka carry both a refusal and a relief: 「田中さんの攻撃が必要です」 (“Tanaka-san, your attack is needed”) (V32 `i0138`), 「十分です」 (“that's plenty”) (V34 `i0080`). Kenma's request ends softly, 「居てね」 (“stay, won't you”) (V34 `i0191`), and is the most threatening sentence of the volume. In V32 Tsukishima's thought beside an empty place in the back row has the bare imperative of the same verb, 「居ろよ」 (“be there”) (V32 `i0188`). One sentence is spoken and makes the hearer shiver, the other stays unspoken and is fulfilled.
+Kageyama's shout at the open set, 「オラ!/とべ!!」 (“come on! / jump!!”) (V35 `i0177`), is a bare order to somebody of his own year. His polite forms to Tanaka carry both a refusal and a relief: 「田中さんの攻撃が必要です」 (“Tanaka-san, your attack is needed”) (V32 `i0138`), 「十分です」 (“that's plenty”) (V34 `i0080`). Kenma's request ends softly, 「居てね」 (“stay, won't you”) (V34 `i0191`), and is the most threatening sentence of the volume. In V32 Tsukishima's thought beside an empty place in the back row has the bare imperative of the same verb, 「居ろよ」 (“*be there*”) (V32 `i0188`). One sentence is spoken and makes the hearer shiver, the other stays unspoken and is fulfilled.
 
 ### 4.5 A sentence remembered in other words
 
@@ -303,7 +304,7 @@ One closed claim met its condition for reopening. `HQ-C-0057.v7` says that waiti
 
 **A new claim: HQ-C-0072.v1.** *In the match with Karasuno Kenma has an interest in Hinata that his plan works against, and where the two part he follows the plan.* Support: he wants him to stay interesting (V34 `i0191`), has his way closed (V35 `i0097–i0104`), calls the success sad (V35 `i0124`), and goes on: he expects Hinata to look for a short cut (V35 `i0147`), plays the ball between two others who have to run (V35 `i0155`), and Fukunaga's next serve is aimed at the front once more (V35 `i0165`, `i0173–i0174`). Rival: there is no conflict, since to solve an opponent completely is his interest, and what is sad is that a solved game is over (V30 `i0095`; V34 `i0173`). Test: the claim fails if he lightens or changes a means so that Hinata can play, or if he says that nothing in him was against the plan; it gains if he says what it cost him, or that he would rather have had Hinata play while he keeps to it. That he goes on closing ways decides nothing, because the rival expects it too. Confidence is high for the statements and moderate for the order of the two. The readings of V22, V23 and V30, which hold his earlier matches of this tournament and its qualifier, were searched by his name for an opponent whom he spares out of interest, and none was found. For the review the readings of V04 to V31 were searched by his name in the same way, the practice matches included: no opponent spared, and no regret at a plan against Hinata. The interest itself is older than this match. After the first practice match he finds the victory nothing special, and Hinata promises to make him say something else (V04 `i0186–i0187`); at the camp he says that Hinata is 「いつも新しいね」 (“always new”) (V11 `i0094`); later he would like a match with him that is no practice, because Hinata is interesting (V12 `i0199`); and Kuroo knows one opponent against whom he becomes aggressive (V30 `i0181`). What is new in V34 and V35 is that the interest and the plan are set against each other.
 
-**Trails refused.** *Opponents work with what a side can do.* The trail named four places. The pages show four different things. At V04 `i0166–i0167` Nekomata states a rule of the game: 「ボールを落とした方が負けるんだ」 (“the side that drops the ball loses”). It says nothing about an opponent's strength and leaves the trail. At V22 `i0040` Kenma lets Bokuto's straight hit through for a time, 「おいしく使ってからにしよ」 (“let's first make tasty use of it”). At V30 `i0154–i0155` he counts on being taken for a setter whose pass has failed, 「これがただの乱れたレシーブだって」 (“that this is just a bad reception”). In V34 and V35 serves are aimed at a man because he must receive. An expectation, a habit and a duty have only the verb “use” in common, and since every defence uses something, no page could contradict the sentence. A narrower claim, that Kenma's means live on what the opponent expects, would hold for V22 and V30 and fail for V35, where Hinata and Kageyama understand the plan and it goes on working. Both are refused (`HQ-R-0524`).
+**Trails refused.** *Opponents work with what a side can do.* The trail named four places. The pages show four different things. At V04 `i0166–i0167` Nekomata states a rule of the game: 「ボールを落とした方が負けるんだ」 (“the side that drops the ball loses”). It says nothing about an opponent's strength and leaves the trail. At V22 `i0040` Kenma lets Bokuto's straight hit through for a time, 「おいしく使ってからにしよ」 (“let's first make tasty use of it”). At V30 `i0154–i0155` he counts on being taken for a setter whose pass has failed, 「これがただの乱れたレシーブだって」 (“that *this* is just a bad reception”). In V34 and V35 serves are aimed at a man because he must receive. An expectation, a habit and a duty have only the verb “use” in common, and since every defence uses something, no page could contradict the sentence. A narrower claim, that Kenma's means live on what the opponent expects, would hold for V22 and V30 and fail for V35, where Hinata and Kageyama understand the plan and it goes on working. Both are refused (`HQ-R-0524`).
 
 *The thread of time and run-up* (2.3) is entered as an observation of language and form. As a claim it would have to say that the pages hold time to be decisive, and the points of V35 speak against that (`HQ-R-0527`).
 

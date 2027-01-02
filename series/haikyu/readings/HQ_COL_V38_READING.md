@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 38 Deep Reading"
 artifact_id: HQ_COL_V38_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: outcome of HQ-F-0188 corrected in section 9 (HQ-R-0601), and question 3 of section 11 limited to Hoshiumi (HQ-R-0603); checkpoint 08; nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Edition-bounded sequential reading of Japanese colour-edition Volume 38 (HQ-COL-V38 / HQ-WV-0038) at its own frontier"
 source_boundary: "HQ-COL-V38 / HQ-WV-0038, image occurrences i0001–i0197, read after accepted HQ-COL-V01 to HQ-COL-V37; no later volume or companion publication admitted"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2027-01-02
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -340,7 +341,7 @@ Dormant `HQ-C-0054`, Nakashima and the “Little Giant”: the former player app
 | `HQ-F-0185` “Simply an ace” is answered or taken up by somebody of Fukurōdani | Not supported: no page returns to the sentence. Nearest come Konoha's “nope” (`i0033`), Akaashi's “star” (`i0038`) and the last ball (`i0116`) |
 | `HQ-F-0186` Kiryū's promise to hit everything returns, and somebody of his team answers it | Supported: `i0094`, `i0119–i0120` |
 | `HQ-F-0187` The match with Kamomedai begins, and Hoshiumi and Hinata meet at the net | Supported: `i0166–i0180` |
-| `HQ-F-0188` Tiredness of the third day is stated of a named player of Karasuno | Supported weakly: Sawamura, by the run of the speech, speaks of them all (`i0138`); against it `i0142` |
+| `HQ-F-0188` Tiredness of the third day is stated of a named player of Karasuno | Not supported: the sentence of `i0138`, by the run of the speech Sawamura's, is general and names nobody; against it also `i0142`. Corrected at checkpoint 08 (`HQ-R-0601`) from “supported weakly” |
 
 ## 10. Independent contributions and adjudication
 
@@ -366,7 +367,7 @@ Before seeing the draft the collective-action specialist submitted a packet and 
 
 1. How do Karasuno make Hirugami take notice of Hinata, or do they use it that he does not?
 2. Does Hinata, who cannot bear to be ignored by a block, do so differently now than in volume 26?
-3. Do Hinata and Hoshiumi come back to the name “little giant”, and does either learn who is watching?
+3. Do Hinata and Hoshiumi come back to the name “little giant”, and does Hoshiumi learn who is watching?
 4. What does Kageyama mean by “about time” (`i0153`)?
 5. Whom does the tiredness of the third day strike, and does it decide a point?
 6. Do Tsukishima and his brother speak together, now that the brother has been seen with the former Little Giant?
