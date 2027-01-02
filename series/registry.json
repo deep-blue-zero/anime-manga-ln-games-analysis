@@ -1655,6 +1655,22 @@
       "catalog_note": "Japanese-anime analysis with character, directed-relationship, music and performance responsibilities; preserves the earlier V1 corpus."
     },
     {
+      "series_id": "shitto-tantei-no-hebiya-san",
+      "stable_slug": "shitto-tantei-no-hebiya-san",
+      "canonical_title": "Shitto Tantei no Hebiya-san / 嫉妬探偵の蛇谷さん",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/shitto-tantei-no-hebiya-san/",
+      "canonical_entrypoint": "series/shitto-tantei-no-hebiya-san/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_SHITTO_TANTEI_NO_HEBIYA_SAN_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light novel project for 嫉妬探偵の蛇谷さん, analyzing character development, directed relationships, narration, focalization and interiority, any investigative structure and clue disclosure the text establishes, attributed jealousy as a directed appraisal, Japanese register and wordplay, and illustrations as bounded paratext, without importing adaptations, translations or the creators' other works."
+    },
+    {
       "series_id": "shoegazer-no-kanojo",
       "stable_slug": "shoegazer-no-kanojo",
       "canonical_title": "Shoegazer no Kanojo / シューゲイザーの彼女",
