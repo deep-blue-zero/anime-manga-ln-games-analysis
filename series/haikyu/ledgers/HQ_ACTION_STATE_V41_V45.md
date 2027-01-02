@@ -129,3 +129,131 @@ Text of the current view at the end of V40, replaced there under `HQ-TX-0041`, w
 - HQ-AA-002: segmentation verified for V01 to V40;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 42
+
+Arguments are in the [volume reading](../readings/HQ_COL_V42_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V42 unless marked V01 to V41.
+
+### Action movements
+
+Karasuno's points stand first, on sand those of Hinata and his partner. Scores are those of the boards. The boards show 17–18 and 21–22 and nothing between them; a course of these points (18–18, 18–19, 18–20, 19–20, 20–20, 20–21, 21–21, 21–22) can be inferred from the printed rotations and is not entered as a result.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0762 | i0008–i0015 | Kageyama speaks to the team and Sawamura in the huddle; then Kageyama sets Narita in the middle, and a block with Hirugami and Hakuba stops him | 17–18 (i0015) | The points from 14–13 to 17–17 are not drawn; who of the two touched the ball is asked by the commentators | 4.1 |
+| HQ-A-0763 | i0016 | Kageyama sets Narita in the middle again; the ball passes between Hakuba and Hirugami | Where it lands is not drawn; no board | A point is probable and an inference | 4.1 |
+| HQ-A-0764 | i0017–i0018 | Hoshiumi serves, and the ball is on the floor; Azumane serves, and it comes down between two of Kamomedai | One point for each side, no board | The score of each is an inference from the rotations | 2; 4.1 |
+| HQ-A-0765 | i0019–i0024 | Kamomedai put in Norikura and Tokura for Suwa and Hakuba; Azumane keeps Tokura's serve up with one arm, Kageyama sets high to the left, Tanaka hits sharply inwards past three blockers and off Kanbayashi | 21–22 (i0019); 22–22 (i0024) | None | 4.1; 8 |
+| HQ-A-0766 | i0029–i0032 | Kageyama serves hard, Nozawa's arms send the ball straight back; Bessho reaches it at the net and pushes it in; Nishinoya, one hand, Tsukishima sets, Tanaka hits past three, Kanbayashi digs | The rally goes on | None | 4.2; 8 |
+| HQ-A-0767 | i0033–i0034 | Four of Karasuno run up at once; Kageyama sets high; Tsukishima's leg cramps in the air, and the ball comes down beside him, unhit | 22–23 | That the ball was meant for him is inferred from where it falls | 4.2; 9 |
+| HQ-A-0768 | i0034–i0036 | Ukai weighs Sugawara and Yamaguchi; Sugawara names Yamaguchi, who goes in for Tsukishima, is set a quick and scores off the block | 23–23 | What Ukai would have decided | 4.2 |
+| HQ-A-0769 | i0037 | A hit of Kamomedai passes the edge of a block of three and lands beside Nishinoya | 23–24 | The hitter | 4.2 |
+| HQ-A-0770 | i0038–i0040 | Azumane receives the serve, Sawamura's hit is touched by the block of Hirugami and Hoshiumi; Yamaguchi touches Hirugami's quick, Kageyama dives, Nishinoya passes on, Tanaka plays the ball over; the next hit Sawamura plays up on his knees | The rally goes on | The hitter on i0040 | 4.2 |
+| HQ-A-0771 | i0040–i0047, i0049 | Kageyama sets Azumane, whose hit flies far off the hands of three; Nozawa, outside the court, sends it back with his fist; Tokura sets, Hoshiumi hits between the hands of the block and off Nishinoya's; Tanaka dives | 23–25; the match by one set to two | Whether the ball meets Nishinoya's hand or wrist | 4.2; 7 |
+| HQ-A-0772 | i0055–i0056, i0069–i0083 | Karasuno bow and leave; they thank each other, and lay the last ball on nobody; Ukai brings Hinata a meal | No reproach was found | None | 4.3; 4.4 |
+| HQ-A-0773 | i0102–i0108 | Hinata asks for beach training; Ukai and he ask Ukai's grandfather, Nekomata, Takeda and others; at a camp Washijō, unasked, points to a former pupil in Rio, Katō Lucio by the caption (i0106), and sets a year and two years | Hinata goes to Rio after a year of preparation in Japan | The year of the camp is not printed | 4.5; 9 |
+| HQ-A-0774 | i0111–i0113 | Kageyama serves hard at the graduation; Hinata brings the ball up so that it comes down softly near the net | The sketch i0116 calls it an A-pass, by Kageyama's grudging word | None | 4.5 |
+| HQ-A-0775 | i0124–i0130 | First months in Rio: wind, a match lost in two sets, a delivery, a stolen purse, a silent flat | The second set 13–21 (i0127) | The partner has no name | 4.6 |
+| HQ-A-0776 | i0131–i0135 | Strangers play by night, and one asks Hinata to take his place; he shouts again; Oikawa speaks to him | None counted | None | 4.6 |
+| HQ-A-0777 | i0159–i0164 | Oikawa and Hinata against Gabriel and Gino: the wind takes Oikawa's toss; his hit from Hinata's set goes out; Hinata is stopped on a set too near the net | Lost; they pay | No board | 4.8 |
+| HQ-A-0778 | i0169–i0173 | On another evening Hinata brings up Gabriel's serve, Oikawa sets with the wind, far from the net, and Hinata scores | A point | No board | 4.8 |
+| HQ-A-0779 | i0180–i0186 | Hinata is stopped once; Oikawa sends the second ball over; at the end he digs at the net and runs up, and Hinata sets him | 14–14 (i0180); 21–19 (i0186) | Who shouts the second “challenger” (i0185), most probably Hinata | 4.9; 6 |
+| HQ-A-0780 | i0192–i0197 | Days of training with Katō and Pedro; in a match Hinata brings up a hit, is set by his partner and scores | A point; no board | Whether the two positions drawn show a deception or a movement | 4.9; 7 |
+
+The calls for a ball stand in the table in section 8 of the reading (HQ-C-0048).
+
+### Time
+
+The chapters 370 to 374 are not told in the order of the story; the full table of both orders is in section 11 of the reading.
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0220 | i0007–i0049 | The end of the match, in order, from after 14–13 to 23–25 | High; the points between the boards are partly not drawn |
+| HQ-T-0221 | i0086–i0093 | The farewell in March of the same school year; then Rio, some years later | High |
+| HQ-T-0222 | i0097–i0100 | Told first: 2017, two school years in review, the Olympic Games in Rio in 2016, at which Hinata is already there | High, as printed |
+| HQ-T-0223 | i0102–i0108 | Told after HQ-T-0222 and earlier in the story: Hinata's second year, and a later camp for first-years | High that it is earlier; that the camp falls in his second year or later is an inference |
+| HQ-T-0224 | i0109–i0115 | A morning of 2017, the graduation, and again the room in Rio | High |
+| HQ-T-0225 | i0117–i0121 | The present of chapter 371, in the month before October, about a year and a half after the arrival | High for the distance, as printed (i0121) |
+| HQ-T-0226 | i0121–i0135 | Arrival, first months, and the evening of the meeting with Oikawa, before HQ-T-0225 | High for the order; 2016 by a box of 2017, “since last year” (i0101) |
+| HQ-T-0227 | i0138–i0141 | Kindaichi, Kunimi, Kageyama and Ushijima with the photograph: told before the evening on which it was taken (i0141–i0155), and later in the story | High |
+| HQ-T-0228 | i0138, i0097 | The meeting falls in the school year that begins in April 2016, from the years of study of Kunimi, Kindaichi and Yachi | Inference; whether before or after the Games is open |
+| HQ-T-0229 | i0159–i0191 | The first game on the same evening, the second on another day, the parting; all within Oikawa's stay of about a week (i0164) | High for the order |
+| HQ-T-0230 | i0192–i0197 | Days of training, and a match in the present of chapter 371 or after it | By the gutters (HQ-VC-0108); not dated |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0317 | Kamomedai's change of two players keeps three attackers in front, raises the block and covers Hakuba's defence | Hinata, and from him Shimada and Yachi | None named | i0019–i0020 |
+| HQ-K-0318 | Sugawara could have set if Kageyama had been in the front row | Sugawara; Ukai and those beside him, from his words | None named | i0035 |
+| HQ-K-0319 | Kageyama would have liked to go higher with this team | All present in the corridor | Hinata, who is not with them; whether he is told is not shown | i0066–i0067, i0072–i0073 |
+| HQ-K-0320 | Washijō expects more of Hinata than anybody | Anabara and a bearded man | Hinata, so far as shown | i0107–i0108 |
+| HQ-K-0321 | The teacher in Rio is found through Washijō | Hinata, Ukai, Anabara; Takeda, who sits beside Hinata in the office | None named | i0105–i0107 |
+| HQ-K-0322 | Hinata's first months in Rio were hard | Hinata, who tells Oikawa only of the purse lost that day and of one bad moment; the reader | Yachi and the others in Japan, so far as shown: his message was cheerful | i0100, i0124–i0130, i0144, i0154 |
+| HQ-K-0323 | Hinata and Oikawa have met in Rio | Kindaichi and Kunimi, from a photograph; by the sequence of the pages also Kageyama and Ushijima | The screen of Kageyama's telephone is not shown | i0138–i0141 |
+| HQ-K-0324 | Why Oikawa became a setter and went to Argentina | Hinata, from him | Kageyama, so far as shown | i0146–i0152 |
+| HQ-K-0325 | The unnamed man who spoke to Oikawa in V17 is José Blanco | Oikawa; the reader now | None named | i0150–i0151 (V17 i0029–i0030) |
+| HQ-K-0326 | Why Oikawa's set on sand was good to hit | Hinata, in thought | Oikawa is not shown to be told | i0174 |
+| HQ-K-0327 | How one is seen by the other side belongs to the reckoning | Oikawa, and Hinata from him | In the sketch Oikawa regrets having said it | i0183, i0198 |
+
+HQ-K-0288 (Hoshiumi does not know that the former “Little Giant” is there), HQ-K-0312 (Washijō's envy) and HQ-K-0316 (the single signs of the fever) are unchanged.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0234 | Kamomedai | To be spoken of without a name, as “someone of Kamomedai”, is the proof of strength | Suwa, in thought; Nozawa | i0015–i0016 |
+| HQ-G-0235 | Kamomedai | Two players are changed for half a rotation: three attackers in front, a higher block, a weak receiver out | Explained by Hinata | i0019–i0020 |
+| HQ-G-0236 | Karasuno | The substitute is chosen by rotation and score; the school year gives no claim | Sugawara; Ukai sends in Yamaguchi | i0034–i0035 |
+| HQ-G-0237 | Karasuno after the match | The defeat is called complete; thanks are said; nobody reproaches, and nobody apologised at the end | Sawamura, Sugawara | i0069–i0079 |
+| HQ-G-0238 | Karasuno, coach | Not to go beyond the limit, but to raise it, by food among other things; mind and body are not two | Ukai | i0081 |
+| HQ-G-0239 | Shiratorizawa's coach and Hinata | A year of careful preparation after school, then two years at most | Washijō | i0107 |
+| HQ-G-0240 | Beach volleyball, as explained here | Pairs are formed and parted casually, sponsors belong to the single player; overhand sets are judged strictly; sides are changed every seven points | Katō; Oikawa and Hinata; a note | i0119, i0162, i0180 |
+| HQ-G-0241 | Oikawa and Hinata on sand | Each play prepares the next: stand, set within the other's reach, and use the second ball | Hinata, in thought; Oikawa by example | i0174, i0180–i0182 |
+| HQ-G-0242 | Gabriel and Gino | They challenge strangers, and the losers pay | By-name of the two | i0159, i0164, i0186 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0220 | What decides the last rally? | A save by Nozawa and a hit by Hoshiumi, by the drawing, i0042–i0044; a block of three, Azumane, i0070; no speaker names the missing men as the cause | Joint; no cause is stated for the match |
+| HQ-CD-0221 | Why does Tsukishima not hit? | A cramp, he himself, i0034; tired muscles, the commentator, i0034; that the height of the ball has to do with it is not said | Stated |
+| HQ-CD-0222 | Why does Sugawara name Yamaguchi? | Rotation and score, he himself, i0035; love of safety, rival | Stated; HQ-C-0014.v15 |
+| HQ-CD-0223 | Why does Tanaka score at 21–22? | He himself: “me, invincible”, i0021–i0022; Bokuto: a view seen once through a wall that had been split, i0023–i0024 | Open; the second is an onlooker's thought |
+| HQ-CD-0224 | Why does Washijō help Hinata? | Backbone and gifts other than physique, he himself, i0108; the fist of V41 i0087 repeated beside it; it costs him nothing, rival | Open; HQ-C-0060.v5 |
+| HQ-CD-0225 | How can Hinata go to Rio? | A wish of his first year, i0103 (V25 i0037); his grandfather's remark helps Ukai; the former pupil of Washijō, i0106; a year of work | Joint |
+| HQ-CD-0226 | Why did Oikawa become a setter and go to Argentina? | Blanco, who quietly brought an ace back, i0146–i0147; “I decided to learn from this man”, i0152 | Stated by him |
+| HQ-CD-0227 | What brings Hinata's voice back? | The game among strangers, i0132–i0134; the page gives no reason | Inferred |
+| HQ-CD-0228 | Why is volleyball fun for Oikawa again? | The answer about raising levels, the serve brought up, his own “I did it”, i0165, i0171–i0176 | Joint; the boxes say that fun comes of itself |
+
+### Moved out of the root view
+
+Text of the current view at the end of V41, replaced there under `HQ-TX-0042`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V41;
+- Situation: The quarter-finals follow the same afternoon (HQ-G-0204): Fukurōdani have beaten Mujinazaka of Ōita, whose points stand first, 25–23, 22–25, 22–25 (V38 i0117); against Kamomedai Karasuno have lost the first set, 20–25, and won the second, 25–22 (V39 i0109; V40 i0175), and lead 14–13 in the third when Hinata, with a fever of 39.1℃, is taken out and Narita goes in (V41 i0155, i0163–i0169); Itachiyama are through (V37 i0104). The semi-finals have a single centre court (HQ-G-0215). Two calendars print the year 2012; the printed dates of June conflict with it (HQ-T-0060).
+- Attack, Kamomedai: (V41 i0070–i0074; HQ-CD-0214). *Practised for long*:
+- Information: for V41 in HQ-E-1003; V40 i0015–i0017);
+- Selection: A player with a fever is taken out by the teacher (HQ-G-0232).
+- Kamomedai: Kamomedai with Hoshiumi, the present opponents, strong in the block,
+- Kamomedai, end: against Hinata a touch is enough (HQ-G-0230); both sides turn their order for the second set (HQ-G-0219).
+- Karasuno know: of which Kageyama, Sugawara and Sawamura had seen single signs (0316) ¦
+- Hinata knows: and that Hoshiumi sets when Suwa has passed (0314) ¦
+- Hinata does not know: that Washijō was envious of large bodies (0312) ¦ ¦ Kageyama ¦
+- Other schools know: Date Tech: both shifts and orders (0292, 0293, 0296) ¦
+- Reader: and, beside Saitō, Washijō's envy (0312) ¦
+- Open, questions: and [section 11 of the V41 reading](../readings/HQ_COL_V41_READING.md#11-exit-state). *The match with Kamomedai*: what becomes of the attack without Hinata; at whom three late blockers jump
+- Open, Hoshiumi: V41 i0054–i0056); whether Hoshiumi changes his look; whether the shifts aim at a man (HQ-CD-0203).
+- Open, Washijō: why Washijō refused Hinata and keeps him (HQ-CD-0120, HQ-CD-0219),
+- Causes: in V06 to V41 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0219 in the partitions).
+- HQ-AA-001: CLOSED for V01 to V41 (`HQ-TX-0001` to `HQ-TX-0041`)
+- HQ-AA-002: segmentation verified for V01 to V41;
+- Situation, December: In December Kageyama was at the camp of the national youth team, Tsukishima, invited, and Hinata, uninvited, at the camp of the prefecture's first-years; the practice match with Date Technical ended with four sets each (V26 i0067). On 5 January, in the first round of the national tournament in Tokyo, Karasuno beat Tsubakihara 25–23, 25–23 (V27 i0185); on the same day Nekoma beat Kiyokawa 29–27, 25–21 (V28 i0021–i0022) and Fukurōdani beat Eiwa 25–22, 25–21 (V28 i0043). On 6 January, in the second round,
+- Nekoma, zones: These go by numbered zones, also at the men beside him, so that receptions played well close his way (V35 i0092–i0104, i0118; HQ-G-0189 to HQ-G-0191; HQ-CD-0178); see also HQ-G-0192, HQ-G-0198 (the held-back jump, V36 i0030) and HQ-G-0199.
+- Open, Nekoma: *Left by the match with Nekoma*: whether Hinata has heard Kenma, and why he roars (HQ-CD-0188); whether the gap before Yaku was arranged (HQ-CD-0186); why Hinata hits out, why Kageyama sets him against three, and why Azumane hits out (HQ-CD-0179 to HQ-CD-0181); whether Kenma aimed the last ball of the first set and provoked the fault (HQ-CD-0173, HQ-CD-0174).
+- Attack, Nekoma: Against Nekoma Hinata runs straight from a reception and scores (V34 i0184–i0188; V35 i0019) and then not again; then he is given open sets and a full run-up (V35 i0176–i0185; HQ-CD-0182), which bring points above, off and past the block and match point (V36 i0008, i0018, i0037, i0174–i0179; V37 i0020–i0022; HQ-CD-0184, HQ-CD-0187).
+- Inarizaki: the last of the twins' quicks is blocked (V33 i0057–i0062); they ignore
+- Situation, Shiratorizawa: by 16–25, 31–29, 20–25, 29–27, 21–19 over Shiratorizawa (V21 i0167).
+- Attack, Kamomedai runs: twice in V41 his early run draws the block and Tanaka scores (i0098–i0104, i0120–i0123; the cases in HQ-C-0040.v15; HQ-CD-0197, HQ-CD-0200, HQ-CD-0215);
+
+The sign ¦ stands for the border of a table cell.

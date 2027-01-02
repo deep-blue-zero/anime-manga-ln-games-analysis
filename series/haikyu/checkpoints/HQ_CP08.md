@@ -2,7 +2,8 @@
 title: "Haikyu!! — Checkpoint 08, Colour Edition Volumes 36–40"
 artifact_id: HQ_CP08
 artifact_type: checkpoint
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: the table of reopened pages gave V40 i0062–i0077 as one range although i0068–i0069 were not opened; the range is divided, the totals were right; nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -67,7 +68,7 @@ The governing files were the [synthesis architecture](../HQ_SYNTHESIS_ARCHITECTU
 | V39 | `i0050–i0051`, `i0056–i0061` Q, `i0066–i0069`, `i0072–i0073`, `i0118–i0119` | Which name is given to whom (6.4); a childhood |
 | V39 | `i0074–i0077`, `i0084–i0085`, `i0142–i0143`, `i0164–i0169`, `i0180–i0187` | Claims; the letters to the marked man; Azumane from a won point to “a rotten deal” |
 | V40 | `i0010–i0011`, `i0014–i0017`, `i0078–i0079`, `i0100–i0103`, `i0106–i0107`, `i0120–i0121` | Seven claims, one of them given up |
-| V40 | `i0024–i0027`, `i0030–i0047` Q, `i0054–i0059`, `i0062–i0077`, `i0080–i0081`, `i0088–i0089`, `i0104–i0111` | Hirugami's youth; Azumane from block to decision, push and point; what Sugawara asks Kageyama |
+| V40 | `i0024–i0027`, `i0030–i0047` Q, `i0054–i0059`, `i0062–i0067`, `i0070–i0077`, `i0080–i0081`, `i0088–i0089`, `i0104–i0111` | Hirugami's youth; Azumane from block to decision, push and point; what Sugawara asks Kageyama |
 | V40 | `i0130–i0135`, `i0138–i0143`, `i0146–i0147`, `i0160–i0165`, `i0168–i0177` | The great jump in two tempos; the withdrawn arm and its source; the sign to the brother |
 | Earlier | V10 `i0154–i0157`; V27 `i0020–i0023`, `i0164–i0165`; V34 `i0060–i0063`, `i0144–i0145` | The older “little big ace”; a forecast of V27 (9); a side that Hinata calls no good (6.2); a “must” put into Azumane's mouth (4.1) |
 

@@ -82,3 +82,61 @@ Text of the current view at the end of V40, replaced there under `HQ-TX-0041`, w
 - HQ-VA-003: established for V01 to V40;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 42
+
+Arguments are in the [volume reading](../readings/HQ_COL_V42_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V42 unless marked V01 to V41.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0228 | i0021–i0022, i0065–i0066, i0107–i0108, i0189–i0190 | A sentence is cut by the turn of the page: “me / invincible”, “you losers of today” and the question, “none of my business” and the expectation, “everybody” and “you too” (extends HQ-VF-0220) | The turn carries the unexpected half | Serial habit; Sugawara's answer (i0035) and the landing of the last ball (i0047) come without a turn | 7 |
+| HQ-VF-0229 | i0043–i0047 | The last ball in slices: eyes of watchers, faces, hands, a dive, and only then the floor; the title of the chapter is printed when the ball has touched | The end is held back | None | 4.2; 7 |
+| HQ-VF-0230 | i0066–i0067 | The question “tomorrow, what will you be?” behind Hinata's head, his face on the facing page | A question to all is addressed by the picture to one | He cannot hear it | 3; 4.3 |
+| HQ-VF-0231 | i0098, i0103, i0107–i0108 | Years told in boxes over single pictures; a fist and a face of earlier volumes beside a new sentence | What the sentence passes over is supplied by the picture | That the fist means the same wish is an inference | 4.5; 9 |
+| HQ-VF-0232 | i0109–i0110 | A morning without words of explanation: beach, clock, kitchen, shelf, bed, table | The day is shown as a routine | None | 7 |
+| HQ-VF-0233 | i0192–i0194 | Hinata without a frame runs across small panels of his days, from page to page | What is trained in the panels appears as one run | No word says so | 4.9; 7 |
+| HQ-VF-0234 | i0138–i0141 | The photograph is received in Japan before the evening on which it was taken is told | The reader knows of the meeting's echo first | None | 4.7; 11 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0158 | i0021, i0031, i0040–i0041, i0047, i0078–i0079, i0154, i0169, i0175–i0177, i0185, i0197 | Balloons and boxes without a certain owner (HQ-D-0001) | Open or probable; list in section 6 of the reading | 6 |
+| HQ-VR-0159 | i0009, i0025, i0058, i0073, i0081, i0174, i0181, i0185 | Another word as the reading beside characters: “fellow”, “you”, “we”, “team”, “hitter”, “receiver” (extends HQ-VR-0155) | A selection; such readings occur throughout the series | 6 |
+| HQ-VR-0160 | i0117–i0135, i0141–i0198 | Portuguese and English printed with a small Japanese rendering; Hinata's lines with accent and mistakes, those of the natives without | The fluent Japanese hides how he speaks | 6 |
+| HQ-VR-0161 | i0062 | 「可哀想」 and 「カワイソウ」 in one sentence | An effect of the script that English cannot give | 4.3 |
+| HQ-VR-0162 | i0049–i0056 | After the last ball the sound lettering belongs to the hall, cheers, a whistle and applause, while the losers hardly speak | None | 7 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0107 | i0027, i0095, i0156–i0157 | Painted pages: the team on rubble behind its banner; Hinata in a cap on the beach; Kageyama and Hinata together, a meeting that the story does not contain | None | 7 |
+| HQ-VC-0108 | i0086–i0087, i0102–i0108, i0111–i0115, i0121–i0194 | Blue between the panels for what is past; white for the present of chapter 371 and for the morning of 2017 (i0109–i0110); on i0194 the blue runs out into white (extends HQ-VC-0106) | The sign separates past and present here and is no code for the series (i0053 of V41) | 7; 11 |
+| HQ-VC-0109 | i0147–i0151 (V17 i0029–i0030) | Blanco grey-haired and in green; in V17 the same man has dark hair and a dark shirt, and Oikawa's jacket another colour | The colouring is no evidence against the identity, which rests on words, room and occasion | 4.7; 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0207 | i0008 (V07 i0083; V08 i0107); i0073 (V01 i0089); i0076 (V08 i0140–i0141); i0103 (V25 i0037); i0177 (V01 i0005) | Sentences of earlier volumes return, the first in quotation marks, the others beside new words (extends HQ-VX-0202) | Takeda's condition of V08 is not repeated | 4.1; 4.4; 4.5; 4.8 |
+| HQ-VX-0208 | i0023–i0024 (V41 i0123); i0071 (V10 i0128–i0129); i0087 (V03 i0080–i0081); i0108 (V41 i0087) | Pictures of earlier volumes return, browned or small | Beside Bokuto the old picture shows an effect that only he names | 4.1; 4.4; 4.5 |
+| HQ-VX-0209 | i0151 (V17 i0029–i0030) | The words of an unnamed man return with name and face | The drawing has changed (HQ-VC-0109) | 4.7 |
+| HQ-VX-0210 | i0031, i0101, i0181, i0195–i0196 | A second grey or brown figure shows an earlier position of the same body, indoors as on sand (extends the line on pale second figures) | A weak proof that the hitter of the last match is deceived | 4.9; 7 |
+| HQ-VX-0211 | i0171, i0173, i0176 | “I did it” from Hinata, from Oikawa and from a child | For the earlier places of the verb no link is shown | 4.8; 6 |
+| HQ-VX-0212 | i0179–i0190 (V17 i0080, i0084; V21 i0185) | The chapter title “Declaration of War” for the third time | The two before had Ushijima as opponent or speaker; this one names no single opponent | 4.9 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V41, replaced there under `HQ-TX-0042`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V41;
+- Gutters, numbers: 0087 to 0103, 0106; HQ-VF-0129, 0136)
+- Gutters, cases: V40 (i0031–i0043, i0068, i0171–i0174) and V41 (i0013–i0015, i0027, i0109) ¦ No code:
+- Repeated picture, numbers: 0190 to 0193, 0196, 0200, 0202, 0203; HQ-VF-0111, 0166, 0176, 0185, 0198, 0213, 0218)
+- Repeated picture, cases: in V41 sentences of V21 and V24 beside Washijō (i0078, i0083) ¦
+- Sentence at a page turn: 0199, 0204, 0210, 0216, 0220, 0221) ¦ In every volume;
+- Lettering without tail, numbers: 0147 to 0149, 0151, 0154; HQ-VF-0104, 0182, 0191, 0209, 0211, 0217, 0226)
+- Lettering without tail, cases: a demand beside each of six players, V41 i0146–i0148 ¦
+- Second figure, numbers: 0161, 0166, 0186, 0195, 0199; HQ-VF-0190)
+- Second figure, cases: V39 (i0106, i0140–i0141) and V40 (i0048, i0101, i0127), and at V40 i0170 only his arm;
+- HQ-VA-001: V01 to V41 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V41 (`HQ-TX-0001` to `HQ-TX-0041`);
+- HQ-VA-003: established for V01 to V41;
+
+The sign ¦ stands for the border of a table cell.

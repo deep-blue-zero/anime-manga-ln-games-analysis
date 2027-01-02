@@ -131,3 +131,117 @@ Text of the current view at the end of V40, replaced there under `HQ-TX-0041`, w
 - HQ-EA-003: graded for V02 to V40 by
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 42
+
+Arguments are in the [volume reading](../readings/HQ_COL_V42_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V42 unless marked V01 to V41. Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2027-01-02.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-1004 | i0008–i0009 | STATEMENT | Kageyama: 「「うちのスパイカーはちゃんと皆強い」/ですよね?」 (“‘our hitters are all properly strong’ / isn't that so?”); Ukai: 「いつも率直で誰よりストイックな人間の言葉に/奮い立たないわけがない」 (“at the words of someone who is always frank and sterner with himself than anyone / one cannot but be stirred”) | 4.1; 9 |
+| HQ-E-1005 | i0015–i0016 | OBSERVATION, STATEMENT, THOUGHT | Three men up in time, and Narita is stopped; he is set again in the middle; Suwa: 「「鴎台のだれかがまた止めた」/そう言われる事が俺達の強さの証」 (“‘someone of Kamomedai has stopped it again’ / to be spoken of like that is the proof of our strength”) | 4.1; 9 |
+| HQ-E-1006 | i0019–i0020 | STATEMENT | Hinata explains the change of two players: three attackers, a higher block, the weak receiver covered | 4.1; 9 |
+| HQ-E-1007 | i0021–i0024 | OBSERVATION, THOUGHT, STATEMENT | 「ブロック3枚!」 (“three blockers!”); Tanaka: 「俺/無敵!!!!」 (“me / invincible!!!!”), and scores; Bokuto: 「一度分断された壁から見えた景色は/ブロックをブチ抜くイメージをくれる」 (“the view seen through a wall that has once been split / gives you the picture of smashing through the block”) | 4.1; 9 |
+| HQ-E-1008 | i0025, i0108 | STATEMENT | Washijō: 「自分が居ねえコートから/目ぇ逸らすんじゃねえぞ」 (“from a court you are not in / don't you turn your eyes away”), unheard; 「俺/以上に/日向翔陽に期待する人間が/居て/たまるか」 (“that there should be anyone / who expects more / of Hinata Shōyō / than I do: / I won't have it”), to Anabara and another man | 4.1; 4.5; 9 |
+| HQ-E-1009 | i0033–i0034 | OBSERVATION, STATEMENT | Four run up, the ball floats high and comes down unhit beside Tsukishima: 「すみません/攣っただけです」 (“sorry / it is only a cramp”); nobody reproaches him | 4.2; 9 |
+| HQ-E-1010 | i0034–i0035 | STATEMENT | Sugawara, before Ukai has said whom he will send: 「今のローテと点数なら山口だと思います/影山前衛なら俺上げて影山攻撃参加アリですけど今後衛だし」 (“with the present rotation and the score I think it is Yamaguchi / if Kageyama were in the front row I could set and Kageyama could join the attack, but now he is in the back”); 「学年なら、/関係無いんで。」 (“as for school years, / they have nothing to do with it.”) | 4.2; 9 |
+| HQ-E-1011 | i0038–i0047 | OBSERVATION | The last rally: all six of Karasuno touch the ball at least once; Nozawa saves from outside the court, Hoshiumi hits between the hands of the block, and the ball flies off Nishinoya's hand | 4.2 |
+| HQ-E-1012 | i0058–i0059 | STATEMENT | Kita: 「結果が全てで何の文句も無い」 (“the result is everything, and I have no complaint at all”); 「*筋肉*ならいっぱいつけてきた」 (“*muscle*, though, we have put on plenty”) | 3; 4.3 |
+| HQ-E-1013 | i0060–i0062 | STATEMENT | Udai: 「何かを諦めたわけじゃない」 (“has not given anything up”); Sakusa: 「可哀想と言われる事がカワイソウだ」 (“being called pitiable is what is pitiable”) | 3; 4.3 |
+| HQ-E-1014 | i0064–i0066 | STATEMENT | The man taken for Hibarida: 「*今日*/敗者の君たちよ」 (“you who *today* / are the losers”); 「明日は何者になる?」 (“tomorrow, what will you be?”) | 3; 4.3 |
+| HQ-E-1015 | i0069–i0070, i0078–i0079 | STATEMENT | Nishinoya claims the responsibility for the last ball, Azumane says that none of them could have got it; Sugawara: 「…終わったとき/誰も謝ってなくてよかった」 (“… when it was over / I was glad that nobody apologised”) | 4.4; 9 |
+| HQ-E-1016 | i0072–i0074 | STATEMENT | Sawamura: 「惜敗じゃねえ/完敗だ」 (“not a narrow defeat / a complete one”); Kageyama: 「…俺は/この烏野でもっと上へ行きたかったです」 (“… I / would have liked to go higher with this Karasuno”); Sugawara: 「でもお前からそれを聞けただけで/ここに来た意味がある」 (“but just to have heard that from you / gives meaning to having come here”) | 3; 4.4; 9 |
+| HQ-E-1017 | i0076–i0077 | STATEMENT | Takeda: 「負けは/今の力の認識であっても/弱さの証明ではない」 (“even if defeat / is a recognition of your present strength / it is no proof of weakness”) | 3; 4.4 |
+| HQ-E-1018 | i0070–i0071 | STATEMENT, OBSERVATION | Tsukishima cannot finish 「…僕は」 (“… I”), and wants to see the recording of Kamomedai's block; the old pictures do not show his brother | 4.4; 9 |
+| HQ-E-1019 | i0081 | STATEMENT | Ukai: 「限界を超えるんじゃなく/限界値を上げてこう」 (“not go beyond the limit / let us raise the limit itself”) | 4.4; 9 |
+| HQ-E-1020 | i0102–i0108 | STATEMENT, OBSERVATION | Hinata's wish to become able to do everything; Washijō, unasked: 「居る」 (“there is one”), 「まず卒業後1年念入りに準備をしろ/そしてその後/期限は2年だ」 (“first, after graduation, prepare yourself with care for a year / and after that / the limit is two years”); the fist of V41 i0087 beside 「…でも」 (“… but”) | 4.5; 9 |
+| HQ-E-1021 | i0112–i0114, i0116 | OBSERVATION, STATEMENT | Kageyama's serve brought up softly near the net; 「*またな*!/影山!」 (“*see you again*! / Kageyama!”), 「…ああ/*またな*」 (“… yeah / *see you again*”) | 4.5; 9 |
+| HQ-E-1022 | i0109–i0110, i0192–i0193 | OBSERVATION | Quiet by a timer, food, stretching, weights and sleep as parts of Hinata's days in Rio | 4.9; 9 |
+| HQ-E-1023 | i0119–i0121 | STATEMENT | Hinata's sheet for a partner: 「私はあなたを助けるためのプレーをします」 (“I play so as to help you”); pairs are formed and parted casually; Santana has little ambition | 4.6 |
+| HQ-E-1024 | i0125–i0130 | THOUGHT, OBSERVATION | Katō: 「砂の上の無力さは/培ってきた自分への信頼を揺らがせる」 (“helplessness on the sand / shakes the trust in oneself that one has built up”); 13–21, a purse gone, silence in the flat | 4.6 |
+| HQ-E-1025 | i0146–i0152 (V17 i0029–i0030) | STATEMENT, OBSERVATION | Oikawa of Blanco: 「エースをひっそり立て直して/あっさりコートを去って行った」 (“quietly put the ace back on his feet / and lightly left the court”); 「俺はこの人から学ぶって決めた」 (“I decided to learn from this man”); the words of the unnamed man of V17 come from Blanco | 4.7; 9 |
+| HQ-E-1026 | i0142, i0164 | STATEMENT | Hinata: he is in Rio for 「修行」 (“training”) on the beach, and trains with an indoor junior team as well | 3; 4.8 |
+| HQ-E-1027 | i0165 | STATEMENT | Oikawa asks whether it is not bitter to 「またレベル1から始める」 (“start again from level 1”); Hinata: 「できるようになるの/何回でも楽しいです」 (“becoming able to do it / is fun however often”), and stammers at the suspicion | 3; 4.8 |
+| HQ-E-1028 | i0170–i0173 | OBSERVATION, STATEMENT, THOUGHT | Hinata brings up Gabriel's serve, 「できたーっ!!!」 (“I did iiit!!!”), and scores from Oikawa's set; Oikawa, in thought: 「できた!」 (“I did it!”) | 4.8; 9 |
+| HQ-E-1029 | i0174 | THOUGHT | Hinata: 「いくら*俺の*手応えが良いトスだって/相手が打ち辛きゃ意味ない」 (“however good a set feels *to me* / it means nothing if the other finds it hard to hit”) | 4.8; 9 |
+| HQ-E-1030 | i0175–i0177 | Boxes | 「時々/楽しいは来てしまう」 (“at times / fun just comes”); 「バレーボールは楽しいと/忘れては/思い出す」 (“that volleyball is fun / I forget, / and then remember”); the definition of V01 i0005 with 「〝繋ぐ〟」 (“‘connecting’”) | 3; 4.8 |
+| HQ-E-1031 | i0161–i0163, i0180–i0186 | OBSERVATION | Hinata sets with care, is stopped twice and sets Oikawa for a point; who shouts the second “challenger” is most probably he | 4.8; 4.9; 9 |
+| HQ-E-1032 | i0183, i0198 | STATEMENT | Oikawa: 「相手に*どう見られてるか*も/計算に入れなきゃね」 (“*how you are being seen* by the other side / must be reckoned with too”); in the sketch he regrets it | 4.9 |
+| HQ-E-1033 | i0189–i0190 | STATEMENT | Oikawa: 「初心にかえったって感じ」 (“it feels as if I had gone back to the state of a beginner”); 「…俺は/*全員*倒す/覚悟しとけ!」 (“… I / will defeat *everybody* / be prepared!”) | 3; 4.9 |
+| HQ-E-1034 | i0195–i0197 | OBSERVATION | Hinata is drawn in two positions, brings up a hit made over his partner's block, is called by name, and scores | 4.9; 9 |
+| HQ-E-1035 | i0021–i0196 | OBSERVATION, count | Eleven calls with a name or a claim, listed in section 8 of the reading; in each the named or claiming player has the ball that is meant; none is given up, none treated as nothing | 8; 9 |
+
+Earlier pages reopened for these rows and for the reading: V01 i0005, i0089; V03 i0080, i0081; V07 i0083; V08 i0107, i0140, i0141; V10 i0128, i0129; V17 i0029, i0030, i0080, i0084; V20 i0085; V21 i0185; V24 i0041, i0056, i0061, i0169; V25 i0037; V31 i0103; V41 i0077, i0087, i0107, i0123, i0167; before the review also V20 i0086, i0142, i0179, V17 i0067, V24 i0066, V28 i0162, i0163 and V41 i0136, i0146. Other locators of earlier volumes in claim wordings are taken over from former versions and were not opened again.
+
+### Claims
+
+| ID | Wording | Confidence |
+|---|---|---|
+| HQ-C-0014.v15, dormant | Sugawara accepts Kageyama as first setter and uses openings in V13, V15, V17 and at the beginning of the fifth set of the final (V20 i0085–i0086, i0142, i0179), against a fear and a love of safety that he states himself. At 22–23 in the last set against Kamomedai, before Ukai has said whom he will send, he names Yamaguchi; as his reasons he gives rotation and score, says with which rotation he could have set while Kageyama attacked, and excludes the school year as a ground (V42 i0034–i0035). Rival: the same love of safety. Test: in an account of his own he gives another reason for this or for V15 than the team's advantage, or asks for a place against it. | high for the events, moderate for the team's advantage as his measure |
+| HQ-C-0060.v5, dormant | Washijō's wish to negate Hinata has a source in his own refusal at eighteen (V21 i0052–i0053, i0058, i0122–i0123). To Hinata he names another ground: without Kageyama he feels no value in him (V24 i0041). He keeps him as a ball collector, twice tells him to look, and excludes practice whatever effort he may show (V24 i0056, i0066, i0125); Saitō thinks that he is trying to change (V24 i0169). Asked by a colleague about Hinata, he is silent and then speaks of an overwhelming hunger for height, positive or negative, given “to us” in place of a physique (V25 i0063–i0064); he names no player, retracts nothing, and Hinata does not hear it. At Hinata's two points in V41 he says that he envied large bodies and had thought that one without the body must fight by something other than height (V41 i0077–i0080). The boxes oppose to the forty years of his refusal the ten years of his own playing, which cry “I too can do it” (V41 i0083–i0085). He smiles and clenches a fist (V41 i0077, i0087); both points come from Kageyama's sets. Rival for the source: his reasons as a coach suffice (V18 i0097; V19 i0068; V24 i0041), for a small hitter without that setter is worth less to him; the words of V25 may be a general reflection, and those of V41 show only what he enjoys. At a later camp of the first-years, which Hinata visits (his second year or later, an inference), he says unasked that he knows a teacher for beach volleyball in Rio, sets a year of preparation and a limit of two years, and tells Anabara and another man that nobody is to expect more of Hinata than he (V42 i0105–i0108). He does not say that the refusal was wrong; the help concerns another sport and no place in his team. Rival: help for a pupil of another school costs him nothing. Test: he takes a small player into his own team for other reasons than height, or calls his refusal a mistake. | high for the statements, for the envy and for the change of conduct, moderate for its connection with his own past, which the repeated fist suggests and no word states |
+
+The cases of HQ-C-0014.v14 that v15 names by volume only are kept with their pages in the [V26–V30 partition](HQ_CLAIM_EVIDENCE_V26_V30.md#checkpoint-06). No claim is new.
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0620 | HQ-C-0014.v14 → v15 | REVISED, and set dormant after his graduation (i0090–i0091); the test of v14 is touched and not met literally | Test of v14: “after V20 he lets an opening for his own attack pass although somebody else can set”. At i0035 the free place is that of a middle blocker, Ukai's alternative is not spoken, and the use that he names for himself is to set. But the case limits “uses the openings left to him”. New: the case itself, with his reasons and the ground he excludes; a rival that fits it, and a test that asks for his own account | HQ-E-1010 |
+| HQ-R-0621 | HQ-C-0060.v4 → v5 | REOPENED by its own condition, REVISED, dormant again; the first part of the test of v4 is not met, the sentence named in its second part ends | No further refusal and no reason for one is given. By v4, “if he admits or recommends such a player, the sentence that he takes back nothing ends”: he recommends Hinata to a teacher of another sport, and the sentence is struck. All evidence of v4 is kept. He names 「体格以外の素質」 (“gifts other than physique”, i0108), so that physique remains the thing lacking | HQ-E-1008, 1020 |
+| HQ-R-0622 | HQ-C-0039.v2, dormant | REOPENED; its condition, a further account of either, is met; its test, an account that gives a different cause, is not met; v2 kept, dormant again | Oikawa names a cause for having become a setter and for having gone on, José Blanco, who restored a failing ace and left. It is a cause of his choice and gives no other cause for the crisis of his school years. The unnamed speaker of V17 i0029–i0030 is Blanco by words, room and occasion. Blanco is also a counterpart to the claim: a setter who keeps touch with a hitter who has lost his form | HQ-E-1025 |
+| HQ-R-0623 | HQ-C-0018.v10 | PRESERVE; test not met | On sand, V42: the loudest joy is for a reception (i0171), the set is made with care (i0161, i0185), he hits and scores (i0173), and the last pages open with a reception (i0195–i0196). Two against two leaves no one a hitter only; the stated aim is the indoor game (i0142, i0164) | HQ-E-1026, 1028, 1031, 1034 |
+| HQ-R-0624 | HQ-C-0012.v17 | PRESERVE; test not met | i0033: a high floating ball in an attack by four, falling where Tsukishima jumps, later than the admission of V36. It is neither announced nor pressed, nobody asked for a lower one, and nobody comments; that the cramp has to do with the height is not said. It is not a ball in the sense of the claim | HQ-E-1009 |
+| HQ-R-0625 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0067.v2 | PRESERVE; tests not met | 0008: the last ball flies off Nishinoya's hand, and the cramp gives a point and costs Tsukishima his place for the rest of the match; nobody reproaches either, and neither loses his place for good. 0010: “see you again” (i0114), and the regret about “this Karasuno” (i0073), said to all and in Hinata's absence; no word of trust or of the quarrel between them. 0067: the old sentence about doing all alone stands beside the new one, and nobody shames him with it (i0073) | HQ-E-1009, 1015, 1016, 1021 |
+| HQ-R-0626 | HQ-C-0035.v15, HQ-C-0038.v5 | PRESERVE; tests not met | 0035: a frank word rouses hitters, where Ukai had taken such setters for swindlers (i0009); ease for the hitter is the whole of Hinata's thought (i0174); Blanco combines easy sets with an ace at his best (i0147). No demand is given up, nobody is blamed for an easy set. 0038: Hinata's correct explanation is of no use for the play (i0020) | HQ-E-1004, 1006, 1025, 1029 |
+| HQ-R-0627 | HQ-C-0040.v15, HQ-C-0047.v13 | PRESERVE; not decided | 0040: the pair's quick is not played in this volume; the simultaneous attack is run without Hinata and nobody hits; that his earlier runs still work is Bokuto's thought. 0047: no hit of his against a raised block from Kageyama's set; on sand two are stopped (i0163, i0180) and two score (i0173, i0197), and he names no aim | HQ-E-1007, 1009, 1028, 1031 |
+| HQ-R-0628 | HQ-C-0045.v6, HQ-C-0065.v6 | PRESERVE; tests not met | 0045: he wants to see the recording of a block, and gives no reason for belonging; no word between the brothers. 0065: for it, he brings up a hit made over his partner's block, without a call, after moving from a first position (i0195–i0196), two against two and years later; what he looks at is not said | HQ-E-1018, 1034 |
+| HQ-R-0629 | HQ-C-0048.v8 (settled) | STAYS SETTLED; condition not met | Eleven calls, in the match and on sand; none given up, none treated as nothing | HQ-E-1035 |
+| HQ-R-0630 | Dormant HQ-C-0033.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0058.v5, 0062.v3, 0063.v2, 0072.v3 | PRESERVE as dormant; no test met | 0033: a selection by play, with the year excluded as a ground; no stronger player is set aside (i0035). 0043: a decision about the time after school is shown for Kita of Inarizaki (i0058), none for Karasuno's four. 0054: Udai's way of scoring is not described. 0058: Sugawara names the case in which he would be useful and the one in which not; he was not asked aloud and does not refuse (i0035). 0072: Kenma comes as a friend (i0014) and says nothing about playing. For 0041, 0056, 0062 and 0063 no page was found that meets a condition | HQ-E-1010, 1012, 1013 |
+| HQ-R-0631 | HQ-C-0051.v1 (settled), HQ-C-0057.v7, HQ-C-0059.v3 (closed) | Stay settled and closed | No page was found that meets a condition | None |
+| HQ-R-0632 | Two proposals without a number: that who speaks of the defeat grants the result first and then names something particular; that Oikawa measures a set by the hitter's next action | NOT ENTERED | The first holds strictly for two speakers of one volume (i0058–i0059, i0072); the second belongs to HQ-C-0035 | HQ-E-1012, 1016, 1028 |
+| HQ-R-0633 | Questions left by V41 and by checkpoint 08 | ANSWERED IN PART | Answered: the set is lost, 23–25; without Hinata, Tanaka scores against three blockers (i0021–i0024). In part: Hinata acts on Takeda's demand by care for food, sleep and body, and nobody recalls the sentence; Washijō's wish has a consequence outside his school; the man with the telephone at V41 i0167 is Oikawa. Not taken up: what caused the fever; for what Hoshiumi waits; whether the shifts aim at a man. Section 11 of the reading | HQ-E-1007, 1020, 1022 |
+
+Propagation: the root view gives HQ-C-0014.v15 and HQ-C-0060.v5 among the dormant claims. HQ-DEP-0031 takes the place of HQ-DEP-0030.
+
+### Disputes
+
+HQ-D-0001: new open or probable cases are i0021, i0031, i0040–i0041, i0047, i0154, i0177 and i0185 (HQ-VR-0158). HQ-D-0005, Hinata as partner or as instrument: on the beach he offers himself as means for another (i0119), and with Oikawa the roles change from ball to ball (i0181, i0184–i0185); neither concerns Kageyama, and the dispute stays open. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal) and judged by their frozen wording. Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0207 | Without Hinata, Kamomedai's block is drawn or named as better arranged against Karasuno's hitters than at 12–12 and 13–13 | Narita's running or another means does the same work | Supported by the frozen sign, blocks in time: three men at i0015, i0021 and i0032; Karasuno's hitters are not again shown free or against a late block. Nobody says that the block stands better than before, and points are scored against it all the same |
+| HQ-F-0208 | Narita is set at least once in the rest of the set and hits | He is used as a runner only | Supported: i0015, i0016 |
+| HQ-F-0209 | The end of the match is explained on the page by something other than Hinata's absence alone | None was frozen | Supported, weakly: a save and a hit are shown (i0042–i0044) and Sawamura says “a complete one” (i0072), but no speaker explains the end |
+| HQ-F-0210 | Takeda's sentence is taken up again by word or by shown conduct of Hinata's | None was frozen | Supported by conduct: i0109–i0110, i0192–i0193. The sentence is not recalled, and Ukai's lesson (i0081) is as good a source |
+| HQ-F-0211 | One of Karasuno's third-years speaks of the end of their time in the club | None was frozen | Not met. Nearest: “if you do not win, it ends there” (i0074), a general sentence; Sawamura's search for a parting word (i0088); the title without a speaker (i0047) |
+| HQ-F-0212 | Kageyama says to Hinata nothing about having noticed the signs | None was frozen | Supported; no such line was found |
+
+### Moved out of the root view
+
+Text of the current view at the end of V41, replaced there under `HQ-TX-0042`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V41;
+- Numbers of claims: Twelve claims are live and eleven dormant.
+- Where the full wordings stand: for HQ-C-0040.v15, HQ-C-0047.v13 and HQ-C-0060.v4 in the [V41–V45 partition]
+- HQ-C-0012: the last with the admission “overdid it” after the point (V36 i0138; compare V32 i0095–i0097). Rival:
+- HQ-C-0014: ¦ HQ-C-0014.v14 ¦ Sugawara accepts Kageyama as first setter and uses the openings left to him, in V13, V15, V17 and at the beginning of the fifth set of the final (V20 i0085–i0086, i0142, i0179), against a fear and a love of safety that he states himself. Rival: loyalty more than the wish to play. Test: after V20 he lets an opening for his own attack pass although somebody else can set, or gives another account of V15. ¦ high for the events, low to moderate for a common plan ¦ ¦ HQ-C-0018.v10 ¦
+- Dormant, number: **Dormant.** Eleven claims whose
+- Dormant, place of the wordings: in the V41–V45 partition for HQ-C-0060, in the V31–V35 partition
+- HQ-C-0039: reopens on a further account of either. Test: a further account of either that gives a different cause. HQ-C-0041.v2,
+- HQ-C-0060: HQ-C-0060.v4, Washijō's wish to negate Hinata, its source in his own refusal at eighteen, and the envy of large bodies that he names himself (V41 i0077–i0080), reopens when he judges Hinata or another small player again. Test: He gives a reason again for refusing Hinata or another small player: if it names neither height nor his own years as a player, the connection is withdrawn; if it names one of them, the confidence in it rises. Apart from that, if he admits or recommends such a player, the sentence that he takes back nothing ends.
+- HQ-C-0048: and a serve without a call is spoilt between two (i0079; HQ-R-0612).
+- Proposals: 0587, 0600, 0618).
+- HQ-D-0001: the cases of V19 to V41 are listed in the partitions, last V41 i0032, i0035, i0052, i0062–i0063, i0135, i0148;
+- HQ-D-0005: and Hinata would like the name of decoy but will not think himself one (i0107, i0110).
+- Forecasts: HQ-F-0001 to HQ-F-0206 are closed
+- Questions: **Questions for V42 and after.** In [section 9 of checkpoint 08](../checkpoints/HQ_CP08.md#9-open-debts-and-questions), beside the eight of [section 11 of the V41 reading](../readings/HQ_COL_V41_READING.md#11-exit-state), which also says what became of those of V40;
+- HQ-EA-001: admitted for V01 to V41 only ¦ CLOSED for each volume on acceptance of `HQ-TX-0001` to `HQ-TX-0041`;
+- HQ-EA-003: graded for V02 to V41 by
+
+The sign ¦ stands for the border of a table cell.

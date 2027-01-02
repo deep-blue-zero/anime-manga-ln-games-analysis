@@ -334,7 +334,8 @@ Arguments are in [checkpoint 08](../checkpoints/HQ_CP08.md); section numbers bel
 | Remaining limits | HQ-D-0001 to 0003, 0005, 0006 and 0008 open; HQ-DEP-0016 and HQ-DEP-0029. The match with Kamomedai is unfinished, before its third set |
 | Review | ACCEPTED |
 | Verdict received | 2027-01-02, ACCEPT_WITH_LISTED_FIXES: 57 fixes, three major findings and the rest minor. The major ones concern HQ-C-0040.v14, whose list of rallies lacked four and contained one that Azumane set, and whose test a broad run had already met in its first half (V39 i0142); the eye at V36 i0099, in which a hand is drawn; and Udai's reasons for stopping, given at V38 i0148 and called missing in five later places (HQ-R-0608). The count for HQ-C-0048 is settled as sixteen near, five doubtful, two with nobody who could play the ball. Author and reviewer differed on the trigger of HQ-C-0072.v3 at V38 i0023; the frozen wording decides for the reviewer, and the interpretation does not change. The reviewer read the differences of three root registers in full and sampled the other three. The coordinator opened V36 i0099, V38 i0023 and i0148, V39 i0022 and i0142 and V40 i0104, which bear the reviewer out, and entered all fixes |
-| Next operation | Independent review; the coordinator sets the disposition; then HQ-COL-V41 |
+| Next operation | HQ-COL-V41, after the accepting verdict above |
+| Correction after acceptance | 2027-01-02, checkpoint 08 version 1.1: the table of reopened pages in section 1 had joined V40 i0062–i0067 and i0070–i0077 into one range. The tool log shows 154 pairs of facing pages, 308 images, 292 of them in the block; i0068–i0069 were not among them. The totals stand |
 
 ### Character and specialist qualification
 
