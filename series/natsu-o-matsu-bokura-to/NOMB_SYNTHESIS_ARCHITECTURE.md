@@ -4,7 +4,7 @@ series: natsu-o-matsu-bokura-to
 artifact_id: NOMB_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: NOMB-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL one-lane single-volume prose-novel longitudinal architecture and derived-use contract"
 source_boundary: "Japanese single-volume prose novel (V01) metadata verified from the 2026-12-26 Calibre import and Drive propagation manifests; no narrative admission or inspection"
@@ -117,7 +117,7 @@ Production order: unit mapping and owner unit decision → source binding and au
 |---|---|
 | Bootstrap | Source-specific pair, controls and schemas; CLOSED, no run |
 | Unit mapping | Spine and printed part/chapter map verified; proposed unit boundaries recorded; owner unit decision before admission |
-| Admission | Exact witness and ordered spine map, owner-defined unit, adequate Japanese text route with ruby, owner scope and OPEN state |
+| Admission | Exact witness and ordered spine map, owner-defined unit, adequate Japanese text route with ruby, adequate STILL_IMAGE route for the cover, any illustrations and any image-rendered text, owner scope and OPEN state |
 | Unit completion | Full causal, narrational and counterreading prose, section coverage, required updates, owner flags raised where the sensitive-content gate applies, and exit freeze |
 | First-unit architecture review | Author and label from apparatus, genre, narrative mode and narrator, chapter grammar of the locator, ruby handling and paratext classes checked against unit 01; investigation, world-state and remains-handling homes confirmed, revised or retired with a recorded reason; unit boundaries for the remainder confirmed |
 | Sequential completion | Actual authorized coverage of every owner-defined unit; the single supplied volume is not a claim about sequels or related works |
@@ -157,6 +157,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2027-01-02 | INITIAL one-lane single-volume prose-novel architecture; owner-defined sub-volume units; narration and disclosure mandatory; investigation, world-state and remains-handling homes conditional on first-unit review; age, consent and sensitive-content gate binding on every role; adaptations and outside summaries excluded; no narrative claims |
+| 1.1 | 2027-01-02 | Admission gate names the STILL_IMAGE route beside Japanese TEXT with ruby, matching the principal's inspection route; media recorded as LIGHT_NOVEL from the publisher's catalog (NOMB-SRC-E02); lock CLOSED and all other gates unchanged |
 
 ## 9. Execution and retrieval
 

@@ -23,7 +23,7 @@ The source is one Japanese prose novel, 夏を待つぼくらと、宇宙飛行�
 
 This method analyzes the supplied volume. It does not import any adaptation, translation, magazine or web publication, outside synopsis, review, wiki, interview or reading guide, whether or not such material exists. An analyst who has met the work or descriptions of it elsewhere discloses that exposure before each unit and tests the reading against it as a contamination risk, not as evidence. The Drive's romanized title is a routing label; it is not supplied text and cannot establish Japanese wording, names or readings.
 
-The [architecture](NOMB_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic novel method](../../governance/analytical-methods/GENERIC_NOVEL_ANALYTICAL_METHOD.md). All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, a bound witness, verified Japanese TEXT access that preserves ruby, and consistent OPEN state.
+The [architecture](NOMB_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic novel method](../../governance/analytical-methods/GENERIC_NOVEL_ANALYTICAL_METHOD.md). All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, a bound witness, verified Japanese TEXT access that preserves ruby, verified STILL_IMAGE access for the cover, any illustrations and any image-rendered text, and consistent OPEN state.
 
 ## What the title does and does not establish
 
