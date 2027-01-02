@@ -314,12 +314,41 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `railgun-reviewed-chapters`: MANGA CHAPTER V09_CH059, V09_CH060, V10_CH068; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v07-v09` — Dolly: separation from her friend, collapse during play, institutional confirmation that she is a clone, and her kanji-free register. Claim and form register V07-V09, rows RG-C583, RG-C588, RG-C590, RG-F355, RG-F361, RG-F362.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Dolly: longevity-trial and clone-network purposes as later disclosed. Active claim and form register (V10), rows RG-C652.](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Dolly: longevity-trial and clone-network purposes as later disclosed. Claim and form register archive V10-V12 (V10 rows), rows RG-C652.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
   - [`reading-v09-ch059` — Dolly in the childhood flashback: rejection of the newcomer, terror at exposure, apology, account of her lost friend and joy at the impersonator](../../series/a-certain-scientific-railgun/readings/RG_V09_CH059_DEEP_READING.md#23-track-3--solid-black-childhood-flashback-%E8%BF%BD%E6%86%B6-%E7%9C%9F%E6%A1%91%E5%90%9B-test-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%86%E3%83%AA%E3%82%A2-%E8%A8%88%E7%94%BB-0%E5%8F%B7%E3%83%89%E3%83%AA%E3%83%BC--the-%E3%81%BF%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93-twist-169p3180p5)
   - [`reading-v09-ch060` — Dolly in the childhood flashback: play, attachment, scent-based discernment with chosen silence, collapse and farewell](../../series/a-certain-scientific-railgun/readings/RG_V09_CH060_DEEP_READING.md#21-track-1--childhood-flashback-%E8%BF%BD%E6%86%B6-play-olfactory-discernment-%E9%81%8B%E7%97%B4-slapstick--%E3%83%89%E3%83%AA%E3%83%BCs-farewell-183200)
   - [`reading-v10-ch068` — Dolly as seen with Kouzaku Mitori: hiragana and scent vocabulary and unconditional affection; most of the section concerns Mitori and others](../../series/a-certain-scientific-railgun/readings/RG_V10_CH068_DEEP_READING.md#4-character--directed-relationship-architecture-201228)
   - [`state-v07-v09` — Dolly: confinement, kana-only speech, loss of her only friend, discernment of the impersonation by scent, and farewell. State ledger V07-V09, rows RG-S461, RG-S465, RG-S470.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-v10` — Dolly: the two experimental functions later disclosed for her and the transfer of her memories to a second clone. Active state ledger (V10), rows RG-S528.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-v10` — Dolly: the two experimental functions later disclosed for her and the transfer of her memories to a second clone. State ledger archive V10-V12 (V10 rows), rows RG-S528.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+
+<a id="doppelganger"></a>
+
+### Doppelgänger
+
+- Entity ID: `a-certain:doppelganger`
+- Entity aliases:
+  - Doppelgänger (en, TRANSLATION) — German-derived English word corresponding to the katakana; not a verified official form.
+  - ドッペルゲンガー (ja, ORIGINAL_SCRIPT) — Name as printed from V12_CH087 (state row RG-S659); earlier she is an unnamed mechanical Kuriba-model.
+  - Dopperugengā (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:doppelganger@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V12_CH086, V12_CH087, V12_CH088, V13_CH089, V13_CH090, V13_CH091, V13_CH092, V13_CH093, V13_CH094, V13_CH095, V13_CH096; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v11-v12` — Doppelgänger claim and form rows, V11-V12: RG-C775.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Doppelgänger claim and form rows, V13-V15: RG-C816.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`reading-v13-ch089-23` — Doppelgänger: assimilation, technique mimicry and deliberate release of opponents](../../series/a-certain-scientific-railgun/readings/RG_V13_CH089_DEEP_READING.md#23-track-c--%E3%83%89%E3%83%83%E3%83%9A%E3%83%AB%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BC-vs-%E5%B1%8D%E5%96%B0%E9%83%A8%E9%9A%8A-inorganic-assimilation-technique-mimicry--strategic-release-1721-31p440)
+  - [`reading-v13-ch092-51` — Doppelgänger: combat register and directed confrontation with Mikoto](../../series/a-certain-scientific-railgun/readings/RG_V13_CH092_DEEP_READING.md#51-directed-relationships--psychological-movement-observation--inference)
+  - [`state-v11-v12` — Doppelgänger state rows, V11-V12: RG-S653, RG-S659, RG-S668.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Doppelgänger state rows, V13-V15: RG-S677, RG-S686, RG-S689, RG-S697, RG-S701, RG-S710, RG-S714, RG-S726.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="fremea-seiverun"></a>
 
@@ -433,13 +462,15 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - フレンダ (ja, ORIGINAL_SCRIPT) — Name as printed (first at V05_CH028); no surname is printed in the reviewed chapters.
   - Frenda (ja-latn, TRANSLITERATION) — Latin rendering of the katakana name; not verified as an official spelling.
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V05_CH026, V05_CH027, V05_CH028, V05_CH030; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V05_CH026, V05_CH027, V05_CH028, V05_CH030, V12_CH080, V12_CH081, V12_CH082, V12_CH083; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
+  - [`claims-form-v11-v12` — Frenda Seiverun claim and form rows, V11-V12: RG-C730, RG-C726, RG-C749.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
   - [`reading-v05-ch026` — The then-unnamed beret girl: stakeout habits, theatrical lethality, comic outrage and recovery of composure](../../series/a-certain-scientific-railgun/readings/RG_V05_CH026_DEEP_READING.md#4-character-ordinary-life--directed-relationship-deltas-a---b-vs-b---a)
   - [`reading-v05-ch027` — The then-unnamed beret girl: mercenary glee, moral contradiction between indifference and relish, refusal of mutual death and shifting stance toward Mikoto](../../series/a-certain-scientific-railgun/readings/RG_V05_CH027_DEEP_READING.md#4-character-ordinary-life--directed-relationship-deltas-a---b-vs-b---a)
   - [`reading-v05-ch028` — Frenda: instant sell-out attempt under fear, deflation under a pay-cut threat, borrowed swagger and relations with her squad](../../series/a-certain-scientific-railgun/readings/RG_V05_CH028_DEEP_READING.md#4-character-ordinary-life--directed-relationship-deltas-a---b-vs-b---a)
   - [`reading-v05-ch030` — Frenda: tender wish for Takitsubo to find another place to belong, forgetfulness and fear of Mugino](../../series/a-certain-scientific-railgun/readings/RG_V05_CH030_DEEP_READING.md#4-character-ordinary-life--directed-relationship-deltas-a---b-vs-b---a)
   - [`state-v04-v06` — Frenda: bounty motive, lethal trap tactics, self-preservation limit, capitulation under threat, squad relations and concern for Takitsubo. State ledger V04-V06, rows RG-S201, RG-S208, RG-S215, RG-S220, RG-S233, RG-S237.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
+  - [`state-v11-v12` — Frenda Seiverun state rows, V11-V12: RG-S610, RG-S611, RG-S616, RG-S625, RG-S626, RG-S631.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
 
 <a id="hanagai"></a>
 
@@ -881,7 +912,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`claims-form-v01-v03` — Kamijou: emphasis-dot exchanges and vocal bluff in his dealings with Mikoto. Claim and form register V01-V03, rows RG-F038, RG-F046.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V01_V03.md)
   - [`claims-form-v04-v06` — Kamijou: memory blank, first diegetic naming, inverted falsification theorem and end of charitable doubt about Accelerator. Claim and form register V04-V06, rows RG-C315, RG-C353, RG-C364, RG-C376, RG-C377, RG-C385.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V04_V06.md)
   - [`claims-form-v07-v09` — Kamijou: festival encounters, care for the lent charm and convergence on the crisis. Claim and form register V07-V09, rows RG-C480, RG-C566, RG-C593, RG-C602.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Kamijou: collective-reform statement rejecting violent purge, sole emphasis-dot metaphor and register echo with Sogiita. Active claim and form register (V10), rows RG-C646, RG-F389, RG-F408.](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Kamijou: collective-reform statement rejecting violent purge, sole emphasis-dot metaphor and register echo with Sogiita. Claim and form register archive V10-V12 (V10 rows), rows RG-C646, RG-F389, RG-F408.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
   - [`reading-v01-ch003` — The boy from the cash card: household finances, non-violent bluff, right-hand observations and refusal to strike](../../series/a-certain-scientific-railgun/readings/RG_V01_CH003_DEEP_READING.md#52-spiky-haired-boy--cash-card-%E3%83%88%E3%82%A6%E3%83%9E-75-strictly-quarantined-partial-identity)
   - [`reading-v01-ch005` — Kamijou: rescue conduct and refusal of credit, separating paratext from diegesis](../../series/a-certain-scientific-railgun/readings/RG_V01_CH005_DEEP_READING.md#52-kamijou-touma-%E4%B8%8A%E6%9D%A1%E5%BD%93%E9%BA%BB-paratext-only-name-at-115-diegetically-unnamed)
   - [`reading-v01-ch007` — Kamijou: threat calibration, protective intent toward the thugs, non-violent de-escalation and bodily cost](../../series/a-certain-scientific-railgun/readings/RG_V01_CH007_DEEP_READING.md#5-monograph-supporting-ordinary-life--behavioral-evidence)
@@ -896,7 +927,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-v01-v03` — Kamijou (named only in paratext at this stage): household habits, stepping into harassment, refusal to hit, refusal of credit and relations with Mikoto. State ledger V01-V03, rows RG-S025, RG-S027, RG-S038, RG-S040, RG-S050, RG-S053, RG-S060.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V01_V03.md)
   - [`state-v04-v06` — Kamijou: memory gap, intervention on the bridge, refusal to fight Mikoto, falsification argument, defense of the Sister and the yard fight. State ledger V04-V06, rows RG-S242, RG-S246, RG-S252, RG-S266, RG-S271, RG-S274, RG-S278, RG-S280, RG-S286, RG-S288, RG-S295.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-v07-v09` — Kamijou: rising from collapse, absolution of Mikoto in hospital, everyday encounters, the lent charm and the rescue sprint. State ledger V07-V09, rows RG-S297, RG-S304, RG-S307, RG-S312, RG-S369, RG-S449, RG-S468, RG-S476.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-v10` — Kamijou: plaza intervention, admitted limits, alliance with Sogiita, collective-reform position and closing-night reconciliation. Active state ledger (V10), rows RG-S484, RG-S489, RG-S498, RG-S509, RG-S519, RG-S536.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-v10` — Kamijou: plaza intervention, admitted limits, alliance with Sogiita, collective-reform position and closing-night reconciliation. State ledger archive V10-V12 (V10 rows), rows RG-S484, RG-S489, RG-S498, RG-S509, RG-S519, RG-S536.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
 
 <a id="kawazakana"></a>
 
@@ -947,12 +978,12 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `railgun-reviewed-chapters`: MANGA CHAPTER V09_CH055, V09_CH056, V09_CH058, V09_CH061, V10_CH062, V10_CH064, V10_CH065, V10_CH066, V10_CH068; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v07-v09` — Kihara Gensei: prior knowledge withheld from a subordinate, decoy trap exploiting telepathy and the hijack method. Claim and form register V07-V09, rows RG-C552, RG-C570, RG-C599.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Kihara Gensei: modelled and unanticipated factors, his tunnel vision, collapse and register. Active claim and form register (V10), rows RG-C629, RG-C639, RG-F375.](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Kihara Gensei: modelled and unanticipated factors, his tunnel vision, collapse and register. Claim and form register archive V10-V12 (V10 rows), rows RG-C629, RG-C639, RG-F375.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
   - [`reading-v09-ch061` — Kihara Gensei: soft academic diction and genial smiles that snap into fascination and predatory glee](../../series/a-certain-scientific-railgun/readings/RG_V09_CH061_DEEP_READING.md#51-character--interpersonal-micro-dynamics)
   - [`reading-v10-ch064` — Kihara Gensei: gentle register wrapping abduction and catastrophe, and scientism about acceptable sacrifice](../../series/a-certain-scientific-railgun/readings/RG_V10_CH064_DEEP_READING.md#3-character-register--relational-dynamics-5379)
   - [`reading-v10-ch065` — Kihara Gensei: avuncular and literary register, feigned agony, cold reading and blind spots](../../series/a-certain-scientific-railgun/readings/RG_V10_CH065_DEEP_READING.md#3-character-register--relational-dynamics-81150)
   - [`state-v07-v09` — Kihara Gensei: attributed institutional record, first live appearance with compartmentalized handling of a subordinate, and the takeover operation. State ledger V07-V09, rows RG-S428, RG-S436, RG-S474.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-v10` — Kihara Gensei: conduct of the experiment, stated indifference to destroying the city, feints, lucid concession and earlier supervision. Active state ledger (V10), rows RG-S482, RG-S496, RG-S504, RG-S514, RG-S529.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-v10` — Kihara Gensei: conduct of the experiment, stated indifference to destroying the city, feints, lucid concession and earlier supervision. State ledger archive V10-V12 (V10 rows), rows RG-S482, RG-S496, RG-S504, RG-S514, RG-S529.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
 
 <a id="kihara-nokan"></a>
 
@@ -1034,6 +1065,21 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`study-voice-v03` — Kinuhata dropping the suffix for Mugino and the development of address between her and Frenda](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE.md#what-one-person-can-ask-of-another) — **active provisional authority**
   - [`study-voice-v07` — Kinuhata's changes of address, the emphatic surname in the car and the quarrel over small talk and reading](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-privilege-of-being-corrected) — **active provisional authority**
 
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:kinuhata-saiai@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - 絹旗 (ja, ALTERNATIVE) — Railgun prints the surname with the ruby きぬはた (state row RG-S597); the given name comes from the entity record, not this manga.
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V11_CH077, V11_CH078, V11_CH079; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v11-v12` — Kinuhata Saiai claim and form rows, V11-V12: RG-C709, RG-C712.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`state-v11-v12` — Kinuhata Saiai state rows, V11-V12: RG-S594, RG-S597, RG-S599, RG-S600, RG-S606, RG-S607.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+
 <a id="kiyama-harumi"></a>
 
 ### Kiyama Harumi
@@ -1084,15 +1130,43 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V07_CH040, V07_CH041, V07_CH044, V08_CH046, V08_CH049, V08_CH050, V10_CH069; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V07_CH040, V07_CH041, V07_CH044, V08_CH046, V08_CH049, V08_CH050, V10_CH069, V14_CH100, V14_CH101; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v07-v09` — Kongou: correction of a misapplied family precept, deductions under mind-control risk and her aristocratic register. Claim and form register V07-V09, rows RG-C425, RG-C495, RG-C500, RG-C503, RG-F217, RG-F218, RG-F223, RG-F295.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Kongou: reversal from boastful isolation to belonging. Active claim and form register (V10), rows RG-C658.](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Kongou: reversal from boastful isolation to belonging. Claim and form register archive V10-V12 (V10 rows), rows RG-C658.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
   - [`reading-v07-ch041` — Kongou: childhood condescension, ego collapse, friendship with Mikoto and cancellation of her own faction](../../series/a-certain-scientific-railgun/readings/RG_V07_CH041_DEEP_READING.md#2-scene-by-scene-movement-analysis)
   - [`reading-v08-ch049` — Kongou: earned mutual trust with Mikoto and refusal to be trusted on verbal report alone](../../series/a-certain-scientific-railgun/readings/RG_V08_CH049_DEEP_READING.md#3-institutional-dynamics-ordinary-life-texture--directed-relationship-matrix)
   - [`reading-v08-ch050` — Kongou: non-transactional loyalty, sacrifice for the kitten and invariant polite grammar under assault](../../series/a-certain-scientific-railgun/readings/RG_V08_CH050_DEEP_READING.md#5-rigorous-3d-so3-hand-chirality-audit-non-anatomical-continuity-relationships-register--zero-romance-audit)
   - [`state-v07-v09` — Kongou: loneliness behind pride, friendship with Mikoto, self-correction, ability use, investigation and self-sacrifice to shield a kitten. State ledger V07-V09, rows RG-S315, RG-S320, RG-S322, RG-S327, RG-S348, RG-S353, RG-S364, RG-S383, RG-S389.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-v10` — Kongou: hospital reflection rejecting regret and crediting others for her change. Active state ledger (V10), rows RG-S533.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-v10` — Kongou: hospital reflection rejecting regret and crediting others for her change. State ledger archive V10-V12 (V10 rows), rows RG-S533.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Kongō Mitsuko state rows, V13-V15: RG-S748, RG-S752, RG-S755.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
+
+<a id="kuriba-ryouko"></a>
+
+### Kuriba Ryōko
+
+- Entity ID: `a-certain:kuriba-ryouko`
+- Entity aliases:
+  - 操歯涼子 (ja, ORIGINAL_SCRIPT) — Name as printed with the ruby くりばりょうこ recorded in the V12_CH085 reading and state row RG-S644.
+  - Kuriba Ryōko (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:kuriba-ryouko@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V12_CH085, V12_CH087, V12_CH088, V13_CH089, V13_CH092, V13_CH093, V13_CH095, V13_CH096; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v11-v12` — Kuriba Ryōko claim and form rows, V11-V12: RG-C776.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Kuriba Ryōko claim and form rows, V13-V15: RG-C789, RG-C818, RG-C826.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`reading-v13-ch089-21` — Kuriba Ryōko: maternal motive, voluntary self-experimentation and guarded trust](../../series/a-certain-scientific-railgun/readings/RG_V13_CH089_DEEP_READING.md#21-track-a--%E6%93%8D%E6%AD%AF%E6%B6%BC%E5%AD%90s-maternal-catalyst-%E9%A3%9F%E8%9C%82%E6%93%8D%E7%A5%88s-covert-memory-read-two-month-statistical-horizon--%E7%BE%8E%E7%90%B4s-privacy-preserving-repair-56-814p5)
+  - [`state-v11-v12` — Kuriba Ryōko state rows, V11-V12: RG-S644, RG-S661, RG-S666.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Kuriba Ryōko state rows, V13-V15: RG-S674, RG-S699, RG-S703, RG-S716, RG-S725, RG-S727.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="kozaku-mitori"></a>
 
@@ -1138,16 +1212,20 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V09_CH056, V09_CH058, V09_CH059, V10_CH062, V10_CH065, V10_CH066, V10_CH068, V10_CH070; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V09_CH056, V09_CH058, V09_CH059, V10_CH062, V10_CH065, V10_CH066, V10_CH068, V10_CH070, V12_CH086, V14_CH099, V14_CH102, V14_CH103, V14_CH106; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v07-v09` — Kouzaku Mitori: institutional record, broker betrayal and retreat from a bluff. Claim and form register V07-V09, rows RG-C559, RG-C577, RG-C578.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Kouzaku Mitori: subordinate bargain, personal vengeance motive and confirmed childhood friendship. Active claim and form register (V10), rows RG-C607, RG-C632, RG-C650.](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Kouzaku Mitori: subordinate bargain, personal vengeance motive and confirmed childhood friendship. Claim and form register archive V10-V12 (V10 rows), rows RG-C607, RG-C632, RG-C650.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v11-v12` — Kōzaku Mitori claim and form rows, V11-V12: RG-C766.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Kōzaku Mitori claim and form rows, V13-V15: RG-C878, RG-C904.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
   - [`reading-v10-ch065` — Kouzaku Mitori: four-phase unravelling from irritated slang to grief, vengeance and shock](../../series/a-certain-scientific-railgun/readings/RG_V10_CH065_DEEP_READING.md#3-character-register--relational-dynamics-81150)
   - [`reading-v10-ch066` — Kouzaku Mitori: sharp tactical register that shatters and a single vulnerable utterance](../../series/a-certain-scientific-railgun/readings/RG_V10_CH066_DEEP_READING.md#3-character-register--relational-dynamics-151171)
   - [`reading-v10-ch068` — Kouzaku Mitori: affection cracking her survivalist manner, register change to hatred, burnout and restored agency](../../series/a-certain-scientific-railgun/readings/RG_V10_CH068_DEEP_READING.md#4-character--directed-relationship-architecture-201228)
   - [`reading-v10-ch070` — Kouzaku Mitori: refuting the staff smear aimed at Dolly; the passage mainly concerns Shokuhou and the younger clone](../../series/a-certain-scientific-railgun/readings/RG_V10_CH070_DEEP_READING.md#31-epistemic-resolution-of-the-dolly-impersonation--symmetric-staff-smears-257270)
   - [`state-v07-v09` — Kouzaku Mitori: deferential reporting, remote puppet conduct with a casual execution order, and risk calculation in person. State ledger V07-V09, rows RG-S435, RG-S451, RG-S457.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-v10` — Kouzaku Mitori: conditional alliance, vengeance that accepts the city's destruction, defeat, childhood history, burnout, voluntary consent and reunion. Active state ledger (V10), rows RG-S481, RG-S508, RG-S513, RG-S526, RG-S540.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-v10` — Kouzaku Mitori: conditional alliance, vengeance that accepts the city's destruction, defeat, childhood history, burnout, voluntary consent and reunion. State ledger archive V10-V12 (V10 rows), rows RG-S481, RG-S508, RG-S513, RG-S526, RG-S540.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v11-v12` — Kōzaku Mitori state rows, V11-V12: RG-S651.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Kōzaku Mitori state rows, V13-V15: RG-S742, RG-S758, RG-S766, RG-S782.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="item-invest-graph-manager"></a>
 
@@ -1299,12 +1377,14 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH001, V01_CH002, V01_CH003, V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH011, V02_CH012, V02_CH013, V03_CH014, V03_CH015, V03_CH016, V03_CH017, V04_CH018, V04_CH019, V04_CH020, V04_CH021, V04_CH022, V04_CH023, V05_CH024, V05_CH025, V05_CH026, V05_CH027, V05_CH028, V05_CH029, V05_CH030, V06_CH031, V06_CH032, V06_CH033, V06_CH034, V06_CH035, V06_CH036, V06_CH037, V07_CH038, V07_CH039, V07_CH040, V07_CH041, V07_CH044, V08_CH045, V08_CH046, V08_CH047, V08_CH048, V08_CH049, V08_CH050, V08_CH051, V08_CH052, V09_CH053, V09_CH054, V09_CH055, V09_CH056, V09_CH057, V09_CH058, V09_CH059, V09_CH061, V10_CH062, V10_CH063, V10_CH064, V10_CH065, V10_CH067, V10_CH069, V10_CH070; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH001, V01_CH002, V01_CH003, V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH011, V02_CH012, V02_CH013, V03_CH014, V03_CH015, V03_CH016, V03_CH017, V04_CH018, V04_CH019, V04_CH020, V04_CH021, V04_CH022, V04_CH023, V05_CH024, V05_CH025, V05_CH026, V05_CH027, V05_CH028, V05_CH029, V05_CH030, V06_CH031, V06_CH032, V06_CH033, V06_CH034, V06_CH035, V06_CH036, V06_CH037, V07_CH038, V07_CH039, V07_CH040, V07_CH041, V07_CH044, V08_CH045, V08_CH046, V08_CH047, V08_CH048, V08_CH049, V08_CH050, V08_CH051, V08_CH052, V09_CH053, V09_CH054, V09_CH055, V09_CH056, V09_CH057, V09_CH058, V09_CH059, V09_CH061, V10_CH062, V10_CH063, V10_CH064, V10_CH065, V10_CH067, V10_CH069, V10_CH070, V11_CH071, V11_CH072, V11_CH077, V11_CH078, V11_CH079, V12_CH084, V12_CH085, V12_CH086, V12_CH088, V13_CH089, V13_CH090, V13_CH091, V13_CH092, V13_CH093, V13_CH095, V13_CH096, V14_CH097, V14_CH100, V15_CH109, V15_CH110, V15_CH111; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v01-v03` — Misaka Mikoto claim and form rows: conditional restraint, ethical solidarity, empathy, ties to Kuroko and register under provocation (RG-C002, RG-C003, RG-C011, RG-C018, RG-C035, RG-C054, RG-C102, RG-C113, RG-C123, RG-C133, RG-C155, RG-C166, RG-F009, RG-F010, RG-F018, RG-F076).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V01_V03.md)
   - [`claims-form-v04-v06` — Misaka Mikoto claim and form rows: fear, denial, guilt, strategic pivots, mercy, humility and register pivots (RG-C198, RG-C205, RG-C218, RG-C229, RG-C236, RG-C240, RG-C247, RG-C260, RG-C261, RG-C284, RG-C295, RG-C302, RG-C314, RG-C318, RG-C327, RG-C340, RG-C351, RG-C378, RG-C387, RG-C388, RG-F122).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V04_V06.md)
   - [`claims-form-v07-v09` — Misaka Mikoto claim and form rows: ethical ceiling against capability, mistaken blame, refusal to let institutional indictment turn her on friends, teleology of the city and register (RG-C427, RG-C458, RG-C462, RG-C473, RG-C481, RG-C483, RG-C488, RG-C490, RG-C492, RG-C511, RG-C517, RG-C524, RG-C528, RG-C536, RG-C540, RG-C546, RG-C548, RG-C557, RG-C581, RG-C602, RG-F225, RG-F302, RG-F314).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Misaka Mikoto claim and form rows: transformation, self-attributed hatred of the city's dark side and the protect-everyone capstone (RG-C633, RG-C643, RG-C659).](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Misaka Mikoto claim and form rows: transformation, self-attributed hatred of the city's dark side and the protect-everyone capstone (RG-C633, RG-C643, RG-C659).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v11-v12` — Misaka Mikoto claim and form rows, V11-V12: RG-C765.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Misaka Mikoto claim and form rows, V13-V15: RG-C866, RG-C950, RG-C956, RG-C965, RG-F569, RG-F601.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
   - [`reading-v01-ch001` — Misaka Mikoto V01_CH001: everyday Mikoto, high capacity against held-back action under Kuroko's order, and her asymmetric ties to Kuroko and Uiharu](../../series/a-certain-scientific-railgun/readings/RG_V01_CH001_DEEP_READING.md)
   - [`reading-v01-ch002` — Misaka Mikoto V01_CH002: everyday habits and limits, competitive pride over Kuroko's nagging, protective reflex toward children and directed ties](../../series/a-certain-scientific-railgun/readings/RG_V01_CH002_DEEP_READING.md)
   - [`reading-v01-ch003` — Misaka Mikoto V01_CH003: escalation and its ethical blind spot against a supposedly immune opponent, vulnerability, competitive fixation and reliance on Kuroko](../../series/a-certain-scientific-railgun/readings/RG_V01_CH003_DEEP_READING.md)
@@ -1349,10 +1429,14 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v09-ch061` — Misaka Mikoto V09_CH061: rivalry abandoned at Shokuhou's collapse and the visual trajectory of her transformation](../../series/a-certain-scientific-railgun/readings/RG_V09_CH061_DEEP_READING.md#5-character-psychology-interpersonal-micro-dynamics--visual-form)
   - [`reading-v10-ch067` — Misaka Mikoto V10_CH067: terror over the surge, solitary self-sacrifice, confession and relief in the tie to Touma](../../series/a-certain-scientific-railgun/readings/RG_V10_CH067_DEEP_READING.md#3-character-register--relational-dynamics-174199)
   - [`reading-v10-ch069` — Misaka Mikoto V10_CH069: reconciliations and the closing synthesis of indictment of the city with a wish to protect its people](../../series/a-certain-scientific-railgun/readings/RG_V10_CH069_DEEP_READING.md#3-three-phase-chronological-institutional--cover-up-analysis-229256)
+  - [`reading-v13-ch089-22` — Misaka Mikoto: duel restraint, non-lethal benchmark and recognition by an opponent](../../series/a-certain-scientific-railgun/readings/RG_V13_CH089_DEEP_READING.md#22-track-b--%E5%BE%A1%E5%9D%82%E7%BE%8E%E7%90%B4-vs-%E6%B8%85%E3%83%B6-friction-zeroing-physics-double-gender-misrecognition-irony--%E5%B1%8D%E5%96%B0%E9%83%A8%E9%9A%8A-hideout-flashback-56-13p316-2231p3)
+  - [`reading-v13-ch092-51` — Misaka Mikoto: combat register, dual-task limit and turning the opponent's framings back on her](../../series/a-certain-scientific-railgun/readings/RG_V13_CH092_DEEP_READING.md#51-directed-relationships--psychological-movement-observation--inference)
   - [`state-ledger-v01-v03` — Misaka Mikoto state rows naming her as actor. Volumes 1-3 states: conduct, restraint and its breaches, competitive psychology, empathy and ties to Kuroko, Uiharu and Touma (RG-S rows 004, 008, 011, 015, 020, 021, 024, 027, 033, 037, 040, 043, 049, 056, 081, 088, 094, 102, 111, 120, 129).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V01_V03.md)
   - [`state-ledger-v04-v06` — Misaka Mikoto state rows naming her as actor. Volumes 4-6 states: denial, grief, creator guilt, solo campaign, sacrificial decisions, her rejection of machine-set policy and ties to the Sisters and Touma (RG-S rows 137, 146, 155, 163, 164, 171, 172, 179, 184, 191, 200, 207, 214, 222, 230, 239, 248, 251, 257, 265, 273, 282, 290).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-ledger-v07-v09` — Misaka Mikoto state rows naming her as actor. Volumes 7-9 states: sisterhood and critique of clone imprinting, friendships, restraint, misattribution toward Shokuhou, structural critique and loss of control (RG-S rows 299, 308, 316, 323, 338, 348, 356, 357, 364, 370, 376, 385, 392, 399, 405, 409, 417, 424, 430, 432, 442, 452, 460, 473).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-ledger-v10` — Misaka Mikoto state rows naming her as actor. Volume 10 states: transformed dissociation, suicidal resolve and restoration, reconciliation, reform-and-protect capstone and hospital coda (RG-S rows 480, 490, 500, 509, 520, 532, 542).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-ledger-v10` — Misaka Mikoto state rows naming her as actor. Volume 10 states: transformed dissociation, suicidal resolve and restoration, reconciliation, reform-and-protect capstone and hospital coda (RG-S rows 480, 490, 500, 509, 520, 532, 542).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v11-v12` — Misaka Mikoto state rows, V11-V12: RG-S547, RG-S554, RG-S593, RG-S599, RG-S600, RG-S606, RG-S639, RG-S647, RG-S652, RG-S667.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Misaka Mikoto state rows, V13-V15: RG-S675, RG-S683, RG-S688, RG-S702, RG-S715, RG-S727, RG-S731, RG-S750, RG-S805, RG-S807, RG-S816, RG-S817.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="mitsuari-ayu"></a>
 
@@ -1562,6 +1646,33 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`model-evidence-v07` — Mujinayama@V04: M-numbered telephone, succession-contest and later occasions, with the impersonated V07 outing excluded](../../series/a-certain-dark-side-item/models/ITEM_MUJINAYAMA_V07_EVIDENCE.md) — **active provisional authority**
   - [`model-v07` — Mujinayama@V04: rules on entry, correction, claims on his service, withheld explanation and the settlement, with written speech by purpose and limits](../../series/a-certain-dark-side-item/models/ITEM_MUJINAYAMA_V07_MODEL.md) — **active provisional authority**
 
+<a id="naru"></a>
+
+### Naru
+
+- Entity ID: `a-certain:naru`
+- Entity aliases:
+  - ナル (ja, ORIGINAL_SCRIPT) — Name as printed (V12_CH088; state row RG-S670); the segregated dossier gives 本名不明, so this is the name she is called by.
+  - Naru (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:naru@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V12_CH088, V13_CH089, V13_CH091, V13_CH093, V13_CH096; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v11-v12` — Naru claim and form rows, V11-V12: RG-C784, RG-C785.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Naru claim and form rows, V13-V15: RG-C855, RG-F567, RG-F598.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`reading-v13-ch089-23` — Naru: paper-armor combat, reclamation of hijacked paper and squad care](../../series/a-certain-scientific-railgun/readings/RG_V13_CH089_DEEP_READING.md#23-track-c--%E3%83%89%E3%83%83%E3%83%9A%E3%83%AB%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BC-vs-%E5%B1%8D%E5%96%B0%E9%83%A8%E9%9A%8A-inorganic-assimilation-technique-mimicry--strategic-release-1721-31p440)
+  - [`state-v11-v12` — Naru state rows, V11-V12: RG-S670.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Naru state rows, V13-V15: RG-S681, RG-S693, RG-S705, RG-S721.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
+
 <a id="norushitoro-shateruni"></a>
 
 ### Norushitoro Shaterunī
@@ -1676,6 +1787,30 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`monograph` — Rafaeri Ozurendo: the Quarterback boss at war, rules of retaliation, subordinates, speech and loss of command](../../series/a-certain-dark-side-item/characters/ITEM_RAFAERI_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v07` — Rafaeri Ozurendo: the ambush, the dispute over dependents and his defeat](../../series/a-certain-dark-side-item/readings/ITEM_V07.md)
 
+<a id="raifu"></a>
+
+### Raifu
+
+- Entity ID: `a-certain:raifu`
+- Entity aliases:
+  - 雷斧 (ja, ORIGINAL_SCRIPT) — Name as printed with the ruby らいふ (V14_CH106; state row RG-S787); surname or given-name status unprinted.
+  - Raifu (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:raifu@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V14_CH106, V15_CH107, V15_CH109, V15_CH110, V15_CH111; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v13-v15` — Raifu claim and form rows, V13-V15: RG-C949, RG-C956, RG-C962, RG-C963.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`state-v13-v15` — Raifu state rows, V13-V15: RG-S787, RG-S791, RG-S803, RG-S809, RG-S812, RG-S813, RG-S814, RG-S815, RG-S816, RG-S817.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
+
 <a id="rozeki"></a>
 
 ### Rōzeki
@@ -1756,12 +1891,13 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH009, V02_CH010, V02_CH011, V03_CH016, V04_CH018, V06_CH031, V07_CH042, V07_CH044, V08_CH047, V08_CH048, V08_CH049, V08_CH050, V08_CH051, V09_CH053, V09_CH054, V09_CH056, V09_CH057, V09_CH058, V09_CH059, V09_CH060, V09_CH061, V10_CH065, V10_CH069; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH009, V02_CH010, V02_CH011, V03_CH016, V04_CH018, V06_CH031, V07_CH042, V07_CH044, V08_CH047, V08_CH048, V08_CH049, V08_CH050, V08_CH051, V09_CH053, V09_CH054, V09_CH056, V09_CH057, V09_CH058, V09_CH059, V09_CH060, V09_CH061, V10_CH065, V10_CH069, V11_CH077, V12_CH080, V12_CH081, V12_CH082, V12_CH083, V14_CH097, V14_CH098, V14_CH099, V14_CH100, V15_CH107, V15_CH108, V15_CH114, V15_CH115; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v01-v03` — Saten Ruiko claim and form rows: courage and alienation as a Level 0, moral honesty, restored parity and register shifts (RG-C091, RG-C100, RG-C156, RG-F037, RG-F050, RG-F053).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V01_V03.md)
   - [`claims-form-v04-v06` — Saten Ruiko claim and form rows: post-coma vitality and intra-scene first-person pronoun shift (RG-F106).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V04_V06.md)
   - [`claims-form-v07-v09` — Saten Ruiko claim and form rows: indirect care, Level 0 yearning, erasure cracks, lateral deduction and multi-register play speech (RG-C435, RG-C451, RG-C453, RG-C482, RG-C494, RG-C501, RG-C511, RG-C524, RG-C556, RG-C561, RG-C579, RG-C593, RG-C602, RG-F235, RG-F314).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Saten Ruiko claim and form rows: lateral breakthroughs and the closing-night plan (RG-C631, RG-C660).](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Saten Ruiko claim and form rows: lateral breakthroughs and the closing-night plan (RG-C631, RG-C660).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Saten Ruiko claim and form rows, V13-V15: RG-C920, RG-C943, RG-C990, RG-C991, RG-F697.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
   - [`reading-v01-ch004` — Saten Ruiko V01_CH004: everyday culture, prank and repair, a crack in her cheerfulness about ability and new ties](../../series/a-certain-scientific-railgun/readings/RG_V01_CH004_DEEP_READING.md)
   - [`reading-v01-ch006` — Saten Ruiko V01_CH006: practical caregiving, status-free ease with Mikoto and a belief turn about LeveL UppeR](../../series/a-certain-scientific-railgun/readings/RG_V01_CH006_DEEP_READING.md)
   - [`reading-v01-ch007` — Saten Ruiko V01_CH007: caregiving, the no-talent verdict, deflection into horseplay and readiness to give up](../../series/a-certain-scientific-railgun/readings/RG_V01_CH007_DEEP_READING.md)
@@ -1777,7 +1913,9 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v01-v03` — Saten Ruiko state rows naming her as actor. Volumes 1-3 states: ability longing, LeveL UppeR choice, courage without powers, alienation, collapse and recovery (RG-S rows 031, 034, 039, 045, 046, 051, 059, 064, 072, 076, 078, 082, 122).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V01_V03.md)
   - [`state-ledger-v04-v06` — Saten Ruiko state rows naming her as actor. Volumes 4-6 states: restored vitality, the card hunt and her insight about Mikoto (brief rows) (RG-S rows 139, 241).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-ledger-v07-v09` — Saten Ruiko state rows naming her as actor. Volumes 7-9 states: indirect care, unpowered rescue, memory erasure and cracks in it, lateral deductions and captivity (RG-S rows 329, 333, 349, 371, 377, 384, 391, 399, 410, 420, 428, 434, 438, 441, 446, 448, 454, 458, 467, 476).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-ledger-v10` — Saten Ruiko state rows naming her as actor. Volume 10 states: lateral investigative catches, restored memory and the closing festival (RG-S rows 501, 507, 534).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-ledger-v10` — Saten Ruiko state rows naming her as actor. Volume 10 states: lateral investigative catches, restored memory and the closing festival (RG-S rows 501, 507, 534).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v11-v12` — Saten Ruiko state rows, V11-V12: RG-S593, RG-S609, RG-S611, RG-S617, RG-S626, RG-S634.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Saten Ruiko state rows, V13-V15: RG-S730, RG-S736, RG-S740, RG-S751, RG-S793, RG-S800, RG-S833, RG-S834, RG-S835, RG-S836, RG-S837, RG-S838.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="sato-rikaon"></a>
 
@@ -1807,6 +1945,62 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v03-two-ways-of-fighting` — Satō Rikaon: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
   - [`model-evidence-v07` — Satō Rikaon@V03: A-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_RIKAON_V07_EVIDENCE.md) — **active provisional authority**
   - [`model-v07` — Satō Rikaon@V03: rules on seeking an estimate from the group, making an advantage conspicuous, asking for cover, responding to danger to Fox and separating a good act from acquittal, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_RIKAON_V07_MODEL.md) — **active provisional authority**
+
+<a id="scavenger-leader"></a>
+
+### Scavenger Leader
+
+- Entity ID: `a-certain:scavenger-leader`
+- Entity aliases:
+  - Scavenger Leader (en, ALTERNATIVE) — Project descriptive label (leader of 屍喰部隊【スカベンジャー】); not a name.
+  - リーダー (ja, ORIGINAL_SCRIPT, ambiguous) — Role designation used for her; no personal name is printed (the segregated V13_CH089 @7 dossier states 本名不明).
+  - Rīdā (ja-latn, TRANSLITERATION, ambiguous) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:scavenger-leader@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V12_CH087, V12_CH088, V13_CH089, V13_CH090, V13_CH091, V13_CH093, V13_CH094, V13_CH095, V13_CH096, V14_CH101, V14_CH105; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v11-v12` — Scavenger Leader claim and form rows, V11-V12: RG-C778, RG-C784.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Scavenger Leader claim and form rows, V13-V15: RG-C807, RG-C827, RG-C857, RG-C920, RG-F569.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`reading-v13-ch090-25` — Scavenger Leader: improvised flattery and the toy-transceiver gamble](../../series/a-certain-scientific-railgun/readings/RG_V13_CH090_DEEP_READING.md#25-beat-5--%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BCs-backfiring-praise-of-%E9%A3%9F%E8%9C%82--gekota-toy-transceiver-life-or-death-gamble-59p463-observation--attributed_report)
+  - [`reading-v13-ch091-26` — Scavenger Leader: recalled solidarity against expulsion trauma and return to the dark side](../../series/a-certain-scientific-railgun/readings/RG_V13_CH091_DEEP_READING.md#26-beat-6--gekota-conscience-recall-vs-%E7%89%B9%E5%88%A5%E3%82%AF%E3%83%A9%E3%82%B9-trauma-severance-9496-observation--inference)
+  - [`state-v11-v12` — Scavenger Leader state rows, V11-V12: RG-S663, RG-S671.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Scavenger Leader state rows, V13-V15: RG-S679, RG-S682, RG-S691, RG-S704, RG-S709, RG-S719, RG-S722, RG-S756, RG-S776.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
+
+<a id="seike"></a>
+
+### Seike
+
+- Entity ID: `a-certain:seike`
+- Entity aliases:
+  - 清ヶ (ja, ORIGINAL_SCRIPT) — Name as printed with the ruby せいけ (V12_CH088; state row RG-S669); whether it is a surname or given name is unprinted.
+  - Seike (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:seike@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V12_CH088, V13_CH089, V13_CH091, V13_CH093, V13_CH096; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v11-v12` — Seike claim and form rows, V11-V12: RG-C784.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Seike claim and form rows, V13-V15: RG-C855, RG-F554.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`reading-v13-ch089-22` — Seike: friction-zeroing duel, combat reasoning and hideout texture](../../series/a-certain-scientific-railgun/readings/RG_V13_CH089_DEEP_READING.md#22-track-b--%E5%BE%A1%E5%9D%82%E7%BE%8E%E7%90%B4-vs-%E6%B8%85%E3%83%B6-friction-zeroing-physics-double-gender-misrecognition-irony--%E5%B1%8D%E5%96%B0%E9%83%A8%E9%9A%8A-hideout-flashback-56-13p316-2231p3)
+  - [`state-v11-v12` — Seike state rows, V11-V12: RG-S669.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Seike state rows, V13-V15: RG-S680, RG-S694, RG-S705, RG-S721.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="item-shinjuku-truck-driver"></a>
 
@@ -1852,12 +2046,14 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH001, V01_CH002, V01_CH003, V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH009, V02_CH010, V02_CH011, V02_CH012, V02_CH013, V03_CH016, V03_CH017, V04_CH018, V04_CH020, V05_CH025, V06_CH031, V06_CH032, V06_CH034, V07_CH040, V07_CH044, V08_CH047, V08_CH048, V08_CH049, V09_CH053, V09_CH054, V09_CH055, V09_CH056, V09_CH057, V09_CH058, V10_CH062, V10_CH063, V10_CH064, V10_CH065, V10_CH066, V10_CH069; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH001, V01_CH002, V01_CH003, V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH009, V02_CH010, V02_CH011, V02_CH012, V02_CH013, V03_CH016, V03_CH017, V04_CH018, V04_CH020, V05_CH025, V06_CH031, V06_CH032, V06_CH034, V07_CH040, V07_CH044, V08_CH047, V08_CH048, V08_CH049, V09_CH053, V09_CH054, V09_CH055, V09_CH056, V09_CH057, V09_CH058, V10_CH062, V10_CH063, V10_CH064, V10_CH065, V10_CH066, V10_CH069, V11_CH071, V11_CH073, V11_CH074, V11_CH075, V11_CH076, V11_CH077, V14_CH098, V14_CH100, V14_CH102, V15_CH112, V15_CH113, V15_CH114; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v01-v03` — Shirai Kuroko claim and form rows: asymmetric attachment, arrest ethics, protective care and ojou-sama register under pressure (RG-C002, RG-C003, RG-C004, RG-C102, RG-C113, RG-C166, RG-F004, RG-F053, RG-F076).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V01_V03.md)
   - [`claims-form-v04-v06` — Shirai Kuroko claim and form rows: exclusion and restraint, cover-up loyalty, oath and perceptive dorm care (RG-C251, RG-C316, RG-C328, RG-C353).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V04_V06.md)
   - [`claims-form-v07-v09` — Shirai Kuroko claim and form rows: injury-constrained duty, command, erasure, operational trust and register across erasure (RG-C451, RG-C459, RG-C481, RG-C490, RG-C494, RG-C556, RG-C560, RG-F218, RG-F314, RG-F320).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Shirai Kuroko claim and form rows: wheelchair-free intervention, inversion deduction, formal address and held-back teleport (RG-C610, RG-C631, RG-C660, RG-F377).](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Shirai Kuroko claim and form rows: wheelchair-free intervention, inversion deduction, formal address and held-back teleport (RG-C610, RG-C631, RG-C660, RG-F377).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v11-v12` — Shirai Kuroko claim and form rows, V11-V12: RG-C683, RG-C707.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Shirai Kuroko claim and form rows, V13-V15: RG-C899, RG-C983.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
   - [`reading-v01-ch001` — Shirai Kuroko V01_CH001: comic pursuit of Mikoto against crisp field command and an ethic of earned perseverance](../../series/a-certain-scientific-railgun/readings/RG_V01_CH001_DEEP_READING.md)
   - [`reading-v01-ch002` — Shirai Kuroko V01_CH002: work-mode discipline against tunnel vision, hands-on care and directed ties](../../series/a-certain-scientific-railgun/readings/RG_V01_CH002_DEEP_READING.md)
   - [`reading-v01-ch003` — Shirai Kuroko V01_CH003: quiet domestic care, perception of Mikoto's blind spot and jealous unease](../../series/a-certain-scientific-railgun/readings/RG_V01_CH003_DEEP_READING.md)
@@ -1886,7 +2082,9 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v01-v03` — Shirai Kuroko state rows naming her as actor. Volumes 1-3 states: Judgment command, ethics of restraint, attachment to Mikoto, abandonment fear and ties to Uiharu (RG-S rows 005, 007, 009, 016, 026, 028, 033, 039, 044, 052, 058, 065, 070, 081, 088, 096, 124, 130).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V01_V03.md)
   - [`state-ledger-v04-v06` — Shirai Kuroko state rows naming her as actor. Volumes 4-6 states: vigilance, wounded restraint, Judgment oath and perceptive care for Mikoto (RG-S rows 138, 156, 193, 240, 249, 267).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-ledger-v07-v09` — Shirai Kuroko state rows naming her as actor. Volumes 7-9 states: injury-constrained Judgment work, memory erasure, deductions and renewed trust (RG-S rows 317, 334, 349, 357, 370, 377, 384, 410, 418, 422, 428, 430, 434, 438, 441, 446, 450).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-ledger-v10` — Shirai Kuroko state rows naming her as actor. Volume 10 states: combat decisions, restraint from lethal force, erasure and memory restoration (RG-S rows 485, 491, 501, 506, 512, 534).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-ledger-v10` — Shirai Kuroko state rows naming her as actor. Volume 10 states: combat decisions, restraint from lethal force, erasure and memory restoration (RG-S rows 485, 491, 501, 506, 512, 534).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v11-v12` — Shirai Kuroko state rows, V11-V12: RG-S549, RG-S561, RG-S569, RG-S578, RG-S585, RG-S591.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Shirai Kuroko state rows, V13-V15: RG-S735, RG-S750, RG-S762, RG-S822, RG-S828, RG-S829, RG-S830, RG-S831.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="shiratori-okibi"></a>
 
@@ -1940,10 +2138,12 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V07_CH041, V07_CH043, V07_CH044, V08_CH046, V08_CH047, V08_CH048, V09_CH055, V09_CH056, V09_CH057, V09_CH058, V09_CH059, V09_CH060, V09_CH061, V10_CH062, V10_CH063, V10_CH064, V10_CH065, V10_CH066, V10_CH068, V10_CH069, V10_CH070; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V07_CH041, V07_CH043, V07_CH044, V08_CH046, V08_CH047, V08_CH048, V09_CH055, V09_CH056, V09_CH057, V09_CH058, V09_CH059, V09_CH060, V09_CH061, V10_CH062, V10_CH063, V10_CH064, V10_CH065, V10_CH066, V10_CH068, V10_CH069, V10_CH070, V11_CH072, V12_CH084, V12_CH085, V12_CH086, V12_CH087, V12_CH088, V13_CH089, V13_CH090, V13_CH091, V13_CH094, V13_CH095; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v07-v09` — Shokuhou: ability conduct, contradiction between performed cruelty and protective acts, and register stripping. Claim and form register V07-V09, rows RG-C427, RG-C446, RG-C541, RG-C547, RG-F242, RG-F324, RG-F368.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Shokuhou: decision calculus, ethical refusal of coercion, restoration and cover-up, and recurring coinages. Active claim and form register (V10), rows RG-C638, RG-C640, RG-C654, RG-C656, RG-F376, RG-F381, RG-F388, RG-F394, RG-F401.](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Shokuhou: decision calculus, ethical refusal of coercion, restoration and cover-up, and recurring coinages. Claim and form register archive V10-V12 (V10 rows), rows RG-C638, RG-C640, RG-C654, RG-C656, RG-F376, RG-F381, RG-F388, RG-F394, RG-F401.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v11-v12` — Shokuhō Misaki claim and form rows, V11-V12: RG-C677, RG-C765.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Shokuhō Misaki claim and form rows, V13-V15: RG-C789, RG-F552.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
   - [`reading-v07-ch041` — Shokuhou: surveillance, teasing provocation and weaponizing bystanders against Mikoto](../../series/a-certain-scientific-railgun/readings/RG_V07_CH041_DEEP_READING.md#2-scene-by-scene-movement-analysis)
   - [`reading-v09-ch059` — Shokuhou as a child: ability demonstration, encounter with Dolly and the impersonation](../../series/a-certain-scientific-railgun/readings/RG_V09_CH059_DEEP_READING.md#23-track-3--solid-black-childhood-flashback-%E8%BF%BD%E6%86%B6-%E7%9C%9F%E6%A1%91%E5%90%9B-test-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%86%E3%83%AA%E3%82%A2-%E8%A8%88%E7%94%BB-0%E5%8F%B7%E3%83%89%E3%83%AA%E3%83%BC--the-%E3%81%BF%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93-twist-169p3180p5)
   - [`reading-v09-ch060` — Shokuhou as a child: growing attachment, early isolation, true-name confession and bereavement](../../series/a-certain-scientific-railgun/readings/RG_V09_CH060_DEEP_READING.md#21-track-1--childhood-flashback-%E8%BF%BD%E6%86%B6-play-olfactory-discernment-%E9%81%8B%E7%97%B4-slapstick--%E3%83%89%E3%83%AA%E3%83%BCs-farewell-183200)
@@ -1953,8 +2153,12 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v10-ch066` — Shokuhou: silence over Dolly, wager on her own defeat and regained poise](../../series/a-certain-scientific-railgun/readings/RG_V10_CH066_DEEP_READING.md#3-character-register--relational-dynamics-151171)
   - [`reading-v10-ch068` — Shokuhou: owning past failure and refusing to coerce a defeated captive](../../series/a-certain-scientific-railgun/readings/RG_V10_CH068_DEEP_READING.md#4-character--directed-relationship-architecture-201228)
   - [`reading-v10-ch070` — Shokuhou: confession of complicity in a comforting lie and shared guardianship](../../series/a-certain-scientific-railgun/readings/RG_V10_CH070_DEEP_READING.md#31-epistemic-resolution-of-the-dolly-impersonation--symmetric-staff-smears-257270)
+  - [`reading-v13-ch089-21` — Shokuhō Misaki: covert memory reading, disclosure to Mikoto and adversarial reasoning about trust](../../series/a-certain-scientific-railgun/readings/RG_V13_CH089_DEEP_READING.md#21-track-a--%E6%93%8D%E6%AD%AF%E6%B6%BC%E5%AD%90s-maternal-catalyst-%E9%A3%9F%E8%9C%82%E6%93%8D%E7%A5%88s-covert-memory-read-two-month-statistical-horizon--%E7%BE%8E%E7%90%B4s-privacy-preserving-repair-56-814p5)
+  - [`reading-v13-ch090-24` — Shokuhō Misaki: telephone offer of help, probing and disclosure of the backup airship](../../series/a-certain-scientific-railgun/readings/RG_V13_CH090_DEEP_READING.md#24-beat-4--%E9%A3%9F%E8%9C%82%E6%93%8D%E7%A5%88-phone-call-mental-interference-bluff--optical-camouflage-backup-airship-54p359-observation--attributed_report)
   - [`state-v07-v09` — Shokuhou: coercive mind control and turf deterrence, erasure operations, distrust epistemology, alliance and rift with Mikoto, childhood with Dolly and loss of her weapon. State ledger V07-V09, rows RG-S324, RG-S341, RG-S346, RG-S352, RG-S366, RG-S374, RG-S378, RG-S425, RG-S430, RG-S433, RG-S438, RG-S443, RG-S446, RG-S452, RG-S459, RG-S464, RG-S472.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-v10` — Shokuhou: pursuit, self-targeted code swap, choice not to coerce, memory restoration with cover story and confession over Dolly. Active state ledger (V10), rows RG-S483, RG-S492, RG-S497, RG-S505, RG-S515, RG-S527, RG-S535, RG-S539.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-v10` — Shokuhou: pursuit, self-targeted code swap, choice not to coerce, memory restoration with cover story and confession over Dolly. State ledger archive V10-V12 (V10 rows), rows RG-S483, RG-S492, RG-S497, RG-S505, RG-S515, RG-S527, RG-S535, RG-S539.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v11-v12` — Shokuhō Misaki state rows, V11-V12: RG-S554, RG-S638, RG-S646, RG-S650, RG-S662, RG-S667.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Shokuhō Misaki state rows, V13-V15: RG-S676, RG-S684, RG-S690, RG-S708, RG-S718.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="sobasaka-michio"></a>
 
@@ -2202,6 +2406,31 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v06-occupied-chair` — Temporary occupant of the chair: the exchange with the superior, her death and the limits of identification](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#an-occupied-chair)
   - [`item-voice-v07-outside-quotation` — Temporary occupant of the chair: the printed form of the final exchange and her broken address](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-answer-outside-the-quotation-marks) — **active provisional authority**
 
+<a id="tsurigane"></a>
+
+### Tsurigane
+
+- Entity ID: `a-certain:tsurigane`
+- Entity aliases:
+  - 釣鐘 (ja, ORIGINAL_SCRIPT) — Name as printed with the ruby つりがね (state row RG-S754).
+  - Tsurigane (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:tsurigane@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - 茶寮 (ja, ALTERNATIVE) — Name used by the reformatory conspirators, ruby さりょう (state row RG-S790). State row RG-S832 records visual confirmation that 茶寮 and 釣鐘 are one person; the manga does not join the two strings.
+  - Saryō (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V14_CH101, V14_CH104, V14_CH106, V15_CH107, V15_CH108, V15_CH112, V15_CH113, V15_CH114; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v13-v15` — Tsurigane claim and form rows, V13-V15: RG-C912, RG-C935, RG-C969, RG-C976, RG-C984.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`state-v13-v15` — Tsurigane state rows, V13-V15: RG-S754, RG-S771, RG-S786, RG-S790, RG-S797, RG-S820, RG-S822, RG-S825, RG-S828, RG-S829, RG-S830, RG-S832.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
+
 <a id="uiharu-kazari"></a>
 
 ### Uiharu Kazari
@@ -2221,11 +2450,12 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH001, V01_CH002, V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH009, V02_CH011, V02_CH012, V03_CH014, V03_CH015, V03_CH016, V04_CH018, V04_CH022, V06_CH031, V07_CH042, V08_CH047, V08_CH048, V08_CH049, V09_CH053, V09_CH057, V09_CH058, V10_CH065, V10_CH069; continuity `a-certain-scientific-railgun-japanese-manga`
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V01_CH001, V01_CH002, V01_CH004, V01_CH005, V01_CH006, V01_CH007, V02_CH008, V02_CH009, V02_CH011, V02_CH012, V03_CH014, V03_CH015, V03_CH016, V04_CH018, V04_CH022, V06_CH031, V07_CH042, V08_CH047, V08_CH048, V08_CH049, V09_CH053, V09_CH057, V09_CH058, V10_CH065, V10_CH069, V11_CH072, V11_CH073, V11_CH074, V11_CH075, V11_CH076, V11_CH077, V14_CH097, V14_CH099, V14_CH105, V15_CH107; continuity `a-certain-scientific-railgun-japanese-manga`
 - Reviewed current evidence:
   - [`claims-form-v01-v03` — Uiharu Kazari claim and form rows: powerless courage, rejection of ability-based worth, moral spine and icy formal refusal (RG-C035, RG-C101, RG-C112, RG-C135, RG-F071).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V01_V03.md)
   - [`claims-form-v07-v09` — Uiharu Kazari claim and form rows: cyber-forensics and smiling concealment, intact recognitions under erasure, accepted blame and deadpan politeness (RG-C482, RG-C524, RG-C525, RG-C556, RG-F234).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V07_V09.md)
-  - [`claims-form-v10` — Uiharu Kazari claim and form rows: counter-intelligence chain and the closing-night plan (RG-C631, RG-C660).](../../series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md)
+  - [`claims-form-v10` — Uiharu Kazari claim and form rows: counter-intelligence chain and the closing-night plan (RG-C631, RG-C660).](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Uiharu Kazari claim and form rows, V13-V15: RG-C865, RG-C885, RG-C918, RG-C936.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
   - [`reading-v01-ch001` — Uiharu Kazari V01_CH001: conscientious overwork, attentive observation, deadpan humor and polite deference](../../series/a-certain-scientific-railgun/readings/RG_V01_CH001_DEEP_READING.md)
   - [`reading-v01-ch002` — Uiharu Kazari V01_CH002: social tact and emotional intelligence, coaching a crying child, and directed ties](../../series/a-certain-scientific-railgun/readings/RG_V01_CH002_DEEP_READING.md)
   - [`reading-v01-ch004` — Uiharu Kazari V01_CH004: classmate behavior, maintained polite speech toward Saten and her priorities between friend and duty](../../series/a-certain-scientific-railgun/readings/RG_V01_CH004_DEEP_READING.md)
@@ -2244,7 +2474,9 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v01-v03` — Uiharu Kazari state rows naming her as actor. Volumes 1-3 states: Judgment work, care, defiance as hostage, life-saving intervention and friendship with Saten (RG-S rows 006, 010, 012, 017, 033, 039, 045, 051, 059, 066, 079, 084, 087, 104, 113, 118, 123).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V01_V03.md)
   - [`state-ledger-v04-v06` — Uiharu Kazari state rows naming her as actor. Volumes 4-6 states: found-card inquiry, a late call from Mikoto and alarm triage (brief rows) (RG-S rows 139, 174, 241).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-ledger-v07-v09` — Uiharu Kazari state rows naming her as actor. Volumes 7-9 states: operator self-blame and repair, cyber-forensics and concealment, erasure and accepted blame (RG-S rows 330, 349, 371, 377, 384, 413, 420, 422, 440, 446, 450).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
-  - [`state-ledger-v10` — Uiharu Kazari state rows naming her as actor. Volume 10 states: composite-video counter-hack and restored memory with the wingwoman plan (RG-S rows 501, 507, 534).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+  - [`state-ledger-v10` — Uiharu Kazari state rows naming her as actor. Volume 10 states: composite-video counter-hack and restored memory with the wingwoman plan (RG-S rows 501, 507, 534).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v11-v12` — Uiharu Kazari state rows, V11-V12: RG-S557, RG-S562, RG-S569, RG-S578, RG-S585, RG-S591.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Uiharu Kazari state rows, V13-V15: RG-S729, RG-S740, RG-S780, RG-S792.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="uikawa-kyusaku"></a>
 
@@ -2358,6 +2590,33 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`model-v07` — Waniguchi@V01: rules on competing for an audience, performance, her ring name, delegated skill, the chief's authority and access, with directed speech and limits](../../series/a-certain-dark-side-item/models/ITEM_WANIGUCHI_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Waniguchi Nokoba: performance, violence, attachment to Kaede, rivalry with Inoue, speech and the prisoner](../../series/a-certain-dark-side-item/characters/ITEM_WANIGUCHI_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — Waniguchi Nokoba: her part in Kaede's team, the library fight, ring name and guarding Hanano](../../series/a-certain-dark-side-item/readings/ITEM_V01.md)
+
+<a id="yakumaru"></a>
+
+### Yakumaru
+
+- Entity ID: `a-certain:yakumaru`
+- Entity aliases:
+  - 薬丸 (ja, ORIGINAL_SCRIPT) — Surname as printed with the ruby やくまる (state row RG-S681); no given name is printed.
+  - Yakumaru (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:yakumaru@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - ヤっくん (ja, ALTERNATIVE) — Squad nickname (state rows RG-S670 and RG-S681).
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V12_CH088, V13_CH089, V13_CH091, V13_CH093, V13_CH096, V14_CH101, V14_CH102, V14_CH104, V14_CH105; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v11-v12` — Yakumaru claim and form rows, V11-V12: RG-C778, RG-C784.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V10_V12.md)
+  - [`claims-form-v13-v15` — Yakumaru claim and form rows, V13-V15: RG-C906, RG-F567.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`reading-v13-ch091-24` — Yakumaru: non-violent evacuation con, stated view of the marks and relation with Naru](../../series/a-certain-scientific-railgun/readings/RG_V13_CH091_DEEP_READING.md#24-beat-4--%E8%96%AC%E4%B8%B8s-non-violent-skill-out-evacuation-con--%E3%83%8A%E3%83%ABs-gothic-maid-devotion-77p584-observation--inference)
+  - [`state-v11-v12` — Yakumaru state rows, V11-V12: RG-S670.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V10_V12.md)
+  - [`state-v13-v15` — Yakumaru state rows, V13-V15: RG-S681, RG-S692, RG-S705, RG-S723, RG-S756, RG-S762, RG-S773, RG-S776.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
 
 <a id="yamada-coyote"></a>
 
@@ -2498,3 +2757,27 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-household-serve-the-house` — Ōgigumo: businesses, the contest proposed to Bakyaku and the chance at the strongest opponent](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
   - [`item-ogigumo-monograph` — Ōgigumo: portrait of the young butler who wants a contest](../../series/a-certain-dark-side-item/characters/ITEM_OGIGUMO_MONOGRAPH.md) — **active provisional authority**
+
+<a id="oumi"></a>
+
+### Ōmi
+
+- Entity ID: `a-certain:oumi`
+- Entity aliases:
+  - 近江 (ja, ORIGINAL_SCRIPT) — Surname as printed with the ruby おうみ (state row RG-S754); the project keeps the segregated paratext given name out of the reading.
+  - Ōmi (ja-latn, TRANSLITERATION) — Project transliteration (not official; no official Latin-script form was verified).
+
+#### Subject: A Certain Scientific Railgun Japanese manga
+
+- Analysis subject ID: `a-certain:oumi@railgun-japanese-manga`
+- Series: `a-certain-scientific-railgun`
+- Continuity: `a-certain-scientific-railgun-japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `railgun-reviewed-chapters`: MANGA CHAPTER V14_CH101, V14_CH102, V14_CH103, V14_CH104, V14_CH106, V15_CH114; continuity `a-certain-scientific-railgun-japanese-manga`
+- Reviewed current evidence:
+  - [`claims-form-v13-v15` — Ōmi claim and form rows, V13-V15: RG-C911, RG-C984.](../../series/a-certain-scientific-railgun/ledgers/RG_CLAIMS_AND_FORM_V13_V15.md)
+  - [`state-v13-v15` — Ōmi state rows, V13-V15: RG-S754, RG-S763, RG-S767, RG-S768, RG-S770, RG-S771, RG-S786, RG-S832.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V13_V15.md)
