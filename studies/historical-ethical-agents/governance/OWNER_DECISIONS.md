@@ -68,6 +68,8 @@ The answer stands first in each section. Below it is the question as it was put 
 
 **Answer:** yes. The line has stood on `main` since 2 January 2027 (PR #1298).
 
+**Correction, 2 January 2027.** The next paragraph says that the hold keeps the PACTRIH assessor away. It keeps it from scoring anybody here. But the assessor also makes a list of files that nobody has assigned to a case yet, and once the study is merged, 24 of its files would stand on that list. A review of the draft PR found this, and a run of the assessor's own program confirmed it. One more line in the assessor's policy and in its prompt would leave this folder out. It is ready as a small PR of its own and waits for the owner's word.
+
 The study's entry page carries a hold that keeps the PACTRIH assessor and the reconstruction evaluator away. It does not bind the character discovery agent, which searches `studies/` for characters. **Recommended:** one line in that agent's policy that excludes this folder, because its subjects are real people. It is a small PR of its own, and it has to be merged before the study. Without it the agent may enter real people in the character registry, and the entries would have to be withdrawn.
 
 ### D8. Inherited rows without evidence

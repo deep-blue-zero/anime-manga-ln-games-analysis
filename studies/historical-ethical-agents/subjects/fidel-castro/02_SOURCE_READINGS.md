@@ -26,7 +26,7 @@ Three habits of the sources need care. Castro spoke for hours to crowds that ans
 | 26 July 1953 | Attack on the Moncada barracks | S01, S83 |
 | 16 October 1953 | Castro defends himself in court and is sentenced to fifteen years | S83 |
 | June 1954 | *History Will Absolve Me*, rebuilt in prison, begins to circulate in secret | S83, S96 |
-| 15 May 1955 | Freed with the other Moncada prisoners by a general amnesty | S30, S83 |
+| 15 May 1955 | Freed with the other Moncada prisoners by a general amnesty | S28, S30, S68, S83 |
 | 17 January 1957 | Attack on the post at La Plata | S23 |
 | February 1957 | Execution of Eutimio Guerra | S23 |
 | 12 July 1957 | Sierra Maestra Manifesto promises elections within a year | S02 |
@@ -38,7 +38,7 @@ Three habits of the sources need care. Castro spoke for hours to crowds that ans
 | 8 January 1959 | Enters Havana and promises early elections | S07 |
 | 12 January 1959 | About seventy men shot in Santiago | S24 |
 | 21 January 1959 | Mass meeting approves the executions; Raúl proposed as second-in-command of the movement | S07 |
-| Early March 1959 | Airmen acquitted, tried again and imprisoned | S07, S26, S97, S102 |
+| 2-8 March 1959 | Airmen acquitted, tried again and imprisoned | S07, S26, S27, S28, S97, S102 |
 | 11 March 1959 | Castro tells a crowd why he had demanded an appeal | S55 |
 | 22 and 29 March 1959 | Speeches against racial discrimination | S07 |
 | 17 May 1959 | Agrarian reform law | S07, S24 |
@@ -92,7 +92,7 @@ Three habits of the sources need care. Castro spoke for hours to crowds that ans
 
 ### 3.1 *History Will Absolve Me* (1953, printed 1954)
 
-**What it is.** A defence speech at a trial to which few were admitted, rebuilt in prison as a pamphlet. The speech was not taken down. It was written out afterwards and circulated in secret from June 1954, while he was still in prison (S83, S96). The printed words are therefore what he wanted readers to have, and are weaker evidence of what the court heard (CAS-C002).
+**What it is.** A defence speech at a trial to which few were admitted, rebuilt in prison as a pamphlet. No official record of the speech was kept (S96). Marta Rojas, a journalist on his side, took notes of it in the room. She says that it lasted more than two hours and already set out the needs of the poor, of workers, peasants, women and Black people (S22, pp. 261-262). Her book prints the pamphlet and not her notes. He wrote the text out again in prison, and it circulated in secret from June 1954, while he was still there (S22, p. 261; S83). The printed words are therefore what he wanted readers to have, and are weaker evidence of what the court heard (CAS-C002).
 
 **Argument.** Batista took power by force, so resistance is lawful. Five laws would have followed victory. The first restored the 1940 Constitution "until such time as the people should decide to modify or change it", while the movement held legislative, executive and judicial powers, but not the power to alter the Constitution (CAS-C001). The others gave land to small tenants, shared profits with workers and seized stolen property.
 
@@ -159,13 +159,13 @@ In November 2005 the chief error is said to be the belief that someone knew how 
 Neither speech mentions prisoners, camps, or the promise of elections. Six other statements belong beside them.
 
 - On 26 March 1962 he said that the new party had become "a straitjacket, a yoke". All had been responsible in some degree, and Aníbal Escalante most of all (CAS-C087).
-- In 1985 he told Frei Betto that the rule which kept believers out of the Party had been his own, "no de otros, sino míos" (not of others, but mine), and that discrimination against them existed. He called belief an inalienable right of the individual (CAS-C088). He also held that the rule had been right in its time, and that it could not yet be changed.
+- In 1985 he told Frei Betto that the rule which kept believers out of the Party had been his own, "no de otros, sino míos" (not of others, but mine), and that "cierta forma de discriminación sutil" (a certain form of subtle discrimination) against them existed. He called belief an inalienable right of the individual. If even one believer fit to be a patriot and a revolutionary were set back, he said, the work of the Revolution would be incomplete (CAS-C088). He also held that the rule had been right in its time and could not yet be changed, and that the Churches shared the blame for the delay (S68, pp. 245-249, 281).
 - In 1992 he told Tomás Borge that he had never supported or promoted policies against homosexuals (CAS-C089).
 - In talks printed in 2006, still in office, he called the public trial of Jesús Sosa Blanco in 1959 an innocent mistake and stood by the sentences (S80, chapter 10) (CAS-C018).
 - In the same talks he granted that the UMAP units had taken believers and homosexuals, denied persecution and punishment, and accepted whatever share of responsibility was his (CAS-C043).
 - In 2010 he took responsibility for the treatment of homosexuals (CAS-C043). This reverses the statement of 1992, which was made in office.
 
-Most of these admissions name a cause or a culprit beside himself: a rival in 1962, history in 1985, inattention in 2010. None withdraws an execution or a long sentence.
+Most of these admissions name a cause or a culprit beside himself: a rival in 1962, history and the Churches in 1985, inattention in 2010. None withdraws an execution or a long sentence.
 
 ### 3.8 Texts added after the audit
 
@@ -193,7 +193,7 @@ Each episode separates what Castro is shown to have done from what his governmen
 - **Constraint and opportunity.** The date and the target were the attackers' choice.
 - **Cost.** He risked his life with the others.
 - **Consequence.** He says that almost all the rebel dead were killed after capture. The army was the author of those killings. He does not ask in the passages read whether the plan exposed his men to them.
-- **Accounts in conflict.** The army said that the attackers had stabbed patients and beheaded sentries. He answered from the army's own medical reports (CAS-C003). Guerra Vilaboy, a historian of his side, writes that more than fifty of the attackers were killed after capture and six in the fight (S83, p. 50). This study did not read the trial record itself.
+- **Accounts in conflict.** The army said that the attackers had stabbed patients and beheaded sentries. He answered from the army's own medical reports (CAS-C003). Guerra Vilaboy, a historian of his side, writes that more than fifty of the attackers were killed after capture and six in the fight (S83, p. 50). Marta Rojas took notes at the trial. In her book the prosecutor grants that Raúl Castro's group at the Palace of Justice had spared men whom it could have killed (S22, p. 233). This study did not read the trial record itself.
 
 ### 4.2 Captives and executions in the Sierra (1957-1958)
 
@@ -228,13 +228,13 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 ### 4.5 The retrial of the airmen (March 1959)
 
-- **Agency.** Direct. He rejected an acquittal, said that the prosecution should appeal, and defended a second trial (CAS-C020, CAS-C072). That he named the new judges is said by an exiled member of the first court and by an exile book of 1962, and *TIME* wrote that he ordered the verdict reversed (S26, S102, S97). The prosecutor at the new trial was Castro's minister of defence (S26, p. 190; S102, p. 69). An American congressman blamed Raúl Castro for it.
-- **Knowledge.** He quoted from the judgment. He left out its findings that many of the villages had been military targets and that nobody could show which of the accused had caused the deaths (S97, S102).
-- **Rule.** The procedural law that the rebels applied, as an exile book quotes it, let a court of appeal admit no new evidence and bound it to the facts found (CAS-C073). The article was amended in November 1959, and its wording in March is not known here (S26, p. 134). Whether the prosecution might appeal at all is not known here. He spoke both of an appeal and of a review. A member of the first court says that Castro had himself cleared these pilots at a hearing in January (CAS-C117). He is the only witness, and does not claim to have been there. Castro's speech of 4 January and a pilot's wife tell only of a friendly meeting there (S07, para 20; S26, p. 181).
+- **Agency.** Direct. He rejected an acquittal, said that the prosecution should appeal, and defended a second trial (CAS-C020, CAS-C072). That he named the new judges is said by an exiled member of the first court, by two of the convicted pilots and by an exile book of 1962, and *TIME* wrote that he ordered the verdict reversed (S26, S27, S28, S102, S97). The member of the court, the pilot Guillermo Estévez and the editors of the American state papers tell of a television speech against the verdict, of which no text was found (S26, p. 188; S28, p. 39; S24, note to document 260). The two pilots add that he fixed the terms himself, by Carlos Lazo's account in place of death sentences (S28, p. 40; S27, p. 113). Both were in prison then and do not say how they knew this. The prosecutor at the new trial was Castro's minister of defence (S26, p. 190; S102, p. 69). An American congressman blamed Raúl Castro for it.
+- **Knowledge.** He quoted from the judgment. He left out its findings that many of the villages had been military targets and that nobody could show which of the accused had caused the deaths (S27, p. 107; S97; S102). The defence lawyers had wired these findings to him on 3 March (S27, p. 109).
+- **Rule.** By the procedural law that the rebels applied, as the defence lawyers quoted it on 3 March 1959, the prosecutor could not appeal, only ask for a review (article 100). A review admitted no new evidence and was bound to the facts found (article 107) (S27, p. 109) (CAS-C073). The bar of Santiago named both articles in a message to Castro, the president and the minister of justice (S27, p. 110). Both were amended in November 1959 (S26, p. 134). Castro first called for an appeal, which the law did not allow (S55). What was held was a review, which it did, as the bar of Havana wrote on 5 March (S27, p. 105). On 6 March he too spoke of a review, and repeated the lawyers' objection without naming the articles (S07, paras 86-87). Another act let the commander-in-chief quash any sentence (S26, p. 117), but the command of the armed forces had passed to Raúl Castro in February, writes Guerra Vilaboy (S83, p. 86). A member of the first court says that Castro had himself cleared these pilots at a hearing in January (CAS-C117). He is the only witness, and does not claim to have been there. Castro's speech of 4 January and a pilot's wife tell only of a friendly meeting there (S07, para 20; S26, p. 181).
 - **Alternatives.** Accept the verdict, or bring new charges with new evidence. The bar associations protested that a principle was being ignored, that nobody is tried twice for one act (S97).
 - **Constraint and opportunity.** Bombing had killed civilians, and feeling ran high. No outside force required a retrial.
-- **Cost.** Protest from lawyers, which he brushed aside (CAS-C021). *TIME* writes, naming no source, that he had the chief defender, Aristides de Acosta, brought to Havana by troops for "a talking-to" (S97), and a lawyer in exile says that de Acosta lost his post and was persecuted (S26, p. 191). By Castro's account he was an officer who had left without leave and defended for money (S07, 6 March 1959, para 87).
-- **Consequence.** Terms of up to thirty years. How long the men in fact served is not told by the sources now cited.
+- **Cost.** Protest from lawyers, which he brushed aside (CAS-C021). One of them, Jorge Pagliery, had been appointed to defend him in 1953, and they asked that the painful events of that trial should not be repeated (S27, pp. 109-110; S86). A lawyer in exile says that Pagliery lost two posts after Castro's attacks on counsel (S26, p. 178) (CAS-C073). *TIME* writes, naming no source, that he had the chief defender, Aristides de Acosta, brought to Havana by troops for "a talking-to" (S97), and a lawyer in exile says that de Acosta lost his post and was persecuted (S26, p. 191). By Castro's account he was an officer who had left without leave and defended for money (S07, 6 March 1959, para 87).
+- **Consequence.** Terms of up to thirty years. The pilot Guillermo Estévez served eighteen. The pilot Carlos Lazo was let go in November 1979, after almost twenty-one, through talks between exiles and the government (S28, p. 40; S27, PDF p. 1). Both say that the accused were kept from the second trial, as an unnamed pilot's wife does (S26, p. 184) (CAS-C020). Estévez adds by hearsay that the prosecutor brought no new evidence (S28, p. 40) (CAS-C073).
 - **Accounts in conflict.** For Castro the victims of the bombing had no appeal unless the state gave them one. For the bar, an acquittal had to stand. The two sides agree on the facts of acquittal, rejection and retrial, which is unusual in this record.
 
 ### 4.6 Elections promised, delayed and refused (1957-1961)
@@ -333,13 +333,13 @@ Each episode separates what Castro is shown to have done from what his governmen
 
 ### 4.15 Political prisoners and the release of 1978
 
-- **Agency.** In 1965 he refused such prisoners the name and tied release to rehabilitation (CAS-C052). He negotiated the release of 1978 (CAS-C056). No order from him for a particular act of violence was found (CAS-C053). A lawyer told the jurists of 1962 that Castro had tried to strike a colleague in a dispute, and does not say that he saw it (CAS-C120).
-- **Knowledge.** From 1963 to 1967 the Inter-American Commission sent his government 103 complaints, and his foreign minister denied that it was competent (CAS-C054). In March 1987 Amnesty International asked its readers to write to him about one prisoner (CAS-C055). In 1988 a journalist put the charges to him. He denied them. To the question whether all former prisoners lied he gave a reply that can be read in two ways (CAS-C054). In 1992 he said that no prisoner had ever been tortured or met with physical violence. His minister of the interior had admitted beatings to a United Nations mission in 1988 (CAS-C109).
+- **Agency.** In 1965 he refused such prisoners the name and tied release to rehabilitation (CAS-C052). He negotiated the release of 1978 (CAS-C056). No order from him for a particular act of violence was found (CAS-C053). Two reports tell of violence by his own hand. A lawyer told the jurists of 1962 that Castro had tried to strike a colleague in a dispute, and does not say that he saw it (CAS-C120). Víctor Gámez, a captured rebel, said in 1987 that he had seen Castro kick a prisoner under questioning (S28, p. 44) (CAS-C114). Each stands alone, and neither confirms the other.
+- **Knowledge.** From 1963 to 1967 the Inter-American Commission sent his government 103 complaints, and his foreign minister denied that it was competent (CAS-C054). In January 1987 a prisoner, Andrés Solares, claimed his freedom from him in a letter, and in March Amnesty International asked its readers to write to him about the same man (CAS-C055). That any of this reached him is not shown. In 1988 a journalist put the charges to him. He denied them. To the question whether all former prisoners lied he gave a reply that can be read in two ways (CAS-C054). In 1985 he said that torture had never been tolerated (S68, pp. 221-223), and in 1992 that no prisoner had ever been tortured or met with physical violence. His minister of the interior had admitted beatings to a United Nations mission in 1988 (CAS-C109).
 - **Alternatives.** Inspection by an outside body. He offered a visit by the Red Cross and refused the word inspection. Visits took place in 1988 and 1989. Then, says Human Rights Watch, his government broke the agreement. The mission of the United Nations came by invitation (CAS-C083).
 - **Constraint and opportunity.** Armed opponents with foreign support were active in the early 1960s, and this was his standing reason.
 - **Cost.** He names none. Those freed were allowed to leave and did not have to. By his own count only 82 of the first 400 then wished to go to the United States.
 - **Consequence.** About 3,600 were freed. Others, Chanes among them, stayed for the full term. Peasants who had fought Batista and then the new state speak of fifteen to thirty years as men who refused the plan of rehabilitation (CAS-C102).
-- **Accounts in conflict.** Prisoners of the 1960s to the 1980s and those of the 1990s describe similar treatment to different listeners. The older ones also speak of new terms for those who refused rehabilitation (CAS-C053). The state denied both.
+- **Accounts in conflict.** Prisoners of the 1960s to the 1980s and those of the 1990s describe similar treatment to different listeners. The older ones also speak of new terms for those who refused rehabilitation. Rigoberto Acosta Díaz says this of himself, and three other men tell of terms that ran on for six months or a year (S28, pp. 19, 56, 77, 123) (CAS-C053). The state denied both.
 
 ### 4.16 The offensive of 1968 and the harvest of 1970
 
@@ -457,14 +457,17 @@ The table lists the voices heard, what each can support, and how far the witness
 | --- | --- | --- | --- |
 | A member of the first court, unnamed | Rebel airman | The acquittal, and a new court named by Castro (CAS-C020, CAS-C117) | Anonymous, in exile, defending his own vote |
 | A pilot's wife, unnamed | Relative | The second trial as families saw it (CAS-C020) | Anonymous, through a jurists' report |
+| Guillermo Estévez and Carlos Lazo | Pilots tried twice | Kept from the second trial; eighteen and almost twenty-one years in prison (CAS-C020) | Exiles, writing in 1987 for a campaign and in 2001 |
 | Huber Matos | Officer and prisoner | Trial and twenty years (CAS-C023) | Memoir after forty years |
 | Mario Chanes de Armas | Comrade and prisoner | Thirty years; loss of a son; two visits a year (CAS-C057) | Interview given to a Miami newspaper |
 | Jesús Yánez Pelletier | Aide and prisoner | Eleven years, then human rights work in Cuba (CAS-C057) | Told by others |
-| Rigoberto Acosta Díaz and twenty-three others | Prisoners | Held after their terms had ended (CAS-C053) | A list of the Inter-American Commission in 1979; their own words were not read |
+| Rigoberto Acosta Díaz | Prisoner | Kept four years beyond his term for refusing rehabilitation; the cry of a condemned man (CAS-C053, CAS-C115) | His own statement of 1987, gathered for a campaign. The Inter-American Commission lists him with twenty-three others, with another term |
+| Víctor Gámez | Rebel captured in the Escambray | Saw Castro kick a prisoner under questioning (CAS-C114) | One sentence, in the same collection of 1987 |
 | Twenty-two prisoners of Combinado del Este | Held in 1988 | Beatings, mock executions, new terms for refusing rehabilitation (CAS-C053) | A letter handed to the mission of the United Nations |
 | Two women, not named in print | Former prisoners | Death of Julia González-Roquete in Guanajay for want of care (CAS-C116) | A complaint of 1974 to the Inter-American Commission |
+| Fidelina Suárez | Prisoner for almost sixteen years | Nursed Julia González in her last days (CAS-C116) | In the same collection of 1987 |
 | Miguel Ángel Olba Benito | Lawyer in exile | 166 prisoners bled and shot at La Cabaña in one day of May 1966 (CAS-C115) | Would not name his source |
-| Andrés Solares Teseiro | Engineer and prisoner | Eight years for planning a party (CAS-C055) | Told by Amnesty International; his own words were not read |
+| Andrés Solares Teseiro | Engineer and prisoner | Eight years, by his account for only studying whether to ask that a party be registered (CAS-C055) | His own letter to Castro of 1987; Amnesty International tells more of the charge |
 | Carlos Moore | Black Cuban, later exile | Forced confession and labour camp (CAS-C033) | Interview decades later; part of his account is disputed |
 | Esteban Morales Domínguez | Black scholar in Havana | Silence on race and its cost (CAS-C031) | Party member writing in Cuba |
 | Betty of Ciego de Ávila and Rosa of Havana | Literacy teachers | A pupil's tears; own independence (CAS-C027) | Interviewed in Cuba decades later |
@@ -491,7 +494,7 @@ The table lists the voices heard, what each can support, and how far the witness
 
 ### 7.1 Did the man change, or only his position?
 
-**One view: power was the aim from the start.** His sister Juanita swore in 1965 that he had deceived the Cuban people, and had planned a communist takeover before he reached the mountains. For the second point she named only "information that I received" (S101). The best evidence is the paragraph of the Moncada defence that gives the movement, for a time, every power but that of altering the Constitution (CAS-C001), the letter of 1954 on destroying factions (CAS-C012), the private oath of June 1958 (CAS-C010), and the admission of December 1961 that the defence had been written so as not to narrow support (CAS-C002).
+**One view: power was the aim from the start.** His sister Juanita swore in 1965 that he had deceived the Cuban people, and had planned a communist takeover before he reached the mountains. For the second point she named only "information that I received" (S101). Juan Clark, a scholar in exile, writes that he held out the hope of democracy deceptively in order to seize power, and cites no document (S54). The best evidence is the paragraph of the Moncada defence that gives the movement, for a time, every power but that of altering the Constitution (CAS-C001), the letter of 1954 on destroying factions (CAS-C012), the private oath of June 1958 (CAS-C010), and the admission of December 1961 that the defence had been written so as not to narrow support (CAS-C002).
 
 **Another view: events moved him.** The promises of 1957 were made jointly and in public. The talk of December 1961 also says that his thinking grew day by day. The refusal of elections came after sabotage, broken trade and an invasion (CAS-C016). Farber adds a point that cuts across both views. He finds control from above already in the land law and the union congress of 1959, before the invasion, and says that the leaders had kept their radical aims largely to themselves before victory (CAS-C025).
 
@@ -520,7 +523,7 @@ Tahbaz calls the conditions "brutally inhumane" but refuses the term "concentrat
 
 ### 7.5 Prisons: official and exile accounts
 
-The state said that nobody was tortured, and prisoners said that many were (CAS-C054, CAS-C053). The older statements reached the Inter-American Commission and the United Nations as complaints by prisoners and opponents. The later findings of Human Rights Watch rest on other prisoners and another method. The two groups are thus partly independent. Castro denied the charges, offered a visit by the Red Cross and refused anything called an inspection. The Red Cross visited in 1988 and 1989, until, says Human Rights Watch, his government broke the agreement. Its findings are not public in the sources read (CAS-C083). A mission of the United Nations came by invitation in September 1988. The minister of the interior admitted to it that prisoners had been beaten, and the mission set down 137 complaints without judging them (S89, paras 69-70) (CAS-C109).
+The state said that nobody was tortured, and prisoners said that many were (CAS-C054, CAS-C053). The older statements reached the Inter-American Commission and the United Nations as complaints by prisoners and opponents. Fifty more were gathered within days for a campaign at the United Nations in 1987, and the ledger says of each one cited what the witness saw and what was hearsay (S28). The later findings of Human Rights Watch rest on other prisoners and another method. The two groups are thus partly independent. Castro denied the charges, offered a visit by the Red Cross and refused anything called an inspection. The Red Cross visited in 1988 and 1989, until, says Human Rights Watch, his government broke the agreement. Its findings are not public in the sources read (CAS-C083). A mission of the United Nations came by invitation in September 1988. The minister of the interior admitted to it that prisoners had been beaten, and the mission set down 137 complaints without judging them (S89, paras 69-70) (CAS-C109).
 
 ### 7.6 Pressure from below or control from above?
 
@@ -547,7 +550,7 @@ Martínez Alier and Kozameh, known here only through Farber, read peasants' lett
 **Against the picture of a man who never admitted fault**
 
 - He blamed himself in 1970, spoke of deep error in 2005, and accepted responsibility for the treatment of homosexuals in 2010 (CAS-C050, CAS-C051, CAS-C043).
-- In 1985, in office, he said that the exclusion of believers from the Party had been his own rule and that discrimination existed (CAS-C088). In 1974 he told women that they were still discriminated against (CAS-C103).
+- In 1985, in office, he said that the exclusion of believers from the Party had been his own rule and that discrimination, which he called subtle, existed (CAS-C088). In 1974 he told women that they were still discriminated against (CAS-C103).
 
 **Against the picture of a man open to correction**
 
@@ -571,10 +574,10 @@ Martínez Alier and Kozameh, known here only through Farber, read peasants' lett
 **Not established**
 
 - Who gave the orders for the killing of Osorio, the Santiago shootings and the action against the tugboat.
-- Whether Castro saw the appeals for prisoners that were addressed to him.
+- Whether Castro saw the appeals for prisoners, and the letter of one of them, that were addressed to him.
 - Whether he still intended elections in early 1959.
-- How many were held for political offences in the 1960s. Hugh Thomas, as Human Rights Watch quotes him, has Castro admit to 20,000 "political prisoners" in a speech. The report dates it to 1965 in the text and to 1969 in a note (S39, chapter XI). The American index of his speeches has no entry for it under March 1969.
-- How many men were shot in all. The American embassy counted over 300 by 25 February 1959 (CAS-C019). Hugh Thomas is quoted with a figure of some 2,000 by early 1961 (S39, chapter XI).
+- How many were held for political offences in the 1960s. Hugh Thomas, as Human Rights Watch quotes him, has Castro admit to 20,000 "political prisoners" in a speech. The report dates it to 1965 in the text and to 1969 in a note (S39, chapter XI). The American index of his speeches has no entry for it under March 1969. Serrano quotes more than 10,000 from the same author, it seems for 1959 and 1960 (S84, p. 233).
+- How many men were shot in all. The American embassy counted over 300 by 25 February 1959 (CAS-C019). Hugh Thomas is quoted with two figures: probably some 2,000 by early 1961 (S39, chapter XI), and 1,330 for 1959 and 1960 (S84, p. 233). His own book was not opened, so the difference is not explained here.
 - The number of UMAP inmates and deaths, and of people who left through Mariel; for these Human Rights Watch gives over 125,000 (S41). For the businesses taken in 1968 one figure, of almost sixty thousand, was found (CAS-C048).
 - What the prisoners' own files say about Chanes and Yánez Pelletier.
 - The military weight of Cuito Cuanavale, on which historians differ.

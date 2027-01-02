@@ -195,7 +195,7 @@ What separates the two is what was given up for the end. Two presidents who kept
 
 A doubt does not stop a harm by itself. It can also show what was known, and so bear on H.
 
-**Washington, 1964 and 1965.** In recorded calls of May 1964 Johnson said that Vietnam was not worth fighting for, that he saw no way out, and that Communists might follow those who ran from them. He suited his talk to the listener (LBJ-C036). On 16 July 1965 he told the Pentagon that he meant to approve the large troop plan, and only afterwards held the meetings at which Under Secretary of State George Ball argued for withdrawal. Whether these could still have changed the decision is contested (LBJ-C043). On 22 July, by an aide's notes, he asked whether following his general's requests did not mean "a new war", and "Are we killing civilians along with VC?", the Viet Cong. Some civilians were, he was told, and half of those killed by air, he said, were not VC (LBJ-C044). R lies in the questions, H in a decision that the answers did not change.
+**Washington, 1964 and 1965.** In recorded calls of May 1964 Johnson said that Vietnam was not worth fighting for, that he saw no way out, and that Communists might follow those who ran from them. He suited his talk to the listener (LBJ-C036). On 16 July 1965 he told the Pentagon that he meant to approve the large troop plan, and only afterwards held the meetings at which Under Secretary of State George Ball argued for withdrawal. Whether these could still have changed the decision is contested (LBJ-C043). On 22 July, by an aide's notes, he asked whether it would hurt "our chances at a conference if we started killing civilians", whether following his general's requests did not mean "a new war", and "Are we killing civilians along with VC?", the Viet Cong. Some civilians were, he was told, and half of those killed by air, he said, were not VC (LBJ-C044). The first question weighs a cost, and the third can be read either way. R lies in the second, which turns to his own course, and H in a decision that the answers did not change.
 
 **Havana, January to April 2003.** In a January interview, which he read out after April's executions, Castro said that no death sentence had been carried out since the spring of 2000, that this was not a lasting moratorium, and that Cuba was moving toward abolition (CAS-C082). On 11 April Lorenzo Enrique Copello Castillo, Bárbaro Leodán Sevilla García and Jorge Luis Martínez Isaac were shot. They had hijacked a ferry and threatened its passengers, all the hostages had been rescued unharmed, and the Council of State, led by Castro, had upheld the sentences (CAS-C068). Two weeks later he spoke of friends' sensitivity about the death penalty "que en muchos aspectos nosotros mismos compartimos" (which in many respects we ourselves share) (CAS-C069). The premise is questioned in public, and the act is defended.
 
@@ -330,7 +330,7 @@ In the table an entry counts as corrected if it, or a sentence resting on it, ha
 | Marcus Aurelius | 109 | 23 of 109 | 24 of 109 | 38 | 11 | 42 | 28 |
 | Deng Xiaoping | 107 | 42 of 65 | 59 of 84 | 42 | 16 | 59 | 42 |
 | Socrates | 82 | 8 of 14 | 9 of 23 | 32 | 23 | 29 | 24 |
-| Fidel Castro | 122 | 75 of 121 | 45 of 121 | 26 | 10 | 69 | 54 |
+| Fidel Castro | 123 | 75 of 121 | 45 of 121 | 26 | 10 | 69 | 54 |
 | Friedrich Nietzsche | 108 | 71 of 108 | 13 of 91 | 15 | 5 | 52 | 39 |
 | Idi Amin | 133 | 73 of 133 | 17 of 133 | 26 | 13 | 104 | 75 |
 | Abraham Lincoln | 122 | 28 of 74 | 69 of 76 | 23 | 9 | 55 | 43 |
@@ -339,7 +339,7 @@ In the table an entry counts as corrected if it, or a sentence resting on it, ha
 | Immanuel Kant | 107 | 46 of 107 | 25 of 107 | 22 | 11 | 49 | 32 |
 | Gamal Abdel Nasser | 102 | 51 of 102 | 27 of 103 | 31 | 26 | 68 | 56 |
 | Hannah Arendt | 138 | 52 of 108 | 21 of 30 | 68 | 30 | 80 | 65 |
-| Sum | 2,462 | | | 674 | 291 | 1,206 | 885 |
+| Sum | 2,463 | | | 674 | 291 | 1,206 | 885 |
 
 **Wording was unstable.** Eighteen closing checks opened nearly every entry that their dossier then had, and 814 of 1,907 needed a correction, 43 in a hundred. Fourteen second checks did the same, and 412 of 1,511 needed one, 27 in a hundred. Repaired entries were no safer: 370 of 892 had to be changed again by the next reader, partly for older faults. In Lincoln's dossier a third check opened all 122 entries once more and still found fifteen that would have misled. In Arendt's, most of what her papers added had been read by one reader only. A third check compared 109 entries with the papers again and corrected 79.
 

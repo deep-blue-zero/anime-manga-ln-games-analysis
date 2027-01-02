@@ -736,6 +736,8 @@ Part G left open that four books in copyright (CAS-S22, CAS-S27, CAS-S28, CAS-S5
 | --- | --- | --- |
 | CAS-C114 | Víctor Gámez, a captured rebel, stated in the 1980s that he saw Fidel Castro himself kick a prisoner during an interrogation at Topes de Collantes. The claim was WEAK. | CAS-S28 alone carried the kick, and no lawful copy or second witness was found. That Castro questioned captured rebels stays in CAS-C092. His own account of a commander who frightened prisoners stays in CAS-C109. |
 
+The claim came back on 2 January 2027, when its source was allowed again (Part O).
+
 ## Part I. Reading of repaired wording, 31 December 2026
 
 This reader is another context of a language model and had no earlier part in the dossier.
@@ -970,3 +972,38 @@ For this reading the source was printed beside nearly all quotations of file 05.
 **A second random test, also on 1 January 2027.** After these changes a program drew three other claims and one other sentence of this dossier, as it did for all 23. Two readers opened them at their sources, and neither knew what the other had found. Whatever one of them doubted went to a third reader, who had their notes side by side and worded repairs. A fourth judged the repairs at the sources and classed the old words once more. What neither of the first two doubted was not opened again and counts as sound. By this count CAS-C022, CAS-C031 and CAS-C105 had small faults. The sentence (Section 6 of file 05: "The reason was that the Revolution stood for the interests of the whole nation, …") had a small fault. 19 changes were entered: ten in file 03, six in file 05, two in file 02 and one in file 06.
 
 In the whole sample 8 of 69 claims would have misled, and the study allows one in ten, so the corpus did not pass ([tests of the checks](../../governance/TESTS_OF_THE_CHECKS.md#5-how-many-faults-are-left)). Where the fourth reader had put in words of its own, the third compared them with the sources. What the third then changed once more, in CAS-C031, one more reader compared.
+
+## Part O. Evidence put back, 2 January 2027
+
+Parts F and H gave up seven books in copyright that private persons had put online. On 2 January 2027 the owner of the study allowed them, as long as the claim cites them. One reader read them again (CAS-S22, S27, S28, S54, S68, S84, S87) and worded 17 entries and 74 lines. A second, trusting none of this, opened the same pages. Six entries and 53 lines stand. Eleven entries, five of them misleading, and 21 lines, six of them misleading, were worded anew.
+
+A third reader compared the second reader's wording with the pages. Of 32 items 17 stood and ten became more exact. Five would have misled in one and the same way. They left out that the second hearing of the airmen was lodged and held as a review, the form that the law left open to the prosecutor. The third reader also added Carlos Lazo as a witness to the shootings at Santiago in January 1959 (CAS-C019).
+
+CAS-C114 returns, so the ledger holds 123. To CAS-C004 and CAS-C119 the books add nothing. CAS-S28 was gathered by opponents for a campaign, so each entry says who speaks and whether they saw or heard it.
+
+Not opened: the law of 1896, the newspaper of 4 March 1959, any record of the airmen's second hearing.
+
+| Claim | What came back | What stands now | Certainty before and after |
+| --- | --- | --- | --- |
+| CAS-C002 | For him: Marta Rojas heard the speech of 1953 and says that it already named the needs of the poor. She took his side, and her book prints the pamphlet and not her notes | The statement is unchanged. A note says that no official record was kept, and the limits that nothing shows how far speech and pamphlet differ | WELL_SUPPORTED, unchanged |
+| CAS-C003 | For him: in court the prosecutor granted that Raúl Castro's group had spared men whom it could have killed | The statement is unchanged. The limits name the one place for which this is shown | ESTABLISHED, unchanged |
+| CAS-C017 | Against him: Juan Clark, a scholar in exile, calls the promise of democracy deceptive and cites no document | The statement is unchanged. Clark stands beside Castro's sister | WELL_SUPPORTED, unchanged |
+| CAS-C019, not on the list | Against his government: Carlos Lazo, held in the same jail, writes that none of the men shot had been tried, and by hearsay names Raúl Castro | The statement is unchanged. Lazo stands beside the consulate, which wrote of military courts. He gives 8 January and not the 12th, and tells of no part that Fidel Castro had | WELL_SUPPORTED, unchanged |
+| CAS-C020 | Both ways. Against him: two convicted pilots tell of a second trial held without them, of eighteen and almost twenty-one years in prison, and, by hearsay, of terms that Castro fixed. For him: the first court had held the bombing to be proved, one pilot was let go early, in 1979, and by his story the terms took the place of death sentences | The statement gives 2 or 3 March and names those who say that the accused were absent. The judgment is cited in Spanish, with what it held proved | ESTABLISHED, unchanged |
+| CAS-C053 | Against his government: Rigoberto Acosta Díaz says himself that he was kept four years longer for refusing rehabilitation. Six others tell of terms that ran on, or of blows | His words stand beside the Commission's list, with the difference on his sentence | WELL_SUPPORTED, unchanged |
+| CAS-C054 | Against him: a prisoner had written to him a year before the interview | The statement is unchanged. The letter is named, and so is the doubt whether he received it | ESTABLISHED, unchanged |
+| CAS-C055 | Against his government: in his own letter Andrés Solares appeals to the constitution and to Castro as a lawyer, and tells of a psychiatric ward. Amnesty International tells of drafts to foreign politicians, which he does not mention | Both accounts stand side by side | WELL_SUPPORTED, unchanged |
+| CAS-C072 | Against him: two convicted pilots also say that he named the new court | The statement is unchanged. The limits weigh who says so. Three sources tell of a television speech, and its text was not found | ESTABLISHED, unchanged |
+| CAS-C073 | Both ways. Against him: the prosecutor could not appeal, and the defence lawyers reminded him of his own trial. For him: the law allowed a review, and a review was what was held | The statement has articles 100 and 107 in the wording of March 1959, the form of the second hearing, the telegram to him and the message of the bar of Santiago. The limits say what he knew of this, and when | WELL_SUPPORTED, unchanged |
+| CAS-C088 | Both ways. For him: on principle he could agree with no discrimination, by no means all whom the rule kept out had been enemies, and even one believer set back was too many. Against him: he called the discrimination subtle and laid the delay at the door of the Churches as well | The statement has the friar's question and both halves of the answer. Every quotation has its page | ESTABLISHED, unchanged |
+| CAS-C108 | For him: the passage on belief as a right is confirmed, and he names the constitution beside it | Only this note changes | WELL_SUPPORTED, unchanged |
+| CAS-C109 | Both ways. He had denied torture in Spanish in 1985 too. Against the denial: five former prisoners on what they suffered or saw | The statement now names the interviewer. Of a shooting in 1975 the entry also says what the prisoners had done before it | ESTABLISHED, unchanged |
+| CAS-C111 | Both ways. A second former prisoner and Castro himself tell of the amnesty of 1955. Against him: Juan Clark writes that he never offered such an amnesty. For him: in 1985 he offered to free 72 or 73 prisoners | The statement is unchanged. The limits name this offer, the release of 1978 and his reason for keeping the others | WELL_SUPPORTED, now ESTABLISHED |
+| CAS-C114 | Against him: Víctor Gámez says that he saw Castro kick a prisoner under questioning | The claim returns under its number. It has no day and no second witness, and Castro's denial of 1985 stands beside it | Taken out, now WEAK |
+| CAS-C115 | Against his government: one prisoner heard a condemned man cry out that his blood had been taken | The case stands beside the press report and the Commission's papers. Nothing read connects Castro with it | WEAK, unchanged |
+| CAS-C116 | Against his government: Fidelina Suárez nursed Julia González in her last days | Two accounts, thirteen years apart, stand side by side. What Castro knew is not known | WEAK, now WELL_SUPPORTED |
+| CAS-C120 | Neither way | The limits refer to CAS-C114. Neither report confirms the other | WEAK, unchanged |
+
+### Wording that only its writer has read
+
+None from this round. The third reader worded CAS-C019, C020, C073 and C111 anew, with the sentences on them in files 02, 05 and 06, and the integrator compared the new words in these four entries with the pages.
