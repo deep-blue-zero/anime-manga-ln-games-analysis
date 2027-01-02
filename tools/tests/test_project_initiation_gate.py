@@ -1391,7 +1391,7 @@ class RunAdmissionTests(unittest.TestCase):
         # The branch's own inadmissible reading still fails.
         self.assertTrue(any("active authorized run" in error for error in errors(self.candidate(new=True), cut)))
 
-    def frozen_publication(self, *, authorize=True):
+    def frozen_publication(self, *, authorize=True, reading_metadata=b""):
         from frozen_publication import FIELD
 
         f = self.fixture
@@ -1402,7 +1402,7 @@ class RunAdmissionTests(unittest.TestCase):
         manifest = scope + "PUBLICATION_MANIFEST.json"
         notice = scope + "PUBLICATION_README.md"
         body = authority_markdown("deep_reading", "Completed independent reading").replace(
-            b"status: canonical", b"generation: G2\nstatus: draft_noncurrent"
+            b"status: canonical", b"generation: G2\n" + reading_metadata + b"status: draft_noncurrent"
         ).replace(b"do_not_use_as_current_authority: false", b"do_not_use_as_current_authority: true")
         source = b'{"units":["V01"],"admission":"CLOSED"}\n'
         notice_body = body.replace(b"artifact_type: deep_reading", b"artifact_type: publication_notice")
@@ -1467,6 +1467,121 @@ class RunAdmissionTests(unittest.TestCase):
         snapshot.entries[PROJECT_INITIATION_GATE_PATH] = SnapshotEntry(
             PROJECT_INITIATION_GATE_PATH, "100644", (json.dumps(control) + "\n").encode()
         )
+
+    def canonical_edition(self, *, prior=True, archived=False, transform=None, amend=None):
+        from frozen_publication import EDITION_FIELD, FIELD
+
+        candidate, paths = self.frozen_publication(reading_metadata=(
+            b"artifact_id: G2-V01\nauthority_generation: G2\nsource_boundary: V01\n"
+            b"do_not_use_as_literary_evidence: true\nauthority_scope: Review\n"
+        ))
+        f, manifest = self.fixture, paths["manifest"]
+        prefix = f.prefix + "current/"
+        issued = prefix + "READING.md"
+        data = candidate.entries[paths["reading"]].data.replace(
+            b"draft_noncurrent", b"canonical"
+        ).replace(b": true\n", b": false\n").replace(b"authority_scope: Review", b"authority_scope: Adopted")
+        if transform:
+            data = transform(data)
+        control = json.loads(candidate.entries[PROJECT_INITIATION_GATE_PATH].data)
+        edition = {
+            "manifest_sha256": control[FIELD][manifest]["manifest_sha256"],
+            "generation": "G2", "destination_prefix": prefix, "authorization": "Owner adoption",
+            "readings": {"READING.md": hashlib.sha256(data).hexdigest()},
+        }
+        if amend:
+            amend(edition)
+        control[EDITION_FIELD] = {manifest: edition}
+        candidate.entries[PROJECT_INITIATION_GATE_PATH] = SnapshotEntry(
+            PROJECT_INITIATION_GATE_PATH, "100644", json.dumps(control).encode()
+        )
+        if prior:
+            self.publish(GitSnapshot(self.root, "DECISION", {
+                p: e for p, e in candidate.entries.items() if archived or p not in paths.values()
+            }))
+        candidate.entries[f.entrypoint] = SnapshotEntry(
+            f.entrypoint, "100644", candidate.entries[f.entrypoint].data.replace(
+                b"status: canonical", b"authority_generation: G2\nstatus: canonical")
+        )
+        candidate.entries[issued] = SnapshotEntry(issued, "100644", data)
+        return candidate, paths, issued
+
+    def test_edition_requires_previous_decision_even_with_reviewed_archive(self):
+        candidate, _, _ = self.canonical_edition(prior=False)
+        self.assertTrue(any("active authorized run" in e for e in self.failures(candidate)))
+
+    def test_canonical_edition_and_first_parent_audit_preserve_the_archive(self):
+        candidate, paths, issued = self.canonical_edition()
+        self.assertEqual(self.failures(candidate), [])
+        prior = self.main
+        head = self.publish(candidate)
+        integrated = GitSnapshot.from_commit(self.root, head)
+        self.assertEqual(validate_project_initiation_gate(integrated, set(), comparison=prior), [])
+        self.assertIn(b"status: draft_noncurrent", integrated.entries[paths["reading"]].data)
+        self.assertIn(b"status: canonical", integrated.entries[issued].data)
+        self.assertEqual(self.failures(integrated), [])
+        integrated.entries[issued] = SnapshotEntry(issued, "100644", integrated.entries[issued].data + b"Later\n")
+        self.assertTrue(any("active authorized run" in e for e in self.failures(integrated)))
+
+    def test_canonical_edition_cannot_cover_other_paths_or_waive_archive_checks(self):
+        candidate, paths, issued = self.canonical_edition(archived=True)
+        self.assertEqual(self.failures(candidate), [])
+        for path, mode, change, error in (
+            (issued, "100644", lambda b: b + b"Modified\n", "digest changed"),
+            (issued, "120000", lambda b: b, "nonregular"),
+            (paths["reading"], "100644", lambda b: b + b"Modified\n", "publication byte count"),
+            (self.fixture.entrypoint, "100644", lambda b: b.replace(b"G2", b"G1"), "adopted generation"),
+            (PROJECT_INITIATION_GATE_PATH, "100644", lambda b: b.replace(b"Owner adoption", b"Revised"),
+             "prior main decision"),
+        ):
+            with self.subTest(path=path, mode=mode):
+                edited = GitSnapshot(self.root, "EDIT", dict(candidate.entries))
+                edited.entries[path] = SnapshotEntry(path, mode, change(edited.entries[path].data))
+                self.assertTrue(any(error in e for e in self.failures(edited)))
+        extra = self.fixture.prefix + "current/ANOTHER.md"
+        candidate.entries[extra] = SnapshotEntry(extra, "100644", candidate.entries[issued].data)
+        self.assertTrue(any("active authorized run" in e for e in self.failures(candidate)))
+
+    def test_edition_digest_cannot_authorize_a_changed_reading_or_boundary(self):
+        for original, changed in (
+            (b"Completed independent reading", b"Different conclusion"),
+            (b"source_boundary: V01", b"source_boundary: V02"),
+            (b"artifact_id: G2-V01", b"artifact_id: G2-V02"),
+            (b"artifact_type: deep_reading", b"artifact_type: essay"),
+            (b"do_not_use_as_literary_evidence: false", b"do_not_use_as_literary_evidence: true"),
+        ):
+            with self.subTest(original=original):
+                candidate, _, _ = self.canonical_edition(transform=lambda data: data.replace(original, changed))
+                self.assertTrue(any("only authority metadata" in e for e in self.failures(candidate)))
+
+    def test_edition_cannot_drop_the_archive_or_override_the_architecture(self):
+        candidate, paths, _ = self.canonical_edition()
+        without_archive = GitSnapshot(self.root, "NO_ARCHIVE", {
+            p: e for p, e in candidate.entries.items() if p not in paths.values()
+        })
+        self.assertTrue(any("active authorized run" in e for e in self.failures(without_archive)))
+        candidate.entries.pop(self.fixture.architecture)
+        self.assertTrue(any("architecture" in e.lower() for e in self.failures(candidate)))
+
+    def test_edition_needs_every_named_pair(self):
+        candidate, _, _ = self.canonical_edition(
+            amend=lambda e: e["readings"].update({"MISSING.md": "a" * 64}))
+        self.assertTrue(any("no verified original reading" in e for e in self.failures(candidate)))
+
+    def test_edition_binding_rejects_malformed_or_overlapping_scope(self):
+        from frozen_publication import EDITION_FIELD, publication_grants
+
+        candidate, paths, _ = self.canonical_edition(prior=False)
+        for change in (
+            {"authorization": ""}, {"readings": {}}, {"readings": {"../outside.md": "a" * 64}},
+            {"readings": {"READING.md": "bad"}}, {"manifest_sha256": "0" * 64},
+            {"generation": "G3"}, {"destination_prefix": self.fixture.prefix + "G2/"},
+            {"destination_prefix": "series/another/current/"}, {"destination_prefix": self.fixture.prefix},
+        ):
+            with self.subTest(change=change):
+                control = json.loads(candidate.entries[PROJECT_INITIATION_GATE_PATH].data)
+                control[EDITION_FIELD][paths["manifest"]].update(change)
+                self.assertTrue(publication_grants(control)[1])
 
     def test_reviewed_frozen_publication_accepts_complete_noncurrent_import_and_squash_audit(self):
         candidate, paths = self.frozen_publication()
