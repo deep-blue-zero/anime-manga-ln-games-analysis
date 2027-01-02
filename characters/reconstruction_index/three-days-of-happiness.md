@@ -10,9 +10,9 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 
 - Registry file: [`characters/reconstruction_capabilities/three-days-of-happiness/himeno@original-novel.jsonl`](../reconstruction_capabilities/three-days-of-happiness/himeno@original-novel.jsonl)
 
-<a id="three-days-of-happiness-himeno-original-novel-monograph-readings-synthesis-20270102-01"></a>
+<a id="three-days-of-happiness-himeno-original-novel-monograph-readings-synthesis-20270102-02"></a>
 
-#### Assessment `three-days-of-happiness-himeno-original-novel-monograph-readings-synthesis-20270102-01`
+#### Assessment `three-days-of-happiness-himeno-original-novel-monograph-readings-synthesis-20270102-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `three-days-of-happiness:himeno`
@@ -81,7 +81,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
   - `two-sequences-one-document` (evidence-backed limitation): In her own person Himeno is shown in two concentrated sequences \(Ch01; Ch09 P0136 to Ch10 P0200\), one classroom answer and one letter; her decade between ten and twenty is never shown.
 - Evidence at basis commit:
   - [`three-days-of-happiness:himeno@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/three-days-of-happiness/studies/TDH_HIMENO_NOVEL_MONOGRAPH.md)
-- Superseded by: `three-days-of-happiness-himeno-original-novel-monograph-readings-synthesis-20270102-01`
+- Superseded by: `three-days-of-happiness-himeno-original-novel-monograph-readings-synthesis-20270102-02`
 
 ### Subject `three-days-of-happiness:kusunoki@original-novel`
 
