@@ -112,6 +112,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "after-the-rain",
+      "stable_slug": "after-the-rain",
+      "canonical_title": "After the Rain / 恋は雨上がりのように",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/after-the-rain/",
+      "canonical_entrypoint": "series/after-the-rain/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_AFTER_THE_RAIN_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 恋は雨上がりのように, analyzing character development, directed relationships including romantic feeling, Japanese expression, page form and drawn weather from the supplied collected volumes, treating the title's romance and after-the-rain cues as hypotheses to test and excluding adaptations and translations."
+    },
+    {
       "series_id": "agents-of-the-four-seasons",
       "stable_slug": "agents-of-the-four-seasons",
       "canonical_title": "Agents of the Four Seasons",
