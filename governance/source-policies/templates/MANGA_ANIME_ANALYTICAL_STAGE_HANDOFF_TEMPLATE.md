@@ -2,11 +2,11 @@
 title: Manga / Anime Analytical Stage Handoff Template
 artifact_id: MANGA_ANIME_ANALYTICAL_STAGE_HANDOFF_TEMPLATE
 artifact_type: analytical_handoff_template
-version: "1.3"
+version: "1.4"
 status: canonical
 scope: reusable operational template; not a populated analytical handoff
 created: 2026-09-13
-last_updated: 2026-12-28
+last_updated: 2027-01-01
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/templates/MANGA_ANIME_ANALYTICAL_STAGE_HANDOFF_TEMPLATE.md
@@ -90,6 +90,8 @@ Record language, edition, continuity, source units, game build/locked inventory 
 
 **Known missing inputs and consequences:** <Do not replace inaccessible documents with assumed summaries.>
 
+**Consequential refusals and active holds:** <Public-safe incident or record reference under [topology Section 9.1](../MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration); affected operation, obligation and actual coverage; cancellation/hold state; excluded output and downstream reliance or uncertainty; permitted next action and acceptance condition. State none only if known; do not reproduce refused payloads.>
+
 **Retrieval plan:** <What must be read first and how deeper evidence can be reached.>
 
 ## 4. Target artifacts and output manifest
@@ -167,6 +169,8 @@ Write a substantive orientation to established conclusions, important competing 
 **Receipt/responsibility decision:** <ACCEPTED or BLOCKED, with reason and scope. This records acceptance of the transfer and assigned responsibility, not semantic approval of the analysis.>
 
 **Permitted next action:** <Bounded continuation under current authorization.>
+
+**Carried refusal holds:** <Which restrictions and dependent obligations remain blocked; transfer receipt is not permission to retry.>
 
 ## 11. Integration receipt
 

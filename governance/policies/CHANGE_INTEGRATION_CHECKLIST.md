@@ -34,6 +34,8 @@ A procedural conflict exists when a rule, validator check or process demonstrabl
 
 Proposing is not executing. Executing a remedy needs owner authorization naming its exact scope. Never weaken or suppress a failing check, or change tests, to manufacture a passing result.
 
+A platform safety restriction is not a repository procedural conflict the owner may waive. Apply [topology Section 9.1](../source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration); independently demonstrated defects may be corrected only through permissible authorized work, never by repeating or rerouting the refused operation.
+
 ## Maintained documents: targeted edits
 
 These rules apply to maintained analytical prose, ledgers, readiness tables, project-local indexes and other authored documents, in clone and connector workflows alike. A filename containing "index" or "ledger" does not make a file generated.
@@ -51,6 +53,8 @@ When integrating a substantial artifact produced in another session, apply `../s
 ### GitHub connector limits and failed writes
 
 A contents or tree API may need the full updated file. Build that payload from the complete verified source plus targeted edits, use current blob SHAs and non-forced ref updates, and prefer one atomic commit for files that must stay consistent. If a read is truncated or a payload cannot be handled reliably, move the edit to a Git-capable environment or report the blocker with a proposed patch; never replace the document approximately. After a timeout or ambiguous response, inspect the remote branch before retrying, and retry only what is missing.
+
+These recovery routes apply only to ordinary technical failures. On an explicit or unresolved possible safety refusal, stop the affected operation, cancel automatic retries and apply [topology Section 9.1](../source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration). Do not use another connector, direct Git, different tool or alternate file-writing route to accomplish it. Permitted readback may establish side effects without retrieving refused material. Exclude inadvertently produced refused outputs and hold dependent mandatory acceptance or integration obligations. Report the blocker through an allowed channel when the incident record cannot be written.
 
 ## Branch routing and cleanup
 

@@ -2,11 +2,11 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.10"
+version: "1.11"
 status: canonical
 scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -119,6 +119,8 @@ For example, a pause may support a bounded timing observation while bodily hesit
 
 Required unresolved evidence blocks the corresponding completion claim. Optional enrichment does not block an otherwise adequate scoped artifact. The producer may not silently convert REQUIRED into OPTIONAL to declare success. Scope changes require the authority applicable to the project and explicit recording.
 
+For consequential refusals, preserve the public-safe incident reference, hold state, affected obligation and actual coverage from [topology Section 9.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration). Use `PENDING`, `PARTIAL` or `UNAVAILABLE` as applicable; neither a refusal nor an excluded post-refusal result establishes completed evidence inspection or independent review. Transfer only permitted material, never refused payloads or restricted raw logs. Record downstream reliance or unknown exposure.
+
 ## 7. Claim revision and preservation
 
 Transfer enough of the argument to preserve its intellectual content: reasons, significant evidence, alternative explanations, disconfirming cases, developmental states, and limitations. Do not treat locators as decorative citations that can be dropped in a stylistic rewrite.
@@ -151,6 +153,8 @@ Before altering a live target, the receiver:
 
 Receipt acceptance is not semantic approval of every claim. The receiver still performs its assigned analysis and the relevant acceptance review. Tool success or a model's own confidence cannot substitute for this check.
 
+A receiving session must recover active refusal holds and dependent obligations before resuming. Accepting custody of a permitted partial handoff does not clear a refusal, authorize redispatch or certify a dependent stage. Identify the allowable next action and keep mandatory obligations blocked under topology Section 9.1.
+
 ## 10. Concurrency and stale-base handling
 
 Where the target has advanced since dispatch, compare the handed-off base, returned candidate, and current target. Do not overwrite newer ledger rows, later source progress, or concurrent specialist corrections with stale whole-file content.
@@ -170,6 +174,8 @@ For AV integration, verify the actual inspection route and whether new findings 
 For a substantive sequential source reading, acceptance also establishes the criteria of topology Section 4.1.6. A multi-agent review receipt is evidence of process, not of correctness.
 
 Passing a repository validator is necessary where required, but it is not a literary-quality certificate.
+
+Refusal-related acceptance is dependency-specific. Exclude inadvertent post-refusal outputs, identify and resolve any downstream contamination, and accept only independently valid outputs with every required obligation met. A classifier label supplies no substantive finding; an allowed write does not prove fidelity or independence. Required independent review cannot be replaced by self-review. Do not promote a candidate with any outstanding required refusal-related obligation; optional unresolved enrichment may remain open within the declared scope under Section 6.
 
 ## 12. Publication receipt and promotion
 
@@ -353,6 +359,10 @@ Source transcripts, raw evidence fields, machine syntax and creative passages re
 This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
 
 ## Changelog
+
+### v1.11 - 2027-01-01 - Refusals and dependent acceptance
+
+Sections 6, 9 and 11 preserve refusal holds and dependent obligations in handoffs and semantic acceptance.
 
 ### v1.10 - 2026-12-31 - Clarity over literary ornament
 
