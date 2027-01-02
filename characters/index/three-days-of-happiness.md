@@ -28,6 +28,7 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
   - `monograph-scope`: LIGHT_NOVEL CHAPTER: Bounded to her depicted existence in TDH-JP-01 chapters 1–15: the childhood chapter at ten, traces and testimony in chapters 3–9, the festival-night encounter and dinner (Ch09 P0136–Ch10 P0154) and her letter at twenty (Ch10 P0190–P0200). Her life between ten and twenty and her fate are not narrated. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
   - `synthesis-scope`: LIGHT_NOVEL CHAPTER: Whole-novel synthesis over native chapters 1–15 of TDH-JP-01, confined to this subject's cited sections. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
+  - [`notebook-state` — Longitudinal notebook, State: Himeno entries (among them TDH-S003, S005, S007, S019, S055)](../../series/three-days-of-happiness/TDH_LONGITUDINAL_NOTEBOOK.md#state)
   - [`novel-monograph` — Himeno novel monograph: bounded person-level portrait across U01–U15](../../series/three-days-of-happiness/studies/TDH_HIMENO_NOVEL_MONOGRAPH.md)
   - [`novel-synthesis` — Integrated novel synthesis, section 8: Himeno](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#8-himeno-the-promise-the-letters-and-the-prophecy)
   - [`synthesis-register` — Integrated novel synthesis, section 10.3: register and address](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#103-register-and-address)
@@ -36,6 +37,7 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
   - [`u07-reading` — U07 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U07_DEEP_READING.md#7-characters)
   - [`u09-reading` — U09 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U09_DEEP_READING.md#7-characters)
   - [`u10-reading` — U10 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U10_DEEP_READING.md#7-characters)
+  - [`u10-reading-reconstruction` — U10 accepted deep reading, section 4: factual and causal reconstruction (items 1 and 7–12)](../../series/three-days-of-happiness/readings/TDH_U10_DEEP_READING.md#4-factual-and-causal-reconstruction)
 
 <a id="kusunoki"></a>
 
