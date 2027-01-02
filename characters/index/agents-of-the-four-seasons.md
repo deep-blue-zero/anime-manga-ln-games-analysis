@@ -636,7 +636,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `monograph`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `monograph`: LIGHT_NOVEL VOLUME 3, 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`monograph` — Character monograph: The father of Ruri and Ayame: joint parental decisions and his protest at the hearing](../../series/agents-of-the-four-seasons/characters/AFS_HAZAKURA_FATHER_MONOGRAPH.md)
 
