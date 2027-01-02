@@ -112,6 +112,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "after-the-rain",
+      "stable_slug": "after-the-rain",
+      "canonical_title": "After the Rain / 恋は雨上がりのように",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/after-the-rain/",
+      "canonical_entrypoint": "series/after-the-rain/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_AFTER_THE_RAIN_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 恋は雨上がりのように, analyzing character development, directed relationships including romantic feeling, Japanese expression, page form and drawn weather from the supplied collected volumes, treating the title's romance and after-the-rain cues as hypotheses to test and excluding adaptations and translations."
+    },
+    {
       "series_id": "agents-of-the-four-seasons",
       "stable_slug": "agents-of-the-four-seasons",
       "canonical_title": "Agents of the Four Seasons",
@@ -126,6 +142,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese light-novel cycle 春夏秋冬代行者; seasonal offices, protection and obligation, focalized disclosure and the distinct Dance and Archer books."
+    },
+    {
+      "series_id": "ai-toka-koi-toka-kudaranai",
+      "stable_slug": "ai-toka-koi-toka-kudaranai",
+      "canonical_title": "Ai toka Koi toka, Kudaranai / 愛とか恋とか、くだらない。",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/ai-toka-koi-toka-kudaranai/",
+      "canonical_entrypoint": "series/ai-toka-koi-toka-kudaranai/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_AI_TOKA_KOI_TOKA_KUDARANAI_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 愛とか恋とか、くだらない。, analyzing character development and directed relationships, the stance toward 愛 and 恋 that the title voices and how the text attributes, tests or revises it, narration and focalization, naming, address and Japanese register, and illustrations as edition evidence, holding the title's cues as hypotheses, recording ages only as the text states them, and handling age, consent and sensitive framing at the level of what the text frames, with owner flags, without importing any adaptation, translation or outside synopsis."
     },
     {
       "series_id": "all-you-need-is-kill",
@@ -567,6 +599,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "gamers",
+      "stable_slug": "gamers",
+      "canonical_title": "Gamers! / ゲーマーズ！",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/gamers/",
+      "canonical_entrypoint": "series/gamers/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_GAMERS_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for ゲーマーズ！, with its three DLC volumes held as a separately gated lane, analyzing character development and directed relationships among the game players the title names, knowledge gaps, misunderstandings and their spread across focalizers, games, play, gamer identity, clubs, groups and online identities as the prose establishes them, game vocabulary as narrative framing, narration, ruby, loanwords and typography, and Japanese register and address as edition evidence, under a minor-protective recording gate and without importing the anime adaptation, any manga adaptation, translations or fan reference material."
+    },
+    {
       "series_id": "genocidal-organ",
       "stable_slug": "genocidal-organ",
       "canonical_title": "Genocidal Organ / 虐殺器官",
@@ -783,6 +831,22 @@
       "catalog_note": "Japanese manga project for Immoral analyzing character development, directed relationships, secrecy and disclosure, consent, power and in-story norms, Japanese address and register, and page form as edition evidence, under non-explicit content-handling rules and without importing outside synopses or genre expectations."
     },
     {
+      "series_id": "jk-haru-is-a-sex-worker-in-another-world",
+      "stable_slug": "jk-haru-is-a-sex-worker-in-another-world",
+      "canonical_title": "JK Haru Is a Sex Worker in Another World / ＪＫハルは異世界で娼婦になった",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/jk-haru-is-a-sex-worker-in-another-world/",
+      "canonical_entrypoint": "series/jk-haru-is-a-sex-worker-in-another-world/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_JK_HARU_IS_A_SEX_WORKER_IN_ANOTHER_WORLD_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for the complete edition of ＪＫハルは異世界で娼婦になった, with its summer and autumn volumes held as separately placed strands, analyzing character development, directed relationships, movement between worlds, work, money and institutions as the text establishes them, narration, ruby and illustrations, and Japanese register, under a binding content gate for age and consent framing and sexual content handling, without importing adaptations, earlier editions or translations."
+    },
+    {
       "series_id": "kaidanto",
       "stable_slug": "kaidanto",
       "canonical_title": "Kaidanto / いなくなれ、群青",
@@ -888,6 +952,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Standalone Japanese manga study of scene-level causality, character and directed relationships, language and visual form, with bounded character reconstruction."
+    },
+    {
+      "series_id": "love-letter-and-the-13-year-old-actress",
+      "stable_slug": "love-letter-and-the-13-year-old-actress",
+      "canonical_title": "Love Letter and the 13-Year-Old Actress / 恋文と１３歳の女優",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/love-letter-and-the-13-year-old-actress/",
+      "canonical_entrypoint": "series/love-letter-and-the-13-year-old-actress/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_LOVE_LETTER_AND_THE_13_YEAR_OLD_ACTRESS_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 恋文と１３歳の女優, analyzing character development, directed relationships, Japanese expression, diegetic writing, depicted performance and page form from the supplied collected volumes, treating the title's letter, acting and age cues as hypotheses to test and recording any age-sensitive material at framing level only under an owner-flag gate."
     },
     {
       "series_id": "love-live-superstar",
@@ -1142,20 +1222,20 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
-      "series_id": "natsu-o-matsu-bokura-to",
-      "stable_slug": "natsu-o-matsu-bokura-to",
-      "canonical_title": "Natsu o Matsu Bokura to, Uchuuhikoushi no Hakkotsu Shitai / 夏を待つぼくらと、宇宙飛行士の白骨死体",
+      "series_id": "naruse",
+      "stable_slug": "naruse",
+      "canonical_title": "Naruse / 成瀬は天下を取りにいく",
       "media": [
         "NOVEL"
       ],
-      "repository_path": "series/natsu-o-matsu-bokura-to/",
-      "canonical_entrypoint": "series/natsu-o-matsu-bokura-to/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "repository_path": "series/naruse/",
+      "canonical_entrypoint": "series/naruse/CURRENT_STATE_AND_CORPUS_MAP.md",
       "canonical_entrypoint_status": "PRESENT_VERIFIED",
       "materialization_status": "PRESENT_REVIEWED",
-      "migration_scope": "GIT_NATIVE_POST_CUTOVER_NATSU_O_MATSU_BOKURA_TO_BOOTSTRAP_20270102",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_NARUSE_BOOTSTRAP_20270102",
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
-      "catalog_note": "Japanese prose-novel project for the single supplied volume 夏を待つぼくらと、宇宙飛行士の白骨死体, analyzing character decisions and development, directed relationships, knowledge, disclosure and any investigative reasoning, chronology and time, narration and focalization, the handling of death and human remains, and Japanese register, without treating the title's wording, genre expectation, adaptations or outside summaries as source evidence."
+      "catalog_note": "Japanese prose-novel project for 宮島未奈's three 新潮社 books beginning with 成瀬は天下を取りにいく, analyzing character development and directed relationships around the figure the titles name, how each story's narrator or focal character sees that figure, declared undertakings and their pursuit, place, community and story time as the text establishes them, narration and Japanese register including any regional speech, without treating the titles' wording, publicity, reviews, adaptations, translations or the analyst's knowledge of real places and events as source evidence."
     },
     {
       "series_id": "no-game-no-life",
@@ -1381,6 +1461,22 @@
       "catalog_note": "post-cutover Git-native analytical root; source witnesses remain outside Git unless separately admitted through the governed evidence boundary."
     },
     {
+      "series_id": "rebel-robotica",
+      "stable_slug": "rebel-robotica",
+      "canonical_title": "RE:BEL ROBOTICA / レベルロボチカ",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/rebel-robotica/",
+      "canonical_entrypoint": "series/rebel-robotica/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_REBEL_ROBOTICA_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for RE:BEL ROBOTICA―レベルロボチカ― and the separately authored RE:BEL ROBOTICA 0, held as two gated prose lanes, analyzing character decisions and development, directed relationships, narration and focalization, the setting's claimed and demonstrated rules including any machines or artificial persons the prose establishes, Japanese register and title wordplay, and illustrations as bounded paratext, without importing adaptations, translations, outside summaries or the title's wording as source evidence."
+    },
+    {
       "series_id": "redo-of-healer",
       "stable_slug": "redo-of-healer",
       "canonical_title": "Redo of Healer",
@@ -1508,6 +1604,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese manga anthology analysis with independent story identities, source-bounded character and relationship interpretation, and evidence-led collection comparison."
+    },
+    {
+      "series_id": "shimoneta",
+      "stable_slug": "shimoneta",
+      "canonical_title": "Shimoneta / 下ネタという概念が存在しない退屈な世界",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/shimoneta/",
+      "canonical_entrypoint": "series/shimoneta/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_SHIMONETA_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 下ネタという概念が存在しない退屈な世界, with its EX volume held as a separately placed lane, analyzing character development and directed relationships, the regulation of expression and public morals as the text establishes it, enforcement, surveillance and organized resistance, comedy, satire and wordplay, narration, ruby, masking characters and typography, and Japanese register as edition evidence, under a minor-protection gate that records sexual content handling only at the level of framing and without importing the anime or any other adaptation, translations or fan reference material."
     },
     {
       "series_id": "shine-post",
@@ -1717,6 +1829,22 @@
       "catalog_note": "Japanese manga project for ウスズミの果て analyzing character development and decisions, directed relationships, knowledge and disclosure, the world's claimed and demonstrated condition, any undertaking or mission the pages establish, place and route, Japanese register and script, and page form and tone as edition evidence, without treating genre expectation, the title's connotations or outside summaries as source evidence."
     },
     {
+      "series_id": "the-dangers-in-my-heart",
+      "stable_slug": "the-dangers-in-my-heart",
+      "canonical_title": "The Dangers in My Heart / 僕の心のヤバイやつ",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/the-dangers-in-my-heart/",
+      "canonical_entrypoint": "series/the-dangers-in-my-heart/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_DANGERS_IN_MY_HEART_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 僕の心のヤバイやつ analyzing character development, directed relationships, viewpoint and interiority as the pages present them, school and family context, Japanese register and page form from the supplied collected volumes, under a minor-protection content gate and without importing the anime adaptation, outside synopses or title-derived expectations."
+    },
+    {
       "series_id": "the-eternal-zero",
       "stable_slug": "the-eternal-zero",
       "canonical_title": "The Eternal Zero / 永遠の0",
@@ -1776,6 +1904,22 @@
       "project_initiation_gate": "REQUIRED"
     },
     {
+      "series_id": "the-mimosa-confessions",
+      "stable_slug": "the-mimosa-confessions",
+      "canonical_title": "The Mimosa Confessions / ミモザの告白",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/the-mimosa-confessions/",
+      "canonical_entrypoint": "series/the-mimosa-confessions/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_MIMOSA_CONFESSIONS_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for ミモザの告白, analyzing character development and directed relationships, self-presentation, naming and address, disclosure and the responses of peers, families and school as the text establishes them, narration and focalization, illustrations and Japanese register, holding the title's cues and any general-knowledge premise as hypotheses, recording ages only as the text states them, and handling age, consent and sensitive framing at the level of what the text frames, with owner flags, without importing any adaptation, translation or outside synopsis."
+    },
+    {
       "series_id": "the-ramparts-of-ice",
       "stable_slug": "the-ramparts-of-ice",
       "canonical_title": "The Ramparts of Ice / 氷の城壁",
@@ -1806,6 +1950,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese manga project for ベルサイユのばら, a historical shōjo work whose anime, film and stage adaptations are not supplied, analyzing character decisions and development, directed relationships, knowledge and disclosure, rank, title and court office, gender role and presentation, the history, people and events the pages depict and how the work frames court, monarchy, revolution and class, Japanese court, military and period register with French names in katakana, and shōjo page form, treating named history as page evidence never checked against the historical record, keeping adaptations, general historical knowledge and reception out of source evidence, and staying neutral about the work's politics."
+    },
+    {
+      "series_id": "the-tunnel-to-summer",
+      "stable_slug": "the-tunnel-to-summer",
+      "canonical_title": "The Tunnel to Summer, the Exit of Goodbyes / 夏へのトンネル、さよならの出口",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/the-tunnel-to-summer/",
+      "canonical_entrypoint": "series/the-tunnel-to-summer/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_TUNNEL_TO_SUMMER_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 夏へのトンネル、さよならの出口, analyzing character development, directed relationships, family and household context, narration, focalization and interiority, chronology and the tunnel as a place whose rules and any difference in elapsed time are recorded only as the text establishes them, Japanese register, and illustrations as bounded paratext, with age, consent and sensitive-content framing recorded only at the level of what the text frames, without importing adaptations, translations or the author's other works."
     },
     {
       "series_id": "the-window-of-orpheus",
@@ -1899,6 +2059,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Edition-aware Uma Musume anime franchise project, with the supplied Road to the Top Blu-ray theatrical film as its sole initial narrative corpus; character, rivalry, racing and audiovisual construction remain installment-bounded."
+    },
+    {
+      "series_id": "wait-for-me-yesterday-in-spring",
+      "stable_slug": "wait-for-me-yesterday-in-spring",
+      "canonical_title": "Wait For Me Yesterday in Spring / きのうの春で、君を待つ",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/wait-for-me-yesterday-in-spring/",
+      "canonical_entrypoint": "series/wait-for-me-yesterday-in-spring/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_WAIT_FOR_ME_YESTERDAY_IN_SPRING_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for きのうの春で、君を待つ, analyzing character development, directed relationships, narration, focalization and interiority, chronology, memory and any non-linear ordering or displacement of time as the text establishes it, Japanese register, and illustrations as bounded paratext, with age, consent and sensitive-content framing recorded only at the level of what the text frames, without importing adaptations, translations or the author's other works."
     },
     {
       "series_id": "wandering-witch",
