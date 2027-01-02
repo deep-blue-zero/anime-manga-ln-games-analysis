@@ -9,7 +9,7 @@ source_boundary: Chinese-original audiovisual Season 1, Episodes 1–24, prospec
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-12-31
+last_updated: 2027-01-02
 revision: ARCHIVE-2026-12-29U
 ---
 
@@ -25,6 +25,7 @@ revision: ARCHIVE-2026-12-29U
 - **Governing frameworks.** [Analytical method](TBHX_V2_ANALYTICAL_METHOD.md), [synthesis architecture v1.6](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md) (`STABILIZED`) and [character reconstruction method v1.0](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) (`STABILIZED` at the close of Phase 5). This is the sole current entrypoint under architecture §10.2. Reader orientation is part of this map.
 - **Future authorized episode readings:** [Architecture §10.8](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md#standing-team-for-a-future-episode-reading) assigns independent episode work and review. [Method §7](TBHX_V2_ANALYTICAL_METHOD.md#7-canonical-episode-document-structure) records their evidence and the principal’s reconciliation.
 - **Sequential readings:** **E01–E24 canonical / prospectively frozen**.
+- **Post-release correction (2027-01-02):** [E22 owner restoration erratum](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_E22_OWNER_RESTORATION_ERRATUM.md) routes the owner's observation and the qualified knowledge-state interpretation for X, Liang and Smile. Read it with the historical E22 AV audit, claim register and Specialist 15; independent raw-source reinspection remains pending. This is a separate authorized correction, not a change to the frozen release.
 - **Phase 5.** Four of four studies canonical. [Closure authorized](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md) at the stated evidence limits. Integrated on main through [#1219](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1219). The [audit on main](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52411415956) passed.
 - **Phase 6.** The unnumbered [comparative matrices](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md) connect 01–20 with the 145 current claims. The [closure checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE6_CLOSURE_CHECKPOINT.md) accepts the comparison at the limits in §15. Integrated on main in [#1223](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1223) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52422311152).
 - **Phase 7.** The [second naming audit](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) is complete across E01–24. Integrated on main in [#1226](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1226) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52435142029). See §15.2 for the [source and revision record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md). The [release audit](../99%20V2%20Archive%20and%20Delivery/DELIVERY_AUDIT.md) records the subsequent freeze.
