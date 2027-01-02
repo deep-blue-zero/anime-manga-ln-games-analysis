@@ -174,6 +174,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ledger-people` — Kaneko Mayu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Kaneko Mayu: voice rows GV-072 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kaneko Mayu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md)
+  - [`v16-reading-cafe` — Kaneko Mayu: V16 deep reading, §5 A café, a party, an empty room (the café passage)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#a-caf%C3%A9-a-party-an-empty-room)
   - [`voice-study` — Kaneko Mayu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="kikuchi-yuma"></a>
@@ -232,6 +233,8 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`monograph` — Kozono Erina: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md)
   - [`rel-other-ties` — Other ties §7: Kozono and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#7-kozono-an-honest-dislike-and-a-wish-not-taken-up)
   - [`v09-reading-person` — Kozono Erina: V09 deep reading, person section (§6 Erina Kozono)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#erina-kozono-quick-to-come-close-quick-to-withdraw)
+  - [`v10-reading-august-3` — Kozono Erina: V10 deep reading, §5.9 August 3 (the talk on the deck)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#59-august-3-kozono-above-the-city)
+  - [`v16-reading-october-night` — Kozono Erina: V16 deep reading, §5 The night in October](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#the-night-in-october)
   - [`voice-study` — Kozono Erina: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="kudo-eiha"></a>
@@ -265,7 +268,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Kudo Eiha: voice rows GV-010, GV-079 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
+  - [`v04-reading-kudo-room` — Kudo Eiha: V04 deep reading, §5.6 Kudo's room (26 September)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#56-kudos-room-26-september)
   - [`v04-reading-person` — Kudo Eiha: V04 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#eiha-kudo-honest-in-thought-careless-of-boundaries)
+  - [`v08-reading-kudo-room` — Kudo Eiha: V08 deep reading, §5.9 Kudo's room: a word lent with reservations](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#59-kudos-room-a-word-lent-with-reservations)
   - [`v08-reading-person` — Kudo Eiha: V08 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#eiha-kudo-careful-about-knowledge-careless-about-persons)
   - [`voice-study` — Kudo Eiha: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
