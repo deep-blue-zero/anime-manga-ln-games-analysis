@@ -87,7 +87,7 @@ Separate stable disposition candidates, developmental state and temporary condit
 
 ## Age, consent and sensitive-content gate
 
-No content has been observed. The ages of the people in the story are unknown and are recorded as UNVERIFIED until the text states them or states something that fixes them (an explicit age, a school year with its locator, a birth date). A school setting, an illustration, a role label or genre convention is not an age. Where an age or school stage is established, record it in the person ledger with its exact locator; where it is not, the person is treated as of unknown age.
+No content has been observed. The ages of the people in the story are unknown and are recorded as UNVERIFIED until the text states them or states something that fixes them (an explicit age, a school year with its locator, a birth date). A school setting, an illustration, a role label or genre convention is not an age. A stated school year fixes the school stage only; unless the text also fixes an age or adult status, the person is treated as of unknown age. Where an age or school stage is established, record it in the person ledger with its exact locator; where it is not, the person is treated as of unknown age.
 
 This gate binds every future reading, study, model and review:
 
