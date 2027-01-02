@@ -1,0 +1,16 @@
+{
+  "series_id": "love-letter-and-the-13-year-old-actress",
+  "stable_slug": "love-letter-and-the-13-year-old-actress",
+  "canonical_title": "Love Letter and the 13-Year-Old Actress / 恋文と１３歳の女優",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/love-letter-and-the-13-year-old-actress/",
+  "canonical_entrypoint": "series/love-letter-and-the-13-year-old-actress/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_LOVE_LETTER_AND_THE_13_YEAR_OLD_ACTRESS_BOOTSTRAP_20270102",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for 恋文と１３歳の女優, analyzing character development, directed relationships, Japanese expression, diegetic writing, depicted performance and page form from the supplied collected volumes, treating the title's letter, acting and age cues as hypotheses to test and recording any age-sensitive material at framing level only under an owner-flag gate."
+}

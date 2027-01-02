@@ -37,6 +37,7 @@ from character_index_core import (  # noqa: E402
     DomainError,
     GitSnapshot,
     canonical_json_bytes,
+    concerns_real_people,
     coverage_projection,
     decode_json,
     decode_jsonl_with_lines,
@@ -47,7 +48,7 @@ from character_index_core import (  # noqa: E402
     schema_errors,
     subject_scope_projection,
     validate_anchor,
-    validate_evidence_path,
+    validate_character_evidence_path,
     validate_nfc_tree,
 )
 from reconstruction_status import (  # noqa: E402
@@ -217,7 +218,7 @@ def bind_evidence(snapshot: GitSnapshot, items: Iterable[Mapping[str, Any]]) -> 
 
 
 def check_evidence_path(path: str) -> None:
-    validate_evidence_path(path)
+    validate_character_evidence_path(path)
     check(not path.startswith(STUDY_ROOT),
           f"{path}: a PACTRIH output is never evidence about a character")
 
@@ -1353,6 +1354,7 @@ def unenrolled_leads(state: State, since: str) -> list[str]:
     return sorted(
         path for path, entry in state.snapshot.entries.items()
         if path.endswith(".md") and path not in cited and not path.startswith(STUDY_ROOT)
+        and not concerns_real_people(path)
         and LEAD_NAME_RE.search(path.rsplit("/", 1)[1])
         and ((old := before.get(path)) is None or old.data != entry.data)
         and graph.current_eligible(path)

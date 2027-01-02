@@ -115,6 +115,8 @@ A frontier item never justifies marking a record `STALE`, citing unenrolled evid
 
 The evaluator never depends on the discovery agent's private memory, checkpoint, or undocumented communication. Advisory hints only annotate queued subjects; a missing hint never hides work and a duplicate hint never duplicates it.
 
+Studies of [real people](../../characters/README.md#real-people) are outside this policy: prepare no assessment of their subjects and cite none of their files.
+
 ### Subjects on an evaluation hold
 
 A project can ask scoring to wait while it is still writing its evidence ([Evaluation holds](../../characters/README.md#evaluation-holds)). The queue applies this. It lists waiting subjects under `held` and the reason per project under `evaluation_holds`. Prepare no candidate, successor or backfill for a held subject, including a directed supersession.
