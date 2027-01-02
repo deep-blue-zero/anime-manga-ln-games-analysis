@@ -318,7 +318,7 @@ In the table an entry counts as corrected if it, or a sentence resting on it, ha
 |---|---|---|---|---|---|---|---|
 | Frantz Fanon | 108 | 32 of 107 | 28 of 107 | 29 | 9 | 53 | 37 |
 | Han Fei | 75 | 26 of 75 | 20 of 75 | 20 | 9 | 27 | 19 |
-| Ashoka | 74 | 34 of 74 | 14 of 49 | 30 | 10 | 44 | 30 |
+| Ashoka | 83 | 34 of 74 | 14 of 49 | 30 | 10 | 44 | 30 |
 | Wang Yangming | 112 | 26 of 112 | 12 of 26 | 37 | 16 | 44 | 39 |
 | Confucius | 92 | 40 of 92 | 23 of 92 | 38 | 13 | 33 | 21 |
 | John Stuart Mill | 108 | 16 of 42 | 24 of 46 | 19 | 8 | 52 | 27 |
@@ -339,7 +339,7 @@ In the table an entry counts as corrected if it, or a sentence resting on it, ha
 | Immanuel Kant | 107 | 46 of 107 | 25 of 107 | 22 | 11 | 49 | 32 |
 | Gamal Abdel Nasser | 103 | 51 of 102 | 27 of 103 | 31 | 26 | 68 | 56 |
 | Hannah Arendt | 138 | 52 of 108 | 21 of 30 | 68 | 30 | 80 | 65 |
-| Sum | 2,469 | | | 674 | 291 | 1,206 | 885 |
+| Sum | 2,478 | | | 674 | 291 | 1,206 | 885 |
 
 **Wording was unstable.** Eighteen closing checks opened nearly every entry that their dossier then had, and 814 of 1,907 needed a correction, 43 in a hundred. Fourteen second checks did the same, and 412 of 1,511 needed one, 27 in a hundred. Repaired entries were no safer: 370 of 892 had to be changed again by the next reader, partly for older faults. In Lincoln's dossier a third check opened all 122 entries once more and still found fifteen that would have misled. In Arendt's, most of what her papers added had been read by one reader only. A third check compared 109 entries with the papers again and corrected 79.
 

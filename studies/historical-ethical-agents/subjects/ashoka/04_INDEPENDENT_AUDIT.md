@@ -998,3 +998,56 @@ The third readers worded 163 repairs. The fourth readers found 142 right and wor
 | ASH-C049 | A reader believed that others burned the women at his command and that he only agreed to the prison. In the text he does the one himself and has the other built. | 02, 03, 05 |
 | ASH-C059 | A reader believed that two separate legends tell of a brother killed to win the throne. Only the Sri Lankan one does; in the northern one a king defends a throne that he has. | 02, 03, 05 |
 | ASH-C074 | A reader believed that only the Sanskrit has the king kill the people of Taxila and that the Chinese has one man die. All three forms of the legend have him kill the people. | 01, 02, 03, 05, 06 |
+
+## Part L. Claims completed before use, 2 January 2027
+
+Two writers will describe Ashoka from the claims alone and will open nothing else. So one reader looked for facts that a claim needs to be understood, or that stood only in its field `bears_on`. That reader completed 45 claims and wrote three new ones. Before anything was entered, another reader, who had taken no part in the dossier, opened the same pages and judged every addition there.
+
+Of the 48 entries the second reader accepted 34 and reworded 14. Of the 31 lines for files 01, 02, 05 and 06 the same reader accepted 20, reworded 11 and added two. None was rejected. As first worded, five entries (ASH-C024, ASH-C037, ASH-C039, ASH-C045 and ASH-C077) and three lines would have misled. No grade of certainty changed. The old words stand in the field `revision` of each entry. The session that coordinates the study then compared the 14 reworded entries and the 13 reworded or added lines with the sources, and all fitted. It did the same with the last wording of Part K, which only its writer had read (in ASH-C011, ASH-C037, ASH-C053 and ASH-C074).
+
+Pages without a name are those of Hultzsch 1925.
+
+| Claim | What was missing | What stands now, and where the evidence comes from | Certainty |
+| --- | --- | --- | --- |
+| ASH-C075, new | What *dhaṃma* means, outside a contested claim | Pillar Edict II C defines it (p. 121; Bloch, p. 162). Minor Rock Edict II P calls a like list "an ancient rule" (p. 178) | Established |
+| ASH-C076, new | That relatives and neighbours are to tell one another to practise *dhaṃma* | Rock Edict XI B and D (p. 19) | Established |
+| ASH-C077, new | That the king calls obedience and, for most translators, fear necessary | Pillar Edict I C (pp. 119-120). Bloch has caution in the place of fear (p. 161). Whom the edict addresses is disputed (V. A. Smith, p. 199) | Established |
+| ASH-C024 | By what right the king gives the order, and what the white clothes mean | The edict names no right, and scholars differ (Gombrich, pp. 5-6; Jayawickrama, p. 104; Thapar, p. 20; V. A. Smith and Guruge, pp. 210-211) | Established |
+| ASH-C037, ASH-C038 | What the northern legend adds to the two visits | It tells of both (after page mark a-av 76). No source read says whether its author knew the stones (p. 164 nn. 2 and 4; V. A. Smith, p. 40) | Well supported |
+| ASH-C045 | That the king says the like in year 12 | Rock Edict IV A-C (pp. 7-8) | Established |
+| ASH-C067 | That Hultzsch holds the dates of the Pali chronicles for wrong | P. xlvi, with what he still accepts of their accounts | Unresolved |
+| ASH-C002, ASH-C003 | Who ordered the deportation | Rock Edict XIII does not say (p. 68; Maniscalco, p. 256) | Well supported; established |
+| ASH-C010, ASH-C013, ASH-C014, ASH-C019 | That the two rocks, and the officers addressed there, stood in conquered Kalinga | P. xxxviii | ASH-C010 unresolved, the others established |
+| ASH-C015, ASH-C016 | Who passed the sentences | Pillar Edict IV does not say (p. 125). That the king could end the penalty is an inference | Established; contested |
+| ASH-C006, ASH-C062 | That `bears_on` follows one reading of several | It now begins "On the usual reading" (Bloch, pp. 129 and 105). For ASH-C006 also that Fussman names no case of a killing (p. 627) | Contested |
+| ASH-C009 | What the three missing edicts hold | A clause on each (pp. 19, 21 and 68) | Established |
+| ASH-C023, ASH-C039 | A third cave; the gifts of other queens and of sons | P. 182; Pillar Edict VII CC-DD (p. 136) | Well supported; established |
+| ASH-C035 | Who the Mahāmātras were, and a possible objection to the king | Pp. xl and 26 | Established |
+| ASH-C022, ASH-C051, ASH-C058 | Who the Nirgranthas and the Ājīvikas were | P. 136 n. 4, and ASH-C023 | Well supported; established; weak |
+| ASH-C026, ASH-C032, ASH-C034, ASH-C057, ASH-C064, ASH-C068 (also ASH-C019, ASH-C024 and ASH-C038) | `bears_on` said more than the sources | It now says what they show (p. 2; Aśokāvadāna, after page mark a-av 76; pp. 127-128; Geiger, p. 31; p. 70; Strauch, p. 156 n. 55) | ASH-C032 and ASH-C064 contested, ASH-C068 well supported, the others established |
+| ASH-C005, ASH-C021, ASH-C029, ASH-C030, ASH-C033, ASH-C036, ASH-C053, ASH-C054, ASH-C056, ASH-C072 | A fact that stood only in `bears_on`, or that it took for granted | It stands in a note or in the limits, in most cases with the words of the text | ASH-C029 and ASH-C030 well supported, the others established |
+| ASH-C031, ASH-C052, ASH-C061 | Whom "he" means; the date of a translation; the sense of two codes | Bloch (p. 124 n. 14); Przyluski (p. XI); plain words, and a pointer to ASH-C075 | Contested; established; contested |
+| ASH-C004, ASH-C007, ASH-C042, ASH-C069 | The source number of Maniscalco | ASH-S28 | Established |
+
+## Part M. Claims that the ledger lacked, 2 January 2027
+
+One session searched the dossier for groups of people and affairs that no claim named. It wrote six claims, ASH-C078 to ASH-C083, which come on top of the three new ones of Part L, and 38 lines for files 01, 02, 05 and 06. Before anything was entered, another session, which had taken no part in the dossier, opened the same pages.
+
+It accepted two claims as they were (ASH-C078 and ASH-C083), corrected four and refused none. Of the lines it accepted 21 and reworded 17, and it added 18. ASH-C080 and two lines would have misled. They left out what Pillar Edict VI F sets above the honours. Six older claims got one more fact each, and 13 other proposals were left out. No grade of certainty changed. One grade in file 06 did: for the question I in the northern portrait it is now EVIDENCE_LIMITED and no longer EVIDENCE_MISSING, because two scenes bear on it. The session that coordinates the study then compared the four corrected claims, the six facts and the 35 reworded or added lines with the sources. It changed ASH-C053 and two lines, because the text does not say that the two gifts of alms went to the order. It also replaced the link for ASH-S47, which had led to a print with only the first part of the book.
+
+Pages without a name are those of Hultzsch 1925.
+
+| Claim | What was missing | What stands now, and where the evidence comes from | Certainty |
+| --- | --- | --- | --- |
+| ASH-C078, new | The peoples named inside the realm | Rock Edict XIII R and V J name them (pp. 48 and 33). How far he ruled them is disputed (p. xxxix; Fussman, pp. 625 and 627; Barua, pp. 125-127) | Established |
+| ASH-C079, new | That he dates his zeal from the time when he drew near to the Buddhist order | Minor Rock Edict I E (p. 177). The claim keeps to the literal sense of the verb, because what he did is disputed (pp. xliv-xlv; V. A. Smith, p. 26; Barua, p. 28) | Established |
+| ASH-C080, new | That he says he honours all communities, and with gifts | Rock Edict XII A and B (p. 21) and Pillar Edict VI E and F (pp. 129-130; Bloch, p. 168). Each of the two sets something above the honours | Established |
+| ASH-C081, new | That sixty thousand brahmans and followers of other schools lose the king's food | *Samantapāsādikā*, pp. 44-45, 48 and 53. *Mahāvaṃsa* V.34-36, 73-74 and 228-230 (Geiger, pp. 28-29, 32 and 45-46) | Established for the texts |
+| ASH-C082, new | Who the novice Nigrodha is, and that his mother fled | *Mahāvaṃsa* V.37-72 (Geiger, pp. 29-32). *Samantapāsādikā*, pp. 41 and 45-48 | Established for the texts |
+| ASH-C083, new | That he gives people to the order and buys them back | *Aśokāvadāna*, after page marks a-av 97 and a-av 104. T 2043 in English, pp. 46-47, 49 and 81 | Established for the text |
+| ASH-C016 | The gift of the eye, which two translators refer to punishment | Pillar Edict II D (p. 121 with n. 5; Sircar 1957, p. 68; Dhammika, n. 40) | Contested |
+| ASH-C051 | An order to kill the king of Mathurā, which he takes back | T 2043 in English, pp. 181-182 | Established for the texts |
+| ASH-C053 | Gifts to people outside the order | Xuanzang (Beal II, p. 167). T 2042 in French (Przyluski, pp. 423-425) | Established for the texts |
+| ASH-C069 | The two Aramaic stones at Laghman, and how two scholars read them | Dupont-Sommer, pp. 163 and 166. Itō, through Kubota, p. 446 | Established |
+| ASH-C071 | A sentence on a brother that is meant in earnest | Xuanzang (Beal II, pp. 91-93) | Established for the texts |
+| ASH-C074 | That the people of Taxila live in another version | Xuanzang (Beal I, pp. 142-143) | Established for the texts |

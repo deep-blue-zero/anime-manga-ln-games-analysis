@@ -40,16 +40,16 @@ Five rules are followed here.
 | After 8 | Zealous study or practice of *dhaṃma*; repentance or regret | ASH-S01, RE XIII C-D | ASH-C004 |
 | 10 | Journey "to Saṃbodhi", probably the place of the Buddha's awakening. Tours replace hunts | ASH-S01, RE VIII | ASH-C037, ASH-C038 |
 | 10 | The Kandahar bilingual reports that people have become more pious and that the king's hunters and fishermen have stopped | ASH-S10 | ASH-C045, ASH-C069 |
-| About 10-12 | MRE I: a lay follower for more than two and a half years, not very zealous for about a year, and zealous since then. Fussman (p. 638) and Strauch (p. 137) put the text in year 10, Filliozat after ten and a half years (p. 42), Hultzsch in the thirteenth year (p. xlvi) | ASH-S03 | ASH-C044, ASH-C065, ASH-C067 |
+| About 10-12 | MRE I: a lay follower for more than two and a half years, not very zealous for about a year, and zealous since then. Fussman (p. 638) and Strauch (p. 137) put the text in year 10, Filliozat after ten and a half years (p. 42), Hultzsch in the thirteenth year (p. xlvi) | ASH-S03 | ASH-C044, ASH-C065, ASH-C067, ASH-C079 |
 | 12 | Texts on *dhaṃma* (PE VI B); five-yearly tours of officers (RE III); RE IV; two Barabar caves given | ASH-S01, ASH-S05, ASH-S09 | ASH-C023, ASH-C029 |
 | About 12 | RE I and II, by their place in the series. The Bairat letter is undated: year 11 by Hultzsch's inference (p. xlvii), between 20 and 27 by Strauch's (p. 141) | ASH-S01, ASH-S04 | ASH-C025 to ASH-C027, ASH-C030, ASH-C033 |
 | About 12-13 | The two Separate Edicts. Hultzsch puts the first in the year of RE III and both in the time of RE XIII (p. liv). Fussman takes the first for the later of the two (p. 637). Barua puts both late, not before year 32 (ASH-S44, pp. 57 and 59) | ASH-S02 | ASH-C012 to ASH-C014, ASH-C019, ASH-C068 |
 | 13 | Officers for *dhaṃma* appointed | ASH-S01, RE V H-J | ASH-C029 |
-| Soon after 13 | RE XIII in its present form; Gombrich puts it in 256 or 255 BCE | ASH-S01, ASH-S31 | ASH-C003 to ASH-C008, ASH-C048 |
+| Soon after 13 | RE XIII in its present form; Gombrich puts it in 256 or 255 BCE | ASH-S01, ASH-S31 | ASH-C003 to ASH-C008, ASH-C048, ASH-C078 |
 | 14 | Stūpa of an earlier Buddha doubled in size at Nigali Sagar | ASH-S08 | ASH-C038 |
-| 19 | Third Barabar cave given, for the rainy season; no recipient named | ASH-S09 | None |
+| 19 | Third Barabar cave given, for the rainy season; no recipient named | ASH-S09 | ASH-C023 |
 | 20 | Visit to Lumbini, where he lowers the village's tax; visit to Nigali Sagar (year restored) | ASH-S08 | ASH-C038 |
-| 26 | PE I-VI | ASH-S05 | ASH-C015 to ASH-C018, ASH-C034, ASH-C046 |
+| 26 | PE I-VI | ASH-S05 | ASH-C015 to ASH-C018, ASH-C034, ASH-C046, ASH-C075, ASH-C077, ASH-C080 |
 | 26 or later, or about 20 | Order on those who split the Saṃgha: after PE I-VI for Hultzsch (p. xlvii), before them for Strauch (pp. 141 and 151) | ASH-S06 | ASH-C024 |
 | 27 | PE VII, a review of the reign | ASH-S05 | ASH-C028, ASH-C031, ASH-C045 |
 | After 27 | Nothing contemporary | None | ASH-C053 (legend) |
@@ -104,23 +104,23 @@ Neither text mentions the war. Fussman calls them "pseudo-édits séparés", tha
 | I | "Here" no animal may be sacrificed, and no festive gathering held except those he approves. His own kitchen has cut its killing and will end it | Order, report, promise | ASH-C026, ASH-C027, ASH-C033 |
 | II | Medical aid for people and animals in his lands and his neighbours'. Wells and trees along the roads | Report | ASH-C030 |
 | III | Officers are to teach *dhaṃma* on five-yearly tours, "as well as for other business" | Order | ASH-C029 |
-| IV | For centuries conduct had grown worse. Through him it now improves as never before | Claim of success | ASH-C045 (the pattern) |
+| IV | For centuries conduct had grown worse. Through him it now improves as never before | Claim of success | ASH-C045 |
 | V | Good is hard, evil easy. He has done much good, and has created officers to promote it | Teaching, report | ASH-C018, ASH-C029, ASH-C040, ASH-C045 |
 | VI | The affairs of the people may reach him at any hour, because he owes a debt to living beings | Order, self-description | ASH-C035, ASH-C036 |
 | VII | All communities may live everywhere, since all seek self-control | Wish, with its reason | ASH-C020 |
 | VIII | Kings used to travel to hunt. He travels to meet brahmans and ascetics, the old and country people | Report | ASH-C037, ASH-C038 |
 | IX | Ceremonies for luck may be kept but bear little fruit. The practice of *dhaṃma* bears much, and proper conduct to slaves and servants stands first in it | Teaching | ASH-C041, ASH-C042 |
 | X | Fame is worth having only if it leads people to *dhaṃma*. The aim of his effort is the next world | Stated reason | ASH-C047, ASH-C065 |
-| XI | The best gift is *dhaṃma*, passed on by father, son, friend and neighbour | Teaching | ASH-C042 |
-| XII | He honours all communities. Growth in what is essential matters more than gifts, and its root is restraint in speech | Report, teaching | ASH-C021 |
+| XI | The best gift is *dhaṃma*, passed on by father, son, friend and neighbour | Teaching | ASH-C042, ASH-C076 |
+| XII | He honours all communities, with gifts and in other ways. Growth in what is essential matters more than gifts or honours, and its root is restraint in speech | Report, teaching | ASH-C021, ASH-C080 |
 | XIV | Why the copies differ | Note on the series | ASH-C010 |
 
 The series teaches conduct toward parents, elders, friends, ascetics, slaves and animals. It does not derive these duties from the Buddha's teaching, and it does not say that they are new. What it presents as new is the king's effort. Kings before him did not do these things, and conduct was worse (IV, V H, VI B, VIII A).
 
 ### 3.4 Minor Rock Edicts, letter and shorter texts
 
-- **MRE I** is a report on himself that turns into an appeal. He was not very zealous for a year and has since been zealous. Gods and people, he says, have been brought together as a result. Hultzsch calls the sentence enigmatical and explains it by the religious shows of RE IV (p. 168 n. 3). Zeal opens heaven to the lowly as well as to the great (ASH-C044, ASH-C065). The copy at Maski gives the king's name, Aśoka (ASH-C001).
-- **MRE II**, found in the south, lists duties to parents, elders, animals and truth and calls them "an ancient rule". Fussman thinks that the governor at Suvarṇagiri had it added (ASH-S29, p. 637).
+- **MRE I** is a report on himself that turns into an appeal. He says that he was not very zealous for a year, and that he has been zealous since he drew near to the Buddhist order, more than a year before (ASH-C079). What he did then, from a visit to entry as a monk, is disputed. Gods and people, he says, have been brought together as a result of his zeal. Hultzsch calls the sentence enigmatical and explains it by the religious shows of RE IV (p. 168 n. 3). Zeal opens heaven to the lowly as well as to the great (ASH-C044, ASH-C065). The copy at Maski gives the king's name, Aśoka (ASH-C001).
+- **MRE II**, found in the south, lists duties to parents, elders, animals and truth and calls them "an ancient rule". Fussman thinks that the governor at Suvarṇagiri had it added (ASH-S29, p. 637; ASH-C075).
 - **The Bairat letter** is the clearest statement of personal religion. It is known from one stone, and Tieken takes it for a fabrication (p. 37). He greets the order with deference, declares his faith and then names the seven texts that monks, nuns and lay people ought to hear (ASH-C025).
 - **The Schism edict** is an order to officers (ASH-C024; Section 4.6).
 - **The Queen's edict** is an instruction about a register of gifts (ASH-C039).
@@ -130,12 +130,12 @@ The series teaches conduct toward parents, elders, friends, ascetics, slaves and
 
 These come about fourteen years after the first edicts and look back.
 
-- **I** describes government by *dhaṃma*. It needs love of *dhaṃma*, self-examination, obedience, energy and great fear, which Hultzsch takes as fear of sin. The king's agents bring the unsteady along.
-- **II** defines *dhaṃma* as few sins, many good deeds, compassion, liberality, truthfulness and purity. It then lists what he has done for people and animals, "(even) to the boon of life" (E).
+- **I** describes government by *dhaṃma*. It needs love of *dhaṃma*, self-examination, obedience, energy and great fear, which Hultzsch takes as fear of sin and Bloch as caution (p. 161). The king's agents bring the unsteady along (ASH-C077).
+- **II** defines *dhaṃma* as few sins, many good deeds, compassion, liberality, truthfulness and purity (ASH-C075). It then lists what he has done for people and animals, "(even) to the boon of life" (E). The list begins with "the gift of the eye" (D). For most translators this is insight, and for Sircar and Dhammika the sparing of people from blinding (ASH-C016).
 - **III** says that people see their good deeds and not their bad ones (ASH-C046). It follows directly on the list in II. He does not draw the connection.
 - **IV** gives provincial officers, who on most readings must obey the king's agents, the power to punish, asks for impartiality (uniformity in Dhammika and Bloch), and gives prisoners under sentence three days (ASH-C015 to ASH-C017). Bloch calls the whole edict obscure and its technical terms translated by conjecture (p. 164 n. 1).
 - **V** protects animals, with many exceptions, and ends with the count of prisoners released (ASH-C018, ASH-C034).
-- **VI** says that he attends to those near and far as well as to relatives, and that he honours all communities (ASH-C036, ASH-C037).
+- **VI** says that he attends to those near and far as well as to relatives, and that he has honoured all communities. Above this he sets, on most readings, going to people in person (F; ASH-C036, ASH-C037, ASH-C080).
 - **VII** is the longest and comes closest to an argument about policy. Earlier kings wanted people to improve and failed. He asks how it could be done, and names proclamations, officers and pillars. He reports wells and shade, and calls such comforts of little consequence beside the practice of *dhaṃma* (U-W). He reports officers for every community. He compares rules, such as those on animals (LL), with *nijhati*, which is read as exhortation, persuasion, instruction or, by Bloch, self-examination (p. 172 n. 25), and finds it stronger (ASH-C022, ASH-C028, ASH-C031). He says that people have followed his good deeds (ASH-C045). It names no failure and does not mention Kalinga. It ends with an order to carve it wherever there are stone pillars or slabs. Tieken finds in it "all the characteristics of a poor imitation" of the other six (p. 33; ASH-C066).
 
 **What changed between the two series.** Four things are met for the first time in years 26 and 27: the three days for prisoners under sentence, the long list of protected animals, the power of the provincial officers, and the comparison of rules with *nijhati*. On Bloch's reading the three days were an older practice (p. 165). Gone are the war, the king's kitchen and the claim of conquest abroad. His office, his power and his declared aims are the same. The differences are of stress. Nothing read here dates a change of mind between the two.
@@ -155,7 +155,7 @@ The **Greek block** is a free version of the end of XII and the beginning of XII
 
 These are the words of a skilled translator. They show how the policy was explained to Greek readers. They are weak evidence for the king's own thought, and no claim about his thought rests on them alone. ASH-C069 repeats what the bilingual reports.
 
-The **Laghman** text speaks of fishing and of a road, and its reading is unsettled. No claim uses it.
+The two texts at **Laghman**, of years 10 and 16, name the king, and what they say is unsettled. In Dupont-Sommer's French the first has him drive *la vanité* (vanity) out from among prosperous friends of fishing, and then gives distances on a road in "bows" (ASH-S12, pp. 163 and 166). Itō Gikyō, as Kubota gives him in Japanese, has him take the killing of fish and other creatures away from upright people, which made as many as 300 bows useless (このことは300もの弓を不用にした, ASH-S51, p. 446; the study's translation). The second text says nearly the same. Only the limits of ASH-C069 use these texts.
 
 ### 3.7 Orders, reports and wishes, subject by subject
 
@@ -166,12 +166,12 @@ The **Laghman** text speaks of fishing and of a road, and its reading is unsettl
 | Care of people and animals | None preserved as an order | Medicine, wells, trees, resting places | None | ASH-C030, ASH-C031 |
 | Killing of animals | No sacrifice "here"; protected kinds and days | The killing in his kitchen cut to three a day; his hunters and fishermen have stopped (Kandahar) | Harm to no living being | ASH-C026, ASH-C033, ASH-C034, ASH-C069 |
 | Gatherings | Forbidden, perhaps only "here", except those he approves | None | None | ASH-C027 |
-| Teaching of *dhaṃma* | Tours of officers; a new class of officers | They are at work everywhere | *Nijhati* does more than rules | ASH-C028, ASH-C029 |
+| Teaching of *dhaṃma* | Tours of officers; a new class of officers | They are at work everywhere | *Nijhati* does more than rules; relatives and neighbours should tell one another to practise *dhaṃma* | ASH-C028, ASH-C029, ASH-C076 |
 | His own tours | None | From year 10 | Visiting in person is his chief duty | ASH-C037 |
 | Business at any hour | Reporters may reach him at any hour. Disputes in his council must be reported to him at once | At Girnar only: reporters "are posted everywhere" | He owes a debt to living beings | ASH-C035, ASH-C036 |
 | Prisoners | No arbitrary imprisonment; three days for those under sentence; officers have the power to punish | Twenty-five releases; some prisoners helped | Impartial or uniform procedure and punishment | ASH-C013 to ASH-C018 |
 | Slaves and servants | Perhaps officers who help servants (RE V K, reading disputed) | Treatment has improved (PE VII HH) | Proper treatment | ASH-C029, ASH-C042, ASH-C043 |
-| Religious communities | Officers busy with their affairs | Gifts, honours, caves | They may live everywhere and should not abuse one another | ASH-C020 to ASH-C023 |
+| Religious communities | Officers busy with their affairs | Gifts, honours, caves | They may live everywhere and should not abuse one another | ASH-C020 to ASH-C023, ASH-C080 |
 | Splitting the Saṃgha | White clothes and removal | None | One lasting order | ASH-C024 |
 | Women's rites | None | None | Called vulgar and useless, and allowed | ASH-C041 |
 | His household | Queen's gifts registered; officers in the women's quarters of his relatives | Gifts of queens and sons handed out (PE VII CC-DD) | None | ASH-C039, ASH-C040 |
@@ -233,7 +233,7 @@ Rock Edicts I to X and XIV stand at both Kalinga sites, Dhauli and Jaugada. XI, 
 - **Alternatives.** PE VII weighs rules against *nijhati*. Leaving conduct to families and communities is not considered.
 - **Constraint and opportunity.** Touring officers existed already (RE III), and he had the means of a large state.
 - **Whom they were to help.** In Hultzsch's English the help that RE V names goes to "those who are devoted to morality" (J, K). The word behind it, *dhaṃma-yuta*, is disputed. Lüders applies it to a class of officials and Sircar, in K, to those who are set free. Fussman keeps the usual sense. He thinks that on the western border the officers only protected the devoted, and that elsewhere their tasks were more varied (n. 28; ASH-C029).
-- **Perhaps two kinds of officer.** Pillar Edict VII also has officers who are busy with the affairs of the Saṃgha, the brahmans, the Ājīvikas and the Nirgranthas (Z). Hultzsch, after Senart, holds that these are not the *dhaṃma* officers of year 13 (p. 136 n. 5). Sircar (1957, p. 75), Bloch (pp. 170-171), Dhammika and Thapar (p. 31) take them for the same officers. When they got this task is not said (ASH-C022).
+- **Perhaps two kinds of officer.** Pillar Edict VII also has officers who are busy with the affairs of the Saṃgha, the brahmans, the Ājīvikas and the Nirgranthas, who are the Jains (Z). Hultzsch, after Senart, holds that these are not the *dhaṃma* officers of year 13 (p. 136 n. 5). Sircar (1957, p. 75), Bloch (pp. 170-171), Dhammika and Thapar (p. 31) take them for the same officers. When they got this task is not said (ASH-C022).
 - **Cost.** He states none. *Dhaṃma* officers were sent into the women's quarters of his relatives and, at Dhauli, into his own (ASH-C040). No thanks and no complaint survive.
 - **Consequence.** He claims that people improved (ASH-C045). No other source read says so.
 - **Conflicting accounts.** Thapar stresses welfare, and adds that these "appear to have been powerful officers with special privileges" (p. 31). Fussman, citing RE XII, sees surveillance, and Yelle a "(possibly benevolent) police state" (ASH-C062).
@@ -307,7 +307,7 @@ Rock Edicts I to X and XIV stand at both Kalinga sites, Dhauli and Jaugada. XI, 
 
 Four things are put on record as matter for regret or correction: a war, harsh treatment under his judges, a year of little zeal, and the killing in his kitchen. Two of them concern harm to people. Gombrich sets him beside Darius, who "has boasted of winning battles and killing people" (p. 2). The study has not compared the inscriptions of other kings itself, so it cannot say how unusual the admissions are.
 
-Three limits belong beside that. Each admission comes with a remedy or a success. He asks nobody's pardon and reports no objection from a subject. And of the inscriptions read, only Rock Edict XIII and its Greek version mention the war. The review of the reign in year 27 passes over it.
+Three limits belong beside that. Each admission comes with a remedy or a success. He asks nobody's pardon. He reports no objection, unless Hultzsch is right that Rock Edict XIV says of his motive that it "was not liked" (E; ASH-C010). And of the inscriptions read, only Rock Edict XIII and its Greek version mention the war. The review of the reign in year 27 passes over it.
 
 He does describe how self-deception works, and lists what to look for: fierceness, cruelty, anger, pride, envy (ASH-C046). This is general teaching. The sincerity of the repentance cannot be settled from texts that he controlled (ASH-C063).
 
@@ -317,19 +317,19 @@ He does describe how self-deception works, and lists what to look for: fiercenes
 
 These are readings of texts. Nothing in this section is asserted of the king.
 
-**The northern portrait.** In the *Aśokāvadāna* a boy gives the Buddha a handful of dust and is reborn as the king. King Ashoka beheads ministers who look down on him and refuse an order, burns palace women who had slighted him, and has a prison built that nobody may leave (ASH-C049). The monk Samudra, who survives the prison by a miracle, brings him to faith. He confesses, has the keeper of the prison burned, who claimed the king's life too, takes the prison down and grants safety to all beings (ASH-C050). He founds eighty-four thousand shrines, visits the holy places and gives without measure (ASH-S17, after page marks a-av 54 and a-av 76). He feigns a sentence of death on his brother Vītaśoka to win him for the teaching (ASH-C071). He bows to monks of every class, and tells his minister Yaśas that birth is examined at weddings and not where *dharma* is concerned (ASH-C072).
+**The northern portrait.** In the *Aśokāvadāna* a boy gives the Buddha a handful of dust and is reborn as the king. King Ashoka beheads ministers who look down on him and refuse an order, burns palace women who had slighted him, and has a prison built that nobody may leave (ASH-C049). The monk Samudra, who survives the prison by a miracle, brings him to faith. He confesses, has the keeper of the prison burned, who claimed the king's life too, takes the prison down and grants safety to all beings (ASH-C050). He founds eighty-four thousand shrines, visits the holy places and gives without measure (ASH-S17, after page marks a-av 54 and a-av 76). Once he gives the order his kingdom with the women of his palace, his ministers, his son and himself, and buys them all back (ASH-C083). He feigns a sentence of death on his brother Vītaśoka to win him for the teaching (ASH-C071). He bows to monks of every class, and tells his minister Yaśas that birth is examined at weddings and not where *dharma* is concerned (ASH-C072).
 
 The killing does not end with the conversion. For a picture that shows the Buddha bowing to a rival teacher the king orders the death of all Ājīvikas in one city. He has a second offender burned with his kin and offers a price for the heads of Nirgranthas. Vītaśoka is killed for it, and the king's ministers ask him to stop (ASH-C051). Later he has Queen Tiṣyarakṣitā burned, who had caused his son Kunāla to be blinded, although Kunāla pleads for her. In the Sanskrit a miracle has by then restored Kunāla's sight. The king also has the people of Taxila killed, who had obeyed a letter forged under his seal in fear of him (ASH-C074). The queen had forged it while she held the rule for seven days, which he had granted her.
 
-Other northern stories are gentler or harsher. A second Chinese version has him pardon a palace woman and change the rule that she broke (ASH-C052). Xuanzang was told in Kashmir that he had once planned to drown the monks and then repented (ASH-C070). At the end he has half a fruit left to give, and then gives the whole earth, which his ministers buy back after his death (ASH-C053). The *Aśokāvadāna* praises gifts to the order. Strong also finds it "ever wary" of the king's power (ASH-S33, p. 150).
+Other northern stories are gentler or harsher. A second Chinese version has him pardon a palace woman and change the rule that she broke (ASH-C052). Xuanzang was told in Kashmir that he had once planned to drown the monks and then repented (ASH-C070). Xuanzang's book also has the people of Taxila banished and not killed (ASH-C074), the city of Rājagṛha given to the brahmans (ASH-C053), and a brother held to the law in earnest, whom the king lets go when he has reached the goal of a monk (ASH-C071). In the other Chinese version (ASH-S18, pp. 181-182) the king orders the death of another king, who had troubled the monks, and gives way to the monk Upagupta (ASH-C051). At the end he has half a fruit left to give, and then gives the whole earth, which his ministers buy back after his death (ASH-C053). The *Aśokāvadāna* praises gifts to the order. Strong also finds it "ever wary" of the king's power (ASH-S33, p. 150).
 
-**The Sri Lankan portrait.** The chronicles say that he killed all his brothers, or all but one, for the throne (ASH-C054). A novice, Nigrodha, turns him to the Buddha. He is the son of the brother whom the king had killed (*Mahāvaṃsa* V.37-46, Geiger, p. 29). The king feigns the same sentence of death on his brother Tissa (ASH-C071), and in the *Mahāvaṃsa* asks his children Mahinda and Saṃghamittā whether they wish to enter the order (ASH-C073). His minister kills monks who will not hold a ceremony with heretics. The king asks who is guilty. Some monks say that he is, others that both are, and the text calls these answers ignorant. The elder Moggaliputta Tissa then tells him that without evil intent there is no guilt (ASH-C055). Taught by the elder, he examines the monks and expels sixty thousand as followers of other sects (ASH-C056). The interest of these texts is the purity and descent of the Sri Lankan order. The king's violence before conversion makes his conversion greater, and his doubt gives the elder an occasion to teach.
+**The Sri Lankan portrait.** The chronicles say that he killed all his brothers, or all but one, for the throne (ASH-C054). A novice, Nigrodha, turns him to the Buddha. In two of the three texts he is the son of the eldest of these brothers, born after his mother had fled (*Mahāvaṃsa* V.37-46, Geiger, p. 29), and neither says that the king learns of it (ASH-C082). In the same two the king, when he turns to the Buddha's teaching, stops feeding sixty thousand brahmans and followers of other schools and feeds as many monks instead (ASH-C081). He feigns the same sentence of death on his brother Tissa (ASH-C071), and in the *Mahāvaṃsa* asks his children Mahinda and Saṃghamittā whether they wish to enter the order (ASH-C073). His minister kills monks who will not hold a ceremony with heretics. The king asks who is guilty. Some monks say that he is, others that both are, and the text calls these answers ignorant. The elder Moggaliputta Tissa then tells him that without evil intent there is no guilt (ASH-C055). Taught by the elder, he examines the monks and expels sixty thousand as followers of other sects (ASH-C056). The interest of these texts is the purity and descent of the Sri Lankan order. The king's violence before conversion makes his conversion greater, and his doubt gives the elder an occasion to teach.
 
 ### 7.2 Does any detail reach the reign?
 
 | Detail | Where it is told | Contemporary evidence | Result |
 | --- | --- | --- | --- |
-| Visits to Lumbini and to the tree of awakening | Northern: with the monk Upagupta, and large gifts at both | Lumbini pillar, year 20; RE VIII, year 10 | The inscriptions record the visit to Lumbini (ASH-C038). RE VIII records the other only if *Saṃbodhi* is the place, as Bhandarkar suggested and Hultzsch and Bloch accept. The guide and the sums belong to the story |
+| Visits to Lumbini and to the tree of awakening | Northern: with the monk Upagupta, and large gifts at both | Lumbini pillar, year 20; RE VIII, year 10 | The inscriptions record the visit to Lumbini (ASH-C038). RE VIII records the other only if *Saṃbodhi* is the place, as Bhandarkar suggested and Hultzsch and Bloch accept (ASH-C037). No source read says whether the author of the story knew the stones. The guide and the sums belong to the story |
 | Patron of the Buddhist order | Both | Bairat letter, Lumbini, Nigali Sagar | Agrees in general |
 | Action against division in the order | Sri Lankan. In the story that Xuanzang was told in Kashmir, the king favours the schismatics and plans to drown the monks | The Schism edict | An order existed (ASH-C024). The examination and the number are not confirmed. Nothing supports the plan (ASH-C070) |
 | Missions to other countries | Sri Lankan, sent by the elder Moggaliputta Tissa; the message to Laṅkā sent by the king | Envoys in RE XIII; relic caskets that name some of the monks | Contested as the king's act (ASH-C064) |
@@ -362,10 +362,11 @@ Section 7.1 of 01 lists where the study looked. No one touched by his decisions 
 
 - **People of Kalinga.** Counted when dead or deported. Praised when they had lived rightly. The texts that survive in Kalinga call all people the king's children and do not mention the war.
 - **Forest peoples.** Spoken of in two sentences. They are conciliated and, on the usual reading, warned that they may be killed.
+- **Peoples named inside the realm, such as the Yonas, Kambojas and Andhras.** Said to follow his instruction everywhere (ASH-C078). How far he ruled them is disputed, and whether they could decline is not said.
 - **Prisoners.** Known by a number of releases and one general admission.
 - **Slaves and servants.** Named as people to be treated well, never as people with wishes of their own.
 - **Monks and nuns accused of splitting the order.** Known by the penalty.
-- **Those who sacrificed, hunted or fished.** The king mentions no loss. The text at Kandahar reports as a success that his own hunters and fishermen stopped (ASH-C069). It is the only report met of an effect on anyone's work.
+- **Those who sacrificed, hunted or fished.** The king mentions no loss. The text at Kandahar reports as a success that his own hunters and fishermen stopped (ASH-C069). It is the only report met of an effect on anyone's work, unless Itō's reading of the texts at Laghman is right (Section 3.6).
 - **Subjects with a grievance.** Heard only in invented speech. In the northern legend the citizens of Taxila say that they oppose neither king nor prince, and that wicked ministers insult them (after a-av 104).
 - **Those who gained.** Travellers, the sick, the old and the released prisoners are as silent as those who lost.
 
