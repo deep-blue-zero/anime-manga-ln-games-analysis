@@ -2,7 +2,7 @@
 title: "Haikyu!! — Current State and Corpus Map"
 artifact_id: HQ_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.56"
+version: "1.59"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -139,8 +139,12 @@ The [standing source-reading configuration](HQ_SYNTHESIS_ARCHITECTURE.md#indepen
 
 ## Next operation and resumption
 
-The sequential run has no next operation. Its evaluation readiness is `PENDING_ANALYSIS`, because the portraits, the studies and the synthesis are still to be written. [Checkpoint 09](checkpoints/HQ_CP09.md) is the frozen main-only state of all 45 volumes. The work that remains is listed in its section 9: the comparison of older rows and sentences with their pages (`HQ-DEP-0016`, `HQ-DEP-0034`), the check of official spellings, two specialist studies, the portraits found due in the census, and the continuous synthesis. None of it is done yet. The Chronicle and the Final Guidebook are not admitted; the separate phase that the owner has authorized for them needs its own admission record and run state before any of their content is opened.
+The sequential run has no next operation. Its evaluation readiness is `PENDING_ANALYSIS`, because the portraits, the studies and the synthesis are still to be written. [Checkpoint 09](checkpoints/HQ_CP09.md) is the frozen main-only state of all 45 volumes. The work that remains is listed in its section 9: the comparison of older rows and sentences with their pages (`HQ-DEP-0016`, `HQ-DEP-0034`), the check of official spellings, two specialist studies, the portraits found due in the census, and the continuous synthesis. The first of these is under way, as the note at the end of this section says; the others are not begun. The Chronicle and the Final Guidebook are not admitted; the separate phase that the owner has authorized for them needs its own admission record and run state before any of their content is opened.
 
 Architecture and full-series integration use PREMIUM_QUALITY_FIRST to reduce high-cost propagation of false action order, ensemble-state loss and edition conflation. Sequential interpretation uses SUBSTANTIVE_ANALYSIS; checkpoints, monographs, retrospective specialist studies and reconstruction use DEEP_SYNTHESIS; stable indexing uses BOUNDED_STANDARD; hashes use ROUTINE_FAST. Actual model settings are not invented.
 
 The preferred execution is source-capable local readings/ledgers, fresh fully supplied synthesis sessions, independent assessment and designated integration. Direct STILL_IMAGE inspection of rendered Japanese pages is verified for separate agent contexts (`HQ-GR-0002`). Manga requires STILL_IMAGE inspection; TEXT/OCR is a retrieval aid. No animation, sound or performed-voice inference is licensed. Resume from the full linked corpus and last actual accepted register state, not a compressed handoff. Git holds analysis; primary pages, private receipts and source identifiers stay outside it. [Local descriptor](.repository/series-registry.json) routes this root; housekeeping owns global registry updates.
+
+### Comparison of the older volumes (HQ-DEP-0016)
+
+State of 2027-01-02. Older rows and sentences were compared with their opened pages for V01 to V20: 7,534 sentences and 3,175 rows, with 717 corrections, 33 more from the sample tests and 32 from second comparisons. By the result of the sample tests V11 was compared a second time as a whole. V17, V18, V19 and V20 are to be compared a second time for the same reason; until then whoever uses them opens the page. The replaced wording, the page and the reason of each correction stand in the errata files for [V01 to V05](ledgers/HQ_ERRATA_V01_V05.md), [V06 to V10](ledgers/HQ_ERRATA_V06_V10.md), [V11 to V15](ledgers/HQ_ERRATA_V11_V15.md), [V16 to V20](ledgers/HQ_ERRATA_V16_V20.md). V21 to V32 and the rows of checkpoints 01 to 04 are still open; the [worklist](ledgers/HQ_TRANSACTIONS_V36_V40.md#worklist-for-hq-dep-0016) gives the state of each volume. Checkpoint 09 and the hashes that it lists describe the state before this comparison. No claim has changed its statement, test or confidence by it; where a case in the list of a live claim was wrong, the errata say so. Portraits and studies wait until the pages and the names that they use have been checked.

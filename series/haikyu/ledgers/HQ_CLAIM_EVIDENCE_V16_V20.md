@@ -2,7 +2,8 @@
 title: "Haikyu!! — Claim and Evidence Rows, Volumes 16–20"
 artifact_id: HQ_CLAIM_EVIDENCE_V16_V20
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V16 to HQ-COL-V20, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V16–V20 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Claim and Evidence Rows, volumes 16–20
@@ -79,7 +80,7 @@ Earlier pages reopened for these rows: V03 i0145; V05 i0174–i0175; V07 i0102�
 | HQ-R-0216 | HQ-C-0039.v2 | PRESERVE | Oikawa names absorption beside “haste”, i0152; the two do not exclude each other, and he does not compare himself | HQ-E-0377 |
 | HQ-R-0217 | HQ-C-0038.v4 | PRESERVE | For: Shimada's lessons, i0014–i0021, i0041–i0045; Kageyama on Kunimi, i0117; Irihata's plan, i0087, i0132–i0133. Against: three receivers and a further ace, i0073, i0176 | HQ-E-0358, 0361, 0367 |
 | HQ-R-0218 | HQ-C-0018.v8, HQ-C-0047.v6, HQ-C-0040.v9 | PRESERVE | A tip that scores, i0160–i0161; a hit where nobody blocks, i0147; three runners without Hinata, i0171, i0184. No test is met | HQ-E-0376, 0380 |
-| HQ-R-0219 | HQ-C-0058.v1, HQ-C-0057.v2 | PRESERVE | Sawamura names a limit and calls another person, i0072; Iwaizumi scores behind Kyōtani's run, i0078–i0079; Tsukishima uses what Kyōtani expects, i0099–i0101 | HQ-E-0365, 0368 |
+| HQ-R-0219 | HQ-C-0058.v1, HQ-C-0057.v2 | PRESERVE | Sawamura names a limit, i0072, and Azumane receives as the third, i0073; Iwaizumi scores behind Kyōtani's run, i0078–i0079; Tsukishima uses what Kyōtani expects, i0099–i0101 | HQ-E-0365, 0368 |
 | HQ-R-0220 | HQ-C-0014.v12, HQ-C-0033.v1, HQ-C-0045.v3, HQ-C-0048.v2 | PRESERVE | Sugawara thinks as a setter about Kyōtani, i0127, and goes in without a stated purpose, i0187; Yahaba on use and resentment as a case from another club, i0111–i0113; no reason of Tsukishima's own | HQ-E-0371, 0372, 0382 |
 | HQ-R-0221 | HQ-C-0043.v2, HQ-C-0052.v2, HQ-C-0054.v1 and the settled claims | PRESERVE | Unchanged; no new evidence | None |
 | HQ-R-0222 | Two proposals of the draft: the next ball after a failure given by others; luck judged by what is expected next | NOT ENTERED | The first is met by counterexamples within the volume (i0090–i0096, i0102–i0103), and its rival is excluded by no page; the second fits Oikawa and not Shimada. Their cases stand under HQ-C-0008, HQ-C-0056 and HQ-L-0180 | HQ-E-0362, 0368, 0369 |
@@ -145,7 +146,7 @@ Earlier pages reopened for these rows and for the reading: V01 i0048; V06 i0050,
 
 | ID | Claim | Disposition | Old and new | Decisive evidence |
 |---|---|---|---|---|
-| HQ-R-0223 | HQ-C-0057.v2 to v3 | REVISE | Old: “In the V15 match attack and block are disguised by what the other side expects”, with the cases of V15 only. New: no longer limited to V15; the dump of V17 added, with its limit. Test unchanged and not met. Ukai's plan against Ushijima steers a hitter who is not shown to be deceived, and stays outside the wording | HQ-E-0384; against: i0022 |
+| HQ-R-0223 | HQ-C-0057.v2 to v3 | REVISE | Old: “In the V15 match attack and block are disguised by what the other side expects”, with the cases of V15 only. New: no longer limited to V15; the dump of V17 added, with its limit. Test unchanged and not met. Ukai's plan against Ushijima steers a hitter who is not shown to be deceived, and stays outside the wording | HQ-E-0384; against: i0023 |
 | HQ-R-0224 | HQ-C-0048.v2 | PRESERVE | Unfavourable, near to the test: one call with a subject, and Azumane, who has seen the ball, stays where he is, i0020; it is not certain that he meant to play it. An agreement beforehand works, i0031–i0033. Favourable: two calls, and the ball falls, i0140. A wording that names single call, double call and agreement is offered to the next checkpoint | HQ-E-0384, 0386, 0398 |
 | HQ-R-0225 | HQ-C-0047.v6 | PRESERVE | The last ball scores against three prepared blockers, but off a hand beside the place aimed at; no line is named that the block means to forbid, i0058–i0060, i0070 | HQ-E-0388 |
 | HQ-R-0226 | HQ-C-0045.v3 | PRESERVE | “Anything is fine by me”, i0104; the set given up, i0181. The thought at i0177 concerns a duel and not his reason for practice | HQ-E-0395, 0402 |
@@ -196,7 +197,7 @@ Evidence rows were checked against the image on 2026-12-27 (still image, enlarge
 | HQ-E-0407 | i0028–i0034 | OBSERVATION, SELF_REPORT, EVALUATION by characters | Ushijima through three blockers; the end of the set; his dislike; Ukai's sum of points | 4.2 |
 | HQ-E-0408 | i0036–i0045 | OBSERVATION, EVALUATION by a character | Four run, Sawamura scores; Tendō's first block; “a strength that isn't proper” | 4.2 |
 | HQ-E-0409 | i0047–i0060 | OBSERVATION, INFERENCE by characters | Two more blocks; the glance; three explanations; Kageyama's anger | 4.3 |
-| HQ-E-0410 | i0061–i0065, i0070 | OBSERVATION, INFERENCE by characters | Three ready, one run drawn; the set without a cue; the quick over Tendō | 4.3 |
+| HQ-E-0410 | i0061–i0065, i0070 | OBSERVATION, INFERENCE by characters | Three ready; of the hitters only Hinata drawn afterwards, already in the air; the set without a cue; the quick over Tendō | 4.3 |
 | HQ-E-0411 | i0067–i0079 | OBSERVATION, EVALUATION by characters | The wrong guess, the turn, the touch; three kinds of block; Takeda on reason | 4.4 |
 | HQ-E-0412 | i0080–i0085 | OBSERVATION | Tendō's delayed hit blocked by Tsukishima; the late block against Ushijima | 4.4 |
 | HQ-E-0413 | i0090–i0098 | OBSERVATION, EVALUATION by characters | Two touches; the ball between two; two setters; Washijō and the elder Ukai | 4.5 |
@@ -227,7 +228,7 @@ Earlier pages reopened for these rows and for the reading: V09 i0124–i0125; V1
 | HQ-R-0241 | HQ-C-0040.v9 | PRESERVE | Near to the test: three are shown ready, one run is drawn, and the quick scores, i0061–i0065; that at least two others run is not drawn. Beside it: Sawamura as one of four without Hinata, i0036–i0037, Kageyama as one of four, i0095–i0096 | HQ-E-0408, 0410, 0413 |
 | HQ-R-0242 | HQ-C-0048.v2 | PRESERVE | Unfavourable, near to the test: one call, and Azumane stays, i0140; that he would have played the ball is not shown. Favourable: nobody calls, and the ball falls, i0092. The wording offered with HQ-R-0224 stays with checkpoint 04 | HQ-E-0413, 0419 |
 | HQ-R-0243 | HQ-C-0018.v8 | PRESERVE | Unfavourable: joy at a mere touch, i0154, and the run at 28–28, i0184–i0185. No hit that he expects to win is given up | HQ-E-0420, 0423 |
-| HQ-R-0244 | HQ-C-0008.v8 | PRESERVE | Unfavourable for the likeness of other teams: Washijō roars at a missing call, i0093. At Karasuno “okay” and “next” after a serve into the net at set point, i0169, and an apology answered with an excuse for him, i0147. No error costs the match | HQ-E-0413, 0419, 0422 |
+| HQ-R-0244 | HQ-C-0008.v8 | PRESERVE | Unfavourable for the likeness of other teams: Washijō roars at a missing call, i0093. At Karasuno “okay, okay” and “we'll get it back right away” after a serve into the net at set point, i0169, and an apology answered with an excuse for him, i0147. No error costs the match | HQ-E-0413, 0419, 0422 |
 | HQ-R-0245 | HQ-C-0010.v10, HQ-C-0012.v12, HQ-C-0014.v12 | PRESERVE | No word of trust; the anger is about his own set, i0058. Two demand the ball and he plays it himself, i0154–i0155. Two setters again without an explanation, i0094–i0096 | HQ-E-0409, 0413, 0420 |
 | HQ-R-0246 | HQ-C-0032.v5 | PRESERVE | Unfavourable: the count for the common jump is meant for one side, and no effect on the hitter is drawn, i0118, i0135. Favourable: two shouts cover the dump, i0154 | HQ-E-0417, 0418, 0420 |
 | HQ-R-0247 | HQ-C-0035.v9 | PRESERVE | Unfavourable for a common measure: skill against a feeling of safety, i0111; Shirabu counts his own point as part of his work, i0143–i0144. Favourable: Kageyama's anger when his hitter is blocked, i0058 | HQ-E-0409, 0415, 0419 |
@@ -278,7 +279,7 @@ Evidence rows were checked against the image on 2026-12-27 (still image, enlarge
 | HQ-E-0432 | i0072–i0077 | OBSERVATION, SELF_REPORT | Two balls out; “it's all right”; “the setter who stands out less than anyone” | 4.3 |
 | HQ-E-0433 | i0080–i0084 | SELF_REPORT, EVALUATION by characters | Nishinoya's claim; Ushijima's sentence to Hinata; the likeness misunderstood | 4.4 |
 | HQ-E-0434 | i0085–i0089, i0101–i0102 | EVALUATION by characters | Soft block; height above expectation; the advantage of numbers; the hint passed on | 4.4, 4.5 |
-| HQ-E-0435 | i0091–i0097 | SELF_REPORT, OBSERVATION | The plan for two blockers, the view, the dig, the sentence on three faces | 4.4 |
+| HQ-E-0435 | i0091–i0097 | SELF_REPORT, OBSERVATION | The plan for two blockers, the view, the dig, the sentence on three pictures | 4.4 |
 | HQ-E-0436 | i0103–i0108 | OBSERVATION, EVALUATION by characters | Two points; Ushijima again; two coaches on Shirabu; two creeds of the block | 4.5 |
 | HQ-E-0437 | i0110–i0117 | OBSERVATION, EVALUATION by characters | Goshiki at the antenna; choice of training; three run and one is blocked; two coaches on strength | 4.5 |
 | HQ-E-0438 | i0120–i0124 | EVALUATION by characters | Kawanishi's way of blocking; “of one kind”; a contest of concepts | 4.6 |
@@ -391,7 +392,7 @@ Earlier pages reopened for these rows and for the reading: V02 i0095–i0097; V0
 | HQ-R-0275 | HQ-C-0059.v1 | PRESERVE | Unfavourable: his count ends in a tip over three blockers, i0021–i0022. After his going out no count is printed | HQ-E-0447 |
 | HQ-R-0276 | HQ-C-0058.v1 | PRESERVE | Unfavourable, near to the test: the steadiness that Sugawara calls his weapon makes him foreseeable, i0080, i0121. Favourable: thinking himself too weak to stop Goshiki he closes one side, and Sawamura digs, i0172–i0173 | HQ-E-0454, 0464 |
 | HQ-R-0277 | HQ-C-0047.v6, HQ-C-0018.v8 | PRESERVE | The quick is blocked once and falls out, scores from a failed toss and straight down, i0052–i0053, i0060–i0062, i0186; no line is said to be forbidden. Hinata shouts at Sugawara's point and is startled when a toss goes to Tanaka, i0086, i0160 | HQ-E-0449, 0450, 0462, 0465 |
-| HQ-R-0278 | HQ-C-0008.v8 | PRESERVE | Unfavourable for the variety at Karasuno: even answers, i0013, i0017, i0079, i0100. Washijō scolds for a ball not reached and for idle hands, not for a wrong guess, i0063, i0180 | HQ-E-0450, 0464 |
+| HQ-R-0278 | HQ-C-0008.v8 | PRESERVE | Unfavourable for the variety at Karasuno: even answers, i0017, i0079, i0100. Washijō scolds for a ball not reached and for idle hands, not for a wrong guess, i0063, i0180 | HQ-E-0450, 0464 |
 | HQ-R-0279 | HQ-C-0038.v4 | PRESERVE | Unfavourable: the call for care is not followed and the point is won, i0184–i0187. Near to the test: the elder Ukai's lesson accompanies the ball that wins a set, not the match, i0060–i0061 | HQ-E-0450, 0465 |
 | HQ-R-0280 | HQ-C-0035.v9, HQ-C-0032.v5 | PRESERVE | The ace who makes others sure is an idea of Ushijima's father and explains in part how he judged setters, i0092. The sentence through the net, i0152, is no call for a ball | HQ-E-0457, 0462 |
 | HQ-R-0281 | HQ-C-0012.v12, HQ-C-0033.v1, HQ-C-0039.v2, HQ-C-0041.v2, HQ-C-0043.v2, HQ-C-0052.v2, HQ-C-0054.v1, HQ-C-0056.v3 | PRESERVE | No test is touched | None |
@@ -409,7 +410,7 @@ Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior 
 
 | ID | Forecast | Rival | Outcome |
 |---|---|---|---|
-| HQ-F-0091 | Karasuno win the fourth set and a fifth is played, whose end is not reached in this volume | Shiratorizawa turn the set and win the match, or the match ends within the volume | Supported: 29–27, i0062; 8–9 at the end, i0187 |
+| HQ-F-0091 | Karasuno win the fourth set and a fifth is played, whose end is not reached in this volume | Shiratorizawa turn the set and win the match, or the match ends within the volume | Supported: 29–27, i0063; 8–9 at the end, i0187 |
 | HQ-F-0092 | Tiredness or injury is given on the page as the cause of a play that fails, or a player leaves the court for it | Length stays without drawn effect | Supported by the second part: Tsukishima leaves with a torn finger, i0130–i0131. For the first the page names Kageyama's faltering form and not its cause, i0051–i0052 |
 | HQ-F-0093 | Shiratorizawa rely more openly on Ushijima as the end approaches, and a page names this as a strength or a weakness | Their other hitters and Tendō carry the decisive points | Supported: i0112, i0114, i0129; against it Shirabu's opposite plan, i0170 |
 | HQ-F-0094 | Sugawara enters the court in the final again, or Karasuno change the number or places of attackers by a substitution | He stays outside and only advises | Supported: i0049, i0067, i0082–i0086 |
@@ -526,3 +527,15 @@ The following rows and paragraphs stood in the root register, version 1.4. They 
 **Open disputes.** HQ-D-0001, voice of lettering without balloon or tail (last at HQ-VR-0072, HQ-VR-0075 and, for V20, HQ-VR-0078; sort new cases by function). HQ-D-0002, motive of the first toss. HQ-D-0003, whether the refusal in the V01 final was agreed; it is Kageyama's belief (HQ-C-0005), and Oikawa, Iwaizumi (V06 i0177), Kindaichi (V07 i0096) and Kunimi (V08 i0099) do not speak of it. HQ-D-0005, Hinata as partner or as instrument: for the instrument, V03 i0145, V04 i0069, V10 i0020, his use without the ball in V15 (i0162, i0166) and Oikawa's word “your strongest weapon” (V17 i0055) and Tendō's “a first-class decoy” (V18 i0164); for the partner, his own looking and offers (V04 i0104; V06 i0014), his share in choices (V08 i0077–i0079, i0139), the two advisers (V10 i0049, i0053), the run that starts the new quick (V11 i0082–i0087), the last point without a toss (V12 i0139–i0141), his choices by sight (V13 i0143–i0144, i0148), the rebound (V14 i0112–i0115), a ball set to his error in the jump and his sentence that with him Kageyama is the strongest (V16 i0142–i0151), a sentence spoken by both (V17 i0084), and a feint that seems his own (V18 i0161). Mixed: a full jump that Tsukishima plans and asks of him with the reason (V18 i0151–i0153); a run without the ball, by which he asserts himself and frees Tanaka (V19 i0173–i0175); a lure without knowing it (V20 i0159–i0160), while Sugawara learns from him how a lure has to think (V20 i0179–i0180). HQ-D-0006, whose memory V02 i0163 is. HQ-D-0008, Ukai's 非情 (“heartless”).
 
 **Questions for V21.** Who wins the fifth set, and does Shiratorizawa's reliance on Ushijima decide it? Does Tsukishima return, and does he speak of what made him show such a face, give a reason, or name the lie (HQ-C-0045)? Does anybody else give the count while he is away or back at the net (HQ-C-0059)? Do Karasuno go on attacking with everybody after a block, and is a blocked ball then saved (HQ-R-0282)? Does the new quick score while two others are drawn running, and past a block that means to forbid the line (HQ-C-0040, HQ-C-0047)? Does Tendō go on guessing, and does an announced or repeated feint still work on him, on Tsukishima or on Kawanishi (HQ-C-0057)? Does one of two equal calls again stop the other (HQ-C-0048)? Does either of the pair speak of trust or of the quarrel (HQ-C-0010)? Does Sugawara come back, let an opening pass, or choose the safe ball where he could hit (HQ-C-0014, HQ-C-0058)? What becomes of Ushijima's dislike of Hinata and of his father's wish? Does he judge setters otherwise (HQ-C-0035)? What is said after an error that costs the match (HQ-C-0008)? Do Shiratorizawa bring the answers of V12 to nothing, being tall and of varied technique (HQ-C-0052)? Is Kageyama's tiredness named as a cause, and why was he rested? From before: Kyōtani's reason (HQ-C-0035, HQ-C-0056), the costs of staying (HQ-C-0043), Ennoshita's ambition. The older list is in [section 9 of checkpoint 03](../checkpoints/HQ_CP03.md#9-open-debts-and-questions).
+
+## Comparison HQ-DEP-0016
+
+The rows and sentences of volumes 16 to 20 were compared with the opened pages on 2027-01-02, by one agent for each volume, in a separate context. No claim changes its statement, test or confidence. One live claim is corrected in its list of cases: HQ-C-0035.v15 had counted V09 i0116 for the measure of service to the ace, where Ushijima praises Oikawa for what he draws from any team, as the reading of V09 had said from the beginning. The superseded versions HQ-C-0010.v9 to v11, which call “partner” after V10 i0040 “only” a jibe, overlook the elder Ukai's plain use at V10 i0064; later versions no longer have the word, and the old ones are left as they were. Italics in translations stand only for emphasis dots on the page. The coordinator opened thirty-three pages for the gravest corrections, and they bear these out.
+
+| Revision | Object | Disposition | Extent | Gravest corrections |
+|---|---|---|---|---|
+| HQ-R-0706 | V16, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 375 sentences, 160 rows; 38 corrections, old and new wording in the [errata](HQ_ERRATA_V16_V20.md#volume-16) | i0181: the boy hands the man the next ball; V15 i0062–i0064: Yamaguchi tells his fear to Yachi, and no page shows him hiding it from Tsukishima; i0072–i0073: only Sawamura speaks, and nobody is called |
+| HQ-R-0707 | V17, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 445 sentences, 173 rows; 39 corrections and 3 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V16_V20.md#volume-17) | i0076: four of at least seven third-years; i0082–i0083: no eagle is drawn; i0031–i0032: only Aoba divide the serves |
+| HQ-R-0708 | V18, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 354 sentences, 172 rows; 28 corrections and 4 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V16_V20.md#volume-18) | i0034: Shimizu reads out the eleven points; i0157: the hit goes off Kageyama's block; i0169: a quotation that the page does not have |
+| HQ-R-0709 | V19, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 350 sentences, 177 rows; 34 corrections and 2 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V16_V20.md#volume-19) | i0116, i0119: Ushijima stands beside Kawanishi at the net; i0182: the owner of the thought is open; i0184–i0186: the point is no break |
+| HQ-R-0710 | V20, reading and rows | CORRECTED after comparison with the pages (HQ-DEP-0016) | 364 sentences, 172 rows; 31 corrections and 2 more from the sample test, old and new wording in the [errata](HQ_ERRATA_V16_V20.md#volume-20) | i0055: the ball comes off Sawamura's arm; i0050–i0051: Hinata is in the air in time; i0040, i0043: the man in the cap had been in a flurry himself |

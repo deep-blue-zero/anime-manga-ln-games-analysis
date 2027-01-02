@@ -2,8 +2,8 @@
 title: "Haikyu!! — Checkpoint 03, Colour Edition Volumes 11–15"
 artifact_id: HQ_CP03
 artifact_type: checkpoint
-version: "1.1"
-version_note: "1.1, 2026-12-29: two plain slips corrected, the score in section 2.6 (HQ-R-0589) and the day and subject of Yamaguchi's talk with Yachi in section 3.4 (HQ-R-0590); nothing else changed"
+version: "1.2"
+version_note: "1.2, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15; before it, 1.1, 2026-12-29: two plain slips corrected, the score in section 2.6 (HQ-R-0589) and the day and subject of Yamaguchi's talk with Yachi in section 3.4 (HQ-R-0590); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -12,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Reconciliation of the accepted readings and registers of HQ-COL-V11 to HQ-COL-V15 with the state reconciled in checkpoints 01 and 02, at the end of V15; interim synthesis, not a source reading"
 source_boundary: "HQ-COL-V01 to HQ-COL-V15 (HQ-WV-0001 to HQ-WV-0015), 3,017 page images, of which 1,037 belong to the block V11 to V15; no later volume or companion publication admitted"
 created: 2026-12-27
-last_updated: 2026-12-29
+last_updated: 2027-01-02
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -165,7 +165,7 @@ He remains someone who explains and who hedges, in V07 as in his plan. The evide
 
 ### 3.4 Tsukishima, Akiteru and Yamaguchi
 
-Checkpoint 02 asked whether Tsukishima would name a reason of his own. He does not, in five volumes. What he does is more continuous than the separate records suggest. He attends the evening practice, visits his brother and asks why he still plays (V11 `i0180–i0183`), telephones to join his practice on the evening after Hinata has offered to stop Ushijima in his place (V12 `i0170–i0171`), asks Ukai how higher hitters can be stopped (V12 `i0180–i0181`), and wears the glasses that Akiteru gives him (V13 `i0032–i0033`). To Hinata he says 「他人に〝無理〟って言われると腹立つよね」 (“it's annoying to be told ‘impossible’ by someone else, isn't it”), and that this is truer still when Hinata says it (V12 `i0171`). It is a reason for a telephone call. The two claims that had followed his motives and his memory of his brother told one history in two rows and are joined (`HQ-C-0045`).
+Checkpoint 02 asked whether Tsukishima would name a reason of his own. He does not, in five volumes. What he does is more continuous than the separate records suggest. He attends the evening practice, asks his brother, who has come home, whether he still plays and hears the unasked “why” answered (V11 `i0180–i0183`), telephones to join his practice on the evening after Hinata has offered to stop Ushijima in his place (V12 `i0170–i0171`), asks Ukai how higher hitters can be stopped (V12 `i0180–i0181`), and wears the glasses that Akiteru gives him (V13 `i0032–i0033`). To Hinata he says 「他人に〝無理〟って言われると腹立つよね」 (“it's annoying to be told ‘impossible’ by someone else, isn't it”), and that this is truer still when Hinata says it (V12 `i0171`). It is a reason for a telephone call. The two claims that had followed his motives and his memory of his brother told one history in two rows and are joined (`HQ-C-0045`).
 
 Akiteru is now seen from his own side. He says that he had shown his brother something pitiful, avoids the word lie, guesses the question before it is asked, and answers with a wish to play well that his failure at school has left behind. In V12 he sees that his brother takes defeat by the best for granted, and invites him.
 
@@ -189,7 +189,7 @@ Oikawa's explanations are his own statements, made after the event. In V08 he ex
 
 ### 3.7 Beaten captains and a manager
 
-Nakashima is small, formed himself on a broadcast of an earlier small player, and thinks of the angle at the edge of the block (V13 `i0190–i0193`; V14 `i0119`). His view of Hinata changes during the match, from one who depends on a setter to one who does not (V14 `i0115`), and Hinata does not hear it. Futakuchi, insolent to Moniwa since V05, admits in one short sentence that he has long known the value of the man whom he mocks (V15 `i0057`). Misaki rebukes the players, on a commission from the former captain, for playing without thinking, and tells them with tears that she likes how they play (V13 `i0123–i0127`, `i0157–i0158`).
+Nakashima is small, formed himself on a broadcast of an earlier small player, and thinks of the angle at the edge of the block (V13 `i0190–i0193`; V14 `i0119`). His view of Hinata changes during the match, from one who depends on a setter to one who does not (V14 `i0115`), and Hinata does not hear it. Futakuchi, insolent to Moniwa since V05, admits in one short sentence that he has long known the value of the man whom he mocks (V15 `i0056`). Misaki rebukes the players, on a commission from the former captain, for playing without thinking, and tells them with tears that she likes how they play (V13 `i0123–i0127`, `i0157–i0158`).
 
 ### 3.8 Ordinary life
 
@@ -219,7 +219,7 @@ The block has fewer ordinary pages than V09. Those that exist show who does smal
 
 **Images that travel.** The wall changes its owner. In V15 iron slabs belong to Date's block (V15 `i0022–i0025`), and when Hinata later faces a block of Aoba it is a wall of stone that breaks (V15 `i0104–i0105`). It is then an image of his difficulty and no longer of one team. The arm drawn twice at V14 `i0145` shows a movement for which there is no caption. The purpose of the movement is not shown.
 
-**What rests on memorable pages only.** The four runners across two pages (V11 `i0104–i0105`; repeated V12 `i0131`), the umbrella of the block that tears (V11 `i0041–i0043`), and the dish formed by three pairs of hands (V12 `i0137–i0138`) are among the most striking pictures of the block. Each supports a statement about one play. Quiet pages carry most of the evidence on Ennoshita, the brothers, Yamaguchi and Kageyama's doubt, and they have regular panels and little colour contrast.
+**What rests on memorable pages only.** The four runners across two pages (V11 `i0104–i0105`; repeated V12 `i0131`), the umbrella of the block under a torn ceiling (V11 `i0041–i0043`), and the dish formed by three pairs of hands (V12 `i0137–i0138`) are among the most striking pictures of the block. Each supports a statement about one play. Quiet pages carry most of the evidence on Ennoshita, the brothers, Yamaguchi and Kageyama's doubt, and they have regular panels and little colour contrast.
 
 **Limits of colour.** The edition states that its colouring was done digitally from the author's drawings, together with his colour originals. No statement about colour here is one about the author's intention. A shirt has the wrong colour at V11 `i0106`, and one number is wrong at V15 `i0045`, so that position and hair decide.
 

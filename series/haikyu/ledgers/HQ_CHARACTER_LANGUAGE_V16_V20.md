@@ -2,7 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 16–20"
 artifact_id: HQ_CHARACTER_LANGUAGE_V16_V20
 artifact_type: character_relationship_language_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V16 to HQ-COL-V20, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V16–V20 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Character, Relationship and Language Rows, volumes 16–20
@@ -34,7 +35,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V16_READING.md); sectio
 
 | ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
 |---|---|---|---|---|---|
-| HQ-CS-0176 | Yamaguchi | Names his flight, asks for a chance, serves six times and gets five points; promises ten; a third entry wins nothing, i0008–i0058, i0167–i0173 | Two of the points are aces; he finds his toss too low, i0048 | CONDUCT | 4.1 to 4.3, 4.9 |
+| HQ-CS-0176 | Yamaguchi | Names his flight, asks for a chance, serves six times and gets five points; promises ten; a second entry, in the third set, wins nothing, i0008–i0058, i0167–i0173 | Two of the points are aces; he finds his toss too low, i0048 | CONDUCT | 4.1 to 4.3, 4.9 |
 | HQ-CS-0177 | Kyōtani | Drawn into a duel, blocked, out, into the net, taken off, asked for help, scores; sends a ball up for a teammate, runs as a lure without a drawn protest, scores with the left hand, i0078, i0093–i0124, i0153–i0162 | He consents to nothing in words and names nobody for whom he plays | CONDUCT | 4.4 to 4.8 |
 | HQ-CS-0178 | Yahaba | Resents Kyōtani, defends the rule of selection, threatens and pleads; sets him short, i0111–i0115, i0156–i0158 | He does not speak of his own place behind Oikawa | First evidence of thought | 4.6, 4.8 |
 | HQ-CS-0179 | Kageyama | Sets by Hinata's position in the air; rejects a boast by pointing to the dug hits; warns himself of Oikawa; fails once at the last ball of a rally, i0141–i0151, i0164 | “Glad it worked”: the success was open | CONDUCT | 4.7, 4.8 |
@@ -43,7 +44,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V16_READING.md); sectio
 | HQ-CS-0182 | Sawamura | Says that two receivers are too few; excuses himself and will take the next; calms the team; digs the serve at 22–24, i0072, i0124, i0165, i0182–i0183 | Beaten by several balls before, i0089, i0122–i0124 | CONDUCT | 4.4, 4.6, 4.9 |
 | HQ-CS-0183 | Iwaizumi | Hits at the weakest place, steadies Kindaichi, keeps six balls in play; enjoys digging, i0035, i0050, i0061, i0099, i0133, i0162, i0171–i0173 | Whether he chose Yamaguchi is not stated | REVEALED | 4.2, 4.3, 4.9, 5.2 |
 | HQ-CS-0184 | Tsukishima | Defends Yamaguchi before others, returns him the ball, uses the duel for a block, i0024, i0039, i0099–i0101 | Gives no reason of his own | CONDUCT | 4.1, 4.2, 4.5 |
-| HQ-CS-0185 | Tanaka | Provokes, does not know it; teaches Yamaguchi to rejoice in the good half; judges two balls right, i0053, i0081–i0082, i0093–i0105 | That he did not intend the effect is Sugawara's opinion | CONTINUED | 4.3 to 4.5 |
+| HQ-CS-0185 | Tanaka | Provokes, does not know it; teaches Yamaguchi to rejoice in the good half; judges a ball out, and rightly, i0053, i0081–i0082, i0093–i0105 | That he did not intend the effect is Sugawara's opinion | CONTINUED | 4.3 to 4.5 |
 | HQ-CS-0186 | Azumane | Third receiver; gives a point away and serves an ace; scores the last point drawn, i0073, i0090–i0096, i0184–i0186 | None | CONDUCT | 3, 4.4, 4.5, 4.9 |
 | HQ-CS-0187 | Ennoshita, Sugawara | One explains Yamaguchi by his own flight; the other fears Oikawa's use of hitters and goes in at the last point, i0027–i0028, i0127, i0179, i0187 | Sugawara's purpose is not stated | CONDUCT | 4.2, 4.7, 4.9 |
 | HQ-CS-0188 | Kindaichi | Stiff at the thought of the third-years' last match, steadied, scores twice; says that a toss is hard to match, i0061–i0064, i0137–i0139 | None | CONDUCT | 4.3, 4.7 |
@@ -72,9 +73,9 @@ Other ties: scoped no change.
 
 | ID | Expression | Use | Pages | Argument |
 |---|---|---|---|---|
-| HQ-L-0178 | 「元・根性無し」 (“former gutless”), extends HQ-L-0149 | Title of volume and chapter; the insult kept and put into the past | i0003, i0027 | 3, 6 |
+| HQ-L-0178 | 「元・根性無し」 (“former gutless”), extends HQ-L-0149 | Title of volume and chapter; the insult kept and put into the past | i0003, i0028 | 3, 6 |
 | HQ-L-0179 | 「逃げる」 (“to run away”), extends HQ-L-0150 | Yamaguchi and Ennoshita of themselves; the older player of Kyōtani, who does not take it up | i0008, i0027–i0028, i0121 | 3, 6 |
-| HQ-L-0180 | 「まぐれ」 (“a fluke”) | Oikawa of the save with the chest and of the ball at the net; against it Iwaizumi on guts and Shimada, who with 「恐らく」 (“probably”) finds an intention. Compare V05 i0174–i0175, V15 i0112 | i0039, i0047–i0048, i0153 | 4.3, 4.8, 6 |
+| HQ-L-0180 | 「まぐれ」 (“a fluke”) | Oikawa of the save with the chest and of the ball at the net; against it Iwaizumi on guts and Shimada, who finds an intention in the ball off the tape and says 「恐らく」 (“probably”) only of the serve before it. Compare V05 i0174–i0175, V15 i0112 | i0039, i0047–i0048, i0153 | 4.3, 4.8, 6 |
 | HQ-L-0181 | 「孤独」, 「繋ぐ」 (“solitary”, “to connect”) | The narration of the serve; then of its result, beside Tanaka | i0029, i0058, i0088 | 3 |
 | HQ-L-0182 | 「建前」 (“the official version”) | Yahaba of his own principle; its opposite is not spoken | i0113 | 4.6, 6 |
 | HQ-L-0183 | 「頼むから力かしてくれよ」 (“I beg you, lend us your strength”) | Yahaba to Kyōtani; a plea after a threat | i0115 | 4.6 |
@@ -103,18 +104,18 @@ Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); sectio
 
 | ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
 |---|---|---|---|---|---|
-| HQ-SUB-101 | 大平獅音 | おおひら れおん, i0134 | Ōhira Reon | i0129; i0134 | Shiratorizawa third-year, wing spiker, 182 cm |
-| HQ-SUB-102 | 天童覚 | てんどう さとり, i0134 | Tendō Satori | i0131; i0134 | Shiratorizawa third-year, middle blocker, 187 cm |
-| HQ-SUB-103 | 五色工 | ごしき つとむ, i0135 | Goshiki Tsutomu | i0131; i0135 | Shiratorizawa first-year, wing spiker, 181 cm |
-| HQ-SUB-104 | 白布賢二郎 | しらぶ けんじろう, i0135 | Shirabu Kenjirō | V08 i0172; i0135 | Shiratorizawa second-year, setter, number 10, 174 cm; formerly listed as the unnamed fair-haired setter |
+| HQ-SUB-101 | 大平獅音 | おおひら れおん, i0134 | Ōhira Reon | i0120; i0129, i0134 | Shiratorizawa third-year, wing spiker, 182 cm |
+| HQ-SUB-102 | 天童覚 | てんどう さとり, i0134 | Tendō Satori | i0120; i0130, i0134 | Shiratorizawa third-year, middle blocker, 187 cm |
+| HQ-SUB-103 | 五色工 | ごしき つとむ, i0135 | Goshiki Tsutomu | i0120; i0130, i0135 | Shiratorizawa first-year, wing spiker, 181 cm |
+| HQ-SUB-104 | 白布賢二郎 | しらぶ けんじろう, i0135 | Shirabu Kenjirō | V08 i0172; i0130, i0135 | Shiratorizawa second-year, setter, number 10, 174 cm; formerly listed as the unnamed fair-haired setter |
 | HQ-SUB-105 | 川西太一 | かわにし たいち, i0135 | Kawanishi Taichi | i0135 | Shiratorizawa second-year, middle blocker, 188 cm |
-| HQ-SUB-106 | 山形隼人 | やまがた はやと, i0135 | Yamagata Hayato | i0135 | Shiratorizawa third-year, libero, 174 cm |
+| HQ-SUB-106 | 山形隼人 | やまがた はやと, i0135 | Yamagata Hayato | i0130; i0130, i0135 | Shiratorizawa third-year, libero, 174 cm |
 | HQ-SUB-107 | 田代秀水 | たしろ ひでみ, i0090 | Tashiro Hidemi | i0090 | Captain of Karasuno two years before |
 | HQ-SUB-108 | 温田兼生 | ゆだ かねお, i0188 | Yuda Kaneo | i0188 | Aoba Jōsai third-year, wing spiker |
 | HQ-SUB-109 | 沢内求 | さわうち もとむ, i0188 | Sawauchi Motomu | i0188 | Aoba Jōsai third-year, middle blocker |
 | HQ-SUB-110 | 志戸平介 | しど へいすけ, i0188 | Shido Heisuke | i0188 | Aoba Jōsai third-year, wing spiker |
 | HQ-SUB-111 | Unnamed | None | None | i0029 | The man who speaks to the boy Oikawa; a dark shape, then without a head |
-| HQ-SUB-112 | Unnamed | None | None | i0098 | The man in a cap in the stand, two years before and now (i0098, i0115, i0171) |
+| HQ-SUB-112 | Unnamed | None | None | i0098 | The man in a cap: in the stand two years before (i0098), in the corridor of the hall before the final (i0115), in the stand during it (i0171) |
 
 **Name records.** HQ-SUB-053 Ushijima: ruby for the full name again at i0134 and in the profile, i0168: 189.5 cm, 84.8 kg, born 13 August, power 5 and thought 3 of 5. HQ-SUB-097 Kurokawa: 黒川広樹, くろかわ ひろき (Kurokawa Hiroki), i0090, there a second-year and wing spiker. HQ-SUB-052 Michimiya: 道宮結, みちみや ゆい (Michimiya Yui), i0111. The opponent of the summer two years before is 新井川 (Araikawa), i0098.
 
@@ -130,9 +131,9 @@ Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); sectio
 | HQ-CS-0194 | Sawamura | Two years before: overhears the captain's doubt, stays to practise, learns while fetching balls; now states the aim of the title, without naming its source, i0089–i0103 | The reform did not win, i0098 | REVEALED | 4.5 |
 | HQ-CS-0195 | Azumane, Tanaka | Azumane hits a third touch from deep in the court; Tanaka saves with one fist and answers a show of strength with another; both stop before one ball, i0044, i0048–i0049, i0125–i0127, i0140 | Nerves or the double call | CONDUCT | 4.2, 4.3, 4.6, 4.7 |
 | HQ-CS-0196 | Oikawa | Jokes with a reserve about talent; sets the length of the net from outside the court; judges the last ball right and loses it; denies that anything is over; thanks his team in one sentence, i0030–i0031, i0038–i0062, i0078–i0083, i0188–i0197 | On Ushijima's measure, winning now, he gives no answer | CONDUCT | 4.2 to 4.4, 4.10 |
-| HQ-CS-0197 | Iwaizumi | Meets the long set exactly and is dug; condemns himself as ace, is struck on the back without a word; tells Oikawa what his life will be like, i0042, i0074–i0075, i0191, i0195–i0197 | The prophecy is his own opinion | REVEALED | 4.2, 4.4, 4.10 |
-| HQ-CS-0198 | Kyōtani, Yahaba, Watari, Kunimi, Kindaichi | Kyōtani saves another's ball, goes home, hits furiously elsewhere; Yahaba hears of talent and later roars in the bath; the others practise, watch or lie awake, i0029–i0031, i0051, i0189, i0198 | Kyōtani does not say for whom he plays | CONDUCT | 4.2, 4.3, 4.10 |
-| HQ-CS-0199 | Ushijima | Advises Oikawa not to mistake the way again; calls the place where he is the strongest; encourages Goshiki seriously; scores over and past every block, i0078–i0081, i0131, i0142–i0180 | One serve goes out, i0178; he shows no doubt | CONDUCT | 4.4, 4.7 to 4.9 |
+| HQ-CS-0197 | Iwaizumi | Meets the long set exactly and is dug; condemns himself as ace, is struck on the back without a word; tells Oikawa what his life will be like, i0042–i0043, i0074–i0075, i0191, i0195–i0197 | The prophecy is his own opinion | REVEALED | 4.2, 4.4, 4.10 |
+| HQ-CS-0198 | Kyōtani, Yahaba, Watari, Kunimi, Kindaichi | Kyōtani saves another's ball, goes home, hits furiously elsewhere; Yahaba hears of talent and later roars in the bath; the others practise, watch or lie awake, i0029–i0031, i0051, i0189, i0198–i0199 | Kyōtani does not say for whom he plays | CONDUCT | 4.2, 4.3, 4.10 |
+| HQ-CS-0199 | Ushijima | Advises Oikawa not to mistake the way again; calls the place where he is the strongest; encourages Goshiki seriously; scores over and past every block, i0078–i0081, i0131–i0132, i0142–i0180 | One serve goes out, i0178; he shows no doubt | CONDUCT | 4.4, 4.7 to 4.9 |
 | HQ-CS-0200 | Tashiro | Praises a high aim in public, doubts his practice at night; after the defeat tells three first-years to seize a chance if it comes, i0090–i0091, i0097, i0099–i0100 | His own team lost in the second round | First evidence | 4.5 |
 | HQ-CS-0201 | Ukai, Takeda | Ukai credits the practice matches; explains sum and product; builds on what cannot be stopped; praises two lost balls. Takeda wants thanks after the win, i0088, i0120–i0125, i0130–i0131, i0157–i0165 | Insight or encouragement is not decided | CONTINUED | 4.5 to 4.8 |
 
@@ -211,7 +212,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); sectio
 | HQ-CS-0203 | Hinata | His quick is dug by Ushijima; blocked twice by Tendō; scores over him; rejoices in a mere touch; makes a feint; runs after a ball beyond the boards, i0024–i0025, i0044, i0055, i0064, i0154, i0161, i0184–i0185 | His serving and digging are called poor, i0181 | CONDUCT | 4.1 to 4.4, 4.8, 4.9 |
 | HQ-CS-0204 | Kageyama | Calm, because he fears nothing more than Oikawa; furious that his hitter is blocked; a set that tells nothing; a dump; hurried by Tendō, i0012, i0058, i0061–i0065, i0154–i0155, i0164 | He tells his teammates that the toss was too fast, not why; his serve at set point goes into the net, i0169 | CONDUCT | 4.1, 4.3, 4.8, 4.9 |
 | HQ-CS-0205 | Nishinoya | Gets up one spike of Ushijima's badly, one perfectly, a third from the back row; credits the block, i0021, i0119–i0122, i0128, i0179 | Why the clean dig succeeds is not decided | CONDUCT | 4.1, 4.6, 4.7, 4.9 |
-| HQ-CS-0206 | Azumane | Serves on the line; jumps on Tsukishima's count; digs; is blocked at 27–27, i0131, i0118, i0159, i0180 | At 20–20 he jumps apart from the others, i0104 | CONDUCT | 4.5 to 4.9 |
+| HQ-CS-0206 | Azumane | Serves on the line; jumps on Tsukishima's count; digs; is blocked at 27–27, i0131, i0118, i0158, i0180 | At 20–20 he jumps apart from the others, i0104 | CONDUCT | 4.5 to 4.9 |
 | HQ-CS-0207 | Tanaka, Sawamura | Tanaka scores between and off blockers and saves far balls; Sawamura digs a serve that seemed long, saves with one fist and levels at 28–28, i0092–i0093, i0114–i0115, i0136, i0148–i0150, i0181 | Tanaka apologizes for a pass too close to the net, i0180 | CONDUCT | 4.5 to 4.9 |
 | HQ-CS-0208 | Yamaguchi | Is glad to have come as far as lending strength; the serve spoils the reception, i0100–i0101 | The point is lost, i0104; he does not tell his friend | REVEALED | 4.5 |
 | HQ-CS-0209 | Sugawara | Serves twice for Tsukishima, sets for four hitters, judges that they can now fight, i0013, i0094–i0096, i0130 | He explains nothing about the arrangement | CONTINUED | 4.1, 4.5, 4.7 |
@@ -229,7 +230,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); sectio
 |---|---|---|---|---|
 | HQ-REL-0235 | Tsukishima ↔ Shirabu | A stare noticed; the plan to deny him the pleasure of deceiving; annoyance; no word | i0089, i0092, i0182–i0184 | 5.2, 4.9 |
 | HQ-REL-0236 | Tsukishima ↔ Hinata (updates 0151) | Calls him “our wild child” to Tendō; asks him for a full jump and gives the reason; refuses a high five; calls the pair on in thought | i0082, i0151–i0156, i0165 | 4.4, 4.8 |
-| HQ-REL-0237 | Tsukishima → the older blockers | Asks them politely to leave the timing to him; they jump on his count | i0110, i0118, i0135 | 4.6, 4.7 |
+| HQ-REL-0237 | Tsukishima → the other blockers | Asks them politely to leave the timing to him; they jump on his count | i0110, i0118, i0135 | 4.6, 4.7 |
 | HQ-REL-0238 | Yamaguchi → Tsukishima (updates 0205) | Wishes to lend him strength, and does not say so | i0101, i0105 | 4.5, 5.2 |
 | HQ-REL-0239 | Tsukishima ↔ Kageyama (updates 0146) | Praise for the dump with the old taunt “king”; the tone is open | i0156 | 4.8 |
 | HQ-REL-0240 | Tsukishima ↔ Tendō | “The normal one”, returned as a name after the block; Tendō's annoyance at his persistence | i0079, i0082, i0091, i0105 | 4.4, 4.5 |
@@ -238,7 +239,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); sectio
 | HQ-REL-0243 | Ushijima → Hinata (updates 0225) | Dislikes his confidence, which has no grounds; Tendō takes it for interest | i0030, i0033 | 4.2 |
 | HQ-REL-0244 | Tendō ↔ Ushijima | Chats with him, teases him, puts himself before him as the one to be beaten first | i0032–i0033, i0045, i0058, i0138 | 4.2, 5.2 |
 | HQ-REL-0245 | Semi ↔ Shirabu | The reserve admonishes the first setter about Ushijima, later praises his dump and gives Goshiki a quick | i0110, i0144, i0173 | 4.6, 4.7, 4.9 |
-| HQ-REL-0246 | Shirabu → Ushijima | Sets for him, and does not take that for his whole work | i0117, i0143–i0144 | 4.7 |
+| HQ-REL-0246 | Shirabu → Ushijima | Sets for him, and does not take that for his whole work | i0113, i0143–i0144 | 4.7 |
 | HQ-REL-0247 | Goshiki → Ushijima (updates 0233) | Looks to him after a straight hit and gets no word | i0018–i0019 | 4.1 |
 | HQ-REL-0248 | Washijō ↔ Ukai Ikkei; → Ukai | Two schools in one hall; “too clever by half”, even in the grandson's generation | i0096–i0097 | 4.5 |
 | HQ-REL-0249 | Washijō → Goshiki | Roars at him for a ball that nobody called | i0093 | 4.5 |
@@ -257,7 +258,7 @@ Other ties: scoped no change. Between Hinata and Kageyama no word of trust, of t
 | HQ-L-0204 | 「理性」, 「理屈」 (“reason”, “arguments”) | Takeda of the history of the game; Akiteru of Shiratorizawa, then of Karasuno | i0074–i0075, i0077–i0078, i0085, i0177 | 4.4, 4.9 |
 | HQ-L-0205 | 「止める」, 「叩き落とす」 (“stop”, “knock down”) | Tendō's definition of the block | i0049–i0050 | 4.3 |
 | HQ-L-0206 | 「根拠の無い自信」 (“confidence that has no grounds”) | Ushijima with dislike; Tanaka had said it as praise (V16 i0143) | i0033 | 4.2 |
-| HQ-L-0207 | 「それらを邪魔しない」 (“not getting in their way”) | Ukai's formula for a style without a star in the setter's place | i0098 | 4.5 |
+| HQ-L-0207 | 「それらを邪魔しない」 (“not getting in their way”) | Ukai's formula for a style built round the main players of the time | i0098 | 4.5 |
 | HQ-L-0208 | 「お見合い」 (“looking at each other”) | Two receivers who leave a ball; turned by Washijō into the meeting before a marriage | i0092–i0093 | 4.5 |
 | HQ-L-0209 | 「一人時間差」 (“time difference by one man”) | Kageyama's word for a hitter who delays his own jump | i0015 | 4.1 |
 | HQ-L-0210 | 「幾望」 (“the night before the full moon”) | Title of volume and chapter; the reading is that of 希望 (“hope”); no explanation on the page | i0003, i0167 | 6 |
@@ -298,7 +299,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); sectio
 | HQ-CS-0218 | Hinata | Keeps rallies alive, scores behind Tsukishima; is told that he lacks height and technique; envies, takes a run-up to the block, stops Ōhira, touches Ushijima; is sent to rest, i0011–i0015, i0083, i0150–i0155, i0163–i0175, i0186–i0188 | Most of his blocks bring nothing; without a neighbour he touches the net | CONDUCT; new means | 4.1, 4.4, 4.7 to 4.9 |
 | HQ-CS-0219 | Kageyama | Asks for the cause of the stop and keeps it to himself; hopes to hit like Ushijima; scolds Hinata; sets with one hand; grants Tsukishima's wish, i0032–i0033, i0084, i0163, i0173, i0186–i0188 | No praise is spoken | CONTINUED | 4.1, 4.4, 4.8, 4.9 |
 | HQ-CS-0220 | Nishinoya | Claims to be the only one equal to Ushijima and digs him; brings the coach's word to Hinata, i0080–i0081, i0096–i0097, i0163 | Does not know of the arranged block; other hits pass him, i0077 | REVEALED | 4.4, 5.2 |
-| HQ-CS-0221 | Azumane | Accepts the plan of a first-year; thinks him the commander of the block; saves the ball one step farther back; is blocked alone; scores for the lead, i0016, i0089–i0105, i0115–i0116, i0134, i0182–i0183 | His trust in Tsukishima is thought, not said | CONTINUED | 4.4 to 4.6, 4.9, 5.2 |
+| HQ-CS-0221 | Azumane | Accepts the plan of a first-year; thinks him the commander of the block; saves the ball one step farther back; is blocked by Kawanishi; scores for the lead, i0016, i0089–i0105, i0115–i0116, i0134, i0182–i0183 | His trust in Tsukishima is thought, not said | CONTINUED | 4.4 to 4.6, 4.9, 5.2 |
 | HQ-CS-0222 | Tanaka, Sawamura | Tanaka saves blocked balls, holds Hinata and scores from it; Sawamura scores after a dive, comforts Yamaguchi, i0020–i0022, i0073–i0074, i0163, i0171–i0177, i0192 | Tanaka is blocked at i0141 and apologizes | CONDUCT | 4.1, 4.3, 4.7 to 4.9 |
 | HQ-CS-0223 | Yamaguchi, Sugawara | Yamaguchi: a serve out, then a serve that makes Ushijima play the second ball; does not want to lose to Hinata. Sugawara: corrects his own word on the block; laughs at a harsh report, i0042, i0072–i0073, i0148–i0149, i0189–i0191 | Sugawara is not shown on the court | CONDUCT | 4.2, 4.3, 4.7, 4.9 |
 | HQ-CS-0224 | Ukai, Takeda | Ukai: strain on the setter; soft block; numbers; one step back; support for Hinata; wants Ushijima to hit often; admires Shirabu's toss, i0044–i0045, i0086–i0087, i0102, i0107, i0113, i0125–i0126, i0132–i0135, i0163 | Not every arrangement brings the point | CONTINUED | 4.2 to 4.8 |
@@ -343,7 +344,7 @@ Other ties: scoped no change. Between Hinata and Kageyama no word of trust, of t
 | HQ-L-0214 | 「〝100点の1点〟」 (“‘a point worth 100 points’”) | Hinata; from Kuroo's word in the camp (V17 i0170) | i0049 | 4.2 |
 | HQ-L-0215 | 「強気」 (“bold”), 「曲者」 (“a crafty one”), 「目立たないセッター」 (“the setter who does not stand out”) | The friend, Ukai, Washijō and Shirabu himself about the same person | i0066, i0077, i0107 | 4.3, 4.5 |
 | HQ-L-0216 | 「主張」 (“assertion”) | Of the setter's will, of Shirabu's set-up, of Hinata's run | i0065, i0067, i0107, i0174 | 4.3, 4.5, 4.8 |
-| HQ-L-0217 | 「唯一奴と対等」 (“the only one who is his equal”) | Nishinoya's claim, divided between two faces | i0081, i0096 | 4.4 |
+| HQ-L-0217 | 「唯一奴と対等」 (“the only one who is his equal”) | Nishinoya's claim, divided among three pictures | i0081, i0096 | 4.4 |
 | HQ-L-0218 | 「明」 read クリア (“clear”); 「月明かり」 (“moonlight”) | The view cleared by the block; title of chapter 166 | i0079, i0094 | 4.4, 6 |
 | HQ-L-0219 | 「数の有利」 (“the advantage of numbers”), 「個の力」 (“the power of the individual”) | Ukai; Washijō | i0102, i0117 | 4.5 |
 | HQ-L-0220 | 「システム」 (“system”) against 「読みと嗅覚」 (“reading and a nose for it”) | Tsukishima and Tendō on the block | i0108 | 4.5 |
@@ -387,8 +388,8 @@ Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); sectio
 | ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
 |---|---|---|---|---|---|
 | HQ-CS-0231 | Sugawara | Begins the fifth set; is read by Tendō, hits twice, runs once as a lure, tosses to Tanaka, closes the cross-court side; names his fear of the attack and his old love of safety; goes out, i0078–i0087, i0139–i0146, i0152, i0159–i0160, i0172–i0181 | His safe toss scores as well, i0079–i0080; he gives his place back without protest | CONDUCT; the fear REVEALED | 4.4, 4.7 to 4.9 |
-| HQ-CS-0232 | Kageyama | Tires by the account of others and denies it; a soft serve, a short toss, rested, sees Tsukishima's hand; returns and sets the first touch, i0016–i0028, i0051–i0064, i0101, i0126–i0127, i0181–i0186 | Why he is rested is not said | CONDUCT | 4.1 to 4.4, 4.6, 4.9 |
-| HQ-CS-0233 | Hinata | Wins the fourth set with the left hand; on the bench until 4–8; saves a ball with the cheek and turns the nose away; lure without knowing it; the last point, i0060–i0062, i0106, i0157–i0162, i0171, i0184–i0186 | His own block does not hold Tendō or Ōhira, i0155, i0170 | CONDUCT | 4.3, 4.8, 4.9 |
+| HQ-CS-0232 | Kageyama | Tires by the account of others and denies it; a soft serve, a short toss, rested, sees Tsukishima's hand; returns and sets the first touch, i0016–i0028, i0051–i0065, i0067, i0101, i0126–i0127, i0181–i0186 | Why he is rested is not said | CONDUCT | 4.1 to 4.4, 4.6, 4.9 |
+| HQ-CS-0233 | Hinata | Wins the fourth set with the left hand; on the bench until 5–8; saves a ball with the cheek and turns the nose away; lure without knowing it; the last point, i0060–i0062, i0106, i0157–i0162, i0171, i0184–i0186 | His own block does not hold Tendō or Ōhira, i0155, i0170 | CONDUCT | 4.3, 4.8, 4.9 |
 | HQ-CS-0234 | Tsukishima | Counts for three, touches hits, is deceived once by Tendō; answers a reproach with thanks; hurt, calculates, is sent off; calls himself of no use, i0021, i0041, i0102–i0105, i0116–i0126, i0130–i0135 | Whether he returns is open; no reason for playing is given | CONDUCT; the wish to stay REVEALED | 4.1, 4.5 to 4.7 |
 | HQ-CS-0235 | Nishinoya | Sets three attacks of all runners, twice for Sugawara, once for Tanaka; digs Ushijima's serve; tells Narita that he stands behind the block, i0040, i0083, i0132, i0138–i0141, i0177–i0179 | Lets a good serve drop, i0110–i0111 | CONDUCT | 4.2, 4.4, 4.7, 4.9 |
 | HQ-CS-0236 | Azumane, Tanaka, Sawamura | Azumane offers himself for doubtful balls and scores; Tanaka scores twice when Tendō is drawn off; Sawamura digs Goshiki and gives up a ball that he has begun to call, i0075–i0080, i0096–i0097, i0155–i0160, i0173, i0179, i0184 | Azumane and Tanaka are also stopped or dug, i0121, i0157; Sawamura lets a good serve fall and does not reach a ball, i0110–i0111, i0124 | CONTINUED | 4.4, 4.6 to 4.9 |
@@ -427,7 +428,7 @@ Other ties: scoped no change. Between Hinata and Kageyama no word of trust, of t
 |---|---|---|---|---|
 | HQ-L-0229 | 「こだわり」 (“insistence”) | Title of the volume and of chapters 178 and 180; not found in a balloon or caption | i0129, i0169 | 3 |
 | HQ-L-0230 | 「うっとうしい」, 「不快」, 「嫌」 (“a nuisance”, “unpleasant”, “disagreeable”) | Shirabu, Ukai, Tendō and Ushijima; title of chapter 179 | i0095, i0116–i0117, i0164 | 6 |
-| HQ-L-0231 | 「怖い」 (“afraid, scary, uncanny”) | Sugawara, Takinoue, Tendō, his classmates; denied by Ushijima | i0095, i0121, i0139, i0144, i0170 | 6 |
+| HQ-L-0231 | 「怖い」 (“afraid, scary, uncanny”) | Sugawara, Takinoue, Tendō, boys who train with him; denied by Ushijima | i0095, i0121, i0139, i0144, i0170 | 6 |
 | HQ-L-0232 | 「妖怪」 (“goblin”) | Tendō of the pair, and other children of Tendō | i0025, i0141 | 4.1, 4.7 |
 | HQ-L-0233 | 「堅実」 (“solid, steady”), 「安全」 (“safety”) | Takinoue's praise, Sugawara's weapon, Tendō's hint, his own old self | i0077, i0080, i0087, i0175 | 4.4, 4.9 |
 | HQ-L-0234 | 「打つ方」 (“the *hitting* side”) | A riddle in V11 (V11 i0143), finished in the jump | i0084–i0085 | 4.4, 7 |
@@ -445,7 +446,7 @@ Other ties: scoped no change. Between Hinata and Kageyama no word of trust, of t
 | ID | Subject | Situation | Bearing | Pages |
 |---|---|---|---|---|
 | HQ-O-0048 | Ushijima, Tendō, Ōhira, Semi | Talk in the canteen about television and first reasons | He answers fully when he is asked | i0089–i0092 |
-| HQ-O-0049 | Tendō's classmates | Talk in the classroom about his interruptions | Glad of the rest, uneasy about him | i0144 |
+| HQ-O-0049 | Boys who train with Tendō | Talk in the classroom about his interruptions | Glad of the rest, uneasy about him | i0144 |
 | HQ-O-0050 | Tsukishima, Akiteru, Yachi, Shimizu | A walk through a corridor to the sick room | A joke, a silence and one sentence between brothers | i0133–i0135 |
 
 | ID | Subject | Channels present | Missing | State |
@@ -556,7 +557,7 @@ Unnamed: the assistant coach of Shiratorizawa (V18 i0096, i0167, HQ-SUB-116), th
 | Sawamura → the pair (HQ-REL-0166), Tanaka (HQ-REL-0187, HQ-REL-0206), Azumane (HQ-REL-0167), Kageyama (HQ-REL-0282), Ennoshita (HQ-REL-0177), Michimiya (HQ-REL-0132, HQ-REL-0228), Yamaguchi (HQ-REL-0100); ↔ Tashiro (HQ-REL-0226) | Expects their errors and offers a foundation; apologises first; gives him his charge; leaves him a ball that he has begun to call; praises a receive and does not see the effect; asks her for the court, and is given an amulet “for everybody”; wants the next serve and no apology; keeps Tashiro's aim and does not name him |
 | Ennoshita → Sawamura (HQ-REL-0176), ↔ Tanaka (HQ-REL-0178), Kageyama (HQ-REL-0185), → Yamaguchi (HQ-REL-0179), the pair (HQ-REL-0057); others → Ennoshita (HQ-REL-0186, HQ-REL-0261) | Measures himself by him and condemns his relief at his return; each asks what “sorry” is for, and Tanaka makes the flight a qualification; is quoted by him; shields him from the coach and thinks him of his own sort (HQ-REL-0210); told them of his flight and means to compete; assent and praise, and Hinata takes over his sentence on the run-up |
 | Tanaka ↔ Hinata (HQ-REL-0079); Hinata ↔ Tsukishima (HQ-REL-0021, HQ-REL-0273); Nishinoya ↔ Hinata (HQ-REL-0159), → Sawamura and Azumane (HQ-REL-0229), ↔ Ukai (HQ-REL-0230), → the block and Tsukishima (HQ-REL-0250) | Covers his errors; holds him in the air at the block (HQ-REL-0260); a rival of another kind, who asks him for a jump and for points, understands his “point worth 100 points”, measures himself against him in thought, and on leaving orders him to gain time; teacher and pupil; asked them to pay three balls for his learning; is taken at his word; credits them with his dig |
-| Yamaguchi ↔ Tsukishima (HQ-REL-0205, HQ-REL-0208, HQ-REL-0255); → Yachi (HQ-REL-0198); ↔ Ukai (HQ-REL-0207); ↔ Shimada (HQ-REL-0211); ↔ Hinata (HQ-REL-0209); Tanaka → Yamaguchi (HQ-REL-0218) | Reproach in V10, shame hidden in V15; in V16 Tsukishima vouches for his practice and returns him the ball; in V18 he wishes to lend him strength and does not say so; in V19 he says that he hates to lose, and spurs him on; told her his fear; apology with a request, granted; a different player for having asked, says Shimada; a contest of ten points; is told to rejoice in the good half |
+| Yamaguchi ↔ Tsukishima (HQ-REL-0205, HQ-REL-0208, HQ-REL-0255); → Yachi (HQ-REL-0198); ↔ Ukai (HQ-REL-0207); ↔ Shimada (HQ-REL-0211); ↔ Hinata (HQ-REL-0209); Tanaka → Yamaguchi (HQ-REL-0218) | Reproach in V10, shame before him in V14, in thought only; in V16 Tsukishima vouches for his practice and returns him the ball; in V18 he wishes to lend him strength and does not say so; in V19 he says that he hates to lose, and spurs him on; told her his fear; apology with a request, granted; a different player for having asked, says Shimada; a contest of ten points; is told to rejoice in the good half |
 | Tsukishima ↔ Akiteru (HQ-REL-0141, HQ-REL-0152, HQ-REL-0175, HQ-REL-0231, HQ-REL-0274); ↔ Ukai (HQ-REL-0153); ↔ Azumane (HQ-REL-0128, HQ-REL-0251), → Nishinoya (HQ-REL-0254), ↔ Shirabu (HQ-REL-0280), Tendō (HQ-REL-0266) | Guilt that he does not tell; joins his practice, wears his glasses, sees him in the stand where he had not wanted him; who weeps because he belongs to the team and, when he is hurt, gives him a sentence to believe; asks for a method; asked him about talent, and gives him a plan that he follows; clears his view, without telling him so far as shown; is a nuisance to him, and thanks him for the word; “system” against “reading and a nose for it” |
 | Kuroo → Tsukishima (HQ-REL-0136, HQ-REL-0232); Bokuto ↔ Tsukishima, Hinata (HQ-REL-0137, HQ-REL-0138, HQ-REL-0154); Akaashi and the others → Bokuto (HQ-REL-0139, HQ-REL-0140) | Teaches him for reasons that he names, and his “one point worth a hundred” returns in the final; measure of a hitter, teacher of rebound and feint; sort his moods, carry him and rely on him |
 | Takeda ↔ Ukai (HQ-REL-0040); → the third-years (HQ-REL-0103); Ukai → Azumane (HQ-REL-0143) | Persistence and consent; states the cost of staying and leaves the choice; understands the fear |

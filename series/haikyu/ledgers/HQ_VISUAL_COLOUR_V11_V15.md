@@ -2,7 +2,8 @@
 title: "Haikyu!! — Visual Form and Colour Rows, Volumes 11–15"
 artifact_id: HQ_VISUAL_COLOUR_V11_V15
 artifact_type: visual_form_colour_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V11 to HQ-COL-V15, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V11–V15 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Visual Form and Colour Rows, volumes 11–15
@@ -24,7 +25,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); sectio
 
 | ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
 |---|---|---|---|---|---|
-| HQ-VF-0050 | i0042–i0043 | One picture across facing pages: the upward hit through a torn umbrella | The closed view opens in one movement | HQ-VX-0063 for the image | 4.2, 7 |
+| HQ-VF-0050 | i0042–i0043 | One picture across facing pages: the upward hit past the rim of the umbrella, under the torn ceiling of the hall | The closed view opens in one movement | HQ-VX-0063 for the image | 4.2, 7 |
 | HQ-VF-0051 | i0084–i0086 | The sentence of the new quick divided between facing pages, 「そんで」 (“and then”) and 「止まる。」 (“it stops.”); the hit after the turn | Time is gained for the hitter and for the reader | HQ-VF-0046 for sentences broken at a turn | 4.4, 7 |
 | HQ-VF-0052 | i0104–i0105 | Four runners across facing pages with two untailed sentences | Shows as one what the blockers must divide | The hit follows after the turn | 4.6 |
 | HQ-VF-0053 | i0125–i0126 | Six faces of Fukurōdani and one thought, continued over the turn | A thought of the team, not of one player | None | 4.7, 7 |
@@ -48,10 +49,10 @@ Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); sectio
 
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
-| HQ-VX-0063 | i0041–i0043 | HQ-VX-0003: the block as an obstacle to the view, now 傘 (“umbrella”) instead of 壁 (“wall”), torn by a blue sky | A practice game at night; no view beyond the net is named | 4.2 |
-| HQ-VX-0064 | i0013, i0042, i0084 | HQ-VX-0056: the ball in Hinata's eyes, and once the finger tips that he aims at | At i0013 the ball in the eye precedes surprise | 7 |
+| HQ-VX-0063 | i0041–i0043 | HQ-VX-0003: the block as an obstacle to the view, now 傘 (“umbrella”) instead of 壁 (“wall”), aslant at the hit, with blue sky behind the torn ceiling of the hall | A practice game at night; no view beyond the net is named | 4.2 |
+| HQ-VX-0064 | i0013, i0042 | HQ-VX-0056: the ball in Hinata's eyes, and once the finger tips that he aims at | At i0013 the ball in the eye and the surprise stand in the same panel | 7 |
 | HQ-VX-0065 | i0021 | HQ-VX-0042: crown and cape, now on Hinata, in Yachi's imagination, with a crow beside him | A character's image; comic | 4.1 |
-| HQ-VX-0066 | i0137, i0186–i0187 | Black for the team, HQ-VX-0058 for the crows | Hinata and Kageyama do not follow it | 4.8 |
+| HQ-VX-0066 | i0137, i0186 | Black for the team, HQ-VX-0058 for the crows | Hinata and Kageyama do not follow it | 4.8 |
 | HQ-VX-0067 | i0013–i0015, i0084–i0085, i0096 | Curves of the toss: drawn in play, repeated as a diagram | A diagram shows an idea of the flight, not a measurement | 4.1, 4.5 |
 
 No modality debt.
@@ -120,8 +121,8 @@ Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); sectio
 
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
-| HQ-VX-0074 | i0108–i0109 | V12 i0048–i0049, Sawamura saving a ball under the elder Ukai's words on a base | There an outsider speaks, here he himself | 4.5 |
-| HQ-VX-0075 | i0190–i0193, i0197 | HQ-VX-0068: hands of the block as a target; at V12 i0142 Hinata's shot, now Nakashima's off Hinata's hand | Same act, sides exchanged | 4.9 |
+| HQ-VX-0074 | i0108–i0109 | V12 i0048–i0049, the elder Ukai's speech on a base, which ends over Sawamura saving a ball | There an outsider speaks, here he himself | 4.5 |
+| HQ-VX-0075 | i0190–i0193, i0197 | HQ-VX-0068: hands of the block as a target; at V12 i0140 Hinata's shot, now Nakashima's off Hinata's hand | Same act, sides exchanged | 4.9 |
 | HQ-VX-0076 | i0140–i0144 | V08 i0012–i0013 and i0071–i0073: Hinata unblocked; the receiver sees well, now the hitter sees | Takinoue names the earlier match; the exchange of the verb is not remarked on | 4.7 |
 | HQ-VX-0077 | i0161 | V06 i0056: Aone's hand under the net, now a sentence | Different acts | 4.8 |
 | HQ-VX-0078 | i0211–i0213 | V09 i0186–i0187: collision of Hinata and Azumane | There the contact is drawn | 4.10 |
@@ -173,11 +174,11 @@ Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); sectio
 | HQ-VF-0074 | i0120–i0122 | The serve takes a whole left-hand page between two receivers; the turn shows it out | A turn that reverses an expectation | Serial habit | 4.7 |
 | HQ-VF-0075 | i0125–i0129 | A grey figure crosses the panel, then hangs above everybody after the turn | The unnoticed player is noticed too late | None | 4.7, 7 |
 | HQ-VF-0076 | i0175–i0178 | A wide picture of the ace without sound words, then the captain from behind and in profile across the turn | The point is told as a shock to one person | The words have no balloon | 4.10 |
-| HQ-VF-0077 | i0210–i0211 | A player cut off above the shoulders; on the facing page he is Yamaguchi | The request is prepared before the speaker is known | None | 4.11 |
+| HQ-VF-0077 | i0210–i0211 | A player cut off at the chest, a 2 and the foot of a 1 on his back; on the facing page he is Yamaguchi | The request is prepared before the speaker's face is shown | None | 4.11 |
 
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
-| HQ-VR-0058 | i0102, i0104 | 「もう一回」, 「行け」 (“once more”, “go”) without balloons; 「あの絶望の一本を」 … 「ブッ壊せ」 (“that one ball of despair”, “smash it”), one sentence begun in the black frame and ended over the breaking stone | Open mouths at i0102, but no owner is fixed; that the two parts belong together is an inference from the syntax | 4.5, 6 |
+| HQ-VR-0058 | i0102, i0104 | 「もう一回！」, 「行け」 (“once more!”, “go”) without balloons; 「あの絶望の一本を」 … 「ブッ壊せ!!!」 (“that one ball of despair”, “smash it!!!”), one sentence begun in the black frame and ended over the breaking stone | Open mouths at i0102, but no owner is fixed; that the two parts belong together is an inference from the syntax | 4.5, 6 |
 | HQ-VR-0059 | i0129 | The sentence on gears put out of order, over cogwheels | Takeda is plausible, the narration possible | 4.7 |
 | HQ-VR-0060 | i0082 | One balloon reaching from Sawamura's panel into Oikawa's, 「くっそ相変わらず…!!」 (“damn, as ever…!!”) | A shared line or either man's | 6 |
 | HQ-VR-0061 | i0116, i0158 | Matsukawa's words to Hinata, Oikawa's assent, beside the figures without balloons | Whether they are spoken is not shown | 4.6, 4.9 |

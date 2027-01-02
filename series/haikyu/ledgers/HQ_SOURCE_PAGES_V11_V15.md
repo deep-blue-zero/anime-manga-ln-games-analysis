@@ -2,7 +2,8 @@
 title: "Haikyu!! — Source and Page Rows, Volumes 11–15"
 artifact_id: HQ_SOURCE_PAGES_V11_V15
 artifact_type: source_paratext_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V11 to HQ-COL-V15, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V11–V15 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Source and Page Rows, volumes 11–15
@@ -133,7 +134,7 @@ Witness HQ-WV-0015: identity VERIFIED, admission ADMITTED, all 221 images inspec
 | HQ-PG-0181 | i0212–i0215 | Additional comic page to chapter 127, i0212; text by the author, i0213; poster and page of an extra comic, HAIKYU FIGHTER, i0214–i0215 | REVIEWED_MATERIAL, i0213–i0215 kept apart from the main story | i0212: Tsukishima on the skill of Date's block |
 | HQ-PG-0182 | i0216–i0221 | Colophon, logo, spine and flap, back cover, inner covers | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
 
-Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt. One numbering slip: at i0045 a blocker wears 17, although hair and place make him Kindaichi.
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt. Numbering slips: at i0018 and i0045 a blocker wears 17, although hair and place make him Kindaichi; at i0182 Kindaichi wears 16 beside Kyōtani, whose number it is.
 
 ## Checkpoint 03
 

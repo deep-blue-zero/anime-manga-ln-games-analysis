@@ -2,7 +2,8 @@
 title: "Haikyu!! — Transactions and Checkpoints, Volumes 16–20"
 artifact_id: HQ_TRANSACTIONS_V16_V20
 artifact_type: checkpoint_handoff_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V16 to HQ-COL-V20, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V16–V20 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Transactions and Checkpoints, volumes 16–20
@@ -228,7 +229,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); sectio
 
 | ID | Subject | Outcome | Grounds | Gaps | Next trigger |
 |---|---|---|---|---|---|
-| HQ-RG-0076 | HQ-SUB-102 Tendō (replaces HQ-RG-0073) | DEFERRED_EVIDENCE, near to a change | A history in scenes: refused by other children, at odds with a coach and classmates, the bargain with Washijō (i0141–i0145); a block by a hunch (i0142–i0146); an account of his own failure (i0178); talk with Ushijima (i0089–i0095) | Conduct after the match | Checkpoint 04, or the end of the final |
+| HQ-RG-0076 | HQ-SUB-102 Tendō (replaces HQ-RG-0073) | DEFERRED_EVIDENCE, near to a change | A history in scenes: refused by other children, at odds with a coach and with boys who train with him, the bargain with Washijō (i0141–i0145); a block by a hunch (i0142–i0146); an account of his own failure (i0178); talk with Ushijima (i0089–i0095) | Conduct after the match | Checkpoint 04, or the end of the final |
 | HQ-RG-0077 | HQ-SUB-053 Ushijima (replaces HQ-RG-0072) | DEFERRED_EVIDENCE, near to a change | The former gaps in history and thought are partly filled: home, father and a wish (i0089–i0092, i0106–i0107), a dislike that he puts into words (i0163–i0165) | Conduct when the match is over; doubt | Checkpoint 04, or the end of the final |
 
 All other outcomes are unchanged. For Sugawara, QUALIFIED_PENDING, this volume holds central evidence: the attack that he had wanted (i0084–i0087), the fear (i0139), the choice against his old self (i0175) and the exit (i0181). For Tsukishima there are the hurt hand and the talk with his brother (i0126–i0135), for Kageyama tiredness, rest and return (i0016–i0064, i0181–i0186), for Hinata the turned face (i0157–i0162), for Ukai Keishin the speech on the will to attack (i0175–i0177). Narita, Ōhira, Goshiki, Semi and Washijō have no row. The question of the setter (HQ-RG-0048) gains the way in which Tendō reads Sugawara and is misled by thinking (i0078–i0080, i0178), the study of Hinata and Kageyama (HQ-RG-0067) the short toss, the word of praise and the first touch (i0060–i0064, i0184–i0186).

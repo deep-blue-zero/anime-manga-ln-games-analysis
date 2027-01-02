@@ -2,7 +2,7 @@
 title: "Haikyu!! — Visual Form and Colour Register"
 artifact_id: HQ_VISUAL_REGISTER
 artifact_type: visual_form_colour_register
-version: "1.10"
+version: "1.11"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -42,7 +42,7 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V45, the last main volume; reconciled in checkpoints [01](checkpoints/HQ_CP01.md), [02](checkpoints/HQ_CP02.md), [03](checkpoints/HQ_CP03.md), [04](checkpoints/HQ_CP04.md), [05](checkpoints/HQ_CP05.md), [06](checkpoints/HQ_CP06.md), [07](checkpoints/HQ_CP07.md) and [08](checkpoints/HQ_CP08.md); checkpoint [09](checkpoints/HQ_CP09.md) awaits its verdict. Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](ledgers/HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](ledgers/HQ_VISUAL_COLOUR_V26_V30.md), [V31–V35](ledgers/HQ_VISUAL_COLOUR_V31_V35.md), [V36–V40](ledgers/HQ_VISUAL_COLOUR_V36_V40.md) and [V41–V45](ledgers/HQ_VISUAL_COLOUR_V41_V45.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](ledgers/HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
+Frontier: end of V45, the last main volume; reconciled in checkpoints [01](checkpoints/HQ_CP01.md), [02](checkpoints/HQ_CP02.md), [03](checkpoints/HQ_CP03.md), [04](checkpoints/HQ_CP04.md), [05](checkpoints/HQ_CP05.md), [06](checkpoints/HQ_CP06.md), [07](checkpoints/HQ_CP07.md), [08](checkpoints/HQ_CP08.md) and [09](checkpoints/HQ_CP09.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](ledgers/HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](ledgers/HQ_VISUAL_COLOUR_V26_V30.md), [V31–V35](ledgers/HQ_VISUAL_COLOUR_V31_V35.md), [V36–V40](ledgers/HQ_VISUAL_COLOUR_V36_V40.md) and [V41–V45](ledgers/HQ_VISUAL_COLOUR_V41_V45.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](ledgers/HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
 
 | Feature | Pattern in V01 to V45 | Caution |
 |---|---|---|

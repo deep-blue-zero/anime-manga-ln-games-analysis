@@ -2,7 +2,8 @@
 title: "Haikyu!! — Character, Relationship and Language Rows, Volumes 11–15"
 artifact_id: HQ_CHARACTER_LANGUAGE_V11_V15
 artifact_type: character_relationship_language_ledger
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V11_V15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V11 to HQ-COL-V15, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V11–V15 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Character, Relationship and Language Rows, volumes 11–15
@@ -26,10 +27,10 @@ Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); sectio
 
 | ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
 |---|---|---|---|---|---|
-| HQ-SUB-074 | キリュウ | kana, i0156 | Kiryū | i0156 | One of the three great aces of the year, Kyūshū; not seen in person |
-| HQ-SUB-075 | サクサ | kana, i0156 | Sakusa | i0156 | One of the three great aces, of Itachiyama (井闥山, いたちやま, i0157); not seen in person |
+| HQ-SUB-074 | キリュウ | kana, i0156 | Kiryū | i0156 | One of the three great aces of the year, Kyūshū; probably the player with the shaved head drawn from behind beside the names (by elimination), not met in the scene |
+| HQ-SUB-075 | サクサ | kana, i0156 | Sakusa | i0156 | One of the three great aces, of Itachiyama (井闥山, いたちやま, i0157); drawn from behind beside the names, in a green jacket with the school's name in Roman letters (i0156, i0160), not met in the scene |
 
-**Name records.** Full names for the five players of HQ-SUB-069: 小見春樹, こみ はるき, Komi Haruki (i0088); 猿杙大和, さるくい やまと, Sarukui Yamato (i0108); 木葉秋紀, このは あきのり, Konoha Akinori (i0128); 鷲尾辰生, わしお たつき, Washio Tatsuki, and 尾長渉, おなが わたる, Onaga Wataru (i0148). Onaga is a first-year, the others third-years. ウシワカ (“Ushiwaka”) is Ushijima (HQ-SUB-053). HQ-SUB-070 Tsukishima Akiteru is now seen in the present. The boy at i0164 is very probably Ikejiri Hayato (HQ-SUB-049; face compared with V05 i0075). Unnamed in V11: the blond player and his school (i0162–i0163), the player of 201 centimetres and his school (i0186), the managers and captain of Ubugawa, the two students of the women's team (i0176). No ruby was seen for 雨丸 on Akiteru's team shirt (i0183).
+**Name records.** Full names for the five players of HQ-SUB-069: 小見春樹, こみ はるき, Komi Haruki (i0088); 猿杙大和, さるくい やまと, Sarukui Yamato (i0108); 木葉秋紀, このは あきのり, Konoha Akinori (i0128); 鷲尾辰生, わしお たつき, Washio Tatsuki, and 尾長渉, おなが わたる, Onaga Wataru (i0148). Onaga is a first-year, the others third-years. ウシワカ (“Ushiwaka”) is Ushijima (HQ-SUB-053). HQ-SUB-070 Tsukishima Akiteru is now seen in the present. The boy at i0164 is very probably Ikejiri Hayato (HQ-SUB-049; face compared with V05 i0075). Unnamed in V11: the blond player and his school (i0162–i0163), the player of 201 centimetres and his school (i0186), the managers and captain of Ubugawa, the two students of the women's team (i0176). No ruby was seen for 雨丸 on Akiteru's team shirt (i0182).
 
 ### States at the end of the volume
 
@@ -60,7 +61,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); sectio
 | HQ-REL-0135 | Yachi → the pair (updates 0120) | Throws the balls; reads the quarrel as confidence and hesitation; her part is not mentioned by others | i0020–i0025 | 4.1 |
 | HQ-REL-0136 | Kuroo → Tsukishima (updates 0125) | Teaches him to stop and jump up and to stand before the hitting arm; says that the reasons are a match that he and his coach want, and his own practice; judges his block “well done” | i0031–i0036, i0122 | 4.2, 5.3 |
 | HQ-REL-0137 | Bokuto ↔ Hinata | Teaches him rebound, calm and feint, and suffers the feint himself; warns his team against him | i0038–i0040, i0060–i0065, i0093 | 4.2, 4.3 |
-| HQ-REL-0138 | Bokuto ↔ Tsukishima (updates 0126) | Is annoyed with pleasure at his growth; is his measure of a hitter | i0059, i0122, i0156 | 4.3, 4.7 |
+| HQ-REL-0138 | Bokuto ↔ Tsukishima (updates 0126) | Is annoyed with pleasure at his growth; is his measure of a hitter | i0059, i0122, i0157 | 4.3, 4.7 |
 | HQ-REL-0139 | Akaashi → Bokuto (updates 0130) | Sorts his moods as cases, relieves him politely, returns him, arranges the praise, relies on him | i0113–i0116, i0124–i0125, i0131, i0145 | 4.7, 4.8 |
 | HQ-REL-0140 | Fukurōdani's others → Bokuto | Used to his slumps, glad of the balls, wish him back | i0115–i0120, i0125–i0127 | 4.7 |
 | HQ-REL-0141 | Tsukishima ↔ Akiteru (updates 0123) | First talk in a long time; Akiteru guesses the question, speaks of a pitiful side of himself, tells him to be proud; Kei listens and does not say that he blames himself | i0175, i0179–i0185 | 4.11 |
@@ -69,7 +70,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); sectio
 | HQ-REL-0144 | Ukai, Takeda ↔ Nekomata, Naoi (updates 0056) | Rivals at one table, to whom the losses are defended; thanks at the end | i0071–i0072, i0158–i0159 | 4.4, 4.9 |
 | HQ-REL-0145 | Kenma → Hinata (updates 0049) | Would not play with him, since he would have to become new all the time | i0094–i0095 | 4.5 |
 | HQ-REL-0146 | Kageyama ↔ Tsukishima (updates 0131) | Is told by him to close the straight line | i0058 | 4.3 |
-| HQ-REL-0147 | Ushijima → Hinata (updates 0111) | Remembers his announcement | i0166 | 4.10 |
+| HQ-REL-0147 | Ushijima → Hinata (updates 0111) | Remembers his announcement | i0166–i0167 | 4.10 |
 
 Other ties: scoped no change.
 
@@ -90,13 +91,13 @@ Other ties: scoped no change.
 | HQ-L-0122 | のに, から (“although”, “because”) | Akiteru's correction of the question | i0180–i0181 | 4.11, 6 |
 | HQ-L-0123 | 才能, 誇り (“talent”, “pride”), extends HQ-L-0107 | Akiteru of his brother's height | i0185 | 4.11 |
 | HQ-L-0124 | 上出来 (“well done”) | Kuroo of Tsukishima's block, Ukai of Azumane's insight | i0122, i0134 | 4.7, 4.8 |
-| HQ-L-0125 | 会話 (“conversation”) | Yachi of the pair; title of the last chapter | i0008, i0169 | 4.11 |
+| HQ-L-0125 | 会話 (“conversation”) | Yachi of the pair; title of the last chapter | i0008, i0170 | 4.11 |
 
 ### Ordinary controls and model coverage
 
 | ID | Subject | Situation | Bearing | Pages |
 |---|---|---|---|---|
-| HQ-O-0027 | Hinata, Kageyama, Tsukishima | Wash-basin in the morning | A question about practice, a boast, a silence that keeps what is known | i0049 |
+| HQ-O-0027 | Hinata, Kageyama, Tsukishima | Wash-basin in the morning | A question about practice, a boast, a mocking repetition and a “nothing” that keep what is known | i0049 |
 | HQ-O-0028 | Tsukishima and Akiteru | Home in the evening, garden | Few words, a teasing quarrel; no ceremony round the reason given | i0175, i0179–i0185 |
 | HQ-O-0029 | Hinata, Yamaguchi, Lev | Scoreboard and floor between sets | Work of those who are not playing | i0144 |
 
@@ -115,13 +116,13 @@ Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-SUB-076 | 十和田良樹 | とわだ よしき, i0021, i0046 | Towada Yoshiki | i0013; i0021 | Ōgiminami (扇南, おうぎみなみ, i0013), second-year, captain, wing spiker |
 | HQ-SUB-077 | 秋宮昇 | あきみや のぼる, i0034, i0066 | Akimiya Noboru | i0034 | Ōgiminami, third-year, former captain |
-| HQ-SUB-078 | 唐松, 小安, 森岳, 田沢, 夏瀬, 横手 | からまつ, おやす, もりたけ, たざわ, なつせ, よこて, i0021 | Karamatsu, Oyasu, Moritake, Tazawa, Natsuse, Yokote | i0021 | Players of Ōgiminami; Yokote is the libero, number 12 |
+| HQ-SUB-078 | 唐松, 小安, 森岳, 田沢, 夏瀬, 横手 | からまつ, おやす, もりたけ, たざわ, なつせ, よこて, i0021 | Karamatsu, Oyasu, Moritake, Tazawa, Natsuse, Yokote | i0016 (Tazawa); i0021 | Players of Ōgiminami; Yokote is the libero, number 12 |
 | HQ-SUB-079 | 百沢雄大 | ひゃくざわ ゆうだい, i0065, i0144 | Hyakuzawa Yūdai | V11 i0186; i0065 | Kakugawa (角川学園, かくがわ, i0065), first-year, number 9, 201.2 cm |
 | HQ-SUB-080 | 古牧譲 | こまき ゆずる, i0112 | Komaki Yuzuru | i0065; i0075 | Kakugawa, second-year, captain, setter; not the Komaki of Tokonami |
-| HQ-SUB-081 | 南田大志 | みなみだ たいし, i0112 | Minamida Taishi | i0075 | Kakugawa, second-year, libero |
-| HQ-SUB-082 | 浅虫快人 | あさむし かいと, i0112 | Asamushi Kaito | i0075 | Kakugawa, second-year, wing spiker |
+| HQ-SUB-081 | 南田大志 | みなみだ たいし, i0112 | Minamida Taishi | i0071; i0075 | Kakugawa, second-year, libero |
+| HQ-SUB-082 | 浅虫快人 | あさむし かいと, i0112 | Asamushi Kaito | i0071; i0075 | Kakugawa, second-year, wing spiker |
 | HQ-SUB-083 | 温川, 馬門, 稲垣 | ぬるかわ, まかど, いながき, i0075 | Nurukawa, Makado, Inagaki | i0075 | Players of Kakugawa |
-| HQ-SUB-084 | 大野屋 | おおのや, i0091 | Ōnoya | i0022; i0091 | Shopkeeper from the neighbourhood, beside the elder Ukai |
+| HQ-SUB-084 | 大野屋 | おおのや, i0091 | Ōnoya | i0021; i0091 | Shopkeeper from the neighbourhood, beside the elder Ukai |
 | HQ-SUB-085 | 美加子 | みかこ, i0091–i0092 | Mikako | i0091 | Teacher in charge of a middle-school team; no family name seen |
 | HQ-SUB-086 | 赤井沢剛 | あかいざわ ごう, i0178 | Akaizawa Gō | i0177; i0178 | 33, wing spiker of the 加持ワイルド・ドッグス (“Kaji Wild Dogs”), 182 cm |
 | HQ-SUB-087 | 京谷賢太郎 | きょうたに けんたろう, i0185 | Kyōtani Kentarō | i0182; i0185 | Aoba Jōsai, second-year; called 狂犬ちゃん (“little Mad Dog”) by Oikawa |
@@ -137,9 +138,9 @@ Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); sectio
 | HQ-CS-0118 | Tsukishima | Reads and blocks in the match; calls defeat natural and Ushijima impossible; resents hearing it; asks for a method; bows to Bokuto; stops Akaizawa, i0029, i0117, i0161, i0169–i0171, i0181, i0188, i0203 | No reason of his own; beaten by Bokuto and Akaizawa before | CONDUCT; KNOWLEDGE | 4.9 to 4.11, 5.3 |
 | HQ-CS-0119 | Sawamura | Finds the giant's direction, decides to leave the line open, turns wall into dish, i0101–i0102, i0136–i0138 | None | CONTINUED | 4.5, 4.8 |
 | HQ-CS-0120 | Azumane | Opens with an ace, receives in both last rallies, i0025, i0057, i0138 | Unwell with nerves before the match, i0012; the fear is not mentioned | CONDUCT | 4.1, 5.6 |
-| HQ-CS-0121 | Nishinoya, Tanaka | Digs the giant's hit and answers Hinata's dismay, i0100, i0103; twice passes the second ball to Hinata, scores in the four-man attack, tries a sharp cross-court hit, i0080, i0131–i0132, i0138, i0195 | The dig does not always hold, i0129; the hit goes out | CONTINUED | 4.4, 4.5, 4.7 |
-| HQ-CS-0122 | Sugawara, Yamaguchi | On the bench with explanations and calls, i0092, i0115; his serve once drops before Nishinoya, i0197–i0198 | Idea not mentioned; no serve in a match | CONTINUED | 4.11, 5.6 |
-| HQ-CS-0123 | Ukai Keishin | Sees experience of strong teams and not technique alone; distinguishes this Karasuno from that of a little while ago; answers Tsukishima with timing, i0031, i0114, i0190 | Says that he cannot demonstrate it | CONTINUED | 4.2, 4.7, 4.11 |
+| HQ-CS-0121 | Nishinoya, Tanaka | Digs the giant's hit and answers Hinata's dismay, i0100, i0102; twice passes the second ball to Hinata, scores in the four-man attack, tries a sharp cross-court hit, i0080, i0131–i0132, i0138, i0195 | The dig does not always hold, i0129; the hit goes out | CONTINUED | 4.4, 4.5, 4.7 |
+| HQ-CS-0122 | Sugawara, Yamaguchi | Calls from the bench, i0092; an explanation of his is recalled by Hinata, i0115; his serve once drops before Nishinoya, i0197–i0198 | Idea not mentioned; no serve in a match | CONTINUED | 4.11, 5.6 |
+| HQ-CS-0123 | Ukai Keishin | Sees experience of strong teams and not technique alone; distinguishes this Karasuno from that of a little while ago; answers Tsukishima with timing, i0030–i0031, i0114, i0190 | Says that he cannot demonstrate it | CONTINUED | 4.2, 4.7, 4.11 |
 | HQ-CS-0124 | Ukai Ikkei | Names the foundation of the second- and third-years, height, minus tempo and number, and a way to fight, i0048–i0049, i0083–i0087, i0122–i0131, i0148 | Not shown reaching the bench | CONTINUED | 4.3 to 4.7, 5.7 |
 | HQ-CS-0125 | Towada | Did not chase a ball; pledges aloud; chases one; calls himself the idiot, i0035, i0044, i0054, i0145 | Loses; what he does in training is not shown | CONDUCT; REVEALED | 4.2, 4.3, 4.9 |
 | HQ-CS-0126 | Akimiya | Ran for the lost ball, cried alone, shouts from the stand, warns against forgetting, i0036–i0037, i0041–i0043, i0061 | He has left the club | first evidence | 4.2, 4.3 |
@@ -195,7 +196,7 @@ Other ties: scoped no change.
 | ID | Subject | Situation | Bearing | Pages |
 |---|---|---|---|---|
 | HQ-O-0030 | Tsukishima and Akiteru | Home after the match, living room and entrance | A short report, a guess, an invitation | i0160–i0162 |
-| HQ-O-0031 | Kageyama and Yachi | School yard, a failed disguise | Asks and takes advice about clothes; anxious to go unnoticed | i0166–i0168 |
+| HQ-O-0031 | Kageyama and Yachi | School yard, a failed disguise | Is given and takes advice about clothes; anxious to go unnoticed | i0166–i0168 |
 | HQ-O-0032 | Karasuno | Extra comic on Nishinoya's popularity | Each answer marks its speaker; comic | i0206–i0207 |
 
 | ID | Subject | Channels present | Missing | State |
@@ -211,13 +212,13 @@ Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); sectio
 
 | ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
 |---|---|---|---|---|---|
-| HQ-SUB-088 | 照島遊児 | てるしま ゆうじ, i0070 | Terushima Yūji | V11 i0162; i0034 | Jōzenji (条善寺, じょうぜんじ, i0034), second-year, captain, wing spiker, 177.2 cm; the blond player of V11 and V12 |
+| HQ-SUB-088 | 照島遊児 | てるしま ゆうじ, i0070 | Terushima Yūji | V11 i0163; i0034 | Jōzenji (条善寺, じょうぜんじ, i0034), second-year, captain, wing spiker, 177.2 cm; the blond player of V11 and V12 |
 | HQ-SUB-089 | 二岐丈春 | ふたまた たけはる, i0090 | Futamata Takeharu | i0034 | Jōzenji, second-year, setter |
 | HQ-SUB-090 | 沼尻凛太郎, 母畑和馬, 飯坂信義, 東山勝道, 土湯新 | ぬまじり りんたろう, i0090; ぼばた かずま, いいざか のぶよし, i0110; ひがしやま かつみち, つちゆ あらた, i0132 | Numajiri Rintarō, Bobata Kazuma, Iizaka Nobuyoshi, Higashiyama Katsumichi, Tsuchiyu Arata | i0034 | Second-years of Jōzenji; Tsuchiyu is the libero |
-| HQ-SUB-091 | 三咲華 | みさき はな, i0098, i0172 | Misaki Hana | i0010; i0098 | Jōzenji, third-year, manager |
+| HQ-SUB-091 | 三咲華 | みさき はな, i0098, i0172 | Misaki Hana | V11 i0163, by face and hair; i0098 | Jōzenji, third-year, manager |
 | HQ-SUB-092 | 奥岳誠治 | おくだけ せいじ, i0112 | Okudake Seiji | i0108; i0112 | Jōzenji, former captain; left after the summer |
 | HQ-SUB-093 | 穴原 | あなばら, i0052 | Anabara | i0052 | Coach of Jōzenji since the present second-years entered; no given name seen |
-| HQ-SUB-094 | 栗林るな | くりばやし るな, i0157 | Kuribayashi Runa | i0157 | Jōzenji, first-year in the stand, probably the next manager |
+| HQ-SUB-094 | 栗林るな | くりばやし るな, i0157 | Kuribayashi Runa | i0157 | Jōzenji, first-year, manager of the volleyball club according to the caption; in the stand |
 | HQ-SUB-095 | 花山, 白石, 松島, 鳴子, 秋保, 川渡 | はなやま, しろいし, まつしま, なるこ, あきう, かわたび, i0177 | Hanayama, Shiraishi, Matsushima, Naruko, Akiu, Kawatabi | i0177 | Players of Wakutani South (和久谷南, わくたにみなみ, i0171); Hanayama is the setter, Akiu the libero |
 | HQ-SUB-096 | 鬼首 | おにこうべ, i0207 | Onikōbe | i0207 | Coach of Wakutani South |
 
@@ -232,7 +233,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); sectio
 | HQ-CS-0134 | Sawamura | Expects the pair's error, saves twice, offers a “foundation”; cheers Hinata with a story, reminds Kageyama of the ace; lies on the floor at the end, i0103–i0109, i0182, i0201, i0211–i0213 | A feint and a last hit pass him; tense before the first match, i0033 | REVEALED | 4.5, 4.9, 4.10 |
 | HQ-CS-0135 | Sugawara, Narita | Plays nine points as setter and conducts the four-man attack; scores twice from a practised timing, i0074–i0086 | His own idea is not mentioned | CONDUCT | 4.4 |
 | HQ-CS-0136 | Tsukishima | Wears his brother's present; keeps to the block against general advice and succeeds, i0032–i0033, i0137–i0138 | No reason stated | CONTINUED | 4.2, 4.7 |
-| HQ-CS-0137 | Azumane, Tanaka, Nishinoya | Scores through two blockers as the ace; digs three hits and leaves the last ball; saves with fist and with one arm, i0044–i0047, i0151, i0202–i0203, i0209–i0211 | Tanaka loses a ball off his arms, i0146 | CONTINUED | 4.7, 4.10 |
+| HQ-CS-0137 | Azumane, Tanaka, Nishinoya | Scores through two blockers as the ace; digs three hits and leaves the last ball; saves with fist and with both arms stretched out, i0044–i0047, i0151, i0202–i0203, i0209–i0211 | Tanaka loses a ball off his arms, i0146 | CONTINUED | 4.7, 4.10 |
 | HQ-CS-0138 | Ukai Keishin | Takes up the word “play”; accepts an exception; supposes a likeness between Nakashima and the “Little Giant”, i0049, i0138, i0192–i0193, i0197–i0198 | Hedges each time | CONTINUED | 4.2, 4.7, 4.10 |
 | HQ-CS-0139 | Terushima | Plays for pleasure and superiority; admits that Karasuno play more freely; finds pleasure in thought; dares the failed attack again, i0024, i0126, i0141, i0149–i0154 | Loses the last point himself | KNOWLEDGE; CONDUCT | 4.6 to 4.8 |
 | HQ-CS-0140 | Misaki | Defends the old banner, rebukes, asks for patience and thought, at last says that she likes the style, i0098, i0123–i0133, i0151, i0157–i0159 | She leaves; her effect on later play is open | REVEALED | 4.5 to 4.8 |
@@ -248,7 +249,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); sectio
 | HQ-REL-0165 | Kageyama → Hinata (updates 0149) | Reminds him of a boast, tells him to follow the ball; gives the ball asked for, without a word | i0083, i0144, i0188 | 5.2 |
 | HQ-REL-0166 | Sawamura → Hinata and Kageyama | Reckons with their failure and offers them a foundation; gives reminders and encouragement | i0107–i0109, i0147, i0182 | 4.5, 5.2 |
 | HQ-REL-0167 | Sawamura → Azumane (updates 0033) | Recalls him to the setter as the classic ace; proud of him in thought | i0201, i0203 | 4.10, 5.2 |
-| HQ-REL-0168 | Terushima ↔ Hinata (updates 0160) | Wants to beat him at play; is told that Hinata cannot lose with these members | i0067, i0101–i0102 | 4.5 |
+| HQ-REL-0168 | Terushima ↔ Hinata (updates 0160) | Wants to beat him at play; is told that Hinata cannot lose with these members | i0066, i0101–i0102 | 4.5 |
 | HQ-REL-0169 | Misaki ↔ Terushima and the team | Rebuke on another's commission, late affection; familiar tone, polite thanks | i0098, i0123–i0127, i0157–i0158 | 5.2 |
 | HQ-REL-0170 | Okudake → Terushima, Misaki | Warns him and lets him keep his answer; entrusts the team to her | i0112, i0118 | 4.6 |
 | HQ-REL-0171 | Anabara → Misaki | Says that she understands the players better than he does | i0154 | 4.8 |
@@ -357,7 +358,7 @@ Other ties: scoped no change.
 
 | ID | Subject | Situation | Bearing | Pages |
 |---|---|---|---|---|
-| HQ-O-0035 | Ennoshita | At home on a day of feigned illness: cool air, books, a head on the table | Relief first, then discomfort | i0029–i0032 |
+| HQ-O-0035 | Ennoshita | At home on a day of feigned illness: cool air, books, a head sunk between the arms | Relief first, then discomfort | i0029–i0032 |
 | HQ-O-0036 | Nakashima | In the living room before the television with brother and sister | Where the admiration began | i0119 |
 
 | ID | Subject | Channels present | Missing | State |
@@ -372,7 +373,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); sectio
 
 | ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
 |---|---|---|---|---|---|
-| HQ-SUB-099 | 黄金川貫至 | こがねがわ かんじ, i0015, i0028 | Koganegawa Kanji | i0013; i0015 | Date Technical, first-year, setter, number 7, 191.5 cm (i0015, i0028) |
+| HQ-SUB-099 | 黄金川貫至 | こがねがわ かんじ, i0015, i0028 | Koganegawa Kanji | i0012; i0015 | Date Technical, first-year, setter, number 7, 191.5 cm (i0015, i0028) |
 
 **Name records.** Full names for members of HQ-SUB-058: 作並浩輔 (さくなみ こうすけ, Sakunami Kōsuke), first-year, libero, number 13 (i0031). Further players and the manager of Date Technical, kept under HQ-SUB-058: 女川太郎 (おながわ たろう, Onagawa Tarō), second-year, wing spiker, 175.2 cm, called パンタロン (“pantaloons”) at i0041 (i0048); 吹上仁悟 (ふきあげ じんご, Fukiage Jingo), first-year, middle blocker, 186.3 cm, and 滑津舞 (なめつ まい, Nametsu Mai), second-year, manager (i0068). HQ-SUB-087 Kyōtani: second-year, wing spiker, number 16, 178.8 cm (i0125, i0136). HQ-SUB-057 Futakuchi is called the new captain (i0056).
 
@@ -387,12 +388,12 @@ Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); sectio
 | HQ-CS-0158 | Yamaguchi | Tells Yachi of the missed serve and his fear, counts it as a possible cause of the defeat, asks to be sent in, i0062–i0064, i0211 | The request is not answered on the page | KNOWLEDGE; CONDUCT | 4.4, 4.11 |
 | HQ-CS-0159 | Kageyama | Admits fear; explains multiplication and places Oikawa above himself; names Hinata's fault and kicks him; hides him, gives him a back-row attack and is read; scores as a hitter, i0064–i0065, i0100–i0101, i0154, i0166–i0170, i0188–i0190 | Calms himself with effort after the block | KNOWLEDGE; CONDUCT | 4.4, 4.5, 4.9, 4.10 |
 | HQ-CS-0160 | Hinata | Afraid too; excepts Karasuno; long without the ball; loses and regains sight of the block; is led into the open line, blocks by waiting, admires Kyōtani, is late when he looks at Matsukawa, i0065–i0066, i0095–i0106, i0112–i0118, i0158, i0199–i0204 | That he chose the direction at i0105 is inferred | CONDUCT | 4.4 to 4.11 |
-| HQ-CS-0161 | Sawamura | Says that he is well; covers with a mixed record; explains Oikawa's risk; is struck by the ace, i0072, i0082, i0098, i0123, i0144, i0146, i0176–i0178 | The words at i0178 have no balloon | CONDUCT | 4.7, 4.10, 5.2 |
+| HQ-CS-0161 | Sawamura | Says that he is well; covers with a mixed record; asks himself whether Oikawa took a risk on purpose; is struck by the ace, i0072, i0082, i0098, i0123, i0144, i0146, i0176–i0178 | The words at i0178 have no balloon | CONDUCT | 4.7, 4.10, 5.2 |
 | HQ-CS-0162 | Sugawara | Goes in willing to do all he can, is nervous, serves at one man, digs, sets for Kageyama, and wanted to bring the score level, i0171, i0182–i0190, i0196 | No page connects this with his idea of V11 | CONDUCT | 4.10 |
 | HQ-CS-0163 | Oikawa | Says that Karasuno are strong; misses two serves at raised force and serves an ace; corrects Kindaichi for Kyōtani's sake, uses Kyōtani's anger, deceives, blocks Hinata alone; Iwaizumi refuses his cautious set, i0043, i0076, i0121–i0123, i0138–i0151, i0159–i0170, i0176–i0177, i0201–i0205 | What he planned for the set is not stated | CONDUCT | 4.2, 4.5, 4.7 to 4.11 |
 | HQ-CS-0164 | Kyōtani | Snatches a ball and ends a set; hits fully after failure; blocked, in the net, serves out; then scores four times and serves an ace from 16–17 on, i0125–i0135, i0140–i0160, i0195–i0207 | That he plays for the team is not shown | CONDUCT | 4.7 to 4.11 |
 | HQ-CS-0165 | Iwaizumi | Refuses the cautious set and wins the match; punishes danger first; is the only one whom Kyōtani obeys, i0043–i0052, i0135–i0137 | His own thoughts are few | CONDUCT | 4.2, 4.3, 4.7 |
-| HQ-CS-0166 | Kindaichi | Run down, says that he is well; hesitates, is corrected, scores on the run; learns from Matsukawa, i0117, i0127, i0135, i0145, i0150 | Serves out at i0202 | CONDUCT | 4.7, 4.8, 5.2 |
+| HQ-CS-0166 | Kindaichi | Run down, says that he is well; hesitates, is corrected, scores on the run; learns from Matsukawa, i0117, i0127, i0135, i0145, i0150 | Serves into the net at i0202 | CONDUCT | 4.7, 4.8, 5.2 |
 | HQ-CS-0167 | Matsukawa, Hanamaki, Watari | Do each other's work: one steers a hitter without touching the ball, one sets and takes over receives, one sets in the air and passes as a lure, i0020, i0113–i0117, i0154, i0163–i0164, i0194–i0198 | Hanamaki names the price of the exemption | REVEALED | 4.1, 4.6, 4.9, 4.11 |
 | HQ-CS-0168 | Ukai, Irihata, Mizoguchi | Ukai sends in a second setter and asks himself what Aoba were doing; Irihata stakes on Kyōtani and postpones correction; Mizoguchi would have used another, i0123, i0156, i0160, i0171, i0207–i0210 | To whom Ukai says that he knows is not shown | CONDUCT | 4.7, 4.9 to 4.11 |
 
@@ -429,7 +430,7 @@ Other ties: scoped no change.
 | HQ-L-0166 | 決める, 決まっている (“score”, “it is settled”) | Hanamaki over Oikawa's serve | i0081 | 4.5 |
 | HQ-L-0167 | 歯車 (“gears”) | Takeda of Aoba; then in words without an owner, put out of order | i0114, i0129 | 4.6, 4.7 |
 | HQ-L-0168 | 狂犬ちゃん, 〝狂犬〟 (“little Mad Dog”, “‘mad dog’”), 牙 (“fang”), 狼 (“wolf”) | Oikawa, Hinata, Kunimi of Kyōtani | i0137, i0140, i0145, i0151 | 6 |
-| HQ-L-0169 | 〝諸刃の剣〟 (“‘double-edged sword’”), 生かす (“make live, put to use”) | Ukai and Oikawa, without hearing each other | i0158, i0164 | 6 |
+| HQ-L-0169 | 〝諸刃の剣〟 (“‘double-edged sword’”), 生かす (“make live, put to use”) | Ukai and Oikawa, without hearing each other | i0158, i0164, i0206 | 6 |
 | HQ-L-0170 | お互い様 (“the same for both sides”) | Of not yielding and of having trained | i0178 | 4.10 |
 | HQ-L-0171 | 〝谷間〟 (“‘valley’”) | Shimada of the weakest rotation | i0186 | 4.10 |
 | HQ-L-0172 | かかる, かける, 手のかかる (“start”, “spend”, “troublesome”) | Oikawa, Ukai and Irihata of Kyōtani | i0201, i0208, i0209 | 4.11 |
@@ -509,7 +510,7 @@ The following rows and paragraphs stood in the root register, version 1.3, and a
 
 Frontier: end of V15; V01 to V05 reconciled in [checkpoint 01](../checkpoints/HQ_CP01.md), V06 to V10 in [checkpoint 02](../checkpoints/HQ_CP02.md). Detailed rows: [V01–V05](HQ_CHARACTER_LANGUAGE_V01_V05.md), [V06–V10](HQ_CHARACTER_LANGUAGE_V06_V10.md) and [V11–V15](HQ_CHARACTER_LANGUAGE_V11_V15.md) partitions. Latin forms are project transliterations, family name first. Reading status is VERIFIED_BY_RUBY for every named person. Locators are V01 for HQ-SUB-001 to 010, V02 for HQ-SUB-018 to 030, V03 for HQ-SUB-031 to 039 except HQ-SUB-037, V04 for HQ-SUB-037 and HQ-SUB-040 to 048, V05 for HQ-SUB-023, HQ-SUB-026 and from HQ-SUB-049, V06 for the full names of HQ-SUB-058 to HQ-SUB-060, V07 for those of HQ-SUB-021 and HQ-SUB-025, V08 for that of HQ-SUB-024, V09 for HQ-SUB-061 to 066, V10 for HQ-SUB-027 and HQ-SUB-067 to 073, V12 for HQ-SUB-076 to HQ-SUB-087, V13 for HQ-SUB-088 to HQ-SUB-096, V14 for HQ-SUB-097 and 098 and V15 for HQ-SUB-099; V14 also gives the full names of HQ-SUB-095. V11 gives the full names of HQ-SUB-069.
 
-Also named: Izumi Yukitaka and Sekimukai Kōji, Hinata's friends of middle school (HQ-SUB-003, 004); Matsukawa Issei (middle blocker, number 2), Hanamaki Takahiro (wing spiker, number 3) and Watari Shinji (libero, who can set) of Aoba Jōsai (HQ-SUB-025, V07 i0186–i0188); Kinoshita and Narita, second-years of Karasuno (HQ-SUB-047, 048); Shibayama, reserve libero of Nekoma (HQ-SUB-042), and its coach Naoi, a reserve in Ukai's day (HQ-SUB-046); Takinoue, Uchizawa, Shimada and Mori of the neighbourhood team (HQ-SUB-033 to 036); Kamasaki Yasushi, Sasaya Takehito, Obara Yutaka, Sakunami Kōsuke (libero), Onagawa Tarō, Fukiage Jingo and the second manager Nametsu Mai of Date Technical (HQ-SUB-058); Komaki and other players of Tokonami (HQ-SUB-050, 051); Mizoguchi Sadayuki, assistant coach at Aoba Jōsai (HQ-SUB-060); Hinata's small sister, called 夏っちゃん (HQ-SUB-064); Eikichi, a blocker of Shinzen (HQ-SUB-066); Sarukui Yamato, Komi Haruki (libero), Onaga Wataru (first-year), Washio Tatsuki and Konoha Akinori of Fukurōdani (HQ-SUB-069, V11 i0088, i0108, i0128, i0148); the aces Kiryū of Kyūshū and Sakusa of Itachiyama, known by name only (HQ-SUB-074, HQ-SUB-075); Kawada, a regular in Akiteru's time (HQ-SUB-071); Ogasawara Yū and Hiroki, Onodera Machiko and Umezawa Michiko, who play at the elder Ukai's (HQ-SUB-072); Oikawa's nephew Takeru (HQ-SUB-073); from V12 Towada Yoshiki, captain, and Akimiya Noboru, former captain of Ōgiminami, and Komaki Yuzuru, captain of Kakugawa (HQ-SUB-076, 077, 080), Karamatsu, Oyasu, Moritake, Tazawa, Natsuse and Yokote (libero) of Ōgiminami (HQ-SUB-078), Minamida Taishi (libero), Asamushi Kaito, Nurukawa, Makado and Inagaki of Kakugawa (HQ-SUB-081 to 083), the shopkeeper Ōnoya and the teacher Mikako in the stand (HQ-SUB-084, HQ-SUB-085), and Akaizawa Gō of Akiteru's team (HQ-SUB-086); from V13 Futamata Takeharu (setter), Numajiri, Bobata, Iizaka, Higashiyama and Tsuchiyu (libero) of Jōzenji (HQ-SUB-089, HQ-SUB-090), their former captain Okudake Seiji (HQ-SUB-092), coach Anabara (HQ-SUB-093) and Kuribayashi Runa, probably the next manager (HQ-SUB-094), Hanayama Kazumasa (setter), Shiraishi Yūki, Matsushima Tsuyoshi (first-year), Naruko Teppei, Akiu Kazuteru (libero) and Kawatabi Shunki of Wakutani South (HQ-SUB-095, full names V14 i0026, i0086, i0106, i0128) and their coach Onikōbe (HQ-SUB-096); from V14 Kurokawa Hiroki, Sawamura's predecessor as captain (HQ-SUB-097), and Nakashima Isamu, eldest brother of Nakashima Takeru (HQ-SUB-098). This Mori is not Yukigaoka's first-year Mori (HQ-SUB-011).
+Also named: Izumi Yukitaka and Sekimukai Kōji, Hinata's friends of middle school (HQ-SUB-003, 004); Matsukawa Issei (middle blocker, number 2), Hanamaki Takahiro (wing spiker, number 3) and Watari Shinji (libero, who can set) of Aoba Jōsai (HQ-SUB-025, V07 i0186–i0188); Kinoshita and Narita, second-years of Karasuno (HQ-SUB-047, 048); Shibayama, reserve libero of Nekoma (HQ-SUB-042), and its coach Naoi, a reserve in Ukai's day (HQ-SUB-046); Takinoue, Uchizawa, Shimada and Mori of the neighbourhood team (HQ-SUB-033 to 036); Kamasaki Yasushi, Sasaya Takehito, Obara Yutaka, Sakunami Kōsuke (libero), Onagawa Tarō, Fukiage Jingo and the second manager Nametsu Mai of Date Technical (HQ-SUB-058); Komaki and other players of Tokonami (HQ-SUB-050, 051); Mizoguchi Sadayuki, assistant coach at Aoba Jōsai (HQ-SUB-060); Hinata's small sister, called 夏っちゃん (HQ-SUB-064); Eikichi, a blocker of Shinzen (HQ-SUB-066); Sarukui Yamato, Komi Haruki (libero), Onaga Wataru (first-year), Washio Tatsuki and Konoha Akinori of Fukurōdani (HQ-SUB-069, V11 i0088, i0108, i0128, i0148); the aces Kiryū of Kyūshū and Sakusa of Itachiyama, known by name only (HQ-SUB-074, HQ-SUB-075); Kawada, a regular in Akiteru's time (HQ-SUB-071); Ogasawara Yū and Hiroki, Onodera Machiko and Umezawa Michiko, who play at the elder Ukai's (HQ-SUB-072); Oikawa's nephew Takeru (HQ-SUB-073); from V12 Towada Yoshiki, captain, and Akimiya Noboru, former captain of Ōgiminami, and Komaki Yuzuru, captain of Kakugawa (HQ-SUB-076, 077, 080), Karamatsu, Oyasu, Moritake, Tazawa, Natsuse and Yokote (libero) of Ōgiminami (HQ-SUB-078), Minamida Taishi (libero), Asamushi Kaito, Nurukawa, Makado and Inagaki of Kakugawa (HQ-SUB-081 to 083), the shopkeeper Ōnoya and the teacher Mikako in the stand (HQ-SUB-084, HQ-SUB-085), and Akaizawa Gō of Akiteru's team (HQ-SUB-086); from V13 Futamata Takeharu (setter), Numajiri, Bobata, Iizaka, Higashiyama and Tsuchiyu (libero) of Jōzenji (HQ-SUB-089, HQ-SUB-090), their former captain Okudake Seiji (HQ-SUB-092), coach Anabara (HQ-SUB-093) and Kuribayashi Runa, first-year manager (HQ-SUB-094), Hanayama Kazumasa (setter), Shiraishi Yūki, Matsushima Tsuyoshi (first-year), Naruko Teppei, Akiu Kazuteru (libero) and Kawatabi Shunki of Wakutani South (HQ-SUB-095, full names V14 i0026, i0086, i0106, i0128) and their coach Onikōbe (HQ-SUB-096); from V14 Kurokawa Hiroki, Sawamura's predecessor as captain (HQ-SUB-097), and Nakashima Isamu, eldest brother of Nakashima Takeru (HQ-SUB-098). This Mori is not Yukigaoka's first-year Mori (HQ-SUB-011).
 
 Yukigaoka's first-years Mori, Kawashima and Suzuki (HQ-SUB-011 to 013) are named without shirt numbers. The Kitagawa Daiichi coach, the vice-principal, the player called 〝小さな巨人〟 (“the Little Giant”), Shiratorizawa's fair-haired setter, number 10 (V08 i0172), Yachi's mother (HQ-SUB-065), the leading players of Shinzen and Ubugawa, the older man at the side of the court (V10 i0137), the player of Niiyama written 叶 without a reading (V13 i0022), and the coach of Kakugawa are unnamed.
 

@@ -2,7 +2,8 @@
 title: "Haikyu!! — Visual Form and Colour Rows, Volumes 16–20"
 artifact_id: HQ_VISUAL_COLOUR_V16_V20
 artifact_type: visual_form_colour_register
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2027-01-02: corrections from the comparison with the pages (HQ-DEP-0016), listed in HQ_ERRATA_V16_V20"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V16 to HQ-COL-V20, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V16–V20 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2027-01-02
 ---
 
 # Visual Form and Colour Rows, volumes 16–20
@@ -33,7 +34,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V16_READING.md); sectio
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VR-0065 | i0029–i0030, i0064–i0065, i0083–i0085, i0163 | History of the serve, the two teams, the lights: text without an owner; 「こいつら」 (“these people”) from inside the match | HQ-D-0001 | 6 |
-| HQ-VR-0066 | i0043–i0044 | Text on the pinch server, beside Shimada's face; repeats his words of V08 i0043 | Probably Shimada's | 4.2, 6 |
+| HQ-VR-0066 | i0043–i0045 | Text on the pinch server, beside Shimada's face; repeats his words of V08 i0043 | Probably Shimada's | 4.2, 6 |
 | HQ-VR-0067 | i0091–i0092, i0179 | One sentence shared by two benches; one sentence in two balloons of two speakers | Tails decide in the second case | 4.5, 4.9 |
 | HQ-VR-0068 | i0020, i0170 | The same sound word for a serve that falls and for one that carries | It marks the change of course and not its direction | 6 |
 
@@ -60,8 +61,8 @@ Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); sectio
 | HQ-VF-0083 | i0038–i0039 | The long set drawn across two pages from right to left, circles marking the ball's way | The eye follows the length of the set | Circles are also used for other balls | 4.2, 7 |
 | HQ-VF-0084 | i0054–i0062 | The last ball in many narrow panels: wish, order without balloon, hand in the eye, ring, burst; a page turn between Oikawa's eyes and the ball on the floor | The guess, the aim and the result are kept apart | Serial habit before a decisive ball | 4.3 |
 | HQ-VF-0085 | i0074–i0076 | Three blows on the back without a word, then four players in one row, bowing | Consolation is neither spoken nor denied | None | 4.4 |
-| HQ-VF-0086 | i0082–i0083 | Crows and a white eagle on a blue daytime sky, during a talk indoors | The picture belongs to Oikawa's sentence | The picture could also be the narrator's | 4.4, 7 |
-| HQ-VF-0087 | i0091–i0101 | Roots in a dark hall and on a dark road, until a door opens on light | A slow decline is given a body; its end comes from outside | A drawn metaphor; no character speaks of roots | 4.5, 7 |
+| HQ-VF-0086 | i0082–i0083 | Crows on a blue daytime sky, during a talk indoors; the white eagle stands only in the words | The picture belongs to Oikawa's sentence | The picture could also be the narrator's | 4.4, 7 |
+| HQ-VF-0087 | i0093–i0101 | Roots in a dark hall and on a dark road, until a door opens on light | A slow decline is given a body; its end comes from outside | A drawn metaphor; no character speaks of roots | 4.5, 7 |
 | HQ-VF-0088 | i0183–i0187 | Six calls and one larger, a balloon with a call, then a silent look, a grey double, a dive, the ball rising | The rally is broken off at a success | Serial habit at the end of a volume | 4.9 |
 
 | ID | Pages | Lettering or rendering | Limit | Argument |
@@ -78,7 +79,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); sectio
 
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
-| HQ-VX-0094 | i0058, i0161 | Ring with four strokes over an aim, first the hitter's, then the defenders'; extends the row of V08 i0121 | In V08 it marked the meeting of toss and hand | 7 |
+| HQ-VX-0094 | i0059, i0161 | Ring with four strokes over an aim, first the hitter's, then the defenders'; extends the row of V08 i0121 | In V08 it marked the meeting of toss and hand | 7 |
 | HQ-VX-0095 | i0013, i0095, i0173, i0185 | A pale second figure in the place just left; one of them in full colour (Nishinoya, i0185) | At i0013 and i0095 it shows speed only; at i0173 a corrected place, at i0185 a drawing back whose motive is open | 4.1, 4.5, 4.9, 7 |
 | HQ-VX-0096 | i0058, i0162 | A hand, then a ball, mirrored in an open eye | Sight does not secure success: the ball at i0163 is lost | 4.3, 4.8 |
 | HQ-VX-0097 | i0082–i0083, i0084 | Crows as a flock; extends HQ-VX-0090 | Here the image is an opponent's | 4.4 |
@@ -101,7 +102,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); sectio
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VR-0072 | i0101, i0118, i0120–i0122, i0143–i0144, i0165, i0182–i0185 | Words without balloon: Yamaguchi's, probably Ukai's, nobody's, Shirabu's, Tsukishima's | Owner argued case by case; HQ-D-0001 | 6 |
-| HQ-VR-0073 | i0117, i0123, i0161, i0162, i0177 | The base text names a person, the ruby gives the spoken word | At i0164 the same number stands twice without such a reading, once for Tanaka and once for Tendō | 6 |
+| HQ-VR-0073 | i0117, i0123, i0160, i0162, i0177 | The base text names a person, the ruby gives the spoken word | At i0164 the same number stands twice without such a reading, once for Tanaka and once for Tendō | 6 |
 | HQ-VR-0074 | i0162, i0164 | 5番 (“number five”) three times within three pages, Tanaka (i0162 and Shirabu's thought at i0164) and Tendō (last panel of i0164) | Balloon form and sense decide | 6 |
 
 | ID | Pages | Colour in this edition | Limit | Argument |
@@ -127,10 +128,10 @@ Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-VF-0095 | i0007 with i0031–i0032; i0089 with i0093–i0094; i0126 with i0132–i0133; i0188 with i0193–i0195 | A talk or decision is broken off and given when the ball is in play | The stroke is seen before, or together with, its preparation | Extends HQ-VF-0093; not new in this volume | 7 |
 | HQ-VF-0096 | i0034–i0035 | Two pages without word or sound: a bent figure and a fist | The reader has to supply what the gesture means | The words of the next pages are Bokuto's | 4.1 |
-| HQ-VF-0097 | i0094 | The court framed by Nishinoya's eye, with the hitter in the free space beside the block | The word “clear” is drawn | What he sees is told by another person's thought | 4.4 |
-| HQ-VF-0098 | i0096 | One sentence laid over three faces, its middle word on the border of two panels | The claim belongs to two persons at once | None | 4.4 |
+| HQ-VF-0097 | i0094 | The court framed by Nishinoya's eyes, with the hitter in the free space beside the block | The word “clear” is drawn | What he sees is told by another person's thought | 4.4 |
+| HQ-VF-0098 | i0096 | One sentence laid over three pictures, its middle word on the border of two panels | The claim belongs to two persons at once | None | 4.4 |
 | HQ-VF-0099 | i0076 | Ushijima fills a page at the last ball of the third set | The power that Shirabu serves is shown at the moment he effaces himself | None | 4.3 |
-| HQ-VF-0100 | i0151, i0171–i0172 | Sentence cut by the page turn, completed by a large picture | The answer arrives with the jump | Serial habit (HQ-VF-0001 and later rows) | 4.7, 4.8 |
+| HQ-VF-0100 | i0150–i0151, i0171–i0172 | Sentence divided between two facing pages or cut by the page turn, completed by a large picture | The answer arrives with the jump | Serial habit (HQ-VF-0001 and later rows) | 4.7, 4.8 |
 
 | ID | Pages | Lettering or rendering | Limit | Argument |
 |---|---|---|---|---|
@@ -141,13 +142,13 @@ Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); sectio
 | ID | Pages | Colour in this edition | Limit | Argument |
 |---|---|---|---|---|
 | HQ-VC-0057 | i0036–i0037, i0101, i0132–i0133, i0150, i0162 | Coloured balloons for remembered speech: blue, green and teal, purple | No person has a fixed colour; extends HQ-VC-0055 | 7 |
-| HQ-VC-0058 | i0166–i0167 | Green ground with the banner 「飛べ」 (“fly”) behind Hinata in the air | One place | 4.8 |
+| HQ-VC-0058 | i0167 | Green ground with the banner 「飛べ」 (“fly”) behind Hinata in the air | One place | 4.8 |
 
 | ID | Pages | Recurrence | Counterinstance or test | Argument |
 |---|---|---|---|---|
 | HQ-VX-0102 | i0007, i0031, i0079 | A crescent on the evening before the final; a full moon over Nishinoya | The title of V18 named the night before the full moon; the pages do not explain either title | 6 |
 | HQ-VX-0103 | i0008–i0009 | Painting of Ushijima in a garden among animals and Tsukishima by a rubbish bin on which a crow sits | Neighbour of HQ-VX-0099; above them the head of a huge eagle and its wings | 4.1 |
-| HQ-VX-0104 | i0027, i0186 | Ball or opponent in the enlarged eye (extends HQ-VX-0100) | At i0186 the eye sees too late | 4.1, 4.9 |
+| HQ-VX-0104 | i0027, i0186 | Ball mirrored in the enlarged eye at i0027; at i0186 enlarged eyes with nothing mirrored in them (extends HQ-VX-0100) | At i0186 the eye sees too late | 4.1, 4.9 |
 | HQ-VX-0105 | i0167 | The banner of V05 (V05 i0040–i0041) recalled beside the word “jump” | Only the elder Ukai's sentence joins them | 4.8 |
 
 No modality debt.
@@ -160,7 +161,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); sectio
 |---|---|---|---|---|---|
 | HQ-VF-0101 | i0039–i0040, i0051–i0052, i0161–i0162, i0179–i0180 | Sentence cut by the page turn and finished overleaf (extends HQ-VF-0001 and later rows) | The picture completes or dismisses what was begun | Serial habit | 7 |
 | HQ-VF-0102 | i0038–i0039 | The court drawn on the edge of a cliff over two pages | One point from defeat becomes a place | No person is shown imagining it; the title of the chapter names it | 4.2 |
-| HQ-VF-0103 | i0141–i0146 | Between the contact at the net and the fall of the ball stands the blocker's history from childhood | The block is seen as the act of a person before its result is known | Neighbour of HQ-VF-0079 | 4.7 |
+| HQ-VF-0103 | i0141–i0146 | Between the set and the fall of the ball stands the blocker's history from childhood; its first scene comes before the contact at the net (i0142), the rest after it | The block is seen as the act of a person before its result is known | Neighbour of HQ-VF-0079 | 4.7 |
 | HQ-VF-0104 | i0110–i0111 | The cry “out” cut in two between facing pages, beside two faces | A wrong decision belongs to two persons | Both mouths are open, the first almost cut off by the frame; neighbour of HQ-VF-0098 | 4.6 |
 | HQ-VF-0105 | i0117 | Ukai's words on the unpleasant wall beside Ushijima's face | The picture attributes to him what only Shirabu has said | Suggested, not stated | 4.6 |
 
@@ -168,7 +169,7 @@ Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); sectio
 |---|---|---|---|---|
 | HQ-VR-0078 | i0014, i0016, i0022–i0023, i0060, i0080–i0082, i0139–i0140, i0163–i0165, i0175–i0177 | Words without balloon: some with an owner by content or place, some without a sure one | Argued case by case; HQ-D-0001 | 6 |
 | HQ-VR-0079 | i0127, i0172, i0180 | The base text names or numbers a person, the ruby gives “that fellow” or “this fellow” (extends HQ-VR-0076) | None | 6 |
-| HQ-VR-0080 | i0085 | 「打つ、方っ!!!」 (“the *hitting*, / side!!!”): a remembered phrase cut by a comma and set over the jump | The phrase is that of V11 i0143 | 4.4, 7 |
+| HQ-VR-0080 | i0085 | 「打つ、方っ!!!」 (“the hitting, / side!!!”): a remembered phrase cut by a comma and set over the jump | The phrase is that of V11 i0143 | 4.4, 7 |
 
 | ID | Pages | Colour in this edition | Limit | Argument |
 |---|---|---|---|---|
@@ -194,4 +195,4 @@ Arguments are in [checkpoint 04](../checkpoints/HQ_CP04.md); section numbers bel
 | HQ-VX-0111 | V17 i0020; V18 i0135, i0140; V20 i0064 | Evidence in small balloons or crowded panels that corrects or completes a claim collected from large ones: calls that hold, a count of the block, a word of praise | The boast at V16 i0142 and the stop at V19 i0027–i0037 are prominent pages; search both kinds before a list is called complete | 5 |
 | HQ-VX-0112 | V19 i0007 and i0031–i0032; i0089 and i0093–i0094; i0126 and i0132–i0133; i0188 and i0193–i0195 | A talk is shown, a rally is played, and the content is told when it takes effect; extends HQ-VF-0095 | Each of the four is followed by a play that succeeds at least in part, so the order does not prove that preparation succeeds | 5 |
 
-Pale second figures, dark grounds and the ring have no fixed meaning (V17 i0013, i0058, i0161; V18 i0061, i0080, i0082, i0161; V20 i0058, i0123). The scene of V11 i0142–i0143 is drawn again at V20 i0084 with other shirt colours (HQ-VC-0060). Balloon tints and the other rows: scoped no change.
+Pale second figures, dark grounds and the ring have no fixed meaning (V17 i0013, i0059, i0161; V18 i0061, i0080, i0082, i0161; V20 i0058, i0123). The scene of V11 i0142–i0143 is drawn again at V20 i0084 with other shirt colours (HQ-VC-0060). Balloon tints and the other rows: scoped no change.
