@@ -1254,6 +1254,22 @@
       "catalog_note": "Japanese prose-novel project for 宮島未奈's three 新潮社 books beginning with 成瀬は天下を取りにいく, analyzing character development and directed relationships around the figure the titles name, how each story's narrator or focal character sees that figure, declared undertakings and their pursuit, place, community and story time as the text establishes them, narration and Japanese register including any regional speech, without treating the titles' wording, publicity, reviews, adaptations, translations or the analyst's knowledge of real places and events as source evidence."
     },
     {
+      "series_id": "natsu-o-matsu-bokura-to",
+      "stable_slug": "natsu-o-matsu-bokura-to",
+      "canonical_title": "Natsu o Matsu Bokura to, Uchuuhikoushi no Hakkotsu Shitai / 夏を待つぼくらと、宇宙飛行士の白骨死体",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/natsu-o-matsu-bokura-to/",
+      "canonical_entrypoint": "series/natsu-o-matsu-bokura-to/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_NATSU_O_MATSU_BOKURA_TO_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for the single supplied volume 夏を待つぼくらと、宇宙飛行士の白骨死体, analyzing character decisions and development, directed relationships, knowledge, disclosure and any investigative reasoning, chronology and time, narration and focalization, the handling of death and human remains, and Japanese register, without treating the title's wording, genre expectation, adaptations or outside summaries as source evidence."
+    },
+    {
       "series_id": "no-game-no-life",
       "stable_slug": "no-game-no-life",
       "canonical_title": "No Game No Life / ノーゲーム・ノーライフ",
@@ -1655,6 +1671,22 @@
       "catalog_note": "Japanese-anime analysis with character, directed-relationship, music and performance responsibilities; preserves the earlier V1 corpus."
     },
     {
+      "series_id": "shitto-tantei-no-hebiya-san",
+      "stable_slug": "shitto-tantei-no-hebiya-san",
+      "canonical_title": "Shitto Tantei no Hebiya-san / 嫉妬探偵の蛇谷さん",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/shitto-tantei-no-hebiya-san/",
+      "canonical_entrypoint": "series/shitto-tantei-no-hebiya-san/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_SHITTO_TANTEI_NO_HEBIYA_SAN_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light novel project for 嫉妬探偵の蛇谷さん, analyzing character development, directed relationships, narration, focalization and interiority, any investigative structure and clue disclosure the text establishes, attributed jealousy as a directed appraisal, Japanese register and wordplay, and illustrations as bounded paratext, without importing adaptations, translations or the creators' other works."
+    },
+    {
       "series_id": "shoegazer-no-kanojo",
       "stable_slug": "shoegazer-no-kanojo",
       "canonical_title": "Shoegazer no Kanojo / シューゲイザーの彼女",
@@ -1934,6 +1966,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese light-novel project for ミモザの告白, analyzing character development and directed relationships, self-presentation, naming and address, disclosure and the responses of peers, families and school as the text establishes them, narration and focalization, illustrations and Japanese register, holding the title's cues and any general-knowledge premise as hypotheses, recording ages only as the text states them, and handling age, consent and sensitive framing at the level of what the text frames, with owner flags, without importing any adaptation, translation or outside synopsis."
+    },
+    {
+      "series_id": "the-neverending-winter",
+      "stable_slug": "the-neverending-winter",
+      "canonical_title": "The Neverending Winter, the Land of Broken Dreams / 終わらない冬、壊れた夢の国",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/the-neverending-winter/",
+      "canonical_entrypoint": "series/the-neverending-winter/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_NEVERENDING_WINTER_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for the single supplied volume 終わらない冬、壊れた夢の国, analyzing character decisions and development, directed relationships, knowledge and disclosure, the setting's claimed and demonstrated rules, time, season and chronology, the status of dreams, memory and waking reality, narration and focalization, ruby and typography, and Japanese register, without treating the title's wording, the transliterated author string, publisher catalog copy, the author's other books, genre expectation, translations or outside summaries as source evidence."
     },
     {
       "series_id": "the-ramparts-of-ice",
