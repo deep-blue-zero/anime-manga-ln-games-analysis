@@ -112,6 +112,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "after-the-rain",
+      "stable_slug": "after-the-rain",
+      "canonical_title": "After the Rain / 恋は雨上がりのように",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/after-the-rain/",
+      "canonical_entrypoint": "series/after-the-rain/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_AFTER_THE_RAIN_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 恋は雨上がりのように, analyzing character development, directed relationships including romantic feeling, Japanese expression, page form and drawn weather from the supplied collected volumes, treating the title's romance and after-the-rain cues as hypotheses to test and excluding adaptations and translations."
+    },
+    {
       "series_id": "agents-of-the-four-seasons",
       "stable_slug": "agents-of-the-four-seasons",
       "canonical_title": "Agents of the Four Seasons",
@@ -890,6 +906,22 @@
       "catalog_note": "Standalone Japanese manga study of scene-level causality, character and directed relationships, language and visual form, with bounded character reconstruction."
     },
     {
+      "series_id": "love-letter-and-the-13-year-old-actress",
+      "stable_slug": "love-letter-and-the-13-year-old-actress",
+      "canonical_title": "Love Letter and the 13-Year-Old Actress / 恋文と１３歳の女優",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/love-letter-and-the-13-year-old-actress/",
+      "canonical_entrypoint": "series/love-letter-and-the-13-year-old-actress/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_LOVE_LETTER_AND_THE_13_YEAR_OLD_ACTRESS_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 恋文と１３歳の女優, analyzing character development, directed relationships, Japanese expression, diegetic writing, depicted performance and page form from the supplied collected volumes, treating the title's letter, acting and age cues as hypotheses to test and recording any age-sensitive material at framing level only under an owner-flag gate."
+    },
+    {
       "series_id": "love-live-superstar",
       "stable_slug": "love-live-superstar",
       "canonical_title": "Love Live! Superstar!!",
@@ -1142,6 +1174,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "naruse",
+      "stable_slug": "naruse",
+      "canonical_title": "Naruse / 成瀬は天下を取りにいく",
+      "media": [
+        "NOVEL"
+      ],
+      "repository_path": "series/naruse/",
+      "canonical_entrypoint": "series/naruse/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_NARUSE_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese prose-novel project for 宮島未奈's three 新潮社 books beginning with 成瀬は天下を取りにいく, analyzing character development and directed relationships around the figure the titles name, how each story's narrator or focal character sees that figure, declared undertakings and their pursuit, place, community and story time as the text establishes them, narration and Japanese register including any regional speech, without treating the titles' wording, publicity, reviews, adaptations, translations or the analyst's knowledge of real places and events as source evidence."
+    },
+    {
       "series_id": "no-game-no-life",
       "stable_slug": "no-game-no-life",
       "canonical_title": "No Game No Life / ノーゲーム・ノーライフ",
@@ -1365,6 +1413,22 @@
       "catalog_note": "post-cutover Git-native analytical root; source witnesses remain outside Git unless separately admitted through the governed evidence boundary."
     },
     {
+      "series_id": "rebel-robotica",
+      "stable_slug": "rebel-robotica",
+      "canonical_title": "RE:BEL ROBOTICA / レベルロボチカ",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/rebel-robotica/",
+      "canonical_entrypoint": "series/rebel-robotica/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_REBEL_ROBOTICA_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for RE:BEL ROBOTICA―レベルロボチカ― and the separately authored RE:BEL ROBOTICA 0, held as two gated prose lanes, analyzing character decisions and development, directed relationships, narration and focalization, the setting's claimed and demonstrated rules including any machines or artificial persons the prose establishes, Japanese register and title wordplay, and illustrations as bounded paratext, without importing adaptations, translations, outside summaries or the title's wording as source evidence."
+    },
+    {
       "series_id": "redo-of-healer",
       "stable_slug": "redo-of-healer",
       "canonical_title": "Redo of Healer",
@@ -1492,6 +1556,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese manga anthology analysis with independent story identities, source-bounded character and relationship interpretation, and evidence-led collection comparison."
+    },
+    {
+      "series_id": "shimoneta",
+      "stable_slug": "shimoneta",
+      "canonical_title": "Shimoneta / 下ネタという概念が存在しない退屈な世界",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/shimoneta/",
+      "canonical_entrypoint": "series/shimoneta/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_SHIMONETA_BOOTSTRAP_20270102",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 下ネタという概念が存在しない退屈な世界, with its EX volume held as a separately placed lane, analyzing character development and directed relationships, the regulation of expression and public morals as the text establishes it, enforcement, surveillance and organized resistance, comedy, satire and wordplay, narration, ruby, masking characters and typography, and Japanese register as edition evidence, under a minor-protection gate that records sexual content handling only at the level of framing and without importing the anime or any other adaptation, translations or fan reference material."
     },
     {
       "series_id": "shine-post",

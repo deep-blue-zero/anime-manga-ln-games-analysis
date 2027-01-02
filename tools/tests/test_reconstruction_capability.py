@@ -1607,6 +1607,20 @@ class EvidenceGapTests(GitRepositoryFixture):
         self.assertEqual(debt[self.LEGACY_CORE]["authority_fields_present"], ["status"])
         self.assertEqual(debt[self.NOTES]["authority_fields_present"], [])
 
+    def test_a_study_of_real_people_is_not_scanned(self) -> None:
+        namesake = authority_artifact(b"# Alice\n" + b"Alice decides.\n" * 40)
+        excluded = "studies/historical-ethical-agents/subjects/alice/05_MONOGRAPH.md"
+        scanned = "studies/other-study/alice/05_MONOGRAPH.md"
+        self._write(excluded, namesake)
+        self._write(scanned, namesake)
+        self._write(self.CORE, authority_artifact(
+            f"# Core\n[A](../../{excluded})\n".encode() + b"Alice decides.\n" * 30))
+        self.head = self._commit("two studies", excluded, scanned, self.CORE)
+        (subject,) = self._gaps(limit=0)["subjects"]
+        paths = [item["repository_path"] for item in subject["eligible_unenrolled"]]
+        self.assertIn(scanned, paths)
+        self.assertNotIn(excluded, paths)
+
     def test_threshold_limit_and_subject_selection(self) -> None:
         self.assertEqual(self._gaps(min_mentions=31)["subjects"], [])
         (subject,) = self._gaps(min_mentions=3)["subjects"]
