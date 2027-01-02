@@ -22,12 +22,12 @@ On 2 January 2027 the owner answered eight of the fourteen questions listed belo
 | --- | --- | --- | --- | --- |
 | D1 | Does the study get a folder and a branch of its own? | Yes | `ACCEPTED` | The names stay as they are |
 | D4 | May the study be published on GitHub? | Yes | `ACCEPTED` | One draft PR |
-| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `ACCEPTED` | PR #1298, merged on 2 January 2027 |
+| D5 | Are the character agents told to leave its folder alone? | Yes, before the study is merged | `ACCEPTED` | PR #1298, merged on 2 January 2027. A second small PR waits for the owner ([D5](#d5-character-agents)) |
 | D8 | Are the eight inherited rows labelled as having no recorded evidence? | Yes | `DEFERRED` | The rows stay as they are, without a label |
 | D2, first part | May people be described in words on the seven questions, without scores? | Yes, two people first | `ACCEPTED` | Hitler and Ashoka are described first |
-| D10 | Which copies of works in copyright may support a claim? | Keep the rule then in use | `DECIDED`, otherwise than recommended | Any copy open to everyone may support a claim that cites the work, books on private uploads included. Evidence given up under the older rule may return |
+| D10 | Which copies of works in copyright may support a claim? | Keep the rule then in use | `DECIDED`, otherwise than recommended | Any copy open to everyone may support a claim that cites the work, books on private uploads included. Evidence given up under the older rule is back |
 | D11 | May the dossiers be used to test other models, and will someone outside check them? | Yes to both | `DEFERRED` | No dossier may serve as a test case, and nobody outside is asked |
-| D12 | Are all claims checked once more now? | No. Those of a person are checked before they are used | `ACCEPTED` | The claims on Hitler and Ashoka are tested first |
+| D12 | Are all claims checked once more now? | No. Those of a person are checked before they are used | `ACCEPTED` | The claims on Hitler and Ashoka came first and have been tested |
 
 **Only for scores**
 
@@ -96,7 +96,7 @@ A *reading in words* describes a person without scores. Where one period of a li
 
 **Answer:** a book that a private person has put online may support a claim, as long as the claim cites it. This is the third option below, with the duty to cite added. The rule is in [Section 12 of the method](../HISTORICAL_RESEARCH_METHOD.md#12-source-access-storage-and-rights). Its conditions are the study's own: the copy is open to everyone and does not come from a shadow library (a site that exists to share books without leave); a copy from a library, a publisher or the holder of the rights comes first; a private scan is checked before it is used; and a privately uploaded book is cited with the name of the site and without a link.
 
-**What follows.** The evidence on Nasser, Castro, Deng, Thatcher and Amin that had been moved, narrowed, taken out or left unused under the older rule is back. Each passage was read again first, and a reader who had not written the change tested it. This changed 93 claims, brought two back and added five on Amin. Six grades rose and none fell. The record of Nasser had become milder without this evidence, and it no longer is. Books that were left unopened for the same reason may now be read too. That would be new research, and the [expansion plan](EXPANSION_PLAN.md#5-sources-that-would-add-most) lists the most useful ones.
+**What follows.** The evidence on Nasser, Castro, Deng, Thatcher and Amin that had been moved, narrowed, taken out or left unused under the older rule is back. Each passage was read again first, and a reader who had not written the change tested it. This changed 93 claims, brought two back and added five on Amin. Six grades of certainty rose and none fell, but one of the two claims that returned is now graded weak and had been well supported before (NAS-C085). The record of Nasser had become milder without this evidence, and it no longer is. Books that were left unopened for the same reason may now be read too. That would be new research, and the [expansion plan](EXPANSION_PLAN.md#5-sources-that-would-add-most) lists the most useful ones.
 
 **The question as it was put.** The study reads only what is open to everyone. Some open copies were put online by private people without a sign of permission.
 
@@ -133,7 +133,7 @@ In the second random test 8 of 69 claims would still have misled a reader. That 
 
 **Why the first.** A full round would spend most of its work on claims that nobody may ever use, and every correction is new wording that can be wrong in its turn. Testing the claims of one person just before they are used puts the work where a fault would do harm. Meanwhile a reader of the published dossiers has to expect that about one claim in nine misleads in some point. An owner who finds that too many for the public should choose the third or the fourth option, and before D4.
 
-**Added on 2 January 2027, after the answer.** The first test before use found more than this page had led the owner to expect. On Hitler 40 of 123 claims would have misled, one in three, and on Ashoka 4 of 74, one in eighteen. One claim in nine is thus an average, and a dossier on a modern ruler may be much worse ([tests of the checks](TESTS_OF_THE_CHECKS.md#6-what-did-the-test-before-use-find)). The test also cost more: 24 sessions for Hitler and 11 for Ashoka, not about twelve for each. The owner may take the answer up again with these numbers.
+**Added on 2 January 2027, after the answer.** The first test before use found more than this page had led the owner to expect. On Hitler 40 of 123 claims would have misled, one in three, and on Ashoka 4 of 74, one in eighteen. One claim in nine is thus an average, and a dossier on a modern ruler may be much worse ([tests of the checks](TESTS_OF_THE_CHECKS.md#6-what-did-the-test-before-use-find)). The test on Hitler also cost more: 24 sessions and not about twelve. Ashoka took 11. The owner may take the answer up again with these numbers.
 
 ## Only if real people are to receive scores
 

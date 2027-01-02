@@ -1186,7 +1186,7 @@ In the whole sample 8 of 69 claims would have misled, and the study allows one i
 
 ## Part L. Evidence put back, 2 January 2027
 
-Part F gave up books in copyright that private persons had put online. On 2 January 2027 the owner of the study allowed them, as long as the claim cites them. Thirteen were read again (NAS-S21, NAS-S22, NAS-S24 to NAS-S31, NAS-S36, NAS-S45 and NAS-S47), and 30 entries and 185 lines were worded from them. Second readers, trusting none of this, opened the same pages. Eight entries and 111 lines stood. The rest, 22 entries and 74 lines, were worded anew, two lines of them struck out. By the second readers' judgment 15 of the 30 entries and 32 of the lines would have misled.
+Part F gave up books in copyright that private persons had put online. On 2 January 2027 the owner of the study allowed them, as long as the claim cites them. Thirteen were read again (NAS-S21, NAS-S22, NAS-S24 to NAS-S31, NAS-S36, NAS-S45 and NAS-S47), and 29 entries and 185 lines were worded from them. Second readers, trusting none of this, opened the same pages. Seven entries and 111 lines stood. The rest, 22 entries and 74 lines, were worded anew, two lines of them struck out. By the second readers' judgment 15 of the 29 entries and 32 of the lines would have misled.
 
 Third readers compared the second readers' words with the pages. Of 94 items 67 stood, twelve of them only shortened, and 24 became more exact. Three would have misled. NAS-C019 said that Naguib names nobody behind the instructions to kill him, though he himself puts them down to Nasser. NAS-C034 left out that the commander of the camp had granted, when he was questioned in 1960, that his whole force beat the prisoners. NAS-C093 broke off a quotation on what Nasser was planning in March 1954.
 
@@ -1230,4 +1230,4 @@ Not seen: the judgment of the Court of Cassation, the minutes of April 1970 outs
 
 ### Wording that only its writer has read
 
-None from this round. The third readers worded parts of NAS-C006, C012, C013, C019, C034, C035, C058, C074, C085 and C093 anew, with the sentences on them in the other files. The context that directs the study compared these words with the pages.
+None from this round. The third readers worded parts of NAS-C006, C012, C013, C019, C034, C035, C058, C074, C085 and C093 anew, with the sentences on them in the other files. The context that directs the study compared these words with the pages. The third readers also worded sentences of files 01, 02, 05 and 06 on NAS-C005, C014, C017, C024, C025, C054 to C057, C069, C070, C084 and C092. Most only shorten what had been tested. The same context set them beside the earlier words and the entries.

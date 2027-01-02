@@ -1006,4 +1006,4 @@ Not opened: the law of 1896, the newspaper of 4 March 1959, any record of the ai
 
 ### Wording that only its writer has read
 
-None from this round. The third reader worded CAS-C019, C020, C073 and C111 anew, with the sentences on them in files 02, 05 and 06, and the integrator compared the new words in these four entries with the pages.
+None from this round. The third reader worded CAS-C019, C020, C073 and C111 anew, with the sentences on them in files 02, 05 and 06, and the integrator compared the new words in these four entries with the pages. The third reader also worded sentences of file 05 on CAS-C017, C053, C055, C088, C109 and C114 to C116. They shorten what had been tested and add nothing, and the integrator set them beside the earlier words.

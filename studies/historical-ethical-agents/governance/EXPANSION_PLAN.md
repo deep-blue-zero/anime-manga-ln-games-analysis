@@ -74,7 +74,7 @@ A closed dossier is finished for its present sources. Nothing is rechecked on a 
 
 One date is known. Cuttings from the Kenyan press on Amin's years of exile are held at the French repository Nakala and open on 4 January 2027. They may show what he said about his rule afterwards. The next session that works on this study after that day reads them. Publication need not wait, because the dossier names the gap.
 
-One known gap has already mattered. Most of Nasser's closed minutes, long interviews and long speeches have only been searched by keyword. On 1 January 2027 a reader came by chance on an order of his that stood four pages before a passage already used. Reading these texts whole comes first when his dossier is opened again, and before it is used for a judgment.
+One known gap has already mattered. Most of Nasser's closed minutes, long interviews and long speeches have only been searched by keyword. On 1 January 2027 a reader came by chance on an order of his that stood four pages before a passage already used. Reading these texts whole is still to be done, and it comes before his dossier is used for a judgment.
 
 **Order of work.** On 2 January 2027 the owner agreed to publication ([D4](OWNER_DECISIONS.md#d4-publication)) and to readings in words of Hitler and Ashoka ([D2](OWNER_DECISIONS.md#d2-first-part-readings-in-words)). These two are published when the owner has read them and agreed, and the owner then says whether others follow. For numbers, rulings on D6, D7 and D9 come next, then scoring trials on invented cases, then the inherited rows, then those of the 15 people without a row whose evidence can be judged. People beyond the 23 come last, because each later dossier costs as much as an earlier one and the scale is still untested.
 

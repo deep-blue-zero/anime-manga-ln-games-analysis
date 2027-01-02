@@ -46,7 +46,7 @@ No name, date, number or vote was wrong, except that some cattle were kept four 
 - A whole matter is cut before a limit is cut.
 - "Never tested" is no longer used, because a record with losses cannot show it. The text names the exact case that no claim has, after a search of all claims.
 - The length guide counts the seven sections alone, and every other matter is told once and whole, under one question.
-- The packet lists the claims by question. Without this list the first text gave eight sentences to a question on which no claim bears.
+- The packet lists the claims by question. Without this list the first text gave eight sentences to a question on which no claim bears. (Since version 0.8 the settler gets this list and the writers do not.)
 - A smaller packet, without portraits and opposing readings. Both readers said that they had not needed them, and a sentence of a portrait reached the final text all the same.
 
 ## 4. What this trial cannot show

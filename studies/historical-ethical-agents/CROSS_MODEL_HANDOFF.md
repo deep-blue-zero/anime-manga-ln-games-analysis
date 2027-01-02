@@ -31,7 +31,7 @@ A separate study is to test how different models apply the shared PACTRIH rubric
 
 The eight unbound values belong to eight of the people in the first kind. Han Fei fits neither of the first two kinds.
 
-**Every person is development-exposed.** The method was revised eleven times while these dossiers were being written and corrected, and evidence about these people was the reason for many of the changes. None of the 23 can therefore show that the method works on a new person, however well a test on them goes.
+**Every person is development-exposed.** The method was revised thirteen times while these dossiers were being written and corrected, and evidence about these people was the reason for many of the changes. None of the 23 can therefore show that the method works on a new person, however well a test on them goes.
 
 ## 2. Cases for whole profiles
 
