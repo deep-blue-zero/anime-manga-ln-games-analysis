@@ -2,11 +2,11 @@
 title: Manga / Anime Reasoning and Model Routing Policy
 artifact_id: MANGA_ANIME_REASONING_MODEL_ROUTING_POLICY
 artifact_type: reasoning_model_routing_policy
-version: "2.5"
+version: "2.6"
 status: canonical
 scope: corpus-wide cognitive workload classification and model resolution
 created: 2026-08-27
-last_updated: 2026-12-13
+last_updated: 2027-01-01
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -231,6 +231,8 @@ Escalate when a pilot or live operation repeatedly loses state distinctions, can
 
 Downgrade future comparable tasks when representative review demonstrates equivalent quality at lower cost. Do not silently downgrade an active sequential run, rewrite its historical model records, or weaken architecture-defined standards. Record material configuration changes and their reasons at the operation or project-profile level.
 
+A safety refusal or unresolved possible safety restriction is not an inadequate reasoning class, low-effort answer or routine capability shortfall to remedy through model substitution. Apply [topology Section 9.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration): do not escalate, downgrade, migrate, reroute or replay a refused operation to obtain its result. Independent diagnosis of analytical defects must rely on permissible evidence. Unaffected future assignments retain ordinary routing.
+
 Diagnose the failure before selecting a remedy:
 
 1. Improve missing or inadequate evidence: recover the original, a legible crop or clip, the correct language layer, or surrounding source context.
@@ -454,6 +456,10 @@ These are dated product references, not literary evidence or permanent product g
 - [M2] Meta, [Muse Code changelog](https://dev.meta.ai/docs/muse-code/changelog), evidence that effort availability and effective settings can differ.
 
 ## Changelog
+
+### v2.6 - 2027-01-01 - Refusal is not model escalation
+
+Section 8 distinguishes evidence and capability escalation from attempts to obtain a refused result; topology Section 9.1 owns refusal disposition.
 
 ### v2.5 - 2026-12-13 - Provider-neutral audiovisual routing
 

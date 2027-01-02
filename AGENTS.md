@@ -10,6 +10,8 @@ Read Sections 2-4, 6-7 and 12 of `governance/AGENT_ROUTING.md`. Its Section 6 se
 
 Analytical accuracy and fidelity to source evidence are the substantive objective; repository controls exist to preserve them. Correct demonstrated errors through legitimate routes, and when a control appears to block an evidence-backed correction, follow Section 4.2 of `governance/AGENT_ROUTING.md` and the checklist's correction and conflict procedure. Diagnose and propose within scope; a diagnosis or claim of improved accuracy is never write, source, publication, or global-control authority.
 
+**Explicit refusals.** Every role, including orchestrators and scheduled agents, applies [Execution topology Section 9.1](governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration): stop refused operations, cancel automated repetitions, persist restrictions and hold dependent required work. Never circumvent a safety refusal through another model, agent, tool, environment or write mechanism. Repository permission is not platform permission; analytical findings still require evidence. Technical retries and explicitly permitted role routing are distinct from safety refusal handling.
+
 ## Roles
 
 Any provider's agent may fill a role. Each role writes only its own paths, and only the CI agent and the owner merge.

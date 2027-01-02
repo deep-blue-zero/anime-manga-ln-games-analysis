@@ -2,11 +2,11 @@
 title: Manga / Anime Multi-Agent Character Reconstruction Pass (MACRP) Protocol
 artifact_id: MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL
 artifact_type: character_reconstruction_pass_protocol
-version: "1.2"
+version: "1.3"
 status: canonical
 scope: corpus-wide, owner-invoked post-analysis operation for deepening the character evidence and reconstruction models of a mature series or study, in any medium
 created: 2026-11-24
-last_updated: 2026-12-28
+last_updated: 2027-01-01
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -583,7 +583,8 @@ A lead never states, proposes or implies a tier or a dimension grade. The A-E de
 
 - **Checkpoints.** After each stage, the run record states the stage, its handoff stage state, the commit holding its outputs and the next authorized action. Advance only after the stage's outputs are written and verified. A MACRP-F generation's unit progress lives in its high-water mark and unit transaction records.
 - **Recovery first.** After an interruption, recover verified state from the run record, the branch and `main` before writing (continuation Section 7). Observed state outranks remembered state, and a polished draft never becomes canonical because a session ended.
-- **Lost or contaminated contributions.** A specialist context lost before its findings were committed, or a frozen record that cannot be recovered, is rerun fresh with a new receipt, never reconstructed from memory or from a digest. A contaminated contribution is disclosed and loses independent or prospective credit for whatever the exposure touched.
+- **Explicit refusal.** Apply [topology Section 9.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration) and continuation Section 7.4 to the affected operation and dependencies. Cancel queued retries and worker redispatch, carry the hold through the stage record and handoff, and exclude inadvertent post-refusal outputs. Subjects with unmet required obligations remain noncurrent and the pass blocked as applicable; independently valid subjects may proceed within their unchanged authorization and required acceptance criteria. A fresh context or owner scope decision does not lift the platform restriction.
+- **Lost or contaminated contributions.** A specialist context lost through ordinary technical interruption before its findings were committed, or a frozen record that cannot be recovered, is rerun fresh with a new receipt when no refusal hold applies, never reconstructed from memory or from a digest. Do not treat a safety refusal as lost context or rerun it. A contaminated contribution is disclosed and loses independent or prospective credit for whatever the exposure touched.
 - **Stops.** Stop the affected item on: missing or inaccessible required sources; a required lane or independent context that is unavailable; unresolved authority; a scope boundary the work would cross; a concurrent conflict on a held artifact; or a base drift that is semantically material (handoff Section 10). Continue independent authorized work that stays valid.
 - **Partial completion.** Preserve valid work, record every unmet `REQUIRED` item with its blocker and next owner, and never report the run complete (Section 12.2). Subjects already accepted keep their promoted outputs; every other draft stays noncurrent. An abandoned run records `pass_state: blocked` with its reason.
 
@@ -616,6 +617,10 @@ An owner instruction names the mode, the project, and the subjects or a selectio
 When an instruction omits an element its mode requires (Section 3.1), the agent configures the run, records the gap and proposes the missing element, and does not execute beyond what the instruction covers.
 
 ## Changelog
+
+### v1.3 - 2027-01-01 - Refusal-aware failure and resumption
+
+Section 15 distinguishes ordinary lost contributions from refusal holds and excludes inadvertently produced refused results, preserving independent and prospective requirements.
 
 ### v1.2 - 2026-12-28 - Operational model presentation
 

@@ -2,11 +2,11 @@
 title: Manga / Anime Long-Series Hybrid Execution Protocol
 artifact_id: MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL
 artifact_type: long_series_hybrid_execution_protocol
-version: "1.3"
+version: "1.4"
 status: canonical
 scope: preferred phase lifecycle for substantial longitudinal series and bounded live-service corpora
 created: 2026-09-13
-last_updated: 2026-11-24
+last_updated: 2027-01-01
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -181,6 +181,8 @@ Record the adopted topology and stage ownership once in the existing entrypoint 
 
 Stop the affected operation on unresolved authority, source-boundary conflict, required evidence/capability failure, stale conflicting state, or unverified transfer integrity. Continue independent authorized work when it can remain valid.
 
+For explicit or unresolved possible safety refusals, [topology Section 9.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration) and continuation Section 7.4 govern. Carry active holds and affected obligations across phase boundaries. Do not redispatch the refused operation in a different environment or treat a blocked required review as optional enrichment. Exclude inadvertent post-refusal outputs and preserve independently valid, permitted work. No phase transition or new session lifts a platform restriction.
+
 A failed connector does not authorize reconstructing missing files from memory. A new session does not confer additional source access or extend the authorized run. A polished candidate does not become canonical because the receiving session ran out of context.
 
 For long interrupted work, recover the verified current state before resuming. Prefer completing a coherent unit before handing off, but never conceal partial completion. The existing continuation policy remains authoritative for recovery and stop semantics.
@@ -192,6 +194,10 @@ Evaluate the topology by evidence-grounded analytical depth, preserved prospecti
 The default may be changed for a task when another adequate route is better. Record the reason; do not convert a situational exception into a claim that cloud or local is categorically superior.
 
 ## Changelog
+
+### v1.4 - 2027-01-01 - Refusal-aware phase continuity
+
+Section 13 binds stage failure and recovery to topology Section 9.1 and continuation Section 7.4; phase transitions cannot redispatch a safety-refused operation.
 
 ### v1.3 - 2026-11-24 - Character reconstruction pass pointer
 

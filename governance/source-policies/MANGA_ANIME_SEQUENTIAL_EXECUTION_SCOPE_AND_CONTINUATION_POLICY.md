@@ -2,12 +2,12 @@
 title: Manga / Anime Sequential Execution Scope and Continuation Policy
 artifact_id: MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY
 artifact_type: sequential_execution_scope_policy
-version: 1.6
+version: 1.7
 status: canonical
 generation: V1
 scope: corpus-wide sequential analytical execution authorization, continuation, checkpointing, recovery, and stop semantics
 created: 2026-08-27
-last_updated: 2026-12-28
+last_updated: 2027-01-01
 maintainer: ChatGPT + user
 source_boundary: "Operational governance for sequential volume, episode, chapter, event, route, commu, movement, and comparable analytical units across the Manga / Anime corpus"
 supersedes: null
@@ -226,6 +226,8 @@ For each unit in a `continuous_sequential` run:
 
 The next unit must not begin merely because analysis prose for the prior unit has been drafted. The prior unit must be transactionally closed to the degree required by its architecture.
 
+An unresolved required obligation following a refusal prevents closeout and is not a reason to skip the unit. Apply Section 7.4 before dispatching dependent work.
+
 ## 4.4 Continuous authorization does not weaken prospective discipline
 
 Continuous processing changes execution cadence, not evidence rules.
@@ -395,6 +397,16 @@ Verify before resuming.
 
 ---
 
+## 7.4 Explicit refusals are not transient interruptions
+
+Apply [topology Section 9.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#91-explicit-refusals-and-orchestration) from the first explicit safety refusal or unresolved possible safety restriction. Permitted recovery-only inspection under Sections 7.1–7.3 may establish side effects, exposure and the last valid verified high-water mark; it does not authorize a retry, redispatch, different provider or alternate write route for the refused result. Recover the hold and dependent obligations before a new session or scheduled resumption. An accidental post-refusal write is not an accepted transaction.
+
+If a required obligation is affected, record `run_state: blocked` using the existing run-state representation, retain the last valid verified high-water mark and identify the affected unit as the pending candidate, not an instruction to execute it. Preserve the authorized terminal boundary, unaffected completed units, source boundary, prospective freezes and mandatory review obligations. Do not advance the committed high-water mark or begin the next sequential unit across the unresolved transaction, declare evaluation readiness accepted or release required evaluation holds on the affected scope. Continue only separable, authorized work that remains valid without the refused result and avoids premature source exposure. Optional enrichment may remain unresolved if all required closure conditions are met.
+
+Resume affected work only after legitimate resolution under topology Section 9.1 and the ordinary authorization, evidence, independence and acceptance requirements. The owner may decide permissible scope or abandonment, but cannot override platform restrictions. Record any authorized scope change without retroactively classifying unfinished work as complete.
+
+---
+
 # 8. Concurrency and mutable-state protection
 
 Sequential continuation authorization does not grant permission to overwrite concurrent work.
@@ -436,6 +448,7 @@ The global `MANGA_ANIME_DRIVE_INDEX.md` should remain an end-of-transaction rout
 - a required primary source is missing, corrupt, inaccessible, or cannot be unambiguously resolved;
 - an authority/supersession conflict cannot be safely adjudicated from available canonical infrastructure;
 - a required permission or tool capability is unavailable;
+- an explicit safety refusal or unresolved possible safety restriction prevents a required obligation being met (Section 7.4);
 - a source-boundary ambiguity would materially contaminate prospective analysis;
 - a concurrent transaction creates an unresolved state conflict;
 - another genuine analytical or operational blocker requires user judgment.
@@ -443,6 +456,8 @@ The global `MANGA_ANIME_DRIVE_INDEX.md` should remain an end-of-transaction rout
 Ordinary completion of one source unit, availability of the next source, or the existence of a `Next:` handoff line is **not** a blocker in continuous mode.
 
 Runtime interruption is not itself evidence that the terminal boundary was reached. It triggers recovery semantics.
+
+A refusal is distinct from interruption; apply Section 7.4 rather than routine retry semantics. In either execution mode a blocked required obligation remains unresolved and the stop does not signify closure.
 
 ---
 
@@ -594,6 +609,10 @@ This preserves user control for ordinary deep readings while making large sequen
 ---
 
 # Changelog
+
+## v1.7 — 2027-01-01 — Refusals and blocked recovery
+
+Section 7.4 distinguishes safety refusal from technical interruption, preserving the sequential high-water, required review, evidence and evaluation gates.
 
 ## v1.5 — 2026-12-27 — Run state and character scoring
 
